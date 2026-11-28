@@ -1,3 +1,29 @@
 # AI-DE-Words
 
-德語版「My First Words」單字資料生產管線（建置中）。
+德語版「My First Words」單字資料的自動生成流程（A1～B1，5,566 詞條）。
+
+**狀態：骨架第 ① 段（程式、測試、資料檔）。workflow 與 prompt 還沒放，這個 repo 目前不會自己跑任何東西。**
+
+| 位置 | 內容 |
+|---|---|
+| `scripts/` | D 檢查、套用、總管、收尾、時鐘、看門狗、B1 測試流程；`de_check_rules.json` 是規則登記表 |
+| `tests/` | 單元測試與本機實跑（真的 git、假的 `gh`） |
+| `b1/` | B1 測試用的 100 字樣本檔與計畫檔 |
+| `de_paradigm.json` | 12 個極不規則動詞的完整變化 |
+| `de_word_index.json` | 全部詞條與級別（給檢查程式查） |
+| `de_used_emoji.txt` | 已用過的 emoji（目前是空的） |
+| `docs/de_pipeline.md` | 操作手冊：每支命令、檔案格式、結束碼、已知限制 |
+
+## 驗證
+
+需要 Python 3 與 `emoji` 套件（`python3 -m pip install emoji`），一律用 `-I` 執行。
+
+```
+python3 -I -m unittest discover -s tests        # 全部測試，約 10 分鐘；沒有答案檔時有 34 項會跳過
+```
+
+## 不放在這裡的東西
+
+- 標準答案檔（B1 測試對答案用）：不進任何 repo。
+- 課本章節對應、書中例句與解釋、官方字表檔。
+- 密碼與金鑰。

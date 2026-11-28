@@ -1,0 +1,2 @@
+{"id":"T9001-d001","round":"T9001","word":"Stadtplan","path":"given.gender","given":["m"],"suggest":null,"from":[{"by":"B","reason":"鎖定值要再確認"}],"views":[{"by":"C","view":"agree","reason":"Stadtplan 是陽性，鎖定值正確，可結案"}],"status":"open"}
+{"id":"T9001-d002","round":"T9001","word":"Plan","path":"given.plural","given":"Pläne","suggest":null,"from":[{"by":"A","reason":"想確認是否另有 Plane 的寫法"}],"views":[{"by":"C","view":"disagree","reason":"Plan 的複數只有 Pläne；Plane 是另一個字（防水布）"}],"status":"open"}

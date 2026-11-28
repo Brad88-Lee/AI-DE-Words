@@ -1,0 +1,213 @@
+{
+ "batch": "T9001",
+ "checked": 18,
+ "reviewed": [
+  "Haus",
+  "anfangen",
+  "beeilen",
+  "gut",
+  "gern",
+  "mit",
+  "mein",
+  "Lieblings-",
+  "zu Hause",
+  "Stadtplan",
+  "Eltern",
+  "Rad fahren",
+  "können",
+  "möchten",
+  "Deutschland",
+  "Lehrer",
+  "Plan",
+  "und"
+ ],
+ "gate": {
+  "pass": true,
+  "reason": ""
+ },
+ "issues": [
+  {
+   "word": "Haus",
+   "path": "senses[0].zh",
+   "type": "zh_missing",
+   "severity": "medium",
+   "fix": [
+    "房子",
+    "家",
+    "住宅"
+   ],
+   "reason": "漏了住宅"
+  },
+  {
+   "word": "Haus",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "severity": "low",
+   "fix": "常用片語：zu Hause、nach Hause",
+   "reason": "補用法"
+  },
+  {
+   "word": "anfangen",
+   "path": "senses[0].gov",
+   "type": "gov_wrong",
+   "severity": "low",
+   "fix": "mit + Dat",
+   "reason": "確認"
+  },
+  {
+   "word": "beeilen",
+   "path": "senses[0].refl_optional",
+   "type": "refl_wrong",
+   "severity": "medium",
+   "fix": true,
+   "reason": "sich 可省略"
+  },
+  {
+   "word": "gut",
+   "path": "senses[0].sup",
+   "type": "comp_wrong",
+   "severity": "high",
+   "fix": null,
+   "reason": "誤以為不可比較"
+  },
+  {
+   "word": "gut",
+   "path": "senses[0].sup",
+   "type": "format_bad",
+   "severity": "low",
+   "fix": "am besten",
+   "reason": "確認"
+  },
+  {
+   "word": "gern",
+   "path": "senses[0].comp",
+   "type": "comp_wrong",
+   "severity": "uncertain",
+   "fix": null,
+   "reason": "不確定"
+  },
+  {
+   "word": "mit",
+   "path": "senses[0].case",
+   "type": "case_wrong",
+   "severity": "medium",
+   "fix": null,
+   "reason": "刪掉"
+  },
+  {
+   "word": "mein",
+   "path": "senses",
+   "type": "sense_structure",
+   "severity": "medium",
+   "fix": [
+    {
+     "pos": "det.",
+     "zh": [
+      "我的"
+     ]
+    },
+    {
+     "pos": "pron.",
+     "zh": [
+      "我的（東西）"
+     ]
+    }
+   ],
+   "reason": "拆出代名詞"
+  },
+  {
+   "word": "Lieblings-",
+   "path": "topics",
+   "type": "topics_bad",
+   "severity": "low",
+   "fix": [
+    "情緒與性格",
+    "日常生活"
+   ],
+   "reason": "補主題"
+  },
+  {
+   "word": "zu Hause",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "severity": "low",
+   "fix": null,
+   "reason": "和 Haus 太像"
+  },
+  {
+   "word": "Stadtplan",
+   "path": "given.gender",
+   "type": "given_doubt",
+   "severity": "low",
+   "fix": null,
+   "reason": "鎖定值要再確認"
+  },
+  {
+   "word": "Eltern",
+   "path": "senses[0].zh[0]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "fix": "雙親",
+   "reason": "單一元素"
+  },
+  {
+   "word": "Rad fahren",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "severity": "low",
+   "fix": "riding a bicycle now",
+   "reason": "更具體"
+  },
+  {
+   "word": "können",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "severity": "low",
+   "fix": "字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字字",
+   "reason": "太長"
+  },
+  {
+   "word": "möchten",
+   "path": "senses[0].pos",
+   "type": "pos_wrong",
+   "severity": "medium",
+   "fix": "part.",
+   "reason": "改詞性"
+  },
+  {
+   "word": "Deutschland",
+   "path": "senses[0].gender",
+   "type": "gender_wrong",
+   "severity": "uncertain",
+   "fix": [
+    "n"
+   ],
+   "reason": "不確定"
+  },
+  {
+   "word": "Lehrer",
+   "path": "senses[0].fem_plural",
+   "type": "fem_wrong",
+   "severity": "low",
+   "fix": "Lehrerinnen",
+   "reason": "補陰性複數"
+  },
+  {
+   "word": "Plan",
+   "path": "senses[0].plural",
+   "type": "typo_wrong",
+   "severity": "low",
+   "fix": "Pläne",
+   "reason": "type 不存在"
+  },
+  {
+   "path": "topics",
+   "type": "topics_bad",
+   "severity": "low",
+   "fix": [
+    "抽象概念與其他"
+   ],
+   "reason": "沒有 word"
+  }
+ ]
+}

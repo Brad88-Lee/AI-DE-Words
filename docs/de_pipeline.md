@@ -1,0 +1,376 @@
+# 德語版單字管線：D 檢查、套用、總管主流程、收尾與 B1 測試流程（操作手冊）
+
+德語版單字管線的 D 檢查程式。規格：架構討論 5-5 第 1、5、6 點、A3a 更新第 6、10 項。
+以英文版 `AI-EN-Words` 的 `check_batch.py`、`check_extra.py`、`vocab_schema.py`、`taiwan_terms.py`、`error_signature.py` 為底。
+
+本檔是這個 repo 程式與測試的操作手冊（A5 第 ① 段搬進來）；**正本在這個 repo**。答案檔不進任何 repo。
+
+位置：程式 `scripts/`、測試 `tests/`、B1 的樣本檔與計畫檔 `b1/`、`de_paradigm.json`／`de_word_index.json`／`de_used_emoji.txt` 在根目錄。下面的命令都在 repo 根目錄執行。文中的 D 編號（D0028 等）是另外保存的討論紀錄，這裡查不到；規則本身都已經寫在這份手冊與 `scripts/de_check_rules.json`。
+
+## 檔案
+
+| 檔案 | 內容 |
+|---|---|
+| `scripts/de_check_word.py` | 檢查主程式：`check`（A／P／F 共用）與 `answers`（對答案模式）兩個子命令 |
+| `scripts/de_check_rules.json` | 規則登記表：編號、等級、是否要 C 回應、說明、門檻參數。改等級只改這個檔 |
+| `scripts/de_schema.py` | 共用常數：19 類 topics、13 種詞性、各詞性必有與可有的鍵、介系詞清單 |
+| `scripts/de_taiwan_terms.py` | 大陸用語清單（以英文版為底，拿掉「地鐵」） |
+| `scripts/de_issue.py` | 第 ② 段的共用核心（沒有命令列）：path 定位、單筆 issue 分類、B 檔檢查、P 的取捨、輸出格式、P_CHECK_ID |
+| `scripts/de_apply.py` | `norm`（正規化 A）、`p`（產生 P） |
+| `scripts/de_validate.py` | `b`（B 檔）、`c`（決定檔；驗過才寫出 F）、`report`（回報檔，含 S12、I3） |
+| `scripts/de_pcheck.py` | 產生 `W####P_check`（e###、w###、d### 編號與 P_CHECK_ID） |
+| `scripts/de_calibrate_given.py` | 校準工具：用輪次檔的鎖定值算每條形態規則誤判幾筆 |
+| `tests/test_de_check_word.py` | 單元測試 72 項（含 ChatGPT 審查 D0013、D0018、D0020、D0022、D0024 與獨立複驗 D0016 指出的問題的回歸測試） |
+| `tests/test_de_segment2.py` | 第 ② 段的測試 86 項（每條規則一過一不過、D0029 R01～R15、D0030、D0032、D0034、D0036、D0038 的反例、命令列不當掉、B 與決定檔各隨機變造 500 次） |
+| `scripts/de_steward.py` | 第 ③a 段：總管主流程（狀態機）。`process-pr`、`human-action`、`record-issue`、`init`；給 ③b 呼叫的 `on_timeout`、`on_resume_due`、`pause_for` |
+| `scripts/de_round.py` | 第 ③a 段：每輪的寫檔與統計（沒有命令列）：`de_used_emoji.txt`、`de_doubts.jsonl`、`de_pending.jsonl`、`metrics/` 三個 csv、`W####A_check.md`、`W####F_check.md` |
+| `tests/test_de_steward.py` | 第 ③a 段的測試 117 項（D0041 5-2 的每一類、5-3 的隨機事件 500 次、`--identity-only`、Codex 審查 D0046、D0048 的 B01～B07 回歸測試） |
+| `tests/seg3a_env.py` | 第 ③a 段測試的架子：暫存的 repo、PR 檢出資料夾、暫存產物；改壞交付的函式；5-4 的情境 |
+| `tests/regen_segment3a.py` | 重產 `tests/fixtures/seg3a/expected/`（F 後寫檔的八種預期輸出；跑完逐筆看 diff） |
+| `tests/run_segment3a.py` | 本機實跑（D0041 5-4）：T9001 模擬一整輪，印出 `jobs.md`、最後的 `state.json`、F 後寫出的檔 |
+| `tests/fixtures/seg3a/` | 第二輪的小基準 T9002（3 字，只給「兩輪」的測試用；不放在 `fixtures/word/`，免得改到第 ② 段的 `P_CHECK_ID`）與 `expected/` |
+| `tests/regen_segment2.py` | 重產第 ② 段的預期輸出，並把 `T9001C.json` 的 `p_check_id` 跟著更新（規則檔或基準檔改了才跑；跑完逐筆看 diff） |
+| `tests/fixtures/` | 基準輪次檔 `word/T9001.json`（18 字）、全部通過的輸出 `T9001A.json`、emoji 清單、索引檔；第 ② 段的 `T9001B.json`（20 筆 issue）、`T9001C.json`、三份回報檔、預期輸出 `T9001P.json`、`T9001F.json`、`T9001P_check.json` |
+| `scripts/de_gh.py` | 第 ③b 段：對 GitHub 的那一層（一律 `gh api`）、重試、名額紀錄；`pr-gate`、`pr-json` 兩支小命令 |
+| `scripts/de_finish.py` | 第 ③b 段：總管的收尾——提交並推送、照 `actions.json` 執行各個動作、自我觸發與次數上限 |
+| `scripts/de_clock.py` | 第 ③b 段：時鐘入口 `tick`——恢復、一輪 4 小時、逾時、一輪 2 小時通知 |
+| `scripts/de_watchdog.py` | 第 ③b 段：看門狗——交付的 PR 沒被處理就提出、補喚醒 |
+| `tests/test_de_segment3b.py` | 第 ③b 段的測試（D0052 6-2 的每一項、整輪、隨機失敗的前 10 次） |
+| `tests/fake_github.py` | 假的 GitHub：只認 `de_gh.py` 用到的 `gh api` 呼叫；現況存成 JSON、記每一次呼叫、可指定哪幾次失敗 |
+| `tests/seg3b_env.py` | 第 ③b 段測試的架子：真的 git（本機的空遠端）、假的 `gh` 執行檔、AI 開 PR、照 workflow 的步驟跑「一個事件」 |
+| `tests/random3b.py`、`tests/run_random3b.py` | 隨機失敗測試（D0052 6-3）；`run_random3b.py` 跑滿 200 次 |
+| `tests/run_segment3b.py` | 本機實跑：T9001 一整輪，印出每個事件對 GitHub 做了哪些事 |
+| `scripts/de_b1_plan.py`、`b1/de_b1_plan.json` | 第 ④ 段：B1 測試的計畫檔（8 個做法、100 字樣本的 sha256、計分與名次參數）與它的檢查；切測試輪次檔、排批與輪次編號 |
+| `scripts/de_b1_report.py` | 第 ④ 段：收批後的指標、算分、名次、報告；命令列 `report`（私有端用，可加 `--detail`） |
+| `scripts/de_b1_next.py` | 第 ④ 段：測試指揮程式，`start`、`advance`；每次叫一次，最多呼叫總管一次 |
+| `tests/test_de_b1.py` | 第 ④ 段的測試 98 項（總管三個改動、計畫、計分、流程、停下來與恢復、通知、公開欄位白名單、隨機失敗的縮小版） |
+| `tests/b1_env.py` | 第 ④ 段測試的架子（疊在 `seg3b_env.py` 上）：迷你計畫、合成的 A、B、C 交付、照 A5 串法的 `drive()` |
+| `tests/run_b1.py` | 本機實跑：真的 100 字計畫，23 批，一路檢查進度檔與報告 |
+| `tests/run_random_b1.py` | 隨機失敗測試：預設 100 次（約 8～10 分鐘） |
+
+## 用法
+
+需要 Python 3 與 `emoji` 套件（`python3 -m pip install emoji`）。一律用 `-I` 執行。
+
+```
+# 檢查 A 的輸出（P、F 換 --stage）
+python3 -I scripts/de_check_word.py check word/W0001A.json word/W0001.json --stage A --attempt 1 \
+    --paradigm de_paradigm.json --index de_word_index.json --rounds-dir word/ --used-emoji de_used_emoji.txt \
+    --json W0001A_check.json --out word_log/W0001A_check.md
+
+# 對答案（結果含標準答案，預設只印統計）
+python3 -I scripts/de_check_word.py answers T0001A.json <答案檔> --round b1/de_sample_100.json \
+    --json ans.json --out ans.md
+
+# 測試（答案檔不進 repo：沒設 DE_ANSWERS 時，要答案檔的 34 項會跳過）
+python3 -I -m unittest discover -s tests -v
+DE_ANSWERS=<答案檔路徑> python3 -I -m unittest discover -s tests -v     # 有答案檔：全部都跑
+
+# 校準（輪次檔由 de_chunk.py 從字表切出，字表不進公開 repo）
+python3 -I scripts/de_calibrate_given.py <輪次檔資料夾> --paradigm de_paradigm.json
+```
+
+結束碼：
+- `check`：0＝通過（P 階段一律 0）；1＝有 ERROR。
+- `answers`：0＝可以進排名；1＝不符合排名資格（語法錯誤、重複的字、輪次檔的字沒有全部輸出）。
+- 兩者：2＝用法或環境錯誤。
+`--paradigm`、`--index`、`--rounds-dir`、`--used-emoji` 沒給時，對應的檢查略過並寫在結果的 `skipped`。
+
+## `--json` 結果格式（check）
+
+```
+{"tool","rules_version","round","stage","attempt","expected","got",
+ "gate":"PASS|FAIL|REPORT",            P 階段一律 REPORT
+ "counts":{"ERROR","WARN","INFO","respond"},
+ "signature":"16 字元或 none",          規則編號＋詞條＋path 的排序集合
+ "truncated":bool,"missing_ratio":0.0,   truncated＝收到的是合法且非空的前段
+ "parse":{"whole_ok":bool,"cut_tail":bool,"syntax_errors":n},
+ "errors":[{"rule","word","seq","path","msg"}],
+ "warns":[{…,"respond":true}|{…,"from_given":true}],
+ "info":[…],
+ "doubts":[{"word","path","given","suggest":null,"from":[{"by":"D","reason"}]}],
+ "pending":[{"word","round","stage","reason":"truncated"}],
+ "skipped":[…],
+ "stats":{"entries","error_entries","senses_avg","meanings_avg","w3_nodata","bands":[…],"by_rule":{…}}}
+```
+
+- `respond: true` 的 WARN 是形態類（W1～W6、W9），C 要在 `warn_views` 逐筆回應。
+- `from_given: true`：檢查沒過，但牽涉的值全部來自 `given`，降為 WARN、不需回應，同時寫一筆 `doubts`（來源 D）。
+- WARN 與疑義的編號（`w012`、`d003`）不在這裡發，留給第 ② 段產生 `P_check` 的程式。
+- 截斷（S1t）只在這三件事都成立時放行：A 階段第 3 次以上；收到的是輪次檔的非空前段（至少一筆、順序相同、沒有多的或重複的字，而且還有字沒到）；檔案整份合法、或只有最後一行壞掉（開頭有 `[`、最後一行不是收尾的 `]`、前面每行都完整且有逗號、最後一行是 JSON 語法錯誤）。陣列的邊界只認頭尾：`[` 只能在第一行、`]` 只能在最後一行；行尾只去掉一個逗號。空檔、壞編碼、整份純文字、少逗號、重複的鍵、巢狀太深一律擋關。
+- 截斷放行保證的是「收下的每一筆都完整解析過，而且是輪次檔的連續前段」，不是「檔案真的是被切斷的」。所以合法前段後面接一行說明文字（「…其餘省略」）也會放行，收下的內容和合法前段一樣。
+- 第一行與最後一行照結構判斷，不比對樣式（D0022 之後）：
+  - 第一行要是 `[`，或補上 `]}` 之後能嚴格解析的 `{…"words":[`，而且最後開著的陣列真的是頂層的 `words`（`{"words":[],"meta":[` 不算；`{"meta":[],"words":[` 算）。包裝的第一行要寫在同一行，拆成 `{"words":` 與 `[` 兩行不認。外層有重複的鍵、語法錯誤、`NaN`、孤立代理字元，都不算開頭，整份擋關。
+  - 最後一行壞掉時，只有「真的寫到一半的一筆」和「一行說明文字」算檔尾中斷。行首讀得出一個完整的 JSON 值（完整的一筆後面又接了多的逗號、`]`、說明），或行首是 `]`、`}`、`,`、`[`、`:`，都擋關。副作用：以數字、引號、方括號開頭的說明文字（「5 個字省略」「[備註] …」）也會擋。已知限制：最後一行是壞掉的一筆（例如 `{"word": ???}`）仍會被當成尾巴略過，收下的還是前面的連續前段。
+  - 中間夾著 `]` 與 `[`、中間的行尾連續兩個逗號，照舊擋關。
+- 解析一律嚴格：重複的鍵、`NaN`、`Infinity`、`-Infinity`、溢位成無限大的數字（`1e400`）都是語法錯誤（輪次檔、答案檔、規則檔也一樣）。
+- 頭尾與每一行只去掉 JSON 允許的空白（空格、Tab、CR、LF），另外去掉檔頭的 BOM 與 Markdown 圍欄。其他空白字元（例如不換行空白 U+00A0）是語法錯誤。
+- `--json` 的報告一定是合法的 JSON，可以用同一個嚴格的解析讀回來。
+- **放行不看缺多少**：18 字只到 1 字，第 3 次也是 `PASS`、結束碼 0。要不要收由總管看 `missing_ratio` 決定，第 ②、③ 段不能只看 `gate`。
+- 字都到齊、只少收尾的 `]`：A 階段第 3 次以上照收（`PASS`、待補 0 筆、`truncated` 是 false，`info` 有一筆 S1t 說明）。條件是：去掉最多一個尾逗號、補上 `]`（或 `]}`）之後，整份能用同一個嚴格的解析讀進來（外層有重複的鍵或語法錯誤就不行）；檔尾沒有被切掉一半的字元；每一行都完整解析；字與順序和輪次檔完全相同。第 1、2 次與 P、F 階段照 S1a 擋關。有內容 ERROR 時照樣 FAIL，那筆 S1t 仍會出現。
+- 已知限制：最後一行只有一個不換行空白（U+00A0）時，A 第 3 次仍會收前段（D0026）。
+- `loads` 只收文字，傳位元組會報 `TypeError`；讀到位元組要先解碼成 UTF-8（D0026）。
+- 截斷放行要 A 照「一字一行」輸出。排版成多行、或整份壓成一行的輸出被截斷時，一律擋關，不會放行。
+- 巢狀太深（解析時超過 Python 的遞迴上限，實測約 500 層）：當成整份不合法（S1a），一筆都不收。
+- X0＝檢查程式自己在某個詞條上出錯。照樣產出報告並擋關；出現就是程式有 bug。
+
+## `answers` 的數字怎麼讀
+
+- 每個（詞條，欄位）算一格。`rate`＝錯／有評到的格數；`rate_all`＝（錯＋沒評到）／全部格數。
+- **排名用 `rate_rank`**＝（錯＋多報＋沒評到）／全部格數（使用者 2026-11-20 決定）。各欄位、各項目合計、每一段都有這個欄位；`rate`、`rate_all`、`extra` 留著當診斷。「動詞以字計」那一塊沒有 `rate_rank`。
+- 沒評到＝該字沒有輸出、重複出現、是 `{word,error}`、或 `senses` 不是陣列。
+- `extra`（多報）＝答對了，但同詞性的義項還有答案以外的值。`null` 或沒寫這個鍵不算；型態不對的值（陣列、物件）也算多報，整個 `forms` 寫成物件以外的東西也算。`refl_use` 是 `only`（只能反身）時，同詞性的義項沒有 `refl` 或標了 `refl_optional` 也算多報。錯與多報互斥：多報只在沒錯的格子算。
+- 已知限制：`sg_only`、`plural_only`、`refl_use` 是 `some` 的格子沒有具體的值可以比，多報算不到（B1 樣本的 `sg_only`、`plural_only` 各 0 格）。同詞性多一個 `plural: null` 的義項不算多報，可能是合法的不可數義，要靠義項抽查。
+- `eligible`＝可不可以進排名（沒有語法錯誤、沒有重複的字、輪次檔的字全部有輸出）；`coverage`＝有評到的格數比例。`eligible` 不含「通過 `check`」，排名時要另外看 `check` 的結果。
+- `--json`、`--out`、`--print` 的內容含標準答案，只能留在有權讀答案的地方；預設畫面只有統計。
+
+## 第 ② 段：套用與 B、C 階段檢查
+
+規格：`de-words/D0028`（第 1～6 點＋「D0029 的處理」，D0030 補定 R08、R09、R11）。每支命令都要給齊輪次檔與四個資料檔（`--paradigm`、`--index`、`--rounds-dir`、`--used-emoji`），缺了結束碼 2。
+
+```
+DATA="--paradigm de_paradigm.json --index de_word_index.json --rounds-dir word/ --used-emoji de_used_emoji.txt"
+# 1. A 過關之後正規化（自己重跑 A 的檢查；截斷補佔位；--placeholder 只能換有具名內容錯誤的字）
+python3 -I scripts/de_apply.py norm word/W0001A.json word/W0001.json --attempt 3 [--placeholder 字…] $DATA --out-a W0001A_norm.json --json norm.json
+# 2. A 的回報檔（先驗身分，再驗內容；A 要有結構化區塊；--stage A 一定要給 --a）
+python3 -I scripts/de_validate.py report word_log/W0001A_done.md word/W0001.json --stage A --attempt 3 --a W0001A_norm.json $DATA --json rep.json
+# 3. B 檔 → P → P_check
+python3 -I scripts/de_validate.py b W0001A_norm.json word/W0001B.json word/W0001.json $DATA --json b.json
+python3 -I scripts/de_apply.py p W0001A_norm.json word/W0001B.json word/W0001.json $DATA --out-p word/W0001P.json --json p.json
+python3 -I scripts/de_pcheck.py W0001A_norm.json word/W0001B.json word_log/W0001A_done.md word/W0001.json --a-attempt 3 \
+    --p word/W0001P.json $DATA --json word_log/W0001P_check.json --out word_log/W0001P_check.md
+# 4. C 的決定檔 → F（全部通過才寫出 F）
+python3 -I scripts/de_validate.py c W0001A_norm.json word/W0001B.json word/W0001C.json word/W0001.json \
+    --report-a word_log/W0001A_done.md --a-attempt 3 --p-check word_log/W0001P_check.json --out-f word/W0001F.json \
+    [--keep-a 字…] [--placeholder-f 字…] $DATA --json c.json --out c.md
+```
+
+`report` 加 `--identity-only`（第 ③a 段）：只做到身分那一段就回報（`ok`、`noncompliant` 或 `stale`；回報檔讀不到或含無法編碼的字元仍是 `content`），不需要 `--a`。
+
+結束碼：0＝通過；1＝內容失敗（`norm` 拒絕、上游資料不合格、B 檔失敗、P 與 A＋B 不符、決定檔或回報檔失敗；都有 `--json` 報告）；2＝用法或環境錯誤（缺參數、讀不到檔、報告寫不出來、程式內部錯誤；只有 stderr 一行，不出現 traceback）。
+
+總管要看的欄位：
+- `fail_class`：`norm` 是 `refused`；B 是 `file`；回報檔是 `noncompliant`、`stale`（兩者不計 attempt）或 `content`；決定檔是 `stale`（不計 attempt）、`structure`、`f_only` 或 `rescue_refused`；任何命令讀到上一階段不該放行的資料是 `upstream`（U1～U3、B1、S12a；總管要停，不是重派這一階段），`de_pcheck` 的 `--p` 不符是 `p_mismatch`。
+- 救援（D0032 B03 之後）：`de_validate c` 先在沒有救援的輸入上驗完決定檔；決定檔有錯照樣是 `structure`。只有 F 出 ERROR 時才看救援參數：`--keep-a` 只能指 F 出 ERROR 的字；`--placeholder-f` 只能指退回 A 版之後仍出 ERROR 的字；F 本來就通過、或指錯字，都是 `rescue_refused`（C17）。`--placeholder-f` 的每個字退回 A 版後自己仍要出 ERROR。救援後用最終的 F 重驗 `warn_views` 的 fix（救援撤銷了 C 宣稱的修正就是 `rescue_refused`、C14），再整份檢查 F，通過才寫出（D0034 B03）。
+- `norm` 的 `--placeholder` 只能在第 3 次以上的嘗試用，而且只能指有具名內容 ERROR 的字（D0032 B01）。
+- 正規化 A 的入口（`p`、`b`、`c`、`report --a`、`de_pcheck`）會再跑一次 A 檢查，不是 PASS 就拒絕（U1，D0032 B02）。
+- `signature`：B、決定檔、回報檔的錯誤簽章（同 `de_check_word.signature`），給 4-8 的「同簽章兩次」。
+- `de_validate c` 的 `f_check.error_words`：`f_only` 時 F 出 ERROR 的字。
+
+要點：
+- 單筆 issue 用 F 階段的等級試套用：被改的那一格套用後還有 ERROR 就是 `invalid`（不只看新增的）；跨欄位連動的六條（S6a～d、S13a、S13b）不在單筆判；破壞鎖定標 `breaks_lock`，P 照套、F 才擋。值相同的判斷分型態（`true`≠`1`）。
+- P 只從正規化 A＋B 產生；F 只由 `de_validate c` 從正規化 A＋B＋決定檔產生（不從 P 改）。
+- `P_CHECK_ID`：輪次檔、正規化 A、B 檔、A 回報檔、規則檔與四個資料檔的內容 sha256 合算。C 照抄到決定檔的 `p_check_id`；`de_validate c` 用實際讀進來的輸入重算，三方一致才繼續。`P_check` 的編號也是在 `c` 裡重新產生來比對，不讀檔裡的清單。
+- `warn_views` 回 fix：P 與 F 的實際內容要有差異（來源相同比那個義項，來源不同或 WARN 在 `senses` 比整個 `senses`）。
+- 規則檔 `version` 2：B、C、回報檔的規則登記在 `de_check_rules.json`（`impl` 是 `de_validate`），等級固定、程式不讀 `level`，登記是為了錯誤簽章與文件。
+- A 的結構化區塊（D0039）：分隔線之後只收兩種寫法——① 自由文字＋**最後**一個 ```json 圍欄，圍欄之後只能有空白，整段只能有這一組 ```；② 整段就是一個 JSON 物件。其他寫法一律 S12b；自由文字不掃描。A5 寫 A 的 prompt 要寫明。
+- 回報檔 `GATE-X` 要完整等於 `PASS` 或 `FAIL`；A 的 `hints_dropped` 的 `hint` 寫 `zh_hints:N`，N 從 0 起（A5 寫 prompt 時要講明）。
+
+## 第 ③a 段：總管主流程
+
+規格：`de-words/D0041`（第 1～5 點＋「D0042 的處理」「D0043 的處理」）。GitHub Actions 只負責 git／gh，所有判斷都在 `de_steward.py`。
+本段只做到 `actions.json`；shell、workflow、看門狗、逾時檢查的時鐘入口在第 ③b 段與 A5。
+
+```
+NOW=2026-11-23T10:00:00+08:00          # 所有時間由外面傳入（含時區），程式不讀系統時鐘
+# 0. 第一次：產生 state.json（停止狀態），補好輪次檔後用 continue 啟動
+python3 -I scripts/de_steward.py init --repo . --now $NOW --round W0001 --last-round W0001
+python3 -I scripts/de_steward.py human-action --repo . --now $NOW --action continue --actions actions.json
+# 1. AI 開了 PR：一支命令先驗證（唯讀，產物寫到 --work）、緊接著套用（改工作目錄）→ 外面提交並推送 → 照 actions.json 關 PR、喚醒
+python3 -I scripts/de_steward.py process-pr --repo . --now $NOW --pr-json pr.json --pr-dir pr/ --work work/ --result result.json --actions actions.json
+# 2. 人工動作
+python3 -I scripts/de_steward.py human-action --repo . --now $NOW --action continue [--last-round W0010] [--note …] --actions actions.json
+python3 -I scripts/de_steward.py human-action --repo . --now $NOW --action redo --stage B --actions actions.json
+# 3. 開好通知用的 Issue 之後記回 state.json
+python3 -I scripts/de_steward.py record-issue --repo . --now $NOW --number 12
+# 本機實跑一整輪（不碰 GitHub）
+python3 -I tests/run_segment3a.py
+```
+
+- `pr.json`：`{"number", "head_repo", "base_repo", "head_sha", "files": [改到的路徑…]}`；`number`、`head_sha` 一定要有。`pr/` 是 PR head 的檢出，只當資料讀。
+- 結束碼：0＝完成；2＝用法或環境錯誤（含 `state.json` 讀不到或欄位不齊、程式內部錯誤；只有 stderr 一行）。**結束碼不是 0 時外面不能提交。**
+- 寫入出錯時自己還原（D0046 B02）：一次事件要動的檔（含 `state.json`、`jobs.md`、`--actions` 指的檔）先在 `.steward_tx/` 備份，任何一步丟出錯誤就全部還原，所以結束碼 2 時工作目錄和執行之前相同。程序被**強制結束**（來不及還原）不在這個範圍（D0048 B06）：`.steward_tx/journal.json` 會留著，之後每個入口都拒絕執行（結束碼 2）；照下面的運作假設，這種工作目錄與當時的 `actions.json` 整個丟棄、從已提交的版本重跑。`.steward_tx/` 不能提交（A5 要放進 `.gitignore`）。
+- 同一個 PR 的同一版（`number`＋`head_sha`）只判定一次（D0046 B04、D0048 B07）：第 1、2、3 類與通過都記進 `metrics/de_prs.csv`（`round,stage,pr,head_sha,verdict,at`；只增不減、換輪也不清），之後再出現一律第 1 類（只補關 PR）。被拒絕過的 PR 要推新的 commit 或開新的 PR 才會再被看。不記的只有：`ignored`、`halt`（留著等 `continue` 重新驗證）、被拒絕套用的。停止時留著的那個 PR 重播時不處理（`ignored`）；`redo` 作廢它時記成 `head_sha` 是 `*`（整個 PR 不再看）。
+- **沒有「先驗證、之後再拿結果來套用」的入口**（D0048 B05）：`process-pr` 驗證完緊接著套用，`result.json` 只是紀錄。`_validate_pr`、`_apply_result` 是它的兩個內部步驟（測試會分開呼叫），不是對外的介面。
+- **運作假設**（規格的適用範圍，超出的情況不保證）：① 一次只處理一個事件，每個事件從 main 已提交的版本開始；② 結束碼不是 0 或程序被強制結束時，外面不提交，工作目錄與 `actions.json` 整個丟棄——`actions.json` 只在結束碼 0 時有效，外面每次執行給新的路徑；③ `--work`、`result.json`、`actions.json` 在 AI 寫不到的地方。
+- repo 裡檔案的位置（寫在 `de_steward.py` 開頭）：`state.json`、`jobs.md`、`de_paradigm.json`、`de_word_index.json`、`de_used_emoji.txt` 在根目錄；輪次檔與各階段的檔在 `word/`；回報檔、檢查報告、疑義與待補在 `word_log/`；統計在 `metrics/`；失敗的交付與 `redo` 搬走的檔在 `attempts/`。
+
+### 交付怎麼分類（`result.json` 的 `verdict`，D0041 3-2）
+
+| verdict | 類 | 哪些情況 | 處理 |
+|---|---|---|---|
+| `ignored` | — | 沒有任何 `word/W####X.json`、`word_log/W####X_done.md` 的 PR（開發、文件） | 不處理 |
+| `drop` | 1 | fork；檔案屬於已經過去的輪次或階段；`ATTEMPT` 比目前小；`status` 是 `stopped`、`done` | 只關 PR，不計數、不重新喚醒，`state.json` 不動 |
+| `noncount` | 2 | `AGENT` 不合法；`ROUND`、`STAGE` 不符；`ATTEMPT` 比目前大或不是數字；改到允許路徑外或夾了別的檔；還沒到的階段；symlink；C 的 `p_check_id` 不符 | 關 PR、`noncount_streak` 加 1、重新喚醒；連續 3 次短暫停 |
+| `fail` | 3 | A 檢查 FAIL；回報檔內容錯或自報 FAIL；B 檔整份失敗；決定檔錯；只因 F 的 ERROR；缺輸出檔（G1）、缺回報檔（G2） | 存進 `attempts/<輪次><階段>-try<attempt>/`、`attempt` 與 `tries` 加 1、重作；到上限照 `limit` 短暫停 |
+| `halt` | 4 | `upstream`、`p_mismatch`、結束碼 2、沒有報告、不認得的 `fail_class`、前後矛盾 | 直接停止，PR 留言但不關（`held_pr`）；`continue` 之後重新驗證 |
+| `pass` | — | 通過 | **不合併 PR**：驗過的交付檔與產物由 `process-pr` 抄進工作目錄，和 `state.json`、`jobs.md`、統計檔同一次提交（3-11） |
+
+- 各階段跑的命令（3-1）：A＝`report --identity-only` → `check --stage A` → `norm` → `report --stage A --a` →（再檢查一次正規化的 A）；B＝`report` → `b` → `p` → `de_pcheck`；C＝`report` → `c` →（到上限且只因 F 錯）救援 → `check --stage F`。
+- `attempt` 是身分（AI 抄進回報檔的 `ATTEMPT`），同一輪同一階段只增不減，`redo` 之後也接著編；`tries` 是這個階段從開始或 `redo` 算起第幾次嘗試，上限與「第 3 次以上」都看它。`check`、`norm` 的 `--attempt` 給 `tries`；`report` 的 `--attempt`、`de_pcheck` 與 `c` 的 `--a-attempt` 給 `attempt`。
+- 到上限（`limit`，也是 `pause_reason`）：A 第 3 次以上——只有具名的字有內容錯就換佔位、截斷補佔位，佔位合計超過這一輪字數的 10% 是 `a_placeholder_over`，檔案層級的錯或缺輸出檔是 `a_file_error`，回報檔錯是 `a_report_error`，`norm` 拒絕是 `a_norm_refused`（A 不用「同簽章兩次」提前）。B 第 3 次或同簽章兩次是 `b_fail_limit`。C 第 3 次或同簽章兩次：`de_validate c` 實際回 `f_only` 才救援（先 `--keep-a`，退回 A 版仍出錯的字改 `--placeholder-f`），救援的字超過 10% 是 `c_rescue_over`、救不了是 `c_rescue_failed`；其餘是 `c_structure_limit`。
+- 總管自己的錯誤編號（不登記在 `de_check_rules.json`）：G1 缺輸出檔、G2 缺回報檔、G3 佔位或救援的字超過 10%、G4 `norm` 拒絕、G5 救援失敗。
+- 套用前的檢查（3-11；驗證與套用緊接著做，正常不會不符，留著是防外面沒守住「一次只處理一個事件」）：`state.json` 的 `round`、`stage`、`attempt`、`tries`、`status` 和驗證當時相同；PR 檢出資料夾裡的交付檔 sha256 等於驗過的；上游檔的 sha256 沒變；暫存資料夾裡的產物 sha256 等於驗證當時的。不符就不寫任何檔，`actions.json` 的 `refused` 有原因、`revalidate_pr` 是這個 PR。
+- 輪次檔裡的 `round` 要和檔名、`state.json` 的 `round` 相同（D0046 B03）：驗證時不符就停止（`tool_error`）；派工前（`continue`、`redo`、換輪）不符就停在 `no_round_file`。
+- 字的清單一律用「旗標=字」傳給第 ② 段的命令（`--placeholder=-mal`）：字表有開頭是 `-` 的詞條（`-mal`、`-weise`），分開寫會被當成選項。`--placeholder`、`--keep-a`、`--placeholder-f` 因此改成可以重複給。
+
+### 暫停、停止、人工動作
+
+- 三級：繼續（`waiting`）／短暫停（`paused`，`pause_level` 1，6 小時後由 ③b 恢復，只多給一次機會）／停止（`stopped`，`pause_level` 2，等人工動作）。短暫停過又觸發就停止。`daily_limit`（每日派工 120 次）與 `round_gap`（輪間間隔，`ROUND_GAP_MINUTES`，目前 0）也是 `paused`，但不佔級數。
+- 派工＝把某階段設成 `waiting`（階段開始、重作、重新喚醒、恢復、`continue`、`redo`）；一輪 12 次，超過短暫停。恢復的那一次不檢查一輪上限；`continue` 兩個上限都不檢查。
+- `paused` 時照收交付：通過就解除暫停往下走；失敗照計數但不派工。`stopped`、`done` 時一律當過期。
+- `continue [--last-round W####]`：`status` 設 `waiting`、`pause_level` 歸零、重設時限並派工；計數（`tries`、`timeouts`、`noncount_streak`）不歸零。`done` 時要帶比目前大的 `--last-round`。輪次檔不存在就維持停止（`no_round_file`）。有留著的 PR 時 `actions.json` 同時寫 `revalidate_pr` 與 `wake`：PR 還開著就只重新驗證，已經關了才照 `wake` 喚醒（③b 判斷）。
+- `redo --stage A｜B｜C`：只限目前這一輪、目前或更前面的階段。該階段與下游的檔搬到 `attempts/<輪次>-rollback-<時間>/`；`attempt` 接著編、`tries` 回到 1；`timeouts`、`noncount_streak`、`pause_level`、這一輪的派工次數歸零。停止時留著的 PR 會被關掉。
+- **補輪次檔的時機**：`P_CHECK_ID` 把 `word/` 下全部輪次檔都算進去。B 通過之後、C 通過之前補新的輪次檔（或改規則檔、資料檔），C 的 `p_check_id` 會對不上（第 2 類），要 `redo --stage B`。輪次檔請在開跑前放齊，或在一輪定稿之後、下一輪的 B 通過之前補。
+
+### `actions.json`（使用端在 ③b）
+
+```
+{"pr": 12,                      這次事件的 PR（人工動作是 null；redo 要關留著的 PR 時是那個 PR）
+ "close_pr": true,              關 pr。通過的交付也是關（先推送成功、後關 PR）
+ "delete_branch": true,         刪 pr 的分支（通過時）
+ "comment": "…",                留在 pr 上；已把 @ 換成全形，避免誤觸發連接器
+ "wake": {"actor": "claude", "issue": {"title": "[wake-claude-A] W0001 attempt 2", "body": "…"}},   codex 的 issue 是 null（叫不醒）
+ "open_issue": {"title", "body", "labels"}, "close_issue": 7,      通知用的 Issue 同時最多一個；開好後用 record-issue 記回去
+ "close_wake_issues": true,     關掉舊的喚醒 Issue
+ "revalidate_pr": 12,           重新驗證這個 PR（continue 之後留著的 PR；或套用前的檢查不符時）
+ "commit_message": "總管：…",    null＝工作目錄沒有變化，不用提交
+ "refused": null}               套用前的檢查不符的原因
+```
+
+### 給第 ③b 段呼叫的函式（不做成命令列）
+
+`de_steward.on_timeout(repo, now)`、`on_resume_due(repo, now)`、`pause_for(repo, now, reason)`：條件不成立時什麼都不做（不寫檔），成立時改 `state.json`、寫 `jobs.md`，都回傳 actions。③b 只呼叫這些函式，不自己改 `state.json` 的欄位。
+三個函式（還有 `process_pr`、`human_action`）都可以多給 `actions_path=`：actions 由函式自己寫檔，和工作目錄的變更同進退（寫不出來就全部還原）。③b 請用這個參數，不要拿回傳值自己寫檔。
+
+### F 通過時寫的檔（`de_round.py`，D0041 第 4 點）
+
+- `de_doubts.jsonl`：編號＝輪次＋`P_check` 的編號（`W0001-d003`）。D 來源以 F 檢查為準：`P_check` 有、F 沒有的 D 來源丟掉，F 新出現的接在最大編號後面發新號。
+- `de_pending.jsonl`：`reason` 五種——`truncated`、`a_content`、`a_error`（A 自己回 `{word,error}`）、`f_keep_a`、`f_placeholder`；一個字一輪一筆。待補與疑義都在 F 通過時一次寫完。
+- `metrics/de_rounds.csv` 的幾個欄位：`attempts_X` 是通過時的 `attempt`；`sec_X` 是該階段第一次派工到通過的秒數（含暫停）；`a_tries` 是 A 每次交付的 ERROR／WARN 數（沒跑到檢查的那次寫 `-/-`）；`b_high`／`b_medium`／`b_low` 是 status 不是 `invalid`、`uncertain` 的 issue 依 severity；`b_band_issues` 是 status 不是 `invalid` 的 issue 每 25 字一段；`error_words` 是 F 裡 `{word,error}` 的字數，`placeholders` 是其中總管換上的佔位。
+- `metrics/de_fields.csv`：欄位名是頂層的鍵（`topics`、`emoji`、`image_query`）與 `senses.<鍵>`、`senses.forms.<鍵>`；最後三列 `*senses_replaced`、`*placeholder`（含 `{word,error}`）、`*rescued` 是不逐欄比的字數。
+
+## 第 ③b 段：收尾、時鐘、看門狗、自我觸發
+
+規格：`de-words/D0052`（第 0 節九條運作假設、第 1～6 點）；寫程式時另外定的做法在 `de-words/D0059`。
+**不改第 ③a 段的程式**：時鐘只呼叫 `on_timeout`、`on_resume_due`、`pause_for`、`record_issue`（都給 `actions_path` 或由本段提交），不自己改 `state.json` 的欄位。
+
+```
+NOW=2026-11-23T10:00:00+08:00          # 每個事件在排到之後取一次，這個事件的每一步都用同一個值（假設 9）
+# 1. AI 開了 PR（事件內容給 head_sha、head_repo、base_repo）
+python3 -I scripts/de_gh.py pr-json --repo . --pr 12 --head-sha $SHA --head-repo o/r --base-repo o/r --pr-dir pr/ --out pr.json
+python3 -I scripts/de_steward.py process-pr --repo . --now $NOW --pr-json pr.json --pr-dir pr/ --work work/ --result result.json --actions actions.json
+python3 -I scripts/de_finish.py --repo . --now $NOW --actions actions.json --hop 0 --pr-sha $SHA
+# 2. 手動或自我觸發的 process-pr／process-pr-auto：先把關，go 是 false 就正常結束
+python3 -I scripts/de_gh.py pr-gate --pr 12 [--sha $SHA] [--auto] --out gate.json
+#    → 用 gate.json 的 head_sha 檢出 PR，接著同 1（--hop 用表單的 hop）
+# 3. 人工動作：human-action → de_finish.py（同 ③a）
+# 4. 時鐘（每小時、非整點）
+python3 -I scripts/de_clock.py tick --repo . --now $NOW --actions actions.json --report tick.json
+python3 -I scripts/de_finish.py --repo . --now $NOW --actions actions.json
+# 5. 看門狗（de_finish.py 有 wake 時觸發）
+python3 -I scripts/de_watchdog.py --stage A --round W0001 --attempt 1 --repo .
+# 本機實跑一整輪、隨機失敗 200 次（約 10～15 分鐘）
+python3 -I tests/run_segment3b.py
+python3 -I tests/run_random3b.py
+```
+
+- **結束碼**：`de_finish.py` 0＝全部做完；1＝已推送（或不用推送），但有動作沒做完（那次執行會顯示失敗；按 Re-run 是安全的；人工動作 `continue`、`redo` 例外，重跑會再派工一次，要先看 main 上的狀態再決定）；2＝推送之前就失敗、用法或環境錯誤（**這時一次 `gh` 都沒呼叫**，事件要重跑）。`pr-gate`：0＝已經決定（看 `go`）；2＝查不到 PR、留紀錄失敗。`pr-json`：0＝寫出 `pr.json`；2＝做不到（不寫檔，這次不送 `process-pr`）。`tick`：0＝完成（`gh` 失敗只記進 `--report`，下一次排程再試）；2＝用法或環境錯誤。`de_watchdog.py`：0＝正常結束；1＝連續讀不到而結束；2＝用法錯誤。
+- **推送**：只提交管線的路徑（`state.json`、`jobs.md`、`word/`、`word_log/`、`metrics/`、`attempts/`、`de_used_emoji.txt`），不用 `git add -A`；不 `pull`、不 rebase；失敗時同一個提交再試 3 次；推送回報失敗但遠端的 main 已經是這個提交就當成功。
+- **推送之後的順序**（3-2）：PR 留言 → 關 PR → 刪分支 → 關舊的喚醒 Issue（連同 `[喚醒失敗]`、`[總管卡住]`）→ 關舊的通知 → 開新的通知 → `record-issue` 與第二次推送 → 重新驗證或喚醒 → 啟動看門狗。每個動作先試一次、再重試 3 次（間隔 5、15、30 秒），還是失敗就記下來、做下一個。例外：觸發總管的 workflow 只送一次（見下面）；通知不去重，重試可能多一張。
+- **關 PR、刪分支只對這一次的版本**（D0064 R02）：這一次事件固定了版本（`--pr-sha`）而 PR 已經是別的版本，就不關、不刪，留給新版本自己的事件。人工動作沒有固定版本，照常關整張 PR。
+- **報告**（D0064 R01、R10）：`de_finish.py --report` 在讀得懂參數之後的每一條結束路徑都會寫（推送之前失敗時 `error.step` 是 `commit`、`push` 或 `internal`）；報告本身寫不出來只印到 stderr，不改結束碼。
+- **已知限制**：最後一輪通過（`done`）之後關 PR 失敗，沒有看門狗接手，要靠 `[總管失敗]` 由人手動補跑 `process-pr`（D0064 R06）；開著的 Issue 超過 3,000 張時，關舊 Issue 這一步整批跳過（R07，極端）；「確認版本」到「刪分支」之間 AI 又推了提交，分支還是會被刪（R02）。
+- **「已經是那個樣子」算成功**：關 PR 之前先查狀態；刪分支失敗時再查分支在不在；fork 的分支與 `main` 不刪。
+- **通知不去重**（3-3，D0062 之後收緊）：`[短暫停]`、`[停止]` 由 `de_finish.py` 直接開、照樣重試。「建立成功但回報失敗」會多一張；`record-issue` 推送失敗時那張沒記進 `state.json`，要人手動關。開不成就是結束碼 1，由 A5 的 `[總管失敗]` Issue 通知人。沒有補通知、沒有身分記號。
+- **名額紀錄**（4-2）：`pr-gate --auto` 在 PR 上留的留言，第一行 `de-auto pr=… sha=…`；只認 `github-actions[bot]` 留的。留言之後不管成功或失敗，這一版的自動名額都算用掉。
+- **自我觸發**（4-3）：`hop` 小於 2 才觸發 `process-pr`（帶 `hop`＋1 與版本）；到 2 改開 `[總管卡住] PR #n <sha 前 7 碼>`，結束碼 1。
+- **觸發總管的 workflow 只送一次、不重試**（D0060 B01）：重新驗證與看門狗的提出都是。GitHub 不替觸發去重，重送會讓同一個 `hop` 跑好幾次。啟動看門狗照樣重試。
+- **跨執行的去重只查開著的同標題 Issue**（D0062 之後收緊，取代 D0060 的時間下限）：2 小時通知、`[總管卡住]`、`[喚醒失敗]` 開之前先查開著、同標題的；這三種開著的 Issue 都會被管線關掉，不會累積。清單讀不完就當成沒找到、照樣開（寧可多一張）。人手動關掉之後，同一件事可能再開一張。
+- **2 小時通知**：標題 `[一輪超過 2 小時] <輪次> 起算 <timer_from>`；開著的同標題已有就不開。恢復之後的那一次 `tick` 還看推送之前的計時起點，舊的 2 小時通知在下一次 `tick` 關掉。
+- `tick` 直接呼叫 `gh` 的只有 2 小時通知的開與關：不改 `state.json`，發生在 `de_finish.py` 推送之前（推送失敗也不用收回）。
+- **看門狗**：每分鐘用 `git fetch` 讀 main 的 `state.json`，列開著的 PR（同一個 PR 同一版的檔案清單只查一次）。存活上限＝階段時限＋90 分鐘（A、C 4.5 小時，B 3.5 小時）；連續 10 次讀不到就結束。`[總管卡住]` 從紀錄留言的時間或自己提出的時間起算（兩個都有時，在提出之前就查過紀錄，所以差距只有幾秒）；同標題、開著的已有就不開。
+
+### A5 要照做的事（D0052 5-3 加寫程式時定的）
+
+1. **檢出**：工作目錄明確檢出 main，**要有完整的歷史**（`pr-json` 要找共同祖先）；PR 的 head 用獨立資料夾、指定 `head_sha`、不留憑證、不放在工作目錄裡面。fork 的 PR 不檢出。看門狗的工作目錄要能 `git fetch origin main`。
+2. **concurrency 群組**：PR 事件、人工動作、自我觸發、時鐘共用一組，不取消執行中的，設 `queue: max`，範圍涵蓋到 `de_finish.py` 結束。看門狗另外一組（階段、輪次、`attempt`），新的取代舊的。
+3. **失敗就不提交**：`process-pr`、`human-action`、`tick`、`pr-json`、`pr-gate` 那一步不能設成失敗也繼續；`de_finish.py` 只在它們成功時執行。`pr-gate` 的 `go` 是 false 就正常結束、不往下做。
+4. **每次新的路徑**：`actions.json`、`result.json`、`--work`、`pr.json`、`gate.json` 放在 runner 的暫存區，檔名帶執行編號。
+5. **手動表單七欄**：`action`（`continue`／`redo`／`process-pr`／`process-pr-auto`）、`stage`、`last_round`、`note`、`pr`、`hop`、`sha`。
+6. **workflow 的檔名**：總管 `de_steward.yml`、看門狗 `de_watchdog.yml`（`de_gh.py` 檔頭的常數；要改名就設環境變數 `DE_STEWARD_WORKFLOW`、`DE_WATCHDOG_WORKFLOW`）。看門狗的表單三欄：`stage`、`round`、`attempt`。
+7. **環境變數**：`GH_TOKEN`（Actions 權杖）、`GITHUB_REPOSITORY`（`gh` 的 repo；也可以每支命令給 `--gh-repo`）。
+8. **權限**：總管與時鐘要能寫內容、PR（含留言）、Issue、觸發 workflow；看門狗要讀內容與 PR、寫 Issue、觸發 workflow。看門狗不用在 PR 上留言。
+9. **時鐘**：每小時、非整點；也開手動觸發，方便補跑。看門狗的工作時限要大於 4.5 小時。
+10. **先建 `needs-human` 標籤**。
+11. **AI 的分支命名** `claude/W####-X`、`codex/W####-B` 寫進 `CLAUDE.md`、`AGENTS.md`。
+12. **時間**：台北時區、含時區、到秒的格式傳給 `--now`；在排到（拿到共用的群組）之後才取，同一個事件的每一步用同一個值。（原本的「確認晚於 `updated_at`、相同或倒退就重取」是為身分記號加的，D0064 R12 之後不需要。）Python 一律 `-I`；要先裝 `emoji`。
+13. **草稿 PR 不處理**（PR 事件在 yml 擋掉；`pr-gate` 也會擋）。
+14. 執行失敗時開 `[總管失敗]` Issue 的步驟（照英文版）。`de_finish.py` 結束碼 1 時也要開：D0062 之後，通知開不成時只靠這一步讓人知道。
+15. `.steward_tx/` 放進 `.gitignore`（同 ③a）。
+
+要 A5、A6 在真的 GitHub 上確認的：
+
+16. `queue: max` 實際寫進 yml 跑一次；不可用就回頭把 4-2 改成只通知。
+17. 用量：Actions 權杖每個 repo 每小時 1,000 次 REST（總管與看門狗共用）；A6 看實際用掉多少。
+18. 自我觸發真的會啟動、喚醒 Issue 真的叫得醒 Claude。
+19. AI（Claude、Codex）不是用這個 repo 的 Actions 權杖做事（名額紀錄只認 `github-actions[bot]`）。
+20. **用 Actions 權杖留的留言，REST 回的 `user.login` 是不是 `github-actions[bot]`**：官方文件沒有明文；D0060 查到 `actions/github-script` 用預設權杖留的留言是這個值。本機的假 `gh` 照這個回；A5、A6 用這個 repo 的權杖確認一次。
+21. `gh api` 失敗時 stderr 有 `(HTTP 數字)`（用來判斷 404、410、422 不重試；讀不到就照一般失敗重試，不影響正確性）。D0060 查 GitHub CLI 原始碼：有 `gh: 訊息 (HTTP NNN)`，也有 `gh: HTTP NNN` 的寫法（後者讀不到狀態碼，照一般失敗重試）。
+
+## 第 ④ 段：B1 測試流程（單字版型試跑與比較）
+
+規格：`de-words/D0067`（第 3 版，第 0 節十二條運作假設）；實作的開場提示是 `D0073`。
+**總管多三個改動**（`de_steward.py`、`de_round.py`）：輪次檔檔頭的 `stages`（`"A"` 只跑 A 的輪次）、人工動作 `skip`、晚到的測試交付（那一輪已結束、PR 才來）不處理。**測試收尾後 `state.json` 留著；測試期間不要用 `redo`。** B1 測試進行中（進度檔在、還沒 `finished`），`continue` 不能由人帶 `--last-round`（結束碼 2；切批由指揮程式負責，D0075 B02），不帶的 `continue` 照常可用。
+
+```
+NOW=2026-11-27T10:00:00+08:00
+# 0. 計畫檔檢查（格式、sha256；有給 --answers 才驗答案檔）
+python3 -I scripts/de_b1_plan.py check b1/de_b1_plan.json --sample <樣本檔> [--answers <答案檔>]
+# 1. 開始：切出第一批的輪次檔、呼叫總管 init 並 continue、寫進度檔
+python3 -I scripts/de_b1_next.py start   --repo . --now $NOW --plan b1/de_b1_plan.json --sample b1/de_sample_100.json [--answers <答案檔>] \
+    --actions actions.json --report b1.json
+# 2. 往下走：每次總管的 de_finish.py 之後、每小時的時鐘之後叫一次
+python3 -I scripts/de_b1_next.py advance --repo . --now $NOW --plan b1/de_b1_plan.json --sample b1/de_sample_100.json [--answers <答案檔>] \
+    [--finalists V3,V6|none] [--resume] --actions actions.json --report b1.json
+#    b1.json 的 did 是 true → 跑 python3 -I scripts/de_finish.py --repo . --now $NOW --actions actions.json
+# 3. 私有端（算排名；在有答案檔、不公開的環境，需要這個 repo 的完整檢出）：隨時可以重算
+python3 -I scripts/de_b1_report.py report --repo <檢出> --plan … --sample … --answers … --out-dir <私有資料夾> [--detail]
+# 測試與實跑
+python3 -I -m unittest discover -s tests -p "test_de_b1.py"     # 約 3 分鐘
+python3 -I tests/run_b1.py                                       # 約 1 分鐘
+python3 -I tests/run_random_b1.py [次數]                         # 預設 100 次，約 8～10 分鐘
+```
+
+- **結束碼**：`start`、`advance`：0＝完成（含沒事；`--report` 的 `did` 是 false 就不寫 `actions.json`、不用提交）；2＝用法或環境錯誤，或資料對不上（什麼都不改，外面不提交、工作目錄丟棄、事件重跑）。收批、算分、收尾報告時資料被動過（sha256 不符、歷史讀不到、重跑檢查不是 PASS），或 `state.json` 的輪次跑出目前這一批，不是錯誤碼：測試停下來（`halted`），結束碼 0，進度檔照提交、發「測試停下來」，等人看過用 `--resume`。收尾報告在任何檔被動之前先算好（D0075 B01）。名單決定之後再帶 `--finalists` 會被忽略。`report`：0＝完成；1＝資料對不上（`DataBad`）；2＝用法或環境錯誤。
+- **`--report`（JSON）**：`{did, event, steward, notice, notice_dropped, exit}`；`did` 是這次有沒有改東西，`steward` 是呼叫了總管的哪個動作，`notice` 是要開的通知，`notice_dropped` 是因為總管自己已有通知而沒發的那一則。
+- **進度檔**：`metrics/de_b1_progress.json` 與給人看的 `de_b1_progress.md`。**公開**，只有白名單欄位：頂層 `plan_sha256`、`sample_sha256`、`phase`（`step1`、`rank_wait`、`step2`、`finished`）、`current`、`halted`、`halt_reason`、`void_streak`、`finalists`；每一批 `id`、`step`、`pass`、`variant`、`rounds`、`rerun_of`、`status`（`pending`、`running`、`done`、`zero`、`void`）、`collected`、`commit`、`stop`（`round`、`stage`、`reason`）、`snapshot`（只有流程統計）。**不含任何由答案算出來的數字**；名單是唯一例外。
+- **報告**：`finished` 才寫 `metrics/de_b1_report.json`、`de_b1_report.md`（D0067 8-1 列的各項：名次表、各組與各段的錯誤率、中文品質〔每段，看正規化的 A〕、派工次數、估算用量兩個值與「實際用量」空欄、標記〔截斷、覆蓋不足、被跳過、補跑、分不出來〕、各階段 `MODEL`〔同一個階段跨批不同才標不一致〕、第 1 次交付的診斷；第二步另列 B 的問題數、C 的 apply／skip／extra、A 到 F 的修改率），不含逐字對錯與答案值。私有端的 `report` 核對計畫與樣本的 sha256 要等於進度檔鎖定的；中途重跑時，一批都還沒收的做法不排名次，沒收完不給建議。逐字對錯的明細（`de_b1_detail.md`）只在私有端用 `report --detail` 產生。
+- **輸出怎麼處理**：收批時把這一批的 `word/<輪次>[ABCPF].json`、`word_log/<輪次>*`、`attempts/<輪次>*` 從 main 移走，`de_used_emoji.txt`、`de_doubts.jsonl`、`de_pending.jsonl` 清空；之後要讀用 `git show <commit>:路徑`，並對照 `de_files.csv` 登記的 sha256，再重跑一次 A（第二步看 F）的檢查，不是 PASS 就停下來。
+- **通知**（只記一個編號，新的關舊的）：`[B1] 第一步完成`、`[B1] 第一步完成，等排名`、`[B1] 做法被跳過 <批>`、`[B1] 測試停下來`（`needs-human` 標籤）、`[B1] 全部完成`。指揮程式不呼叫 `gh`，通知寫進 `actions.json` 的 `open_issue`，由 `de_finish.py` 在推送成功之後開。
+- **一次 advance 的順序**：檢查 `.steward_tx`（有殘留就結束碼 2）→ 沒有進度檔或已 `finished` 就沒事 → 核對 sha256、計畫、名單 → `halted` 的處理（`--resume`）→ 目前這一批（等待中不動；停止了就分類、呼叫 `skip`、發通知；最後一輪做完就收批）→ 決定下一步（連續 2 批作廢就停、下一批、補跑、第一步完成後排名或給名單、第二步結束）。**先呼叫總管、再改自己的檔**。
+- **答案不在 runner 時**（D0067 4-6）：不給 `--answers`，第一步跑完停在 `rank_wait`；之後在私有端 `report` 算出名單，再用 `advance --finalists V3,V6`（或 `none`）接下去。
+
+### A5 要照做的事（D0067 第 12 節）
+
+1. workflow 的串接照上面「b1.json 的 `did`」：每次總管的 `de_finish.py` 之後、每小時的時鐘之後叫 `advance`；`did` 是 true 就跑 `de_finish.py`；結束碼 0 或 1（已推送）可以再叫下一次；結束碼 2（沒推送）就停，工作目錄丟棄，等下一次觸發；一次觸發最多連叫 3 次。和總管同一個 concurrency 群組。
+2. 手動表單加：開始測試（`start`）、`advance`（可帶 `--finalists`、`--resume`）。**不放 `skip`**。操作說明寫明測試期間不要用 `redo`、`continue` 不要填 `last_round`（程式會拒絕，結束碼 2；D0075 B02）。
+3. 正式開跑：先讀測試留下的 `state.json` 的 `open_issue`，有就關掉那張通知；再在同一次提交裡刪掉 `state.json`、重新 `init`。
+4. 答案檔由 environment secret 放到 runner 的暫存檔，路徑用 `--answers` 傳；A6 的五條驗收沒過就不傳。
+5. 樣本檔、計畫檔放在 `b1/`（A5 第 ① 段已放）；`b1/de_b1_plan.json` 的 `usage` 兩個數字目前是估計值，A6 跑 `start` 之前一次改定（`start` 會把計畫檔的 sha256 鎖進進度檔）。**答案檔不能放進任何 repo。**
+6. A、B、C 的 prompt 都要寫：`parts`、`rest_minutes` 的做法；只讀指定的檔，不看別的 PR、分支、git 歷史、`metrics/` 底下測試的檔（運作假設 8）。
+7. **A6**：Claude 能不能在 prompt 內等待（決定 V7、V8 要不要標跳過）；五條驗收。
+8. **架構文件**（全部完成時更新）：見 D0067 第 12 節「架構文件」各項，含工作清單在 A3b 之前加「正式輪次的品質指標字」。
+
+### 這一版沒有的（第 ④ 段）
+
+- 沒在真的 GitHub 上跑：沒有 workflow、沒有真的 AI 交付；A5、A6 才驗。本機只有真的 git、假的 `gh`、合成的交付。
+- 沒測到：AI 會不會在 prompt 內等待（V7、V8 的可行性）、真正的中文品質、真的用量。
+- 計分規則不防刻意操縱；不驗 AI 有沒有去看舊的 PR、分支、歷史（運作假設 8、12）。
+- 正確性可能沒有鑑別度（樣本是常用字，8 個做法都接近 100% 時，名次由完整與穩定、估算用量決定）。
+- 其餘限制見 D0067 第 13 節。
+
+## 這一版沒有的（A5）
+
+- workflow（`de_steward.yml`、`de_watchdog.yml`、時鐘、B1 的 `start`／`advance` 表單）：A5 第 ③ 段。這裡只列上面的清單，不附 yml 範例（沒跑過的 yml 看起來像能用，反而危險）。
+- 在真的 GitHub 上跑（A5、A6）。實跑只有本機模擬（真的 git、假的 `gh`）。

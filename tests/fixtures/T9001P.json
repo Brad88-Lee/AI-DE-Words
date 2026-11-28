@@ -1,0 +1,20 @@
+[
+{"word":"Haus","senses":[{"pos":"n.","zh":["房子","家","住宅"],"gender":["n"],"plural":"Häuser","note":"常用片語：zu Hause、nach Hause"}],"topics":["日常生活"],"emoji":"🏠","image_query":"house"},
+{"word":"anfangen","senses":[{"pos":"v.","zh":["開始"],"forms":{"pres3":"fängt an","pret":"fing an","perf":"hat angefangen"},"sep":"an","gov":"mit + Dat"}],"topics":["日常生活"],"emoji":"▶️","image_query":"starting line"},
+{"word":"beeilen","senses":[{"pos":"v.","zh":["趕快","趕緊"],"forms":{"pres3":"beeilt","pret":"beeilte","perf":"hat beeilt"},"refl":"akk","refl_optional":true}],"topics":["日常生活"],"emoji":"🏃","image_query":"hurry"},
+{"word":"gut","senses":[{"pos":"adj.","zh":["好的"],"comp":"besser","sup":null}],"topics":["抽象概念與其他"],"emoji":"👍","image_query":null},
+{"word":"gern","senses":[{"pos":"adv.","zh":["喜歡","樂意"],"comp":"lieber","sup":"am liebsten"}],"topics":["情緒與性格"],"emoji":null,"image_query":null},
+{"word":"mit","senses":[{"pos":"prep.","zh":["和","用"],"case":["Dat"]}],"topics":["抽象概念與其他"],"emoji":null,"image_query":null},
+{"word":"mein","senses":[{"pos":"det.","zh":["我的"]},{"pos":"pron.","zh":["我的（東西）"]}],"topics":["抽象概念與其他"],"emoji":null,"image_query":null},
+{"word":"Lieblings-","senses":[{"pos":"affix","zh":["最喜歡的"]}],"topics":["情緒與性格","日常生活"],"emoji":"❤️","image_query":null},
+{"word":"zu Hause","senses":[{"pos":"phr.","zh":["在家"]}],"topics":["日常生活"],"emoji":null,"image_query":"at home"},
+{"word":"Stadtplan","senses":[{"pos":"n.","zh":["市區地圖","路線圖"],"gender":["m"],"plural":"Stadtpläne","parts":["Stadt","Plan"],"parts_form":["Stadt","plan"]}],"topics":["交通與旅行"],"emoji":"🗺","image_query":"city map"},
+{"word":"Eltern","senses":[{"pos":"n.","zh":["父母"],"gender":[],"plural":null,"plural_only":true}],"topics":["家庭與人際"],"emoji":"👪","image_query":"parents"},
+{"word":"Rad fahren","senses":[{"pos":"v.","zh":["騎腳踏車"],"forms":{"pres3":"fährt Rad","pret":"fuhr Rad","perf":"ist Rad gefahren"}}],"topics":["運動與休閒","交通與旅行"],"emoji":"🚴","image_query":"cycling"},
+{"word":"können","senses":[{"pos":"v.","zh":["能","會","可以"],"forms":{"pres3":"kann","pret":"konnte","perf":"hat gekonnt"},"note":"接不定詞時完成式用 hat … können"}],"topics":["抽象概念與其他"],"emoji":null,"image_query":null},
+{"word":"möchten","senses":[{"pos":"v.","zh":["想要"],"forms":{"pres3":"möchte","pret":null,"perf":null},"note":"無過去式，過去用 wollen"}],"topics":["抽象概念與其他"],"emoji":null,"image_query":null},
+{"word":"Deutschland","senses":[{"pos":"n.","zh":["德國"],"gender":["n"],"plural":null}],"topics":["歷史與地理"],"emoji":"🇩🇪","image_query":null},
+{"word":"Lehrer","senses":[{"pos":"n.","zh":["老師"],"gender":["m"],"plural":"Lehrer","fem":"Lehrerin","fem_plural":"Lehrerinnen"}],"topics":["學校與學習"],"emoji":"🧑‍🏫","image_query":"teacher"},
+{"word":"Plan","senses":[{"pos":"n.","zh":["計畫","平面圖"],"gender":["m"],"plural":"Pläne"}],"topics":["日常生活"],"emoji":"📋","image_query":"project plan"},
+{"word":"und","senses":[{"pos":"conj.","zh":["和","而且"]}],"topics":["抽象概念與其他"],"emoji":null,"image_query":null}
+]

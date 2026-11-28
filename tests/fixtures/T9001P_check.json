@@ -1,0 +1,294 @@
+{
+ "tool": "de_pcheck",
+ "ok": true,
+ "p_check_id": "ccd25bcb8baf52b3",
+ "round": "T9001",
+ "errors": [
+  {
+   "rule": "L",
+   "word": "beeilen",
+   "seq": 3,
+   "path": "given.refl_use",
+   "msg": "鎖定值 有 refl 且沒有 refl_optional：沒有義項符合（v. 義項現值：['akk']）",
+   "id": "e001"
+  },
+  {
+   "rule": "L",
+   "word": "gut",
+   "seq": 4,
+   "path": "given.sup",
+   "msg": "鎖定值 sup＝am besten：沒有義項符合（adj.／adv. 義項現值：[None]）",
+   "id": "e002"
+  }
+ ],
+ "warns": [
+  {
+   "rule": "W4b",
+   "word": "gut",
+   "seq": 4,
+   "path": "senses[0].comp",
+   "msg": "comp 與 sup 一有一無",
+   "respond": true,
+   "id": "w001"
+  },
+  {
+   "rule": "W6b",
+   "word": "mein",
+   "seq": 7,
+   "path": "senses",
+   "msg": "同時有 det. 與 pron. 義項（意思相同只立 det.，代名詞用法寫 note）",
+   "respond": true,
+   "id": "w002"
+  }
+ ],
+ "doubts": [
+  {
+   "id": "d001",
+   "word": "Stadtplan",
+   "seq": 10,
+   "path": "given.gender",
+   "given": [
+    "m"
+   ],
+   "suggest": null,
+   "respond": true,
+   "from": [
+    {
+     "by": "B",
+     "reason": "鎖定值要再確認",
+     "suggest": null,
+     "suggest_given": true
+    }
+   ]
+  },
+  {
+   "id": "d002",
+   "word": "Plan",
+   "seq": 17,
+   "path": "given.plural",
+   "given": "Pläne",
+   "suggest": null,
+   "respond": true,
+   "from": [
+    {
+     "by": "A",
+     "reason": "想確認是否另有 Plane 的寫法",
+     "suggest": null
+    }
+   ]
+  }
+ ],
+ "issues": {
+  "counts": {
+   "applied": 8,
+   "conflict": 1,
+   "given": 1,
+   "invalid": 7,
+   "noop": 1,
+   "uncertain": 2
+  },
+  "attention": [
+   {
+    "n": 3,
+    "word": "beeilen",
+    "path": "senses[0].refl_optional",
+    "type": "refl_wrong",
+    "severity": "medium",
+    "status": "applied",
+    "reason": "",
+    "breaks_lock": true
+   },
+   {
+    "n": 4,
+    "word": "gut",
+    "path": "senses[0].sup",
+    "type": "comp_wrong",
+    "severity": "high",
+    "status": "applied",
+    "reason": "",
+    "breaks_lock": true
+   },
+   {
+    "n": 5,
+    "word": "gut",
+    "path": "senses[0].sup",
+    "type": "format_bad",
+    "severity": "low",
+    "status": "conflict",
+    "reason": "同一 path 有嚴重度較高或較早的建議"
+   },
+   {
+    "n": 7,
+    "word": "mit",
+    "path": "senses[0].case",
+    "type": "case_wrong",
+    "severity": "medium",
+    "status": "invalid",
+    "reason": "套用後 S5a（senses[0].case）：case 要是 Akk／Dat／Gen 的非空陣列且不重複：None"
+   },
+   {
+    "n": 12,
+    "word": "Eltern",
+    "path": "senses[0].zh[0]",
+    "type": "zh_wrong",
+    "severity": "low",
+    "status": "invalid",
+    "reason": "path 不合語法（2-1）"
+   },
+   {
+    "n": 13,
+    "word": "Rad fahren",
+    "path": "image_query",
+    "type": "image_query_bad",
+    "severity": "low",
+    "status": "invalid",
+    "reason": "套用後 S10c（image_query）：要是 1～3 個英文字或 null：'riding a bicycle now'"
+   },
+   {
+    "n": 14,
+    "word": "können",
+    "path": "senses[0].note",
+    "type": "note_bad",
+    "severity": "low",
+    "status": "invalid",
+    "reason": "套用後 F1（senses[0].note）：note 61 字，上限 60"
+   },
+   {
+    "n": 15,
+    "word": "möchten",
+    "path": "senses[0].pos",
+    "type": "pos_wrong",
+    "severity": "medium",
+    "status": "invalid",
+    "reason": "path: senses 只能配 sense_structure、pos_wrong、pos_missing，這三類也只能用 path: senses（2-4）"
+   },
+   {
+    "n": 18,
+    "word": "Plan",
+    "path": "senses[0].plural",
+    "type": "typo_wrong",
+    "severity": "low",
+    "status": "invalid",
+    "reason": "type 不在 26 種：typo_wrong"
+   },
+   {
+    "n": 19,
+    "word": "(整體)",
+    "path": "topics",
+    "type": null,
+    "severity": null,
+    "status": "invalid",
+    "reason": "word、path、type 要是字串"
+   }
+  ]
+ },
+ "unsure": [
+  {
+   "word": "Rad fahren",
+   "path": "senses[0].forms.perf",
+   "reason": "ist／hat 兩可"
+  }
+ ],
+ "hints_dropped": [
+  {
+   "word": "Plan",
+   "hint": "zh_hints:0",
+   "reason": "平面圖併在第二個意思"
+  }
+ ],
+ "p_report": {
+  "tool": "de_check_word",
+  "rules_version": 2,
+  "round": "T9001",
+  "stage": "P",
+  "attempt": 1,
+  "expected": 18,
+  "got": 18,
+  "gate": "REPORT",
+  "counts": {
+   "ERROR": 2,
+   "WARN": 2,
+   "INFO": 0,
+   "respond": 2
+  },
+  "signature": "fb6049aea65de908",
+  "truncated": false,
+  "missing_ratio": 0.0,
+  "parse": {
+   "whole_ok": true,
+   "cut_tail": false,
+   "syntax_errors": 0
+  },
+  "errors": [
+   {
+    "rule": "L",
+    "word": "beeilen",
+    "seq": 3,
+    "path": "given.refl_use",
+    "msg": "鎖定值 有 refl 且沒有 refl_optional：沒有義項符合（v. 義項現值：['akk']）"
+   },
+   {
+    "rule": "L",
+    "word": "gut",
+    "seq": 4,
+    "path": "given.sup",
+    "msg": "鎖定值 sup＝am besten：沒有義項符合（adj.／adv. 義項現值：[None]）"
+   }
+  ],
+  "warns": [
+   {
+    "rule": "W4b",
+    "word": "gut",
+    "seq": 4,
+    "path": "senses[0].comp",
+    "msg": "comp 與 sup 一有一無",
+    "respond": true
+   },
+   {
+    "rule": "W6b",
+    "word": "mein",
+    "seq": 7,
+    "path": "senses",
+    "msg": "同時有 det. 與 pron. 義項（意思相同只立 det.，代名詞用法寫 note）",
+    "respond": true
+   }
+  ],
+  "info": [],
+  "doubts": [],
+  "pending": [],
+  "skipped": [
+   "S12、I3（回報檔，第 ② 段）"
+  ],
+  "stats": {
+   "entries": 18,
+   "error_entries": 0,
+   "senses_avg": 1.056,
+   "meanings_avg": 1.611,
+   "w3_nodata": 0,
+   "bands": [
+    {
+     "from": 1,
+     "to": 18,
+     "got": 18,
+     "errors": 2,
+     "warns": 2
+    }
+   ],
+   "by_rule": {
+    "L": 2,
+    "W4b": 1,
+    "W6b": 1
+   }
+  }
+ },
+ "signature": "fb6049aea65de908",
+ "f_preview": {
+  "counts": {
+   "ERROR": 2,
+   "WARN": 2,
+   "INFO": 0,
+   "respond": 2
+  },
+  "signature": "fb6049aea65de908"
+ }
+}

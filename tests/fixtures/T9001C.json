@@ -1,0 +1,166 @@
+{
+ "p_check_id": "ccd25bcb8baf52b3",
+ "decisions": [
+  {
+   "word": "Haus",
+   "path": "senses[0].zh",
+   "type": "zh_missing",
+   "action": "apply",
+   "reason": "同意 B 的修改"
+  },
+  {
+   "word": "Haus",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "apply",
+   "reason": "同意 B 的修改"
+  },
+  {
+   "word": "anfangen",
+   "path": "senses[0].gov",
+   "type": "gov_wrong",
+   "action": "skip",
+   "reason": "不採用"
+  },
+  {
+   "word": "beeilen",
+   "path": "senses[0].refl_optional",
+   "type": "refl_wrong",
+   "action": "skip",
+   "reason": "不採用"
+  },
+  {
+   "word": "gut",
+   "path": "senses[0].sup",
+   "type": "comp_wrong",
+   "action": "skip",
+   "reason": "不採用"
+  },
+  {
+   "word": "gut",
+   "path": "senses[0].sup",
+   "type": "format_bad",
+   "action": "apply",
+   "reason": "同意 B 的修改"
+  },
+  {
+   "word": "gern",
+   "path": "senses[0].comp",
+   "type": "comp_wrong",
+   "action": "skip",
+   "reason": "不採用"
+  },
+  {
+   "word": "mit",
+   "path": "senses[0].case",
+   "type": "case_wrong",
+   "action": "skip",
+   "reason": "不採用"
+  },
+  {
+   "word": "mein",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意 B 的修改"
+  },
+  {
+   "word": "Lieblings-",
+   "path": "topics",
+   "type": "topics_bad",
+   "action": "apply",
+   "reason": "同意 B 的修改"
+  },
+  {
+   "word": "zu Hause",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "apply",
+   "reason": "同意 B 的修改"
+  },
+  {
+   "word": "Eltern",
+   "path": "senses[0].zh[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "不採用"
+  },
+  {
+   "word": "Rad fahren",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "skip",
+   "reason": "不採用"
+  },
+  {
+   "word": "können",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "skip",
+   "reason": "不採用"
+  },
+  {
+   "word": "möchten",
+   "path": "senses[0].pos",
+   "type": "pos_wrong",
+   "action": "skip",
+   "reason": "不採用"
+  },
+  {
+   "word": "Deutschland",
+   "path": "senses[0].gender",
+   "type": "gender_wrong",
+   "action": "skip",
+   "reason": "不採用"
+  },
+  {
+   "word": "Lehrer",
+   "path": "senses[0].fem_plural",
+   "type": "fem_wrong",
+   "action": "apply",
+   "reason": "同意 B 的修改"
+  },
+  {
+   "word": "Plan",
+   "path": "senses[0].plural",
+   "type": "typo_wrong",
+   "action": "skip",
+   "reason": "不採用"
+  }
+ ],
+ "extra": [
+  {
+   "word": "Plan",
+   "path": "senses[0].zh",
+   "value": [
+    "規劃",
+    "平面圖"
+   ],
+   "reason": "計畫改成規劃，較貼近這裡的意思"
+  }
+ ],
+ "doubt_views": [
+  {
+   "id": "d001",
+   "view": "agree",
+   "reason": "Stadtplan 是陽性，鎖定值正確，可結案"
+  },
+  {
+   "id": "d002",
+   "view": "disagree",
+   "reason": "Plan 的複數只有 Pläne；Plane 是另一個字（防水布）"
+  }
+ ],
+ "warn_views": [
+  {
+   "id": "w001",
+   "view": "fix",
+   "reason": "改選低嚴重度那筆，sup 維持 am besten"
+  },
+  {
+   "id": "w002",
+   "view": "accept",
+   "reason": "mein 的代名詞用法意思不同（我的東西），照 B 拆開"
+  }
+ ]
+}
