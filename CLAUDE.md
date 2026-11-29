@@ -17,11 +17,14 @@
 
 - 只讀 prompt 列出的檔，加上 `state.json`、這一份、`scripts/`（只在自檢時執行，不用讀內容）。
 - 自檢命令裡列的資料檔（`de_paradigm.json`、`--rounds-dir word/` 等）由程式讀，你不用讀。
-- 不看別的 PR（包含已關閉的）、別的分支、git 的歷史紀錄、`attempts/`（失敗報告除外）、`metrics/` 底下的檔、別的輪次的輸出。
+- 不看別的 PR（包含已關閉的）、別的分支（第三節第 1 點看同名分支最後一個提交的時間除外）、git 的歷史紀錄、`attempts/`（失敗報告除外）、`metrics/` 底下的檔、別的輪次的輸出。
 
 ## 三、交付
 
-1. 分支名稱固定：A 是 `claude/<輪次>-A`，C 是 `claude/<輪次>-C`（例如 `claude/W0001-A`、`claude/T0001-C`），不要加其他字。從最新的 `main` 建這個分支。推不上去（例如遠端已經有同名的舊分支）就停下，不開 PR、不要 force push，也不要改用別的分支名；這種情況由總管處理。
+1. 分支名稱固定：A 是 `claude/<輪次>-A`，C 是 `claude/<輪次>-C`（例如 `claude/W0001-A`、`claude/T0001-C`），不要加其他字，也不要改用別的名稱。從最新的 `main` 建這個分支再推。遠端已經有同名的分支（推送被拒）時，只看它最後一個提交的時間，不看內容（`git fetch origin <分支>`，再 `git log -1 --format=%cI FETCH_HEAD`）：
+   - 超過 30 分鐘：是之前沒做完的執行留下的，用 `git push --force-with-lease=<分支>:<FETCH_HEAD 的 sha>` 蓋過去，再繼續做。
+   - 30 分鐘內：可能有另一個執行正在做，停下：不開 PR、不推任何東西。
+   其他情況不要 force push。
 2. 只能新增或修改這個階段的兩個檔：
    - A：`word/<輪次>A.json`、`word_log/<輪次>A_done.md`
    - C：`word/<輪次>C.json`、`word_log/<輪次>C_done.md`
