@@ -137,6 +137,49 @@ class Chain(unittest.TestCase):
         self.assertEqual(json.loads(read(f_out)), json.loads(EX["a_output"]), "F 應該等於 A 的範例輸出")
         self.report(EX["c_report"], "C")
 
+    def test_3_c_rule_for_unusable_b_issues(self):
+        """C 3-1 的兩種例外（D0089 P02）：組不出識別鍵的不寫決定；given.* 被標 invalid 的要寫 skip。"""
+        a = self.norm(self.put("bad_A3.json", EX["b_input_a"]), "bad_norm3.json")
+        rep_a = self.report(EX["a_report"], "A", a)
+        b_obj = json.loads(EX["b_output"])
+        b_obj["issues"] += [
+            {"word": "Wörterbuch", "path": None, "type": "parts_wrong", "severity": "low", "fix": None,
+             "reason": "path 不是字串"},
+            {"word": "Wörterbuch", "path": "given.note", "type": "given_doubt", "severity": "medium", "fix": "x",
+             "reason": "輪次檔的 given 沒有 note"}]
+        b = self.put(f"word/{RID}B3.json", json.dumps(b_obj, ensure_ascii=False))
+        res = self.run_json("de_validate.py", ["b", a, b, self.round])
+        self.assertTrue(res["ok"], res["errors"])
+        self.assertEqual(res["counts"], {"valid": 3, "invalid": 2})
+        p = os.path.join(self.d, "P3.json")
+        self.run_json("de_apply.py", ["p", a, b, self.round, "--out-p", p])
+        pc_md = os.path.join(self.d, "P_check3.md")
+        pc = self.run_json("de_pcheck.py", [a, b, rep_a, self.round, "--a-attempt", "1", "--p", p, "--out", pc_md])
+        pc_json = os.path.join(self.d, "P_check3.json")
+        with open(pc_json, "w", encoding="utf-8") as f:
+            json.dump(pc, f, ensure_ascii=False)
+        self.assertTrue(any(" invalid " in ln and "given.note" in ln for ln in read(pc_md).splitlines()),
+                        "P_check 要把 given.note 標成 invalid（C 靠它判斷要不要寫決定）")
+        c_obj = json.loads(EX["c_output"].replace(ID_PLACEHOLDER, pc["p_check_id"]))
+        skip_note = {"word": "Wörterbuch", "path": "given.note", "type": "given_doubt", "action": "skip",
+                     "reason": "P_check 標 invalid"}
+        no_key = {"word": "Wörterbuch", "path": None, "type": "parts_wrong", "action": "skip", "reason": "對應不到"}
+
+        def run_c(decisions, ok):
+            c_obj["decisions"] = decisions
+            c = self.put(f"word/{RID}C3.json", json.dumps(c_obj, ensure_ascii=False))
+            return self.run_json("de_validate.py", ["c", a, b, c, self.round, "--report-a", rep_a, "--a-attempt", "1",
+                                                    "--p-check", pc_json, "--out-f", os.path.join(self.d, "F3.json")],
+                                 ok=ok)
+
+        base = json.loads(EX["c_output"].replace(ID_PLACEHOLDER, "x"))["decisions"]
+        res = run_c(base + [skip_note], True)                       # 照 prompt 寫：通過
+        self.assertTrue(res["ok"], res["errors"])
+        res = run_c(base, False)                                     # 漏了 given.note 的 skip：C7
+        self.assertIn("C7", [e["rule"] for e in res["errors"]])
+        res = run_c(base + [skip_note, no_key], False)               # 替組不出識別鍵的寫決定：C4
+        self.assertIn("C4", [e["rule"] for e in res["errors"]])
+
 
 class Consistency(unittest.TestCase):
     """prompt 與設定檔寫的路徑、分支名，要和程式用的相同。"""

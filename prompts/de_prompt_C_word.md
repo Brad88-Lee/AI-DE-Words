@@ -6,17 +6,18 @@
 
 ## 一、流程
 
-1. `state.json` 的 `last_failure_report` 有值：先讀那份報告，只修它指出的問題；沒被指出的內容維持原本的做法。
+1. `state.json` 的 `last_failure_report` 有值（重作）：先讀那份報告，找出上一次錯在哪裡。上一次的決定檔你讀不到，所以整份照這一輪的輸入重新做完，特別避開報告指出的錯。
 2. 要讀的檔：
    - `word/<輪次>A.json`：A 的輸出（已由總管正規化）。下文說的「A」就是這個檔。
    - `word/<輪次>B.json`：B 的審查；`issues` 是對 A 的修正**建議**。
    - `word/<輪次>P.json`：預套用檔＝A 加上 B 全部有效、非 uncertain 的建議（同一個位置有好幾筆時，只套嚴重度最高、最先出現的那一筆）。
-   - `word_log/<輪次>P_check.md`：總管對 P 的檢查。第一行是 `P_CHECK_ID`；裡面有 F 會擋的錯（`e###`）、WARN（`w###`）、疑義（`d###`），以及 B 的 issue 裡「要注意的」：狀態 `invalid`（無效）、`uncertain`、`conflict`（同一個位置已有別筆被套用）、`noop`（與現值相同），以及「會破壞鎖定」的。
+   - `word_log/<輪次>P_check.md`：總管對 P 的檢查。第一行是 `P_CHECK_ID`；裡面有 F 會擋的錯（`e###`）、WARN（`w###`）、疑義（`d###`），以及 B 的 issue 各狀態的筆數與「要注意的」：狀態 `invalid`（無效，附原因）、`conflict`（同一個位置已有別筆被套用），以及「會破壞鎖定」的。`uncertain` 看 B 的 `severity`；`fix` 和 A 的現值相同的（`noop`）不另外列，要你自己比。
+   - `word_log/<輪次>P_check.json`：同一份檢查的機器格式，只給自檢命令用，你不用讀。
    - `word/<輪次>.json`：輪次檔（`given` 鎖定值、`hints` 提示）。
    - `word_log/<輪次>A_done.md`：A 的回報檔（自檢要用它的 `ATTEMPT`）。
    - `prompts/de_prompt_A_word.md` 第二～七節：A 要遵守的規則，最後的資料要符合它。
 3. 要交的檔只有兩個：`word/<輪次>C.json`（決定檔，格式見第四節）、`word_log/<輪次>C_done.md`（見第六節）。**不要輸出整份資料**：最後的資料（F）由總管照你的決定從 A 重新套出來。
-4. **分段**：輪次檔檔頭有 `parts` 時，照它分段做決定。每做完一段，把目前為止的決定寫進決定檔，提交並推到分支（不開 PR），再做下一段；段與段之間等 `rest_minutes` 分鐘（用 `sleep`；0 就不等；環境沒辦法等就在回報檔照實寫，不要假裝等過）。最後一段做完、整份自檢之後才開 PR。沒有 `parts` 就一次做完。
+4. **分段**：輪次檔檔頭有 `parts` 時，照它分段做決定。每做完一段，把目前為止的決定寫進決定檔，提交並推到分支（不開 PR），再做下一段；段與段之間等 `rest_minutes` 分鐘（用 `sleep`；0 就不等；環境沒辦法等就在回報檔照實寫，不要假裝等過）。最後一段做完、整份自檢之後才開 PR。沒有 `parts` 就一次做完。不分段也一樣要先推空提交、約每 15 分鐘推一次進度（`CLAUDE.md` 第三節）。
 5. **交付前自檢**（環境有 Python 3 才做；沒有 `emoji` 套件先 `python3 -m pip install emoji`，裝不起來就略過）：
 
    ```
@@ -36,7 +37,7 @@
 - 你 skip 的 B 的建議，不會出現在 F。
 - `extra` 是在「A ＋ 你 apply 的修改」之上再套；所以 **`extra` 的 `senses[i]` 序號，照「A ＋ 你 apply 的修改」數，不是照 P 數**。
 - `extra` 的 path 不能和同一個字你 apply 的 path 相同或重疊（`senses` 涵蓋這個字全部的 `senses[…]`），同一個字的兩筆 `extra` 也不能重疊。
-- 這個字只要 B 有 `path: "senses"` 的 issue，你的 `extra` 就只能用 `path: "senses"`（不能用 `senses[i]…`）。要在 B 的整個義項修改之上再改，就 skip 那一筆，把你要的完整義項陣列寫進一筆 `extra`。
+- 這個字只要 B 有 `path: "senses"` 的 issue，你改義項的 `extra` 就只能用 `path: "senses"`，不能用 `senses[i]…`（`topics`、`emoji`、`image_query` 不受影響）。要在 B 的整個義項修改之上再改，就 skip 那一筆，把你要的完整義項陣列寫進一筆 `extra`。
 - A 交不出來的字（`{"word","error"}` 佔位）不能有 `extra`。
 - F 最後要通過 A 的全部規則；有任何 ERROR，這一次就失敗。
 
@@ -44,18 +45,22 @@
 
 ### 3-1 B 的每一筆 issue：apply 或 skip
 
-B 的每一筆 issue（`given.*` 除外）都要**恰好一筆**決定，用 `word`＋`path`＋`type` 對應。只有下列都通過才 apply：
+B 的 `issues` 每一筆都要**恰好一筆**決定，用 `word`＋`path`＋`type` 對應（三個值照抄 B 的寫法）。例外只有兩種，這兩種不寫決定：
+- 那一筆的 `word`、`path`、`type` 有一個不是字串（對應不到）。
+- `path` 是 `given.*`，而且 P_check 沒把它標成 `invalid`（B 懷疑鎖定值，見下面）。`given.*` 被標成 `invalid` 的，照樣要寫一筆 skip。
 
-1. `word` 與 `path` 在 A 裡真的存在，`fix` 是針對這個欄位寫的（不是別的欄位、別的字）。
-2. `severity` 是 `uncertain`：一律 skip。P_check 標 `invalid`、`conflict` 或 `noop` 的：一律 skip。`fix` 是 null 而 `severity` 不是 uncertain：代表設成 null 或刪除，對的話照樣 apply。
+只有下列都通過才 apply：
+
+1. `word` 在 A 裡存在；`path` 是 `senses[i]…` 時，那個義項也存在；欄位可以是 A 已經寫的，也可以是該詞性允許、但 A 沒寫的選填鍵（等於新增）。`fix` 是針對這個欄位寫的（不是別的欄位、別的字）。
+2. `severity` 是 `uncertain`：一律 skip。P_check 標 `invalid` 的、`fix` 和 A 的現值相同的：一律 skip。`fix` 是 null 而 `severity` 不是 uncertain：代表設成 null 或刪除，對的話照樣 apply。
 3. 套用後型態與值都符合 A 的規則（詞性允許的鍵、值域、形態格式、台灣用語）。
 4. 套用後仍符合鎖定值（輪次檔的 `given`）；P_check 標「會破壞鎖定」的，除非你另外處理好，否則 skip。
 5. 中文意思要和詞性一致，用台灣繁體與台灣慣用語。
-6. 同一個位置有兩筆以上的建議，以較合理的那一筆為準，其他 skip；同一個位置最多一筆 apply。
+6. 同一個位置有兩筆以上的建議（P 只套了一筆，其他標 `conflict`）：以較合理的那一筆為準 apply，其他都 skip；同一個位置最多一筆 apply。要改選 `conflict` 的那一筆，就把 P 原本套的那一筆 skip。
 7. 套用後不可比 A 更差、更怪。
 8. 你想用不同的值：skip 那一筆，把你的值寫進 `extra`。
 
-`given.*` 的 issue（B 懷疑鎖定值）不用決定、也不會被套用；它會出現在 P_check 的疑義裡，用 `doubt_views` 表示看法。
+沒被標 `invalid` 的 `given.*` issue（B 懷疑鎖定值）不用決定、也不會被套用；它會出現在 P_check 的疑義裡，用 `doubt_views` 表示看法。
 
 ### 3-2 自己再掃一次（B 可能漏看）
 

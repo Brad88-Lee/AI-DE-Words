@@ -6,14 +6,14 @@
 
 ## 一、流程
 
-1. `state.json` 的 `last_failure_report` 有值：先讀那份報告，只修它指出的問題；沒被指出的內容維持原本的做法，不要整份重寫。
+1. `state.json` 的 `last_failure_report` 有值（重作）：先讀那份報告，找出上一次錯在哪裡。上一次的輸出你讀不到，所以整份照這一輪的輸入重新做完，特別避開報告指出的錯。
 2. 要讀的檔只有兩個：
    - `word/<輪次>.json`：這一輪的輪次檔（格式見第二節）。
    - `de_used_emoji.txt`：已用過的 emoji，每行 `emoji(詞條)`，括號裡是第一個用它的字。
 3. 要交的檔只有兩個：
    - `word/<輪次>A.json`：輸出檔（格式見第三節）。
-   - `word_log/<輪次>A_done.md`：回報檔（格式見第八節）。
-4. **分段**：輪次檔檔頭有 `parts`（例如 `[25,25,25,25]`）時，照它分段做：照順序做完第一段的字，把目前為止的結果寫進輸出檔，提交並推到分支（不開 PR），再做下一段。段與段之間等 `rest_minutes` 分鐘（用 `sleep`，例如 `sleep 180`；0 就不等）。環境沒辦法等，就在回報檔的自由文字照實寫「沒有等」，不要假裝等過。最後一段做完、整份自檢之後才開 PR。檔頭沒有 `parts` 就一次做完。不論分不分段，最後交的都是一個輸出檔、一個回報檔、一個 PR。
+   - `word_log/<輪次>A_done.md`：回報檔（格式見第九節）。
+4. **分段**：輪次檔檔頭有 `parts`（例如 `[25,25,25,25]`）時，照它分段做：照順序做完第一段的字，把目前為止的結果寫進輸出檔，提交並推到分支（不開 PR），再做下一段。不分段也一樣要先推空提交、約每 15 分鐘推一次進度（`CLAUDE.md` 第三節）。段與段之間等 `rest_minutes` 分鐘（用 `sleep`，例如 `sleep 180`；0 就不等）。環境沒辦法等，就在回報檔的自由文字照實寫「沒有等」，不要假裝等過。最後一段做完、整份自檢之後才開 PR。檔頭沒有 `parts` 就一次做完。不論分不分段，最後交的都是一個輸出檔、一個回報檔、一個 PR。
 5. **交付前自檢**（環境有 Python 3 才做；沒有 `emoji` 套件先 `python3 -m pip install emoji`，裝不起來就略過自檢）：
 
    ```
@@ -81,7 +81,7 @@
   | 其餘 8 類 | 無 | `note` |
 
 - 必有的鍵一定寫出，值可以是 null 的只有：`plural`（沒有複數）、adj. 的 `comp`、`sup`（不可比較）。可有的鍵不適用就**省略**，不要寫 null 或空字串。布林欄位（`plural_only`、`weak`、`refl_optional`、`indecl`）只在 true 時寫出。
-- `zh`：字串陣列，1～4 個意思，依常用度排序；不得重複，每一個都不能含「；」。只寫中文、台灣用語；受詞可寫「（某人）」「（某事）」。義項之間不可重複同義詞。
+- `zh`：字串陣列，1～4 個意思，依常用度排序；不得重複，每一個都不能含「；」。只寫中文、台灣用語；受詞可寫「（某人）」「（某事）」。義項之間不可重複同義詞；同一個義項裡也不放只是換個說法的同義詞。
 
 ## 四、德語規則
 
@@ -160,7 +160,7 @@
 <!-- example: a_output -->
 ```json
 [
-{"word":"Wörterbuch","senses":[{"pos":"n.","zh":["字典","辭典"],"gender":["n"],"plural":"Wörterbücher","parts":["Wort","Buch"],"parts_form":["Wörter","buch"]}],"topics":["學校與學習"],"emoji":null,"image_query":"dictionary"},
+{"word":"Wörterbuch","senses":[{"pos":"n.","zh":["字典"],"gender":["n"],"plural":"Wörterbücher","parts":["Wort","Buch"],"parts_form":["Wörter","buch"]}],"topics":["學校與學習"],"emoji":null,"image_query":"dictionary"},
 {"word":"anrufen","senses":[{"pos":"v.","zh":["打電話給（某人）","打電話"],"forms":{"pres3":"ruft an","pret":"rief an","perf":"hat angerufen"},"sep":"an"}],"topics":["日常生活"],"emoji":"📞","image_query":"phone call"}
 ]
 ```

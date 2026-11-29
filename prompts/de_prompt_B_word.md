@@ -6,7 +6,7 @@
 
 ## 一、流程
 
-1. `state.json` 的 `last_failure_report` 有值：先讀那份報告，只修它指出的問題；沒被指出的內容維持原本的做法。
+1. `state.json` 的 `last_failure_report` 有值（重作）：先讀那份報告，找出上一次錯在哪裡。上一次的輸出你讀不到，所以整份照這一輪的輸入重新審完（8 步照走），特別避開報告指出的錯。
 2. 要讀的檔：
    - `word/<輪次>A.json`：A 的輸出（已由總管正規化；A 交不出來的字已換成 `{"word","error"}` 佔位）。下文說的「A」就是這個檔。
    - `word/<輪次>.json`：輪次檔（每個字的 `given` 鎖定值與 `hints` 提示；字數看 `count`）。
@@ -33,7 +33,7 @@
 
 中文意思（`zh`）的標準：
 - 意思要和該義項的詞性一致：n. 寫名詞義，v. 寫動詞義，adj. 寫形容詞義。
-- 列出 1～4 個台灣學習者最常用的意思，依常用度排序；只寫中文；意思之間不要用同義詞重複，也不要贅詞。
+- 列出 1～4 個台灣學習者最常用的意思，依常用度排序；只寫中文；義項之間不可重複同義詞，同一個義項裡也不放只是換個說法的同義詞；不要贅詞。
 
 ## 三、issue 類型（26 種）
 
@@ -92,7 +92,7 @@
 - `fix` 是「該 path 可直接取代的完整新值」，不加任何說明：
   - `senses[i].zh` 的 `fix` 是整個新陣列；`topics` 也是整個新陣列。
   - `path: "senses"` 的 `fix` 是整個新的義項陣列，要符合 A 的全部規則。
-  - `fix` 是 null 而 `severity` 不是 `uncertain`：代表「設成 null」（必有的鍵：`plural`、adj. 的 `comp`、`sup`、`emoji`、`image_query`）或「刪除」（選填的鍵）。`pos`、`zh`、`topics`、`senses`、`gender`、`forms` 的各格、`case` 不能是 null；給不出修正就標 `uncertain`。
+  - `fix` 是 null 而 `severity` 不是 `uncertain`：代表「設成 null」（必有的鍵：`plural`、adj. 的 `comp`、`sup`、`emoji`、`image_query`）或「刪除」（選填的鍵）。`pos`、`zh`、`topics`、`senses`、`gender`、`forms` 的各格（möchten 的 `pret`、`perf` 除外）、`case` 不能是 null；給不出修正就標 `uncertain`。
   - `given_doubt` 的 `fix` 寫你的建議值；它不會被套用，只會進疑義清單。
 
 ## 六、逐字 8 步（請嚴格照做，避免後段品質下降）
@@ -128,7 +128,7 @@
 <!-- example: b_input_a -->
 ```json
 [
-{"word":"Wörterbuch","senses":[{"pos":"n.","zh":["字典","辭典"],"gender":["n"],"plural":"Wörterbücher","parts":["Wörter","Buch"],"parts_form":["Wörter","buch"]}],"topics":["學校與學習"],"emoji":null,"image_query":"dictionary"},
+{"word":"Wörterbuch","senses":[{"pos":"n.","zh":["字典"],"gender":["n"],"plural":"Wörterbücher","parts":["Wörter","Buch"],"parts_form":["Wörter","buch"]}],"topics":["學校與學習"],"emoji":null,"image_query":"dictionary"},
 {"word":"anrufen","senses":[{"pos":"v.","zh":["打電話給（某人）"],"forms":{"pres3":"ruft an","pret":"rufte an","perf":"hat angerufen"},"sep":"an"},{"pos":"v.","zh":["打電話"],"forms":{"pres3":"ruft an","pret":"rufte an","perf":"hat angerufen"},"sep":"an"}],"topics":["日常生活"],"emoji":"📞","image_query":"phone call"}
 ]
 ```
