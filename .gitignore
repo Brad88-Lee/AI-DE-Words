@@ -1,0 +1,12 @@
+.steward_tx/
+__pycache__/
+*.pyc
+
+# 保險：標準答案檔與對答案報告不進這個公開 repo（應放在檢出之外的私有資料夾）。
+# 只擋資料檔與報告的檔名，不擋程式與測試（例如 tests/test_de_answers.py 照常追蹤）。
+*answers*.json
+*answers*.jsonl
+*answers*.md
+private/
+ans.json
+ans.md

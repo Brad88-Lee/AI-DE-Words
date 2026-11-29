@@ -1,0 +1,20 @@
+{"round":"T9001","seq_from":1,"seq_to":18,"count":18,"words":[
+{"seq":1,"word":"Haus","level":"A1","given":{"gender":["n"],"plural":"Häuser"},"hints":{"pos":["n."],"zh_hints":["房子；家"]}},
+{"seq":2,"word":"anfangen","level":"A1","given":{"sep":"an","forms":{"pres3":"fängt an","pret":"fing an","perf":"hat angefangen"}},"hints":{"pos":["v."],"zh_hints":["開始"],"gov":["mit"]}},
+{"seq":3,"word":"beeilen","level":"A1","given":{"forms":{"pres3":"beeilt","pret":"beeilte","perf":"hat beeilt"},"refl_use":"only"},"hints":{"pos":["v."],"zh_hints":["趕快"]}},
+{"seq":4,"word":"gut","level":"A1","given":{"comp":"besser","sup":"am besten"},"hints":{"pos":["adj."],"zh_hints":["好的"]}},
+{"seq":5,"word":"gern","level":"A1","given":{"comp":"lieber","sup":"am liebsten"},"hints":{"pos":["adv."],"zh_hints":["喜歡；樂意"]}},
+{"seq":6,"word":"mit","level":"A1","given":{},"hints":{"pos":["prep."],"zh_hints":["和；用"]}},
+{"seq":7,"word":"mein","level":"A1","given":{},"hints":{"pos":["det.","pron."],"zh_hints":["我的"]}},
+{"seq":8,"word":"Lieblings-","level":"A1","given":{},"hints":{"pos":["affix"]}},
+{"seq":9,"word":"zu Hause","level":"A1","given":{},"hints":{"pos":["phr."],"zh_hints":["在家"]}},
+{"seq":10,"word":"Stadtplan","level":"A1","given":{"gender":["m"],"plural":"Stadtpläne"},"hints":{"pos":["n."],"zh_hints":["市區地圖；路線圖"]}},
+{"seq":11,"word":"Eltern","level":"A1","given":{"plural_only":true},"hints":{"pos":["n."],"zh_hints":["父母"]}},
+{"seq":12,"word":"Rad fahren","level":"A1","given":{},"hints":{"pos":["v."],"zh_hints":["騎腳踏車"]}},
+{"seq":13,"word":"können","level":"A1","given":{"forms":{"pres3":"kann","pret":"konnte","perf":"hat gekonnt"}},"hints":{"pos":["v."],"zh_hints":["能；會；可以"]}},
+{"seq":14,"word":"möchten","level":"A1","given":{"forms":{"pres3":"möchte"}},"hints":{"pos":["v."],"zh_hints":["想要"]}},
+{"seq":15,"word":"Deutschland","level":"A1","given":{"gender":["n"],"sg_only":true},"hints":{"pos":["n."],"zh_hints":["德國"],"country":true}},
+{"seq":16,"word":"Lehrer","level":"A1","given":{"gender":["m"],"plural":"Lehrer","fem":"Lehrerin"},"hints":{"pos":["n."],"zh_hints":["老師"]}},
+{"seq":17,"word":"Plan","level":"A1","given":{"gender":["m"],"plural":"Pläne"},"hints":{"pos":["n."],"zh_hints":["計畫；平面圖"]}},
+{"seq":18,"word":"und","level":"A1","given":{},"hints":{"pos":["conj."],"zh_hints":["和；而且"]}}
+]}
