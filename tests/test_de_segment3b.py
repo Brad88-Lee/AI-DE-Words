@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""第 ③b 段的測試（D0052 6-2）。執行（在 de-words/a4/ 底下）：python3 -I -m unittest discover -s tests
+"""第 ③b 段的測試（D0052 6-2）。執行（在 repo 根目錄）：python3 -I -m unittest discover -s tests
 命令列入口用假的 gh 執行檔（fake_github.py）；git 是真的（本機的空遠端）。"""
 import os
 import sys

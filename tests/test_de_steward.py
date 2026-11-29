@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """A4 第 ③a 段的測試：de_steward.py、de_round.py，以及 de_validate.py report 的 --identity-only。規格：D0041 第 5 點。
 
-執行（在 de-words/a4/ 底下）：python3 -I -m unittest discover -s tests -v
+執行（在 repo 根目錄）：python3 -I -m unittest discover -s tests -v
 - 架子在 tests/seg3a_env.py：暫存資料夾當 repo、PR 檢出資料夾、暫存產物；模擬「交付 → 驗證 → 套用」。
 - 5-2 的情況都真的用命令列跑第 ①、② 段的程式；只有工具本身出錯（結束碼 2、沒有報告、回 upstream…）與 5-3 的隨機事件
   用假的檢查結果（Fake），因為這些情況沒辦法用真的檔案穩定做出來，或真的跑太慢。

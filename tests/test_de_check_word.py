@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """de_check_word.py 的單元測試。每條規則至少一個會過（基準檔）、一個不會過的例子。
 
-執行（在 de-words/a4/ 底下）：python3 -I -m unittest discover -s tests -v
+執行（在 repo 根目錄）：python3 -I -m unittest discover -s tests -v
 - 基準檔：tests/fixtures/word/T9001.json（輪次檔）＋ tests/fixtures/T9001A.json（全部通過的 A 輸出）。
 - 樣本測試讀 b1/ 與 de_paradigm.json；可用環境變數 DE_SAMPLE_DIR、DE_PARADIGM 改位置；答案檔用環境變數 DE_ANSWERS 給（沒給就跳過）。
   答案檔不在時，對答案的樣本測試自動略過（答案檔不進公開 repo）。
@@ -670,20 +670,49 @@ class TestSample(Base):
         self.rnd = load(SAMPLE)
         self.answers = load(ANSWERS)["answers"] if os.path.exists(ANSWERS) else {}
 
-    # 公開 repo 的測試不寫死樣本裡哪個字的答案是什麼：執行時從答案檔挑字、算出一個一定錯的值
-    def pick_words(self, order, min_len=1):
-        """回傳（有性別答案的名詞、另一個有複數答案的名詞、有完成式答案的動詞），依樣本順序取第一個。"""
-        nouns = [w for w in order if "gender" in self.answers.get(w, {}) and len(w) >= min_len]
-        plur = [w for w in order if "plural" in self.answers.get(w, {}) and w != nouns[0]]
-        verbs = [w for w in order if "perf" in self.answers.get(w, {}).get("forms", {})]
-        return nouns[0], plur[0], verbs[0]
+    # 公開 repo 的測試不寫死樣本裡哪個字的答案是什麼：執行時從答案檔挑字、算出一個一定錯的值。
+    # 三個挑字函式各自獨立，只挑「做得出錯值」的字；挑不到就用斷言說明少了哪個測試條件。
+    def _first(self, cands, need):
+        self.assertTrue(cands, "答案檔裡找不到適合的字：" + need)
+        return cands[0]
+
+    def pick_gender_noun(self, order, min_len=1, exclude=()):
+        """有性別答案、而且還有沒用到的性別可以當錯值的名詞。"""
+        return self._first([w for w in order if w not in exclude and len(w) >= min_len
+                            and isinstance(self.answers.get(w, {}).get("gender"), list)
+                            and 0 < len(self.answers[w]["gender"]) < 3], "有可改錯的性別")
+
+    def pick_plural_noun(self, order, exclude=()):
+        """複數答案是非空字串（null＝沒有複數，不能拿來加字尾）的名詞。"""
+        return self._first([w for w in order if w not in exclude
+                            and isinstance(self.answers.get(w, {}).get("plural"), str)
+                            and self.answers[w]["plural"]], "複數是字串")
+
+    def pick_perf_verb(self, order):
+        """完成式以 hat 或 ist 開頭、可以換助動詞的動詞。"""
+        return self._first([w for w in order
+                            if str(self.answers.get(w, {}).get("forms", {}).get("perf") or "").startswith(("hat ", "ist "))],
+                           "完成式以 hat 或 ist 開頭")
 
     def wrong_gender(self, w):
         return next(g for g in ("m", "f", "n") if g not in self.answers[w]["gender"])
 
     def wrong_perf(self, w):
         p = self.answers[w]["forms"]["perf"]
-        return ("ist " + p[4:]) if p.startswith("hat ") else ("hat " + p.split(" ", 1)[-1])
+        return ("ist " + p[4:]) if p.startswith("hat ") else ("hat " + p[4:])
+
+    def test_pickers_skip_unusable(self):
+        """合成資料（不用答案檔）：挑字函式跳過做不出錯值的字；沒有可用的字時是清楚的斷言，不是當掉。"""
+        self.answers = {"Aa": {"gender": ["m", "f", "n"], "plural": None},
+                        "Bb": {"gender": ["f"], "plural": "Bbs"},
+                        "cc": {"forms": {"perf": None}}, "dd": {"forms": {"perf": "ist gedd"}}}
+        order = ["Aa", "Bb", "cc", "dd"]
+        self.assertEqual(self.pick_gender_noun(order), "Bb")
+        self.assertEqual(self.pick_plural_noun(order), "Bb")
+        self.assertEqual(self.pick_perf_verb(order), "dd")
+        self.assertEqual(self.wrong_perf("dd"), "hat gedd")
+        with self.assertRaisesRegex(AssertionError, "複數是字串"):
+            self.pick_plural_noun(order, exclude=("Bb",))
 
     def test_sample_structure_and_truncation(self):
         out = synth_from_sample(self.rnd, self.answers)
@@ -709,7 +738,9 @@ class TestSample(Base):
         self.assertEqual(res["fields"]["forms.pret"]["total"], 25)
         self.assertEqual(res["verbs"]["total"], 25)
         by = {e["word"]: e for e in out}
-        gw, pw, vw = self.pick_words(order)
+        gw = self.pick_gender_noun(order)
+        pw = self.pick_plural_noun(order, exclude=(gw,))
+        vw = self.pick_perf_verb(order)
         by[gw]["senses"][0]["gender"] = [self.wrong_gender(gw)]
         by[vw]["senses"][0]["forms"]["perf"] = self.wrong_perf(vw)
         by[pw]["senses"][0]["plural"] = self.answers[pw]["plural"] + "x"
@@ -725,7 +756,7 @@ class TestSample(Base):
         """answers 子命令預設不把答案印到畫面（公開 repo 的執行紀錄誰都看得到）。"""
         out = synth_from_sample(self.rnd, self.answers)
         order = [r["word"] for r in self.rnd["words"]]
-        hw = self.pick_words(order, min_len=7)[0]
+        hw = self.pick_gender_noun(order, min_len=7)        # 長一點的字：不會碰巧出現在統計輸出裡
         {e["word"]: e for e in out}[hw]["senses"][0]["gender"] = [self.wrong_gender(hw)]
         with tempfile.TemporaryDirectory() as d:
             p, j, m = (os.path.join(d, x) for x in ("o.json", "r.json", "r.md"))

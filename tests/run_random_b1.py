@@ -15,7 +15,7 @@
   3. 不重複收批、不漏批：進度檔的批數、collected、commit 沒有重複；輸出都從 main 移走；判定 pass 的筆數剛好是階段數。
   4. 通知不重複：除非注入了「建立通知但回報失敗」，同一種標題最多 1 張；最後一定有 [B1] 全部完成（除非開通知一直失敗）。
   5. 每次提交的進度檔都只有白名單欄位；收尾之後 state.json 留著、工作目錄乾淨。
-執行（在 de-words/a4/ 底下）：python3 -I tests/run_random_b1.py [次數，預設 100]
+執行（在 repo 根目錄）：python3 -I tests/run_random_b1.py [次數，預設 100]
 """
 import contextlib
 import io
@@ -238,6 +238,9 @@ def report(results):
 
 
 if __name__ == "__main__":
+    if not os.path.exists(X.ANSWERS):                      # 和 run_b1.py 一樣：缺答案檔是前置條件不符，不是隨機測試失敗
+        print("沒有答案檔（答案檔不進公開 repo），不能跑。請在不公開的環境設定 DE_ANSWERS=<答案檔路徑>。")
+        sys.exit(2)
     n = int(sys.argv[1]) if len(sys.argv) > 1 else 100
     t = time.time()
     with ProcessPoolExecutor(max_workers=max(1, min(4, os.cpu_count() or 1))) as ex:

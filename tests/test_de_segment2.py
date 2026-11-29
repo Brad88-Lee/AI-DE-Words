@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """A4 第 ② 段的單元測試：de_issue、de_apply、de_validate、de_pcheck。規格：D0028（含「D0029 的處理」、D0030 的補定）。
 
-執行（在 de-words/a4/ 底下）：python3 -I -m unittest discover -s tests -v
+執行（在 repo 根目錄）：python3 -I -m unittest discover -s tests -v
 - 基準檔：tests/fixtures/word/T9001.json（輪次檔）、T9001A.json（正規化 A）、T9001B.json（20 筆 issue，涵蓋每種狀態）、
   T9001C.json（決定檔）、T9001{A,B,C}_done.md（回報檔）；預期輸出 T9001P.json、T9001F.json、T9001P_check.json（逐位元比對）。
 - 測試名稱裡的 R01～R15 對應 D0029，D0030 對應複審的三個反例。

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """第 ③a 段的本機實跑（D0041 5-4）：用 T9001 模擬一整輪，含 A 失敗重作、一次短暫停與恢復、C 的救援。
 真的用命令列跑第 ①、② 段的程式；repo、PR、暫存產物都在暫存資料夾裡，跑完就刪。
-印出每一步的結果、jobs.md、最後的 state.json、F 後寫出的檔。在真的 GitHub 上跑要等 A5、A6。
-執行（在 de-words/a4/ 底下）：python3 -I tests/run_segment3a.py
+印出每一步的結果、jobs.md、最後的 state.json、F 後寫出的檔。在真的 GitHub 上跑要等 A6。
+執行（在 repo 根目錄）：python3 -I tests/run_segment3a.py
 """
 import os
 import sys

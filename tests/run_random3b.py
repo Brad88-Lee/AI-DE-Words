@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """第 ③b 段的隨機失敗測試，跑滿 200 次（D0052 6-3；亂數種子固定，失敗時印出種子與注入的位置）。
 一次約 5～8 秒，兩個程序並行約 10～15 分鐘。單元測試裡只跑前 DE_RANDOM3B_N 次（預設 10）。
-執行（在 de-words/a4/ 底下）：python3 -I tests/run_random3b.py [次數]
+執行（在 repo 根目錄）：python3 -I tests/run_random3b.py [次數]
 """
 import os
 import sys

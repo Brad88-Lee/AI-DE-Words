@@ -1,3 +1,9 @@
 .steward_tx/
 __pycache__/
 *.pyc
+
+# 保險：標準答案檔與對答案報告不進這個公開 repo（應放在檢出之外的私有資料夾）
+*answers*
+private/
+ans.json
+ans.md

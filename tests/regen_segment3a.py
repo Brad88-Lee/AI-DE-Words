@@ -2,7 +2,7 @@
 """重產第 ③a 段的預期輸出（tests/fixtures/seg3a/expected/）：照 seg3a_env.scenario_54 跑 T9001 一整輪，把 F 後寫出的八種檔存下來。
 規則檔、paradigm、T9001 的基準檔、或 de_round.py 的輸出格式改了之後才需要跑；跑完一定要逐筆看 git diff，確認每個差異都是預期的，再提交。
 （de_files.csv 記的是各檔的 sha256，P_check 含 P_CHECK_ID，所以規則檔一改這兩處就會跟著變。）
-執行（在 de-words/a4/ 底下）：python3 -I tests/regen_segment3a.py
+執行（在 repo 根目錄）：python3 -I tests/regen_segment3a.py
 """
 import os
 import sys

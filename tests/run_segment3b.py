@@ -2,7 +2,7 @@
 """第 ③b 段的本機實跑（D0052 6-2）：T9001 一整輪，用真的 git（本機的空遠端）、假的 gh，照 workflow 的步驟用命令列跑。
 中途塞一次喚醒失敗（看門狗補喚醒）、一次逾時、一次推送被拒（看門狗重新觸發）。
 印出每個事件對 GitHub 做了哪些事（只列會改東西的呼叫）、main 上的提交、最後的 Issue 與工作目錄的狀態。
-在真的 GitHub 上跑要等 A5、A6。執行（在 de-words/a4/ 底下）：python3 -I tests/run_segment3b.py
+在真的 GitHub 上跑要等 A6。執行（在 repo 根目錄）：python3 -I tests/run_segment3b.py
 """
 import os
 import sys

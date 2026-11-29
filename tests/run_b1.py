@@ -9,7 +9,7 @@
   V7 第 1 遍：沒交（timeout_limit）→ 不算分，補跑
   V5 第 2 遍、V8 第 1 遍：改錯幾格、佔位
 最後印出每個做法的分數、名單、花了幾個事件與幾秒；有任何一項不符就結束碼 1。
-在真的 GitHub 上跑要等 A5、A6。執行（在 de-words/a4/ 底下）：python3 -I tests/run_b1.py
+在真的 GitHub 上跑要等 A6。執行（在 repo 根目錄）：python3 -I tests/run_b1.py
 """
 import json
 import os
@@ -68,7 +68,7 @@ def batch_of(pr, rid):
 
 def main():
     if not os.path.exists(X.ANSWERS):
-        print("沒有答案檔（答案檔不進公開 repo），不能跑。")
+        print("沒有答案檔（答案檔不進公開 repo），不能跑。請在不公開的環境設定 DE_ANSWERS=<答案檔路徑>。")
         return 2
     t0 = time.time()
     env = X.B1Env()

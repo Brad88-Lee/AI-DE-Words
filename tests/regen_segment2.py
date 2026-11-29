@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """重產第 ② 段的預期輸出（T9001P.json、T9001F.json、T9001P_check.json）。
 規則檔、paradigm、基準檔改了之後才需要跑；跑完一定要逐筆看 git diff，確認每個差異都是預期的，再提交。
-執行（在 de-words/a4/ 底下）：python3 -I tests/regen_segment2.py
+執行（在 repo 根目錄）：python3 -I tests/regen_segment2.py
 """
 import json
 import os

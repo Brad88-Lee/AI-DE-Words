@@ -58,13 +58,13 @@ python3 -I scripts/de_check_word.py check word/W0001A.json word/W0001.json --sta
     --paradigm de_paradigm.json --index de_word_index.json --rounds-dir word/ --used-emoji de_used_emoji.txt \
     --json W0001A_check.json --out word_log/W0001A_check.md
 
-# 對答案（結果含標準答案，預設只印統計）
-python3 -I scripts/de_check_word.py answers T0001A.json <答案檔> --round b1/de_sample_100.json \
-    --json ans.json --out ans.md
+# 對答案（報告含標準答案與逐字對錯：答案檔與報告都放在這個檢出之外、不公開的資料夾；預設只印統計）
+python3 -I scripts/de_check_word.py answers T0001A.json <私有資料夾>/答案檔.json --round b1/de_sample_100.json \
+    --json <私有資料夾>/ans.json --out <私有資料夾>/ans.md
 
 # 測試（答案檔不進 repo：沒設 DE_ANSWERS 時，要答案檔的 34 項會跳過）
 python3 -I -m unittest discover -s tests -v
-DE_ANSWERS=<答案檔路徑> python3 -I -m unittest discover -s tests -v     # 有答案檔：全部都跑
+DE_ANSWERS=<私有資料夾>/答案檔.json python3 -I -m unittest discover -s tests -v     # 有答案檔：全部都跑（答案檔不要放進這個檢出）
 
 # 校準（輪次檔由 de_chunk.py 從字表切出，字表不進公開 repo）
 python3 -I scripts/de_calibrate_given.py <輪次檔資料夾> --paradigm de_paradigm.json
@@ -126,7 +126,7 @@ python3 -I scripts/de_calibrate_given.py <輪次檔資料夾> --paradigm de_para
 
 ## 第 ② 段：套用與 B、C 階段檢查
 
-規格：`de-words/D0028`（第 1～6 點＋「D0029 的處理」，D0030 補定 R08、R09、R11）。每支命令都要給齊輪次檔與四個資料檔（`--paradigm`、`--index`、`--rounds-dir`、`--used-emoji`），缺了結束碼 2。
+規格：`D0028`（第 1～6 點＋「D0029 的處理」，D0030 補定 R08、R09、R11）。每支命令都要給齊輪次檔與四個資料檔（`--paradigm`、`--index`、`--rounds-dir`、`--used-emoji`），缺了結束碼 2。
 
 ```
 DATA="--paradigm de_paradigm.json --index de_word_index.json --rounds-dir word/ --used-emoji de_used_emoji.txt"
@@ -168,7 +168,7 @@ python3 -I scripts/de_validate.py c W0001A_norm.json word/W0001B.json word/W0001
 
 ## 第 ③a 段：總管主流程
 
-規格：`de-words/D0041`（第 1～5 點＋「D0042 的處理」「D0043 的處理」）。GitHub Actions 只負責 git／gh，所有判斷都在 `de_steward.py`。
+規格：`D0041`（第 1～5 點＋「D0042 的處理」「D0043 的處理」）。GitHub Actions 只負責 git／gh，所有判斷都在 `de_steward.py`。
 本段只做到 `actions.json`；shell、workflow、看門狗、逾時檢查的時鐘入口在第 ③b 段與 A5。
 
 ```
@@ -252,7 +252,7 @@ python3 -I tests/run_segment3a.py
 
 ## 第 ③b 段：收尾、時鐘、看門狗、自我觸發
 
-規格：`de-words/D0052`（第 0 節九條運作假設、第 1～6 點）；寫程式時另外定的做法在 `de-words/D0059`。
+規格：`D0052`（第 0 節九條運作假設、第 1～6 點）；寫程式時另外定的做法在 `D0059`。
 **不改第 ③a 段的程式**：時鐘只呼叫 `on_timeout`、`on_resume_due`、`pause_for`、`record_issue`（都給 `actions_path` 或由本段提交），不自己改 `state.json` 的欄位。
 
 ```
@@ -307,9 +307,9 @@ python3 -I tests/run_random3b.py
 12. **時間**：台北時區、含時區、到秒的格式傳給 `--now`；在排到（拿到共用的群組）之後才取，同一個事件的每一步用同一個值。（原本的「確認晚於 `updated_at`、相同或倒退就重取」是為身分記號加的，D0064 R12 之後不需要。）Python 一律 `-I`；要先裝 `emoji`。
 13. **草稿 PR 不處理**（PR 事件在 yml 擋掉；`pr-gate` 也會擋）。
 14. 執行失敗時開 `[總管失敗]` Issue 的步驟（照英文版）。`de_finish.py` 結束碼 1 時也要開：D0062 之後，通知開不成時只靠這一步讓人知道。
-15. `.steward_tx/` 放進 `.gitignore`（同 ③a）。
+15. `.steward_tx/` 放進 `.gitignore`（同 ③a；A5 第 ① 段已加）。
 
-要 A5、A6 在真的 GitHub 上確認的：
+要 A6 在真的 GitHub 上確認的（A5 只做本機驗得到的）：
 
 16. `queue: max` 實際寫進 yml 跑一次；不可用就回頭把 4-2 改成只通知。
 17. 用量：Actions 權杖每個 repo 每小時 1,000 次 REST（總管與看門狗共用）；A6 看實際用掉多少。
@@ -320,7 +320,7 @@ python3 -I tests/run_random3b.py
 
 ## 第 ④ 段：B1 測試流程（單字版型試跑與比較）
 
-規格：`de-words/D0067`（第 3 版，第 0 節十二條運作假設）；實作的開場提示是 `D0073`。
+規格：`D0067`（第 3 版，第 0 節十二條運作假設）；實作的開場提示是 `D0073`。
 **總管多三個改動**（`de_steward.py`、`de_round.py`）：輪次檔檔頭的 `stages`（`"A"` 只跑 A 的輪次）、人工動作 `skip`、晚到的測試交付（那一輪已結束、PR 才來）不處理。**測試收尾後 `state.json` 留著；測試期間不要用 `redo`。** B1 測試進行中（進度檔在、還沒 `finished`），`continue` 不能由人帶 `--last-round`（結束碼 2；切批由指揮程式負責，D0075 B02），不帶的 `continue` 照常可用。
 
 ```
@@ -338,6 +338,7 @@ python3 -I scripts/de_b1_next.py advance --repo . --now $NOW --plan b1/de_b1_pla
 python3 -I scripts/de_b1_report.py report --repo <檢出> --plan … --sample … --answers … --out-dir <私有資料夾> [--detail]
 # 測試與實跑
 python3 -I -m unittest discover -s tests -p "test_de_b1.py"     # 約 3 分鐘
+# 下面兩支要答案檔：只在不公開的環境跑，先設 DE_ANSWERS=<私有資料夾>/答案檔.json；沒設時印出原因、結束碼 2
 python3 -I tests/run_b1.py                                       # 約 1 分鐘
 python3 -I tests/run_random_b1.py [次數]                         # 預設 100 次，約 8～10 分鐘
 ```
@@ -364,7 +365,7 @@ python3 -I tests/run_random_b1.py [次數]                         # 預設 100 
 
 ### 這一版沒有的（第 ④ 段）
 
-- 沒在真的 GitHub 上跑：沒有 workflow、沒有真的 AI 交付；A5、A6 才驗。本機只有真的 git、假的 `gh`、合成的交付。
+- 沒在真的 GitHub 上跑：沒有 workflow、沒有真的 AI 交付；A6 才驗（A5 只做本機驗得到的）。本機只有真的 git、假的 `gh`、合成的交付。
 - 沒測到：AI 會不會在 prompt 內等待（V7、V8 的可行性）、真正的中文品質、真的用量。
 - 計分規則不防刻意操縱；不驗 AI 有沒有去看舊的 PR、分支、歷史（運作假設 8、12）。
 - 正確性可能沒有鑑別度（樣本是常用字，8 個做法都接近 100% 時，名次由完整與穩定、估算用量決定）。
@@ -373,4 +374,4 @@ python3 -I tests/run_random_b1.py [次數]                         # 預設 100 
 ## 這一版沒有的（A5）
 
 - workflow（`de_steward.yml`、`de_watchdog.yml`、時鐘、B1 的 `start`／`advance` 表單）：A5 第 ③ 段。這裡只列上面的清單，不附 yml 範例（沒跑過的 yml 看起來像能用，反而危險）。
-- 在真的 GitHub 上跑（A5、A6）。實跑只有本機模擬（真的 git、假的 `gh`）。
+- 在真的 GitHub 上跑（A6）。實跑只有本機模擬（真的 git、假的 `gh`）。
