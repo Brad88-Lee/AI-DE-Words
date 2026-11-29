@@ -22,7 +22,7 @@
 ## 三、交付
 
 1. 分支名稱固定：A 是 `claude/<輪次>-A`，C 是 `claude/<輪次>-C`（例如 `claude/W0001-A`、`claude/T0001-C`），不要加其他字，也不要改用別的名稱。從最新的 `main` 建這個分支。推送一律寫完整的目的地：`git push origin HEAD:refs/heads/<分支>`。推送被拒（遠端已經有同名的分支）時，照順序做：
-   - 先查有沒有**開著的** PR 是從這個分支開的（`gh pr list --head <分支> --state open`，或用 GitHub 工具查；只看有沒有，不看內容）。有：那是總管還沒處理的交付，停下，回報「無待辦」，不推、不開 PR。查不出來（沒有工具、查詢失敗）也停下。
+   - 先查有沒有**開著的** PR 是從這個分支開的（`gh api "repos/{owner}/{repo}/pulls?state=open&head={owner}:<分支>" -q length`，`{owner}`、`{repo}` 照寫、`gh` 會自己填；印 0 是沒有，1 以上是有。不要用 `gh pr list`：它走 GraphQL，雲端環境可能被擋。沒有 `gh` 就用 GitHub 工具查同樣的事；只看有沒有，不看內容）。有：那是總管還沒處理的交付，停下，回報「無待辦」，不推、不開 PR。查不出來（沒有工具、查詢失敗）也停下。
    - 沒有開著的 PR：只看那個分支最後一個提交的 sha 與時間，不看內容（`git fetch origin refs/heads/<分支>`，再 `git log -1 --format='%H %cI' FETCH_HEAD`）。
      - 超過 30 分鐘：是之前的執行留下的，用 `git push --force-with-lease=refs/heads/<分支>:<那個 sha> origin HEAD:refs/heads/<分支>` 蓋過去，再繼續做。這個命令也被拒（剛好有人推了新的提交）就停下。
      - 30 分鐘內：可能有另一個執行正在做，停下：不推、不開 PR。
