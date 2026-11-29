@@ -189,7 +189,7 @@ python3 -I tests/run_segment3a.py
 
 - `pr.json`：`{"number", "head_repo", "base_repo", "head_sha", "files": [改到的路徑…]}`；`number`、`head_sha` 一定要有。`pr/` 是 PR head 的檢出，只當資料讀。
 - 結束碼：0＝完成；2＝用法或環境錯誤（含 `state.json` 讀不到或欄位不齊、程式內部錯誤；只有 stderr 一行）。**結束碼不是 0 時外面不能提交。**
-- 寫入出錯時自己還原（D0046 B02）：一次事件要動的檔（含 `state.json`、`jobs.md`、`--actions` 指的檔）先在 `.steward_tx/` 備份，任何一步丟出錯誤就全部還原，所以結束碼 2 時工作目錄和執行之前相同。程序被**強制結束**（來不及還原）不在這個範圍（D0048 B06）：`.steward_tx/journal.json` 會留著，之後每個入口都拒絕執行（結束碼 2）；照下面的運作假設，這種工作目錄與當時的 `actions.json` 整個丟棄、從已提交的版本重跑。`.steward_tx/` 不能提交（A5 要放進 `.gitignore`）。
+- 寫入出錯時自己還原（D0046 B02）：一次事件要動的檔（含 `state.json`、`jobs.md`、`--actions` 指的檔）先在 `.steward_tx/` 備份，任何一步丟出錯誤就全部還原，所以結束碼 2 時工作目錄和執行之前相同。程序被**強制結束**（來不及還原）不在這個範圍（D0048 B06）：`.steward_tx/journal.json` 會留著，之後每個入口都拒絕執行（結束碼 2）；照下面的運作假設，這種工作目錄與當時的 `actions.json` 整個丟棄、從已提交的版本重跑。`.steward_tx/` 不能提交（已放進 `.gitignore`，A5 第 ① 段）。
 - 同一個 PR 的同一版（`number`＋`head_sha`）只判定一次（D0046 B04、D0048 B07）：第 1、2、3 類與通過都記進 `metrics/de_prs.csv`（`round,stage,pr,head_sha,verdict,at`；只增不減、換輪也不清），之後再出現一律第 1 類（只補關 PR）。被拒絕過的 PR 要推新的 commit 或開新的 PR 才會再被看。不記的只有：`ignored`、`halt`（留著等 `continue` 重新驗證）、被拒絕套用的。停止時留著的那個 PR 重播時不處理（`ignored`）；`redo` 作廢它時記成 `head_sha` 是 `*`（整個 PR 不再看）。
 - **沒有「先驗證、之後再拿結果來套用」的入口**（D0048 B05）：`process-pr` 驗證完緊接著套用，`result.json` 只是紀錄。`_validate_pr`、`_apply_result` 是它的兩個內部步驟（測試會分開呼叫），不是對外的介面。
 - **運作假設**（規格的適用範圍，超出的情況不保證）：① 一次只處理一個事件，每個事件從 main 已提交的版本開始；② 結束碼不是 0 或程序被強制結束時，外面不提交，工作目錄與 `actions.json` 整個丟棄——`actions.json` 只在結束碼 0 時有效，外面每次執行給新的路徑；③ `--work`、`result.json`、`actions.json` 在 AI 寫不到的地方。
@@ -315,7 +315,7 @@ python3 -I tests/run_random3b.py
 17. 用量：Actions 權杖每個 repo 每小時 1,000 次 REST（總管與看門狗共用）；A6 看實際用掉多少。
 18. 自我觸發真的會啟動、喚醒 Issue 真的叫得醒 Claude。
 19. AI（Claude、Codex）不是用這個 repo 的 Actions 權杖做事（名額紀錄只認 `github-actions[bot]`）。
-20. **用 Actions 權杖留的留言，REST 回的 `user.login` 是不是 `github-actions[bot]`**：官方文件沒有明文；D0060 查到 `actions/github-script` 用預設權杖留的留言是這個值。本機的假 `gh` 照這個回；A5、A6 用這個 repo 的權杖確認一次。
+20. **用 Actions 權杖留的留言，REST 回的 `user.login` 是不是 `github-actions[bot]`**：官方文件沒有明文；D0060 查到 `actions/github-script` 用預設權杖留的留言是這個值。本機的假 `gh` 照這個回；A6 用這個 repo 的權杖確認一次。
 21. `gh api` 失敗時 stderr 有 `(HTTP 數字)`（用來判斷 404、410、422 不重試；讀不到就照一般失敗重試，不影響正確性）。D0060 查 GitHub CLI 原始碼：有 `gh: 訊息 (HTTP NNN)`，也有 `gh: HTTP NNN` 的寫法（後者讀不到狀態碼，照一般失敗重試）。
 
 ## 第 ④ 段：B1 測試流程（單字版型試跑與比較）

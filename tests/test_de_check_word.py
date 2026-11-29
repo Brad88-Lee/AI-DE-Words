@@ -689,9 +689,11 @@ class TestSample(Base):
                             and self.answers[w]["plural"]], "複數是字串")
 
     def pick_perf_verb(self, order):
-        """完成式以 hat 或 ist 開頭、可以換助動詞的動詞。"""
-        return self._first([w for w in order
-                            if str(self.answers.get(w, {}).get("forms", {}).get("perf") or "").startswith(("hat ", "ist "))],
+        """完成式以 hat 或 ist 開頭、可以換助動詞的動詞（forms 可能是 null 或不是物件，先確認）。"""
+        def perf(w):
+            f = (self.answers.get(w) or {}).get("forms")
+            return f.get("perf") if isinstance(f, dict) else None
+        return self._first([w for w in order if isinstance(perf(w), str) and perf(w).startswith(("hat ", "ist "))],
                            "完成式以 hat 或 ist 開頭")
 
     def wrong_gender(self, w):
@@ -705,8 +707,8 @@ class TestSample(Base):
         """合成資料（不用答案檔）：挑字函式跳過做不出錯值的字；沒有可用的字時是清楚的斷言，不是當掉。"""
         self.answers = {"Aa": {"gender": ["m", "f", "n"], "plural": None},
                         "Bb": {"gender": ["f"], "plural": "Bbs"},
-                        "cc": {"forms": {"perf": None}}, "dd": {"forms": {"perf": "ist gedd"}}}
-        order = ["Aa", "Bb", "cc", "dd"]
+                        "bb": {"forms": None}, "cc": {"forms": {"perf": None}}, "dd": {"forms": {"perf": "ist gedd"}}}
+        order = ["Aa", "Bb", "bb", "cc", "dd"]                  # bb、cc 排在有效的 dd 前面
         self.assertEqual(self.pick_gender_noun(order), "Bb")
         self.assertEqual(self.pick_plural_noun(order), "Bb")
         self.assertEqual(self.pick_perf_verb(order), "dd")
