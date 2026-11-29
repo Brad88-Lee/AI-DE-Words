@@ -17,22 +17,25 @@
 
 - 只讀 prompt 列出的檔，加上 `state.json`、這一份、`scripts/`（只在自檢時執行，不用讀內容）。
 - 自檢命令裡列的資料檔（`de_paradigm.json`、`--rounds-dir word/` 等）由程式讀，你不用讀。
-- 不看別的 PR（包含已關閉的）、別的分支（第三節第 1 點看同名分支最後一個提交的時間除外）、git 的歷史紀錄、`attempts/`（失敗報告除外）、`metrics/` 底下的檔、別的輪次的輸出。
+- 不看別的 PR（包含已關閉的）、別的分支（第三節第 1 點除外：只看同名分支有沒有開著的 PR，以及它最後一個提交的 sha 與時間）、git 的歷史紀錄、`attempts/`（失敗報告除外）、`metrics/` 底下的檔、別的輪次的輸出。
 
 ## 三、交付
 
-1. 分支名稱固定：A 是 `claude/<輪次>-A`，C 是 `claude/<輪次>-C`（例如 `claude/W0001-A`、`claude/T0001-C`），不要加其他字，也不要改用別的名稱。從最新的 `main` 建這個分支再推。遠端已經有同名的分支（推送被拒）時，只看它最後一個提交的時間，不看內容（`git fetch origin <分支>`，再 `git log -1 --format=%cI FETCH_HEAD`）：
-   - 超過 30 分鐘：是之前沒做完的執行留下的，用 `git push --force-with-lease=<分支>:<FETCH_HEAD 的 sha>` 蓋過去，再繼續做。
-   - 30 分鐘內：可能有另一個執行正在做，停下：不開 PR、不推任何東西。
+1. 分支名稱固定：A 是 `claude/<輪次>-A`，C 是 `claude/<輪次>-C`（例如 `claude/W0001-A`、`claude/T0001-C`），不要加其他字，也不要改用別的名稱。從最新的 `main` 建這個分支。推送一律寫完整的目的地：`git push origin HEAD:refs/heads/<分支>`。推送被拒（遠端已經有同名的分支）時，照順序做：
+   - 先查有沒有**開著的** PR 是從這個分支開的（`gh pr list --head <分支> --state open`，或用 GitHub 工具查；只看有沒有，不看內容）。有：那是總管還沒處理的交付，停下，回報「無待辦」，不推、不開 PR。查不出來（沒有工具、查詢失敗）也停下。
+   - 沒有開著的 PR：只看那個分支最後一個提交的 sha 與時間，不看內容（`git fetch origin refs/heads/<分支>`，再 `git log -1 --format='%H %cI' FETCH_HEAD`）。
+     - 超過 30 分鐘：是之前的執行留下的，用 `git push --force-with-lease=refs/heads/<分支>:<那個 sha> origin HEAD:refs/heads/<分支>` 蓋過去，再繼續做。這個命令也被拒（剛好有人推了新的提交）就停下。
+     - 30 分鐘內：可能有另一個執行正在做，停下：不推、不開 PR。
    其他情況不要 force push。
 2. 只能新增或修改這個階段的兩個檔：
    - A：`word/<輪次>A.json`、`word_log/<輪次>A_done.md`
    - C：`word/<輪次>C.json`、`word_log/<輪次>C_done.md`
    PR 裡多了任何其他檔（自檢的報告、暫存檔），PR 會被關掉、要重新叫你。
-3. **先推一次、之後定時推**：建好分支先推一個空提交（`git commit --allow-empty -m "開始 <輪次> <階段>"`），再開始做。之後大約每 15 分鐘、以及分段做時每做完一段（prompt 第一節），就把目前的進度提交並推到分支，但**不要開 PR**。看門狗看分支有沒有新提交來判斷你還在做；太久沒推，會再叫一個執行來做。全部做完、自檢之後，開**一個** PR 到 `main`。
+3. **先推一次、之後定時推**：建好分支先推一個空提交（`git commit --allow-empty -m "開始 <輪次> <階段> $(date -u +%Y%m%dT%H%M%SZ)-$RANDOM$RANDOM"`；後面的時間與亂數讓每一次執行的提交都不一樣），再開始做。之後大約每 15 分鐘、以及分段做時每做完一段（prompt 第一節），就把目前的進度提交並推到分支，但**不要開 PR**。看門狗看分支有沒有新提交來判斷你還在做；太久沒推，會再叫一個執行來做。全部做完、自檢之後，開**一個** PR 到 `main`。
 4. 不開草稿 PR（總管不處理草稿，等於沒交）。
-5. 做不完也要開 PR，不要靜靜結束；回報檔的 `GATE` 照 prompt 寫的寫。
+5. 做不完也要開 PR，不要靜靜結束（第 7 點的情況除外）；回報檔的 `GATE` 照 prompt 寫的寫。
 6. 重作（`attempt` 變大、`last_failure_report` 有值）時，從最新的 `main` 開始、開新的 PR；被拒絕過的 PR 不會再被看。
+7. 開 PR 之前再確認一次派工：`git fetch origin main`，再 `git show FETCH_HEAD:state.json`。`round`、`stage`、`attempt` 有任何一個和開工時讀到的不同，或 `status` 不是 `waiting`：這一次派工已經結束，停下、不開 PR；新的派工會另外叫執行來做。
 
 ## 四、不要做的事
 

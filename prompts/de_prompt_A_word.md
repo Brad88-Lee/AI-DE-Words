@@ -86,7 +86,7 @@
 ## 四、德語規則
 
 - **詞性**：只能用 n. v. adj. adv. prep. conj. pron. det. num. part. interj. phr. affix 這 13 類，照 Duden。形容詞當副詞用（gut schlafen、langsam gehen 這種）不另標 adv.，只有另有獨立副詞義時才標。ja、bitte、danke 這類標 part.。常見而且重要的詞性不可漏列；不常見、勉強的不要為了湊數而列。
-- **大小寫**：小寫的詞條不得有 n.；大寫的單字詞條不得有 v.、adj.、adv.（可以是 n.、affix、interj.，以及敬稱 Sie、Ihr、Ihnen）。
+- **大小寫**：小寫的單字詞條不得有 n.；大寫的單字詞條不得有 v.、adj.、adv.（可以是 n.、affix、interj.，以及敬稱 Sie、Ihr、Ihnen）。多字詞條不受這兩條限制。
 - **冠詞類字**（mein、dieser、kein…）：意思相同只立一個 det. 義項，代名詞用法寫進 `note`；der、die、das、ein 這類意思不同才分開。`hints.pos` 同時有 det. 與 pron. 時，不要照提示拆。
 - **多字詞條**：以動詞為核心、會變化的標 v.（`forms` 寫整段，例如 spazieren gehen → `geht spazieren`、`ging spazieren`、`ist spazieren gegangen`；不寫 `sep`）；不變化的固定用語才標 phr.。本身是複數的多字名詞（blonde Haare 這種）：`plural_only: true`、`gender: []`、`plural: null`。
 - **頭尾帶連字號的詞條**（前綴、後綴）只能有 affix 義項，affix 也只能用在這種詞條。affix、phr.、conj. 等只有 `pos`、`zh`、`note`。
@@ -107,7 +107,7 @@
 - **`comp`、`sup`**：可比較的形容詞都要填；`sup` 寫「am …sten」（am schnellsten）。不可比較的兩個都寫 null。**`attr`**：定語的字幹不同才填（hoch → hoh）。**`indecl`**：lila、rosa 這類不變化的形容詞才寫 true。
 - **`parts`、`parts_form`**：只用於複合字（兩個以上的獨立字，或字表裡的前後綴＋字），兩個都填或都不填，長度相同、至少 2 個。衍生字、前綴動詞不填（kennenlernen 這種由兩個字組成的動詞可以填）。
   - `parts` 寫組成字的**原形詞條**（Wörterbuch → `["Wort","Buch"]`；前綴詞條帶連字號：`["Lieblings-","Farbe"]`）。
-  - `parts_form` 寫字裡實際的切分，串起來要等於詞條（不分大小寫）：`["Wörter","buch"]`、`["Lieblings","farbe"]`。
+  - `parts_form` 寫字裡實際的切分，串起來要等於詞條（不分大小寫）：`["Wörter","buch"]`、`["Lieblings","farbe"]`。詞條裡有連字號時，連字號留在前一段的尾端（X-Y 寫成 `["X-","Y"]`）。
   - 字義不是相加的，`note` 寫「字面：手＋鞋」這種說明。沒把握怎麼拆就兩個都不填。
 - **`note`**：中文，60 字以內，自己寫。
 - **國名、語言、國籍**：`gender` 照 Duden，`plural` 寫 null。
