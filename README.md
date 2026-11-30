@@ -2,7 +2,7 @@
 
 德語版「My First Words」單字資料的自動生成流程（A1～B1，5,566 詞條）。
 
-**狀態：骨架第 ① 段（程式、測試、資料檔）。workflow 與 prompt 還沒放，這個 repo 目前不會自己跑任何東西。**
+**狀態：骨架第 ② 段（程式、測試、資料檔、A／B／C 的 prompt、`CLAUDE.md`、`AGENTS.md`）。workflow 還沒放，這個 repo 目前不會自己跑任何東西。**
 
 | 位置 | 內容 |
 |---|---|
@@ -13,6 +13,8 @@
 | `de_word_index.json` | 全部詞條與級別（給檢查程式查） |
 | `de_used_emoji.txt` | 已用過的 emoji（目前是空的） |
 | `docs/de_pipeline.md` | 操作手冊：每支命令、檔案格式、結束碼、已知限制 |
+| `prompts/` | A（生成）、B（審查）、C（決定）的 prompt |
+| `CLAUDE.md`、`AGENTS.md` | 管線排程任務的規則（Claude 做 A、C；Codex 做 B） |
 
 ## 驗證
 
