@@ -8,7 +8,7 @@
 順序（3-1、3-2）
   0. commit_message 不是 null：只把管線的路徑（COMMIT_PATHS）加進去、提交、推上 main。不 pull、不 rebase（3-1）。
      推送失敗（重試之後）→ 結束碼 2，一次 gh 都不呼叫。推送回報失敗但遠端的 main 已經是這個提交 → 當成功。
-  1. PR：留言 → 關閉 → 刪分支
+  1. PR：留言 → 關閉 → 刪分支（用 git 帶預期版本刪：分支已經換版就保留，D0097 S03）
   2. 關舊的喚醒 Issue（連同看門狗開的 [喚醒失敗]、[總管卡住]）
   3. 關舊的通知 Issue
   4. 開新的通知 Issue（不去重；開不成就是結束碼 1，由 A5 的 [總管失敗] 通知人）→ record-issue → 第二次提交並推送
@@ -123,7 +123,33 @@ class Finish:
         if self._moved(info):
             return f"PR 已經換成 {(info['head_sha'] or '')[:7]}，分支不刪"
         ref = info["head_ref"]
-        return f"{ref}：{self.gh.retry(lambda: self.gh.delete_branch(ref))}"
+        if not ref or ref == G.MAIN or ref.startswith("-") or git(self.repo, "check-ref-format", f"refs/heads/{ref}")[0] != 0:
+            raise StepFailed(f"不刪這個分支：{ref!r}")
+        expect = self.pr_sha or info["head_sha"]                 # 沒有固定版本的人工動作：用 PR 目前的版本
+        if not G.SHA_RE.match(expect or ""):
+            raise StepFailed(f"{ref}：沒有可以當預期版本的 sha，不刪")
+        return f"{ref}：{self._lease_delete(ref, expect)}"
+
+    def _lease_delete(self, ref, expect, sleep=time.sleep):
+        """git push --force-with-lease=<分支>:<預期版本> origin :<分支>（D0097 S03）：分支還停在預期版本才刪。
+        失敗時先查遠端分支（ls-remote）：已不在＝成功；已換版＝保留（不算失敗）；還在原版或查不到＝重試，
+        重試用完才算失敗。"""
+        full, sleeps = f"refs/heads/{ref}", G.retry_sleeps()
+        err = ""
+        for i in range(len(sleeps) + 1):
+            rc, _, err = git(self.repo, "push", "-q", f"--force-with-lease={full}:{expect}", "origin", f":{full}")
+            if rc == 0:
+                return "deleted"
+            rc, out, _ = git(self.repo, "ls-remote", "origin", full)
+            if rc == 0:
+                now = [ln.split()[0] for ln in out.splitlines() if ln.split()[1:] == [full]]   # 只認完全相同的名字
+                if not now:
+                    return "already"
+                if now != [expect]:
+                    return f"分支已換版（{now[0][:7]}），不刪"
+            if i < len(sleeps):
+                sleep(sleeps[i])
+        raise StepFailed(f"{ref}：刪不掉（分支還在原版）：{err}")
 
     def _close_wake_issues(self):
         prefixes = (G.WAKE_PREFIX, G.WAKE_FAIL_PREFIX, G.STUCK_PREFIX)

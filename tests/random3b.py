@@ -21,7 +21,7 @@ import seg3b_env as B     # noqa: E402
 
 SEED = 20261125
 ENDPOINTS = (r"POST repos/o/r/issues$", r"PATCH repos/o/r/issues/\d+$", r"POST repos/o/r/issues/\d+/comments$",
-             r"PATCH repos/o/r/pulls/\d+$", r"GET repos/o/r/pulls/\d+$", r"DELETE repos/o/r/git/refs/",
+             r"PATCH repos/o/r/pulls/\d+$", r"GET repos/o/r/pulls/\d+$",
              r"GET repos/o/r/issues$", r"GET repos/o/r/issues/\d+/comments$", r"/dispatches$")
 
 
@@ -42,9 +42,12 @@ def inject(env, rng):
         plan = {1: "fail"}
     elif x < 0.36:                                 # 第一次推送成功，記回 Issue 的第二次推送（含重試）全部失敗 → 結束碼 1
         plan = {k: "fail" for k in (2, 3, 4, 5)}
-    if plan:
-        env.wrap_git(**{str(k): v for k, v in plan.items()})
-    return {"gh": rules, "push": plan}
+    delete = {}
+    if rng.random() < 0.12:                        # 刪分支的推送（git，D0097 S03）前幾次失敗：超過重試次數就是結束碼 1
+        delete = {k: "fail" for k in range(1, rng.randint(1, 5) + 1)}
+    if plan or delete:
+        env.wrap_git(del_plan=delete, **{str(k): v for k, v in plan.items()})
+    return {"gh": rules, "push": plan, "delete": delete}
 
 
 def clear(env):

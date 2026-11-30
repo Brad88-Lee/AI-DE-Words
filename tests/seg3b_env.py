@@ -37,6 +37,17 @@ GIT_WRAPPER = '''#!{py} -I
 import json, os, subprocess, sys
 REAL, STATE = {real!r}, os.environ["FAKE_GIT_STATE"]
 args = sys.argv[1:]
+if "push" in args and any(a.startswith(":refs/heads/") for a in args):       # 刪分支的推送（D0097 S03）：另外計
+    with open(STATE, encoding="utf-8") as f:
+        st = json.load(f)
+    st["del"] = st.get("del", 0) + 1
+    mode = st.get("del_plan", {{}}).get(str(st["del"]))
+    with open(STATE, "w", encoding="utf-8") as f:
+        json.dump(st, f)
+    if mode == "fail":
+        sys.stderr.write("fake git：刪分支失敗（模擬）\\n")
+        sys.exit(1)
+    os.execv(REAL, [REAL] + args)
 if "push" in args:
     with open(STATE, encoding="utf-8") as f:
         st = json.load(f)
@@ -133,6 +144,11 @@ class Env3b:
     def remote_head(self):
         return self.g(self.remote, "rev-parse", "main")
 
+    def remote_branch(self, name):
+        """遠端（真的 git）上這個分支的 sha；不在回 None。"""
+        out = self.g(self.remote, "for-each-ref", "--format=%(objectname)", f"refs/heads/{name}")
+        return out or None
+
     def remote_log(self):
         return self.g(self.remote, "log", "--format=%s", "main").split("\n")
 
@@ -144,10 +160,12 @@ class Env3b:
         """程式內直接用的 Gh（接假的 GitHub，不等待）。"""
         return G.Gh(REPO, runner=self.fake.runner, sleep=lambda s: None, sleeps=(0, 0, 0))
 
-    def wrap_git(self, **plan):
-        """之後由 scripts/ 的程式發出的第 N 次 push：plan={N: 'fail'（沒推就回失敗）或 'lie'（推了卻回失敗）}。"""
+    def wrap_git(self, del_plan=None, **plan):
+        """之後由 scripts/ 的程式發出的第 N 次 push：plan={N: 'fail'（沒推就回失敗）或 'lie'（推了卻回失敗）}。
+        刪分支的推送（目的地是 :refs/heads/…）另外數：del_plan={N: 'fail'}（沒刪就回失敗）。"""
         with open(self.git_state, "w", encoding="utf-8") as f:
-            json.dump({"push": 0, "plan": {str(k): v for k, v in plan.items()}}, f)
+            json.dump({"push": 0, "plan": {str(k): v for k, v in plan.items()},
+                       "del": 0, "del_plan": {str(k): v for k, v in (del_plan or {}).items()}}, f)
         p = os.path.join(self.bin, "git")
         with open(p, "w", encoding="utf-8") as f:
             f.write(GIT_WRAPPER.format(py=sys.executable, real=REAL_GIT))
