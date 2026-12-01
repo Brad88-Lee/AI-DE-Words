@@ -34,6 +34,7 @@ RETRY_SLEEPS = (5, 15, 30)          # 每個動作重試的間隔（秒）；共
                                     # 例外：觸發總管的 workflow 只送一次、不重試（D0060 B01；觸發沒有去重）
 NO_RETRY = (404, 410, 422)          # 重試也不會變的回應
 MAIN = "main"
+MAIN_REF = f"refs/heads/{MAIN}"        # 抓遠端一律用完整名稱：同名標籤存在時，短名稱會解析到標籤（D0097 R01）
 STEWARD_WORKFLOW = "de_steward.yml"     # 總管的 workflow 檔名（A5 要照這個名字；可用環境變數 DE_STEWARD_WORKFLOW 改）
 WATCHDOG_WORKFLOW = "de_watchdog.yml"   # 看門狗的 workflow 檔名（同上，DE_WATCHDOG_WORKFLOW）
 BOT = "github-actions[bot]"         # Actions 權杖留言時 REST 回的 user.login（A5、A6 要在真的 GitHub 上確認）

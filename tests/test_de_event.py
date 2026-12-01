@@ -2,11 +2,14 @@
 """A5 第 ③ 段的測試（AI-TALK D0097）：scripts/de_event.py（各種事件的串接）、兩個 workflow 與腳本對得上、
 這一段順手改的三支（第 2、3 類刪分支、pr-gate 與看門狗只看目標分支是 main 的 PR、帶預期版本刪分支）。
 真的 git（本機空遠端）＋假的 gh；沒有在 GitHub 上跑（A6）。執行：python3 -I -m unittest discover -s tests"""
+import json
 import os
 import re
 import shutil
 import sys
+import tempfile
 import unittest
+from unittest import mock
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -14,6 +17,7 @@ sys.path.insert(0, os.path.join(HERE, "..", "scripts"))
 import seg3b_env as B          # noqa: E402
 import test_de_segment3b as T3  # noqa: E402  只借 WdClock（TestCase 的類別不從這裡匯入，避免重跑）
 import de_event as DE          # noqa: E402
+import de_finish as F          # noqa: E402
 import de_watchdog as W        # noqa: E402
 
 try:
@@ -196,6 +200,15 @@ class OtherEvents(Base):
         rc, out, err = self.ev("continue", "--note", "測試")
         self.assertEqual(rc, 0, out + err)
 
+    def test_values_starting_with_dashes_are_not_taken_as_options(self):
+        """R06：--note=--補記 兩層（yml → de_event → de_steward）都要過；舊寫法第二層會回 2。"""
+        rc, out, err = self.ev("continue", "--note=--補記")
+        self.assertEqual(rc, 0, out + err)
+        self.assertNotIn("expected one argument", err)
+        rc, out, err = self.ev("redo", "--stage=A", "--note=--補記")
+        self.assertEqual(rc, 0, out + err)
+        self.assertEqual(self.env.state()["stage"], "A")
+
     def test_bad_human_action_is_exit_2_without_traceback(self):
         rc, _, err = self.ev("redo")                             # redo 要 stage
         self.assertEqual(rc, 2)
@@ -234,7 +247,8 @@ class OtherEvents(Base):
         self.env.g(self.env.repo, "push", "-q", "origin", "HEAD:refs/heads/main")
         rc, out, err = self.ev("b1-advance")                     # 還沒開始：沒事
         self.assertEqual(rc, 0, out + err)
-        self.assertIn("did=False", out)
+        self.assertEqual(out.count("did=False"), 1)              # R02：第一次就沒事，不再多叫一次 advance（也不多 fetch 一次）
+        self.assertEqual(out.count("b1 advance"), 1)
 
 
 @unittest.skipUnless(ANSWERS and os.path.isfile(ANSWERS), "沒有答案檔（DE_ANSWERS）：B1 的實跑跳過")
@@ -345,19 +359,152 @@ class ResetToMain(Base):
         with self.assertRaises(DE.Stop):
             self.event().reset_to_main()
 
-    def test_second_push_failure_does_not_leak_into_next_advance(self):
-        """de_finish 第二次推送失敗（結束碼 1）之後，下一次 advance 前的重設把沒推上去的提交丟掉。"""
+    # --- R01：遠端有同名標籤時，重設不能被標籤騙走 ---
+    def tag_main(self, files):
+        """在遠端建 refs/tags/main，指向比 refs/heads/main 多一筆提交的版本。回傳標籤的 sha。"""
         env = self.env
-        env.wrap_git(**{"1": "fail", "2": "fail", "3": "fail", "4": "fail"})
-        n = env.open_pr("A")
-        sha = env.pr(n)["head_sha"]
-        before = env.remote_head()
-        rc, _, _ = self.ev("process-pr", "--pr", n, "--sha", sha, source="pr")
-        self.assertEqual(rc, 2)                                   # 第一次推送全失敗：沒有外部動作
-        self.assertEqual(env.remote_head(), before)
-        env.unwrap_git()
+        env.g(env.ai, "fetch", "-q", "origin")
+        env.g(env.ai, "checkout", "-q", "-B", "tagwork", "origin/main")
+        for name, text in files.items():
+            with open(os.path.join(env.ai, name), "w", encoding="utf-8") as f:
+                f.write(text)
+        env.g(env.ai, "add", "-A")
+        env.g(env.ai, "commit", "-q", "-m", "只在標籤上的提交")
+        env.g(env.ai, "push", "-q", "origin", "HEAD:refs/tags/main")
+        return env.g(env.ai, "rev-parse", "HEAD")
+
+    def test_same_name_tag_does_not_replace_the_branch(self):
+        env = self.env
+        branch = env.remote_head()
+        tag = self.tag_main({"local_fixture.md": "只在標籤上\n"})
+        self.assertNotEqual(tag, branch)
+        env.g(env.repo, "fetch", "-q", "origin", "main")        # 對照：短名稱會抓到標籤（沒騙到的話，這個測試什麼都沒測）
+        self.assertEqual(env.g(env.repo, "rev-parse", "FETCH_HEAD"), tag)
         self.event().reset_to_main()
-        self.assertEqual(env.g(env.repo, "rev-parse", "HEAD"), before)
+        self.assertEqual(env.g(env.repo, "rev-parse", "HEAD"), branch)
+        self.assertFalse(os.path.exists(os.path.join(env.repo, "local_fixture.md")))
+        self.assertNotEqual(env.g(env.repo, "rev-parse", "HEAD"), tag)
+        env.g(env.repo, "merge-base", "--is-ancestor", "HEAD", branch)       # 重設後的 HEAD 還是分支上的提交
+        self.assertEqual(env.g(env.remote, "rev-parse", "refs/heads/main"), branch)    # 遠端分支沒被動
+
+    def test_watchdog_reads_the_branch_state_not_the_same_name_tag(self):
+        env = self.env
+        before = env.state()
+        env.g(env.ai, "fetch", "-q", "origin")
+        env.g(env.ai, "checkout", "-q", "-B", "tagwork", "origin/main")
+        path = os.path.join(env.ai, "state.json")
+        with open(path, encoding="utf-8") as f:
+            st = json.load(f)
+        st["attempt"] = st["attempt"] + 7                          # 標籤上的 state 和分支上的不一樣
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(st, f)
+        env.g(env.ai, "commit", "-q", "-am", "標籤上的 state")
+        env.g(env.ai, "push", "-q", "origin", "HEAD:refs/tags/main")
+        got = W.Ops(env.gh(), repo=env.repo, log=lambda m: None).read_state()
+        self.assertEqual(got["attempt"], before["attempt"])
+        self.assertEqual(got, before)
+
+    def test_no_script_fetches_main_by_its_short_name(self):
+        """scripts/ 裡抓遠端、讀 main 的地方都要用完整名稱（refs/heads/main）。"""
+        bad = []
+        for name in sorted(os.listdir(os.path.join(ROOT, "scripts"))):
+            if not name.endswith(".py"):
+                continue
+            with open(os.path.join(ROOT, "scripts", name), encoding="utf-8") as f:
+                for i, line in enumerate(f, 1):
+                    if line.lstrip().startswith("#"):
+                        continue
+                    if re.search(r'"fetch"[^)\n]*"origin"[^)\n]*(?:"main"|G\.MAIN\b(?!_REF))', line) or "origin main" in line and "git" in line:
+                        bad.append(f"{name}:{i}")
+        self.assertEqual(bad, [])
+
+    # --- R07：de_finish 第二次推送（記錄 Issue 編號）失敗，事件回 1，下一輪從乾淨的 main 開始 ---
+    def test_second_push_failure_event_exits_1_and_next_advance_starts_from_clean_main(self):
+        env = self.env
+        shutil.copytree(os.path.join(ROOT, "b1"), os.path.join(env.repo, "b1"))
+        env.g(env.repo, "add", "-A")
+        env.g(env.repo, "commit", "-q", "-m", "b1")
+        env.g(env.repo, "push", "-q", "origin", "HEAD:refs/heads/main")
+        for bad in ([17], [0, 17]):                               # 前兩次交付有內容錯，第三次才會短暫停、開通知
+            rc, out, err = self.pr_event(env.open_pr("A", out=E.a_with_bad(bad)))
+            self.assertEqual(rc, 0, out + err)
+        n = env.open_pr("A", out=E.a_with_bad([0, 17]))
+        sha = env.pr(n)["head_sha"]
+        env.wrap_git(**{"2": "fail", "3": "fail", "4": "fail", "5": "fail"})     # 第 1 次（狀態）推上去、第 2 次以後（記錄 Issue）都失敗
+        rc, out, err = self.ev("process-pr", "--pr", n, "--sha", sha, source="pr")
+        self.assertEqual(rc, 1, out + err)                        # 已推送、有動作沒做完：事件最後算失敗
+        self.assertEqual(E.jread(env.git_state)["push"], 5)       # 第二次推送真的試到底
+        self.assertIn("de_finish 回 1", out)
+        self.assertIn("b1 advance：did=False", out)               # 迴圈照樣續跑了一次 advance
+        self.assertNotIn("Traceback", err)
+        self.assertNotIn("記錄 Issue", env.remote_log()[0])       # 沒推上去的提交不在遠端
+        self.assertIsNone(env.state()["open_issue"])
+        env.unwrap_git()
+        self.assertEqual(env.g(env.repo, "rev-parse", "HEAD"), env.remote_head())     # 重設把本機沒推成功的提交丟掉
+        self.assertEqual(env.dirty(), "")
+
+
+# ---------- R04：de_finish 的結束碼 ----------
+
+class FinishExitCodes(unittest.TestCase):
+    def event(self, rc):
+        ev = DE.Event(DE.parse(["--action", "tick", "--tmp", "/nonexistent/tmp"]))
+        ev.run = lambda script, *a: rc
+        return ev
+
+    def test_only_0_and_1_continue(self):
+        self.assertEqual(self.event(0).finish("a.json"), 0)
+        ev = self.event(1)
+        self.assertEqual(ev.finish("a.json"), 1)
+        self.assertEqual(ev.failed, 1)
+
+    def test_other_codes_stop_at_once_and_say_the_actual_value(self):
+        for rc in (2, -15, -9, 3, 137):
+            with self.subTest(rc=rc):
+                with self.assertRaises(DE.Stop) as cm:
+                    self.event(rc).finish("a.json")
+                self.assertEqual(cm.exception.code, 2)
+                if rc != 2:
+                    self.assertIn(str(rc), str(cm.exception))
+                    self.assertIn("main", str(cm.exception))      # 提示去查遠端 main
+
+    def test_whole_event_exits_2_and_does_not_run_the_advance_loop(self):
+        with tempfile.TemporaryDirectory() as d:
+            calls = []
+
+            def run(self, script, *a):
+                calls.append(script)
+                return -15 if script == "de_finish.py" else 0
+            with mock.patch.object(DE.Event, "run", run), \
+                    mock.patch.object(DE.Event, "reset_to_main", lambda self: calls.append("reset")):
+                rc = DE.main(["--action", "tick", "--tmp", os.path.join(d, "t"), "--repo", d])
+        self.assertEqual(rc, 2)
+        self.assertEqual(calls, ["de_clock.py", "de_finish.py"])   # 沒有 reset、沒有第二次 advance
+
+
+# ---------- R03：刪分支時遠端查不到 ----------
+
+class UnknownRemoteState(unittest.TestCase):
+    def delete(self, ls_remote):
+        def fake_git(repo, *args):
+            if args[0] == "push":
+                return 1, "", "denied"
+            return ls_remote
+        with mock.patch.object(F, "git", fake_git):
+            f = F.Finish("/x", "2026-12-01T10:00:00+08:00", {}, None, log=lambda m: None)
+            with self.assertRaises(F.StepFailed) as cm:
+                f._lease_delete("claude/T1-A", "a" * 40, sleep=lambda s: None)
+        return str(cm.exception)
+
+    def test_ls_remote_always_failing_says_cannot_confirm(self):
+        msg = self.delete((1, "", "network down"))
+        self.assertIn("無法確認遠端分支", msg)
+        self.assertNotIn("還在原版", msg)
+
+    def test_still_at_original_says_so(self):
+        msg = self.delete((0, "a" * 40 + "\trefs/heads/claude/T1-A", ""))
+        self.assertIn("還在原版", msg)
+        self.assertNotIn("無法確認", msg)
 
 
 # ---------- 目標分支：pr-gate、看門狗 ----------
@@ -530,6 +677,7 @@ class Workflows(unittest.TestCase):
                                                   "actions": "write"})
         self.assertEqual(self.st["env"]["GH_TOKEN"], "${{ github.token }}")
         self.assertIn("!github.event.pull_request.draft", job["if"])
+        self.assertIn("github.event_name != 'workflow_dispatch' || github.ref == 'refs/heads/main'", job["if"])   # R05
         self.assertTrue(any(s.get("if") == "failure()" for s in job["steps"]))
         self.assertNotIn("concurrency", self.st)                     # 在 job 層級，不在整個 workflow
 
@@ -554,15 +702,31 @@ class Workflows(unittest.TestCase):
         self.assertEqual(self.wd["permissions"], {"contents": "read", "pull-requests": "read", "issues": "write",
                                                   "actions": "write"})
         self.assertTrue(any(s.get("if") == "failure()" for s in job["steps"]))
+        self.assertEqual(job["if"], "github.ref == 'refs/heads/main'")     # R05：手動選了別的分支就跳過
 
     def test_checkouts_are_main_with_full_history_and_actions_are_major_tags(self):
         for doc in (self.st, self.wd):
             for job in doc["jobs"].values():
                 co = next(s for s in job["steps"] if str(s.get("uses", "")).startswith("actions/checkout"))
-                self.assertEqual((co["with"]["ref"], co["with"]["fetch-depth"]), ("main", 0))
+                # R01：完整名稱。短名稱 main 遇到同名標籤時，檢出的是標籤
+                self.assertEqual((co["with"]["ref"], co["with"]["fetch-depth"]), ("refs/heads/main", 0))
                 for s in job["steps"]:
                     if "uses" in s:
                         self.assertRegex(s["uses"], r"^actions/[a-z-]+@v\d+$")
+                        self.assertTrue(s["uses"].endswith("@v7"), s["uses"])      # R08：兩個官方 action 的最新主版本
+
+    def test_string_values_are_passed_as_flag_equals_value(self):
+        """R06：值以 -- 開頭也不會被 argparse 當成選項。"""
+        for flag, var in (("--stage", "IN_STAGE"), ("--last-round", "IN_LAST_ROUND"), ("--note", "IN_NOTE"),
+                          ("--pr", "IN_PR"), ("--hop", "IN_HOP"), ("--sha", "IN_SHA"), ("--finalists", "IN_FINALISTS"),
+                          ("--action", "IN_ACTION")):
+            self.assertIn(f'"{flag}=${var}"', self.st_text)
+            self.assertNotRegex(self.st_text, rf'{flag} "\$')
+        self.assertIn('"--tmp=$TMP"', self.st_text)
+
+    def test_no_pythonutf8_env_because_python_dash_I_ignores_it(self):
+        for text in (self.st_text, self.wd_text):
+            self.assertNotIn("PYTHONUTF8", text)                        # R09
 
     def test_no_secrets_no_answers_no_untrusted_text_in_shell(self):
         for text in (self.st_text, self.wd_text):

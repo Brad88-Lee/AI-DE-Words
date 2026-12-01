@@ -26,7 +26,6 @@ permissions:
 
 env:
   GH_TOKEN: ${{ github.token }}
-  PYTHONUTF8: '1'
 
 # 同一個「階段＋輪次＋attempt」只留最新的一個；和總管的群組分開，等待時不會卡住總管。
 concurrency:
@@ -35,15 +34,17 @@ concurrency:
 
 jobs:
   watch:
+    # 手動（或 de_finish 啟動）只接受 main；選了別的分支，這份 workflow 仍會去讀 main，所以直接跳過（R05）。
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     # 程式的存活上限是階段時限＋90 分鐘（最長 270 分鐘）；GitHub 的 job 上限 6 小時。
     timeout-minutes: 300
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
-          ref: main
+          ref: refs/heads/main
           fetch-depth: 0
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.13'
       - run: python3 -m pip install emoji==2.16.0

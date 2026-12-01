@@ -135,13 +135,14 @@ class Finish:
         失敗時先查遠端分支（ls-remote）：已不在＝成功；已換版＝保留（不算失敗）；還在原版或查不到＝重試，
         重試用完才算失敗。"""
         full, sleeps = f"refs/heads/{ref}", G.retry_sleeps()
-        err = ""
+        err, confirmed = "", False
         for i in range(len(sleeps) + 1):
             rc, _, err = git(self.repo, "push", "-q", f"--force-with-lease={full}:{expect}", "origin", f":{full}")
             if rc == 0:
                 return "deleted"
             rc, out, _ = git(self.repo, "ls-remote", "origin", full)
-            if rc == 0:
+            confirmed = rc == 0                                    # 這一輪有沒有查到遠端的實際狀態
+            if confirmed:
                 now = [ln.split()[0] for ln in out.splitlines() if ln.split()[1:] == [full]]   # 只認完全相同的名字
                 if not now:
                     return "already"
@@ -149,6 +150,8 @@ class Finish:
                     return f"分支已換版（{now[0][:7]}），不刪"
             if i < len(sleeps):
                 sleep(sleeps[i])
+        if not confirmed:                                          # ls-remote 一直失敗：不知道分支還在不在（R03）
+            raise StepFailed(f"{ref}：刪除失敗，而且查不到遠端分支的狀態（無法確認遠端分支）：{err}")
         raise StepFailed(f"{ref}：刪不掉（分支還在原版）：{err}")
 
     def _close_wake_issues(self):

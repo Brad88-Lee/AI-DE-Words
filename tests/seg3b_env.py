@@ -133,16 +133,16 @@ class Env3b:
 
     def fresh(self):
         """把工作目錄重設成遠端的 main（每個事件的起點）。"""
-        self.g(self.repo, "fetch", "-q", "origin", "main")
+        self.g(self.repo, "fetch", "-q", "--no-tags", "origin", "refs/heads/main")
         self.g(self.repo, "checkout", "-q", "-f", "-B", "main", "FETCH_HEAD")
         self.g(self.repo, "clean", "-q", "-fdx")
 
     def state(self):
         """遠端 main 上的 state.json。"""
-        return json.loads(self.g(self.remote, "show", "main:state.json"))
+        return json.loads(self.g(self.remote, "show", "refs/heads/main:state.json"))
 
     def remote_head(self):
-        return self.g(self.remote, "rev-parse", "main")
+        return self.g(self.remote, "rev-parse", "refs/heads/main")
 
     def remote_branch(self, name):
         """遠端（真的 git）上這個分支的 sha；不在回 None。"""
@@ -150,7 +150,7 @@ class Env3b:
         return out or None
 
     def remote_log(self):
-        return self.g(self.remote, "log", "--format=%s", "main").split("\n")
+        return self.g(self.remote, "log", "--format=%s", "refs/heads/main").split("\n")
 
     def dirty(self):
         """工作目錄裡沒有提交的東西（整輪跑完應該是空的）。"""

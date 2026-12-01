@@ -113,7 +113,7 @@ class Ops:
     def read_state(self):
         if self._read_state:
             return self._read_state()
-        for args in (["fetch", "-q", "origin", G.MAIN], ["show", "FETCH_HEAD:state.json"]):
+        for args in (["fetch", "-q", "--no-tags", "origin", G.MAIN_REF], ["show", "FETCH_HEAD:state.json"]):
             r = subprocess.run(["git", "-C", self.repo] + args, stdin=subprocess.DEVNULL, capture_output=True,
                                text=True, encoding="utf-8", errors="replace")
             if r.returncode != 0:
