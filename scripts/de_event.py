@@ -31,7 +31,8 @@ PR 固定的那一版由這裡用 git 匿名抓進 --tmp（不帶憑證、不放
 NOW 在這裡取一次（台北時區、含時區、到秒），這個事件的每一步共用（假設 9）；--now 只給測試用。
 
 結束碼：0＝做完（含 go 是 false、沒有 state.json、沒事可做）；1＝已推送，但有動作沒做完（de_finish 回 1）；
-2＝某一步失敗（沒有 finish 的推送、de_finish 回了 0、1、2 以外的值，或用法、環境錯誤）。yml 的串接步驟非 0 就失敗，之後開 [總管失敗] Issue。
+2＝某一步失敗、事件停止（那一步沒有推送；同一個事件前面的收尾可能已推送）：de_finish 回 2 或 0、1、2 以外的值，
+或用法、環境錯誤。yml 的串接步驟非 0 就失敗，之後嘗試開 [總管失敗] Issue（開不開得出來不保證）。
 """
 import argparse
 import json
@@ -112,7 +113,7 @@ class Event:
 
     # --- 收尾（de_finish）---
     def finish(self, actions, hop=None, pr_sha=None):
-        """跑 de_finish。回傳結束碼；2 就丟 Stop（沒有推送）；1 記下來、事件最後算失敗。"""
+        """跑 de_finish。回傳結束碼；2 就丟 Stop（這一次收尾沒有推送；同一個事件前面的收尾可能已推送）；1 記下來、事件最後算失敗。"""
         args = ["--repo", self.repo, "--now", self.now, "--actions", actions, "--report", self.path("finish.json")]
         if hop is not None:
             args += ["--hop", hop]
@@ -120,7 +121,8 @@ class Event:
             args += ["--pr-sha", pr_sha]
         rc = self.run("de_finish.py", *args)
         if rc == 2:
-            raise Stop("de_finish 回 2（推送之前就失敗）；事件要重跑")
+            raise Stop("de_finish 回 2（這一次收尾在推送之前就失敗）；事件停止。同一個事件前面的收尾可能已推送，"
+                       "不要整個重跑：先查這次執行已完成的推送與收尾，只補缺的（手冊「重跑與取消」）")
         if rc not in (0, 1):                                   # 被訊號中止（負數）或其他值：不知道卡在哪一步，不往下做（R04）
             raise Stop(f"de_finish 的結束碼是 {rc}（只有 0、1、2 是它會回的）；不知道推送有沒有成功，"
                        "先查遠端 main 的最新提交與 workflow 紀錄，不再往下做")
