@@ -1,0 +1,65 @@
+# 德語版看門狗（A5 第 ③ 段，規格 AI-TALK D0097 2-5）：只由 de_finish.py 用 workflow_dispatch 啟動，每個「階段＋輪次＋attempt」一個。
+# 讀 main 的 state.json，補喚醒、提出沒被處理的 PR、開 [總管卡住]；不寫 state.json、不提交、不關 PR。
+# 沒在真的 GitHub 上跑過（A6 才驗）。
+name: de-watchdog
+on:
+  workflow_dispatch:
+    inputs:
+      stage:
+        description: 階段（A、B、C）
+        type: string
+        required: true
+      round:
+        description: 輪次（例如 W0001）
+        type: string
+        required: true
+      attempt:
+        description: attempt（整數）
+        type: string
+        required: true
+
+permissions:
+  contents: read
+  pull-requests: read
+  issues: write
+  actions: write
+
+env:
+  GH_TOKEN: ${{ github.token }}
+
+# 同一個「階段＋輪次＋attempt」只留最新的一個；和總管的群組分開，等待時不會卡住總管。
+concurrency:
+  group: de-watchdog-${{ inputs.stage }}-${{ inputs.round }}-${{ inputs.attempt }}
+  cancel-in-progress: true
+
+jobs:
+  watch:
+    # 手動（或 de_finish 啟動）只接受 main；選了別的分支，這份 workflow 仍會去讀 main，所以直接跳過（R05）。
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    # 程式的存活上限是階段時限＋90 分鐘（最長 270 分鐘）；GitHub 的 job 上限 6 小時。
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: refs/heads/main
+          fetch-depth: 0
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+      - run: python3 -m pip install emoji==2.16.0
+      - name: Watch
+        env:
+          IN_STAGE: ${{ inputs.stage }}
+          IN_ROUND: ${{ inputs.round }}
+          IN_ATTEMPT: ${{ inputs.attempt }}
+        run: |
+          set -euo pipefail
+          python3 -I scripts/de_watchdog.py --stage "$IN_STAGE" --round "$IN_ROUND" --attempt "$IN_ATTEMPT" --report "$RUNNER_TEMP/watchdog.json"
+      - name: Report watchdog failure
+        if: failure()
+        run: |
+          gh api -X POST "repos/$GITHUB_REPOSITORY/issues" \
+            -f title="[總管失敗] watchdog run $GITHUB_RUN_ID" \
+            -f body="看門狗執行失敗：$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID。看門狗連續讀不到 main 或用法錯誤；先看紀錄。之後的補喚醒要靠下一次 de_finish 重新啟動看門狗，或人手動處理。處理完請手動關這張 Issue。" \
+            -f "labels[]=needs-human" || true

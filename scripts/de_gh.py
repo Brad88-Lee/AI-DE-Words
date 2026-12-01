@@ -6,7 +6,8 @@ de_finish.py、de_clock.py、de_watchdog.py 都經由這裡呼叫 gh；一律用
 
 子命令
   pr-gate   自我觸發與手動重跑的入口第一步（5-2、4-2、4-3）：查 PR 現況，決定這一次要不要往下做，寫出
-            {"go", "why", "state", "draft", "head_repo", "base_repo", "head_sha"}。
+            {"go", "why", "state", "draft", "head_repo", "base_repo", "head_sha", "base_ref"}。
+            PR 的目標分支不是 main 也不往下做（A5 ③，D0097 S02）；先查這一項，再處理 --auto 的名額。
             --auto（看門狗提出的）：一定要有 --sha；PR 上已有這一版的紀錄就不往下做，沒有就先留下紀錄（名額）。
             結束碼：0＝已經決定（看 go）；2＝查不到 PR、留紀錄失敗、用法錯誤（不往下做）。
   pr-json   寫出 process-pr 要的 pr.json。檔案清單不問 GitHub，用 git 從固定的那一版（--head-sha）算（D0053 S01）。
@@ -33,6 +34,7 @@ RETRY_SLEEPS = (5, 15, 30)          # 每個動作重試的間隔（秒）；共
                                     # 例外：觸發總管的 workflow 只送一次、不重試（D0060 B01；觸發沒有去重）
 NO_RETRY = (404, 410, 422)          # 重試也不會變的回應
 MAIN = "main"
+MAIN_REF = f"refs/heads/{MAIN}"        # 抓遠端一律用完整名稱：同名標籤存在時，短名稱會解析到標籤（D0097 R01）
 STEWARD_WORKFLOW = "de_steward.yml"     # 總管的 workflow 檔名（A5 要照這個名字；可用環境變數 DE_STEWARD_WORKFLOW 改）
 WATCHDOG_WORKFLOW = "de_watchdog.yml"   # 看門狗的 workflow 檔名（同上，DE_WATCHDOG_WORKFLOW）
 BOT = "github-actions[bot]"         # Actions 權杖留言時 REST 回的 user.login（A5、A6 要在真的 GitHub 上確認）
@@ -163,11 +165,14 @@ class Gh:
         return {"number": d["number"], "state": d.get("state"), "draft": bool(d.get("draft")),
                 "merged": bool(d.get("merged")), "head_sha": head.get("sha"), "head_ref": head.get("ref"),
                 "head_repo": (head.get("repo") or {}).get("full_name"),
-                "base_repo": (base.get("repo") or {}).get("full_name")}
+                "base_repo": (base.get("repo") or {}).get("full_name"), "base_ref": base.get("ref")}
 
     def open_prs(self):
+        """開著、目標分支是 main 的 PR（A5 ③，D0097 §8）：看門狗和總管看同一批；其他分支的 PR 不是交付。"""
         out = []
-        for d in self.pages(f"repos/{self.repo}/pulls?state=open"):
+        for d in self.pages(f"repos/{self.repo}/pulls?state=open&base={MAIN}"):
+            if (d.get("base") or {}).get("ref") != MAIN:         # 保險：GitHub 沒照 base 過濾時自己擋
+                continue
             head = d.get("head") or {}
             out.append({"number": d["number"], "draft": bool(d.get("draft")), "head_sha": head.get("sha"),
                         "head_ref": head.get("ref")})
@@ -186,25 +191,6 @@ class Gh:
             return "already"
         self.api("PATCH", f"repos/{self.repo}/pulls/{int(number)}", {"state": "closed"})
         return "closed"
-
-    def delete_branch(self, ref):
-        """刪分支；已經不在算成功（3-3）。回傳 'deleted' 或 'already'。main 不刪。"""
-        if not ref or ref == MAIN:
-            raise GhError(f"不刪這個分支：{ref!r}", 422)
-        q = quote(ref, safe="/")
-        try:
-            self.api("DELETE", f"repos/{self.repo}/git/refs/heads/{q}")
-            return "deleted"
-        except GhError as e:
-            if e.status not in (404, 422):
-                raise
-            try:
-                self.api("GET", f"repos/{self.repo}/git/ref/heads/{q}")
-            except GhError as e2:
-                if e2.status == 404:
-                    return "already"
-                raise e2 from None
-            raise
 
     def branch_date(self, ref):
         """分支最後一個提交的時間（ISO 字串）；分支不存在回 None。"""
@@ -310,13 +296,16 @@ def pr_gate(gh, pr, sha=None, auto=False):
         raise Fatal("--auto 一定要有 --sha")
     info = gh.retry(lambda: gh.pr(pr))
     out = {"go": False, "why": "", "state": info["state"], "draft": info["draft"], "head_repo": info["head_repo"],
-           "base_repo": info["base_repo"], "head_sha": info["head_sha"]}
+           "base_repo": info["base_repo"], "head_sha": info["head_sha"],
+           "base_ref": info["base_ref"]}
     if info["state"] != "open":
         out["why"] = "PR 已經關了"
     elif info["draft"]:
         out["why"] = "草稿 PR 不處理"
     elif not info["head_sha"]:
         raise GhError(f"PR #{pr} 讀不到 head 的版本")
+    elif info["base_ref"] != MAIN:
+        out["why"] = f"PR 的目標分支是 {info['base_ref']}，不是 {MAIN}；不處理（保留開著）"
     elif sha and info["head_sha"] != sha:
         out["why"] = "PR 目前的版本不是指定的那一版；留給新版本自己的事件"
     elif auto:

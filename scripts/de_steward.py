@@ -1143,7 +1143,8 @@ def _apply_result(repo, res, pr_dir, work, now, actions_path=None):
     elif v == "noncount":
         st["noncount_streak"] += 1
         tx.job("總管", "拒絕", f"PR #{pr}：{reason}（不計 attempt，連續 {st['noncount_streak']} 次）")
-        tx.act.update({"close_pr": True, "comment": f"總管：不合規的交付（不計 attempt）。{reason}"})
+        tx.act.update({"close_pr": True, "delete_branch": True,           # A5 1-b：第 2、3 類關 PR 時也刪分支
+                       "comment": f"總管：不合規的交付（不計 attempt）。{reason}"})
         if st["noncount_streak"] >= MAX_NONCOUNT:
             short_pause(tx, "noncount_limit", f"連續 {st['noncount_streak']} 次不計 attempt 的交付")
         elif st["status"] == "waiting":
@@ -1172,7 +1173,8 @@ def _apply_fail(tx, res, pr_dir):
     if stage == "A":
         _a_try(rs, res)
     tx.job("總管", "驗證失敗", f"PR #{pr}：{n} 個必修項目，{res.get('fail_class')}，簽章 {res.get('signature')}")
-    tx.act.update({"close_pr": True, "comment": f"總管：驗證失敗，必修 {n} 項，詳見 {d}/check_report.md。"})
+    tx.act.update({"close_pr": True, "delete_branch": True,           # A5 1-b：第 2、3 類關 PR 時也刪分支
+                   "comment": f"總管：驗證失敗，必修 {n} 項，詳見 {d}/check_report.md。"})
     st["attempt"] += 1                                              # 到上限時照樣加 1：state 永遠寫「下一次要交第幾次」（2-4）
     st["tries"] += 1
     if res.get("limit"):

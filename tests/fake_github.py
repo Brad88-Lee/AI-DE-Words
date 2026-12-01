@@ -55,12 +55,12 @@ class FakeGitHub:
         return out
 
     # --- 測試用的捷徑 ---
-    def add_pr(self, number, head_sha, head_ref, files=(), head_repo=None, draft=False, state="open"):
+    def add_pr(self, number, head_sha, head_ref, files=(), head_repo=None, draft=False, state="open", base="main"):
         def f(st):
             st["prs"][str(number)] = {"number": number, "state": state, "draft": draft, "merged": False,
                                       "head_sha": head_sha, "head_ref": head_ref,
                                       "head_repo": head_repo or st["repo"], "base_repo": st["repo"],
-                                      "created_at": st["now"], "files": list(files)}
+                                      "created_at": st["now"], "files": list(files), "base_ref": base}
             st["branches"][head_ref] = {"date": st["now"]}
         self.edit(f)
 
@@ -178,7 +178,7 @@ class FakeGitHub:
         return {"number": p["number"], "state": p["state"], "draft": p["draft"], "merged": p["merged"],
                 "created_at": p["created_at"],
                 "head": {"sha": p["head_sha"], "ref": p["head_ref"], "repo": {"full_name": p["head_repo"]}},
-                "base": {"ref": "main", "repo": {"full_name": p["base_repo"]}}}
+                "base": {"ref": p.get("base_ref", "main"), "repo": {"full_name": p["base_repo"]}}}
 
     def _handle(self, st, method, path, body):
         route, q = path.split("?")[0], self._query(path)
@@ -198,7 +198,7 @@ class FakeGitHub:
         if r == "pulls" and method == "GET":
             want = q.get("state", "open")
             items = [self._pr_view(p) for p in sorted(st["prs"].values(), key=lambda x: -x["number"])
-                     if want == "all" or p["state"] == want]
+                     if (want == "all" or p["state"] == want) and (not q.get("base") or p.get("base_ref", "main") == q["base"])]
             return self._page(items, q)
         m = re.fullmatch(r"pulls/(\d+)/files", r)
         if m:

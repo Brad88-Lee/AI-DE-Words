@@ -345,9 +345,10 @@ class Finish(Base):
         self.assertEqual([s["step"] for s in ev["report"]["steps"]], self.ALL)
         writes = [c for c in self.fake.calls() if not c.startswith("GET")]
         self.assertEqual(writes, [
-            f"POST repos/o/r/issues/{n}/comments", f"PATCH repos/o/r/pulls/{n}", "DELETE repos/o/r/git/refs/heads/dev/x",
+            f"POST repos/o/r/issues/{n}/comments", f"PATCH repos/o/r/pulls/{n}",
             f"PATCH repos/o/r/issues/{wake0}", f"PATCH repos/o/r/issues/{old}", "POST repos/o/r/issues",
             "POST repos/o/r/issues", "POST repos/o/r/actions/workflows/de_watchdog.yml/dispatches"])
+        self.assertEqual(env.remote_branch("dev/x"), None)             # 分支用 git 帶預期版本刪掉（D0097 S03），不走 REST
         new = self.fake.issues("open", "[短暫停]")[0]["number"]
         wake1 = self.fake.issues("open", G.WAKE_PREFIX)[0]["number"]
         self.assertLess(new, wake1)                                   # 先開通知、後喚醒
@@ -367,7 +368,10 @@ class Finish(Base):
                     self.env = env
                     n, old, act = self.crafted()
                     self.assertEqual((env.fake.issues("open", G.WAKE_PREFIX)[0]["number"], old), (200, 201))
-                    env.fake.fail(when, times=4, skip=skip)
+                    if name == "pr_delete_branch":                  # 刪分支走 git：讓刪分支的推送全部失敗
+                        env.wrap_git(del_plan={1: "fail", 2: "fail", 3: "fail", 4: "fail"})
+                    else:
+                        env.fake.fail(when, times=4, skip=skip)
                     ev = env.finish_with(**act)
                     got = B.steps(ev)
                     want = [s for s in self.ALL if not (name == "open_issue" and s == "record_issue")]
@@ -384,9 +388,9 @@ class Finish(Base):
 
         def f(st):
             st["prs"][str(n)]["state"] = "closed"
-            del st["branches"]["dev/x"]
             st["issues"][str(old)]["state"] = "closed"
         self.fake.edit(f)
+        env.g(env.remote, "update-ref", "-d", "refs/heads/dev/x")           # 分支已經不在
         ev = env.finish_with(**act)
         self.assertEqual(ev["rc"]["finish"], 0)
         self.assertTrue(all(B.steps(ev).values()))
@@ -398,7 +402,7 @@ class Finish(Base):
         ev = env.finish_with(pr=n, comment="停止了，這個 PR 先留著")
         self.assertEqual((ev["rc"]["finish"], B.steps(ev)), (0, {"pr_comment": True}))
         self.assertEqual(env.pr(n)["state"], "open")
-        self.assertIn("dev/x", self.fake.load()["branches"])
+        self.assertIsNotNone(env.remote_branch("dev/x"))
 
     def test_fork_branch_is_not_deleted(self):
         env = self.env
@@ -406,7 +410,7 @@ class Finish(Base):
         self.fake.edit(lambda st: st["prs"][str(n)].update(head_repo="someone/fork"))
         ev = env.finish_with(pr=n, close_pr=True, delete_branch=True)
         self.assertEqual(ev["rc"]["finish"], 0)
-        self.assertEqual(self.fake.calls("DELETE"), [])
+        self.assertIsNotNone(env.remote_branch("dev/x"))                           # fork 的分支不刪
 
     def test_short_pause_opens_notice_records_it_and_pushes_twice(self):
         env = self.env
@@ -1253,7 +1257,7 @@ class D0064(Base):
         ev = env.event_pr(n, after_json=lambda: holder.update(h2=env.push_pr(n, {"docs/fix.md": "x\n"})))
         self.assertEqual((ev["result"]["verdict"], ev["rc"]["finish"]), ("pass", 0))
         self.assertEqual(env.pr(n)["state"], "open")                         # 已經換成 H2：不關
-        self.assertIn(env.pr(n)["head_ref"], self.fake.load()["branches"])  # 分支不刪
+        self.assertIsNotNone(env.remote_branch(env.pr(n)["head_ref"]))      # 分支不刪
         self.assertIn("不關", {s["step"]: s["detail"] for s in ev["report"]["steps"]}["pr_close"])
         ev2 = env.event_pr(n)                                                # H2 自己的事件（多了 docs/：第 2 類），關掉
         self.assertEqual((ev2["result"]["verdict"], env.pr(n)["state"]), ("noncount", "closed"))
@@ -1265,7 +1269,7 @@ class D0064(Base):
         env.push_pr(n, {"docs/y.md": "y\n"})
         ev = env.finish_with(pr=n, close_pr=True, delete_branch=True)
         self.assertEqual((ev["rc"]["finish"], env.pr(n)["state"]), (0, "closed"))
-        self.assertNotIn("dev/x", self.fake.load()["branches"])
+        self.assertIsNone(env.remote_branch("dev/x"))
 
     # --- R03：舊階段的看門狗不碰新階段的喚醒 ---
     def test_r03_rewake_rechecks_state_and_only_touches_its_own_wake(self):

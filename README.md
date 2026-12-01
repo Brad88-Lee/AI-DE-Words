@@ -2,11 +2,12 @@
 
 德語版「My First Words」單字資料的自動生成流程（A1～B1，5,566 詞條）。
 
-**狀態：骨架第 ② 段（程式、測試、資料檔、A／B／C 的 prompt、`CLAUDE.md`、`AGENTS.md`）。workflow 還沒放，這個 repo 目前不會自己跑任何東西。**
+**狀態：A5 第 ③ 段（程式、測試、資料檔、A／B／C 的 prompt、`CLAUDE.md`、`AGENTS.md`、兩個 workflow）。workflow 已經放了，但沒在真的 GitHub 上跑過，能不能用要到 A6 才知道；排程任務（Claude、Codex）還沒建，沒有 AI 交付，`main` 上沒有 `state.json`，所以目前不會處理任何東西。**
 
 | 位置 | 內容 |
 |---|---|
-| `scripts/` | D 檢查、套用、總管、收尾、時鐘、看門狗、B1 測試流程；`de_check_rules.json` 是規則登記表 |
+| `scripts/` | D 檢查、套用、總管、收尾、時鐘、看門狗、B1 測試流程、workflow 的串接腳本 `de_event.py`；`de_check_rules.json` 是規則登記表 |
+| `.github/workflows/` | `de_steward.yml`（總管：PR 事件、手動表單、每小時時鐘）、`de_watchdog.yml`（看門狗）；操作與設定頁步驟見手冊第 ③ 段 |
 | `tests/` | 單元測試與本機實跑（真的 git、假的 `gh`） |
 | `b1/` | B1 測試用的 100 字樣本檔與計畫檔 |
 | `de_paradigm.json` | 12 個極不規則動詞的完整變化 |

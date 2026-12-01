@@ -1,0 +1,143 @@
+# 德語版總管（A5 第 ③ 段，規格 AI-TALK D0097）：PR 事件、手動表單、每小時時鐘，全部走 scripts/de_event.py。
+# 判斷都在 scripts/ 裡；這個 workflow 只做：檢出 main（用完整名稱 refs/heads/main：同名標籤不會取代分支）、裝套件、呼叫 de_event.py、
+# 失敗時開 Issue。手動觸發只接受 main（Run workflow 的分支選 main）。
+# 沒在真的 GitHub 上跑過（A6 才驗）。設定頁的步驟（含 Actions event policy）見 docs/de_pipeline.md 第 ③ 段。
+#
+# 安全：pull_request_target 只執行 main 上的 workflow 與腳本；PR 的檔案只當資料讀（de_event.py 用 git 匿名抓到
+# 暫存資料夾），不執行其中任何東西。從 2026-12-02 起公開 repo 預設擋 pull_request_target，要在
+# Settings → Actions → Policies 對這個檔建一條政策，允許這個檔用到的三種事件（見手冊）。
+name: de-steward
+on:
+  pull_request_target:
+    types: [opened, reopened, synchronize, ready_for_review]
+    branches: [main]
+  schedule:
+    # 時鐘：每小時、非整點（整點很多排程同時跑，容易延遲）。schedule 只在預設分支跑；公開 repo 連續 60 天沒有活動會被自動停用。
+    - cron: '17 * * * *'
+  workflow_dispatch:
+    inputs:
+      action:
+        description: >-
+          動作。continue＝同階段重派／解除暫停；redo＝重作（要填 stage）；process-pr、process-pr-auto＝重新處理一個 PR
+          （要填 pr；auto 還要填完整 40 碼 sha）；tick＝跑一次時鐘；b1-start、b1-advance＝B1 測試。
+          B1 測試期間不要用 redo，continue 不要填 last_round。
+        type: choice
+        required: true
+        options: [continue, redo, process-pr, process-pr-auto, tick, b1-start, b1-advance]
+      stage:
+        description: redo 用：從哪個階段重來（A、B、C）
+        type: string
+        required: false
+        default: ''
+      last_round:
+        description: continue 用：新的最後一輪（例如 W0010）；沒有就空白
+        type: string
+        required: false
+        default: ''
+      note:
+        description: 備註
+        type: string
+        required: false
+        default: ''
+      pr:
+        description: process-pr、process-pr-auto 用：PR 編號
+        type: string
+        required: false
+        default: ''
+      hop:
+        description: process-pr 用：自我觸發的第幾次（沒填當 0）
+        type: string
+        required: false
+        default: ''
+      sha:
+        description: process-pr 用：固定的 PR 版本（可不填）；process-pr-auto 一定要填完整 40 碼（小寫）
+        type: string
+        required: false
+        default: ''
+      finalists:
+        description: b1-advance 用：第一步完成後的名單，例如 V3,V6；沒有名單填 none
+        type: string
+        required: false
+        default: ''
+      resume:
+        description: b1-advance 用：測試停下來之後，人看過了，勾選就從停下來的地方繼續
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+  actions: write
+
+env:
+  GH_TOKEN: ${{ github.token }}
+
+jobs:
+  steward:
+    # 草稿 PR 不處理（pr-gate 也會擋）；手動觸發只接受 main（選了別的分支，這份 workflow 仍會去操作 main，所以直接跳過，R05）。
+    if: >-
+      (github.event_name != 'workflow_dispatch' || github.ref == 'refs/heads/main') &&
+      (github.event_name != 'pull_request_target' || !github.event.pull_request.draft)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    # 全部事件一組、一次一個、不取消執行中的；排隊上限 100（queue: max）。範圍涵蓋到 de_finish.py 結束。
+    concurrency:
+      group: de-steward
+      cancel-in-progress: false
+      queue: max
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: refs/heads/main
+          fetch-depth: 0
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+      - run: python3 -m pip install emoji==2.16.0
+      - name: Run event
+        # 步驟時限 25 分鐘、job 30 分鐘：超時算這一步失敗，後面的失敗通知還來得及開。
+        timeout-minutes: 25
+        env:
+          EVENT: ${{ github.event_name }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          PR_SHA: ${{ github.event.pull_request.head.sha }}
+          IN_ACTION: ${{ inputs.action }}
+          IN_STAGE: ${{ inputs.stage }}
+          IN_LAST_ROUND: ${{ inputs.last_round }}
+          IN_NOTE: ${{ inputs.note }}
+          IN_PR: ${{ inputs.pr }}
+          IN_HOP: ${{ inputs.hop }}
+          IN_SHA: ${{ inputs.sha }}
+          IN_FINALISTS: ${{ inputs.finalists }}
+          IN_RESUME: ${{ inputs.resume }}
+        run: |
+          set -euo pipefail
+          TMP="$RUNNER_TEMP/de-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          case "$EVENT" in
+            pull_request_target) args=(--action=process-pr --source=pr "--pr=$PR_NUMBER" "--sha=$PR_SHA" --hop=0) ;;
+            schedule) args=(--action=tick --source=schedule) ;;
+            *)
+              # 值一律用 --旗標=值 傳：值以 -- 開頭（例如備註）也不會被當成選項（R06）。
+              args=("--action=$IN_ACTION" --source=manual)
+              if [ -n "$IN_STAGE" ]; then args+=("--stage=$IN_STAGE"); fi
+              if [ -n "$IN_LAST_ROUND" ]; then args+=("--last-round=$IN_LAST_ROUND"); fi
+              if [ -n "$IN_NOTE" ]; then args+=("--note=$IN_NOTE"); fi
+              if [ -n "$IN_PR" ]; then args+=("--pr=$IN_PR"); fi
+              if [ -n "$IN_HOP" ]; then args+=("--hop=$IN_HOP"); fi
+              if [ -n "$IN_SHA" ]; then args+=("--sha=$IN_SHA"); fi
+              if [ "$IN_ACTION" = b1-advance ]; then
+                if [ -n "$IN_FINALISTS" ]; then args+=("--finalists=$IN_FINALISTS"); fi
+                if [ "$IN_RESUME" = true ]; then args+=(--resume); fi
+              fi
+              ;;
+          esac
+          python3 -I scripts/de_event.py "${args[@]}" "--tmp=$TMP"
+      - name: Report steward failure
+        if: failure()
+        run: |
+          gh api -X POST "repos/$GITHUB_REPOSITORY/issues" \
+            -f title="[總管失敗] $GITHUB_EVENT_NAME run $GITHUB_RUN_ID" \
+            -f body="總管執行失敗：$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID。先不要整個重跑：一個事件可能已經推送過（B1 的 advance 會連叫），process-pr-auto 也可能已經留下名額留言。請看這次執行的紀錄、main 的最新提交與 de_finish 逐步收尾的結果，確認哪些動作已經做完，再只補缺的：PR 還開著 → 用手動表單的 process-pr（填 pr）；PR 已關、只差刪分支 → 核對分支最後的提交等於當初的 PR 版本，再人工刪；缺喚醒或看門狗 → 先核對 state.json，再用 continue。continue、redo 會再派工一次，先看 state.json 再決定。整個 job 上限 30 分鐘（含檢出與裝套件），步驟超時後不保證還來得及開這張 Issue。處理完請手動關這張 Issue（沒有程式會關它）。" \
+            -f "labels[]=needs-human" || true
