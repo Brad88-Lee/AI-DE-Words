@@ -13,7 +13,7 @@ on:
     branches: [main]
   schedule:
     # 時鐘：每小時、非整點（整點很多排程同時跑，容易延遲）。schedule 只在預設分支跑；公開 repo 連續 60 天沒有活動會被自動停用。
-    - cron: '17 * * * *'
+    - cron: '45 * * * *'
   workflow_dispatch:
     inputs:
       action:
