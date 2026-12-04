@@ -247,8 +247,10 @@ class Gh:
     # --- workflow ---
     def dispatch(self, workflow, inputs):
         """workflow_dispatch（跑 main 上的版本）。inputs 的值一律轉成字串。
+        ref 送完整名稱 refs/heads/main：短名稱 main 遇到同名標籤時會落在哪一個，GitHub 文件沒寫；落在標籤，
+        兩個 workflow 的 if 會把執行跳過，等於沒觸發（A6 第 ① 段實測：API 接受完整名稱，run 落在 main、不被跳過）。
         GitHub 不會替觸發去重：「觸發成功但回報失敗」時重送會多一次執行。觸發總管的呼叫端只送一次（D0060 B01）。"""
-        body = {"ref": MAIN, "inputs": {k: str(v) for k, v in inputs.items() if v is not None}}
+        body = {"ref": MAIN_REF, "inputs": {k: str(v) for k, v in inputs.items() if v is not None}}
         self.api("POST", f"repos/{self.repo}/actions/workflows/{workflow}/dispatches", body)
 
     # --- 自動入口的名額紀錄（4-2） ---

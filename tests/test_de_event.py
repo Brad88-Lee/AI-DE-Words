@@ -698,7 +698,11 @@ class Workflows(unittest.TestCase):
         c = self.wd["concurrency"]
         for k in ("inputs.stage", "inputs.round", "inputs.attempt"):
             self.assertIn(k, c["group"])
+        self.assertIn("${{ github.ref }}", c["group"])               # N02：別的分支觸發的同一組參數，不能取消 main 的看門狗
         self.assertTrue(c["cancel-in-progress"])
+        run = [ln.strip() for ln in self.wd_text.splitlines() if "scripts/de_watchdog.py" in ln]
+        self.assertEqual(len(run), 1)
+        self.assertTrue(run[0].startswith("python3 -I -u scripts/de_watchdog.py "))   # -u：執行中就看得到進度（-I 不看 PYTHONUNBUFFERED）
         self.assertEqual(self.wd["permissions"], {"contents": "read", "pull-requests": "read", "issues": "write",
                                                   "actions": "write"})
         self.assertTrue(any(s.get("if") == "failure()" for s in job["steps"]))

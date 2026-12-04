@@ -2,7 +2,7 @@
 
 德語版「My First Words」單字資料的自動生成流程（A1～B1，5,566 詞條）。
 
-**狀態：A5 第 ③ 段（程式、測試、資料檔、A／B／C 的 prompt、`CLAUDE.md`、`AGENTS.md`、兩個 workflow）。workflow 已經放了，但沒在真的 GitHub 上跑過，能不能用要到 A6 才知道；排程任務（Claude、Codex）還沒建，沒有 AI 交付，`main` 上沒有 `state.json`，所以目前不會處理任何東西。**
+**狀態：A5 第 ③ 段（程式、測試、資料檔、A／B／C 的 prompt、`CLAUDE.md`、`AGENTS.md`、兩個 workflow）。workflow 的 GitHub 這一側在 A6 第 ① 段（2026-12-04）實際跑過一輪（交付由人開 PR 模擬）；排程任務（Claude、Codex）還沒建，沒有 AI 交付，`main` 上沒有 `state.json`，所以目前不會處理任何東西。**
 
 | 位置 | 內容 |
 |---|---|
