@@ -6,7 +6,8 @@
 ## 一、要不要做、做哪一份
 
 1. 從最新的 `main` 開始，讀根目錄的 `state.json`。
-   - **「最新的 `main`」一律這樣拿**：`git fetch --no-tags origin refs/heads/main`，之後用 `FETCH_HEAD`。分支名要寫完整（`refs/heads/main`），不要只寫 `main`：repo 裡有同名的標籤時，短名稱會抓到標籤，讀到舊的 `state.json`。這份文件每一處「最新的 `main`」都是這個做法。
+   - **「最新的 `main`」一律這樣拿**：`git fetch --no-tags origin refs/heads/main`，再 `git checkout --detach FETCH_HEAD`。第二個命令把工作目錄換成剛抓到的那一版；不做的話，根目錄的 `state.json`、prompt 都還是環境原本檢出的舊版。之後讀的檔、建的分支，都是這一版。
+   - 分支名要寫完整（`refs/heads/main`），不要只寫 `main`：repo 裡有同名的標籤時，短名稱會抓到標籤，讀到舊的 `state.json`。這份文件每一處「最新的 `main`」都是這個做法。
 2. 只有 `status` 是 `waiting` 時才動作：
    - `stage` 是 `A` → 照 `prompts/de_prompt_A_word.md` 做。
    - `stage` 是 `C` → 照 `prompts/de_prompt_C_word.md` 做。
@@ -22,7 +23,7 @@
 
 ## 三、交付
 
-1. 分支名稱固定：A 是 `claude/<輪次>-A`，C 是 `claude/<輪次>-C`（例如 `claude/W0001-A`、`claude/T0001-C`），不要加其他字，也不要改用別的名稱。從最新的 `main` 建這個分支（照第一節第 1 點抓，再 `git checkout -B <分支> FETCH_HEAD`）。推送一律寫完整的目的地：`git push origin HEAD:refs/heads/<分支>`。推送被拒（遠端已經有同名的分支）時，照順序做：
+1. 分支名稱固定：A 是 `claude/<輪次>-A`，C 是 `claude/<輪次>-C`（例如 `claude/W0001-A`、`claude/T0001-C`），不要加其他字，也不要改用別的名稱。從最新的 `main` 建這個分支：第一節第 1 點已經把工作目錄換到那一版，直接 `git checkout -B <分支>`，不要再抓一次（建分支的版本要和讀 `state.json` 的是同一版）。推送一律寫完整的目的地：`git push origin HEAD:refs/heads/<分支>`。推送被拒（遠端已經有同名的分支）時，照順序做：
    - 先查有沒有**開著的** PR 是從這個分支開的（`gh api "repos/{owner}/{repo}/pulls?state=open&head={owner}:<分支>" -q length`，`{owner}`、`{repo}` 照寫、`gh` 會自己填；印 0 是沒有，1 以上是有。不要用 `gh pr list`：它走 GraphQL，雲端環境可能被擋。沒有 `gh` 就用 GitHub 工具查同樣的事；只看有沒有，不看內容）。有：那是總管還沒處理的交付，停下，回報「無待辦」，不推、不開 PR。查不出來（沒有工具、查詢失敗）也停下。
    - 沒有開著的 PR：只看那個分支最後一個提交的 sha 與時間，不看內容（`git fetch origin refs/heads/<分支>`，再 `git log -1 --format='%H %cI' FETCH_HEAD`）。
      - 超過 30 分鐘：是之前的執行留下的，用 `git push --force-with-lease=refs/heads/<分支>:<那個 sha> origin HEAD:refs/heads/<分支>` 蓋過去，再繼續做。這個命令也被拒（剛好有人推了新的提交）就停下。

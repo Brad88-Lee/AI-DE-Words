@@ -294,7 +294,7 @@ python3 -I tests/run_random3b.py
 - **跨執行的去重只查開著的同標題 Issue**（D0062 之後收緊，取代 D0060 的時間下限）：2 小時通知、`[總管卡住]`、`[喚醒失敗]` 開之前先查開著、同標題的；這三種開著的 Issue 都會被管線關掉，不會累積。清單讀不完就當成沒找到、照樣開（寧可多一張）。人手動關掉之後，同一件事可能再開一張。
 - **2 小時通知**：標題 `[一輪超過 2 小時] <輪次> 起算 <timer_from>`；開著的同標題已有就不開。恢復之後的那一次 `tick` 還看推送之前的計時起點，舊的 2 小時通知在下一次 `tick` 關掉。
 - `tick` 直接呼叫 `gh` 的只有 2 小時通知的開與關：不改 `state.json`，發生在 `de_finish.py` 推送之前（推送失敗也不用收回）。
-- **看門狗**：每分鐘用 `git fetch --no-tags origin refs/heads/main`（完整名稱）讀 main 的 `state.json`，列開著的 PR（同一個 PR 同一版的檔案清單只查一次）。存活上限＝階段時限＋90 分鐘（A、C 4.5 小時，B 3.5 小時）；連續 10 次讀不到就結束。`[總管卡住]` 從紀錄留言的時間或自己提出的時間起算（兩個都有時，在提出之前就查過紀錄，所以差距只有幾秒）；同標題、開著的已有就不開。補喚醒 3 次都沒有動靜就開 `[喚醒失敗]` 並結束（實測約 61 分鐘），平常跑不到存活上限。**紀錄**：開始印一行設定，之後每 5 分鐘一行進度（輪次、階段、`attempt`、開著的交付 PR 數、補喚醒次數、離存活上限多久），事件各一行；yml 用 `python3 -I -u` 執行，執行中就看得到（不加 `-u` 要到結束才一起送出；`-I` 會忽略 `PYTHONUNBUFFERED`）。
+- **看門狗**：每分鐘用 `git fetch --no-tags origin refs/heads/main`（完整名稱）讀 main 的 `state.json`，列開著的 PR（同一個 PR 同一版的檔案清單只查一次）。存活上限＝階段時限＋90 分鐘（A、C 4.5 小時，B 3.5 小時）；連續 10 次讀不到就結束。`[總管卡住]` 從紀錄留言的時間或自己提出的時間起算（兩個都有時，在提出之前就查過紀錄，所以差距只有幾秒）；同標題、開著的已有就不開。補喚醒 3 次都沒有動靜就開 `[喚醒失敗]` 並結束（實測約 61 分鐘），平常跑不到存活上限。**紀錄**：開始印一行設定，之後每 5 分鐘一行進度（輪次、階段、`attempt`、開著的交付 PR 數、補喚醒次數、離存活上限多久；讀到狀態的那一圈才印，讀取失敗的那幾圈只印錯誤、進度行順延），事件各一行；yml 用 `python3 -I -u` 執行，執行中就看得到（不加 `-u` 要到結束才一起送出；`-I` 會忽略 `PYTHONUNBUFFERED`）。
 
 ### A5 要照做的事（D0052 5-3 加寫程式時定的）
 
@@ -329,10 +329,10 @@ python3 -I tests/run_random3b.py
 
 ### 檔案
 
-- `.github/workflows/de_steward.yml`：總管。三種觸發——`pull_request_target`（`opened`、`reopened`、`synchronize`、`ready_for_review`，只收目標是 `main` 的；草稿在 job 的 `if` 擋掉）、`workflow_dispatch`（手動表單）、`schedule`（`45 * * * *`，每小時、非整點；**實測一天只跑 1～3 次、時間也不準，只當備援**，見「操作」的時鐘）。一個 job：檢出 `refs/heads/main`（完整歷史；用完整名稱，R01）→ 裝 Python 3.13 與 `emoji==2.16.0` → `scripts/de_event.py` → 失敗時開 `[總管失敗]` Issue。job 層級的 concurrency：群組 `de-steward`、`cancel-in-progress: false`、`queue: max`；job 時限 30 分鐘（含檢出與裝套件）、串接那一步 25 分鐘。**手動觸發只接受 `main`**（job 的 `if` 檢查 `github.ref == 'refs/heads/main'`，R05）：Run workflow 的「Use workflow from」要選**小寫的 `main`**；選別的分支，這份 workflow 仍會去操作 `main`，所以直接跳過。看門狗同樣。注意 GitHub 運算式的字串比較不分大小寫（D0106 N01）：若有 `Main` 這類大小寫不同、又含這份 workflow 的分支，`if` 擋不住，所以不要建這種分支，手動觸發一律選小寫 `main`。
+- `.github/workflows/de_steward.yml`：總管。三種觸發——`pull_request_target`（`opened`、`reopened`、`synchronize`、`ready_for_review`，只收目標是 `main` 的；草稿在 job 的 `if` 擋掉）、`workflow_dispatch`（手動表單）、`schedule`（`45 * * * *`，每小時、非整點；**不可靠，只當備援**：2026-12-01～03 觀察到一天只跑 1～3 次，12-04 的五個應到時點只跑 1 次、晚 9 分鐘；見「操作」的時鐘）。一個 job：檢出 `refs/heads/main`（完整歷史；用完整名稱，R01）→ 裝 Python 3.13 與 `emoji==2.16.0` → `scripts/de_event.py` → 失敗時開 `[總管失敗]` Issue。job 層級的 concurrency：群組 `de-steward`、`cancel-in-progress: false`、`queue: max`；job 時限 30 分鐘（含檢出與裝套件）、串接那一步 25 分鐘。**手動觸發只接受 `main`**（job 的 `if` 檢查 `github.ref == 'refs/heads/main'`，R05）：Run workflow 的「Use workflow from」要選**小寫的 `main`**；選別的分支，這份 workflow 仍會去操作 `main`，所以直接跳過。看門狗同樣。注意 GitHub 運算式的字串比較不分大小寫（D0106 N01）：若有 `Main` 這類大小寫不同、又含這份 workflow 的分支，`if` 擋不住，所以不要建這種分支，手動觸發一律選小寫 `main`。
 - `.github/workflows/de_watchdog.yml`：看門狗，只由 `de_finish.py` 用 `workflow_dispatch` 啟動（表單 `stage`、`round`、`attempt`）；群組含分支（`github.ref`）、階段、輪次、`attempt`，`cancel-in-progress: true`（N02：concurrency 在 job 的 `if` 之前就生效，群組不含分支時，從別的分支用同一組參數觸發，那一次自己被跳過、卻會取消 `main` 上正在跑的看門狗；A6 實測成立後加上分支）；時限 300 分鐘（程式的存活上限最長 270 分鐘；平常補喚醒用完就結束，約 61 分鐘）；用 `python3 -I -u` 執行；權限 `contents: read`、`pull-requests: read`、`issues: write`、`actions: write`。
 - 總管 job 的權限：`contents`、`pull-requests`、`issues`、`actions` 都是 `write`，其餘不給。`GH_TOKEN` 是 `github.token`。
-- actions 版本：`actions/checkout@v7`、`actions/setup-python@v7`（D0103 R08：兩個官方 action 的最新主版本；查證：`checkout` 有 v7.0.1〔v7.0.0 於 2026-06-18 發布，改成擋掉 `pull_request_target` 檢出 fork 的 PR；本檔檢出的是 `refs/heads/main`，不受影響〕，`setup-python` 有 `v7` 主版本標籤〔v7.0.0〕；`setup-python` 的 v7.1.0 沒在公開來源看到，yml 只用主版本標籤 `v7`）。v5 起（node24）要求 runner 2.327.1 以上，GitHub 代管的 runner 都符合。**升版後 A6 要重驗**：可信檢出的推送憑證、PR head 的匿名抓取、`pull_request_target` 的行為。
+- actions 版本：`actions/checkout@v7`、`actions/setup-python@v7`（D0103 R08：兩個官方 action 的最新主版本；查證：`checkout` 有 v7.0.1〔v7.0.0 於 2026-06-18 發布，改成擋掉 `pull_request_target` 檢出 fork 的 PR；本檔檢出的是 `refs/heads/main`，不受影響〕，`setup-python` 有 `v7` 主版本標籤，最新 release 是 v7.1.0〔2026-10-22；D0106 用官方 API 查到〕；yml 只用主版本標籤 `v7`）。v5 起（node24）要求 runner 2.327.1 以上，GitHub 代管的 runner 都符合。升版後 A6 第 ① 段已重驗：可信檢出的推送憑證、PR head 的匿名抓取、`pull_request_target` 的行為都正常。
 - 表單欄位（9 欄，只有 `action` 必填）：`action`（`continue`、`redo`、`process-pr`、`process-pr-auto`、`tick`、`b1-start`、`b1-advance`）、`stage`、`last_round`、`note`、`pr`、`hop`、`sha`、`finalists`、`resume`（勾選）。**不放 `skip`**。B1 測試期間不要用 `redo`，`continue` 不要填 `last_round`（程式會拒絕）。`process-pr-auto` 一定要填完整 40 碼小寫 `sha`。
 
 ### `scripts/de_event.py`
@@ -351,7 +351,7 @@ python3 -I scripts/de_event.py --action <動作> --tmp <這一次專用、還不
 
 ### GitHub 設定頁（合併 yml 的 PR 之前做第 1～3 項）
 
-1. **Actions event policy**（Settings → Actions → Policies）：從 2026-12-02 起，公開 repo 預設擋 `pull_request_target`（GitHub Changelog 2026-11-02）。對 `.github/workflows/de_steward.yml` 建一條政策，狀態 Active，允許的事件要包含這個檔用到的**全部三種**：`pull_request_target`、`workflow_dispatch`、`schedule`（事件規則是允許清單，只放一種會把另外兩種也擋掉）；不限制 actor。看門狗不用列（它不用 `pull_request_target`）。**個人帳號的 repo 建得起來**（A6）：這個 repo 的政策叫「de_steward 事件放行」，Active，目標 `.github/workflows/de_steward.yml`，Restrict events 勾 `schedule`、`workflow_dispatch`、`pull_request_target`，Restrict actors 不勾；實測 repo 擁有者開的 PR 會觸發 `pull_request_target`（排程任務的身分開的 PR，A6 第 ② 段驗）。Policy insights 一直是空的，不能拿來判斷有沒有被擋。
+1. **Actions event policy**（Settings → Actions → Policies）：從 2026-12-02 起，公開 repo 預設擋 `pull_request_target`（GitHub Changelog 2026-11-02）。對 `.github/workflows/de_steward.yml` 建一條政策，狀態 Active，允許的事件要包含這個檔用到的**全部三種**：`pull_request_target`、`workflow_dispatch`、`schedule`（事件規則是允許清單，只放一種會把另外兩種也擋掉）；不限制 actor。看門狗不用列（它不用 `pull_request_target`）。**個人帳號的 repo 建得起來**（A6）：這個 repo 的政策叫「de_steward 事件放行」，Active，目標 `.github/workflows/de_steward.yml`，Restrict events 勾 `schedule`、`workflow_dispatch`、`pull_request_target`，Restrict actors 不勾（2026-12-02 在設定頁看到的內容，紀錄在 D0108）；12-04 實測 repo 擁有者開的 PR 會觸發 `pull_request_target`（紀錄在 D0118；排程任務的身分開的 PR，A6 第 ② 段驗）。Policy insights 在 12-02 看的時候是空的（D0108），不能拿來判斷有沒有被擋。
 2. Workflow permissions 維持唯讀（yml 的 `permissions` 寫明需要的權限；GitHub 的規則是 workflow 與 job 的 `permissions` 可以覆寫 repo 的預設）。A6 實測：唯讀預設下寫入權限有生效（執行紀錄開頭的 `GITHUB_TOKEN Permissions` 是 Actions、Contents、Issues、PullRequests write）；**遇到 403 先查這次執行的有效權限（執行紀錄開頭的 `GITHUB_TOKEN Permissions`）與失敗的 API 需要什麼權限，以及有沒有其他政策擋住，不要直接把 repo 預設改成 Read and write**——那會一併放寬這個 repo 的其他 workflow；這兩支已明確宣告各自要的權限。「Allow GitHub Actions to create and approve pull requests」**不勾**。
 3. 建標籤 `needs-human`。
 4. 不設分支保護（總管直接推 `main`）。
@@ -369,9 +369,11 @@ python3 -I scripts/de_event.py --action <動作> --tmp <這一次專用、還不
   - PR 已關、只差刪分支 → 核對分支最後的提交等於當初的 PR 版本（刪分支本來就帶預期版本），再人工刪；`process-pr` 補不了這一步（PR 已關，`pr-gate` 的 `go` 是 false）；
   - 缺喚醒或看門狗 → 先核對 `state.json`（輪次、階段、`attempt`、`status`），再用 `continue`。`continue`、`redo` 會再派工一次，先看 `state.json` 再決定。
   整個 job 的 30 分鐘包含檢出與裝套件，所以不保證串接那一步 25 分鐘超時之後還有 5 分鐘能開 `[總管失敗]`：Actions 頁面上看到紅色的執行，就算沒有 Issue 也照上面的方法處理。被取消或被時限砍掉的執行同理。處理完手動關 `[總管失敗]`（沒有程式會關它）。刪分支時遠端一直查不到，步驟訊息會寫「無法確認遠端分支」，不是「分支還在原版」，要上 GitHub 看分支還在不在。
-- **時鐘**（A6 實測）：GitHub 原生排程（每小時 45 分）一天只跑 1～3 次、時間也不準，只當備援。主要的時鐘是**外部時鐘**：repo 擁有者自己的一台機器用 cron 每小時 12 分跑一支小腳本——先用 `gh api` 查 `main` 有沒有 `state.json`，沒有就只記一筆、不觸發；有就用 `workflow_dispatch` 觸發總管的 `tick`（`ref` 寫 `refs/heads/main`）。機器上放一個停止檔就暫停；機器關機或睡眠時不會跑。腳本與設定的紀錄在私有端。逾時、短暫停、2 小時通知都要等時鐘到才會發生：實測比時限晚 8～26 分鐘，最多約 1 小時。
+- **時鐘**：GitHub 原生排程（每小時 45 分）不可靠，只當備援（2026-12-01～03 觀察到一天只跑 1～3 次；12-04 的五個應到時點只跑 1 次、晚 9 分鐘）。主要的時鐘是**外部時鐘**：repo 擁有者自己的一台機器用 cron 每小時跑一支小腳本——先用 `gh api` 查 `main` 有沒有 `state.json`，沒有就只記一筆、不觸發；有就用 `workflow_dispatch` 觸發總管的 `tick`。12-04 實測時設在每小時 12 分，13～17 時五次都準時觸發。腳本的 `ref` 要寫完整名稱 `refs/heads/main`（理由同 `de_gh.py`）。機器上放一個停止檔就暫停。腳本與設定的紀錄在私有端。
+  - 逾時、短暫停、2 小時通知都要等時鐘到才會發生：12-04 實測比時限晚 8～26 分鐘。外部時鐘每小時都到、總管沒在排隊時，大約 1 小時內會被接到；**機器關機或睡眠、漏跑、總管排隊時會更久，沒有固定上限**——發現時鐘沒到，就手動 `tick`（下一項）。
 - **手動加速**（Actions → de-steward → Run workflow，分支選小寫 `main`）：`tick`＝馬上跑一次時鐘（到了時限的事立刻處理）；`continue`＝同階段重新派工、解除暫停。**`main` 上沒有 `state.json` 時不要手動 `tick`**：手動入口不走「安靜結束」，會失敗並開 `[總管失敗]`。Claude、Codex 排程任務那一側的手動執行，A6 第 ② 段實測後再補。
-- **短暫停期間**：最後一張喚醒 Issue 會留著開著，恢復（時間到自動恢復，或手動 `continue`）重新派工時總管會關掉，不用手動處理。
+- **手動啟動看門狗**（平常不需要，總管會自己啟動）：分支選小寫 `main`；`stage`、`round` 照 `state.json` 的寫法，`attempt` 填不補零的數字（`1`，不是 `01`）。看門狗的 concurrency 群組是照字面分的：寫法不同（或分支是另一種大小寫）會分到不同組，舊的那一個不會被新的取代。repo 裡不要建只差大小寫的分支（例如 `Main`）。
+- **短暫停期間**：最後一張喚醒 Issue 會留著開著，不用手動處理；恢復（時間到自動恢復，或手動 `continue`）重新派工時總管會先關舊的喚醒 Issue（逾時後重新派工時實測過會關；「暫停後恢復」這條路是照程式，A6 沒實跑）。
 - **緊急停止**：停用 workflow 只擋新的觸發，已經在跑的執行**和排隊中的執行**（Actions 頁面兩種狀態都要看；`queue: max` 最多排 100 個）要另外取消；Claude、Codex 的排程任務也要停。不另做開關。公開 repo 連續 60 天沒有活動，排程會被 GitHub 自動停用；恢復後再啟用。
 - **`main` 上沒有 `state.json`**：PR 事件與時鐘安靜結束。正式運行時 `state.json` 意外消失，要從最後一次有它的提交還原。
 - **B1 到正式開跑的交接**（實際切換留給 B2）：B1 已 `finished`；讀 `state.json` 的 `open_issue` 並關掉那張通知；在同一次提交裡把 `state.json` 換成正式 `init` 的結果，一次推送；確認沒有總管執行在跑、**也沒有排隊中的**（排隊中的執行等一下仍會跑，可能在切換之後動到 `state.json`；先取消或等它們跑完）、正式的輪次檔已放齊，才 `continue`。`b1/de_b1_plan.json` 的 `usage` 兩個估計值在 A6 跑 `start` 之前定稿（`start` 會鎖計畫檔的 sha256）。
@@ -387,14 +389,14 @@ python3 -I scripts/de_event.py --action <動作> --tmp <這一次專用、還不
 - 用 `GITHUB_TOKEN` 觸發 `workflow_dispatch` 會開出新的執行（啟動看門狗實測；總管的自我觸發走同一個 API，沒有另外跑）。留言與 Issue 的身分是 `github-actions[bot]`。`[總管失敗]` 開得出來。
 - `queue: max` 可用（`actionlint` 不認得這個鍵，實際可用）：連續觸發 3 次依序跑完，沒有被取消。被 `if` 跳過的 job 不佔排隊，幾秒內以 skipped 結束。
 - 取消執行中的總管（落在檢出那一步）：`main` 與 `state.json` 不變、不開 `[總管失敗]`，下一次事件正常接手。
-- 看門狗：補喚醒 3 次（間隔約 15 分鐘）→ `[喚醒失敗]` → 結束，共約 61 分鐘；狀態推進後一分鐘左右自己結束。跑不到 300 分鐘。
+- 看門狗（A 階段、分支一直沒有新提交的案例）：補喚醒 3 次（間隔約 15 分鐘）→ `[喚醒失敗]` → 結束，共約 61 分鐘；狀態推進後一分鐘左右自己結束。分支持續有新提交、或 B 階段（不補喚醒）時會等比較久，最長到程式的存活上限（階段時限＋90 分鐘）。
 - 時限：一輪 2 小時的通知、階段 3 小時逾時後重新派工、一輪 4 小時的短暫停，都照設計發生（要等時鐘到，見「操作」的時鐘）。
 - 觸發 workflow 的 `ref`：REST API 接受完整名稱 `refs/heads/main`，執行落在 `main`、job 不被跳過；`de_gh.py` 的觸發已改用完整名稱（短名稱遇到同名標籤落在哪裡，文件沒寫）。
 - Python 3.13；runner 映像 ubuntu-26.04。
 
 **實測發現、已改**
 - **N02**：看門狗的 concurrency 群組原本不含分支，從別的分支用同一組參數觸發會取消 `main` 的看門狗（實測成立）。群組已加 `github.ref`。
-- **N03**：`CLAUDE.md` 抓 `main` 改用完整名稱（`git fetch --no-tags origin refs/heads/main`；本機實測短名稱在有同名標籤時會抓到標籤）。`AGENTS.md` 還沒改：Codex 的環境能不能跑這個命令，A6 第 ② 段先驗。
+- **N03**：`CLAUDE.md` 抓 `main` 改用完整名稱（`git fetch --no-tags origin refs/heads/main`；本機實測短名稱在有同名標籤時會抓到標籤），抓完再 `git checkout --detach FETCH_HEAD` 把工作目錄換到那一版（只抓不換，根目錄的 `state.json` 還是舊的），建分支也從這一版。排程任務照這個寫法實跑，A6 第 ② 段驗。`AGENTS.md` 還沒改：Codex 的環境能不能跑這個命令，A6 第 ② 段先驗。
 - 看門狗的紀錄原本要到結束才一起出現、沒事的時候也不印：改用 `-u` 執行，並加上開始一行、每 5 分鐘一行進度。
 
 **沒測到**
@@ -444,7 +446,7 @@ python3 -I tests/run_random_b1.py [次數]                         # 預設 100 
 1. workflow 的串接照上面「b1.json 的 `did`」：每次總管的 `de_finish.py` 之後、每小時的時鐘之後叫 `advance`；`did` 是 true 就跑 `de_finish.py`；結束碼 0 或 1（已推送）可以再叫下一次；結束碼 2（沒推送）就停，工作目錄丟棄，等下一次觸發；一次觸發最多連叫 3 次。和總管同一個 concurrency 群組。
 2. 手動表單加：開始測試（`start`）、`advance`（可帶 `--finalists`、`--resume`）。**不放 `skip`**。操作說明寫明測試期間不要用 `redo`、`continue` 不要填 `last_round`（程式會拒絕，結束碼 2；D0075 B02）。
 3. 正式開跑：先讀測試留下的 `state.json` 的 `open_issue`，有就關掉那張通知；再在同一次提交裡刪掉 `state.json`、重新 `init`。
-4. 答案檔由 environment secret 放到 runner 的暫存檔，路徑用 `--answers` 傳；A6 的五條驗收沒過就不傳。
+4. 答案檔**不放 GitHub**（A6 的決定，取代原本「放 environment secret、用 `--answers` 傳」的安排）：yml 不傳 `--answers`，第一步跑完停在 `rank_wait`；名次在私有端算，repo 擁有者用手動表單 `b1-advance` 填 `finalists`（見上面「答案不在 runner 時」）。
 5. 樣本檔、計畫檔放在 `b1/`（A5 第 ① 段已放）；`b1/de_b1_plan.json` 的 `usage` 兩個數字目前是估計值，A6 跑 `start` 之前一次改定（`start` 會把計畫檔的 sha256 鎖進進度檔）。**答案檔不能放進任何 repo。**
 6. A、B、C 的 prompt 都要寫：`parts`、`rest_minutes` 的做法；只讀指定的檔，不看別的 PR、分支、git 歷史、`metrics/` 底下測試的檔（運作假設 8）。
 7. **A6**：Claude 能不能在 prompt 內等待（決定 V7、V8 要不要標跳過）；五條驗收。
@@ -461,4 +463,4 @@ python3 -I tests/run_random_b1.py [次數]                         # 預設 100 
 ## 這一版沒有的（A5）
 
 - workflow 的 GitHub 這一側 A6 第 ① 段（2026-12-04）實測過（見「第 ③ 段」最後）；排程任務一側還沒驗。
-- 在真的 GitHub 上跑（A6）。實跑只有本機模擬（真的 git、假的 `gh`）。
+- 真的 AI 交付（排程任務）在 GitHub 上跑（A6 第 ② 段）。A6 第 ① 段的交付是人開 PR 模擬的；整輪的其他實跑是本機模擬（真的 git、假的 `gh`）。
