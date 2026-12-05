@@ -18,6 +18,8 @@
        沒有新提交 → 動手之前再讀一次狀態，還是同一次派工才關掉這一次派工的舊喚醒 Issue、重開一張（標題加「(重派 k)」）；最多 MAX_REWAKES 次，之後開 [喚醒失敗] 並結束。
        這個階段有交付 PR 開著時絕不補喚醒。Codex 的 B 叫不醒，只做 4-2。
 只開關 Issue 和觸發 workflow；不寫 state.json、不提交、不關 PR、不在 PR 上留言（假設 7）。
+紀錄：開始印一行設定，之後每 PROGRESS 秒印一行進度（沒事的時候也看得出它還在等）；事件照舊各印一行。
+  yml 用 `python3 -I -u` 執行：不加 -u，輸出要到結束才一起送出（-I 會忽略 PYTHONUNBUFFERED，所以用參數）。
 存活上限＝階段時限＋90 分鐘（4-1）。連續 MAX_ERRORS 次讀不到就結束。
 
 結束碼：0＝正常結束（done：狀態推進；timeout：存活上限；giveup：補喚醒次數用完）；1＝連續讀不到而結束；2＝用法錯誤。
@@ -43,6 +45,7 @@ INTERVAL = 60               # 每 60 秒看一次（4-5）
 EXTRA_LIFE = 90 * 60        # 存活上限＝階段時限＋90 分鐘（4-1）
 MAX_ERRORS = 10             # 連續幾次讀不到就結束
 MAX_ALERT_TRIES = 3         # [總管卡住] 開不成時，同一版最多試幾圈（D0064 R04）
+PROGRESS = 5 * 60           # 每隔多久印一行進度（A6 第 ① 段：執行中要看得到它在做什麼）
 
 
 def life_cap(stage):
@@ -189,12 +192,35 @@ class Ops:
 
 # ---------- 迴圈 ----------
 
-def loop(ops, target, clock=None, sleep=None, interval=INTERVAL, total_cap=None, log=print):
+def start_line(target, interval, cap):
+    """開始時印的那一行：看哪一次派工、多久看一次、補不補喚醒、最多活多久。"""
+    who = f"{target['round']}-{target['stage']} attempt {target['attempt']}"
+    if S.ACTOR[target["stage"]] == "claude":
+        wake = f"{WAIT // 60} 分鐘沒有動靜補喚醒，最多 {MAX_REWAKES} 次"
+    else:
+        wake = "這個階段不補喚醒"
+    return (f"[de_watchdog] 開始看 {who}：每 {int(interval)} 秒看一次；{wake}；"
+            f"PR 開了 {PR_GRACE // 60} 分鐘沒被處理就提出；存活上限 {int(cap) // 60} 分鐘")
+
+
+def progress_line(target, elapsed, cap, prs, stage_pr_open, since_wake, rewakes):
+    """每 PROGRESS 秒印的那一行。只放輪次、階段、attempt 與計數（都是 state.json 與 PR 清單上公開的東西）。"""
+    who = f"{target['round']}-{target['stage']} attempt {target['attempt']}"
+    parts = [f"{who} 還在等", f"開著的交付 PR {len(prs)} 張（這個階段的：{'有' if stage_pr_open else '沒有'}）"]
+    if S.ACTOR[target["stage"]] == "claude":
+        parts.append(f"距上次喚醒 {int(since_wake) // 60} 分鐘，補喚醒 {rewakes}/{MAX_REWAKES}")
+    parts.append(f"離存活上限 {max(0, int(cap - elapsed)) // 60} 分鐘")
+    return f"[de_watchdog] 進度 第 {int(elapsed) // 60} 分鐘：" + "；".join(parts)
+
+
+def loop(ops, target, clock=None, sleep=None, interval=INTERVAL, total_cap=None, log=print, progress=PROGRESS):
     """回傳 done／timeout／giveup／error。"""
     clock, sleep = clock or time.time, sleep or time.sleep
     cap = total_cap if total_cap is not None else life_cap(target["stage"])
     t0 = clock()
     wake_base, rewakes, errors = t0, 0, 0
+    last_progress = t0
+    log(start_line(target, interval, cap))
     versions = {}                                       # (pr, sha) → {"since", "base", "finished", "alert_tries"}
     proposed = {}                                       # (pr, sha) → 提出的時間；記到結束（D0064 R05）
     stage_key = (target["round"], target["stage"])
@@ -264,6 +290,9 @@ def loop(ops, target, clock=None, sleep=None, interval=INTERVAL, total_cap=None,
                 return "error"
             sleep(interval)
             continue
+        if now - last_progress >= progress:             # 沒事的時候也留一行，看得出還在等
+            last_progress = now
+            log(progress_line(target, now - t0, cap, prs, stage_pr_open, now - wake_base, rewakes))
         d = decide_wake(st, target, now - wake_base, rewakes, stage_pr_open, active)
         if d == "rewake":
             try:                                        # 動手之前再讀一次：狀態推進了就不補（D0064 R03）

@@ -1,6 +1,6 @@
 # 德語版看門狗（A5 第 ③ 段，規格 AI-TALK D0097 2-5）：只由 de_finish.py 用 workflow_dispatch 啟動，每個「階段＋輪次＋attempt」一個。
 # 讀 main 的 state.json，補喚醒、提出沒被處理的 PR、開 [總管卡住]；不寫 state.json、不提交、不關 PR。
-# 沒在真的 GitHub 上跑過（A6 才驗）。
+# A6 第 ① 段（2026-12-04）在真的 GitHub 上跑過：啟動、補喚醒、[喚醒失敗]、狀態推進後自己結束。
 name: de-watchdog
 on:
   workflow_dispatch:
@@ -27,9 +27,11 @@ permissions:
 env:
   GH_TOKEN: ${{ github.token }}
 
-# 同一個「階段＋輪次＋attempt」只留最新的一個；和總管的群組分開，等待時不會卡住總管。
+# 同一個分支上的同一個「階段＋輪次＋attempt」只留最新的一個；和總管的群組分開，等待時不會卡住總管。
+# 群組含 github.ref（N02）：concurrency 在 job 的 if 之前就生效，不含分支的話，從別的分支用同一組參數觸發，
+# 那一次自己會被跳過，卻先把 main 上正在跑的看門狗取消掉（A6 第 ① 段實測）。
 concurrency:
-  group: de-watchdog-${{ inputs.stage }}-${{ inputs.round }}-${{ inputs.attempt }}
+  group: de-watchdog-${{ github.ref }}-${{ inputs.stage }}-${{ inputs.round }}-${{ inputs.attempt }}
   cancel-in-progress: true
 
 jobs:
@@ -38,6 +40,7 @@ jobs:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     # 程式的存活上限是階段時限＋90 分鐘（最長 270 分鐘）；GitHub 的 job 上限 6 小時。
+    # 平常跑不到上限：補喚醒 3 次都沒動靜就開 [喚醒失敗] 並結束（實測約 61 分鐘）。
     timeout-minutes: 300
     steps:
       - uses: actions/checkout@v7
@@ -55,7 +58,8 @@ jobs:
           IN_ATTEMPT: ${{ inputs.attempt }}
         run: |
           set -euo pipefail
-          python3 -I scripts/de_watchdog.py --stage "$IN_STAGE" --round "$IN_ROUND" --attempt "$IN_ATTEMPT" --report "$RUNNER_TEMP/watchdog.json"
+          # -u：輸出不暫存，執行中就看得到進度（-I 會忽略 PYTHONUNBUFFERED，所以用參數）。
+          python3 -I -u scripts/de_watchdog.py --stage "$IN_STAGE" --round "$IN_ROUND" --attempt "$IN_ATTEMPT" --report "$RUNNER_TEMP/watchdog.json"
       - name: Report watchdog failure
         if: failure()
         run: |

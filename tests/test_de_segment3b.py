@@ -483,7 +483,7 @@ class Finish(Base):
                          (0, {"close_wake_issues": True, "revalidate": True, "watchdog": True}))
         self.assertEqual(self.fake.issues("open", G.WAKE_PREFIX), [])
         d = self.env.dispatches(G.STEWARD_WORKFLOW)
-        self.assertEqual(d, [{"workflow": "de_steward.yml", "ref": "main", "inputs": {
+        self.assertEqual(d, [{"workflow": "de_steward.yml", "ref": "refs/heads/main", "inputs": {
             "action": "process-pr", "pr": str(n), "hop": "1", "sha": self.env.pr(n)["head_sha"]}}])
 
     def test_held_pr_already_closed_wakes_instead(self):
@@ -571,6 +571,14 @@ class Finish(Base):
         self.assertTrue(B.steps(ev)["watchdog"])
         self.assertEqual(self.fake.issues("open", G.WAKE_PREFIX), [])
         self.assertEqual(env.dispatches(G.WATCHDOG_WORKFLOW)[-1]["inputs"], {"stage": "B", "round": "T9001", "attempt": "1"})
+
+    def test_a6_dispatch_sends_the_full_ref(self):
+        env = self.env
+        env.deliver("A")
+        sent = env.dispatches()
+        self.assertTrue(sent)
+        self.assertEqual({d["ref"] for d in sent}, {"refs/heads/main"})    # 短名稱 main 遇到同名標籤會落在哪裡，文件沒寫
+        self.assertEqual(G.MAIN_REF, "refs/heads/main")
 
     # --- 用法與環境 ---
     def test_usage_and_environment_errors_are_exit_2_before_anything(self):
@@ -936,6 +944,32 @@ class Watchdog(Base):
         self.assertEqual(self.fake.issues(None, G.WAKE_PREFIX + "-A] T9001 attempt 1 (重派"), [])   # 10 分＋30 分之內
         self.watch(WdClock(self.fake, start=clock.iso()), cap=16 * 60)
         self.assertEqual(len(self.fake.issues(None, "[wake-claude-A] T9001 attempt 1 (重派")), 1)
+
+    def test_a6_start_line_and_progress_every_five_minutes(self):
+        clock = WdClock(self.fake)
+        r, _, log = self.watch(clock)
+        self.assertEqual(r, "giveup")
+        self.assertIn("開始看 T9001-A attempt 1", log[0])
+        self.assertIn("15 分鐘沒有動靜補喚醒，最多 3 次", log[0])
+        prog = [m for m in log if m.startswith("[de_watchdog] 進度 第 ")]
+        mins = [int(m.split("第 ")[1].split(" 分鐘")[0]) for m in prog]
+        self.assertEqual(mins, list(range(5, 61, 5)))                          # 每 5 分鐘一行，到結束（60 分鐘）為止
+        self.assertTrue(all("T9001-A attempt 1 還在等" in m and "開著的交付 PR 0 張" in m for m in prog))
+        self.assertIn("補喚醒 0/3", prog[0])                                   # 第 5 分鐘：還沒補過
+        self.assertIn("補喚醒 3/3", prog[-1])                                  # 第 60 分鐘：三次都用完
+        self.assertEqual(len(log), 1 + len(prog) + 3 + 1)                      # 開始、進度、三次補喚醒、結束；沒有別的
+
+    def test_a6_progress_can_be_slower_and_says_no_rewake_for_codex(self):
+        self.env.deliver("A")                                                  # 現在等的是 B（Codex）
+        clock = WdClock(self.fake)
+        ops = W.Ops(self.env.gh(), read_state=self.env.state, log=lambda m: None)
+        log = []
+        r = W.loop(ops, self.target(), clock=clock, sleep=clock.sleep, total_cap=31 * 60, log=log.append, progress=10 * 60)
+        self.assertEqual(r, "timeout")
+        self.assertIn("這個階段不補喚醒", log[0])
+        prog = [m for m in log if m.startswith("[de_watchdog] 進度 第 ")]
+        self.assertEqual([int(m.split("第 ")[1].split(" 分鐘")[0]) for m in prog], [10, 20, 30])
+        self.assertFalse(any("補喚醒" in m for m in prog))
 
     def test_stage_b_never_rewakes(self):
         self.env.deliver("A")
