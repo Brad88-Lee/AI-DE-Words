@@ -3,7 +3,7 @@
  "round": "T9012",
  "last_round": "T9012",
  "stage": "B",
- "status": "paused",
+ "status": "waiting",
  "attempt": 1,
  "tries": 1,
  "noncount_streak": 0,
@@ -11,13 +11,13 @@
  "last_failure_report": null,
  "last_error_signature": null,
  "last_fail_class": null,
- "stage_started_at": "2026-12-08T18:12:11+08:00",
- "deadline_at": "2026-12-08T20:12:11+08:00",
- "pause_level": 1,
- "pause_reason": "round_4h",
- "paused_until": "2026-12-09T02:12:14+08:00",
+ "stage_started_at": "2026-12-08T20:45:26+08:00",
+ "deadline_at": "2026-12-08T22:45:26+08:00",
+ "pause_level": 0,
+ "pause_reason": null,
+ "paused_until": null,
  "held_pr": null,
- "daily_dispatch": 6,
+ "daily_dispatch": 7,
  "daily_date": "2026-12-08",
  "round_ctx": {
   "max_attempt": {
@@ -33,12 +33,12 @@
  },
  "round_stats": {
   "started_at": "2026-12-08T15:46:01+08:00",
-  "timer_from": "2026-12-08T15:46:01+08:00",
-  "dispatches": 3,
+  "timer_from": "2026-12-08T20:45:26+08:00",
+  "dispatches": 4,
   "words": 3,
   "dispatch": {
    "A": 1,
-   "B": 2,
+   "B": 3,
    "C": 0
   },
   "timeouts": {
@@ -72,7 +72,7 @@
    "A": "claude-sonnet-5-5"
   }
  },
- "open_issue": 34,
+ "open_issue": null,
  "last_ok_round": "T9011",
- "updated_at": "2026-12-08T20:12:14+08:00"
+ "updated_at": "2026-12-08T20:45:26+08:00"
 }
