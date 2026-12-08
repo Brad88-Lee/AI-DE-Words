@@ -36,7 +36,7 @@
 | `scripts/de_clock.py` | 第 ③b 段：時鐘入口 `tick`——恢復、一輪 4 小時、逾時、一輪 2 小時通知 |
 | `scripts/de_watchdog.py` | 第 ③b 段：看門狗——交付的 PR 沒被處理就提出、補喚醒 |
 | `scripts/de_event.py` | 第 ③ 段：總管 workflow 的串接腳本——一個事件從 `pr-gate` 到 `de_finish.py`，再接 B1 的 `advance` 迴圈 |
-| `.github/workflows/de_steward.yml`、`de_watchdog.yml` | 第 ③ 段：總管（PR 事件、手動表單、每小時時鐘）與看門狗的 workflow。GitHub 這一側 A6 第 ① 段（2026-12-04）實測過；排程任務一側還沒驗（見第 ③ 段「A6 第 ① 段的實測結果」） |
+| `.github/workflows/de_steward.yml`、`de_watchdog.yml` | 第 ③ 段：總管（PR 事件、手動表單、每小時時鐘）與看門狗的 workflow。GitHub 這一側 A6 第 ① 段（2026-12-04）實測過；排程任務一側 A6 第 ② 段（2026-12-06～09）實測過（見第 ③ 段最後兩節） |
 | `tests/test_de_event.py` | 第 ③ 段的測試：`de_event.py` 的各種事件、排隊期間 PR 變了的四種情況、帶預期版本刪分支、重設成遠端 main、看門狗只看目標是 `main` 的 PR、yml 與腳本對照 |
 | `tests/test_de_segment3b.py` | 第 ③b 段的測試（D0052 6-2 的每一項、整輪、隨機失敗的前 10 次） |
 | `tests/fake_github.py` | 假的 GitHub：只認 `de_gh.py` 用到的 `gh api` 呼叫；現況存成 JSON、記每一次呼叫、可指定哪幾次失敗 |
@@ -560,5 +560,5 @@ python3 -I tests/run_random_b1.py [次數]                         # 預設 100 
 
 ## 這一版沒有的（A5）
 
-- workflow 的 GitHub 這一側 A6 第 ① 段（2026-12-04）實測過（見「第 ③ 段」最後）；排程任務一側還沒驗。
-- 真的 AI 交付（排程任務）在 GitHub 上跑（A6 第 ② 段）。A6 第 ① 段的交付是人開 PR 模擬的；整輪的其他實跑是本機模擬（真的 git、假的 `gh`）。
+- workflow 在真的 GitHub 上跑：A5 沒有；GitHub 這一側 A6 第 ① 段（2026-12-04）實測過，排程任務一側 A6 第 ② 段（2026-12-06～09）實測過（見「第 ③ 段」最後兩節）。
+- 真的 AI 交付（排程任務）在 GitHub 上跑：A5 沒有；A6 第 ② 段用三輪、各 3 個字的測試輪次跑過。A6 第 ① 段的交付是人開 PR 模擬的；整輪的其他實跑是本機模擬（真的 git、假的 `gh`）。
