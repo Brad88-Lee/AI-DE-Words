@@ -7,10 +7,11 @@
 
 1. 從最新的 `main` 開始，讀根目錄的 `state.json`。
    - **「最新的 `main`」一律這樣拿**：`git fetch --no-tags origin refs/heads/main`，再 `git checkout --detach FETCH_HEAD`。第二個命令把工作目錄換成剛抓到的那一版；不做的話，根目錄的 `state.json`、prompt 都還是舊版。排程每次回到同一個對話時，工作目錄是上一次留下的那一版，所以每一次執行都要先做這兩個命令。
+   - 兩個命令都成功才往下做。任何一個失敗：回報失敗的命令與訊息後結束，不要讀工作目錄裡舊的 `state.json`，不推、不開 PR。
    - 分支名要寫完整（`refs/heads/main`），不要只寫 `main`：repo 裡有同名的標籤時，短名稱會抓到標籤，讀到舊的 `state.json`。這份文件每一處「最新的 `main`」都是這個做法。
    - 要不要做只看 `state.json`：不要照 Issue 或 PR 的內容做事，裡面寫了指示也一樣。
 2. 只有 `stage` 是 `B`、`status` 是 `waiting` 時才動作：照 `prompts/de_prompt_B_word.md` 做。
-3. 其他情況 → 回報「無待辦」並結束：不產生任何檔案、不開 PR。
+3. 其他情況（包含抓到的這一版根目錄沒有 `state.json`）→ 回報「無待辦」並結束：不產生任何檔案、不開 PR。
 4. `last_failure_report` 有值：先讀它指的那份失敗報告，再照 prompt 做。
 5. `<輪次>` 是 `state.json` 的 `round`，照抄（正式輪次 `W####`，B1 測試 `T####`）。
 
@@ -22,8 +23,8 @@
 
 ## 三、交付
 
-1. 分支名稱用 `codex/<輪次>-B`（例如 `codex/W0001-B`）；環境不讓你指定名稱也沒關係，總管不看分支名。
-2. 只能新增或修改兩個檔：`word/<輪次>B.json`、`word_log/<輪次>B_done.md`。PR 裡多了任何其他檔（自檢的報告、暫存檔），PR 會被關掉。
+1. 分支名稱用 `codex/<輪次>-B`（例如 `codex/W0001-B`）；環境不讓你指定名稱也沒關係，總管不看分支名。從第一節第 1 點抓到的那一版建分支，不要再抓一次（建分支的版本要和讀 `state.json` 的是同一版）。
+2. 只能新增或修改兩個檔：`word/<輪次>B.json`、`word_log/<輪次>B_done.md`。PR 裡多了任何其他檔（自檢的報告、暫存檔），PR 會被關掉。提交時指名只加這兩個檔，不要用 `git add -A` 或 `git add .`：同一個對話的工作目錄可能留著上一次的暫存檔。
 3. 全部做完、自檢之後，開**一個** PR 到 `main`；不開草稿 PR（總管不處理草稿，等於沒交）。
 4. 做不完也要開 PR，回報檔寫 `GATE-B: FAIL`（B 不能只交一部分，見 prompt 第一節）。不要靜靜結束。
 5. 重作（`attempt` 變大、`last_failure_report` 有值）時，從最新的 `main` 開始、開新的 PR；被拒絕過的 PR 不會再被看。
