@@ -1,0 +1,5 @@
+{"round":"T9011","seq_from":19,"seq_to":21,"count":3,"words":[
+{"seq":19,"word":"Buch","level":"A1","given":{"gender":["n"],"plural":"Bücher"},"hints":{"pos":["n."],"zh_hints":["書"]}},
+{"seq":20,"word":"klein","level":"A1","given":{},"hints":{"pos":["adj."],"zh_hints":["小的"]}},
+{"seq":21,"word":"oder","level":"A1","given":{},"hints":{"pos":["conj."],"zh_hints":["或者"]}}
+]}

@@ -1,0 +1,65 @@
+{
+ "schema_version": 1,
+ "round": "T9011",
+ "last_round": "T9012",
+ "stage": "A",
+ "status": "stopped",
+ "attempt": 1,
+ "tries": 1,
+ "noncount_streak": 0,
+ "timeouts": 0,
+ "last_failure_report": null,
+ "last_error_signature": null,
+ "last_fail_class": null,
+ "stage_started_at": null,
+ "deadline_at": null,
+ "pause_level": 2,
+ "pause_reason": null,
+ "paused_until": null,
+ "held_pr": null,
+ "daily_dispatch": 0,
+ "daily_date": "2026-12-08",
+ "round_ctx": {
+  "max_attempt": {}
+ },
+ "round_stats": {
+  "started_at": "2026-12-08T07:29:09Z",
+  "timer_from": "2026-12-08T07:29:09Z",
+  "dispatches": 0,
+  "words": null,
+  "dispatch": {
+   "A": 0,
+   "B": 0,
+   "C": 0
+  },
+  "timeouts": {
+   "A": 0,
+   "B": 0,
+   "C": 0
+  },
+  "began": {
+   "A": null,
+   "B": null,
+   "C": null
+  },
+  "sec": {
+   "A": null,
+   "B": null,
+   "C": null
+  },
+  "attempts": {
+   "A": null,
+   "B": null,
+   "C": null
+  },
+  "pauses": 0,
+  "a_tries": [],
+  "a1_band_err": null,
+  "b": {},
+  "c": {},
+  "models": {}
+ },
+ "open_issue": null,
+ "last_ok_round": null,
+ "updated_at": "2026-12-08T07:29:09Z"
+}
