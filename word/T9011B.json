@@ -1,0 +1,24 @@
+{
+  "batch": "T9011",
+  "checked": 3,
+  "reviewed": ["Buch", "klein", "oder"],
+  "gate": {"pass": true, "reason": ""},
+  "issues": [
+    {
+      "word": "klein",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": ["小的", "年幼的"],
+      "reason": "klein 形容孩童時常指年紀小，例如回憶自己小時候。"
+    },
+    {
+      "word": "oder",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": ["或者", "否則"],
+      "reason": "oder 接在要求或勸告之後時，常用來引出未照做的後果。"
+    }
+  ]
+}
