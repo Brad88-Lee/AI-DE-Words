@@ -1,0 +1,7 @@
+{
+  "batch": "T9012",
+  "checked": 3,
+  "reviewed": ["Tisch", "lernen"],
+  "gate": {"pass": false, "reason": "第一段已完成，第二段待審。"},
+  "issues": []
+}
