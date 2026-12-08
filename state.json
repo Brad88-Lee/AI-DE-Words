@@ -3,7 +3,7 @@
  "round": "T9011",
  "last_round": "T9012",
  "stage": "A",
- "status": "stopped",
+ "status": "waiting",
  "attempt": 1,
  "tries": 1,
  "noncount_streak": 0,
@@ -11,24 +11,26 @@
  "last_failure_report": null,
  "last_error_signature": null,
  "last_fail_class": null,
- "stage_started_at": null,
- "deadline_at": null,
- "pause_level": 2,
+ "stage_started_at": "2026-12-08T15:29:41+08:00",
+ "deadline_at": "2026-12-08T18:29:41+08:00",
+ "pause_level": 0,
  "pause_reason": null,
  "paused_until": null,
  "held_pr": null,
- "daily_dispatch": 0,
+ "daily_dispatch": 1,
  "daily_date": "2026-12-08",
  "round_ctx": {
-  "max_attempt": {}
+  "max_attempt": {
+   "A": 1
+  }
  },
  "round_stats": {
-  "started_at": "2026-12-08T07:29:09Z",
-  "timer_from": "2026-12-08T07:29:09Z",
-  "dispatches": 0,
+  "started_at": "2026-12-08T15:29:41+08:00",
+  "timer_from": "2026-12-08T15:29:41+08:00",
+  "dispatches": 1,
   "words": null,
   "dispatch": {
-   "A": 0,
+   "A": 1,
    "B": 0,
    "C": 0
   },
@@ -38,7 +40,7 @@
    "C": 0
   },
   "began": {
-   "A": null,
+   "A": "2026-12-08T15:29:41+08:00",
    "B": null,
    "C": null
   },
@@ -61,5 +63,5 @@
  },
  "open_issue": null,
  "last_ok_round": null,
- "updated_at": "2026-12-08T07:29:09Z"
+ "updated_at": "2026-12-08T15:29:41+08:00"
 }
