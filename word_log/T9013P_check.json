@@ -1,0 +1,76 @@
+{
+ "tool": "de_pcheck",
+ "ok": true,
+ "p_check_id": "38b20d99c5649181",
+ "round": "T9013",
+ "errors": [],
+ "warns": [],
+ "doubts": [],
+ "issues": {
+  "counts": {
+   "applied": 2
+  },
+  "attention": []
+ },
+ "unsure": [],
+ "hints_dropped": [],
+ "p_report": {
+  "tool": "de_check_word",
+  "rules_version": 2,
+  "round": "T9013",
+  "stage": "P",
+  "attempt": 1,
+  "expected": 3,
+  "got": 3,
+  "gate": "REPORT",
+  "counts": {
+   "ERROR": 0,
+   "WARN": 0,
+   "INFO": 0,
+   "respond": 0
+  },
+  "signature": "none",
+  "truncated": false,
+  "missing_ratio": 0.0,
+  "parse": {
+   "whole_ok": true,
+   "cut_tail": false,
+   "syntax_errors": 0
+  },
+  "errors": [],
+  "warns": [],
+  "info": [],
+  "doubts": [],
+  "pending": [],
+  "skipped": [
+   "S12、I3（回報檔，第 ② 段）"
+  ],
+  "stats": {
+   "entries": 3,
+   "error_entries": 0,
+   "senses_avg": 1.0,
+   "meanings_avg": 1.667,
+   "w3_nodata": 0,
+   "bands": [
+    {
+     "from": 1,
+     "to": 3,
+     "got": 3,
+     "errors": 0,
+     "warns": 0
+    }
+   ],
+   "by_rule": {}
+  }
+ },
+ "signature": "none",
+ "f_preview": {
+  "counts": {
+   "ERROR": 0,
+   "WARN": 0,
+   "INFO": 0,
+   "respond": 0
+  },
+  "signature": "none"
+ }
+}

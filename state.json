@@ -2,7 +2,7 @@
  "schema_version": 1,
  "round": "T9013",
  "last_round": "T9013",
- "stage": "B",
+ "stage": "C",
  "status": "waiting",
  "attempt": 1,
  "tries": 1,
@@ -11,35 +11,39 @@
  "last_failure_report": null,
  "last_error_signature": null,
  "last_fail_class": null,
- "stage_started_at": "2026-12-08T22:01:12+08:00",
- "deadline_at": "2026-12-09T00:01:12+08:00",
+ "stage_started_at": "2026-12-08T22:24:00+08:00",
+ "deadline_at": "2026-12-09T01:24:00+08:00",
  "pause_level": 0,
  "pause_reason": null,
  "paused_until": null,
  "held_pr": null,
- "daily_dispatch": 10,
+ "daily_dispatch": 11,
  "daily_date": "2026-12-08",
  "round_ctx": {
   "max_attempt": {
    "A": 1,
-   "B": 1
+   "B": 1,
+   "C": 1
   },
   "A": {
    "a_attempt": 1,
    "a_tries": 1,
    "a_cut": [],
    "a_placeholders": {}
+  },
+  "B": {
+   "p_check_id": "38b20d99c5649181"
   }
  },
  "round_stats": {
   "started_at": "2026-12-08T21:57:10+08:00",
   "timer_from": "2026-12-08T21:57:10+08:00",
-  "dispatches": 2,
+  "dispatches": 3,
   "words": 3,
   "dispatch": {
    "A": 1,
    "B": 1,
-   "C": 0
+   "C": 1
   },
   "timeouts": {
    "A": 0,
@@ -49,16 +53,16 @@
   "began": {
    "A": "2026-12-08T21:57:10+08:00",
    "B": "2026-12-08T22:01:12+08:00",
-   "C": null
+   "C": "2026-12-08T22:24:00+08:00"
   },
   "sec": {
    "A": 242,
-   "B": null,
+   "B": 1368,
    "C": null
   },
   "attempts": {
    "A": 1,
-   "B": null,
+   "B": 1,
    "C": null
   },
   "pauses": 0,
@@ -66,13 +70,23 @@
    "0/0"
   ],
   "a1_band_err": "0",
-  "b": {},
+  "b": {
+   "b_high": 0,
+   "b_medium": 1,
+   "b_low": 1,
+   "b_uncertain": 0,
+   "b_invalid": 0,
+   "b_conflict": 0,
+   "b_band_issues": "2",
+   "senses_replaced_p": 0
+  },
   "c": {},
   "models": {
-   "A": "claude-sonnet-5-5"
+   "A": "claude-sonnet-5-5",
+   "B": "unknown"
   }
  },
  "open_issue": null,
  "last_ok_round": "T9012",
- "updated_at": "2026-12-08T22:01:12+08:00"
+ "updated_at": "2026-12-08T22:24:00+08:00"
 }

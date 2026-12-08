@@ -1,0 +1,37 @@
+{
+  "batch": "T9013",
+  "checked": 3,
+  "reviewed": [
+    "Stuhl",
+    "kaufen",
+    "alt"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "kaufen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "買"
+      ],
+      "reason": "「買」和「購買」在這個義項中是同義詞，保留較常用的「買」即可。"
+    },
+    {
+      "word": "alt",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "舊的",
+        "老的",
+        "……歲的"
+      ],
+      "reason": "alt 和歲數搭配時用來表示年齡，幼童也可以用這個說法。"
+    }
+  ]
+}
