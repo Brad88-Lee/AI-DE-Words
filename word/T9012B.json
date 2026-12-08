@@ -1,0 +1,16 @@
+{
+  "batch": "T9012",
+  "checked": 3,
+  "reviewed": ["Tisch", "lernen", "neu"],
+  "gate": {"pass": true, "reason": ""},
+  "issues": [
+    {
+      "word": "neu",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": ["新的", "未使用過的", "新穎的"],
+      "reason": "neu 在購物時常用來表示商品未使用過，例如和 gebraucht 並列區分商品狀況。"
+    }
+  ]
+}
