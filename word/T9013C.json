@@ -1,7 +1,0 @@
-{"p_check_id":"38b20d99c5649181",
- "decisions":[
-  {"word":"kaufen","path":"senses[0].zh","type":"zh_unclear","action":"apply","reason":"同意：「購買」只是「買」換個說法，同一個義項不放同義詞"},
-  {"word":"alt","path":"senses[0].zh","type":"zh_missing","action":"skip","reason":"「……歲的」只出現在 … Jahre alt 這個搭配裡，是「老的」表示年紀的用法，不是另一個意思；用刪節號的寫法也比 A 怪"}],
- "extra":[],
- "doubt_views":[],
- "warn_views":[]}
