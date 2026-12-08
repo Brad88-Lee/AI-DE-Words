@@ -1,4 +1,5 @@
 [
 {"word":"Tisch","senses":[{"pos":"n.","zh":["桌子"],"gender":["m"],"plural":"Tische"}],"topics":["日常生活"],"emoji":null,"image_query":"table"},
-{"word":"lernen","senses":[{"pos":"v.","zh":["學習","學會"],"forms":{"pres3":"lernt","pret":"lernte","perf":"hat gelernt"}}],"topics":["學校與學習"],"emoji":null,"image_query":"studying"}
+{"word":"lernen","senses":[{"pos":"v.","zh":["學習","學會"],"forms":{"pres3":"lernt","pret":"lernte","perf":"hat gelernt"}}],"topics":["學校與學習"],"emoji":null,"image_query":"studying"},
+{"word":"neu","senses":[{"pos":"adj.","zh":["新的","新穎的"],"comp":"neuer","sup":"am neuesten"}],"topics":["抽象概念與其他"],"emoji":null,"image_query":null}
 ]
