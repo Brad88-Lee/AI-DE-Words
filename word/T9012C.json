@@ -1,5 +1,6 @@
 {"p_check_id":"e269336958063d07",
- "decisions":[],
+ "decisions":[
+  {"word":"neu","path":"senses[0].zh","type":"zh_missing","action":"apply","reason":"同意：neu 常用來表示商品未使用過（與 gebraucht 對比），補上「未使用過的」；zh 3 個、台灣用語，符合規則"}],
  "extra":[],
  "doubt_views":[],
  "warn_views":[]}
