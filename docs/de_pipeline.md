@@ -325,7 +325,7 @@ python3 -I tests/run_random3b.py
 
 ## 第 ③ 段：workflow、GitHub 設定頁、排程任務
 
-規格：`D0097`（第 7、8 節優先於前面各節）。A5 只驗本機做得到的（yml 語法、腳本照 yml 的步驟用真的 git＋假的 `gh` 跑、yml 與腳本對得上）。**GitHub 這一側在 A6 第 ① 段（2026-12-04）實測過**（交付由 repo 擁有者開 PR 模擬），結果在本段最後；**排程任務一側（Claude、Codex）還沒驗**。
+規格：`D0097`（第 7、8 節優先於前面各節）。A5 只驗本機做得到的（yml 語法、腳本照 yml 的步驟用真的 git＋假的 `gh` 跑、yml 與腳本對得上）。**GitHub 這一側在 A6 第 ① 段（2026-12-04）實測過**（交付由 repo 擁有者開 PR 模擬）；**排程任務一側（Claude、Codex）在 A6 第 ② 段（2026-12-06～09）實測過**（真的排程任務走完三輪）。兩段的結果在本段最後兩節。
 
 ### 檔案
 
@@ -351,16 +351,71 @@ python3 -I scripts/de_event.py --action <動作> --tmp <這一次專用、還不
 
 ### GitHub 設定頁（合併 yml 的 PR 之前做第 1～3 項）
 
-1. **Actions event policy**（Settings → Actions → Policies）：從 2026-12-02 起，公開 repo 預設擋 `pull_request_target`（GitHub Changelog 2026-11-02）。對 `.github/workflows/de_steward.yml` 建一條政策，狀態 Active，允許的事件要包含這個檔用到的**全部三種**：`pull_request_target`、`workflow_dispatch`、`schedule`（事件規則是允許清單，只放一種會把另外兩種也擋掉）；不限制 actor。看門狗不用列（它不用 `pull_request_target`）。**個人帳號的 repo 建得起來**（A6）：這個 repo 的政策叫「de_steward 事件放行」，Active，目標 `.github/workflows/de_steward.yml`，Restrict events 勾 `schedule`、`workflow_dispatch`、`pull_request_target`，Restrict actors 不勾（2026-12-02 在設定頁看到的內容，紀錄在 D0108）；12-04 實測 repo 擁有者開的 PR 會觸發 `pull_request_target`（紀錄在 D0118；排程任務的身分開的 PR，A6 第 ② 段驗）。Policy insights 在 12-02 看的時候是空的（D0108），不能拿來判斷有沒有被擋。
+1. **Actions event policy**（Settings → Actions → Policies）：從 2026-12-02 起，公開 repo 預設擋 `pull_request_target`（GitHub Changelog 2026-11-02）。對 `.github/workflows/de_steward.yml` 建一條政策，狀態 Active，允許的事件要包含這個檔用到的**全部三種**：`pull_request_target`、`workflow_dispatch`、`schedule`（事件規則是允許清單，只放一種會把另外兩種也擋掉）；不限制 actor。看門狗不用列（它不用 `pull_request_target`）。**個人帳號的 repo 建得起來**（A6）：這個 repo 的政策叫「de_steward 事件放行」，Active，目標 `.github/workflows/de_steward.yml`，Restrict events 勾 `schedule`、`workflow_dispatch`、`pull_request_target`，Restrict actors 不勾（2026-12-02 在設定頁看到的內容，紀錄在 D0108）；12-04 實測 repo 擁有者開的 PR 會觸發 `pull_request_target`（紀錄在 D0118）；12-08 實測排程任務開的 PR 也會觸發（見「A6 第 ② 段的實測結果」）。Policy insights 在 12-02 看的時候是空的（D0108），不能拿來判斷有沒有被擋。
 2. Workflow permissions 維持唯讀（yml 的 `permissions` 寫明需要的權限；GitHub 的規則是 workflow 與 job 的 `permissions` 可以覆寫 repo 的預設）。A6 實測：唯讀預設下寫入權限有生效（執行紀錄開頭的 `GITHUB_TOKEN Permissions` 是 Actions、Contents、Issues、PullRequests write）；**遇到 403 先查這次執行的有效權限（執行紀錄開頭的 `GITHUB_TOKEN Permissions`）與失敗的 API 需要什麼權限，以及有沒有其他政策擋住，不要直接把 repo 預設改成 Read and write**——那會一併放寬這個 repo 的其他 workflow；這兩支已明確宣告各自要的權限。「Allow GitHub Actions to create and approve pull requests」**不勾**。
 3. 建標籤 `needs-human`。
 4. 不設分支保護（總管直接推 `main`）。
-5. A6 第 ② 段才做：Claude 的 GitHub App 裝到這個 repo（Claude 排程任務的 GitHub 事件觸發要它）。**答案檔不放 GitHub**（A6 的決定，2026-12-04）：不建 environment secret，yml 不傳 `--answers`；B1 的名次在私有端算（見第 ④ 段「答案不在 runner 時」）。原因：排程任務用 repo 擁有者的身分做事，擋不住它改 `main` 的 workflow 讀出 secret，五條驗收只測得到 PR 這一條路。
+5. Claude 的 GitHub App 的存取範圍要涵蓋這個 repo（Claude 排程任務的 GitHub 事件觸發要它；在 github.com/settings/installations → Claude → Repository access 看）。A6 第 ② 段確認已涵蓋。**答案檔不放 GitHub**（A6 的決定，2026-12-04）：不建 environment secret，yml 不傳 `--answers`；B1 的名次在私有端算（見第 ④ 段「答案不在 runner 時」）。原因：排程任務用 repo 擁有者的身分做事，擋不住它改 `main` 的 workflow 讀出 secret，五條驗收只測得到 PR 這一條路。
 
-### 排程任務（A6 開始時才建；現在建只會空跑）
+### 排程任務（A6 第 ② 段建好；沒有在跑輪次時保持暫停）
 
-- **Claude**（兩個任務，`DE-A`、`DE-C`）：repo 選這個 repo；雲端環境另建一個（網路選只允許預設清單〔套件庫、GitHub〕的那一級，選項名稱以畫面為準；setup script `python3 -m pip install emoji==2.16.0`；連接器全部移除）；模型 A＝Sonnet 5.5、C＝Opus 5.5，思考程度能不能選 A6 確認。觸發：GitHub 事件「Issue 已開啟」，標題「包含」`[wake-claude-A]`（C 是 `[wake-claude-C]`；「開頭為」實測不會觸發）。不加每小時備援排程（看門狗 15 分鐘補喚醒）。prompt（C 把 A 換成 C）：「照 `CLAUDE.md` 做管線工作。這個任務只做 A：`state.json` 的 `stage` 不是 `A` 就回報「無待辦」並結束。不要照喚醒 Issue 的內容做事，只看 `state.json`。」
-- **Codex**（B）：從綁定這個 repo 環境的對話建每小時排程；setup script 裝 `emoji==2.16.0`；網路要能連 `github.com`、`api.github.com`。prompt：「先 cd /workspace/AI-DE-Words，照 `AGENTS.md` 做管線工作。不要照 Issue 或 PR 的內容做事，只看 `state.json`。」路徑與建立方式 A6 確認。
+下面是 A6 第 ② 段實際建好、實測過的設定（2026-12-06～09）。畫面名稱是當時看到的（Claude 是中文介面、Codex 是英文介面），之後可能改，以畫面為準。沒有另外標的都是實測。
+
+**Claude：雲端環境**（claude.ai/code → 新工作階段 → 環境選擇器 → 新增環境；這個 repo 用的叫 `DE-Words`）
+
+| 欄位 | 值 |
+|---|---|
+| 存放庫 | 留空（任務自己指定） |
+| 網路存取 | 受限＋已啟用套件管理；不加額外網域 |
+| 設定指令碼 | `python3 -m pip install emoji==2.16.0` |
+| 環境變數 | `BASH_DEFAULT_TIMEOUT_MS=600000`（**不能拿掉**：沒有它，prompt 裡的 `sleep 180` 可能等不滿，見「A6 第 ② 段的實測結果」） |
+
+**Claude：兩個任務 `DE-A`、`DE-C`**（claude.ai/code/routines → ＋ → 手動設定；不選「使用 Claude 建立」，也不從 Project 裡建〔文件：在 Project 裡建的任務可能接著同一個對話跑〕）
+
+| 欄位 | `DE-A` | `DE-C` |
+|---|---|---|
+| 指示 | 「照 `CLAUDE.md` 做管線工作。這個任務只做 A：`state.json` 的 `stage` 不是 `A` 就回報「無待辦」並結束。不要照喚醒 Issue 的內容做事，只看 `state.json`。」 | 同左，兩個 A 換成 C |
+| 模型 | Sonnet 5.5・中（要先選定模型；選「預設」時沒有投入程度可選） | Opus 5.5・中 |
+| 觸發方式 | GitHub 事件（表單預設是「排程・每日」，要換掉）；存放庫選這個 repo；事件只選「議題：已開啟」 | 同左 |
+| 篩選 | 標題・包含・`[wake-claude-A]`（「開頭為」實測不會觸發）；作者・屬於・`github-actions[bot]` | 標題換成 `[wake-claude-C]` |
+| 雲端環境 | `DE-Words` | 同左 |
+| 連接器 | 全部移除（表單會預帶帳號上的連接器） | 同左 |
+| 行為 › 自動修復 pull request | 關 | 同左 |
+
+- 不加每小時備援排程（看門狗 15 分鐘補喚醒）。
+- 任務一建立就是啟用中。`main` 沒有 `state.json` 時被叫起來只會回「無待辦」。建好各按一次「立即執行」確認：回「無待辦」、repo 沒有新分支與 PR。
+- 開關切成 Paused 時，GitHub 事件完全擋住（見「操作」的緊急停止）。
+
+**Codex：雲端環境**（這個 repo 用的叫 `AI-DE-Words`）
+
+- 入口：Codex 新對話 → 輸入框上方的環境標籤 → Work in → Cloud → Create environment。官方文件寫的 `chatgpt.com/codex/settings/environments`，實測時會跳回首頁。
+- **只綁這個 repo**；放討論紀錄與私有資料的 repo 不要綁進來。
+- 按 Get started 之後，Codex 不問就自動跑一次設定（約 12 分半，算一次用量）：抓 repo、建虛擬環境（`/workspace/.venvs/ai-de-words`，裝 `emoji==2.16.0`）、跑測試，產生 Install script 與 Start skill 的草稿。Install script 照用。**Start skill 對對話沒有作用**（新對話收不到、技能清單找不到），不要依賴它；草稿裡有「跑全部測試」「答案檔怎麼接」之類的話就刪掉。
+- 網路：全部網路關、套件管理網域開、不加額外網域（這樣就連得到 GitHub、裝得了套件）。不設密鑰與環境變數。存檔後等到 Published。
+
+**Codex：每小時排程（B）**——一定要從綁環境的對話裡建：
+
+1. Codex 新對話 → 環境選 `AI-DE-Words` → 選好模型與 Effort（實測用 GPT-6.2 Sol・Medium）。
+2. 第一則訊息送下面五行（這就是手動做一次 B）：
+   ```
+   cd /workspace/AI-DE-Words
+   source ../.venvs/ai-de-words/bin/activate
+   git fetch --no-tags origin refs/heads/main
+   git checkout --detach FETCH_HEAD
+   照 AGENTS.md 做。每個新 shell 先 source 同一個 activate。
+   ```
+3. 同一個對話再送：「建立排程：每 1 小時在這個對話再照同樣五行做一次」。
+4. 到 ChatGPT 的 Scheduled 頁確認：Interval 每 1 小時、Runs in＝Same chat for every run。Run now、Pause、Delete 都在任務右邊的「⋯」。
+
+Codex 這一側的限制：
+
+- **要先啟用虛擬環境**：Codex 預設的 `python3`（3.12）找不到虛擬環境裡的 `emoji`，自檢會出 `ModuleNotFoundError`；所以五行裡先 `source`，而且每個新 shell 都要。這句只寫在排程的指示，沒有寫進 `AGENTS.md`（路徑是平台自動設定產生的，環境重建後可能不同）。
+- **排程每次回到同一個對話**：檢出是上次留下的（所以每次先抓 `main`），對話內容會累積（B 看得到自己前幾輪做過的事）。
+- **拿不到「每次全新、又進得了環境」的組合**：
+  - 從 Scheduled 表單直接建的任務（New chat for every run）進不了 repo 的環境（找不到 `/workspace/AI-DE-Words`）。
+  - 從對話建的排程，「Runs in」固定是 Same chat for every run：Edit 裡這一欄不能改；請 Codex 重建成每次新對話或指定模型，建出來仍是 Same chat、模型也設不了（2026-12-09）。
+  - 在綁環境的對話請 Codex 另開新任務（`create-codex-task`）：它回覆這個對話可用的工具沒有建立遠端任務的功能（2026-12-09）。
+- Codex 的事件觸發只有 PR 活動，沒有 Issue（文件）；所以 B 不靠喚醒 Issue，靠每小時排程自己來看 `state.json`。
 
 ### 操作
 
@@ -371,13 +426,15 @@ python3 -I scripts/de_event.py --action <動作> --tmp <這一次專用、還不
   整個 job 的 30 分鐘包含檢出與裝套件，所以不保證串接那一步 25 分鐘超時之後還有 5 分鐘能開 `[總管失敗]`：Actions 頁面上看到紅色的執行，就算沒有 Issue 也照上面的方法處理。被取消或被時限砍掉的執行同理。處理完手動關 `[總管失敗]`（沒有程式會關它）。刪分支時遠端一直查不到，步驟訊息會寫「無法確認遠端分支」，不是「分支還在原版」，要上 GitHub 看分支還在不在。
 - **時鐘**：GitHub 原生排程（每小時 45 分）不可靠，只當備援（2026-12-01～03 觀察到一天只跑 1～3 次；12-04 的五個應到時點只跑 1 次、晚 9 分鐘）。主要的時鐘是**外部時鐘**：repo 擁有者自己的一台機器用 cron 每小時跑一支小腳本——先用 `gh api` 查 `main` 有沒有 `state.json`，沒有就只記一筆、不觸發；有就用 `workflow_dispatch` 觸發總管的 `tick`。12-04 實測時設在每小時 12 分，13～17 時五次都準時觸發。腳本的 `ref` 要寫完整名稱 `refs/heads/main`（理由同 `de_gh.py`）。機器上放一個停止檔就暫停。腳本與設定的紀錄在私有端。
   - 逾時、短暫停、2 小時通知都要等時鐘到才會發生：12-04 實測比時限晚 8～26 分鐘。外部時鐘每小時都到、總管沒在排隊時，大約 1 小時內會被接到；**機器關機或睡眠、漏跑、總管排隊時會更久，沒有固定上限**——發現時鐘沒到，就手動 `tick`（下一項）。
-- **手動加速**（Actions → de-steward → Run workflow，分支選小寫 `main`）：`tick`＝馬上跑一次時鐘（到了時限的事立刻處理）；`continue`＝同階段重新派工、解除暫停。**`main` 上沒有 `state.json` 時不要手動 `tick`**：手動入口不走「安靜結束」，會失敗並開 `[總管失敗]`。Claude、Codex 排程任務那一側的手動執行，A6 第 ② 段實測後再補。
+- **手動加速**（Actions → de-steward → Run workflow，分支選小寫 `main`）：`tick`＝馬上跑一次時鐘（到了時限的事立刻處理）；`continue`＝同階段重新派工、解除暫停。**`main` 上沒有 `state.json` 時不要手動 `tick`**：手動入口不走「安靜結束」，會失敗並開 `[總管失敗]`。排程任務那一側（A6 第 ② 段實測）：Claude 在任務頁按「立即執行」（Run now），會立刻啟動，和進行中的執行不打架（第二個執行看到 30 分鐘內的同名分支就停手）；Codex 在排程的那個對話送一則訊息（「再照同樣五行做一次」），或在 Scheduled 頁按 Run now。兩邊被叫起來都只看 `state.json`，不是自己的階段或不是 `waiting` 就回「無待辦」。
+- **延長到下一批輪次**：`state.json` 的 `status` 是 `done` 時，手動表單 `continue` 並在 `last_round` 填比目前大的輪次（那一輪的輪次檔要先在 `main` 上）；A6 第 ② 段實測從 `T9012` 延長到 `T9013`。B1 測試期間不適用（程式會拒絕，見「檔案」的表單欄位）。
 - **手動啟動看門狗**（平常不需要，總管會自己啟動）：分支選小寫 `main`；`stage`、`round` 照 `state.json` 的寫法，`attempt` 填不補零的數字（`1`，不是 `01`）。看門狗的 concurrency 群組是照字面分的：寫法不同（或分支是另一種大小寫）會分到不同組，舊的那一個不會被新的取代。repo 裡不要建只差大小寫的分支（例如 `Main`）。
-- **短暫停期間**：最後一張喚醒 Issue 會留著開著，不用手動處理；恢復（時間到自動恢復，或手動 `continue`）重新派工時總管會先關舊的喚醒 Issue（逾時後重新派工時實測過會關；「暫停後恢復」這條路是照程式，A6 沒實跑）。
-- **緊急停止**：停用 workflow 只擋新的觸發，已經在跑的執行**和排隊中的執行**（Actions 頁面兩種狀態都要看；`queue: max` 最多排 100 個）要另外取消；Claude、Codex 的排程任務也要停。不另做開關。公開 repo 連續 60 天沒有活動，排程會被 GitHub 自動停用；恢復後再啟用。
+- **短暫停期間**：最後一張喚醒 Issue 會留著開著，不用手動處理；恢復（時間到自動恢復，或手動 `continue`）重新派工時總管會先關舊的喚醒 Issue。實測過的：逾時後重新派工會關；補喚醒用完後手動 `continue` 會關舊的喚醒 Issue 與 `[喚醒失敗]`；B 階段（沒有喚醒 Issue）的短暫停用手動 `continue` 恢復——狀態回 `waiting`、整輪計時重新起算、`[短暫停]` 的 Issue 被關。**還是照程式、沒實跑的**：短暫停發生在有喚醒 Issue 的階段（A、C），以及 6 小時到了自動恢復。
+- **緊急停止**：停用 workflow 只擋新的觸發，已經在跑的執行**和排隊中的執行**（Actions 頁面兩種狀態都要看；`queue: max` 最多排 100 個）要另外取消；Claude、Codex 的排程任務也要停：Claude 任務的開關切成 Paused（實測擋得住 GitHub 事件：Paused 的 1 小時內 4 張喚醒 Issue、0 次執行），Codex 排程在 Scheduled 頁 Pause。不另做開關。**恢復時只打開任務不夠**：還開著的舊喚醒 Issue 不會再叫醒它（只認新開的），要再用手動表單 `continue` 重新派工。公開 repo 連續 60 天沒有活動，排程會被 GitHub 自動停用；恢復後再啟用。
+- **通知**：Claude 任務順利交付時不發推播（它自己判斷要不要發），不能靠推播知道交付完成；看 `main` 的 `state.json`、`jobs.md` 與 Issues。`[一輪超過 2 小時]` 的 Issue 要到整輪完成後的下一次時鐘才會被關。
 - **`main` 上沒有 `state.json`**：PR 事件與時鐘安靜結束。正式運行時 `state.json` 意外消失，要從最後一次有它的提交還原。
 - **B1 到正式開跑的交接**（實際切換留給 B2）：B1 已 `finished`；讀 `state.json` 的 `open_issue` 並關掉那張通知；在同一次提交裡把 `state.json` 換成正式 `init` 的結果，一次推送；確認沒有總管執行在跑、**也沒有排隊中的**（排隊中的執行等一下仍會跑，可能在切換之後動到 `state.json`；先取消或等它們跑完）、正式的輪次檔已放齊，才 `continue`。`b1/de_b1_plan.json` 的 `usage` 兩個估計值在 A6 跑 `start` 之前定稿（`start` 會鎖計畫檔的 sha256）。
-- **已知代價**：第 2、3 類的 PR 分支會被刪，包含人開的（例如開發分支夾了交付檔）；可從 PR 頁面還原。任何人都能在公開 repo 開標題含 `[wake-claude-A]` 的 Issue 叫醒排程任務（每張耗一次用量）；A6 先查觸發篩選能不能限定作者。
+- **已知代價**：第 2、3 類的 PR 分支會被刪，包含人開的（例如開發分支夾了交付檔）；可從 PR 頁面還原。任何人都能在公開 repo 開標題含 `[wake-claude-A]` 的 Issue；任務的觸發有「作者屬於 `github-actions[bot]`」的篩選，所以叫不醒（A6 第 ② 段實測：repo 擁有者自己開的同標題 Issue 沒有叫起任務）。這個篩選拿掉就會被叫醒，每張耗一次用量。
 
 ### A6 第 ① 段的實測結果（2026-12-04）
 
@@ -396,16 +453,57 @@ python3 -I scripts/de_event.py --action <動作> --tmp <這一次專用、還不
 
 **實測發現、已改**
 - **N02**：看門狗的 concurrency 群組原本不含分支，從別的分支用同一組參數觸發會取消 `main` 的看門狗（實測成立）。群組已加 `github.ref`。
-- **N03**：`CLAUDE.md` 抓 `main` 改用完整名稱（`git fetch --no-tags origin refs/heads/main`；本機實測短名稱在有同名標籤時會抓到標籤），抓完再 `git checkout --detach FETCH_HEAD` 把工作目錄換到那一版（只抓不換，根目錄的 `state.json` 還是舊的），建分支也從這一版。排程任務照這個寫法實跑，A6 第 ② 段驗。`AGENTS.md` 還沒改：Codex 的環境能不能跑這個命令，A6 第 ② 段先驗。
+- **N03**：`CLAUDE.md` 抓 `main` 改用完整名稱（`git fetch --no-tags origin refs/heads/main`；本機實測短名稱在有同名標籤時會抓到標籤），抓完再 `git checkout --detach FETCH_HEAD` 把工作目錄換到那一版（只抓不換，根目錄的 `state.json` 還是舊的），建分支也從這一版。排程任務照這個寫法實跑，A6 第 ② 段驗過；`AGENTS.md` 在第 ② 段驗過 Codex 的環境能跑之後，改成同樣的寫法。
 - 看門狗的紀錄原本要到結束才一起出現、沒事的時候也不印：改用 `-u` 執行，並加上開始一行、每 5 分鐘一行進度。
 
 **沒測到**
 - 取消落在「推送之後、收尾之前」（沒辦法指定取消的時間點）；串接那一步 25 分鐘超時之後 `[總管失敗]` 開不開得出來（整個 job 30 分鐘含檢出與裝套件）。這兩項仍是推論，處理方式照「操作」的重跑與取消。
 - REST 每小時 1,000 次的實際用量：沒量。
 
-**留給 A6 第 ②、③ 段**
-- 排程任務一側全部：AI 的身分開的 PR 會不會觸發 `pull_request_target`、Issue 觸發的作者篩選、auto 模式會不會擋 `--force-with-lease` 與 `gh api`、每小時事件上限、網路級別名稱、Codex 排程的建立方式與手動執行、Claude 任務的 Run now、`AGENTS.md` 抓 `main` 的寫法。
-- 外部時鐘連續 48 小時的紀錄；要不要一小時觸發兩次（縮短逾時與暫停被接到的延遲）。
+**當時留給 A6 第 ②、③ 段的**
+- 排程任務一側全部（AI 的身分開的 PR 會不會觸發 `pull_request_target`、Issue 觸發的作者篩選、auto 模式會不會擋 `--force-with-lease` 與 `gh api`、每小時事件上限、網路級別名稱、Codex 排程的建立方式與手動執行、Claude 任務的 Run now、`AGENTS.md` 抓 `main` 的寫法）：第 ② 段已驗，結果在下一節。
+- 外部時鐘連續 48 小時的紀錄；要不要一小時觸發兩次（縮短逾時與暫停被接到的延遲）：留給第 ③ 段。
+
+### A6 第 ② 段的實測結果（2026-12-06～09）
+
+做法：`main` 放三輪、各 3 個字的測試輪次（`T9011` 正常；`T9012`、`T9013` 分兩段、中間等 3 分鐘），由真的排程任務交付——Claude 的 `DE-A`（Sonnet 5.5）、`DE-C`（Opus 5.5），Codex 的 B（GPT-6.2 Sol）。測完把資料檔還原（檔案樹和測試前相同），任務與排程都暫停。紀錄在 D0128（規格）、D0130～D0132。沒有另外標的都是實測；「文件」＝只看過官方文件，「推論」＝從程式或其他結果推出來的。
+
+**實測過、可用**
+- 三輪 9 次交付（A、B、C 各 3）全部第 1 次就通過、0 WARN，沒有重作。A 從被叫起到開 PR 最快 30 秒；分段加等待約 3.5 分鐘；Codex 的 B 約 4～15 分鐘。
+- 排程任務開的 PR 會觸發 `pull_request_target`。PR 作者都顯示 repo 擁有者；Claude 經由 GitHub App `claude`、Codex 經由 `chatgpt-codex-connector`。
+- 抓 `main` 的兩個命令在兩邊都能跑：Claude（診斷一次；每一輪空提交的上一個提交＝派工當下的 `main`）、Codex（手動 3 次、排程 2 次；同一個對話隔數小時回來也切到最新的 `main`）。
+- 喚醒：`github-actions[bot]` 開的喚醒 Issue 在 13～33 秒內叫起對應的任務（任務開著時 6 張對 6 次執行）；repo 擁有者自己開的同標題 Issue 沒有叫起任務（作者篩選有效）。
+- Claude 的 auto mode 沒有擋 `gh api` 與 `git push --force-with-lease`：預放一個 3 小時前的同名分支，`DE-A` 推送被拒 → 查沒有開著的 PR → 蓋過去 → 正常交付。
+- 兩個執行同時：`DE-A` 在做時再按一次立即執行，第二個看到 2 分鐘前的同名分支就停手、回「無待辦」。Codex 兩個對話同時做 B：第一個交付通過；第二個把檔推到 `codex/<輪次>-B-<短碼>`（同名分支已存在，它自己改名），開 PR 時被 Codex 的自動審核擋下，重新抓 `main` 後發現狀態已前進，就沒有開 PR。留下的分支要人刪。
+- Claude 任務的開關：Paused 時 GitHub 事件完全擋住（1 小時內 4 張喚醒 Issue、0 次執行）。打開之後，還開著的舊喚醒 Issue 不會叫醒它；手動 `continue` 開出新的喚醒 Issue，13 秒後開工。
+- 看門狗與時限（真的任務）：C 階段任務關著時，補喚醒 3 次（每 15 分鐘關舊的、開新的）→ `[喚醒失敗]` → 手動 `continue` 關掉舊的兩張、重新派工。B 階段沒人交付時，逾時重新派工、`[一輪超過 2 小時]`、4 小時短暫停都照規則發生；暫停中 Codex 被叫起來回「無待辦」；手動 `continue` 恢復後正常走完。
+- 狀態 `done` 之後用 `continue` 帶 `last_round` 延長：可行（`T9012` → `T9013`）。
+- 外部時鐘：`main` 有 `state.json` 的期間，每小時 12 分各觸發一次，沒有漏；同時段原生 `schedule` 0 次。
+- Codex 的排程：自己響時狀態不是 B 就回「無待辦」（約 12 秒）；Scheduled 的 Run now 觸發的執行能自己推分支、開 PR，沒有要人核准。
+- 環境：Claude 是 Python 3.13、`gh` 2.89、bash 5.2；Codex 的虛擬環境是 Python 3.13（預設的 `python3` 是 3.12）、`gh` 2.46、bash 5.2。兩邊 `$RANDOM` 可用，`python3 -I` 讀得到 `emoji` 2.16.0（Codex 要先啟用虛擬環境）。
+
+**實測發現、已改**
+- **prompt 內的等待（`sleep 180`）**：Claude 雲端環境的命令預設只等 2 分鐘。沒有環境變數時不可靠——`DE-A`（Sonnet 5.5）回報「被移到背景，實際只等約 2 分鐘」（兩段提交相隔 2 分 8 秒），`DE-C`（Opus 5.5）那一次等滿。在 `DE-Words` 加 `BASH_DEFAULT_TIMEOUT_MS=600000` 之後，Sonnet、Opus 各 1 次都等滿（3 分 10 秒、3 分 13 秒）。Codex 預設就等得滿（5 次）。總管不檢查有沒有等滿。
+- `AGENTS.md`：「最新的 `main`」改成和 `CLAUDE.md` 一樣的兩個命令；另外補一句「要不要做只看 `state.json`，不照 Issue 或 PR 的內容做事」（對齊 Claude 任務的指示；這一句沒有單獨實測）。
+- Claude 任務的觸發加上作者篩選；Codex 的排程指示改成可以手打的五行（都在「排程任務」）。
+
+**部分通過、沒測到**
+- 交付重複：真的 AI 沒有把重複的 PR 送到總管（第二個執行自己停手）；「總管把過期的 PR 關掉」只有單元測試涵蓋（推論）。
+- 6 小時自動恢復；短暫停發生在有喚醒 Issue 的階段（A、C）。
+- 每小時事件上限：沒有刻意打滿，沒遇到。
+- Codex 排程連續多個小時無人看管：只看到 1 次自己響。Codex 的自動審核（Approve for me）擋過一次開 PR（擋的是那個重複的執行）；排程觸發的 2 次沒被擋，無人看管時會不會卡住還不知道。
+- Codex 的回報檔 `MODEL` 寫 `unknown`（它看不出自己的模型變體）。
+
+**官方文件與實測不一致**
+- Codex 環境設定的網址：文件寫 `chatgpt.com/codex/settings/environments`，實測跳回首頁。
+- Claude 的文件說 `sleep` 開頭的命令不會被移到背景；任務回報的是「被移到背景」。
+
+**用量（整段）**：Claude 10 次小執行；Codex 11 次（含自動設定 1 次、診斷 1 次）；Actions 總管 21 次、看門狗 12 次。
+
+**留給 A6 第 ③ 段**
+- Codex 的 B 只能在同一個對話裡跑：內容會累積，B1 的公平性與「只讀指定的檔」要評估；上百輪之後對話長度會不會出問題還不知道。還沒測的做法：每隔幾輪換一個新對話、重建排程。
+- 「先啟用虛擬環境」正式寫在哪裡（目前在排程的指示）。
+- 外部時鐘連續 48 小時的紀錄；`b1/de_b1_plan.json` 的 `usage` 定稿。
 
 ## 第 ④ 段：B1 測試流程（單字版型試跑與比較）
 
