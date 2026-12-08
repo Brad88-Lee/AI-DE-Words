@@ -1,0 +1,7 @@
+{"p_check_id":"e733a5b2470ddacf",
+ "decisions":[
+  {"word":"klein","path":"senses[0].zh","type":"zh_missing","action":"apply","reason":"同意：klein 形容人時常指年紀小（als ich klein war），補「年幼的」合理，形態不變"},
+  {"word":"oder","path":"senses[0].zh","type":"zh_missing","action":"apply","reason":"同意：oder 接在要求之後表示「否則」（Beeil dich, oder du kommst zu spät），是常見用法，詞性同為連接詞"}],
+ "extra":[],
+ "doubt_views":[],
+ "warn_views":[]}
