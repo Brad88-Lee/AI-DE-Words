@@ -1,0 +1,10 @@
+{
+  "batch": "T9014",
+  "checked": 3,
+  "reviewed": ["Stadt", "trinken"],
+  "gate": {"pass": false, "reason": "分段審查進行中"},
+  "issues": [
+    {"word":"Stadt","path":"topics","type":"topics_bad","severity":"low","fix":["歷史與地理","交通與旅行"],"reason":"城市本身是地理概念，應優先歸在歷史與地理。"},
+    {"word":"trinken","path":"senses[0].zh","type":"zh_unclear","severity":"low","fix":["喝","喝酒"],"reason":"「飲用」和「喝」意思重複，而不帶受詞時也常指喝酒。"}
+  ]
+}
