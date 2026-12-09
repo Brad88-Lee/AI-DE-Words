@@ -1,7 +1,8 @@
 {"p_check_id":"553d45929598170a",
  "decisions":[
   {"word":"Stadt","path":"topics","type":"topics_bad","action":"apply","reason":"同意：城市首先是地理概念，以歷史與地理為主要分類、交通與旅行為次要也合理"},
-  {"word":"trinken","path":"senses[0].zh","type":"zh_unclear","action":"apply","reason":"同意：「飲用」只是「喝」的換句話說；不帶受詞時 trinken 常指喝酒，補上更有資訊"}],
+  {"word":"trinken","path":"senses[0].zh","type":"zh_unclear","action":"apply","reason":"同意：「飲用」只是「喝」的換句話說；不帶受詞時 trinken 常指喝酒，補上更有資訊"},
+  {"word":"groß","path":"senses[0].zh","type":"zh_missing","action":"apply","reason":"同意：groß 常用於「重要的」（große Bedeutung）與「長大的」（Die Kinder sind groß），共 4 個意思未超過上限，形容詞詞性一致"}],
  "extra":[],
  "doubt_views":[],
  "warn_views":[]}
