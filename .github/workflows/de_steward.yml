@@ -1,7 +1,7 @@
 # 德語版總管（A5 第 ③ 段，規格 AI-TALK D0097）：PR 事件、手動表單、每小時時鐘，全部走 scripts/de_event.py。
 # 判斷都在 scripts/ 裡；這個 workflow 只做：檢出 main（用完整名稱 refs/heads/main：同名標籤不會取代分支）、裝套件、呼叫 de_event.py、
 # 失敗時開 Issue。手動觸發只接受 main（Run workflow 的分支選 main）。
-# A6 第 ① 段（2026-12-04）在真的 GitHub 上跑過 PR 事件、手動表單、時鐘（AI 的交付由人開 PR 模擬；排程任務還沒驗）。
+# A6 第 ① 段（2026-12-04）在真的 GitHub 上跑過 PR 事件、手動表單、時鐘（AI 的交付由人開 PR 模擬）；第 ② 段（2026-12-06～09）用 AI 的真交付跑過三輪（誰怎麼被叫起來見 docs/de_pipeline.md「A6 第 ② 段的實測結果」）。
 # 設定頁的步驟（含 Actions event policy）見 docs/de_pipeline.md 第 ③ 段。
 #
 # 安全：pull_request_target 只執行 main 上的 workflow 與腳本；PR 的檔案只當資料讀（de_event.py 用 git 匿名抓到
