@@ -18,4 +18,4 @@
             "error_words_max_ratio":0.1,
             "time":{"max":5},"rough":{"max":5,"per_event":1}},
  "tie":{"threshold":4},
- "usage":{"read_bytes_fixed":20000,"out_bytes_per_word":400}}
+ "usage":{"read_bytes_fixed":28000,"out_bytes_per_word":170}}

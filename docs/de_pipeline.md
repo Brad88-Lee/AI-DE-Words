@@ -219,7 +219,7 @@ python3 -I tests/run_segment3a.py
 
 ### 暫停、停止、人工動作
 
-- 三級：繼續（`waiting`）／短暫停（`paused`，`pause_level` 1，6 小時後由 ③b 恢復，只多給一次機會）／停止（`stopped`，`pause_level` 2，等人工動作）。短暫停過又觸發就停止。`daily_limit`（每日派工 120 次）與 `round_gap`（輪間間隔，`ROUND_GAP_MINUTES`，目前 0）也是 `paused`，但不佔級數。
+- 三級：繼續（`waiting`）／短暫停（`paused`，`pause_level` 1，6 小時後由 ③b 恢復，只多給一次機會）／停止（`stopped`，`pause_level` 2，等人工動作）。短暫停過又觸發就停止。`daily_limit`（每日派工 120 次）與 `round_gap`（輪間間隔，`ROUND_GAP_MINUTES`，目前 0）也是 `paused`，但不佔級數。輪間間隔 A6 第 ③ 段的決定：B1 用 0，正式開跑前再定；設成大於 0 時要等時鐘來恢復，實際的間隔會拉長到下一次時鐘（照程式，真的管線沒跑過）。
 - 派工＝把某階段設成 `waiting`（階段開始、重作、重新喚醒、恢復、`continue`、`redo`）；一輪 12 次，超過短暫停。恢復的那一次不檢查一輪上限；`continue` 兩個上限都不檢查。
 - `paused` 時照收交付：通過就解除暫停往下走；失敗照計數但不派工。`stopped`、`done` 時一律當過期。
 - `continue [--last-round W####]`：`status` 設 `waiting`、`pause_level` 歸零、重設時限並派工；計數（`tries`、`timeouts`、`noncount_streak`）不歸零。`done` 時要帶比目前大的 `--last-round`。輪次檔不存在就維持停止（`no_round_file`）。有留著的 PR 時 `actions.json` 同時寫 `revalidate_pr` 與 `wake`：PR 還開著就只重新驗證，已經關了才照 `wake` 喚醒（③b 判斷）。
@@ -361,7 +361,15 @@ python3 -I scripts/de_event.py --action <動作> --tmp <這一次專用、還不
 
 下面是 A6 第 ② 段實際建好、實測過的設定（2026-12-06～09）。畫面名稱是當時看到的（Claude 是中文介面、Codex 是英文介面），之後可能改，以畫面為準。沒有另外標的都是實測。
 
-**前提：這是管線閒置時的建置與驗收流程。** 動手之前先確認 `main` 上沒有 `state.json`。Claude 的任務一建立就是啟用中，Codex 的第一則訊息也會真的照 `AGENTS.md` 做一次；`main` 有 `state.json`、又剛好輪到那個階段時，下面的「驗收」會變成正式交付。管線在跑的時候要重建任務或排程：先排一個停下來的時段（照「操作」的緊急停止），`state.json` 留著不要動，建好之後照緊急停止的恢復步驟接回去（這條路沒有實測過）。
+**前提：下面的建置與「驗收」是管線閒置時的流程，`main` 上沒有 `state.json`。** 動手之前先確認。Claude 的任務一建立就是啟用中，Codex 的第一則訊息也會真的照 `AGENTS.md` 做一次；沒有 `state.json` 時它們只會回「無待辦」，這才是空跑驗收。
+
+**`main` 有 `state.json` 時要重建任務或排程**（例如 B1 在 `rank_wait` 換 Codex 的新對話，見「Codex 這一側的限制」），不要照下面的「驗收」直接做，照這個順序（這條路沒有實測過）：
+
+1. 先停到安全的停點（照「操作」的緊急停止，或等管線自己停下來）；`state.json` 留著不要動。
+2. 看 `state.json`。`stage` 是要重建的那個階段、而且 `status` 是 `waiting`：任務的「立即執行」、Codex 的第一則訊息與 Run now **都是真的交付，不是驗收**（A6 第 ② 段實測：B、`waiting` 時按 Run now，Codex 交付了一次）。這時只做不會執行工作的部分——建環境、建任務或排程、核對欄位、開關先關著；會執行工作的那一步，留到總管恢復、待處理的交付補完、狀態核對過之後。
+3. 不是那個階段，或 `status` 不是 `waiting`：被叫起來預期回「無待辦」（A6 第 ② 段實測到的「無待辦」都是這種情況），可以當驗收。B1 第一步跑完、進度檔的 `phase` 是 `rank_wait` 時，下一批還沒切出來，照程式是這種情況；動手前仍先看 `state.json`。
+4. 換 Codex 的對話時，舊的排程要**刪掉**（Scheduled 頁「⋯」→ Delete），只 Pause 不夠：之後一起打開，兩個排程會各做一次。
+5. 照「操作」緊急停止的恢復步驟接回去。
 
 **Claude：雲端環境**（claude.ai/code → 新工作階段 → 環境選擇器 → 新增環境；這個 repo 用的叫 `DE-Words`）
 
@@ -385,7 +393,7 @@ python3 -I scripts/de_event.py --action <動作> --tmp <這一次專用、還不
 | 行為 › 自動修復 pull request | 關 | 同左 |
 
 - 不加每小時備援排程（看門狗 15 分鐘補喚醒）。
-- 任務一建立就是啟用中。`main` 沒有 `state.json` 時被叫起來只會回「無待辦」。建好各按一次「立即執行」確認：回「無待辦」、repo 沒有新分支與 PR。
+- 任務一建立就是啟用中。`main` 沒有 `state.json` 時被叫起來只會回「無待辦」。建好各按一次「立即執行」確認：回「無待辦」、repo 沒有新分支與 PR。`main` 有 `state.json` 時先照上面的前提看狀態，不要直接按。
 - 開關切成 Paused 時，GitHub 事件完全擋住（見「操作」的緊急停止）。
 
 **Codex：雲端環境**（這個 repo 用的叫 `AI-DE-Words`）
@@ -399,7 +407,7 @@ python3 -I scripts/de_event.py --action <動作> --tmp <這一次專用、還不
 
 1. Codex 新對話 → 環境選 `AI-DE-Words` → 選好模型與 Effort（實測用 GPT-6.2 Sol・Medium）。
 2. 送之前確認五行裡的兩個路徑和實際的環境相符：repo 的檢出在 `/workspace/AI-DE-Words`、`origin` 是這個公開 repo；虛擬環境的路徑照 Install script 實際建的那個。
-3. 第一則訊息送下面五行。`main` 沒有 `state.json` 時，預期回「無待辦」、repo 沒有新分支與 PR；有 `state.json` 而且輪到 B 時，這就是手動做一次 B：
+3. 第一則訊息送下面五行。`main` 沒有 `state.json` 時，預期回「無待辦」、repo 沒有新分支與 PR；有 `state.json` 而且輪到 B（`waiting`）時，這就是手動做一次 B，重建排程時不要在這種狀態送（見上面的前提）：
    ```
    cd /workspace/AI-DE-Words
    source ../.venvs/ai-de-words/bin/activate
@@ -409,14 +417,15 @@ python3 -I scripts/de_event.py --action <動作> --tmp <這一次專用、還不
    ```
 4. 同一個對話再送：「建立排程：每 1 小時在這個對話再照同樣五行做一次」。
 5. 到 ChatGPT 的 Scheduled 頁確認：Interval 每 1 小時、Runs in＝Same chat for every run。Run now、Pause、Delete 都在任務右邊的「⋯」。
-6. 驗收：在 Scheduled 頁按一次 Run now——要回到同一個對話、找得到 repo、回「無待辦」，repo 沒有新分支與 PR。然後把排程 Pause，要跑輪次時再打開。
+6. 驗收（只在不會交付的狀態做：沒有 `state.json`，或不是 B、不是 `waiting`）：在 Scheduled 頁按一次 Run now——要回到同一個對話、找得到 repo、回「無待辦」，repo 沒有新分支與 PR。然後把排程 Pause，要跑輪次時再打開。
 
 第 3、6 步「沒有 `state.json` 時回無待辦」是照 `AGENTS.md` 寫的，沒有單獨實測：A6 第 ② 段實測到的「無待辦」都是有 `state.json`、狀態是暫停或不是 B 的時候；Run now 實測的那一次是 B 階段、有交付。
 
 Codex 這一側的限制：
 
-- **要先啟用虛擬環境**：Codex 預設的 `python3`（3.12）找不到虛擬環境裡的 `emoji`，自檢會出 `ModuleNotFoundError`；所以五行裡先 `source`，而且每個新 shell 都要。這句只寫在排程的指示，沒有寫進 `AGENTS.md`（路徑是平台自動設定產生的，環境重建後可能不同）。
-- **排程每次回到同一個對話**：檢出是上次留下的（所以每次先抓 `main`），對話內容會累積（B 看得到自己前幾輪做過的事）。
+- **要先啟用虛擬環境**：Codex 預設的 `python3`（3.12）找不到虛擬環境裡的 `emoji`，自檢會出 `ModuleNotFoundError`；所以五行裡先 `source`，而且每個新 shell 都要。這句只寫在排程的指示，沒有寫進 `AGENTS.md`（路徑是平台自動設定產生的，環境重建後可能不同）；A6 第 ③ 段決定維持這樣。
+- **排程每次回到同一個對話**：檢出是上次留下的（所以每次先抓 `main`），對話內容會累積（B 看得到自己前幾輪做過的事）。`AGENTS.md` 對這兩件事各有一條規則（A6 第 ③ 段加的，只是指示，擋不住）：抓完 `main` 先看有沒有上一次留下、沒提交的修改，有就清掉；不沿用對話裡先前輪次的內容。
+- **在停點換新對話、重建排程**（A6 第 ③ 段的決定）：照上面六步建新的，舊的排程刪掉。B1 只換一次：第一步的輪次只跑 A，B 到第二步才出場，所以在第一步跑完停在 `rank_wait`、填入圍名單之前換；第一步期間 Codex 的排程保持暫停。第二步之內仍在同一個對話（入圍的做法單數遍照名次、雙數遍倒過來排）。正式開跑多久換一次，看 B1 第二步的實際情況再定。另外，官方文件寫雲端任務存下來的工作區只保證在最後一次使用後七天內復原（文件，沒實測）：放了超過七天的對話不要直接拿來跑，換新的。
 - **這次試過的三種方式，都拿不到「每次全新、又進得了環境」的組合**：
   - 從 Scheduled 表單直接建的任務（New chat for every run）進不了 repo 的環境（找不到 `/workspace/AI-DE-Words`）。
   - 從對話建的排程，「Runs in」固定是 Same chat for every run：Edit 裡這一欄不能改；請 Codex 重建成每次新對話或指定模型，建出來仍是 Same chat、模型也設不了（2026-12-09）。這種排程按 Run now 會回到原對話執行，進得了環境。
@@ -436,11 +445,12 @@ Codex 這一側的限制：
 - **延長到下一批輪次**：`state.json` 的 `status` 是 `done` 時，先把「目前輪次的下一輪」到「新的終點」之間**每一輪**的輪次檔都放到 `main`，再送手動表單 `continue`，`last_round` 填新的終點（和目前輪次同一個字首、編號比目前大）。`continue` 當下程式只檢查終點與下一輪這兩個輪次檔；中間缺的那一輪要等換到它時才會發現，狀態變成 `stopped`（原因 `no_round_file`），補上檔再 `continue`。A6 第 ② 段實測的是相鄰的一輪（`T9012` → `T9013`）；隔好幾輪的行為是照程式。B1 測試進行中（進度檔在、還沒 `finished`）不能由人填 `last_round`（程式會拒絕，見「檔案」的表單欄位）：要恢復就送不填 `last_round` 的 `continue`，切批由 B1 的指揮程式負責。
 - **手動啟動看門狗**（平常不需要，總管會自己啟動）：分支選小寫 `main`；`stage`、`round` 照 `state.json` 的寫法，`attempt` 填不補零的數字（`1`，不是 `01`）。看門狗的 concurrency 群組是照字面分的：寫法不同（或分支是另一種大小寫）會分到不同組，舊的那一個不會被新的取代。repo 裡不要建只差大小寫的分支（例如 `Main`）。
 - **短暫停期間與恢復**：
-  - 實測過的：B 階段（沒有喚醒 Issue）的短暫停用手動 `continue` 恢復——狀態回 `waiting`、整輪計時重新起算、`[短暫停]` 的 Issue 被關。C 階段補喚醒用完後手動 `continue`——舊的喚醒 Issue 與 `[喚醒失敗]` 被關、開新的喚醒 Issue。逾時後重新派工也會關舊的喚醒 Issue。
-  - **照程式、沒實跑的**：短暫停發生在有喚醒 Issue 的階段（A、C）時，最後一張喚醒 Issue 會留著開著，不用手動處理；恢復（6 小時到了自動恢復，或手動 `continue`）而且重新派工時，總管會先關掉它。6 小時自動恢復本身也沒實跑。
+  - A6 第 ① 段實測（`T9003` 的 A 階段，交付由人模擬）：逾時後重新派工會關舊的喚醒 Issue；進入短暫停之後，最後一張喚醒 Issue 留著開著。第 ① 段沒有走到恢復。
+  - A6 第 ② 段實測：B 階段（沒有喚醒 Issue）短暫停期間狀態維持 `paused`、Codex 被叫起來回「無待辦」；用手動 `continue` 提早恢復——狀態回 `waiting`、整輪計時重新起算、`[短暫停]` 的 Issue 被關。另一筆不是短暫停：C 階段補喚醒用完後手動 `continue`——舊的喚醒 Issue 與 `[喚醒失敗]` 被關、開新的喚醒 Issue。
+  - **照程式、沒實跑的**：短暫停發生在有喚醒 Issue 的階段（A、C）之後的恢復（6 小時到了自動恢復，或手動 `continue`）——重新派工時總管會先關掉留著的那張喚醒 Issue，不用手動處理。6 小時自動恢復本身也沒實跑。
 - **緊急停止**：停用 workflow 只擋新的觸發，已經在跑的執行**和排隊中的執行**（Actions 頁面兩種狀態都要看；`queue: max` 最多排 100 個）要另外取消；Claude、Codex 的排程任務也要停：Claude 任務的開關切成 Paused（實測擋得住 GitHub 事件：Paused 的 1 小時內 4 張喚醒 Issue、0 次執行），Codex 排程在 Scheduled 頁 Pause。不另做開關。公開 repo 連續 60 天沒有活動，排程會被 GitHub 自動停用；恢復後再啟用。
-  - **恢復**（照順序）：① 先看現況——`main` 的 `state.json`（輪次、階段、`attempt`、`status`）、Actions 有沒有執行中或排隊中的、有沒有開著的交付 PR；② 停用過的 workflow 重新啟用，確認外部時鐘在跑；③ 有開著的交付 PR 或沒做完的收尾，先照「重跑與取消」補處理，不要直接 `continue`（`continue` 會重新派工、整輪計時重新起算）；④ 打開 Claude 的任務與 Codex 的排程；⑤ A、C 階段還缺喚醒時，才用手動表單 `continue`。**只打開任務不夠**：還開著的舊喚醒 Issue 不會再叫醒它（只認新開的）。B 階段由 Codex 的排程自己來看，不需要喚醒 Issue；要快就按 Run now。
-  - 實測到的只有一種情況：總管與看門狗照常、只有 `DE-C` 由 Paused 打開，再 `continue`（A6 第 ② 段）。workflow 停用後再啟用、有開著的交付 PR 時的恢復，是照程式與上面各項寫的，沒有實跑。
+  - **恢復**（照順序）：① 先看現況——`main` 的 `state.json`（輪次、階段、`attempt`、`status`、`pause_reason`、`held_pr`）、Actions 有沒有執行中或排隊中的、有沒有開著的交付 PR；② 停用過的 workflow 重新啟用，確認外部時鐘在跑；③ 有開著的交付 PR 或沒做完的收尾：`status` 是 `stopped`、而且那張 PR 的編號等於 `held_pr` 時，它是停止時留著的 PR——**不要手動 `process-pr`**（總管會略過它），排除停止的原因之後到第 ⑤ 步用 `continue`，總管會重新驗證它；其他的先照「重跑與取消」補處理，不要直接 `continue`（`continue` 會重新派工、整輪計時重新起算）；④ 打開 Claude 的任務與 Codex 的排程；⑤ 看 `status`。`paused` 或 `stopped`：不管哪個階段，先排除原因，再用手動表單 `continue`（不填 `last_round`），確認回到 `waiting`——只打開任務或排程不夠，被叫起來也只會回「無待辦」（A6 第 ② 段實測：B 短暫停期間 Codex 回「無待辦」，`continue` 之後才交付）。已經是 `waiting`：A、C 階段還缺喚醒時才 `continue`（**只打開任務不夠**：還開著的舊喚醒 Issue 不會再叫醒它，只認新開的）；B 階段由 Codex 的排程自己來看，不需要喚醒 Issue，要快就按 Run now。
+  - 實測到的只有兩種情況（A6 第 ② 段）：總管與看門狗照常、只有 `DE-C` 由 Paused 打開，再 `continue`；B 短暫停時手動 `continue`、Codex 再做。workflow 停用後再啟用、有開著的交付 PR、`stopped` 而且有 `held_pr` 時的恢復，是照程式與上面各項寫的，沒有實跑。
 - **通知**：Claude 任務順利交付時不發推播（它自己判斷要不要發），不能靠推播知道交付完成；看 `main` 的 `state.json`、`jobs.md` 與 Issues。`[一輪超過 2 小時]` 的 Issue 由時鐘清理：照程式，每次時鐘會關掉「輪次或計時起點和目前不同」的 2 小時通知。所以換到下一輪、或 `continue` 重設計時起點之後，下一次時鐘會關掉舊的；最後一輪做完（`done`）而且計時起點沒變時，那張通知會留著，要手動關（推論，沒實測）。實測到的一次：`T9012` 的通知在 `continue`（20:45）之後、21:12 那次時鐘被關。
 - **`main` 上沒有 `state.json`**：PR 事件與時鐘安靜結束。正式運行時 `state.json` 意外消失，要從最後一次有它的提交還原。
 - **B1 到正式開跑的交接**（實際切換留給 B2）：B1 已 `finished`；讀 `state.json` 的 `open_issue` 並關掉那張通知；在同一次提交裡把 `state.json` 換成正式 `init` 的結果，一次推送；確認沒有總管執行在跑、**也沒有排隊中的**（排隊中的執行等一下仍會跑，可能在切換之後動到 `state.json`；先取消或等它們跑完）、正式的輪次檔已放齊，才 `continue`。`b1/de_b1_plan.json` 的 `usage` 兩個估計值在 A6 跑 `start` 之前定稿（`start` 會鎖計畫檔的 sha256）。
@@ -504,7 +514,7 @@ Codex 這一側的限制：
 
 **部分通過、沒測到**
 - 交付重複：真的 AI 沒有把重複的 PR 送到總管（第二個執行自己停手）；「總管把過期的 PR 關掉」只有單元測試涵蓋（推論）。
-- 6 小時自動恢復；短暫停發生在有喚醒 Issue 的階段（A、C）。
+- 6 小時自動恢復；短暫停發生在有喚醒 Issue 的階段（A、C）之後的恢復（進入短暫停時最後一張喚醒 Issue 留著開著，是第 ① 段實測到的）。
 - 每小時事件上限：沒有刻意打滿，沒遇到。
 - Codex 排程連續多個小時無人看管：沒驗。排程自己到點只看到 1 次（空跑）；自己到點完成 B 交付沒有觀察到。Codex 的自動審核（Approve for me）擋過一次開 PR（擋的是那個重複的執行）；Run now 那次交付沒被擋。無人看管時會不會卡在核准，還不知道。
 - Codex 的回報檔 `MODEL` 寫 `unknown`（它看不出自己的模型變體）。
@@ -515,10 +525,13 @@ Codex 這一側的限制：
 
 **用量（整段）**：Claude 10 次小執行；Codex 11 次（含自動設定 1 次、診斷 1 次）；Actions 總管 21 次、看門狗 12 次。
 
-**留給 A6 第 ③ 段**
-- Codex 的 B 目前只能在同一個對話裡跑（這次試過的三種方式都拿不到每次全新又進得了環境的設定）：內容會累積，B1 的公平性與「只讀指定的檔」要評估；上百輪之後對話長度會不會出問題還不知道。還沒測的做法：每隔幾輪換一個新對話、重建排程。
-- 「先啟用虛擬環境」正式寫在哪裡（目前在排程的指示）。
-- 外部時鐘連續 48 小時的紀錄；`b1/de_b1_plan.json` 的 `usage` 定稿。
+**留給 A6 第 ③ 段的事，與第 ③ 段的決定（2026-12-09）**
+- Codex 的 B 目前只能在同一個對話裡跑（這次試過的三種方式都拿不到每次全新又進得了環境的設定）：內容會累積。決定：在停點換新對話、重建排程，B1 在 `rank_wait` 換一次；`AGENTS.md` 加兩條規則（見「Codex 這一側的限制」）。上百輪之後對話長度會不會出問題還不知道，正式開跑前再定多久換一次。
+- 「先啟用虛擬環境」正式寫在哪裡：維持在排程的指示（五行）。
+- `b1/de_b1_plan.json` 的 `usage`：已定稿（見第 ④ 段「A5 要照做的事」第 5 點）。
+- 輪間間隔：B1 用 0（見「暫停、停止、人工動作」）。
+- 不另建規則禁止名叫 `main` 的標籤：會抓 `main` 的地方（總管程式、兩個 workflow、`CLAUDE.md`、`AGENTS.md`、Codex 的五行、外部時鐘的腳本）都用完整名稱 `refs/heads/main`。開跑前確認 repo 沒有標籤。
+- 還沒補上結果的：外部時鐘連續 48 小時的紀錄；新版 `AGENTS.md` 由真的 Codex、在新對話與新排程上跑一輪。
 
 ## 第 ④ 段：B1 測試流程（單字版型試跑與比較）
 
@@ -560,7 +573,7 @@ python3 -I tests/run_random_b1.py [次數]                         # 預設 100 
 2. 手動表單加：開始測試（`start`）、`advance`（可帶 `--finalists`、`--resume`）。**不放 `skip`**。操作說明寫明測試期間不要用 `redo`、`continue` 不要填 `last_round`（程式會拒絕，結束碼 2；D0075 B02）。
 3. 正式開跑：先讀測試留下的 `state.json` 的 `open_issue`，有就關掉那張通知；再在同一次提交裡刪掉 `state.json`、重新 `init`。
 4. 答案檔**不放 GitHub**（A6 的決定，取代原本「放 environment secret、用 `--answers` 傳」的安排）：yml 不傳 `--answers`，第一步跑完停在 `rank_wait`；名次在私有端算，repo 擁有者用手動表單 `b1-advance` 填 `finalists`（見上面「答案不在 runner 時」）。
-5. 樣本檔、計畫檔放在 `b1/`（A5 第 ① 段已放）；`b1/de_b1_plan.json` 的 `usage` 兩個數字目前是估計值，A6 跑 `start` 之前一次改定（`start` 會把計畫檔的 sha256 鎖進進度檔）。**答案檔不能放進任何 repo。**
+5. 樣本檔、計畫檔放在 `b1/`（A5 第 ① 段已放）；`b1/de_b1_plan.json` 的 `usage` 兩個數字 A6 第 ③ 段已定稿：`read_bytes_fixed` 28000、`out_bytes_per_word` 170。量法：用第 ② 段三輪、9 個字的真交付——A 每次派工固定要讀 `prompts/de_prompt_A_word.md`、`CLAUDE.md`、`state.json` 共 27,794 位元組；A 的輸出檔平均每個字 170 位元組。樣本小、都是簡單的字，只當粗估。`start` 會把計畫檔的 sha256 鎖進進度檔，開始之後不要再改。**答案檔不能放進任何 repo。**
 6. A、B、C 的 prompt 都要寫：`parts`、`rest_minutes` 的做法；只讀指定的檔，不看別的 PR、分支、git 歷史、`metrics/` 底下測試的檔（運作假設 8）。
 7. **A6**：Claude 能不能在 prompt 內等待（決定 V7、V8 要不要標跳過）；五條驗收。
 8. **架構文件**（全部完成時更新）：見 D0067 第 12 節「架構文件」各項，含工作清單在 A3b 之前加「正式輪次的品質指標字」。
@@ -569,6 +582,7 @@ python3 -I tests/run_random_b1.py [次數]                         # 預設 100 
 
 - B1 的流程沒在真的 GitHub 上跑：沒有真的 AI 交付；workflow（上一節）的 GitHub 這一側 A6 第 ① 段實測過，B1 的 `start`、`advance` 還沒在 GitHub 上跑。本機只有真的 git、假的 `gh`、合成的交付。
 - 沒測到：AI 會不會在 prompt 內等待（V7、V8 的可行性）、真正的中文品質、真的用量。
+- 估算用量只算位元組：分段、等待的做法（V5～V8）回合數比不分段的多，估出來卻和 V1 一樣。實際用量要人從用量頁抄進報告的空欄。
 - 計分規則不防刻意操縱；不驗 AI 有沒有去看舊的 PR、分支、歷史（運作假設 8、12）。
 - 正確性可能沒有鑑別度（樣本是常用字，8 個做法都接近 100% 時，名次由完整與穩定、估算用量決定）。
 - 其餘限制見 D0067 第 13 節。
