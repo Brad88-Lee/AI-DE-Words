@@ -1,2 +1,0 @@
-round,words,started_at,finished_at,duration_sec,dispatch_A,dispatch_B,dispatch_C,timeouts_A,timeouts_B,timeouts_C,sec_A,sec_B,sec_C,attempts_A,attempts_B,attempts_C,pauses,a_tries,b_high,b_medium,b_low,b_uncertain,b_invalid,b_conflict,c_apply,c_skip,c_extra,warn_fix,warn_accept,senses_replaced,doubts_new,pending_new,error_words,placeholders,senses_avg,meanings_avg,a1_band_err,b_band_issues,model_A,model_B,model_C
-T9015,100,2026-12-10T20:17:50+08:00,2026-12-10T20:20:04+08:00,134,1,,,0,,,134,,,1,,,0,0/0,,,,,,,,,,,,,,,,,,,0/0/0/0,,claude-sonnet-5-5,,
