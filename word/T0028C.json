@@ -147,6 +147,167 @@
    "type": "topics_bad",
    "action": "apply",
    "reason": "第一個意思是實體的網，主要分類放日常生活較合適"
+  },
+  {
+   "word": "Abonnement",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "同意刪「訂購」，但「定期訂閱方案」生硬，改用 extra 寫「訂閱」"
+  },
+  {
+   "word": "abstimmen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "使配合（auf + Akk）與和人協調（sich mit + Dat）的 gov、refl 不同，依規則拆開"
+  },
+  {
+   "word": "beweisen",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "「展現（勇氣等）」比「顯示出」貼切"
+  },
+  {
+   "word": "nachdenken",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "apply",
+   "reason": "🤔 也常表示懷疑，有第二種常見聯想，填 null"
+  },
+  {
+   "word": "nachdenken",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "skip",
+   "reason": "人在思考的樣子是常見、可畫出的圖片主體，保留 thinking"
+  },
+  {
+   "word": "Schnupfen",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "改後的中文冗長且不自然；Schnupfen 常譯為流鼻涕、感冒，維持 A"
+  },
+  {
+   "word": "mithilfe",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "「藉助」「借助於」同義，留一項"
+  },
+  {
+   "word": "Bedeutung",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "「意義」「意思」重疊，留「意思」與「重要性」"
+  },
+  {
+   "word": "orange",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "apply",
+   "reason": "🟠 也常當圓點或狀態標記，填 null"
+  },
+  {
+   "word": "medium",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "衣服尺寸德語多用 M，德語 medium 常用義是肉的熟度"
+  },
+  {
+   "word": "Aufforderung",
+   "path": "senses[0].gov",
+   "type": "gov_wrong",
+   "action": "apply",
+   "reason": "Aufforderung zu + Dat（zur Zahlung）是常見搭配"
+  },
+  {
+   "word": "Schild",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "der Schild「盾牌」性別、複數不同，依規則另立義項"
+  },
+  {
+   "word": "genauso … wie",
+   "path": "senses",
+   "type": "pos_wrong",
+   "action": "apply",
+   "reason": "固定比較句型、不變化，依多字詞條規則標 phr."
+  },
+  {
+   "word": "Briefkasten",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "apply",
+   "reason": "📫 帶旗標狀態的聯想，保守填 null"
+  },
+  {
+   "word": "Motorroller",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "Motorroller 專指速克達，「機車」單列範圍太廣"
+  },
+  {
+   "word": "steigen",
+   "path": "senses[0].zh",
+   "type": "zh_missing",
+   "action": "apply",
+   "reason": "in den Bus steigen「上車」是常用義"
+  },
+  {
+   "word": "Täter",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "「犯案者」直接指作案的人，較精確"
+  },
+  {
+   "word": "Entlassung",
+   "path": "topics",
+   "type": "topics_bad",
+   "action": "apply",
+   "reason": "出院、釋放分別對應健康與身體、社會與法律"
+  },
+  {
+   "word": "umarmen",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "apply",
+   "reason": "🤗 也常表示友善或開心，填 null"
+  },
+  {
+   "word": "irren",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "「弄錯」「搞錯」同義，留一項"
+  },
+  {
+   "word": "irren",
+   "path": "senses[0].refl_optional",
+   "type": "refl_wrong",
+   "action": "apply",
+   "reason": "er irrt 與 er irrt sich 都可表示弄錯，sich 可省略"
+  },
+  {
+   "word": "irren",
+   "path": "senses[1].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "「漫無目的地走動」涵蓋迷途亂走與徘徊"
+  },
+  {
+   "word": "ungeduldig",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "兩項同義，留一項"
   }
  ],
  "extra": [
@@ -155,6 +316,15 @@
    "path": "senses[0].note",
    "value": "接在數詞後面，表示次數或倍數，例：einmal、zweimal、dreimal",
    "reason": "改成構詞說明並保留例詞"
+  },
+  {
+   "word": "Abonnement",
+   "path": "senses[0].zh",
+   "value": [
+    "訂閱",
+    "長期票（季票、年票）"
+   ],
+   "reason": "刪去可能指一次性購買的「訂購」，保留自然的「訂閱」"
   }
  ],
  "doubt_views": [],
@@ -188,6 +358,11 @@
    "id": "w006",
    "view": "fix",
    "reason": "skip B 的拆分，Netz 維持單一義項"
+  },
+  {
+   "id": "w007",
+   "view": "accept",
+   "reason": "genauso … wie 是不變化的固定比較句型，依多字詞條規則標 phr.，不照 hints 的 adv."
   }
  ]
 }
