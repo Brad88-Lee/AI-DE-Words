@@ -147,9 +147,167 @@
    "type": "topics_bad",
    "action": "apply",
    "reason": "同意：第一義是實體的網，日常生活為主、科技與網路次之"
+  },
+  {
+   "word": "Abonnement",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "同意「訂購」易誤解，但「定期訂閱方案」太冗長，改用 extra 寫簡潔的版本"
+  },
+  {
+   "word": "überzeugen",
+   "path": "senses[0].zh",
+   "type": "zh_missing",
+   "action": "apply",
+   "reason": "同意：補上使確信的意思"
+  },
+  {
+   "word": "nachdenken",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "apply",
+   "reason": "同意：🤔 也常表示懷疑，有第二種聯想，改 null"
+  },
+  {
+   "word": "Schnupfen",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "同意「鼻塞感冒」不妥，但「鼻炎」偏醫學用語，改用 extra 寫一般說法"
+  },
+  {
+   "word": "mithilfe",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：兩個釋義同義，保留一個"
+  },
+  {
+   "word": "orange",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "apply",
+   "reason": "同意：🟠 常當圓點標記使用，改 null"
+  },
+  {
+   "word": "medium",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：德語 medium 主要指肉的熟度"
+  },
+  {
+   "word": "Schild",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "der Schild「盾牌」不是 B1 常用義，A 已寫進 note，不另立義項"
+  },
+  {
+   "word": "genauso … wie",
+   "path": "senses",
+   "type": "pos_wrong",
+   "action": "apply",
+   "reason": "同意：不變化的多字固定用語依規則標 phr."
+  },
+  {
+   "word": "Briefkasten",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "skip",
+   "reason": "📫 就是信箱圖示，意思明確，維持"
+  },
+  {
+   "word": "Motorroller",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：機車範圍較廣，改成補充說明"
+  },
+  {
+   "word": "Motorroller",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意：scooter 可能指滑板車"
+  },
+  {
+   "word": "Täter",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：犯案者較精確"
+  },
+  {
+   "word": "ein Buch schreiben",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意：writing a book 較清楚"
+  },
+  {
+   "word": "Entlassung",
+   "path": "topics",
+   "type": "topics_bad",
+   "action": "apply",
+   "reason": "同意：出院、釋放對應健康與身體、社會與法律"
+  },
+  {
+   "word": "irren",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "同意 sich 可省略，但「漫無目的地走動」不是 B1 常用義，改用 extra 只補 refl_optional"
+  },
+  {
+   "word": "ungeduldig",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：兩個釋義同義，保留一個"
   }
  ],
- "extra": [],
+ "extra": [
+  {
+   "word": "Abonnement",
+   "path": "senses[0].zh",
+   "value": [
+    "訂閱",
+    "定期票券"
+   ],
+   "reason": "訂閱是主義，另列定期票券（如交通、劇院季票）；去掉易誤解的訂購"
+  },
+  {
+   "word": "Schnupfen",
+   "path": "senses[0].zh",
+   "value": [
+    "傷風感冒",
+    "流鼻水"
+   ],
+   "reason": "Schnupfen 指鼻塞流鼻水的傷風，用台灣常用說法"
+  },
+  {
+   "word": "irren",
+   "path": "senses",
+   "value": [
+    {
+     "pos": "v.",
+     "zh": [
+      "弄錯"
+     ],
+     "forms": {
+      "pres3": "irrt",
+      "pret": "irrte",
+      "perf": "hat geirrt"
+     },
+     "refl": "akk",
+     "refl_optional": true
+    }
+   ],
+   "reason": "Da irrst du 也常用，sich 可省略；不加非 B1 常用的走動義"
+  }
+ ],
  "doubt_views": [],
  "warn_views": [
   {
@@ -176,6 +334,11 @@
    "id": "w005",
    "view": "fix",
    "reason": "skip B 的拆義項建議，F 維持 A 的單一義項"
+  },
+  {
+   "id": "w006",
+   "view": "accept",
+   "reason": "genauso … wie 是不變化的多字固定用語，依規則標 phr.，hints.pos 的 adv. 只是線索"
   }
  ]
 }
