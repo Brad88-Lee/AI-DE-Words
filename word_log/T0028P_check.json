@@ -1,0 +1,441 @@
+{
+ "tool": "de_pcheck",
+ "ok": true,
+ "p_check_id": "d3e64434fc93ea57",
+ "round": "T0028",
+ "errors": [],
+ "warns": [
+  {
+   "rule": "W6a",
+   "word": "Platz",
+   "seq": 7,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w001"
+  },
+  {
+   "rule": "W6a",
+   "word": "Platz",
+   "seq": 7,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w002"
+  },
+  {
+   "rule": "W6a",
+   "word": "anhaben",
+   "seq": 9,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w003"
+  },
+  {
+   "rule": "W6a",
+   "word": "verabschieden",
+   "seq": 29,
+   "path": "senses[2]",
+   "msg": "與 senses[1] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w004"
+  },
+  {
+   "rule": "W6a",
+   "word": "ansprechen",
+   "seq": 39,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w005"
+  },
+  {
+   "rule": "W6a",
+   "word": "Netz",
+   "seq": 49,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w006"
+  },
+  {
+   "rule": "W6d",
+   "word": "genauso … wie",
+   "seq": 72,
+   "path": "senses",
+   "msg": "hints.pos 的 adv. 沒有出現在任何義項",
+   "respond": true,
+   "id": "w007"
+  }
+ ],
+ "doubts": [],
+ "issues": {
+  "counts": {
+   "applied": 44
+  },
+  "attention": []
+ },
+ "unsure": [
+  {
+   "word": "Parfüm",
+   "path": "senses[0].plural",
+   "reason": "Duden 列 Parfüme 與 Parfüms 兩種，取 Parfüms，另一種寫進 note"
+  },
+  {
+   "word": "Skateboard fahren",
+   "path": "senses[0].forms.perf",
+   "reason": "助動詞取 ist（比照 Rad fahren），也有人用 hat"
+  },
+  {
+   "word": "medium",
+   "path": "senses[0].indecl",
+   "reason": "不變化形容詞，依 Duden 標 indecl"
+  },
+  {
+   "word": "irren",
+   "path": "senses[1].forms.perf",
+   "reason": "「徘徊」義完成式用 ist，與反身義拆開"
+  }
+ ],
+ "hints_dropped": [],
+ "p_report": {
+  "tool": "de_check_word",
+  "rules_version": 2,
+  "round": "T0028",
+  "stage": "P",
+  "attempt": 1,
+  "expected": 100,
+  "got": 100,
+  "gate": "REPORT",
+  "counts": {
+   "ERROR": 0,
+   "WARN": 7,
+   "INFO": 28,
+   "respond": 7
+  },
+  "signature": "none",
+  "truncated": false,
+  "missing_ratio": 0.0,
+  "parse": {
+   "whole_ok": true,
+   "cut_tail": false,
+   "syntax_errors": 0
+  },
+  "errors": [],
+  "warns": [
+   {
+    "rule": "W6a",
+    "word": "Platz",
+    "seq": 7,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Platz",
+    "seq": 7,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "anhaben",
+    "seq": 9,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "verabschieden",
+    "seq": 29,
+    "path": "senses[2]",
+    "msg": "與 senses[1] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "ansprechen",
+    "seq": 39,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Netz",
+    "seq": 49,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6d",
+    "word": "genauso … wie",
+    "seq": 72,
+    "path": "senses",
+    "msg": "hints.pos 的 adv. 沒有出現在任何義項",
+    "respond": true
+   }
+  ],
+  "info": [
+   {
+    "rule": "I2",
+    "word": "Sekretär",
+    "seq": 3,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「祕書」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "anhaben",
+    "seq": 9,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「開著燈」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Zahlung",
+    "seq": 14,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「支付」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Fortschritt",
+    "seq": 23,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「fort」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "nähern",
+    "seq": 24,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「靠近」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "verabschieden",
+    "seq": 29,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「告別」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "ansprechen",
+    "seq": 39,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「攀談」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "ansprechen",
+    "seq": 39,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「提起話題」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "dauernd",
+    "seq": 43,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「持續的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "dauernd",
+    "seq": 43,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「老是」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Kuli",
+    "seq": 48,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「原子筆（口語）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Rad",
+    "seq": 50,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「腳踏車（德國、奧地利用法）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Abonnement",
+    "seq": 51,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「訂購」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Treppenhaus",
+    "seq": 54,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「樓梯間（德國、瑞士用法）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "überzeugen",
+    "seq": 57,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「親自確認某事」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "überzeugen",
+    "seq": 57,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「確信某事」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Schnupfen",
+    "seq": 60,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「流鼻涕」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Zeuge",
+    "seq": 63,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「目擊證人」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Bedeutung",
+    "seq": 64,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「意義」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "behalten",
+    "seq": 66,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「留著」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Motorroller",
+    "seq": 75,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Roller」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "Klasse",
+    "seq": 76,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「（車廂）等級」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Klasse",
+    "seq": 76,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「車廂等級」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "steigen",
+    "seq": 77,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「登山」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Täter",
+    "seq": 80,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「犯人」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "selbstständig",
+    "seq": 84,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「自僱的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Arbeitsplatz",
+    "seq": 87,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「工作職位」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "irren",
+    "seq": 98,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「搞錯」沒有逐字出現在任何 zh"
+   }
+  ],
+  "doubts": [],
+  "pending": [],
+  "skipped": [
+   "S12、I3（回報檔，第 ② 段）"
+  ],
+  "stats": {
+   "entries": 100,
+   "error_entries": 0,
+   "senses_avg": 1.15,
+   "meanings_avg": 1.79,
+   "w3_nodata": 15,
+   "bands": [
+    {
+     "from": 1,
+     "to": 25,
+     "got": 25,
+     "errors": 0,
+     "warns": 3
+    },
+    {
+     "from": 26,
+     "to": 50,
+     "got": 25,
+     "errors": 0,
+     "warns": 3
+    },
+    {
+     "from": 51,
+     "to": 75,
+     "got": 25,
+     "errors": 0,
+     "warns": 1
+    },
+    {
+     "from": 76,
+     "to": 100,
+     "got": 25,
+     "errors": 0,
+     "warns": 0
+    }
+   ],
+   "by_rule": {
+    "I1": 2,
+    "I2": 26,
+    "W6a": 6,
+    "W6d": 1
+   }
+  }
+ },
+ "signature": "none",
+ "f_preview": {
+  "counts": {
+   "ERROR": 0,
+   "WARN": 7,
+   "INFO": 28,
+   "respond": 7
+  },
+  "signature": "none"
+ }
+}
