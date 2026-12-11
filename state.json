@@ -1,9 +1,9 @@
 {
  "schema_version": 1,
- "round": "T0026",
- "last_round": "T0026",
- "stage": "done",
- "status": "done",
+ "round": "T0027",
+ "last_round": "T0027",
+ "stage": "A",
+ "status": "waiting",
  "attempt": 1,
  "tries": 1,
  "noncount_streak": 0,
@@ -11,43 +11,28 @@
  "last_failure_report": null,
  "last_error_signature": null,
  "last_fail_class": null,
- "stage_started_at": null,
- "deadline_at": null,
+ "stage_started_at": "2026-12-11T12:28:38+08:00",
+ "deadline_at": "2026-12-11T15:28:38+08:00",
  "pause_level": 0,
  "pause_reason": null,
  "paused_until": null,
  "held_pr": null,
- "daily_dispatch": 30,
+ "daily_dispatch": 31,
  "daily_date": "2026-12-11",
  "round_ctx": {
   "max_attempt": {
-   "A": 1,
-   "B": 1,
-   "C": 1
-  },
-  "A": {
-   "a_attempt": 1,
-   "a_tries": 1,
-   "a_cut": [],
-   "a_placeholders": {}
-  },
-  "B": {
-   "p_check_id": "debdabbb7c02ab2a"
-  },
-  "C": {
-   "keep_a": [],
-   "placeholder_f": []
+   "A": 1
   }
  },
  "round_stats": {
-  "started_at": "2026-12-11T11:18:21+08:00",
-  "timer_from": "2026-12-11T11:18:21+08:00",
-  "dispatches": 3,
-  "words": 100,
+  "started_at": "2026-12-11T12:28:38+08:00",
+  "timer_from": "2026-12-11T12:28:38+08:00",
+  "dispatches": 1,
+  "words": null,
   "dispatch": {
    "A": 1,
-   "B": 1,
-   "C": 1
+   "B": 0,
+   "C": 0
   },
   "timeouts": {
    "A": 0,
@@ -55,54 +40,26 @@
    "C": 0
   },
   "began": {
-   "A": "2026-12-11T11:18:21+08:00",
-   "B": "2026-12-11T11:21:21+08:00",
-   "C": "2026-12-11T12:26:45+08:00"
+   "A": "2026-12-11T12:28:38+08:00",
+   "B": null,
+   "C": null
   },
   "sec": {
-   "A": 180,
-   "B": 3924,
-   "C": 113
+   "A": null,
+   "B": null,
+   "C": null
   },
   "attempts": {
-   "A": 1,
-   "B": 1,
-   "C": 1
+   "A": null,
+   "B": null,
+   "C": null
   },
   "pauses": 0,
-  "a_tries": [
-   "0/0"
-  ],
-  "a1_band_err": "0/0/0/0",
-  "b": {
-   "b_high": 6,
-   "b_medium": 21,
-   "b_low": 11,
-   "b_uncertain": 0,
-   "b_invalid": 0,
-   "b_conflict": 0,
-   "b_band_issues": "10/11/12/5",
-   "senses_replaced_p": 9
-  },
-  "c": {
-   "c_apply": 28,
-   "c_skip": 10,
-   "c_extra": 3,
-   "warn_fix": 4,
-   "warn_accept": 2,
-   "senses_replaced": 4,
-   "doubts_new": 0,
-   "pending_new": 0,
-   "error_words": 0,
-   "placeholders": 0,
-   "senses_avg": 1.07,
-   "meanings_avg": 1.68
-  },
-  "models": {
-   "A": "claude-opus-5-5",
-   "B": "unknown",
-   "C": "claude-opus-5-5"
-  }
+  "a_tries": [],
+  "a1_band_err": null,
+  "b": {},
+  "c": {},
+  "models": {}
  },
  "open_issue": null,
  "last_ok_round": "T0026",
