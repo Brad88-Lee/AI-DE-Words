@@ -73,7 +73,7 @@
 {"word":"genauso … wie","senses":[{"pos":"phr.","zh":["和…一樣"]}],"topics":["抽象概念與其他"],"emoji":null,"image_query":null},
 {"word":"Wecker","senses":[{"pos":"n.","zh":["鬧鐘"],"gender":["m"],"plural":"Wecker"}],"topics":["日常生活"],"emoji":"⏰","image_query":"alarm clock"},
 {"word":"Briefkasten","senses":[{"pos":"n.","zh":["信箱","郵筒"],"gender":["m"],"plural":"Briefkästen","parts":["Brief","Kasten"],"parts_form":["Brief","kasten"]}],"topics":["日常生活"],"emoji":"📫","image_query":"mailbox"},
-{"word":"Motorroller","senses":[{"pos":"n.","zh":["速克達","機車"],"gender":["m"],"plural":"Motorroller","parts":["Motor","Roller"],"parts_form":["Motor","roller"]}],"topics":["交通與旅行"],"emoji":"🛵","image_query":"scooter"},
+{"word":"Motorroller","senses":[{"pos":"n.","zh":["速克達","機車"],"gender":["m"],"plural":"Motorroller"}],"topics":["交通與旅行"],"emoji":"🛵","image_query":"scooter"},
 {"word":"Klasse","senses":[{"pos":"n.","zh":["班級","年級","（車廂）等級"],"gender":["f"],"plural":"Klassen"},{"pos":"interj.","zh":["太棒了"],"note":"口語感嘆：Klasse!"}],"topics":["學校與學習"],"emoji":null,"image_query":"classroom"},
 {"word":"steigen","senses":[{"pos":"v.","zh":["上升","上漲","登上"],"forms":{"pres3":"steigt","pret":"stieg","perf":"ist gestiegen"}}],"topics":["抽象概念與其他"],"emoji":null,"image_query":null},
 {"word":"aufwachen","senses":[{"pos":"v.","zh":["醒來"],"forms":{"pres3":"wacht auf","pret":"wachte auf","perf":"ist aufgewacht"},"sep":"auf"}],"topics":["日常生活"],"emoji":null,"image_query":"waking up"},
