@@ -1,0 +1,260 @@
+{
+ "plan_sha256": "d864377581e269e85cb0d1609866fbef4c4875e9d2ba6622b4710daf4f213fdb",
+ "sample_sha256": "f95e71f77d56cbdd36b88e15137815c5bafbe2ac43c1e3e7e4fb7e6b0c79b9e7",
+ "phase": "step1",
+ "current": "b01",
+ "halted": false,
+ "halt_reason": null,
+ "void_streak": 0,
+ "finalists": null,
+ "batches": [
+  {
+   "id": "b01",
+   "step": 1,
+   "pass": 1,
+   "variant": "V1",
+   "rounds": [
+    "T0001"
+   ],
+   "rerun_of": null,
+   "status": "running",
+   "collected": false,
+   "commit": null,
+   "stop": null,
+   "snapshot": null
+  },
+  {
+   "id": "b02",
+   "step": 1,
+   "pass": 1,
+   "variant": "V2",
+   "rounds": [
+    "T0002"
+   ],
+   "rerun_of": null,
+   "status": "pending",
+   "collected": false,
+   "commit": null,
+   "stop": null,
+   "snapshot": null
+  },
+  {
+   "id": "b03",
+   "step": 1,
+   "pass": 1,
+   "variant": "V3",
+   "rounds": [
+    "T0003",
+    "T0004"
+   ],
+   "rerun_of": null,
+   "status": "pending",
+   "collected": false,
+   "commit": null,
+   "stop": null,
+   "snapshot": null
+  },
+  {
+   "id": "b04",
+   "step": 1,
+   "pass": 1,
+   "variant": "V4",
+   "rounds": [
+    "T0005",
+    "T0006",
+    "T0007",
+    "T0008"
+   ],
+   "rerun_of": null,
+   "status": "pending",
+   "collected": false,
+   "commit": null,
+   "stop": null,
+   "snapshot": null
+  },
+  {
+   "id": "b05",
+   "step": 1,
+   "pass": 1,
+   "variant": "V5",
+   "rounds": [
+    "T0009"
+   ],
+   "rerun_of": null,
+   "status": "pending",
+   "collected": false,
+   "commit": null,
+   "stop": null,
+   "snapshot": null
+  },
+  {
+   "id": "b06",
+   "step": 1,
+   "pass": 1,
+   "variant": "V6",
+   "rounds": [
+    "T0010"
+   ],
+   "rerun_of": null,
+   "status": "pending",
+   "collected": false,
+   "commit": null,
+   "stop": null,
+   "snapshot": null
+  },
+  {
+   "id": "b07",
+   "step": 1,
+   "pass": 1,
+   "variant": "V7",
+   "rounds": [
+    "T0011"
+   ],
+   "rerun_of": null,
+   "status": "pending",
+   "collected": false,
+   "commit": null,
+   "stop": null,
+   "snapshot": null
+  },
+  {
+   "id": "b08",
+   "step": 1,
+   "pass": 1,
+   "variant": "V8",
+   "rounds": [
+    "T0012"
+   ],
+   "rerun_of": null,
+   "status": "pending",
+   "collected": false,
+   "commit": null,
+   "stop": null,
+   "snapshot": null
+  },
+  {
+   "id": "b09",
+   "step": 1,
+   "pass": 2,
+   "variant": "V8",
+   "rounds": [
+    "T0013"
+   ],
+   "rerun_of": null,
+   "status": "pending",
+   "collected": false,
+   "commit": null,
+   "stop": null,
+   "snapshot": null
+  },
+  {
+   "id": "b10",
+   "step": 1,
+   "pass": 2,
+   "variant": "V7",
+   "rounds": [
+    "T0014"
+   ],
+   "rerun_of": null,
+   "status": "pending",
+   "collected": false,
+   "commit": null,
+   "stop": null,
+   "snapshot": null
+  },
+  {
+   "id": "b11",
+   "step": 1,
+   "pass": 2,
+   "variant": "V6",
+   "rounds": [
+    "T0015"
+   ],
+   "rerun_of": null,
+   "status": "pending",
+   "collected": false,
+   "commit": null,
+   "stop": null,
+   "snapshot": null
+  },
+  {
+   "id": "b12",
+   "step": 1,
+   "pass": 2,
+   "variant": "V5",
+   "rounds": [
+    "T0016"
+   ],
+   "rerun_of": null,
+   "status": "pending",
+   "collected": false,
+   "commit": null,
+   "stop": null,
+   "snapshot": null
+  },
+  {
+   "id": "b13",
+   "step": 1,
+   "pass": 2,
+   "variant": "V4",
+   "rounds": [
+    "T0017",
+    "T0018",
+    "T0019",
+    "T0020"
+   ],
+   "rerun_of": null,
+   "status": "pending",
+   "collected": false,
+   "commit": null,
+   "stop": null,
+   "snapshot": null
+  },
+  {
+   "id": "b14",
+   "step": 1,
+   "pass": 2,
+   "variant": "V3",
+   "rounds": [
+    "T0021",
+    "T0022"
+   ],
+   "rerun_of": null,
+   "status": "pending",
+   "collected": false,
+   "commit": null,
+   "stop": null,
+   "snapshot": null
+  },
+  {
+   "id": "b15",
+   "step": 1,
+   "pass": 2,
+   "variant": "V2",
+   "rounds": [
+    "T0023"
+   ],
+   "rerun_of": null,
+   "status": "pending",
+   "collected": false,
+   "commit": null,
+   "stop": null,
+   "snapshot": null
+  },
+  {
+   "id": "b16",
+   "step": 1,
+   "pass": 2,
+   "variant": "V1",
+   "rounds": [
+    "T0024"
+   ],
+   "rerun_of": null,
+   "status": "pending",
+   "collected": false,
+   "commit": null,
+   "stop": null,
+   "snapshot": null
+  }
+ ]
+}
