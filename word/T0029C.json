@@ -182,6 +182,125 @@
    "type": "topics_bad",
    "action": "apply",
    "reason": "同意 B：第一義是實體的網，「科技與網路」適合放在實體用法之後。"
+  },
+  {
+   "word": "Abonnement",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「定期訂閱方案」太冗長，改用 extra 寫較精簡的說法"
+  },
+  {
+   "word": "abstimmen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意 B：讓事物符合某項需求用 auf，和某人互相協調則常用 sich mit jemandem abstimmen。"
+  },
+  {
+   "word": "Schnupfen",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "Schnupfen 是一般說的傷風、流鼻水，譯成「鼻炎」偏醫學且易誤解；改用 extra"
+  },
+  {
+   "word": "orange",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "apply",
+   "reason": "同意 B：🟧 也常用來當方形色塊或分類標記，聯想不限於橘色本身。"
+  },
+  {
+   "word": "behalten",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意 B：「保留」與「留著」在這裡都是把東西留下，保留一個即可。"
+  },
+  {
+   "word": "medium",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "衣物尺寸 M 號也是德語 medium 的常見用法，A 的兩個意思都對，維持 A"
+  },
+  {
+   "word": "Aufforderung",
+   "path": "senses[0].gov",
+   "type": "gov_wrong",
+   "action": "apply",
+   "reason": "同意 B：Aufforderung 常用 zu 接第三格，像 Aufforderung zur Zahlung 表示要求付款。"
+  },
+  {
+   "word": "Schild",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意 B：盾牌用陽性及另一個複數 Schilde，適合自中性牌子義拆出。"
+  },
+  {
+   "word": "genauso … wie",
+   "path": "senses",
+   "type": "pos_wrong",
+   "action": "apply",
+   "reason": "同意 B：整個詞條是由不變化成分組成的固定比較句型，依多字詞條規則用 phr.。"
+  },
+  {
+   "word": "Briefkasten",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "apply",
+   "reason": "同意 B：📫 的上舉旗標也常表示有待寄信件，容易讓人聯想到郵件狀態。"
+  },
+  {
+   "word": "Motorroller",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意 B：Motorroller 只指速克達這種車型，「機車」作為獨立釋義會涵蓋其他車型。"
+  },
+  {
+   "word": "Motorroller",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意 B：scooter 也可指滑板車，加上 motor 才能指向速克達。"
+  },
+  {
+   "word": "steigen",
+   "path": "senses[1].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意 B：「登上」和「爬上」在這個義項重疊，合併時可直接標明常見的登山和上車用法。"
+  },
+  {
+   "word": "Täter",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意 B：「犯人」也會讓人聯想到正在服刑的人，用「犯案者」可明確指出實施犯罪的人。"
+  },
+  {
+   "word": "Entlassung",
+   "path": "topics",
+   "type": "topics_bad",
+   "action": "apply",
+   "reason": "同意 B：出院和釋放也是常見意思，應列入醫療與法律相關分類。"
+  },
+  {
+   "word": "irren",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意 B：表示弄錯時反身代名詞可省略，表示漫無目的地走動則用 sein 構成完成式。"
+  },
+  {
+   "word": "ungeduldig",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意 B：「不耐煩的」和「沒耐心的」在此義項重複，保留一項即可。"
   }
  ],
  "extra": [
@@ -213,6 +332,24 @@
     }
    ],
    "reason": "廣場與位子意思無關，拆成兩個義項；名次是位置的引申，留在第一個義項（回應 w001、w002）"
+  },
+  {
+   "word": "Abonnement",
+   "path": "senses[0].zh",
+   "value": [
+    "訂閱",
+    "定期票券"
+   ],
+   "reason": "訂閱為主要義，定期票券為劇院、交通等的長期票；去掉易誤解為單次購買的「訂購」"
+  },
+  {
+   "word": "Schnupfen",
+   "path": "senses[0].zh",
+   "value": [
+    "傷風",
+    "流鼻水"
+   ],
+   "reason": "Schnupfen 指鼻部感冒（傷風）與流鼻水，台灣常用說法"
   }
  ],
  "doubt_views": [],
@@ -246,6 +383,11 @@
    "id": "w006",
    "view": "fix",
    "reason": "skip B 的拆分，網與網路意思相關，維持同一個義項"
+  },
+  {
+   "id": "w007",
+   "view": "accept",
+   "reason": "genauso … wie 是不變化的固定比較句型，依多字詞條規則標 phr.，不照 hints 的 adv."
   }
  ]
 }
