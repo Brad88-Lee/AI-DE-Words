@@ -1,9 +1,9 @@
 {
  "schema_version": 1,
- "round": "T0009",
- "last_round": "T0009",
- "stage": "done",
- "status": "done",
+ "round": "T0010",
+ "last_round": "T0010",
+ "stage": "A",
+ "status": "waiting",
  "attempt": 1,
  "tries": 1,
  "noncount_streak": 0,
@@ -11,30 +11,24 @@
  "last_failure_report": null,
  "last_error_signature": null,
  "last_fail_class": null,
- "stage_started_at": null,
- "deadline_at": null,
+ "stage_started_at": "2026-12-11T08:43:46+08:00",
+ "deadline_at": "2026-12-11T11:43:46+08:00",
  "pause_level": 0,
  "pause_reason": null,
  "paused_until": null,
  "held_pr": null,
- "daily_dispatch": 9,
+ "daily_dispatch": 10,
  "daily_date": "2026-12-11",
  "round_ctx": {
   "max_attempt": {
    "A": 1
-  },
-  "A": {
-   "a_attempt": 1,
-   "a_tries": 1,
-   "a_cut": [],
-   "a_placeholders": {}
   }
  },
  "round_stats": {
-  "started_at": "2026-12-11T08:39:50+08:00",
-  "timer_from": "2026-12-11T08:39:50+08:00",
+  "started_at": "2026-12-11T08:43:46+08:00",
+  "timer_from": "2026-12-11T08:43:46+08:00",
   "dispatches": 1,
-  "words": 100,
+  "words": null,
   "dispatch": {
    "A": 1,
    "B": 0,
@@ -46,30 +40,26 @@
    "C": 0
   },
   "began": {
-   "A": "2026-12-11T08:39:50+08:00",
+   "A": "2026-12-11T08:43:46+08:00",
    "B": null,
    "C": null
   },
   "sec": {
-   "A": 236,
+   "A": null,
    "B": null,
    "C": null
   },
   "attempts": {
-   "A": 1,
+   "A": null,
    "B": null,
    "C": null
   },
   "pauses": 0,
-  "a_tries": [
-   "0/0"
-  ],
-  "a1_band_err": "0/0/0/0",
+  "a_tries": [],
+  "a1_band_err": null,
   "b": {},
   "c": {},
-  "models": {
-   "A": "claude-opus-5-5"
-  }
+  "models": {}
  },
  "open_issue": null,
  "last_ok_round": null,
