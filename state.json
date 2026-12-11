@@ -2,8 +2,8 @@
  "schema_version": 1,
  "round": "T0029",
  "last_round": "T0029",
- "stage": "C",
- "status": "waiting",
+ "stage": "done",
+ "status": "done",
  "attempt": 1,
  "tries": 1,
  "noncount_streak": 0,
@@ -11,8 +11,8 @@
  "last_failure_report": null,
  "last_error_signature": null,
  "last_fail_class": null,
- "stage_started_at": "2026-12-11T15:20:35+08:00",
- "deadline_at": "2026-12-11T18:20:35+08:00",
+ "stage_started_at": null,
+ "deadline_at": null,
  "pause_level": 0,
  "pause_reason": null,
  "paused_until": null,
@@ -33,6 +33,10 @@
   },
   "B": {
    "p_check_id": "9a9d08b99bee78f4"
+  },
+  "C": {
+   "keep_a": [],
+   "placeholder_f": []
   }
  },
  "round_stats": {
@@ -58,12 +62,12 @@
   "sec": {
    "A": 195,
    "B": 3111,
-   "C": null
+   "C": 119
   },
   "attempts": {
    "A": 1,
    "B": 1,
-   "C": null
+   "C": 1
   },
   "pauses": 0,
   "a_tries": [
@@ -80,13 +84,27 @@
    "b_band_issues": "13/13/12/5",
    "senses_replaced_p": 10
   },
-  "c": {},
+  "c": {
+   "c_apply": 38,
+   "c_skip": 5,
+   "c_extra": 3,
+   "warn_fix": 3,
+   "warn_accept": 4,
+   "senses_replaced": 9,
+   "doubts_new": 0,
+   "pending_new": 0,
+   "error_words": 0,
+   "placeholders": 0,
+   "senses_avg": 1.14,
+   "meanings_avg": 1.75
+  },
   "models": {
    "A": "claude-opus-5-5",
-   "B": "unknown"
+   "B": "unknown",
+   "C": "claude-opus-5-5"
   }
  },
  "open_issue": null,
- "last_ok_round": "T0028",
- "updated_at": "2026-12-11T15:20:35+08:00"
+ "last_ok_round": "T0029",
+ "updated_at": "2026-12-11T15:22:34+08:00"
 }

@@ -1,0 +1,393 @@
+{
+ "p_check_id": "9a9d08b99bee78f4",
+ "decisions": [
+  {
+   "word": "Haltestelle",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意 B：Haltestelle 指停靠地點，「站牌」則是標示該地點的牌子。"
+  },
+  {
+   "word": "einfallen",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意 B：突然浮現的可以是任何念頭或資訊，「想到（點子）」過度限制了用法。"
+  },
+  {
+   "word": "einfallen",
+   "path": "senses[0].gov",
+   "type": "gov_wrong",
+   "action": "apply",
+   "reason": "同意 B：想到的人在德語句中用第三格，如 jemandem fällt etwas ein。"
+  },
+  {
+   "word": "Platz",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "名次是「位置」的引申，和位子、空間相關，不另立義項；只把無關的廣場拆出，改用 extra"
+  },
+  {
+   "word": "anhaben",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意 B：穿著衣物與電器處於開啟狀態各自表示不同用法。"
+  },
+  {
+   "word": "berechnen",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意 B：「費用」是此常用義的受詞，直接寫作「收取費用」較清楚。"
+  },
+  {
+   "word": "Zahlung",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意 B：「付款」已涵蓋支付行為，而 eine Zahlung erhalten 中的 Zahlung 指收到的款項。"
+  },
+  {
+   "word": "donnern",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意 B：表示轟隆聲響用 haben，表示轟隆隆地駛過則用 sein。"
+  },
+  {
+   "word": "donnern",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "apply",
+   "reason": "同意 B：🌩️ 也常用來表示閃電，和表示雷聲的第一義容易混淆。"
+  },
+  {
+   "word": "donnern",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意 B：thunder 指聲音，thunderstorm 能指向有雷聲的具體天氣場景。"
+  },
+  {
+   "word": "Schirm",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意 B：「傘」已包含雨傘，可明列常見的遮陽傘用法，使兩個釋義各有重點。"
+  },
+  {
+   "word": "schweigen",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意 B：「沉默」與「不說話」在這個義項重複，使用動詞詞組「保持沉默」即可。"
+  },
+  {
+   "word": "nähern",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意 B：「接近」與「靠近」在這個義項同義。"
+  },
+  {
+   "word": "verabschieden",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意 B：「通過法案」應從「送別」拆出，反身義的「告別」與「道別」可精簡成一項。"
+  },
+  {
+   "word": "verabschieden",
+   "path": "topics",
+   "type": "topics_bad",
+   "action": "apply",
+   "reason": "同意 B：通過法案是常用的立法義，適合加列「社會與法律」。"
+  },
+  {
+   "word": "Heft",
+   "path": "senses[0].zh",
+   "type": "zh_missing",
+   "action": "apply",
+   "reason": "同意 B：das nächste Heft 的 Heft 也常指雜誌的一期。"
+  },
+  {
+   "word": "unsympathisch",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意 B：兩個中文都指讓人沒有好感，合為一項也可避免將語氣理解得過強。"
+  },
+  {
+   "word": "ansprechen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意 B：搭話或提起話題屬說話用法，引起興趣是另一個義項。"
+  },
+  {
+   "word": "Fan",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意 B：「粉絲」和「迷」指同一類人，可用例子補足語境。"
+  },
+  {
+   "word": "Fan",
+   "path": "topics",
+   "type": "topics_bad",
+   "action": "apply",
+   "reason": "同意 B：影迷和歌迷也是 Fan 的常見所指，適合加列「藝術與文化」。"
+  },
+  {
+   "word": "dauernd",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意 B：「老是」是副詞譯法，形容詞義可寫成「反覆發生的」。"
+  },
+  {
+   "word": "Bankleitzahl",
+   "path": "senses[0].parts",
+   "type": "parts_wrong",
+   "action": "apply",
+   "reason": "同意 B：Bankleitzahl 由 Bank 和已可獨立使用的 Leitzahl 組成。"
+  },
+  {
+   "word": "Bankleitzahl",
+   "path": "senses[0].parts_form",
+   "type": "parts_wrong",
+   "action": "apply",
+   "reason": "同意 B：將 Bank 與 leitzahl 分段，才能與直接的兩個組成詞一一對應。"
+  },
+  {
+   "word": "Kuli",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "apply",
+   "reason": "同意 B：🖊️ 也常代表一般的筆或書寫，無法明確指原子筆。"
+  },
+  {
+   "word": "Netz",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "實體的網與網路是同一個意思的引申（網狀結構），形態相同，依規則放在同一個義項"
+  },
+  {
+   "word": "Netz",
+   "path": "topics",
+   "type": "topics_bad",
+   "action": "apply",
+   "reason": "同意 B：第一義是實體的網，「科技與網路」適合放在實體用法之後。"
+  },
+  {
+   "word": "Abonnement",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「定期訂閱方案」太冗長，改用 extra 寫較精簡的說法"
+  },
+  {
+   "word": "abstimmen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意 B：讓事物符合某項需求用 auf，和某人互相協調則常用 sich mit jemandem abstimmen。"
+  },
+  {
+   "word": "Schnupfen",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "Schnupfen 是一般說的傷風、流鼻水，譯成「鼻炎」偏醫學且易誤解；改用 extra"
+  },
+  {
+   "word": "orange",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "apply",
+   "reason": "同意 B：🟧 也常用來當方形色塊或分類標記，聯想不限於橘色本身。"
+  },
+  {
+   "word": "behalten",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意 B：「保留」與「留著」在這裡都是把東西留下，保留一個即可。"
+  },
+  {
+   "word": "medium",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "衣物尺寸 M 號也是德語 medium 的常見用法，A 的兩個意思都對，維持 A"
+  },
+  {
+   "word": "Aufforderung",
+   "path": "senses[0].gov",
+   "type": "gov_wrong",
+   "action": "apply",
+   "reason": "同意 B：Aufforderung 常用 zu 接第三格，像 Aufforderung zur Zahlung 表示要求付款。"
+  },
+  {
+   "word": "Schild",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意 B：盾牌用陽性及另一個複數 Schilde，適合自中性牌子義拆出。"
+  },
+  {
+   "word": "genauso … wie",
+   "path": "senses",
+   "type": "pos_wrong",
+   "action": "apply",
+   "reason": "同意 B：整個詞條是由不變化成分組成的固定比較句型，依多字詞條規則用 phr.。"
+  },
+  {
+   "word": "Briefkasten",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "apply",
+   "reason": "同意 B：📫 的上舉旗標也常表示有待寄信件，容易讓人聯想到郵件狀態。"
+  },
+  {
+   "word": "Motorroller",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意 B：Motorroller 只指速克達這種車型，「機車」作為獨立釋義會涵蓋其他車型。"
+  },
+  {
+   "word": "Motorroller",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意 B：scooter 也可指滑板車，加上 motor 才能指向速克達。"
+  },
+  {
+   "word": "steigen",
+   "path": "senses[1].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意 B：「登上」和「爬上」在這個義項重疊，合併時可直接標明常見的登山和上車用法。"
+  },
+  {
+   "word": "Täter",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意 B：「犯人」也會讓人聯想到正在服刑的人，用「犯案者」可明確指出實施犯罪的人。"
+  },
+  {
+   "word": "Entlassung",
+   "path": "topics",
+   "type": "topics_bad",
+   "action": "apply",
+   "reason": "同意 B：出院和釋放也是常見意思，應列入醫療與法律相關分類。"
+  },
+  {
+   "word": "irren",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意 B：表示弄錯時反身代名詞可省略，表示漫無目的地走動則用 sein 構成完成式。"
+  },
+  {
+   "word": "ungeduldig",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意 B：「不耐煩的」和「沒耐心的」在此義項重複，保留一項即可。"
+  }
+ ],
+ "extra": [
+  {
+   "word": "Platz",
+   "path": "senses",
+   "value": [
+    {
+     "pos": "n.",
+     "zh": [
+      "位子",
+      "空間",
+      "名次"
+     ],
+     "gender": [
+      "m"
+     ],
+     "plural": "Plätze"
+    },
+    {
+     "pos": "n.",
+     "zh": [
+      "廣場"
+     ],
+     "gender": [
+      "m"
+     ],
+     "plural": "Plätze"
+    }
+   ],
+   "reason": "廣場與位子意思無關，拆成兩個義項；名次是位置的引申，留在第一個義項（回應 w001、w002）"
+  },
+  {
+   "word": "Abonnement",
+   "path": "senses[0].zh",
+   "value": [
+    "訂閱",
+    "定期票券"
+   ],
+   "reason": "訂閱為主要義，定期票券為劇院、交通等的長期票；去掉易誤解為單次購買的「訂購」"
+  },
+  {
+   "word": "Schnupfen",
+   "path": "senses[0].zh",
+   "value": [
+    "傷風",
+    "流鼻水"
+   ],
+   "reason": "Schnupfen 指鼻部感冒（傷風）與流鼻水，台灣常用說法"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": [
+  {
+   "id": "w001",
+   "view": "fix",
+   "reason": "改用 extra：只把意思無關的廣場拆出，名次併回第一個義項"
+  },
+  {
+   "id": "w002",
+   "view": "fix",
+   "reason": "已用 extra 把名次併回第一個義項，不再有第三個義項"
+  },
+  {
+   "id": "w003",
+   "view": "accept",
+   "reason": "穿著衣物與開著燈或電器意思無關，依規則可拆義項"
+  },
+  {
+   "id": "w004",
+   "view": "accept",
+   "reason": "送別某人與通過法案意思無關，依規則可拆義項"
+  },
+  {
+   "id": "w005",
+   "view": "accept",
+   "reason": "搭話、提起話題屬說話用法，吸引某人是意思無關的另一用法"
+  },
+  {
+   "id": "w006",
+   "view": "fix",
+   "reason": "skip B 的拆分，網與網路意思相關，維持同一個義項"
+  },
+  {
+   "id": "w007",
+   "view": "accept",
+   "reason": "genauso … wie 是不變化的固定比較句型，依多字詞條規則標 phr.，不照 hints 的 adv."
+  }
+ ]
+}
