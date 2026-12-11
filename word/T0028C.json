@@ -1,0 +1,193 @@
+{
+ "p_check_id": "d3e64434fc93ea57",
+ "decisions": [
+  {
+   "word": "Haltestelle",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "Haltestelle 是停靠站本身，「站牌」是標示的牌子，刪去較精確"
+  },
+  {
+   "word": "Platz",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "位子、空間、廣場、名次都由「地方、位置」引申而來，形態相同，維持 A 的單一義項（回應 w001、w002）"
+  },
+  {
+   "word": "-mal",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "skip",
+   "reason": "同意改寫成構詞說明，但想保留例詞，改用 extra 寫"
+  },
+  {
+   "word": "anhaben",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "穿著與開著（燈）都是「身上／機器上有著」的引申，形態相同，維持單一義項（回應 w003）"
+  },
+  {
+   "word": "Zahlung",
+   "path": "senses[0].zh",
+   "type": "zh_missing",
+   "action": "apply",
+   "reason": "「款項」是常見用法，補上合理"
+  },
+  {
+   "word": "donnern",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "「轟隆駛過」完成式用 ist，助動詞不同依規則拆義項"
+  },
+  {
+   "word": "aussuchen",
+   "path": "senses[0].refl",
+   "type": "refl_wrong",
+   "action": "apply",
+   "reason": "sich etwas aussuchen 用第三格反身代名詞"
+  },
+  {
+   "word": "aussuchen",
+   "path": "senses[0].refl_optional",
+   "type": "refl_wrong",
+   "action": "apply",
+   "reason": "不加 sich 也可表示挑選，反身代名詞可省略"
+  },
+  {
+   "word": "Fest",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "apply",
+   "reason": "🎉 也常用於恭喜、派對，聯想不限於節慶，依規則填 null"
+  },
+  {
+   "word": "nähern",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "「接近」「靠近」同義，同一義項不放同義換說法"
+  },
+  {
+   "word": "bitte",
+   "path": "senses[0].zh",
+   "type": "zh_missing",
+   "action": "apply",
+   "reason": "Bitte? 請對方重述是常用義，補進 zh"
+  },
+  {
+   "word": "verabschieden",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "送別某人與通過法案意思無關，應拆開；告別與道別同義，合一"
+  },
+  {
+   "word": "verabschieden",
+   "path": "topics",
+   "type": "topics_bad",
+   "action": "apply",
+   "reason": "通過法案的用法屬社會與法律"
+  },
+  {
+   "word": "unsympathisch",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "兩項同義，「令人反感的」語氣偏重，留一項即可"
+  },
+  {
+   "word": "ansprechen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "搭話、提起與吸引都是「對（某人）說話、打動」的引申，形態相同，維持單一義項（回應 w005）"
+  },
+  {
+   "word": "Fan",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "粉絲與迷同義，合併並附例較清楚"
+  },
+  {
+   "word": "Fan",
+   "path": "topics",
+   "type": "topics_bad",
+   "action": "apply",
+   "reason": "影迷、歌迷也是常見用法，補藝術與文化"
+  },
+  {
+   "word": "dauernd",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "「持續的」「不斷的」重複，「老是」是副詞說法，B 的改法符合形容詞"
+  },
+  {
+   "word": "Kuli",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "apply",
+   "reason": "🖊️ 也常泛指一般的筆，保守填 null"
+  },
+  {
+   "word": "Netz",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "網路是「網」的引申，意思相關、形態相同，維持單一義項（回應 w006）"
+  },
+  {
+   "word": "Netz",
+   "path": "topics",
+   "type": "topics_bad",
+   "action": "apply",
+   "reason": "第一個意思是實體的網，主要分類放日常生活較合適"
+  }
+ ],
+ "extra": [
+  {
+   "word": "-mal",
+   "path": "senses[0].note",
+   "value": "接在數詞後面，表示次數或倍數，例：einmal、zweimal、dreimal",
+   "reason": "改成構詞說明並保留例詞"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": [
+  {
+   "id": "w001",
+   "view": "fix",
+   "reason": "skip B 的拆分，Platz 維持單一義項"
+  },
+  {
+   "id": "w002",
+   "view": "fix",
+   "reason": "同 w001，Platz 維持單一義項"
+  },
+  {
+   "id": "w003",
+   "view": "fix",
+   "reason": "skip B 的拆分，anhaben 維持單一義項"
+  },
+  {
+   "id": "w004",
+   "view": "accept",
+   "reason": "送別（某人）與通過（法案）意思無關，依規則可以形態相同而分立"
+  },
+  {
+   "id": "w005",
+   "view": "fix",
+   "reason": "skip B 的拆分，ansprechen 維持單一義項"
+  },
+  {
+   "id": "w006",
+   "view": "fix",
+   "reason": "skip B 的拆分，Netz 維持單一義項"
+  }
+ ]
+}
