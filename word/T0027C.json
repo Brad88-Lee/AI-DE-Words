@@ -126,9 +126,131 @@
    "type": "topics_bad",
    "action": "apply",
    "reason": "同意：第一個意思是實體的網，主要分類用日常生活較合適"
+  },
+  {
+   "word": "Abonnement",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "同意「訂購」不妥，但「定期訂閱方案」不自然；改用 extra 寫「訂閱」「定期票」"
+  },
+  {
+   "word": "abstimmen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：sich mit jemandem abstimmen 有反身、介系詞不同，可拆出；auf + Akk 的義項是「使配合」"
+  },
+  {
+   "word": "Schnupfen",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "台灣的「鼻炎」多指慢性或過敏性鼻炎，反而易誤解；Schnupfen 一般就是流鼻涕的傷風感冒，維持 A"
+  },
+  {
+   "word": "mithilfe",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：兩個釋義重複"
+  },
+  {
+   "word": "behalten",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：保留與留著重複"
+  },
+  {
+   "word": "medium",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：德語形容詞 medium 的常用義是熟度，尺寸多用名詞"
+  },
+  {
+   "word": "Schild",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：der Schild（盾牌）性別、複數不同，應拆成獨立義項"
+  },
+  {
+   "word": "genauso … wie",
+   "path": "senses",
+   "type": "pos_wrong",
+   "action": "apply",
+   "reason": "同意：不變化的固定比較句型，依多字詞條規則標 phr."
+  },
+  {
+   "word": "Briefkasten",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "skip",
+   "reason": "📫 就是信箱，意思明確，維持 A"
+  },
+  {
+   "word": "Motorroller",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：Motorroller 專指速克達"
+  },
+  {
+   "word": "Motorroller",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意：motor scooter 不會和滑板車混淆"
+  },
+  {
+   "word": "Täter",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：「犯案者」明確指實施犯行的人"
+  },
+  {
+   "word": "ein Buch schreiben",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意：writing a book 描述動作較清楚"
+  },
+  {
+   "word": "Entlassung",
+   "path": "topics",
+   "type": "topics_bad",
+   "action": "apply",
+   "reason": "同意：出院屬健康與身體"
+  },
+  {
+   "word": "irren",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：sich 可省略；四處遊走義完成式用 ist，形態不同應拆"
+  },
+  {
+   "word": "ungeduldig",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：兩個意思重複"
   }
  ],
- "extra": [],
+ "extra": [
+  {
+   "word": "Abonnement",
+   "path": "senses[0].zh",
+   "value": [
+    "訂閱",
+    "定期票"
+   ],
+   "reason": "去掉易誤解為一次性購買的「訂購」，保留自然的說法"
+  }
+ ],
  "doubt_views": [],
  "warn_views": [
   {
@@ -160,6 +282,11 @@
    "id": "w006",
    "view": "fix",
    "reason": "skip B 的拆分，F 維持 A 的單一義項"
+  },
+  {
+   "id": "w007",
+   "view": "accept",
+   "reason": "genauso … wie 是不變化的固定句型，依多字詞條規則標 phr.，hints.pos 的 adv. 不適用"
   }
  ]
 }
