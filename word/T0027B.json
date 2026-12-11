@@ -1,0 +1,366 @@
+{
+  "batch": "T0027",
+  "checked": 100,
+  "reviewed": [
+    "Haltestelle",
+    "einfallen",
+    "Sekretär",
+    "Fremdsprache",
+    "Babysitter",
+    "Infektion",
+    "Platz",
+    "-mal",
+    "anhaben",
+    "berechnen",
+    "Interesse",
+    "Parfüm",
+    "ähnlich",
+    "Zahlung",
+    "donnern",
+    "national",
+    "aussuchen",
+    "dagegen sein",
+    "Fest",
+    "Schirm",
+    "weder … noch",
+    "schweigen",
+    "Fortschritt",
+    "nähern",
+    "Straßenbahn",
+    "bitte",
+    "regeln",
+    "gebrauchen",
+    "verabschieden",
+    "Apotheke",
+    "Heft",
+    "zweiteilig",
+    "unsympathisch",
+    "Wohnort",
+    "Backofen",
+    "Teilnehmer",
+    "zustimmen",
+    "Handtuch",
+    "ansprechen",
+    "Krankenhaus",
+    "zurück-",
+    "Fan",
+    "dauernd",
+    "beschließen",
+    "Nebel",
+    "auseinander",
+    "Bankleitzahl",
+    "Kuli",
+    "Netz",
+    "Rad"
+  ],
+  "gate": {
+    "pass": false,
+    "reason": "分段審查進行中，第一段已完成。"
+  },
+  "issues": [
+    {
+      "word": "Platz",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "位子",
+            "空間"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Plätze"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "廣場"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Plätze"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "名次"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Plätze"
+        }
+      ],
+      "reason": "可用的空間、公共廣場與競賽名次各有不同用法，應分成三個義項。"
+    },
+    {
+      "word": "anhaben",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "穿著"
+          ],
+          "forms": {
+            "pres3": "hat an",
+            "pret": "hatte an",
+            "perf": "hat angehabt"
+          },
+          "sep": "an"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "開著（燈等）"
+          ],
+          "forms": {
+            "pres3": "hat an",
+            "pret": "hatte an",
+            "perf": "hat angehabt"
+          },
+          "sep": "an"
+        }
+      ],
+      "reason": "穿著衣物與燈亮著分別表達穿戴與開啟兩種狀態。"
+    },
+    {
+      "word": "berechnen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "計算",
+        "向（某人）收取費用"
+      ],
+      "reason": "「收（某人）費用」缺少介詞或所有格，用「向」可以清楚標示收費對象。"
+    },
+    {
+      "word": "Zahlung",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "付款",
+        "款項"
+      ],
+      "reason": "eine Zahlung erhalten 的 Zahlung 指收到的款項，可補上這個常見意思。"
+    },
+    {
+      "word": "donnern",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "打雷",
+            "轟隆作響"
+          ],
+          "forms": {
+            "pres3": "donnert",
+            "pret": "donnerte",
+            "perf": "hat gedonnert"
+          },
+          "note": "表示打雷時，主詞用 es，例如 Es donnert."
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "轟隆隆地駛過"
+          ],
+          "forms": {
+            "pres3": "donnert",
+            "pret": "donnerte",
+            "perf": "ist gedonnert"
+          },
+          "note": "常用於火車或卡車轟隆隆地駛過。"
+        }
+      ],
+      "reason": "表示發出雷聲或轟隆聲時用 haben，表示轟隆隆地駛過時則用 sein。"
+    },
+    {
+      "word": "donnern",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "🌩️ 也常表示閃電，容易把第一義的雷聲理解為閃光。"
+    },
+    {
+      "word": "nähern",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "接近"
+      ],
+      "reason": "「接近」和「靠近」在此義項表達同一個意思。"
+    },
+    {
+      "word": "verabschieden",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "道別"
+      ],
+      "reason": "「告別」和「道別」在這個反身義重複，留一項即可。"
+    },
+    {
+      "word": "Heft",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "筆記本",
+        "小冊子",
+        "（雜誌的）一期"
+      ],
+      "reason": "das nächste Heft 的 Heft 也常指雜誌的一期。"
+    },
+    {
+      "word": "unsympathisch",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "不討人喜歡的"
+      ],
+      "reason": "兩項都指讓人沒有好感，其中「令人反感的」容易把語氣理解得過強。"
+    },
+    {
+      "word": "ansprechen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "向（某人）搭話",
+            "提起（話題）"
+          ],
+          "forms": {
+            "pres3": "spricht an",
+            "pret": "sprach an",
+            "perf": "hat angesprochen"
+          },
+          "sep": "an"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "吸引（某人）"
+          ],
+          "forms": {
+            "pres3": "spricht an",
+            "pret": "sprach an",
+            "perf": "hat angesprochen"
+          },
+          "sep": "an"
+        }
+      ],
+      "reason": "以言語接觸某人或提出話題，與引起某人的興趣屬不同義項。"
+    },
+    {
+      "word": "Krankenhaus",
+      "path": "senses[0].parts",
+      "type": "parts_wrong",
+      "severity": "medium",
+      "fix": [
+        "Kranke",
+        "Haus"
+      ],
+      "reason": "Kranken- 在這個複合字中指病人，原形詞條應寫名詞化的 Kranke。"
+    },
+    {
+      "word": "Fan",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "粉絲（如球迷、影迷）"
+      ],
+      "reason": "「迷」與「粉絲」是同一類人，可用例子補足適用語境。"
+    },
+    {
+      "word": "Fan",
+      "path": "topics",
+      "type": "topics_bad",
+      "severity": "medium",
+      "fix": [
+        "運動與休閒",
+        "藝術與文化"
+      ],
+      "reason": "粉絲也常指影迷或歌迷，適合加列「藝術與文化」。"
+    },
+    {
+      "word": "dauernd",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "持續不斷的",
+        "反覆發生的"
+      ],
+      "reason": "「老是」是副詞用法的譯法，形容詞義可用「反覆發生的」表示。"
+    },
+    {
+      "word": "Kuli",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "🖊️ 也常用來表示一般的筆或書寫，無法明確辨認為原子筆。"
+    },
+    {
+      "word": "Netz",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "網"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Netze"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "網路"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Netze"
+        }
+      ],
+      "reason": "實體的網與電腦或通訊網路是不同概念。"
+    },
+    {
+      "word": "Netz",
+      "path": "topics",
+      "type": "topics_bad",
+      "severity": "medium",
+      "fix": [
+        "日常生活",
+        "科技與網路"
+      ],
+      "reason": "第一義是實體的網，「科技與網路」適合用於第二義。"
+    }
+  ]
+}
