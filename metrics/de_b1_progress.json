@@ -1,12 +1,16 @@
 {
  "plan_sha256": "d864377581e269e85cb0d1609866fbef4c4875e9d2ba6622b4710daf4f213fdb",
  "sample_sha256": "f95e71f77d56cbdd36b88e15137815c5bafbe2ac43c1e3e7e4fb7e6b0c79b9e7",
- "phase": "rank_wait",
- "current": null,
+ "phase": "step2",
+ "current": "b17",
  "halted": false,
  "halt_reason": null,
  "void_streak": 0,
- "finalists": null,
+ "finalists": [
+  "V1",
+  "V5",
+  "V8"
+ ],
  "batches": [
   {
    "id": "b01",
@@ -253,6 +257,96 @@
    "status": "done",
    "collected": true,
    "commit": "a180abd4b56889b9b119d8b42d8b327e75040258",
+   "stop": null,
+   "snapshot": null
+  },
+  {
+   "id": "b17",
+   "step": 2,
+   "pass": 1,
+   "variant": "V1",
+   "rounds": [
+    "T0025"
+   ],
+   "rerun_of": null,
+   "status": "running",
+   "collected": false,
+   "commit": null,
+   "stop": null,
+   "snapshot": null
+  },
+  {
+   "id": "b18",
+   "step": 2,
+   "pass": 1,
+   "variant": "V5",
+   "rounds": [
+    "T0026"
+   ],
+   "rerun_of": null,
+   "status": "pending",
+   "collected": false,
+   "commit": null,
+   "stop": null,
+   "snapshot": null
+  },
+  {
+   "id": "b19",
+   "step": 2,
+   "pass": 1,
+   "variant": "V8",
+   "rounds": [
+    "T0027"
+   ],
+   "rerun_of": null,
+   "status": "pending",
+   "collected": false,
+   "commit": null,
+   "stop": null,
+   "snapshot": null
+  },
+  {
+   "id": "b20",
+   "step": 2,
+   "pass": 2,
+   "variant": "V8",
+   "rounds": [
+    "T0028"
+   ],
+   "rerun_of": null,
+   "status": "pending",
+   "collected": false,
+   "commit": null,
+   "stop": null,
+   "snapshot": null
+  },
+  {
+   "id": "b21",
+   "step": 2,
+   "pass": 2,
+   "variant": "V5",
+   "rounds": [
+    "T0029"
+   ],
+   "rerun_of": null,
+   "status": "pending",
+   "collected": false,
+   "commit": null,
+   "stop": null,
+   "snapshot": null
+  },
+  {
+   "id": "b22",
+   "step": 2,
+   "pass": 2,
+   "variant": "V1",
+   "rounds": [
+    "T0030"
+   ],
+   "rerun_of": null,
+   "status": "pending",
+   "collected": false,
+   "commit": null,
    "stop": null,
    "snapshot": null
   }
