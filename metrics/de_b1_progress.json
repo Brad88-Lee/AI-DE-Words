@@ -2,7 +2,7 @@
  "plan_sha256": "d864377581e269e85cb0d1609866fbef4c4875e9d2ba6622b4710daf4f213fdb",
  "sample_sha256": "f95e71f77d56cbdd36b88e15137815c5bafbe2ac43c1e3e7e4fb7e6b0c79b9e7",
  "phase": "step1",
- "current": "b08",
+ "current": "b09",
  "halted": false,
  "halt_reason": null,
  "void_streak": 0,
@@ -126,9 +126,9 @@
     "T0012"
    ],
    "rerun_of": null,
-   "status": "running",
-   "collected": false,
-   "commit": null,
+   "status": "done",
+   "collected": true,
+   "commit": "b7ccda4c99ce53c0c8c68834973e17b672d26bc5",
    "stop": null,
    "snapshot": null
   },
@@ -141,7 +141,7 @@
     "T0013"
    ],
    "rerun_of": null,
-   "status": "pending",
+   "status": "running",
    "collected": false,
    "commit": null,
    "stop": null,
