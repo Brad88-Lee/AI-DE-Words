@@ -1,0 +1,786 @@
+{
+  "batch": "T0029",
+  "checked": 100,
+  "reviewed": [
+    "Haltestelle",
+    "einfallen",
+    "Sekretär",
+    "Fremdsprache",
+    "Babysitter",
+    "Infektion",
+    "Platz",
+    "-mal",
+    "anhaben",
+    "berechnen",
+    "Interesse",
+    "Parfüm",
+    "ähnlich",
+    "Zahlung",
+    "donnern",
+    "national",
+    "aussuchen",
+    "dagegen sein",
+    "Fest",
+    "Schirm",
+    "weder … noch",
+    "schweigen",
+    "Fortschritt",
+    "nähern",
+    "Straßenbahn",
+    "bitte",
+    "regeln",
+    "gebrauchen",
+    "verabschieden",
+    "Apotheke",
+    "Heft",
+    "zweiteilig",
+    "unsympathisch",
+    "Wohnort",
+    "Backofen",
+    "Teilnehmer",
+    "zustimmen",
+    "Handtuch",
+    "ansprechen",
+    "Krankenhaus",
+    "zurück-",
+    "Fan",
+    "dauernd",
+    "beschließen",
+    "Nebel",
+    "auseinander",
+    "Bankleitzahl",
+    "Kuli",
+    "Netz",
+    "Rad",
+    "Abonnement",
+    "gemeinschaftlich",
+    "abstimmen",
+    "Treppenhaus",
+    "weder",
+    "beweisen",
+    "überzeugen",
+    "nachdenken",
+    "Geldautomat",
+    "Schnupfen",
+    "mithilfe",
+    "Stau",
+    "Zeuge",
+    "Bedeutung",
+    "orange",
+    "behalten",
+    "medium",
+    "Abenteuer",
+    "produzieren",
+    "Aufforderung",
+    "Schild",
+    "genauso … wie",
+    "Wecker",
+    "Briefkasten",
+    "Motorroller",
+    "Klasse",
+    "steigen",
+    "aufwachen",
+    "Flur",
+    "Täter",
+    "ein Buch schreiben",
+    "Tierpark",
+    "Pferd",
+    "selbstständig",
+    "Entlassung",
+    "Neffe",
+    "Arbeitsplatz",
+    "sinken",
+    "verteilen",
+    "Grenze",
+    "vieles",
+    "Frisur",
+    "Anfang",
+    "Händler",
+    "Einkaufszentrum",
+    "Skateboard fahren",
+    "umarmen",
+    "irren",
+    "Zahnbürste",
+    "ungeduldig"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Haltestelle",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "（公車、電車等）停靠站"
+      ],
+      "reason": "Haltestelle 指停靠地點，「站牌」則是標示該地點的牌子。"
+    },
+    {
+      "word": "einfallen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "想起",
+        "突然想到"
+      ],
+      "reason": "突然浮現的可以是任何念頭或資訊，「想到（點子）」過度限制了用法。"
+    },
+    {
+      "word": "einfallen",
+      "path": "senses[0].gov",
+      "type": "gov_wrong",
+      "severity": "medium",
+      "fix": "+ Dat",
+      "reason": "想到的人在德語句中用第三格，如 jemandem fällt etwas ein。"
+    },
+    {
+      "word": "Platz",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "位子",
+            "空間"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Plätze"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "廣場"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Plätze"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "名次"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Plätze"
+        }
+      ],
+      "reason": "可用空間、公共廣場和競賽名次指不同概念，應各立義項。"
+    },
+    {
+      "word": "anhaben",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "穿著"
+          ],
+          "forms": {
+            "pres3": "hat an",
+            "pret": "hatte an",
+            "perf": "hat angehabt"
+          },
+          "sep": "an"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "開著（燈、電器）"
+          ],
+          "forms": {
+            "pres3": "hat an",
+            "pret": "hatte an",
+            "perf": "hat angehabt"
+          },
+          "sep": "an"
+        }
+      ],
+      "reason": "穿著衣物與電器處於開啟狀態各自表示不同用法。"
+    },
+    {
+      "word": "berechnen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "計算",
+        "收取費用"
+      ],
+      "reason": "「費用」是此常用義的受詞，直接寫作「收取費用」較清楚。"
+    },
+    {
+      "word": "Zahlung",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "付款",
+        "款項"
+      ],
+      "reason": "「付款」已涵蓋支付行為，而 eine Zahlung erhalten 中的 Zahlung 指收到的款項。"
+    },
+    {
+      "word": "donnern",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "打雷",
+            "轟隆作響"
+          ],
+          "forms": {
+            "pres3": "donnert",
+            "pret": "donnerte",
+            "perf": "hat gedonnert"
+          },
+          "note": "表示打雷時，主詞用 es，例如 Es donnert."
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "轟隆隆地駛過"
+          ],
+          "forms": {
+            "pres3": "donnert",
+            "pret": "donnerte",
+            "perf": "ist gedonnert"
+          },
+          "note": "可指車輛發出轟隆聲駛過。"
+        }
+      ],
+      "reason": "表示轟隆聲響用 haben，表示轟隆隆地駛過則用 sein。"
+    },
+    {
+      "word": "donnern",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "🌩️ 也常用來表示閃電，和表示雷聲的第一義容易混淆。"
+    },
+    {
+      "word": "donnern",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "thunderstorm",
+      "reason": "thunder 指聲音，thunderstorm 能指向有雷聲的具體天氣場景。"
+    },
+    {
+      "word": "Schirm",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "雨傘",
+        "遮陽傘"
+      ],
+      "reason": "「傘」已包含雨傘，可明列常見的遮陽傘用法，使兩個釋義各有重點。"
+    },
+    {
+      "word": "schweigen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "保持沉默"
+      ],
+      "reason": "「沉默」與「不說話」在這個義項重複，使用動詞詞組「保持沉默」即可。"
+    },
+    {
+      "word": "nähern",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "接近"
+      ],
+      "reason": "「接近」與「靠近」在這個義項同義。"
+    },
+    {
+      "word": "verabschieden",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "道別"
+          ],
+          "forms": {
+            "pres3": "verabschiedet",
+            "pret": "verabschiedete",
+            "perf": "hat verabschiedet"
+          },
+          "refl": "akk",
+          "gov": "von + Dat"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "送別（某人）"
+          ],
+          "forms": {
+            "pres3": "verabschiedet",
+            "pret": "verabschiedete",
+            "perf": "hat verabschiedet"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "通過（法案）"
+          ],
+          "forms": {
+            "pres3": "verabschiedet",
+            "pret": "verabschiedete",
+            "perf": "hat verabschiedet"
+          }
+        }
+      ],
+      "reason": "「通過法案」應從「送別」拆出，反身義的「告別」與「道別」可精簡成一項。"
+    },
+    {
+      "word": "verabschieden",
+      "path": "topics",
+      "type": "topics_bad",
+      "severity": "medium",
+      "fix": [
+        "家庭與人際",
+        "社會與法律"
+      ],
+      "reason": "通過法案是常用的立法義，適合加列「社會與法律」。"
+    },
+    {
+      "word": "Heft",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "筆記本",
+        "小冊子",
+        "（雜誌的）一期"
+      ],
+      "reason": "das nächste Heft 的 Heft 也常指雜誌的一期。"
+    },
+    {
+      "word": "unsympathisch",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "不討人喜歡的"
+      ],
+      "reason": "兩個中文都指讓人沒有好感，合為一項也可避免將語氣理解得過強。"
+    },
+    {
+      "word": "ansprechen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "向（某人）搭話",
+            "提起（話題）"
+          ],
+          "forms": {
+            "pres3": "spricht an",
+            "pret": "sprach an",
+            "perf": "hat angesprochen"
+          },
+          "sep": "an"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "吸引（某人）"
+          ],
+          "forms": {
+            "pres3": "spricht an",
+            "pret": "sprach an",
+            "perf": "hat angesprochen"
+          },
+          "sep": "an"
+        }
+      ],
+      "reason": "搭話或提起話題屬說話用法，引起興趣是另一個義項。"
+    },
+    {
+      "word": "Fan",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "粉絲（如球迷、影迷）"
+      ],
+      "reason": "「粉絲」和「迷」指同一類人，可用例子補足語境。"
+    },
+    {
+      "word": "Fan",
+      "path": "topics",
+      "type": "topics_bad",
+      "severity": "medium",
+      "fix": [
+        "運動與休閒",
+        "藝術與文化"
+      ],
+      "reason": "影迷和歌迷也是 Fan 的常見所指，適合加列「藝術與文化」。"
+    },
+    {
+      "word": "dauernd",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "持續不斷的",
+        "反覆發生的"
+      ],
+      "reason": "「老是」是副詞譯法，形容詞義可寫成「反覆發生的」。"
+    },
+    {
+      "word": "Bankleitzahl",
+      "path": "senses[0].parts",
+      "type": "parts_wrong",
+      "severity": "medium",
+      "fix": [
+        "Bank",
+        "Leitzahl"
+      ],
+      "reason": "Bankleitzahl 由 Bank 和已可獨立使用的 Leitzahl 組成。"
+    },
+    {
+      "word": "Bankleitzahl",
+      "path": "senses[0].parts_form",
+      "type": "parts_wrong",
+      "severity": "medium",
+      "fix": [
+        "Bank",
+        "leitzahl"
+      ],
+      "reason": "將 Bank 與 leitzahl 分段，才能與直接的兩個組成詞一一對應。"
+    },
+    {
+      "word": "Kuli",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "🖊️ 也常代表一般的筆或書寫，無法明確指原子筆。"
+    },
+    {
+      "word": "Netz",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "網"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Netze"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "網路"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Netze"
+        }
+      ],
+      "reason": "實體的網和電腦或通訊網路指不同概念。"
+    },
+    {
+      "word": "Netz",
+      "path": "topics",
+      "type": "topics_bad",
+      "severity": "medium",
+      "fix": [
+        "日常生活",
+        "科技與網路"
+      ],
+      "reason": "第一義是實體的網，「科技與網路」適合放在實體用法之後。"
+    },
+    {
+      "word": "Abonnement",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "定期訂閱方案",
+        "定期票券"
+      ],
+      "reason": "Abonnement 指一段期間的訂閱安排或票券，「訂購」也可能指單次購買。"
+    },
+    {
+      "word": "abstimmen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "表決",
+            "投票"
+          ],
+          "forms": {
+            "pres3": "stimmt ab",
+            "pret": "stimmte ab",
+            "perf": "hat abgestimmt"
+          },
+          "sep": "ab",
+          "gov": "über + Akk"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "使配合"
+          ],
+          "forms": {
+            "pres3": "stimmt ab",
+            "pret": "stimmte ab",
+            "perf": "hat abgestimmt"
+          },
+          "sep": "ab",
+          "gov": "auf + Akk"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "和（某人）協調"
+          ],
+          "forms": {
+            "pres3": "stimmt ab",
+            "pret": "stimmte ab",
+            "perf": "hat abgestimmt"
+          },
+          "sep": "ab",
+          "gov": "mit + Dat",
+          "refl": "akk"
+        }
+      ],
+      "reason": "讓事物符合某項需求用 auf，和某人互相協調則常用 sich mit jemandem abstimmen。"
+    },
+    {
+      "word": "Schnupfen",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "鼻炎（如感冒引起的流鼻水、鼻塞）"
+      ],
+      "reason": "Schnupfen 專指鼻炎或鼻部症狀，「（鼻）感冒」容易讓人誤解為一般感冒。"
+    },
+    {
+      "word": "orange",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "🟧 也常用來當方形色塊或分類標記，聯想不限於橘色本身。"
+    },
+    {
+      "word": "behalten",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "留著",
+        "記住"
+      ],
+      "reason": "「保留」與「留著」在這裡都是把東西留下，保留一個即可。"
+    },
+    {
+      "word": "medium",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "（牛排等）五分熟的"
+      ],
+      "reason": "德語餐飲用語 medium 表示烹調熟度，衣物尺寸的英文標籤 Medium 並非此德語詞條的常用義。"
+    },
+    {
+      "word": "Aufforderung",
+      "path": "senses[0].gov",
+      "type": "gov_wrong",
+      "severity": "medium",
+      "fix": "zu + Dat",
+      "reason": "Aufforderung 常用 zu 接第三格，像 Aufforderung zur Zahlung 表示要求付款。"
+    },
+    {
+      "word": "Schild",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "牌子（如招牌、告示牌）",
+            "標誌",
+            "標籤"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Schilder"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "盾牌"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Schilde"
+        }
+      ],
+      "reason": "盾牌用陽性及另一個複數 Schilde，適合自中性牌子義拆出。"
+    },
+    {
+      "word": "genauso … wie",
+      "path": "senses",
+      "type": "pos_wrong",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "phr.",
+          "zh": [
+            "和…一樣"
+          ]
+        }
+      ],
+      "reason": "整個詞條是由不變化成分組成的固定比較句型，依多字詞條規則用 phr.。"
+    },
+    {
+      "word": "Briefkasten",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "📫 的上舉旗標也常表示有待寄信件，容易讓人聯想到郵件狀態。"
+    },
+    {
+      "word": "Motorroller",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "速克達（機車的一種）"
+      ],
+      "reason": "Motorroller 只指速克達這種車型，「機車」作為獨立釋義會涵蓋其他車型。"
+    },
+    {
+      "word": "Motorroller",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "motor scooter",
+      "reason": "scooter 也可指滑板車，加上 motor 才能指向速克達。"
+    },
+    {
+      "word": "steigen",
+      "path": "senses[1].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "登上（山、車等）"
+      ],
+      "reason": "「登上」和「爬上」在這個義項重疊，合併時可直接標明常見的登山和上車用法。"
+    },
+    {
+      "word": "Täter",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "犯案者",
+        "行為人"
+      ],
+      "reason": "「犯人」也會讓人聯想到正在服刑的人，用「犯案者」可明確指出實施犯罪的人。"
+    },
+    {
+      "word": "Entlassung",
+      "path": "topics",
+      "type": "topics_bad",
+      "severity": "medium",
+      "fix": [
+        "工作與商業",
+        "健康與身體",
+        "社會與法律"
+      ],
+      "reason": "出院和釋放也是常見意思，應列入醫療與法律相關分類。"
+    },
+    {
+      "word": "irren",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "弄錯"
+          ],
+          "forms": {
+            "pres3": "irrt",
+            "pret": "irrte",
+            "perf": "hat geirrt"
+          },
+          "refl": "akk",
+          "refl_optional": true
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "漫無目的地走動"
+          ],
+          "forms": {
+            "pres3": "irrt",
+            "pret": "irrte",
+            "perf": "ist geirrt"
+          }
+        }
+      ],
+      "reason": "表示弄錯時反身代名詞可省略，表示漫無目的地走動則用 sein 構成完成式。"
+    },
+    {
+      "word": "ungeduldig",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "不耐煩的"
+      ],
+      "reason": "「不耐煩的」和「沒耐心的」在此義項重複，保留一項即可。"
+    }
+  ]
+}
