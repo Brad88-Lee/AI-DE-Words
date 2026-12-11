@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "round": "T0007",
+ "round": "T0008",
  "last_round": "T0008",
  "stage": "A",
  "status": "waiting",
@@ -11,13 +11,13 @@
  "last_failure_report": null,
  "last_error_signature": null,
  "last_fail_class": null,
- "stage_started_at": "2026-12-11T08:36:35+08:00",
- "deadline_at": "2026-12-11T11:36:35+08:00",
+ "stage_started_at": "2026-12-11T08:38:22+08:00",
+ "deadline_at": "2026-12-11T11:38:22+08:00",
  "pause_level": 0,
  "pause_reason": null,
  "paused_until": null,
  "held_pr": null,
- "daily_dispatch": 7,
+ "daily_dispatch": 8,
  "daily_date": "2026-12-11",
  "round_ctx": {
   "max_attempt": {
@@ -25,8 +25,8 @@
   }
  },
  "round_stats": {
-  "started_at": "2026-12-11T08:36:35+08:00",
-  "timer_from": "2026-12-11T08:36:35+08:00",
+  "started_at": "2026-12-11T08:38:22+08:00",
+  "timer_from": "2026-12-11T08:38:22+08:00",
   "dispatches": 1,
   "words": null,
   "dispatch": {
@@ -40,7 +40,7 @@
    "C": 0
   },
   "began": {
-   "A": "2026-12-11T08:36:35+08:00",
+   "A": "2026-12-11T08:38:22+08:00",
    "B": null,
    "C": null
   },
@@ -63,5 +63,5 @@
  },
  "open_issue": null,
  "last_ok_round": null,
- "updated_at": "2026-12-11T08:36:35+08:00"
+ "updated_at": "2026-12-11T08:38:22+08:00"
 }
