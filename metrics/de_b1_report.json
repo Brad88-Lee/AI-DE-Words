@@ -1,0 +1,483 @@
+{
+ "plan_sha256": "d864377581e269e85cb0d1609866fbef4c4875e9d2ba6622b4710daf4f213fdb",
+ "sample_sha256": "f95e71f77d56cbdd36b88e15137815c5bafbe2ac43c1e3e7e4fb7e6b0c79b9e7",
+ "phase": "finished",
+ "finalists": [
+  "V1",
+  "V5",
+  "V8"
+ ],
+ "note": "沒有答案檔：沒有分數與名次",
+ "batches": [
+  {
+   "id": "b01",
+   "step": 1,
+   "pass": 1,
+   "variant": "V1",
+   "rounds": [
+    "T0001"
+   ],
+   "status": "done",
+   "rerun_of": null,
+   "dispatch": [
+    1,
+    0,
+    0
+   ],
+   "sec": [
+    210.0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "b02",
+   "step": 1,
+   "pass": 1,
+   "variant": "V2",
+   "rounds": [
+    "T0002"
+   ],
+   "status": "done",
+   "rerun_of": null,
+   "dispatch": [
+    1,
+    0,
+    0
+   ],
+   "sec": [
+    162.0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "b03",
+   "step": 1,
+   "pass": 1,
+   "variant": "V3",
+   "rounds": [
+    "T0003",
+    "T0004"
+   ],
+   "status": "done",
+   "rerun_of": null,
+   "dispatch": [
+    2,
+    0,
+    0
+   ],
+   "sec": [
+    302.0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "b04",
+   "step": 1,
+   "pass": 1,
+   "variant": "V4",
+   "rounds": [
+    "T0005",
+    "T0006",
+    "T0007",
+    "T0008"
+   ],
+   "status": "done",
+   "rerun_of": null,
+   "dispatch": [
+    4,
+    0,
+    0
+   ],
+   "sec": [
+    399.0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "b05",
+   "step": 1,
+   "pass": 1,
+   "variant": "V5",
+   "rounds": [
+    "T0009"
+   ],
+   "status": "done",
+   "rerun_of": null,
+   "dispatch": [
+    1,
+    0,
+    0
+   ],
+   "sec": [
+    236.0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "b06",
+   "step": 1,
+   "pass": 1,
+   "variant": "V6",
+   "rounds": [
+    "T0010"
+   ],
+   "status": "done",
+   "rerun_of": null,
+   "dispatch": [
+    1,
+    0,
+    0
+   ],
+   "sec": [
+    238.0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "b07",
+   "step": 1,
+   "pass": 1,
+   "variant": "V7",
+   "rounds": [
+    "T0011"
+   ],
+   "status": "done",
+   "rerun_of": null,
+   "dispatch": [
+    1,
+    0,
+    0
+   ],
+   "sec": [
+    773.0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "b08",
+   "step": 1,
+   "pass": 1,
+   "variant": "V8",
+   "rounds": [
+    "T0012"
+   ],
+   "status": "done",
+   "rerun_of": null,
+   "dispatch": [
+    1,
+    0,
+    0
+   ],
+   "sec": [
+    385.0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "b09",
+   "step": 1,
+   "pass": 2,
+   "variant": "V8",
+   "rounds": [
+    "T0013"
+   ],
+   "status": "done",
+   "rerun_of": null,
+   "dispatch": [
+    1,
+    0,
+    0
+   ],
+   "sec": [
+    398.0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "b10",
+   "step": 1,
+   "pass": 2,
+   "variant": "V7",
+   "rounds": [
+    "T0014"
+   ],
+   "status": "done",
+   "rerun_of": null,
+   "dispatch": [
+    1,
+    0,
+    0
+   ],
+   "sec": [
+    674.0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "b11",
+   "step": 1,
+   "pass": 2,
+   "variant": "V6",
+   "rounds": [
+    "T0015"
+   ],
+   "status": "done",
+   "rerun_of": null,
+   "dispatch": [
+    1,
+    0,
+    0
+   ],
+   "sec": [
+    328.0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "b12",
+   "step": 1,
+   "pass": 2,
+   "variant": "V5",
+   "rounds": [
+    "T0016"
+   ],
+   "status": "done",
+   "rerun_of": null,
+   "dispatch": [
+    1,
+    0,
+    0
+   ],
+   "sec": [
+    192.0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "b13",
+   "step": 1,
+   "pass": 2,
+   "variant": "V4",
+   "rounds": [
+    "T0017",
+    "T0018",
+    "T0019",
+    "T0020"
+   ],
+   "status": "done",
+   "rerun_of": null,
+   "dispatch": [
+    4,
+    0,
+    0
+   ],
+   "sec": [
+    386.0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "b14",
+   "step": 1,
+   "pass": 2,
+   "variant": "V3",
+   "rounds": [
+    "T0021",
+    "T0022"
+   ],
+   "status": "done",
+   "rerun_of": null,
+   "dispatch": [
+    2,
+    0,
+    0
+   ],
+   "sec": [
+    279.0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "b15",
+   "step": 1,
+   "pass": 2,
+   "variant": "V2",
+   "rounds": [
+    "T0023"
+   ],
+   "status": "done",
+   "rerun_of": null,
+   "dispatch": [
+    1,
+    0,
+    0
+   ],
+   "sec": [
+    195.0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "b16",
+   "step": 1,
+   "pass": 2,
+   "variant": "V1",
+   "rounds": [
+    "T0024"
+   ],
+   "status": "done",
+   "rerun_of": null,
+   "dispatch": [
+    1,
+    0,
+    0
+   ],
+   "sec": [
+    182.0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "b17",
+   "step": 2,
+   "pass": 1,
+   "variant": "V1",
+   "rounds": [
+    "T0025"
+   ],
+   "status": "done",
+   "rerun_of": null,
+   "dispatch": [
+    1,
+    1,
+    1
+   ],
+   "sec": [
+    208.0,
+    1249.0,
+    106.0
+   ]
+  },
+  {
+   "id": "b18",
+   "step": 2,
+   "pass": 1,
+   "variant": "V5",
+   "rounds": [
+    "T0026"
+   ],
+   "status": "done",
+   "rerun_of": null,
+   "dispatch": [
+    1,
+    1,
+    1
+   ],
+   "sec": [
+    180.0,
+    3924.0,
+    113.0
+   ]
+  },
+  {
+   "id": "b19",
+   "step": 2,
+   "pass": 1,
+   "variant": "V8",
+   "rounds": [
+    "T0027"
+   ],
+   "status": "done",
+   "rerun_of": null,
+   "dispatch": [
+    1,
+    1,
+    1
+   ],
+   "sec": [
+    366.0,
+    2619.0,
+    300.0
+   ]
+  },
+  {
+   "id": "b20",
+   "step": 2,
+   "pass": 2,
+   "variant": "V8",
+   "rounds": [
+    "T0028"
+   ],
+   "status": "done",
+   "rerun_of": null,
+   "dispatch": [
+    1,
+    1,
+    1
+   ],
+   "sec": [
+    229.0,
+    3193.0,
+    304.0
+   ]
+  },
+  {
+   "id": "b21",
+   "step": 2,
+   "pass": 2,
+   "variant": "V5",
+   "rounds": [
+    "T0029"
+   ],
+   "status": "done",
+   "rerun_of": null,
+   "dispatch": [
+    1,
+    1,
+    1
+   ],
+   "sec": [
+    195.0,
+    3111.0,
+    119.0
+   ]
+  },
+  {
+   "id": "b22",
+   "step": 2,
+   "pass": 2,
+   "variant": "V1",
+   "rounds": [
+    "T0030"
+   ],
+   "status": "done",
+   "rerun_of": null,
+   "dispatch": [
+    1,
+    1,
+    1
+   ],
+   "sec": [
+    208.0,
+    3020.0,
+    97.0
+   ]
+  }
+ ]
+}
