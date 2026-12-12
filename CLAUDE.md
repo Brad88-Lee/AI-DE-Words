@@ -38,6 +38,7 @@
 5. 做不完也要開 PR，不要靜靜結束（第 7 點的情況除外）；回報檔的 `GATE` 照 prompt 寫的寫。
 6. 重作（`attempt` 變大、`last_failure_report` 有值）時，從最新的 `main` 開始、開新的 PR；被拒絕過的 PR 不會再被看。
 7. 開 PR 之前再確認一次派工：`git fetch --no-tags origin refs/heads/main`，再 `git show FETCH_HEAD:state.json`。`round`、`stage`、`attempt` 有任何一個和開工時讀到的不同，或 `status` 不是 `waiting`：這一次派工已經結束，停下、不開 PR；新的派工會另外叫執行來做。
+8. **開了 PR 之後，這一次執行就結束**：不再推送到這個分支、不另開 PR，也不更正已經交付的檔（回報檔寫錯也一樣）。PR 還開著時再推，會變成另一版交付；總管收下並刪掉分支之後再推，只會把分支重新建出來，內容進不了 `main`。兩種都不要做。要更正的事寫在最後的回覆裡；重作照第 6 點，由新的派工另開 PR。
 
 ## 四、不要做的事
 
