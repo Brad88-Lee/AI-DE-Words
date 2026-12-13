@@ -1,0 +1,599 @@
+{
+  "batch": "W0001",
+  "checked": 100,
+  "reviewed": [
+    "ab",
+    "aber",
+    "abfahren",
+    "Abfahrt",
+    "abfliegen",
+    "Abflug",
+    "abgeben",
+    "abholen",
+    "Absender",
+    "Achtung",
+    "Adresse",
+    "alle",
+    "allein",
+    "also",
+    "alt",
+    "Alter",
+    "an",
+    "an sein",
+    "anbieten",
+    "andere",
+    "Anfang",
+    "anfangen",
+    "Angebot",
+    "anklicken",
+    "ankommen",
+    "ankreuzen",
+    "Ankunft",
+    "anmachen",
+    "anmelden",
+    "Anmeldung",
+    "Anrede",
+    "Anruf",
+    "Anrufbeantworter",
+    "anrufen",
+    "Ansage",
+    "Anschluss",
+    "Antwort",
+    "antworten",
+    "Anzeige",
+    "anziehen",
+    "Apartment",
+    "Apfel",
+    "Appetit",
+    "Arbeit",
+    "arbeiten",
+    "arbeitslos",
+    "Arbeitsplatz",
+    "Arm",
+    "Arzt",
+    "auch",
+    "auf",
+    "auf sein",
+    "Aufgabe",
+    "aufhören",
+    "aufstehen",
+    "Aufzug",
+    "Auge",
+    "aus",
+    "aus sein",
+    "Ausflug",
+    "ausfüllen",
+    "Ausgang",
+    "Auskunft",
+    "Ausland",
+    "Ausländer",
+    "ausländisch",
+    "ausmachen",
+    "Aussage",
+    "aussehen",
+    "aussteigen",
+    "Ausweis",
+    "ausziehen",
+    "Auto",
+    "Autobahn",
+    "Automat",
+    "automatisch",
+    "Baby",
+    "Bäckerei",
+    "Bad",
+    "baden",
+    "Bahn",
+    "Bahnhof",
+    "Bahnsteig",
+    "bald",
+    "Balkon",
+    "Banane",
+    "Bank",
+    "bar",
+    "Bauch",
+    "Baum",
+    "Beamte",
+    "bedeuten",
+    "beginnen",
+    "bei",
+    "beide",
+    "Bein",
+    "Beispiel",
+    "bekannt",
+    "Bekannte",
+    "bekommen"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "ab",
+      "path": "senses[0].case",
+      "type": "case_wrong",
+      "severity": "high",
+      "fix": [
+        "Akk",
+        "Dat"
+      ],
+      "reason": "ab 通常接第三格，但在 ab nächsten Montag 這類無冠詞的時間片語也可接第四格。"
+    },
+    {
+      "word": "ab",
+      "path": "senses[1].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "（班車）出發",
+        "（鈕扣等）已脫落"
+      ],
+      "reason": "表示鈕扣的 ab 描述已經脫落的狀態。"
+    },
+    {
+      "word": "aber",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "但是"
+      ],
+      "reason": "三種譯法在此都表示相同的轉折。"
+    },
+    {
+      "word": "Abfahrt",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "departing train",
+      "reason": "出發看板顯示班次資訊，離站的列車才呈現這個詞指的發車。"
+    },
+    {
+      "word": "Achtung",
+      "path": "senses[1].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "尊重",
+        "敬意"
+      ],
+      "reason": "名詞在 Achtung vor jemandem 等搭配指對人的尊重或敬意。"
+    },
+    {
+      "word": "allein",
+      "path": "senses",
+      "type": "pos_wrong",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "adv.",
+          "zh": [
+            "獨自",
+            "僅僅"
+          ]
+        }
+      ],
+      "reason": "表示獨自與表示僅僅的 allein 在這些常見用法中都是副詞。"
+    },
+    {
+      "word": "allein",
+      "path": "topics",
+      "type": "topics_bad",
+      "severity": "low",
+      "fix": [
+        "抽象概念與其他"
+      ],
+      "reason": "獨自與僅僅都是通用的副詞義，沒有特定的生活主題。"
+    },
+    {
+      "word": "an",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "在…旁",
+        "貼著…",
+        "到…（旁）",
+        "在（某日或時段）"
+      ],
+      "reason": "an 的空間義可表示直接接觸，如 an der Wand，而一般的靠近容易被誤解為只在附近。"
+    },
+    {
+      "word": "Angebot",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "優惠",
+        "提議",
+        "供應品項",
+        "報價"
+      ],
+      "reason": "Angebot 在 das Angebot im Laden 指店裡供應的品項。"
+    },
+    {
+      "word": "anklicken",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "滑鼠圖示也常代表滑鼠本身，無法明確表示點選這個動作。"
+    },
+    {
+      "word": "ankommen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "抵達"
+      ],
+      "reason": "抵達和到達在這個義項是同義詞。"
+    },
+    {
+      "word": "anrufen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "打電話（給某人）"
+      ],
+      "reason": "兩條譯法可用同一條表達，括號即可保留受話者。"
+    },
+    {
+      "word": "Ansage",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "廣播通知",
+        "公告"
+      ],
+      "reason": "交通情境中的 Ansage 指播出的通知，單寫廣播容易被理解為媒體或播送行為。"
+    },
+    {
+      "word": "Antwort",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "答覆",
+        "答案"
+      ],
+      "reason": "答覆清楚呈現名詞義，也能涵蓋對信件或請求的回覆。"
+    },
+    {
+      "word": "Anzeige",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "廣告",
+            "啟事"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Anzeigen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "報案",
+            "告發"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Anzeigen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "顯示",
+            "顯示裝置"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Anzeigen",
+          "note": "例如溫度顯示或車站的班次顯示"
+        }
+      ],
+      "reason": "Anzeige 也常指儀表或螢幕的顯示，和廣告、報案是不同義項。"
+    },
+    {
+      "word": "Anzeige",
+      "path": "topics",
+      "type": "topics_bad",
+      "severity": "low",
+      "fix": [
+        "工作與商業",
+        "社會與法律",
+        "科技與網路"
+      ],
+      "reason": "顯示裝置的義項也涉及科技。"
+    },
+    {
+      "word": "anziehen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "v.",
+          "forms": {
+            "pres3": "zieht an",
+            "pret": "zog an",
+            "perf": "hat angezogen"
+          },
+          "sep": "an",
+          "zh": [
+            "穿上（衣物）",
+            "替（某人）穿衣"
+          ]
+        },
+        {
+          "pos": "v.",
+          "forms": {
+            "pres3": "zieht an",
+            "pret": "zog an",
+            "perf": "hat angezogen"
+          },
+          "sep": "an",
+          "zh": [
+            "穿衣"
+          ],
+          "refl": "akk",
+          "note": "表示自己穿衣時用反身代名詞"
+        }
+      ],
+      "reason": "表示自己穿脫衣服時反身代名詞是必要成分，直接接受詞的用法應分開。"
+    },
+    {
+      "word": "anziehen",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "putting on clothes",
+      "reason": "第一個意思是穿上衣物，搜尋詞應直接呈現這個動作。"
+    },
+    {
+      "word": "Appetit",
+      "path": "senses[0].plural",
+      "type": "plural_wrong",
+      "severity": "uncertain",
+      "fix": null,
+      "reason": "日常的胃口多用單數，罕用的複數 Appetite 是否應列入仍待核實。"
+    },
+    {
+      "word": "Appetit",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "胃口"
+      ],
+      "reason": "胃口和食慾在此是同義譯法。"
+    },
+    {
+      "word": "Arbeitsplatz",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "職位",
+        "工作場所"
+      ],
+      "reason": "職位本身已包含工作的意思。"
+    },
+    {
+      "word": "auch",
+      "path": "senses[1].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "又（反問時加強語氣）"
+      ],
+      "reason": "語氣詞 auch 可用於 Was soll ich auch tun? 一類反問，真是容易讓人誤用成感嘆。"
+    },
+    {
+      "word": "auch",
+      "path": "senses[1].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "反問例句：Warum auch nicht?（又有什麼不可以？）",
+      "reason": "以反問例句可說明這個語氣詞的具體用法。"
+    },
+    {
+      "word": "auf",
+      "path": "senses[1].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "（門窗）開著",
+        "已經起床"
+      ],
+      "reason": "auf 在 schon auf sein 描述起床後的狀態，起床這個動作用 aufstehen。"
+    },
+    {
+      "word": "auf sein",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "（門窗）開著",
+        "（商店）營業中",
+        "已經起床"
+      ],
+      "reason": "商店開著是指正在營業，拆開譯法更容易對應不同主詞。"
+    },
+    {
+      "word": "Ausgang",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "出口"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Ausgänge"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "結果",
+            "結局"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Ausgänge"
+        }
+      ],
+      "reason": "der Ausgang eines Spiels 等常見用法指事情的結果，與場所的出口應分立。"
+    },
+    {
+      "word": "ausländisch",
+      "path": "topics",
+      "type": "topics_bad",
+      "severity": "low",
+      "fix": [
+        "歷史與地理"
+      ],
+      "reason": "這個義項主要描述事物的國別或來源。"
+    },
+    {
+      "word": "Ausweis",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "證件"
+      ],
+      "reason": "Ausweis 泛指證明身分或資格的證件，身分證只是其中一種。"
+    },
+    {
+      "word": "ausziehen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "v.",
+          "forms": {
+            "pres3": "zieht aus",
+            "pret": "zog aus",
+            "perf": "hat ausgezogen"
+          },
+          "sep": "aus",
+          "zh": [
+            "脫下（衣物）",
+            "替（某人）脫衣"
+          ]
+        },
+        {
+          "pos": "v.",
+          "forms": {
+            "pres3": "zieht aus",
+            "pret": "zog aus",
+            "perf": "hat ausgezogen"
+          },
+          "sep": "aus",
+          "zh": [
+            "脫衣"
+          ],
+          "refl": "akk",
+          "note": "表示自己脫衣時用反身代名詞"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "搬出（住處）"
+          ],
+          "forms": {
+            "pres3": "zieht aus",
+            "pret": "zog aus",
+            "perf": "ist ausgezogen"
+          },
+          "sep": "aus"
+        }
+      ],
+      "reason": "表示自己穿脫衣服時反身代名詞是必要成分，直接接受詞的用法應分開。"
+    },
+    {
+      "word": "Bad",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": [
+        "浴室",
+        "沐浴",
+        "浴場"
+      ],
+      "reason": "名詞義可指一次沐浴，動作用語洗澡容易與 baden 混淆。"
+    },
+    {
+      "word": "Bad",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "浴缸圖示也常指泡澡，無法單獨代表第一個意思浴室。"
+    },
+    {
+      "word": "Bahn",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "railway tracks",
+      "reason": "鐵道畫面對應首義鐵路，火車對應另一個譯義。"
+    },
+    {
+      "word": "bald",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "不久",
+        "快要"
+      ],
+      "reason": "bald 表示時間接近，單寫很快也可能被理解成速度快。"
+    },
+    {
+      "word": "bar",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": [
+        "現金形式的"
+      ],
+      "reason": "以現金是修飾付款動作的說法，形容詞義可用現金形式的表示。"
+    },
+    {
+      "word": "bar",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "定語如 bares Geld（現金），也常說 bar bezahlen（付現金）。",
+      "reason": "加入定語搭配即可看出形容詞用法並保留付款用法。"
+    },
+    {
+      "word": "beide",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "兩個都"
+      ],
+      "reason": "雙方限於兩方人或團體，通用的限定詞 beide 也適用於兩件物品。"
+    }
+  ]
+}
