@@ -1,0 +1,630 @@
+{
+  "batch": "W0028",
+  "checked": 100,
+  "reviewed": [
+    "nicht-alkoholische Getränke",
+    "Nichte",
+    "Nichtraucherzimmer",
+    "Nickname",
+    "Niederschlag",
+    "niedrig",
+    "Nigeria",
+    "Notarzt",
+    "Notaufnahme",
+    "Notfall",
+    "Notizblock",
+    "Nuss",
+    "Oberschule",
+    "Oberteil",
+    "Objekt",
+    "Obst- und Gemüseladen",
+    "Obstsalat",
+    "öffentlich-rechtlich",
+    "Öko-Wellness-Bauernhof",
+    "Olive",
+    "Online-Anmeldung",
+    "Online-Gästebuch",
+    "Oper",
+    "Operation",
+    "operieren",
+    "Organisation",
+    "Organisator",
+    "Original-Heudampfbad",
+    "Originalkostüm",
+    "österreichisch",
+    "Ostwind",
+    "Päckchen",
+    "Packung",
+    "pantomimisch",
+    "Paprika",
+    "Paprikagemüse",
+    "Paprikasuppe",
+    "Pärchen",
+    "Parkplatz",
+    "Party-Buffet",
+    "Partymeile",
+    "Pensionierung",
+    "Performance",
+    "Pfeffersalami",
+    "Pfeffersoße",
+    "Pfirsich",
+    "Pfund",
+    "Piano-Bar",
+    "Planung",
+    "Plastik- und Textilreste",
+    "Plastikflasche",
+    "Plastiktüte",
+    "Po",
+    "Podcast",
+    "Poetry Slam",
+    "Portemonnaie",
+    "Porto",
+    "Porto bezahlen",
+    "Postbote",
+    "Praktikant",
+    "Presse",
+    "pressen",
+    "Privatsender",
+    "problematisch",
+    "Produktion",
+    "Produktionshalle",
+    "Produktionskosten",
+    "Produktivität",
+    "produzieren",
+    "Prozess",
+    "Publikum",
+    "Puppentheater",
+    "quaken",
+    "Quark",
+    "Quatsch",
+    "Radiomoderator",
+    "Radiosendung",
+    "Realschule",
+    "recht",
+    "reflexiv",
+    "Regal",
+    "Regentropfen",
+    "Regie",
+    "Region",
+    "regional",
+    "Regisseur",
+    "Reifenpanne",
+    "Reiseveranstalter",
+    "reklamieren",
+    "Rente",
+    "restlos",
+    "Rinderfilet",
+    "Rodel",
+    "roh",
+    "Roman",
+    "Romantiker",
+    "Rudern",
+    "rudern",
+    "Rührei",
+    "Rumänien"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "nicht-alkoholische Getränke",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "nonalcoholic beverages",
+      "reason": "soft drinks 容易只呈現汽水等甜飲，詞條也涵蓋其他不含酒精的飲料"
+    },
+    {
+      "word": "Nickname",
+      "path": "given.plural",
+      "type": "given_doubt",
+      "severity": "medium",
+      "fix": "Nicknames",
+      "reason": "英語借詞 Nickname 的常見標準複數是 Nicknames"
+    },
+    {
+      "word": "Oberteil",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "upper body garment",
+      "reason": "top shirt 既不自然也容易限於襯衫，首義泛指各類上衣"
+    },
+    {
+      "word": "Objekt",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "物體",
+            "對象"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Objekte"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "受詞"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Objekte",
+          "note": "文法用語"
+        }
+      ],
+      "reason": "實體物件或關注對象與句法上的受詞是不同用法"
+    },
+    {
+      "word": "öffentlich-rechtlich",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "公法上的",
+        "依公法設立的"
+      ],
+      "reason": "原詞描述公法上的法律地位，公營則會讓人以為機構由政府直接經營"
+    },
+    {
+      "word": "Öko-Wellness-Bauernhof",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "eco wellness farm",
+      "reason": "farm 也可呈現一般農場，原詞特指結合生態農業與休閒養生的場所"
+    },
+    {
+      "word": "Oper",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "歌劇"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Opern"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "歌劇院"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Opern"
+        }
+      ],
+      "reason": "歌劇是表演藝術或作品，歌劇院是演出場所"
+    },
+    {
+      "word": "Oper",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "opera performance",
+      "reason": "opera 也可呈現歌劇院建築，首義是歌劇演出或作品"
+    },
+    {
+      "word": "operieren",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "surgeon operating",
+      "reason": "surgery 也可能呈現手術室本身，詞條要呈現執行手術的動作"
+    },
+    {
+      "word": "Organisation",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "組織機構"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Organisationen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "籌劃工作"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null
+        }
+      ],
+      "reason": "機構可以用複數計數，籌劃作為活動通常不可數"
+    },
+    {
+      "word": "Packung",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "包裝容器",
+        "一包或一盒"
+      ],
+      "reason": "包裝也可解讀為包裝的動作，Packung 在例句中指容器或裝成一份的量"
+    },
+    {
+      "word": "Paprika",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "甜椒"
+          ],
+          "gender": [
+            "m",
+            "f"
+          ],
+          "plural": "Paprika"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "紅椒粉"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": null
+        }
+      ],
+      "reason": "蔬菜可數且可用陰性或陽性，香料粉末義則通常用陽性單數"
+    },
+    {
+      "word": "Paprikagemüse",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "甜椒料理"
+      ],
+      "reason": "Paprikagemüse 指以甜椒為主的蔬菜料理，詞本身未限定用燉煮方式"
+    },
+    {
+      "word": "Paprikagemüse",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "cooked bell peppers",
+      "reason": "stewed peppers 只呈現燉煮這一種做法"
+    },
+    {
+      "word": "Paprikasuppe",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "bell pepper soup",
+      "reason": "pepper soup 可能被理解成以胡椒調味的湯，首義是以甜椒為主的湯"
+    },
+    {
+      "word": "Parkplatz",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "停車場"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Parkplätze",
+          "parts": [
+            "parken",
+            "Platz"
+          ],
+          "parts_form": [
+            "Park",
+            "platz"
+          ]
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "停車位"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Parkplätze",
+          "parts": [
+            "parken",
+            "Platz"
+          ],
+          "parts_form": [
+            "Park",
+            "platz"
+          ]
+        }
+      ],
+      "reason": "停車場是整處可供停車的場所，停車位則是供單輛車停放的空間"
+    },
+    {
+      "word": "Performance",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "表演"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Performances"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "表現",
+            "效能"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Performances"
+        }
+      ],
+      "reason": "舞台表演與衡量人或設備的表現和效能是不同用法"
+    },
+    {
+      "word": "Pfeffersalami",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "pepper salami",
+      "reason": "salami 沒有指明是用胡椒調味的種類"
+    },
+    {
+      "word": "Pfund",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "半公斤（德國慣用）",
+        "磅（英美制）"
+      ],
+      "reason": "德國慣用的 Pfund 等於五百公克，翻譯成英美制的磅時是不同的重量單位"
+    },
+    {
+      "word": "Pfund",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "德國慣用為 500 公克，英美制一磅約 454 公克。數字後可用 zwei Pfund",
+      "reason": "原註欠缺英美制換算，容易把半公斤和一磅當成相同重量"
+    },
+    {
+      "word": "Podcast",
+      "path": "senses[0].zh",
+      "type": "mainland_term",
+      "severity": "medium",
+      "fix": [
+        "網路隨選音訊節目"
+      ],
+      "reason": "播客較常見於中國大陸，台灣一般直接使用外語名稱或稱網路音訊節目"
+    },
+    {
+      "word": "Presse",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "新聞媒體",
+            "新聞界"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "壓製機"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Pressen"
+        }
+      ],
+      "reason": "新聞媒體是集合名詞，壓製機則是可數的機械設備"
+    },
+    {
+      "word": "Puppentheater",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "偶戲"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Puppentheater",
+          "parts": [
+            "Puppe",
+            "Theater"
+          ],
+          "parts_form": [
+            "Puppen",
+            "theater"
+          ]
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "偶戲劇場"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Puppentheater",
+          "parts": [
+            "Puppe",
+            "Theater"
+          ],
+          "parts_form": [
+            "Puppen",
+            "theater"
+          ]
+        }
+      ],
+      "reason": "表演形式和場地是不同義項，使用偶戲也可涵蓋布偶等非木製的偶"
+    },
+    {
+      "word": "Puppentheater",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "puppet show",
+      "reason": "puppet theater 也可呈現劇場建築，首義指偶戲表演"
+    },
+    {
+      "word": "Quark",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "夸克乳酪"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": null,
+          "note": "一種未熟成的乳酪"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "無稽之談"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": null,
+          "note": "口語用法"
+        }
+      ],
+      "reason": "乳酪與口語的無稽之談是兩個意思，應將原註提到的口語用法另列"
+    },
+    {
+      "word": "Quatsch",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "無稽之談",
+        "蠢事"
+      ],
+      "reason": "胡說容易被讀成說話動作，名詞義可用無稽之談表示所說的內容"
+    },
+    {
+      "word": "Regie",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": [
+        "導演工作"
+      ],
+      "reason": "執導是動詞，Regie 指在影劇製作中擔任導演的工作"
+    },
+    {
+      "word": "Reifenpanne",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "輪胎故障"
+      ],
+      "reason": "輪胎漏氣或遭刺穿也構成 Reifenpanne，爆胎不是唯一情形"
+    },
+    {
+      "word": "Reiseveranstalter",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "旅遊行程主辦業者"
+      ],
+      "reason": "旅行社也可能只代售行程，Reiseveranstalter 指實際籌辦旅遊行程的業者"
+    },
+    {
+      "word": "reklamieren",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "就瑕疵提出申訴"
+      ],
+      "reason": "顧客提出瑕疵申訴時可能希望修理或改善，不一定要求退貨或換貨"
+    },
+    {
+      "word": "roh",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "生的",
+            "未加工的"
+          ],
+          "comp": "roher",
+          "sup": "am rohesten"
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "粗暴的"
+          ],
+          "comp": "roher",
+          "sup": "am rohesten"
+        }
+      ],
+      "reason": "未煮熟或未加工是材料狀態，粗暴則形容人的行為或手段"
+    }
+  ]
+}
