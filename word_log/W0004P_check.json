@@ -1,0 +1,790 @@
+{
+ "tool": "de_pcheck",
+ "ok": true,
+ "p_check_id": "1c047363cc14873c",
+ "round": "W0004",
+ "errors": [],
+ "warns": [
+  {
+   "rule": "W6a",
+   "word": "halten",
+   "seq": 306,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w001"
+  },
+  {
+   "rule": "W6a",
+   "word": "heißen",
+   "seq": 315,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w002"
+  },
+  {
+   "rule": "W6b",
+   "word": "ihr",
+   "seq": 334,
+   "path": "senses",
+   "msg": "同時有 det. 與 pron. 義項（意思相同只立 det.，代名詞用法寫 note）",
+   "respond": true,
+   "id": "w003"
+  },
+  {
+   "rule": "W6a",
+   "word": "Information",
+   "seq": 337,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w004"
+  },
+  {
+   "rule": "W6a",
+   "word": "Karte",
+   "seq": 350,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w005"
+  },
+  {
+   "rule": "W6a",
+   "word": "Karte",
+   "seq": 350,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w006"
+  },
+  {
+   "rule": "W6a",
+   "word": "Karte",
+   "seq": 350,
+   "path": "senses[3]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w007"
+  },
+  {
+   "rule": "W6a",
+   "word": "Klasse",
+   "seq": 362,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w008"
+  },
+  {
+   "rule": "W6a",
+   "word": "kochen",
+   "seq": 365,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w009"
+  },
+  {
+   "rule": "W6a",
+   "word": "kommen",
+   "seq": 368,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w010"
+  },
+  {
+   "rule": "W6a",
+   "word": "kosten",
+   "seq": 372,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w011"
+  },
+  {
+   "rule": "W6a",
+   "word": "kriegen",
+   "seq": 375,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w012"
+  },
+  {
+   "rule": "W6a",
+   "word": "Küche",
+   "seq": 376,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w013"
+  },
+  {
+   "rule": "W1",
+   "word": "Land",
+   "seq": 387,
+   "path": "senses[1]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w014"
+  },
+  {
+   "rule": "W6a",
+   "word": "laufen",
+   "seq": 391,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w015"
+  },
+  {
+   "rule": "W6a",
+   "word": "laufen",
+   "seq": 391,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w016"
+  },
+  {
+   "rule": "W1",
+   "word": "Leben",
+   "seq": 393,
+   "path": "senses[0]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w017"
+  },
+  {
+   "rule": "W6a",
+   "word": "leicht",
+   "seq": 399,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w018"
+  }
+ ],
+ "doubts": [],
+ "issues": {
+  "counts": {
+   "applied": 51
+  },
+  "attention": []
+ },
+ "unsure": [
+  {
+   "word": "kaputt",
+   "path": "senses[0].comp",
+   "reason": "比較級 kaputter 口語可用，但也可能視為不可比較"
+  },
+  {
+   "word": "kennenlernen",
+   "path": "senses[0].sep",
+   "reason": "kennen 不是一般的可分前綴，照可分動詞處理"
+  },
+  {
+   "word": "Kugelschreiber",
+   "path": "senses[0].parts",
+   "reason": "Schreiber 不常作為獨立詞條"
+  },
+  {
+   "word": "laut",
+   "path": "senses[1].case",
+   "reason": "介系詞 laut 接屬格或與格，兩者都列"
+  }
+ ],
+ "hints_dropped": [],
+ "p_report": {
+  "tool": "de_check_word",
+  "rules_version": 2,
+  "round": "W0004",
+  "stage": "P",
+  "attempt": 1,
+  "expected": 100,
+  "got": 100,
+  "gate": "REPORT",
+  "counts": {
+   "ERROR": 0,
+   "WARN": 18,
+   "INFO": 51,
+   "respond": 18
+  },
+  "signature": "none",
+  "truncated": false,
+  "missing_ratio": 0.0,
+  "parse": {
+   "whole_ok": true,
+   "cut_tail": false,
+   "syntax_errors": 0
+  },
+  "errors": [],
+  "warns": [
+   {
+    "rule": "W6a",
+    "word": "halten",
+    "seq": 306,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "heißen",
+    "seq": 315,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6b",
+    "word": "ihr",
+    "seq": 334,
+    "path": "senses",
+    "msg": "同時有 det. 與 pron. 義項（意思相同只立 det.，代名詞用法寫 note）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Information",
+    "seq": 337,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Karte",
+    "seq": 350,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Karte",
+    "seq": 350,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Karte",
+    "seq": 350,
+    "path": "senses[3]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Klasse",
+    "seq": 362,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "kochen",
+    "seq": 365,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "kommen",
+    "seq": 368,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "kosten",
+    "seq": 372,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "kriegen",
+    "seq": 375,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Küche",
+    "seq": 376,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Land",
+    "seq": 387,
+    "path": "senses[1]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "laufen",
+    "seq": 391,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "laufen",
+    "seq": 391,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Leben",
+    "seq": 393,
+    "path": "senses[0]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "leicht",
+    "seq": 399,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   }
+  ],
+  "info": [
+   {
+    "rule": "I2",
+    "word": "haben",
+    "seq": 301,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「擁有」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Hähnchen",
+    "seq": 302,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「（烤）雞」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Halbpension",
+    "seq": 303,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「半食宿（通常含早餐與晚餐）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Halbpension",
+    "seq": 303,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「半食宿（含早餐，另含午餐或晚餐）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "hallo",
+    "seq": 305,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「嗨」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "hallo",
+    "seq": 305,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「你好」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "halten",
+    "seq": 306,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「拿著」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "halten",
+    "seq": 306,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「保持」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Heimat",
+    "seq": 313,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「家鄉」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Herd",
+    "seq": 318,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「爐子」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "herzlich",
+    "seq": 320,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「誠摯的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "holen",
+    "seq": 328,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「去拿」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "holen",
+    "seq": 328,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「去拿」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "ihr",
+    "seq": 334,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「你們（主格）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "ihr",
+    "seq": 334,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「他們的／她們的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "ja",
+    "seq": 340,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「（語氣詞）真是」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "ja",
+    "seq": 340,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「（語氣詞）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "jeder",
+    "seq": 342,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「每一個」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "jeder",
+    "seq": 342,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「各個」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Karte",
+    "seq": 350,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「撲克牌」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Karte",
+    "seq": 350,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「付款用的卡片」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Kasse",
+    "seq": 352,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「售票窗口」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "kennenlernen",
+    "seq": 356,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「認識」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Klasse",
+    "seq": 362,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「（車廂）等級」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Klasse",
+    "seq": 362,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「車廂等級」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Kleidung",
+    "seq": 363,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「衣物」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "kochen",
+    "seq": 365,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「烹飪」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "kochen",
+    "seq": 365,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「（水）沸騰」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "kochen",
+    "seq": 365,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「烹飪」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "kommen",
+    "seq": 368,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「到達」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "kosten",
+    "seq": 372,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「花費」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "kosten",
+    "seq": 372,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「花費」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "kosten",
+    "seq": 372,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「價錢為」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "kriegen",
+    "seq": 375,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「收到（口語）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "kriegen",
+    "seq": 375,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「抓到（口語）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "kriegen",
+    "seq": 375,
+    "path": "senses",
+    "msg": "zh_hints[2] 的「拿到」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Küche",
+    "seq": 376,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「菜系」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Kugelschreiber",
+    "seq": 378,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Kugel」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Kugelschreiber",
+    "seq": 378,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Schreiber」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "kurz",
+    "seq": 384,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「短暫地」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "kurz",
+    "seq": 384,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「不久之後」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Laden",
+    "seq": 386,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「店鋪」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "lange",
+    "seq": 389,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「長時間」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "langsam",
+    "seq": 390,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「慢慢地」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "laufen",
+    "seq": 391,
+    "path": "senses",
+    "msg": "zh_hints[2] 的「運行」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "laufen",
+    "seq": 391,
+    "path": "senses",
+    "msg": "zh_hints[2] 的「播放」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "ledig",
+    "seq": 396,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「單身的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "legen",
+    "seq": 397,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「放（平放）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "legen",
+    "seq": 397,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「擺放」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "leider",
+    "seq": 400,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「遺憾」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "leider",
+    "seq": 400,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「很遺憾」沒有逐字出現在任何 zh"
+   }
+  ],
+  "doubts": [],
+  "pending": [],
+  "skipped": [
+   "S12、I3（回報檔，第 ② 段）"
+  ],
+  "stats": {
+   "entries": 100,
+   "error_entries": 0,
+   "senses_avg": 1.27,
+   "meanings_avg": 1.86,
+   "w3_nodata": 2,
+   "bands": [
+    {
+     "from": 1,
+     "to": 25,
+     "got": 25,
+     "errors": 0,
+     "warns": 2
+    },
+    {
+     "from": 26,
+     "to": 50,
+     "got": 25,
+     "errors": 0,
+     "warns": 5
+    },
+    {
+     "from": 51,
+     "to": 75,
+     "got": 25,
+     "errors": 0,
+     "warns": 5
+    },
+    {
+     "from": 76,
+     "to": 100,
+     "got": 25,
+     "errors": 0,
+     "warns": 6
+    }
+   ],
+   "by_rule": {
+    "I1": 2,
+    "I2": 49,
+    "W1": 2,
+    "W6a": 15,
+    "W6b": 1
+   }
+  }
+ },
+ "signature": "none",
+ "f_preview": {
+  "counts": {
+   "ERROR": 0,
+   "WARN": 18,
+   "INFO": 51,
+   "respond": 18
+  },
+  "signature": "none"
+ }
+}
