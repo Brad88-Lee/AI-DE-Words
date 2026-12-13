@@ -1,0 +1,362 @@
+{
+ "tool": "de_pcheck",
+ "ok": true,
+ "p_check_id": "7b1743711c014e48",
+ "round": "W0013",
+ "errors": [],
+ "warns": [
+  {
+   "rule": "W6a",
+   "word": "Lager",
+   "seq": 1202,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w001"
+  },
+  {
+   "rule": "W1",
+   "word": "Lust",
+   "seq": 1234,
+   "path": "senses[0]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w002"
+  },
+  {
+   "rule": "W8a",
+   "word": "Mail",
+   "seq": 1238,
+   "path": "emoji",
+   "msg": "📧 已被「E-Mail」用過（de_used_emoji.txt）",
+   "id": "w003",
+   "respond": false
+  },
+  {
+   "rule": "W6a",
+   "word": "Marke",
+   "seq": 1246,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w004"
+  },
+  {
+   "rule": "W6a",
+   "word": "Maus",
+   "seq": 1253,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w005"
+  },
+  {
+   "rule": "W6d",
+   "word": "mehr als",
+   "seq": 1257,
+   "path": "senses",
+   "msg": "hints.pos 的 adv. 沒有出現在任何義項",
+   "respond": true,
+   "id": "w006"
+  },
+  {
+   "rule": "W6a",
+   "word": "Mist",
+   "seq": 1274,
+   "path": "senses[2]",
+   "msg": "與 senses[1] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w007"
+  }
+ ],
+ "doubts": [],
+ "issues": {
+  "counts": {
+   "applied": 30
+  },
+  "attention": []
+ },
+ "unsure": [
+  {
+   "word": "Mai",
+   "path": "senses[0].plural",
+   "reason": "Duden 標複數罕用 Maie，不確定是否該寫 null"
+  },
+  {
+   "word": "Lieblingstageszeit",
+   "path": "senses[0].parts",
+   "reason": "Tageszeit 拆成 Tag＋Zeit，也可只拆成 Lieblings-＋Tageszeit"
+  }
+ ],
+ "hints_dropped": [],
+ "p_report": {
+  "tool": "de_check_word",
+  "rules_version": 2,
+  "round": "W0013",
+  "stage": "P",
+  "attempt": 1,
+  "expected": 100,
+  "got": 100,
+  "gate": "REPORT",
+  "counts": {
+   "ERROR": 0,
+   "WARN": 7,
+   "INFO": 18,
+   "respond": 6
+  },
+  "signature": "none",
+  "truncated": false,
+  "missing_ratio": 0.0,
+  "parse": {
+   "whole_ok": true,
+   "cut_tail": false,
+   "syntax_errors": 0
+  },
+  "errors": [],
+  "warns": [
+   {
+    "rule": "W6a",
+    "word": "Lager",
+    "seq": 1202,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Lust",
+    "seq": 1234,
+    "path": "senses[0]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W8a",
+    "word": "Mail",
+    "seq": 1238,
+    "path": "emoji",
+    "msg": "📧 已被「E-Mail」用過（de_used_emoji.txt）"
+   },
+   {
+    "rule": "W6a",
+    "word": "Marke",
+    "seq": 1246,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Maus",
+    "seq": 1253,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6d",
+    "word": "mehr als",
+    "seq": 1257,
+    "path": "senses",
+    "msg": "hints.pos 的 adv. 沒有出現在任何義項",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Mist",
+    "seq": 1274,
+    "path": "senses[2]",
+    "msg": "與 senses[1] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   }
+  ],
+  "info": [
+   {
+    "rule": "I2",
+    "word": "Landschaft",
+    "seq": 1204,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「景色」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Leberknödelsuppe",
+    "seq": 1209,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Leber」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Leuchtturm",
+    "seq": 1213,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「leuchten」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Liedermacher",
+    "seq": 1228,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Macher」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "Lust",
+    "seq": 1234,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「想要某物」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Lust",
+    "seq": 1234,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「想做某事」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Luxus-Disco",
+    "seq": 1236,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Luxus」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "Mal",
+    "seq": 1240,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「回」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "mal",
+    "seq": 1241,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「（語氣詞，用於請求）一下」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "malen",
+    "seq": 1242,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「繪畫」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "malen",
+    "seq": 1242,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「繪畫」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Mantel",
+    "seq": 1245,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「外套」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Medikament",
+    "seq": 1256,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「藥品」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "meinen",
+    "seq": 1258,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「意指」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Meinung",
+    "seq": 1259,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「看法」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "melden",
+    "seq": 1260,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「舉手發言」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "modern",
+    "seq": 1284,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「新潮的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Motorrad",
+    "seq": 1293,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「機車」沒有逐字出現在任何 zh"
+   }
+  ],
+  "doubts": [],
+  "pending": [],
+  "skipped": [
+   "S12、I3（回報檔，第 ② 段）"
+  ],
+  "stats": {
+   "entries": 100,
+   "error_entries": 0,
+   "senses_avg": 1.1,
+   "meanings_avg": 1.46,
+   "w3_nodata": 4,
+   "bands": [
+    {
+     "from": 1,
+     "to": 25,
+     "got": 25,
+     "errors": 0,
+     "warns": 1
+    },
+    {
+     "from": 26,
+     "to": 50,
+     "got": 25,
+     "errors": 0,
+     "warns": 3
+    },
+    {
+     "from": 51,
+     "to": 75,
+     "got": 25,
+     "errors": 0,
+     "warns": 3
+    },
+    {
+     "from": 76,
+     "to": 100,
+     "got": 25,
+     "errors": 0,
+     "warns": 0
+    }
+   ],
+   "by_rule": {
+    "I1": 4,
+    "I2": 14,
+    "W1": 1,
+    "W6a": 4,
+    "W6d": 1,
+    "W8a": 1
+   }
+  }
+ },
+ "signature": "none",
+ "f_preview": {
+  "counts": {
+   "ERROR": 0,
+   "WARN": 7,
+   "INFO": 18,
+   "respond": 6
+  },
+  "signature": "none"
+ }
+}

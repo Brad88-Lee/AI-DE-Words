@@ -1,0 +1,457 @@
+{
+  "batch": "W0013",
+  "checked": 100,
+  "reviewed": [
+    "Kurzurlaub",
+    "Lager",
+    "Lampe",
+    "Landschaft",
+    "lange Haare",
+    "langweilig",
+    "Laptop",
+    "Laune",
+    "Leberknödelsuppe",
+    "leer",
+    "leidtun",
+    "Leine",
+    "Leuchtturm",
+    "Liebe",
+    "Lieblings-Kleidungsstück",
+    "Lieblings-T-Shirt",
+    "Lieblingsband",
+    "Lieblingsbuch",
+    "Lieblingsessen",
+    "Lieblingsfest",
+    "Lieblingsfilm",
+    "Lieblingskomponist",
+    "Lieblingstag",
+    "Lieblingstageszeit",
+    "Lieblingsviertel",
+    "Lieblingswetter",
+    "Liebster",
+    "Liedermacher",
+    "lila",
+    "Liste",
+    "Locke",
+    "lokal",
+    "Lügengeschichte",
+    "Lust",
+    "Luxemburgisch",
+    "Luxus-Disco",
+    "Mai",
+    "Mail",
+    "-mal",
+    "Mal",
+    "mal",
+    "malen",
+    "Mama",
+    "manchmal",
+    "Mantel",
+    "Marke",
+    "markieren",
+    "Markt",
+    "Marktplatz",
+    "März",
+    "maskulin",
+    "Material",
+    "Maus",
+    "Mazedonien",
+    "Mechatroniker",
+    "Medikament",
+    "mehr als",
+    "meinen",
+    "Meinung",
+    "melden",
+    "Melodie",
+    "Menge",
+    "Metall",
+    "Mexiko",
+    "mich",
+    "Milchkaffee",
+    "Million",
+    "mindestens",
+    "Mini-Projekt",
+    "minus",
+    "Minute",
+    "mir",
+    "mischen",
+    "Mist",
+    "Mitbewohner",
+    "Mittag",
+    "Mittagessen",
+    "Mittagspause",
+    "mitten",
+    "Mittwoch",
+    "Mittwochabend",
+    "Möbelhaus",
+    "möbliert",
+    "modern",
+    "modisch",
+    "Mofafahrer",
+    "Möglichkeit",
+    "Monat",
+    "Monatsmiete",
+    "Montag",
+    "Montagabend",
+    "Morgen",
+    "Motorrad",
+    "Motorrad fahren",
+    "Motorradfahrer",
+    "Müll",
+    "Müll rausbringen",
+    "Museum",
+    "Musik",
+    "Musik hören"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Kurzurlaub",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "short vacation",
+      "reason": "短期度假不限於週末"
+    },
+    {
+      "word": "Lager",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "倉庫"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Lager"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "營地"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Lager"
+        }
+      ],
+      "reason": "存放貨物的倉庫和供人駐紮的營地指不同的場所"
+    },
+    {
+      "word": "Landschaft",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "圖示也常指國家公園或戶外健行景點"
+    },
+    {
+      "word": "leidtun",
+      "path": "senses[0].gov",
+      "type": "gov_wrong",
+      "severity": "medium",
+      "fix": "+ Dat",
+      "reason": "感到抱歉或受到觸動的人在德語句子中用與格"
+    },
+    {
+      "word": "Leine",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "Hundeleine 是狗牽繩，Wäscheleine 是曬衣繩",
+      "reason": "狗牽繩可以是布帶或繩索，狗鍊容易讓人以為一定是金屬鍊"
+    },
+    {
+      "word": "Leine",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "rope",
+      "reason": "第一個意思是一般的繩子，狗牽繩只對應較窄的第二個意思"
+    },
+    {
+      "word": "Liebe",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "愛是抽象情感，愛心圖示也常表示喜歡或按讚"
+    },
+    {
+      "word": "Lieblingsessen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "最喜歡的食物"
+      ],
+      "reason": "Essen 在這裡可以指任何食物，最喜歡的菜容易被理解為只指一道菜"
+    },
+    {
+      "word": "Lieblingskomponist",
+      "path": "senses[0].fem",
+      "type": "fem_wrong",
+      "severity": "medium",
+      "fix": "Lieblingskomponistin",
+      "reason": "人物名詞有常用的陰性形 Lieblingskomponistin"
+    },
+    {
+      "word": "Liebster",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "按形容詞變化，複數有定冠詞時用 Liebsten，無冠詞時用 Liebste",
+      "reason": "原註照抄提示，補充冠詞差異可說明兩種複數形式"
+    },
+    {
+      "word": "Liedermacher",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "singer songwriter",
+      "reason": "Liedermacher 也會演唱自己的作品，songwriter 可能只呈現作詞作曲"
+    },
+    {
+      "word": "lila",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "紫色的"
+      ],
+      "reason": "淡紫色可以是這個詞指的色調，但單立為首義會把常用的紫色義誤限於淺色"
+    },
+    {
+      "word": "Liste",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "written list",
+      "reason": "清單可以是名稱或項目的列表，checklist 只指用來逐項核對的清單"
+    },
+    {
+      "word": "Locke",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "一撮捲髮"
+      ],
+      "reason": "單數 Locke 指一撮髮捲，並非指整頭頭髮的髮型"
+    },
+    {
+      "word": "Locke",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "hair curl",
+      "reason": "curly hair 通常會呈現整頭捲髮，單數詞條指一撮髮捲"
+    },
+    {
+      "word": "lokal",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "當地的",
+        "局部的"
+      ],
+      "reason": "lokal 也常指限制在一處的範圍，例如局部麻醉"
+    },
+    {
+      "word": "Lust",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "興致",
+        "意願"
+      ],
+      "reason": "原譯把 Lust 單獨譯成動詞想要，兩種動詞搭配已由例句解釋"
+    },
+    {
+      "word": "Mail",
+      "path": "senses[0].gender",
+      "type": "gender_wrong",
+      "severity": "medium",
+      "fix": [
+        "f",
+        "n"
+      ],
+      "reason": "同一個電子郵件義項除了陰性也有原註所列的區域性中性用法"
+    },
+    {
+      "word": "malen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "畫畫"
+      ],
+      "reason": "畫某物、畫畫和繪畫在這個義項重複列出同一個動作"
+    },
+    {
+      "word": "malen",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "調色盤也常表示美術整體或配色，並非專指畫畫"
+    },
+    {
+      "word": "Maus",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "老鼠"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Mäuse"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "滑鼠"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Mäuse"
+        }
+      ],
+      "reason": "動物和電腦輸入裝置指不同的事物，應各立義項"
+    },
+    {
+      "word": "Mechatroniker",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "mechatronics technician",
+      "reason": "mechanic 單獨使用時容易呈現一般維修或汽車技工，未指明機電整合"
+    },
+    {
+      "word": "mehr als",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "超過"
+      ],
+      "reason": "多於和超過在表示數量門檻時意思相同"
+    },
+    {
+      "word": "melden",
+      "path": "senses[0].zh",
+      "type": "hints_missed",
+      "severity": "medium",
+      "fix": [
+        "通報",
+        "申報",
+        "登記（某人或某事）"
+      ],
+      "reason": "原提示的登記也有非反身用法，例如登記住址，現有譯文只列了反身的報名"
+    },
+    {
+      "word": "melden",
+      "path": "senses[1].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "聯絡",
+        "回覆",
+        "舉手示意要發言",
+        "報名登記"
+      ],
+      "reason": "課堂中 sich melden 指舉手示意，當事人不一定已經開口發言"
+    },
+    {
+      "word": "Mist",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "interj.",
+          "zh": [
+            "可惡",
+            "糟糕"
+          ],
+          "note": "口語：Mist!"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "廢話",
+            "爛東西"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": null,
+          "note": "口語貶義"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "牲畜糞肥"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": null
+        }
+      ],
+      "reason": "字面義指農用的牲畜糞肥，口語貶義指廢話或差勁的東西，且胡說八道容易被理解為動詞"
+    },
+    {
+      "word": "modisch",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "時髦的"
+      ],
+      "reason": "講究穿著也可以只表示穿著整齊得體，modisch 則指符合當前時尚"
+    },
+    {
+      "word": "Morgen",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "早上是時段，morning 沒有指定可畫成圖片的具體主體"
+    },
+    {
+      "word": "Motorrad",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "摩托車"
+      ],
+      "reason": "Motorrad 涵蓋各種排氣量，重型機車容易被理解為台灣特定的車輛分類"
+    },
+    {
+      "word": "Müll",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "圖示畫的是垃圾桶，也常表示刪除，未直接呈現垃圾本身"
+    }
+  ]
+}
