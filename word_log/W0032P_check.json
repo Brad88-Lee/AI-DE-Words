@@ -1,0 +1,861 @@
+{
+ "tool": "de_pcheck",
+ "ok": true,
+ "p_check_id": "c12b1b05aa2bb441",
+ "round": "W0032",
+ "errors": [],
+ "warns": [
+  {
+   "rule": "W1",
+   "word": "abhängen",
+   "seq": 3115,
+   "path": "senses[1]",
+   "msg": "與 given 不同的欄位：forms.pret、forms.perf（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w001"
+  },
+  {
+   "rule": "W1",
+   "word": "abhängen",
+   "seq": 3115,
+   "path": "senses[2]",
+   "msg": "與 given 不同的欄位：forms.pret、forms.perf（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w002"
+  },
+  {
+   "rule": "W6a",
+   "word": "abhängen",
+   "seq": 3115,
+   "path": "senses[2]",
+   "msg": "與 senses[1] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w003"
+  },
+  {
+   "rule": "W1",
+   "word": "abheben",
+   "seq": 3117,
+   "path": "senses[1]",
+   "msg": "與 given 不同的欄位：forms.perf（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w004"
+  },
+  {
+   "rule": "W6a",
+   "word": "abheben",
+   "seq": 3117,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w005"
+  },
+  {
+   "rule": "W6a",
+   "word": "abmachen",
+   "seq": 3119,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w006"
+  },
+  {
+   "rule": "W6d",
+   "word": "absolut",
+   "seq": 3125,
+   "path": "senses",
+   "msg": "hints.pos 的 adv. 沒有出現在任何義項",
+   "respond": true,
+   "id": "w007"
+  },
+  {
+   "rule": "W6a",
+   "word": "Amt",
+   "seq": 3140,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w008"
+  },
+  {
+   "rule": "W6a",
+   "word": "Angehörige",
+   "seq": 3148,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w009"
+  },
+  {
+   "rule": "W6a",
+   "word": "Anlage",
+   "seq": 3151,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w010"
+  },
+  {
+   "rule": "W6a",
+   "word": "Anlage",
+   "seq": 3151,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w011"
+  },
+  {
+   "rule": "W6a",
+   "word": "Anlage",
+   "seq": 3151,
+   "path": "senses[3]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w012"
+  },
+  {
+   "rule": "W6a",
+   "word": "annehmen",
+   "seq": 3152,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w013"
+  },
+  {
+   "rule": "W6a",
+   "word": "anstellen",
+   "seq": 3159,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w014"
+  },
+  {
+   "rule": "W6a",
+   "word": "anstellen",
+   "seq": 3159,
+   "path": "senses[3]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w015"
+  },
+  {
+   "rule": "W6a",
+   "word": "anzeigen",
+   "seq": 3167,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w016"
+  },
+  {
+   "rule": "W6a",
+   "word": "aufführen",
+   "seq": 3177,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w017"
+  },
+  {
+   "rule": "W6a",
+   "word": "aufgeben",
+   "seq": 3178,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w018"
+  },
+  {
+   "rule": "W6a",
+   "word": "aufhalten",
+   "seq": 3179,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w019"
+  },
+  {
+   "rule": "W6a",
+   "word": "aufheben",
+   "seq": 3180,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w020"
+  },
+  {
+   "rule": "W6a",
+   "word": "aufheben",
+   "seq": 3180,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w021"
+  },
+  {
+   "rule": "W6a",
+   "word": "aufladen",
+   "seq": 3181,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w022"
+  },
+  {
+   "rule": "W6a",
+   "word": "auflösen",
+   "seq": 3182,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w023"
+  },
+  {
+   "rule": "W6a",
+   "word": "Aufnahme",
+   "seq": 3184,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w024"
+  },
+  {
+   "rule": "W6a",
+   "word": "aufnehmen",
+   "seq": 3185,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w025"
+  },
+  {
+   "rule": "W6a",
+   "word": "aufnehmen",
+   "seq": 3185,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w026"
+  },
+  {
+   "rule": "W6a",
+   "word": "aufnehmen",
+   "seq": 3185,
+   "path": "senses[3]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w027"
+  },
+  {
+   "rule": "W6a",
+   "word": "auftreten",
+   "seq": 3188,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w028"
+  },
+  {
+   "rule": "W6a",
+   "word": "Ausgabe",
+   "seq": 3193,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w029"
+  },
+  {
+   "rule": "W6a",
+   "word": "Ausgabe",
+   "seq": 3193,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w030"
+  },
+  {
+   "rule": "W6a",
+   "word": "ausrichten",
+   "seq": 3199,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w031"
+  },
+  {
+   "rule": "W6a",
+   "word": "ausschließen",
+   "seq": 3200,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w032"
+  }
+ ],
+ "doubts": [],
+ "issues": {
+  "counts": {
+   "applied": 35
+  },
+  "attention": []
+ },
+ "unsure": [
+  {
+   "word": "allgemein",
+   "path": "senses[0].comp",
+   "reason": "Duden 一般不列比較級，填 null；也有人用 allgemeiner"
+  },
+  {
+   "word": "Alltag",
+   "path": "senses[0].plural",
+   "reason": "複數 Alltage 很少用，填 null"
+  },
+  {
+   "word": "Asyl",
+   "path": "senses[0].plural",
+   "reason": "複數 Asyle 少用，填 null"
+  },
+  {
+   "word": "alltäglich",
+   "path": "senses[0].comp",
+   "reason": "比較級 alltäglicher 少用"
+  },
+  {
+   "word": "anschaffen",
+   "path": "senses[0].refl",
+   "reason": "sich (Dat) etwas anschaffen，sich 可省略"
+  },
+  {
+   "word": "zusammensitzen",
+   "path": "senses[0].forms.perf",
+   "reason": "德國北部用 hat，南德與奧地利用 ist"
+  },
+  {
+   "word": "Abonnement",
+   "path": "senses[0].note",
+   "reason": "另一個複數 Abonnemente 是否仍標準不確定"
+  }
+ ],
+ "hints_dropped": [],
+ "p_report": {
+  "tool": "de_check_word",
+  "rules_version": 2,
+  "round": "W0032",
+  "stage": "P",
+  "attempt": 1,
+  "expected": 100,
+  "got": 100,
+  "gate": "REPORT",
+  "counts": {
+   "ERROR": 0,
+   "WARN": 32,
+   "INFO": 25,
+   "respond": 32
+  },
+  "signature": "none",
+  "truncated": false,
+  "missing_ratio": 0.0,
+  "parse": {
+   "whole_ok": true,
+   "cut_tail": false,
+   "syntax_errors": 0
+  },
+  "errors": [],
+  "warns": [
+   {
+    "rule": "W1",
+    "word": "abhängen",
+    "seq": 3115,
+    "path": "senses[1]",
+    "msg": "與 given 不同的欄位：forms.pret、forms.perf（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "abhängen",
+    "seq": 3115,
+    "path": "senses[2]",
+    "msg": "與 given 不同的欄位：forms.pret、forms.perf（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "abhängen",
+    "seq": 3115,
+    "path": "senses[2]",
+    "msg": "與 senses[1] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "abheben",
+    "seq": 3117,
+    "path": "senses[1]",
+    "msg": "與 given 不同的欄位：forms.perf（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "abheben",
+    "seq": 3117,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "abmachen",
+    "seq": 3119,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6d",
+    "word": "absolut",
+    "seq": 3125,
+    "path": "senses",
+    "msg": "hints.pos 的 adv. 沒有出現在任何義項",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Amt",
+    "seq": 3140,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Angehörige",
+    "seq": 3148,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Anlage",
+    "seq": 3151,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Anlage",
+    "seq": 3151,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Anlage",
+    "seq": 3151,
+    "path": "senses[3]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "annehmen",
+    "seq": 3152,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "anstellen",
+    "seq": 3159,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "anstellen",
+    "seq": 3159,
+    "path": "senses[3]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "anzeigen",
+    "seq": 3167,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "aufführen",
+    "seq": 3177,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "aufgeben",
+    "seq": 3178,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "aufhalten",
+    "seq": 3179,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "aufheben",
+    "seq": 3180,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "aufheben",
+    "seq": 3180,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "aufladen",
+    "seq": 3181,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "auflösen",
+    "seq": 3182,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Aufnahme",
+    "seq": 3184,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "aufnehmen",
+    "seq": 3185,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "aufnehmen",
+    "seq": 3185,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "aufnehmen",
+    "seq": 3185,
+    "path": "senses[3]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "auftreten",
+    "seq": 3188,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Ausgabe",
+    "seq": 3193,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Ausgabe",
+    "seq": 3193,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "ausrichten",
+    "seq": 3199,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "ausschließen",
+    "seq": 3200,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   }
+  ],
+  "info": [
+   {
+    "rule": "I2",
+    "word": "zunehmen",
+    "seq": 3101,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「變胖」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Zwillingsgeburt",
+    "seq": 3110,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Zwilling」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Abfalleimer",
+    "seq": 3113,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Eimer」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "abheben",
+    "seq": 3117,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「提（款）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "abwärts",
+    "seq": 3127,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「往下」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "abwesend",
+    "seq": 3128,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「不在的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "aller-",
+    "seq": 3131,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「最…的（表最高級）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "allerdings",
+    "seq": 3132,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「然而」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "als ob",
+    "seq": 3136,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「彷彿」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Amt",
+    "seq": 3140,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「官署」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "anfangs",
+    "seq": 3147,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「最初」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "anschaffen",
+    "seq": 3154,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「添購」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "anschnallen",
+    "seq": 3156,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「繫上（安全帶）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "ansprechen",
+    "seq": 3157,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「攀談」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "ansprechen",
+    "seq": 3157,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「提起話題」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "anzeigen",
+    "seq": 3167,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「舉報」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "anzeigen",
+    "seq": 3167,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「（儀器或畫面）顯示」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "auffallen",
+    "seq": 3175,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「讓某人注意到」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "aufmerksam",
+    "seq": 3183,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「專心的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "aufmerksam",
+    "seq": 3183,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「注意的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "auftreten",
+    "seq": 3188,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「（問題或症狀）出現」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "aufwärts",
+    "seq": 3190,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「往上」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "ausrichten",
+    "seq": 3199,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「傳話」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "ausrichten",
+    "seq": 3199,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「舉辦慶典」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "ausschließen",
+    "seq": 3200,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「不讓參與」沒有逐字出現在任何 zh"
+   }
+  ],
+  "doubts": [],
+  "pending": [],
+  "skipped": [
+   "S12、I3（回報檔，第 ② 段）"
+  ],
+  "stats": {
+   "entries": 100,
+   "error_entries": 0,
+   "senses_avg": 1.44,
+   "meanings_avg": 2.29,
+   "w3_nodata": 1,
+   "bands": [
+    {
+     "from": 1,
+     "to": 25,
+     "got": 25,
+     "errors": 0,
+     "warns": 7
+    },
+    {
+     "from": 26,
+     "to": 50,
+     "got": 25,
+     "errors": 0,
+     "warns": 2
+    },
+    {
+     "from": 51,
+     "to": 75,
+     "got": 25,
+     "errors": 0,
+     "warns": 7
+    },
+    {
+     "from": 76,
+     "to": 100,
+     "got": 25,
+     "errors": 0,
+     "warns": 16
+    }
+   ],
+   "by_rule": {
+    "I1": 2,
+    "I2": 23,
+    "W1": 3,
+    "W6a": 28,
+    "W6d": 1
+   }
+  }
+ },
+ "signature": "none",
+ "f_preview": {
+  "counts": {
+   "ERROR": 0,
+   "WARN": 32,
+   "INFO": 25,
+   "respond": 32
+  },
+  "signature": "none"
+ }
+}

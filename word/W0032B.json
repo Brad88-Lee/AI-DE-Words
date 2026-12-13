@@ -1,0 +1,1020 @@
+{
+  "batch": "W0032",
+  "checked": 100,
+  "reviewed": [
+    "zunehmen",
+    "zurückbringen",
+    "Zusammenarbeit",
+    "zusammenpassen",
+    "zusammensitzen",
+    "Zuschauer",
+    "zustimmen",
+    "zweimal",
+    "Zwiebelsuppe",
+    "Zwillingsgeburt",
+    "Abbildung",
+    "Abenteuer",
+    "Abfalleimer",
+    "Abgase",
+    "abhängen",
+    "abhängig",
+    "abheben",
+    "ablehnen",
+    "abmachen",
+    "Abonnement",
+    "abonnieren",
+    "Abschnitt",
+    "abschreiben",
+    "Absicht",
+    "absolut",
+    "Abteilung",
+    "abwärts",
+    "abwesend",
+    "Aktion",
+    "Alarm",
+    "aller-",
+    "allerdings",
+    "allgemein",
+    "Alltag",
+    "alltäglich",
+    "als ob",
+    "Altenheim",
+    "alternativ",
+    "Altersheim",
+    "Amt",
+    "amüsieren",
+    "analysieren",
+    "Anbieter",
+    "andererseits",
+    "Änderung",
+    "anerkennen",
+    "anfangs",
+    "Angehörige",
+    "angenehm",
+    "ankündigen",
+    "Anlage",
+    "annehmen",
+    "Annonce",
+    "anschaffen",
+    "anschließen",
+    "anschnallen",
+    "ansprechen",
+    "Anspruch",
+    "anstellen",
+    "anstrengen",
+    "anstrengend",
+    "Antrag",
+    "Anwalt",
+    "anwenden",
+    "anwesend",
+    "Anzahl",
+    "anzeigen",
+    "Aprikose",
+    "Arbeitserlaubnis",
+    "Arbeitslosigkeit",
+    "Art",
+    "Asyl",
+    "Atem",
+    "atmen",
+    "auffallen",
+    "auffordern",
+    "aufführen",
+    "aufgeben",
+    "aufhalten",
+    "aufheben",
+    "aufladen",
+    "auflösen",
+    "aufmerksam",
+    "Aufnahme",
+    "aufnehmen",
+    "aufregen",
+    "Auftrag",
+    "auftreten",
+    "Auftritt",
+    "aufwärts",
+    "auseinander",
+    "Ausfahrt",
+    "Ausgabe",
+    "ausgebildet",
+    "Aushilfe",
+    "Ausnahme",
+    "ausreichen",
+    "ausreichend",
+    "ausrichten",
+    "ausschließen"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "zunehmen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "增加",
+        "體重增加"
+      ],
+      "reason": "zunehmen 用在體重時只是體重上升，「變胖」額外暗示體脂增加。"
+    },
+    {
+      "word": "Zuschauer",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "spectator watching event",
+      "reason": "audience 通常指整群觀眾，而 Zuschauer 的單數指一個觀看活動的人。"
+    },
+    {
+      "word": "abhängen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "取決於"
+          ],
+          "forms": {
+            "pres3": "hängt ab",
+            "pret": "hing ab",
+            "perf": "hat abgehangen"
+          },
+          "sep": "ab",
+          "gov": "von + Dat"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "取下（掛著的東西）"
+          ],
+          "forms": {
+            "pres3": "hängt ab",
+            "pret": "hängte ab",
+            "perf": "hat abgehängt"
+          },
+          "sep": "ab"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "甩開（追趕者）"
+          ],
+          "forms": {
+            "pres3": "hängt ab",
+            "pret": "hängte ab",
+            "perf": "hat abgehängt"
+          },
+          "sep": "ab"
+        }
+      ],
+      "reason": "取決於用強變化，取下掛物與甩掉追趕者則用弱變化，應分義項呈現。"
+    },
+    {
+      "word": "abheben",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "提領（款項）"
+          ],
+          "forms": {
+            "pres3": "hebt ab",
+            "pret": "hob ab",
+            "perf": "hat abgehoben"
+          },
+          "sep": "ab"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "（飛機）起飛"
+          ],
+          "forms": {
+            "pres3": "hebt ab",
+            "pret": "hob ab",
+            "perf": "ist abgehoben"
+          },
+          "sep": "ab"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "拿起（話筒）"
+          ],
+          "forms": {
+            "pres3": "hebt ab",
+            "pret": "hob ab",
+            "perf": "hat abgehoben"
+          },
+          "sep": "ab"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "顯得突出"
+          ],
+          "forms": {
+            "pres3": "hebt ab",
+            "pret": "hob ab",
+            "perf": "hat abgehoben"
+          },
+          "sep": "ab",
+          "refl": "akk",
+          "gov": "von + Dat"
+        }
+      ],
+      "reason": "飛機起飛時完成式用 ist，提款、拿起話筒與反身用法則各有不同意思。"
+    },
+    {
+      "word": "abmachen",
+      "path": "senses[1].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "取下（附著的東西）"
+      ],
+      "reason": "「取下」和「拆下」在此是同一用法，可用一個釋義加上受詞範圍。"
+    },
+    {
+      "word": "abwesend",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "不在場的",
+            "缺席的"
+          ],
+          "comp": null,
+          "sup": null
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "心不在焉的"
+          ],
+          "comp": "abwesender",
+          "sup": "am abwesendsten"
+        }
+      ],
+      "reason": "有沒有在場通常不可比較，形容心不在焉的程度則可用 abwesender。"
+    },
+    {
+      "word": "allerdings",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "不過",
+        "的確（表示肯定）"
+      ],
+      "reason": "「不過」和「然而」是同一轉折義，獨立回答時的肯定語氣則相當於「的確」。"
+    },
+    {
+      "word": "allgemein",
+      "path": "senses[0].comp",
+      "type": "comp_wrong",
+      "severity": "high",
+      "fix": "allgemeiner",
+      "reason": "可比較概括的程度，例如 eine allgemeinere Aussage 是更概括的陳述。"
+    },
+    {
+      "word": "allgemein",
+      "path": "senses[0].sup",
+      "type": "comp_wrong",
+      "severity": "high",
+      "fix": "am allgemeinsten",
+      "reason": "形容概括程度最高時可用 am allgemeinsten。"
+    },
+    {
+      "word": "Altenheim",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "retirement home",
+      "reason": "nursing home 側重護理照顧，Altenheim 的一般意思是長者居住的安養機構。"
+    },
+    {
+      "word": "Altersheim",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "retirement home",
+      "reason": "Altersheim 指長者居住的安養機構，並未限定提供 nursing home 所暗示的護理服務。"
+    },
+    {
+      "word": "Amt",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "政府機關"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Ämter"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "職位",
+            "職務"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Ämter"
+        }
+      ],
+      "reason": "政府機關指辦事單位，職位或職務則指由個人擔任的角色。"
+    },
+    {
+      "word": "Anbieter",
+      "path": "senses[0].fem",
+      "type": "fem_wrong",
+      "severity": "medium",
+      "fix": "Anbieterin",
+      "reason": "指提供商品或服務的女性時有常用陰性形式 Anbieterin。"
+    },
+    {
+      "word": "Angehörige",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "親屬",
+            "家人"
+          ],
+          "gender": [
+            "f",
+            "m"
+          ],
+          "plural": "Angehörigen",
+          "note": "形容詞變化。"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "成員"
+          ],
+          "gender": [
+            "f",
+            "m"
+          ],
+          "plural": "Angehörigen",
+          "note": "形容詞變化，例如警察機關或某團體的成員。"
+        }
+      ],
+      "reason": "Angehörige 除親屬外，也常指機關或團體的成員。"
+    },
+    {
+      "word": "Anlage",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "設施",
+            "設備"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Anlagen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "附件"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Anlagen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "投資"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Anlagen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "天賦",
+            "素質"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Anlagen"
+        }
+      ],
+      "reason": "附件和設施可各自保留，但 Anlage 也常表示資金投資或與生俱來的素質。"
+    },
+    {
+      "word": "anschließen",
+      "path": "senses[0].gov",
+      "type": "gov_wrong",
+      "severity": "medium",
+      "fix": "an + Akk",
+      "reason": "表示把設備接到網路或電源時，常用 etwas an etwas anschließen，an 支配受格。"
+    },
+    {
+      "word": "anschnallen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "繫上安全帶"
+          ],
+          "forms": {
+            "pres3": "schnallt an",
+            "pret": "schnallte an",
+            "perf": "hat angeschnallt"
+          },
+          "sep": "an",
+          "refl": "akk"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "替（某人）繫上安全帶",
+            "用帶子固定（某物）"
+          ],
+          "forms": {
+            "pres3": "schnallt an",
+            "pret": "schnallte an",
+            "perf": "hat angeschnallt"
+          },
+          "sep": "an"
+        }
+      ],
+      "reason": "自己繫安全帶常用 sich anschnallen，替他人繫或固定物品則用一般受詞。"
+    },
+    {
+      "word": "anschnallen",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "fastening seat belt",
+      "reason": "seat belt 只指安全帶本身，第一義是繫上安全帶的動作。"
+    },
+    {
+      "word": "Anspruch",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "權利"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Ansprüche",
+          "gov": "auf + Akk"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "要求",
+            "標準"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Ansprüche",
+          "note": "Ansprüche an jemanden stellen：對某人提出要求。"
+        }
+      ],
+      "reason": "有權取得某物用 Anspruch auf，對別人提出的要求則常用 Ansprüche an。"
+    },
+    {
+      "word": "anstellen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "打開（機器）"
+          ],
+          "forms": {
+            "pres3": "stellt an",
+            "pret": "stellte an",
+            "perf": "hat angestellt"
+          },
+          "sep": "an"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "僱用"
+          ],
+          "forms": {
+            "pres3": "stellt an",
+            "pret": "stellte an",
+            "perf": "hat angestellt"
+          },
+          "sep": "an"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "排隊"
+          ],
+          "forms": {
+            "pres3": "stellt an",
+            "pret": "stellte an",
+            "perf": "hat angestellt"
+          },
+          "sep": "an",
+          "refl": "akk"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "闖禍",
+            "搞出（某事）"
+          ],
+          "forms": {
+            "pres3": "stellt an",
+            "pret": "stellte an",
+            "perf": "hat angestellt"
+          },
+          "sep": "an"
+        }
+      ],
+      "reason": "開機器、僱用、排隊維持分列，並補上 Was hast du angestellt? 所指的闖禍用法。"
+    },
+    {
+      "word": "anstrengen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "努力"
+      ],
+      "reason": "sich anstrengen 指主動使勁或努力，不能只理解成一件事本身很費力。"
+    },
+    {
+      "word": "Antrag",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "申請",
+            "申請書"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Anträge",
+          "gov": "auf + Akk"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "提案",
+            "動議"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Anträge"
+        }
+      ],
+      "reason": "提出申請常帶 auf 加受格，會議中提交的提案或動議則是另一個用法。"
+    },
+    {
+      "word": "anzeigen",
+      "path": "senses[0].zh",
+      "type": "mainland_term",
+      "severity": "low",
+      "fix": [
+        "檢舉",
+        "報案"
+      ],
+      "reason": "向主管機關揭發違規在臺灣慣用「檢舉」。"
+    },
+    {
+      "word": "auffallen",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "high",
+      "fix": "注意到事情的人用與格，例如 Mir fällt auf, dass …（我注意到……）。",
+      "reason": "與格指發現或察覺的人，事情或被注意到的對象才是主詞。"
+    },
+    {
+      "word": "auffallen",
+      "path": "senses[0].gov",
+      "type": "gov_wrong",
+      "severity": "medium",
+      "fix": "+ Dat",
+      "reason": "jemandem auffallen 用與格標出注意到事情的人。"
+    },
+    {
+      "word": "aufführen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "演出",
+            "上演"
+          ],
+          "forms": {
+            "pres3": "führt auf",
+            "pret": "führte auf",
+            "perf": "hat aufgeführt"
+          },
+          "sep": "auf"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "列舉"
+          ],
+          "forms": {
+            "pres3": "führt auf",
+            "pret": "führte auf",
+            "perf": "hat aufgeführt"
+          },
+          "sep": "auf"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "舉止失當",
+            "胡鬧"
+          ],
+          "forms": {
+            "pres3": "führt auf",
+            "pret": "führte auf",
+            "perf": "hat aufgeführt"
+          },
+          "sep": "auf",
+          "refl": "akk",
+          "note": "sich aufführen 常用來批評某人的舉止。"
+        }
+      ],
+      "reason": "演出和列舉兩義應分開，另有常見反身用法表示舉止失當。"
+    },
+    {
+      "word": "aufhalten",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "擋住",
+            "使耽擱"
+          ],
+          "forms": {
+            "pres3": "hält auf",
+            "pret": "hielt auf",
+            "perf": "hat aufgehalten"
+          },
+          "sep": "auf"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "停留"
+          ],
+          "forms": {
+            "pres3": "hält auf",
+            "pret": "hielt auf",
+            "perf": "hat aufgehalten"
+          },
+          "sep": "auf",
+          "refl": "akk"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "撐著（門）讓它開著"
+          ],
+          "forms": {
+            "pres3": "hält auf",
+            "pret": "hielt auf",
+            "perf": "hat aufgehalten"
+          },
+          "sep": "auf"
+        }
+      ],
+      "reason": "jemandem die Tür aufhalten 是替人把門維持開著，和擋住人或使人耽擱不同。"
+    },
+    {
+      "word": "aufladen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "充電",
+            "儲值"
+          ],
+          "forms": {
+            "pres3": "lädt auf",
+            "pret": "lud auf",
+            "perf": "hat aufgeladen"
+          },
+          "sep": "auf"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "裝載"
+          ],
+          "forms": {
+            "pres3": "lädt auf",
+            "pret": "lud auf",
+            "perf": "hat aufgeladen"
+          },
+          "sep": "auf"
+        }
+      ],
+      "reason": "替電池或帳戶補充電量或餘額和把實物裝上車是不同義項。"
+    },
+    {
+      "word": "auflösen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "使溶解"
+          ],
+          "forms": {
+            "pres3": "löst auf",
+            "pret": "löste auf",
+            "perf": "hat aufgelöst"
+          },
+          "sep": "auf"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "解散",
+            "解除"
+          ],
+          "forms": {
+            "pres3": "löst auf",
+            "pret": "löste auf",
+            "perf": "hat aufgelöst"
+          },
+          "sep": "auf"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "溶解",
+            "散去"
+          ],
+          "forms": {
+            "pres3": "löst auf",
+            "pret": "löste auf",
+            "perf": "hat aufgelöst"
+          },
+          "sep": "auf",
+          "refl": "akk"
+        }
+      ],
+      "reason": "使物質溶解、解除組織關係和物質自行溶解或霧氣散去有不同意思或及物性。"
+    },
+    {
+      "word": "aufmerksam",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "專注的",
+        "留心的",
+        "體貼的"
+      ],
+      "reason": "「注意的」在臺灣中文不自然，用「留心的」可表達對周遭保持注意的意思。"
+    },
+    {
+      "word": "aufnehmen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "接納",
+            "收容"
+          ],
+          "forms": {
+            "pres3": "nimmt auf",
+            "pret": "nahm auf",
+            "perf": "hat aufgenommen"
+          },
+          "sep": "auf"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "錄製",
+            "拍攝"
+          ],
+          "forms": {
+            "pres3": "nimmt auf",
+            "pret": "nahm auf",
+            "perf": "hat aufgenommen"
+          },
+          "sep": "auf"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "吸收（水分、養分等）"
+          ],
+          "forms": {
+            "pres3": "nimmt auf",
+            "pret": "nahm auf",
+            "perf": "hat aufgenommen"
+          },
+          "sep": "auf"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "開始（工作、聯繫等）"
+          ],
+          "forms": {
+            "pres3": "nimmt auf",
+            "pret": "nahm auf",
+            "perf": "hat aufgenommen"
+          },
+          "sep": "auf"
+        }
+      ],
+      "reason": "接納與錄製應分列，此外還有吸收物質及著手工作、建立聯繫的常見用法。"
+    },
+    {
+      "word": "auftreten",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "登台演出"
+          ],
+          "forms": {
+            "pres3": "tritt auf",
+            "pret": "trat auf",
+            "perf": "ist aufgetreten"
+          },
+          "sep": "auf"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "出現（問題或症狀）"
+          ],
+          "forms": {
+            "pres3": "tritt auf",
+            "pret": "trat auf",
+            "perf": "ist aufgetreten"
+          },
+          "sep": "auf"
+        }
+      ],
+      "reason": "公開登台表演與症狀或問題發生是不同義項。"
+    },
+    {
+      "word": "Ausfahrt",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "vehicle exit sign",
+      "reason": "highway exit 只對應高速公路出口，第一義也包含停車場等處的車輛出口。"
+    },
+    {
+      "word": "ausrichten",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "轉達（訊息）"
+          ],
+          "forms": {
+            "pres3": "richtet aus",
+            "pret": "richtete aus",
+            "perf": "hat ausgerichtet"
+          },
+          "sep": "aus"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "舉辦"
+          ],
+          "forms": {
+            "pres3": "richtet aus",
+            "pret": "richtete aus",
+            "perf": "hat ausgerichtet"
+          },
+          "sep": "aus"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "使對準",
+            "使朝向"
+          ],
+          "forms": {
+            "pres3": "richtet aus",
+            "pret": "richtete aus",
+            "perf": "hat ausgerichtet"
+          },
+          "sep": "aus",
+          "gov": "auf + Akk"
+        }
+      ],
+      "reason": "轉達和舉辦各有不同意思，另有調整物體或活動方向使其對準目標的用法。"
+    },
+    {
+      "word": "ausschließen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "排除在外",
+            "不讓（某人）參與"
+          ],
+          "forms": {
+            "pres3": "schließt aus",
+            "pret": "schloss aus",
+            "perf": "hat ausgeschlossen"
+          },
+          "sep": "aus"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "排除（可能性）"
+          ],
+          "forms": {
+            "pres3": "schließt aus",
+            "pret": "schloss aus",
+            "perf": "hat ausgeschlossen"
+          },
+          "sep": "aus"
+        }
+      ],
+      "reason": "排除參與者是將其拒於某範圍外，排除可能性則是判定某件事不會發生或不成立。"
+    }
+  ]
+}
