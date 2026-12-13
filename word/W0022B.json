@@ -1,0 +1,676 @@
+{
+  "batch": "W0022",
+  "checked": 100,
+  "reviewed": [
+    "vorbereiten",
+    "vorgestern",
+    "vorher",
+    "vorsichtig",
+    "vorwärts",
+    "wach",
+    "Wagen",
+    "wählen",
+    "wahr",
+    "wahrscheinlich",
+    "Webseite",
+    "wechseln",
+    "wecken",
+    "Weg",
+    "weg",
+    "wegen",
+    "weich",
+    "weil",
+    "weinen",
+    "wenigstens",
+    "wenn",
+    "Wettbewerb",
+    "Witz",
+    "witzig",
+    "Workshop",
+    "wünschen",
+    "Wurst",
+    "Zeugnis",
+    "Zirkus",
+    "Zoo",
+    "Zucker",
+    "zuhören",
+    "zurück-",
+    "Abitur",
+    "abnehmen",
+    "Absatz",
+    "abschicken",
+    "absperren",
+    "Abstimmung",
+    "abstrakt",
+    "Abwechslung",
+    "Afrika",
+    "Aktentasche",
+    "Alibi",
+    "Alkohol",
+    "alkoholische Getränke",
+    "all",
+    "Allergie",
+    "allerwichtigste",
+    "also gut",
+    "Altmaterial",
+    "Altpapier",
+    "Alzheimer",
+    "Amtssprache",
+    "andauernd",
+    "Anfänger",
+    "anfassen",
+    "angestellt",
+    "ängstlich",
+    "anhören",
+    "Anrufer",
+    "anschauen",
+    "anschließend",
+    "ansonsten",
+    "Anstrengung",
+    "Aqua-Fitness",
+    "Arbeitsbedingungen",
+    "Arbeitsleben",
+    "Arbeitsort",
+    "Arbeitsstelle",
+    "Arbeitsvorgang",
+    "Arbeitszeit",
+    "Ärger",
+    "ärgerlich",
+    "Artist",
+    "Asien",
+    "Asphalt",
+    "Audiotraining",
+    "auditiv",
+    "auf Bäume klettern",
+    "aufbrechen",
+    "Aufenthalt",
+    "aufkleben",
+    "aufschreiben",
+    "Augenblick",
+    "Aus-alt-mach-neu-Markt",
+    "ausdrucken",
+    "ausdrücken",
+    "ausfallen",
+    "ausgebucht",
+    "ausgezeichnet",
+    "Auslandsaufenthalt",
+    "Ausrüstung",
+    "Ausschnitt",
+    "aussuchen",
+    "Austauschprogramm",
+    "ausverkauft",
+    "Auswahlkasten",
+    "Autoindustrie",
+    "Autoreifen"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "wählen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "選擇",
+            "投票"
+          ],
+          "forms": {
+            "pres3": "wählt",
+            "pret": "wählte",
+            "perf": "hat gewählt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "撥號"
+          ],
+          "forms": {
+            "pres3": "wählt",
+            "pret": "wählte",
+            "perf": "hat gewählt"
+          }
+        }
+      ],
+      "reason": "選擇或投票和撥打電話號碼是不同的常見用法"
+    },
+    {
+      "word": "wahr",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "真實的"
+      ],
+      "reason": "真實的和真的在此形容詞義重複"
+    },
+    {
+      "word": "Webseite",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "medium",
+      "fix": "web page",
+      "reason": "website 指整個網站，Webseite 在這個義項是單一網頁"
+    },
+    {
+      "word": "wecken",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "medium",
+      "fix": "waking someone up",
+      "reason": "wake up 可能呈現自行醒來，wecken 首義是把別人叫醒"
+    },
+    {
+      "word": "weg",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "離開原處",
+        "不見了"
+      ],
+      "reason": "走了和離開在這個義項重複，保留移離原處與已不在兩種用法"
+    },
+    {
+      "word": "wegen",
+      "path": "senses[0].case",
+      "type": "case_wrong",
+      "severity": "medium",
+      "fix": [
+        "Gen",
+        "Dat"
+      ],
+      "reason": "書面標準搭配多用屬格，與格在口語亦常用，應反映原註已列出的格位"
+    },
+    {
+      "word": "weil",
+      "path": "senses[0].note",
+      "type": "mainland_term",
+      "severity": "low",
+      "fix": "引導從屬子句，動詞放在子句句尾",
+      "reason": "台灣文法教材通常用從屬子句說明這種結構"
+    },
+    {
+      "word": "Wettbewerb",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "競賽"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Wettbewerbe"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "競爭"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": null,
+          "note": "如 wirtschaftlicher Wettbewerb，指市場上的競爭"
+        }
+      ],
+      "reason": "特定競賽可數，市場競爭則通常不可數，宜分列"
+    },
+    {
+      "word": "witzig",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "逗趣的"
+      ],
+      "reason": "有趣的可以只表示引起興趣，witzig 的常用義則帶有幽默或好笑的意味"
+    },
+    {
+      "word": "Zeugnis",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "成績單",
+        "證明文件"
+      ],
+      "reason": "證書與證明在此都對應證明文件的用法"
+    },
+    {
+      "word": "zuhören",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "專心聽"
+      ],
+      "reason": "聆聽和注意聽在這裡指同一個專心聽的動作"
+    },
+    {
+      "word": "abnehmen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "取下"
+          ],
+          "forms": {
+            "pres3": "nimmt ab",
+            "pret": "nahm ab",
+            "perf": "hat abgenommen"
+          },
+          "sep": "ab"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "減輕（體重）",
+            "減少"
+          ],
+          "forms": {
+            "pres3": "nimmt ab",
+            "pret": "nahm ab",
+            "perf": "hat abgenommen"
+          },
+          "sep": "ab"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "接（電話）"
+          ],
+          "forms": {
+            "pres3": "nimmt ab",
+            "pret": "nahm ab",
+            "perf": "hat abgenommen"
+          },
+          "sep": "ab",
+          "note": "如 den Hörer abnehmen 或簡稱 abnehmen"
+        }
+      ],
+      "reason": "接電話在現代用法中指接聽來電，宜與字面取下物件及減少義分列"
+    },
+    {
+      "word": "Absatz",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "段落"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Absätze"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "鞋跟"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Absätze"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "銷售量",
+            "銷售"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": null
+        }
+      ],
+      "reason": "段落和鞋跟之外，Absatz 在工作與商業語境也常表示商品銷售或銷售量"
+    },
+    {
+      "word": "Abstimmung",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "投票"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Abstimmungen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "協調"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Abstimmungen",
+          "gov": "mit + Dat"
+        }
+      ],
+      "reason": "投票表決與和他人協調的用法不同，協調常用 mit 加與格指明對象"
+    },
+    {
+      "word": "Alzheimer",
+      "path": "given.gender",
+      "type": "given_doubt",
+      "severity": "medium",
+      "fix": [
+        "m"
+      ],
+      "reason": "疾病簡稱的常用詞形是陽性的 der Alzheimer，鎖定值只列了中性"
+    },
+    {
+      "word": "andauernd",
+      "path": "senses",
+      "type": "pos_missing",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "持續的"
+          ],
+          "comp": null,
+          "sup": null,
+          "note": "可形容一直持續的狀態"
+        },
+        {
+          "pos": "adv.",
+          "zh": [
+            "老是"
+          ],
+          "note": "用於反覆發生的事情，如 Er ruft andauernd an."
+        }
+      ],
+      "reason": "原註帶到的老是表示反覆發生，有別於形容詞描述狀態持續的用法"
+    },
+    {
+      "word": "anhören",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "聽（音樂、演講等）"
+      ],
+      "reason": "聽和聆聽在這個義項重複描述同一個動作"
+    },
+    {
+      "word": "anhören",
+      "path": "senses[1].gov",
+      "type": "gov_wrong",
+      "severity": "medium",
+      "fix": "nach + Dat",
+      "reason": "要說聽起來像某事時，sich anhören 可接 nach 加與格"
+    },
+    {
+      "word": "anschauen",
+      "path": "senses[0].refl",
+      "type": "refl_wrong",
+      "severity": "medium",
+      "fix": "dat",
+      "reason": "原註已列出的 sich etwas anschauen 使用與格反身代名詞"
+    },
+    {
+      "word": "anschauen",
+      "path": "senses[0].refl_optional",
+      "type": "refl_wrong",
+      "severity": "medium",
+      "fix": true,
+      "reason": "anschauen 也可直接接觀看的對象，反身代名詞可以省略"
+    },
+    {
+      "word": "anschließend",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "隨後"
+      ],
+      "reason": "接著和隨後在這裡都是同一個時間順序的譯法"
+    },
+    {
+      "word": "Anstrengung",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "付出的努力",
+        "花費的力氣"
+      ],
+      "reason": "費力容易被理解成形容詞或動詞，改成名詞譯法可指清楚所付出的力氣"
+    },
+    {
+      "word": "Aqua-Fitness",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "水中健身"
+      ],
+      "reason": "Aqua-Fitness 也包括在水中的阻力訓練，水中有氧運動範圍較窄"
+    },
+    {
+      "word": "Aqua-Fitness",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "aquatic fitness class",
+      "reason": "aqua aerobics 只呈現水中有氧，無法涵蓋水中健身的其他項目"
+    },
+    {
+      "word": "Artist",
+      "path": "senses[0].zh",
+      "type": "mainland_term",
+      "severity": "medium",
+      "fix": [
+        "馬戲特技表演者"
+      ],
+      "reason": "台灣通常用特技表演描述馬戲團的技術演出，原來的兩個譯詞也有重疊"
+    },
+    {
+      "word": "Artist",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "圖示也常表示拋接雜耍或同時忙很多事，原詞可指不同種類的馬戲特技表演者"
+    },
+    {
+      "word": "aufbrechen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "出發"
+      ],
+      "reason": "出發與動身在這個義項重複"
+    },
+    {
+      "word": "aufkleben",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "applying a sticker",
+      "reason": "sticker 只呈現貼紙，詞條指把東西貼上去的動作"
+    },
+    {
+      "word": "aufschreiben",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "寫下來"
+      ],
+      "reason": "記下和寫下在這裡是同一個把內容寫下來的動作"
+    },
+    {
+      "word": "ausdrücken",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "表達"
+          ],
+          "forms": {
+            "pres3": "drückt aus",
+            "pret": "drückte aus",
+            "perf": "hat ausgedrückt"
+          },
+          "sep": "aus"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "表達自己的意思"
+          ],
+          "forms": {
+            "pres3": "drückt aus",
+            "pret": "drückte aus",
+            "perf": "hat ausgedrückt"
+          },
+          "sep": "aus",
+          "refl": "akk"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "擠出",
+            "捻熄（香菸）"
+          ],
+          "forms": {
+            "pres3": "drückt aus",
+            "pret": "drückte aus",
+            "perf": "hat ausgedrückt"
+          },
+          "sep": "aus"
+        }
+      ],
+      "reason": "sich ausdrücken 常用來形容某人如何表達自己的意思，和直接以想法或情緒作受詞的用法不同"
+    },
+    {
+      "word": "ausfallen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "（活動）取消了",
+            "停課"
+          ],
+          "forms": {
+            "pres3": "fällt aus",
+            "pret": "fiel aus",
+            "perf": "ist ausgefallen"
+          },
+          "sep": "aus"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "（設備）故障"
+          ],
+          "forms": {
+            "pres3": "fällt aus",
+            "pret": "fiel aus",
+            "perf": "ist ausgefallen"
+          },
+          "sep": "aus"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "（頭髮等）脫落"
+          ],
+          "forms": {
+            "pres3": "fällt aus",
+            "pret": "fiel aus",
+            "perf": "ist ausgefallen"
+          },
+          "sep": "aus"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "結果呈現（某種樣子）"
+          ],
+          "forms": {
+            "pres3": "fällt aus",
+            "pret": "fiel aus",
+            "perf": "ist ausgefallen"
+          },
+          "sep": "aus",
+          "note": "如 Die Prüfung ist gut ausgefallen."
+        }
+      ],
+      "reason": "取消義是活動本身未舉行，還須區別設備故障、毛髮脫落和常見的結果義"
+    },
+    {
+      "word": "ausgebucht",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "已訂滿的"
+      ],
+      "reason": "客滿容易被理解成現場座位已坐滿，ausgebucht 指所有可預訂的名額已被訂走"
+    },
+    {
+      "word": "Auslandsaufenthalt",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "在國外停留的期間"
+      ],
+      "reason": "原譯都偏向動作，名詞 Auslandsaufenthalt 可指一段在國外停留的時間"
+    },
+    {
+      "word": "Ausschnitt",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "（文字或影像的）片段"
+      ],
+      "reason": "片段和節選在這個義項重疊，指明文字或影像可避免和領口義混淆"
+    },
+    {
+      "word": "Auswahlkasten",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "uncertain",
+      "fix": null,
+      "reason": "缺少教材頁面，無法確認這個用語是指選字練習中的詞庫框還是一般的選項框"
+    }
+  ]
+}
