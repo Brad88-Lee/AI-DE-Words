@@ -1,0 +1,568 @@
+{
+ "tool": "de_pcheck",
+ "ok": true,
+ "p_check_id": "23f9befb7f4e7237",
+ "round": "W0003",
+ "errors": [],
+ "warns": [
+  {
+   "rule": "W1",
+   "word": "Essen",
+   "seq": 205,
+   "path": "senses[1]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w001"
+  },
+  {
+   "rule": "W1",
+   "word": "fahren",
+   "seq": 208,
+   "path": "senses[1]",
+   "msg": "與 given 不同的欄位：forms.perf（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w002"
+  },
+  {
+   "rule": "W6a",
+   "word": "frei",
+   "seq": 240,
+   "path": "senses[2]",
+   "msg": "與 senses[1] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w003"
+  },
+  {
+   "rule": "W1",
+   "word": "Fußball",
+   "seq": 251,
+   "path": "senses[1]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w004"
+  },
+  {
+   "rule": "W6a",
+   "word": "gehen",
+   "seq": 261,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w005"
+  },
+  {
+   "rule": "W6a",
+   "word": "Geschäft",
+   "seq": 270,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w006"
+  },
+  {
+   "rule": "W1",
+   "word": "Glas",
+   "seq": 280,
+   "path": "senses[1]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w007"
+  }
+ ],
+ "doubts": [
+  {
+   "id": "d001",
+   "word": "Feuer",
+   "seq": 224,
+   "path": "given.sg_only",
+   "given": true,
+   "suggest": false,
+   "respond": true,
+   "from": [
+    {
+     "by": "A",
+     "reason": "Duden 列有複數 Feuer（如 mehrere Feuer brachen aus），已照鎖定寫 plural null",
+     "suggest": false
+    },
+    {
+     "by": "B",
+     "reason": "火災可按次數計數，例如 mehrere Feuer，複數與單數同形。",
+     "suggest": false
+    }
+   ]
+  }
+ ],
+ "issues": {
+  "counts": {
+   "applied": 43,
+   "given": 1
+  },
+  "attention": []
+ },
+ "unsure": [
+  {
+   "word": "fertig",
+   "path": "senses[0].comp",
+   "reason": "fertig 一般視為不可比較，comp、sup 填 null"
+  },
+  {
+   "word": "Familienname",
+   "path": "senses[0].gen",
+   "reason": "依 Name 的屬格 Namens 推得 Familiennamens"
+  },
+  {
+   "word": "Geburtsort",
+   "path": "senses[0].plural",
+   "reason": "given 無複數，自補 Geburtsorte"
+  },
+  {
+   "word": "Fahrkarte",
+   "path": "senses[0].parts",
+   "reason": "首成分 Fahr 取自動詞 fahren，以 fahren 為原形"
+  }
+ ],
+ "hints_dropped": [
+  {
+   "word": "frei",
+   "hint": "zh_hints:1",
+   "reason": "「免…的」（-frei 字尾用法）zh 已滿 4 個，寫進 note"
+  },
+  {
+   "word": "Fuß",
+   "hint": "zh_hints:0",
+   "reason": "「（zu Fuß）步行」是固定搭配，寫進 note"
+  },
+  {
+   "word": "gegen",
+   "hint": "zh_hints:0",
+   "reason": "「對抗、針對」zh 已滿 4 個，寫進 note"
+  },
+  {
+   "word": "gegen",
+   "hint": "zh_hints:1",
+   "reason": "「違反、對抗」zh 已滿 4 個，寫進 note"
+  }
+ ],
+ "p_report": {
+  "tool": "de_check_word",
+  "rules_version": 2,
+  "round": "W0003",
+  "stage": "P",
+  "attempt": 1,
+  "expected": 100,
+  "got": 100,
+  "gate": "REPORT",
+  "counts": {
+   "ERROR": 0,
+   "WARN": 7,
+   "INFO": 40,
+   "respond": 7
+  },
+  "signature": "none",
+  "truncated": false,
+  "missing_ratio": 0.0,
+  "parse": {
+   "whole_ok": true,
+   "cut_tail": false,
+   "syntax_errors": 0
+  },
+  "errors": [],
+  "warns": [
+   {
+    "rule": "W1",
+    "word": "Essen",
+    "seq": 205,
+    "path": "senses[1]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "fahren",
+    "seq": 208,
+    "path": "senses[1]",
+    "msg": "與 given 不同的欄位：forms.perf（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "frei",
+    "seq": 240,
+    "path": "senses[2]",
+    "msg": "與 senses[1] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Fußball",
+    "seq": 251,
+    "path": "senses[1]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "gehen",
+    "seq": 261,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Geschäft",
+    "seq": 270,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Glas",
+    "seq": 280,
+    "path": "senses[1]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   }
+  ],
+  "info": [
+   {
+    "rule": "I2",
+    "word": "es",
+    "seq": 204,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「（虛主詞）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "es",
+    "seq": 204,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「（形式主語）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Essen",
+    "seq": 205,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「吃飯」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "fahren",
+    "seq": 208,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「搭乘」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "falsch",
+    "seq": 212,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「錯的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "falsch",
+    "seq": 212,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「不正確的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "fehlen",
+    "seq": 218,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「讓…想念」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "fehlen",
+    "seq": 218,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「您哪裡不舒服？」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Feier-",
+    "seq": 220,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「慶祝（複合詞前段）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "frei",
+    "seq": 240,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「空的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "frei",
+    "seq": 240,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「休假」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "frei",
+    "seq": 240,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「空的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "frei",
+    "seq": 240,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「免…的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Freizeit",
+    "seq": 241,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「休閒時間」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "freuen",
+    "seq": 243,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「讓…高興」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Freund",
+    "seq": 244,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「男／女朋友」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "früher",
+    "seq": 245,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「從前」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "für",
+    "seq": 249,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「供…用」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Fuß",
+    "seq": 250,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「步行」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "gefallen",
+    "seq": 259,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「討…喜歡」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "gefallen",
+    "seq": 259,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「讓…中意」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "gegen",
+    "seq": 260,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「對抗」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "gegen",
+    "seq": 260,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「針對」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "gegen",
+    "seq": 260,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「違反」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "gegen",
+    "seq": 260,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「對抗」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "gerade",
+    "seq": 267,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「剛好」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "gerade",
+    "seq": 267,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「剛好」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "geradeaus",
+    "seq": 268,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「筆直地向前」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "geradeaus",
+    "seq": 268,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「直走」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "gern",
+    "seq": 269,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「（搭配動詞）喜歡做…」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Gespräch",
+    "seq": 274,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「對話」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "gewinnen",
+    "seq": 279,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「獲勝」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Glas",
+    "seq": 280,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「杯子」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Glas",
+    "seq": 280,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「杯子」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Gleis",
+    "seq": 283,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「軌道」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Gleis",
+    "seq": 283,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「（車站）股道」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Grad",
+    "seq": 287,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「度（攝氏）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "gratulieren",
+    "seq": 288,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「恭喜」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "grillen",
+    "seq": 289,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「烤肉」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Gruß",
+    "seq": 296,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「致意」沒有逐字出現在任何 zh"
+   }
+  ],
+  "doubts": [],
+  "pending": [],
+  "skipped": [
+   "S12、I3（回報檔，第 ② 段）"
+  ],
+  "stats": {
+   "entries": 100,
+   "error_entries": 0,
+   "senses_avg": 1.19,
+   "meanings_avg": 1.87,
+   "w3_nodata": 1,
+   "bands": [
+    {
+     "from": 1,
+     "to": 25,
+     "got": 25,
+     "errors": 0,
+     "warns": 2
+    },
+    {
+     "from": 26,
+     "to": 50,
+     "got": 25,
+     "errors": 0,
+     "warns": 1
+    },
+    {
+     "from": 51,
+     "to": 75,
+     "got": 25,
+     "errors": 0,
+     "warns": 3
+    },
+    {
+     "from": 76,
+     "to": 100,
+     "got": 25,
+     "errors": 0,
+     "warns": 1
+    }
+   ],
+   "by_rule": {
+    "I2": 40,
+    "W1": 4,
+    "W6a": 3
+   }
+  }
+ },
+ "signature": "none",
+ "f_preview": {
+  "counts": {
+   "ERROR": 0,
+   "WARN": 7,
+   "INFO": 40,
+   "respond": 7
+  },
+  "signature": "none"
+ }
+}
