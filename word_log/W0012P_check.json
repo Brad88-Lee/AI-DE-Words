@@ -1,0 +1,319 @@
+{
+ "tool": "de_pcheck",
+ "ok": true,
+ "p_check_id": "88d54956a006f8c1",
+ "round": "W0012",
+ "errors": [],
+ "warns": [
+  {
+   "rule": "W8a",
+   "word": "Kamera",
+   "seq": 1138,
+   "path": "emoji",
+   "msg": "📷 已被「Fotoapparat」用過（de_used_emoji.txt）",
+   "id": "w001",
+   "respond": false
+  },
+  {
+   "rule": "W6a",
+   "word": "Kostüm",
+   "seq": 1183,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w002"
+  }
+ ],
+ "doubts": [
+  {
+   "id": "d001",
+   "word": "Körperteil",
+   "seq": 1181,
+   "path": "given.gender",
+   "given": [
+    "n"
+   ],
+   "suggest": [
+    "n",
+    "m"
+   ],
+   "respond": true,
+   "from": [
+    {
+     "by": "B",
+     "reason": "身體部位義有中性和陽性用法，鎖定值只列了中性",
+     "suggest": [
+      "n",
+      "m"
+     ]
+    }
+   ]
+  }
+ ],
+ "issues": {
+  "counts": {
+   "applied": 14,
+   "given": 1
+  },
+  "attention": []
+ },
+ "unsure": [
+  {
+   "word": "Kontakt",
+   "path": "senses[0].zh",
+   "reason": "「聯絡人」為補充意思，常用度依判斷排序"
+  },
+  {
+   "word": "Körperteil",
+   "path": "senses[0].gender",
+   "reason": "Duden 另列陽性，照 given 只寫 n"
+  },
+  {
+   "word": "Karneval",
+   "path": "senses[0].note",
+   "reason": "複數 Karnevale 的使用頻率不確定"
+  }
+ ],
+ "hints_dropped": [
+  {
+   "word": "Jugendherberge",
+   "hint": "zh_hints:1",
+   "reason": "「青年旅舍」與「青年旅館」同義，不重複放入"
+  }
+ ],
+ "p_report": {
+  "tool": "de_check_word",
+  "rules_version": 2,
+  "round": "W0012",
+  "stage": "P",
+  "attempt": 1,
+  "expected": 100,
+  "got": 100,
+  "gate": "REPORT",
+  "counts": {
+   "ERROR": 0,
+   "WARN": 2,
+   "INFO": 19,
+   "respond": 1
+  },
+  "signature": "none",
+  "truncated": false,
+  "missing_ratio": 0.0,
+  "parse": {
+   "whole_ok": true,
+   "cut_tail": false,
+   "syntax_errors": 0
+  },
+  "errors": [],
+  "warns": [
+   {
+    "rule": "W8a",
+    "word": "Kamera",
+    "seq": 1138,
+    "path": "emoji",
+    "msg": "📷 已被「Fotoapparat」用過（de_used_emoji.txt）"
+   },
+   {
+    "rule": "W6a",
+    "word": "Kostüm",
+    "seq": 1183,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   }
+  ],
+  "info": [
+   {
+    "rule": "I2",
+    "word": "informieren",
+    "seq": 1109,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「通知」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "interessant",
+    "seq": 1114,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「有意思的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Interview",
+    "seq": 1117,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「採訪」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "jemand",
+    "seq": 1127,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「有人」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Jugendherberge",
+    "seq": 1131,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Herberge」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "Jugendherberge",
+    "seq": 1131,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「青年旅舍」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Kalbfleisch",
+    "seq": 1135,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Kalb」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Kamillentee",
+    "seq": 1139,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Kamille」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "Karneval",
+    "seq": 1141,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「狂歡節（德國用法）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Kasten",
+    "seq": 1148,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「箱（德國用法）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Klosterlikör",
+    "seq": 1166,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Likör」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "Kneipe",
+    "seq": 1168,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「酒館（德國用法）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Kontakt",
+    "seq": 1177,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「聯繫」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Kostüm",
+    "seq": 1183,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「服裝」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Krankenschwester",
+    "seq": 1186,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「護士」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Kräutertee",
+    "seq": 1188,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Kraut」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Küchenkräuter",
+    "seq": 1190,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Kraut」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Kuckucksuhr",
+    "seq": 1192,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Kuckuck」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "kühl",
+    "seq": 1193,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「涼爽的」沒有逐字出現在任何 zh"
+   }
+  ],
+  "doubts": [],
+  "pending": [],
+  "skipped": [
+   "S12、I3（回報檔，第 ② 段）"
+  ],
+  "stats": {
+   "entries": 100,
+   "error_entries": 0,
+   "senses_avg": 1.04,
+   "meanings_avg": 1.28,
+   "w3_nodata": 4,
+   "bands": [
+    {
+     "from": 1,
+     "to": 25,
+     "got": 25,
+     "errors": 0,
+     "warns": 0
+    },
+    {
+     "from": 26,
+     "to": 50,
+     "got": 25,
+     "errors": 0,
+     "warns": 1
+    },
+    {
+     "from": 51,
+     "to": 75,
+     "got": 25,
+     "errors": 0,
+     "warns": 0
+    },
+    {
+     "from": 76,
+     "to": 100,
+     "got": 25,
+     "errors": 0,
+     "warns": 1
+    }
+   ],
+   "by_rule": {
+    "I1": 7,
+    "I2": 12,
+    "W6a": 1,
+    "W8a": 1
+   }
+  }
+ },
+ "signature": "none",
+ "f_preview": {
+  "counts": {
+   "ERROR": 0,
+   "WARN": 2,
+   "INFO": 19,
+   "respond": 1
+  },
+  "signature": "none"
+ }
+}
