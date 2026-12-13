@@ -1,0 +1,527 @@
+{
+  "batch": "W0015",
+  "checked": 100,
+  "reviewed": [
+    "Produktname",
+    "Profi",
+    "Profilname",
+    "Prüfungszimmer",
+    "Public Relations",
+    "Pullover",
+    "Punkt",
+    "Puppe",
+    "putzen",
+    "Puzzle",
+    "Pyramide",
+    "Quadratmeter",
+    "Radio",
+    "raten",
+    "Ratespiel",
+    "Ratgeber",
+    "Ratgebertext",
+    "Rathaus",
+    "Rätoromanisch",
+    "Ratschlag",
+    "Rätsel",
+    "rausbringen",
+    "reagieren",
+    "Reaktion",
+    "Rechtschreibung",
+    "reden",
+    "Regel",
+    "regelmäßig",
+    "regeln",
+    "Reihe",
+    "reiten",
+    "Rentner",
+    "Rezept",
+    "Rhythmus",
+    "Rock",
+    "Rockmusik",
+    "Rockmusik-Fan",
+    "Rollenspiel",
+    "rosa",
+    "Rösti",
+    "rot",
+    "Rote Grütze",
+    "Rücken",
+    "rückwärts",
+    "rufen",
+    "Ruhe",
+    "rund",
+    "runterkommen",
+    "Russisch",
+    "Sache",
+    "Sahne",
+    "Salbe",
+    "Salbei",
+    "Salsa",
+    "sammeln",
+    "Samstag",
+    "Satzpuzzle",
+    "sauber",
+    "Sauna",
+    "Schach spielen",
+    "Schatz",
+    "schauen",
+    "Schauspieler",
+    "Schauspieler werden",
+    "Schauspielkunst",
+    "schenken",
+    "schieben",
+    "Schinkenbrot",
+    "Schlafraum",
+    "Schlafzimmer",
+    "schlank",
+    "schlimm",
+    "Schloss",
+    "Schmerz",
+    "schmutzig",
+    "Schnee",
+    "schneien",
+    "schnell fahren",
+    "Schnupfen",
+    "Schokolade",
+    "Schokoladenkuchen",
+    "Schreibtraining",
+    "schriftlich",
+    "schwanger",
+    "schwarz",
+    "schwarze Haare",
+    "Schweden",
+    "Schwedisch",
+    "Schweiz",
+    "segeln",
+    "Seht mal",
+    "Seite",
+    "Sekretär",
+    "Sekt",
+    "selbst",
+    "seltsam",
+    "senkrecht",
+    "September",
+    "Sessel",
+    "Silvester"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Profilname",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "個人檔案名稱"
+      ],
+      "reason": "個人檔案顯示的名稱可以與登入用的使用者名稱不同"
+    },
+    {
+      "word": "Prüfungszimmer",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "考試用的房間"
+      ],
+      "reason": "Zimmer 指一間房間，考場可以涵蓋多間試場，而考試教室又限於教室"
+    },
+    {
+      "word": "Public Relations",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "公關"
+      ],
+      "reason": "公關是公共關係的簡稱，兩個譯詞在這個義項重複"
+    },
+    {
+      "word": "Punkt",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "點",
+        "句點",
+        "項目",
+        "分（計分單位）"
+      ],
+      "reason": "計分時 Punkt 指一分，得分容易被理解成獲得分數的動作"
+    },
+    {
+      "word": "Puppe",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "娃娃"
+      ],
+      "reason": "玩偶與娃娃在本義項重複，單寫玩偶也容易涵蓋動物等非人形玩具"
+    },
+    {
+      "word": "putzen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "清潔",
+        "刷（牙）"
+      ],
+      "reason": "打掃在此是清潔的一種，刷牙的常用搭配另有學習價值"
+    },
+    {
+      "word": "raten",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "建議（某人）"
+          ],
+          "forms": {
+            "pres3": "rät",
+            "pret": "riet",
+            "perf": "hat geraten"
+          },
+          "gov": "+ Dat",
+          "note": "jemandem zu etwas raten 可表示建議某人採取某種做法"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "猜"
+          ],
+          "forms": {
+            "pres3": "rät",
+            "pret": "riet",
+            "perf": "hat geraten"
+          }
+        }
+      ],
+      "reason": "建議義與猜測義的語意和搭配不同，接受建議的人用與格"
+    },
+    {
+      "word": "Ratgeber",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "顧問"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Ratgeber",
+          "fem": "Ratgeberin"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "實用指南"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Ratgeber"
+        }
+      ],
+      "reason": "人物義有陰性形，書籍義指提供實用建議的出版品"
+    },
+    {
+      "word": "Ratgebertext",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "提供實用建議的文章"
+      ],
+      "reason": "建議文章與指南文章在這裡是同一種文體，直述用途較清楚"
+    },
+    {
+      "word": "reden",
+      "path": "senses[0].gov",
+      "type": "gov_wrong",
+      "severity": "medium",
+      "fix": "über + Akk",
+      "reason": "談論主題時使用 über 加受格，原例句未明標格位"
+    },
+    {
+      "word": "Regel",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "規則"
+      ],
+      "reason": "原詞在此是一個概括義，通則與規則重複"
+    },
+    {
+      "word": "Reihe",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": [
+        "一排",
+        "順序",
+        "系列"
+      ],
+      "reason": "輪到某人來自 an der Reihe sein 的整個搭配，單獨的 Reihe 在這裡是名詞"
+    },
+    {
+      "word": "reiten",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "騎馬"
+      ],
+      "reason": "單寫騎容易被誤用在騎單車等並非此動詞通常描述的動作"
+    },
+    {
+      "word": "Rezept",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "食譜"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Rezepte"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "處方"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Rezepte"
+        }
+      ],
+      "reason": "烹調用的食譜與醫療用的處方是不同領域的獨立義項"
+    },
+    {
+      "word": "Rösti",
+      "path": "given.plural_only",
+      "type": "given_doubt",
+      "severity": "medium",
+      "fix": false,
+      "reason": "瑞士標準德語可用 die Rösti 指一份薯餅，並非僅有複數"
+    },
+    {
+      "word": "Rote Grütze",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "紅色莓果甜羹"
+      ],
+      "reason": "常見做法是把莓果煮成濃稠的甜點，果凍容易讓人誤以為質地必須凝固成塊"
+    },
+    {
+      "word": "Rücken",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "背部"
+      ],
+      "reason": "背和背部在這裡是同一個身體部位"
+    },
+    {
+      "word": "rückwärts",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "往後",
+        "倒著"
+      ],
+      "reason": "倒退單獨使用時容易讀成動詞，倒著也涵蓋倒著數等無移動的用法"
+    },
+    {
+      "word": "rufen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "呼喊",
+        "叫（某人）來"
+      ],
+      "reason": "原譯的叫範圍過廣，而請某人來又額外帶有禮貌請託的語氣"
+    },
+    {
+      "word": "Ruhe",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "寧靜",
+        "休息"
+      ],
+      "reason": "安靜與寧靜在這裡重複描述沒有聲響或干擾的狀態"
+    },
+    {
+      "word": "rund",
+      "path": "senses[1].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "大約用於數字前，如 rund zehn。固定用語 rund um die Uhr 指全天候",
+      "reason": "原註只列出不同於數量約略義的固定用語，容易混淆兩種用法"
+    },
+    {
+      "word": "Sahne",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "liquid cream",
+      "reason": "whipped cream 指打發後的鮮奶油，Sahne 本身也指尚未打發的鮮奶油"
+    },
+    {
+      "word": "Schauspielkunst",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "戲劇表演藝術",
+        "演技"
+      ],
+      "reason": "表演藝術涵蓋音樂與舞蹈等領域，原詞聚焦於演戲的藝術"
+    },
+    {
+      "word": "Schinkenbrot",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "火腿麵包片"
+      ],
+      "reason": "火腿麵包也可指把火腿做進麵包餡的烘焙品，原詞通常指加上火腿的麵包片"
+    },
+    {
+      "word": "Schinkenbrot",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "三明治圖示也常表示各種其他內餡，無法指明火腿"
+    },
+    {
+      "word": "Schinkenbrot",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "ham on bread",
+      "reason": "ham sandwich 容易只呈現兩片麵包夾火腿，原詞也常指單片麵包鋪火腿"
+    },
+    {
+      "word": "Schlafraum",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "sleeping quarters",
+      "reason": "dormitory room 只指宿舍寢室，Schlafraum 泛指供人睡覺的房間"
+    },
+    {
+      "word": "schneien",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "medium",
+      "fix": "表示天氣時通常用 es 作形式主詞，動詞仍可依時態變化",
+      "reason": "只用 es schneit 的說法會讓人誤以為過去式或完成式不能使用"
+    },
+    {
+      "word": "schnell fahren",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "開得快",
+        "騎得快"
+      ],
+      "reason": "fahren 也可指騎車，開快車有時還帶有超速的含意"
+    },
+    {
+      "word": "Schnupfen",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "鼻炎（鼻塞、流鼻水）"
+      ],
+      "reason": "Schnupfen 指以鼻塞、流鼻水為主的鼻部症狀或鼻炎，感冒則包含更廣的症狀"
+    },
+    {
+      "word": "Schreibtraining",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "寫作訓練"
+      ],
+      "reason": "寫作練習與寫作訓練在這裡是同義譯詞"
+    },
+    {
+      "word": "segeln",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "駕帆船",
+        "乘帆船航行"
+      ],
+      "reason": "航行單獨使用也包括機動船，segeln 的這個用法需要有帆船"
+    },
+    {
+      "word": "Sekt",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "開瓶圖示也常表示香檳、乾杯或慶祝，並非專指氣泡酒"
+    },
+    {
+      "word": "selbst",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": [
+        "自己"
+      ],
+      "reason": "代名詞義強調本人，親自通常是這個詞放進整句後的副詞式譯法"
+    },
+    {
+      "word": "selbst",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "可置於所指的人之後，如 ich selbst，搭配動詞時常譯成親自",
+      "reason": "補上實際搭配可保留提示中的親自用法"
+    },
+    {
+      "word": "Silvester",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "十二月三十一日",
+        "跨年夜"
+      ],
+      "reason": "台灣的除夕通常指農曆年前最後一天，Silvester 指國曆十二月三十一日及當晚"
+    }
+  ]
+}
