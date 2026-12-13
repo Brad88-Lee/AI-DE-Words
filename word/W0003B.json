@@ -1,0 +1,734 @@
+{
+  "batch": "W0003",
+  "checked": 100,
+  "reviewed": [
+    "erlauben",
+    "Erwachsene",
+    "erzählen",
+    "es",
+    "Essen",
+    "essen",
+    "euer",
+    "fahren",
+    "Fahrer",
+    "Fahrkarte",
+    "Fahrrad",
+    "falsch",
+    "Familie",
+    "Familienname",
+    "Familienstand",
+    "Farbe",
+    "Fax",
+    "fehlen",
+    "Fehler",
+    "Feier-",
+    "feiern",
+    "fernsehen",
+    "fertig",
+    "Feuer",
+    "Fieber",
+    "Film",
+    "finden",
+    "Firma",
+    "Fisch",
+    "Flasche",
+    "Fleisch",
+    "fliegen",
+    "Flughafen",
+    "Flugzeug",
+    "Formular",
+    "Foto",
+    "Frage",
+    "fragen",
+    "Frau",
+    "frei",
+    "Freizeit",
+    "fremd",
+    "freuen",
+    "Freund",
+    "früher",
+    "Frühstück",
+    "frühstücken",
+    "Führung",
+    "für",
+    "Fuß",
+    "Fußball",
+    "Garten",
+    "Gast",
+    "geben",
+    "geboren",
+    "Geburtsjahr",
+    "Geburtsort",
+    "Geburtstag",
+    "gefallen",
+    "gegen",
+    "gehen",
+    "gehören",
+    "Geld",
+    "Gemüse",
+    "geöffnet",
+    "Gepäck",
+    "gerade",
+    "geradeaus",
+    "gern",
+    "Geschäft",
+    "Geschenk",
+    "geschlossen",
+    "Geschwister",
+    "Gespräch",
+    "gestern",
+    "gestorben",
+    "Getränk",
+    "Gewicht",
+    "gewinnen",
+    "Glas",
+    "glauben",
+    "gleich",
+    "Gleis",
+    "Glück",
+    "glücklich",
+    "Glückwunsch",
+    "Grad",
+    "gratulieren",
+    "grillen",
+    "groß",
+    "Größe",
+    "Großeltern",
+    "Großmutter",
+    "Großvater",
+    "Gruppe",
+    "Gruß",
+    "gültig",
+    "günstig",
+    "gut",
+    "Haar"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Essen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "食物",
+            "餐點"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Essen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "用餐"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": null
+        }
+      ],
+      "reason": "名詞化的不定式表示用餐這個活動時沒有複數，與可數的餐點義用法不同。"
+    },
+    {
+      "word": "Essen",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "盤子和餐具也常代表餐具本身或餐廳，無法明確指食物。"
+    },
+    {
+      "word": "essen",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "餐具圖示也常用來標記餐廳或餐桌用品，無法明確表示正在吃東西。"
+    },
+    {
+      "word": "fahren",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "medium",
+      "fix": "bus passenger",
+      "reason": "driving 通常指自己開車，首義則是搭乘交通工具。"
+    },
+    {
+      "word": "Fahrkarte",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "通用票券圖示也常代表電影票或活動門票，無法明確指車票。"
+    },
+    {
+      "word": "Fax",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "傳真文件",
+        "傳真機"
+      ],
+      "reason": "傳真可泛指傳送的動作，名詞詞條亦應清楚標明傳送的文件和設備。"
+    },
+    {
+      "word": "Fax",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "傳真機圖示表示設備，首義是收到或送出的傳真文件。"
+    },
+    {
+      "word": "Fax",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "fax document",
+      "reason": "原搜尋詞會找到傳真機，應配合首義改為傳真文件。"
+    },
+    {
+      "word": "fehlen",
+      "path": "senses[0].gov",
+      "type": "gov_wrong",
+      "severity": "medium",
+      "fix": "+ Dat",
+      "reason": "某人缺少東西或想念某人時，fehlen 用第三格標示感受到缺少的人。"
+    },
+    {
+      "word": "fehlen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "缺少",
+        "缺席",
+        "（因不在而）讓某人想念",
+        "（問病情時）有哪裡不適"
+      ],
+      "reason": "問病情的譯法應限定在 Was fehlt Ihnen? 一類句型，以免把 fehlen 當成一般表示身體不適的動詞。"
+    },
+    {
+      "word": "feiern",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "彩帶圖示也常表示恭喜或派對，無法明確表示慶祝的動作。"
+    },
+    {
+      "word": "fernsehen",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "電視機圖示也表示設備本身，未呈現看電視的動作。"
+    },
+    {
+      "word": "Feuer",
+      "path": "given.sg_only",
+      "type": "given_doubt",
+      "severity": "medium",
+      "fix": false,
+      "reason": "火災可按次數計數，例如 mehrere Feuer，複數與單數同形。"
+    },
+    {
+      "word": "Film",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "場記板也常表示拍攝或製作，無法只對應作品本身。"
+    },
+    {
+      "word": "Firma",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "公司是經營組織，辦公室照片只呈現可能的工作場所。"
+    },
+    {
+      "word": "Fleisch",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "肉排圖示容易讓人聯想到特定的牛排或肉塊，涵蓋不了一般的肉類。"
+    },
+    {
+      "word": "Frage",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "問號也常表示困惑或標點符號，且詞條說的是抽象的提問內容。"
+    },
+    {
+      "word": "fragen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "詢問"
+      ],
+      "reason": "問和詢問在這個義項可合成一個譯法。"
+    },
+    {
+      "word": "fragen",
+      "path": "senses[0].gov",
+      "type": "gov_wrong",
+      "severity": "medium",
+      "fix": "nach + Dat",
+      "reason": "詢問想找的人、物品或資訊可用 nach 加第三格，例如 nach dem Weg fragen。"
+    },
+    {
+      "word": "frei",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "空著的",
+            "自由的"
+          ],
+          "comp": "freier",
+          "sup": "am freiesten",
+          "note": "複合詞字尾 -frei 表示免除或不含某物"
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "免費的"
+          ],
+          "comp": null,
+          "sup": null,
+          "note": "例如 Eintritt frei（免費入場）"
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "不用上班或上課的"
+          ],
+          "comp": null,
+          "sup": null,
+          "note": "frei haben 指休假或不用上班、上課"
+        }
+      ],
+      "reason": "免費及當天不用上班的用法不適合套用自由義的比較級和最高級。"
+    },
+    {
+      "word": "Freizeit",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "空閒時間"
+      ],
+      "reason": "Freizeit 指可自由運用的時間，單說休閒容易被理解成活動本身。"
+    },
+    {
+      "word": "Führung",
+      "path": "topics",
+      "type": "topics_bad",
+      "severity": "low",
+      "fix": [
+        "交通與旅行",
+        "工作與商業"
+      ],
+      "reason": "首義為導覽，旅行主題應排在領導所屬的工作主題之前。"
+    },
+    {
+      "word": "Fußball",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "足球（球具）"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Fußbälle",
+          "parts": [
+            "Fuß",
+            "Ball"
+          ],
+          "parts_form": [
+            "Fuß",
+            "ball"
+          ]
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "足球運動"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": null
+        }
+      ],
+      "reason": "器材可數，而 Fußball spielen 的足球是不可數的運動名稱。"
+    },
+    {
+      "word": "geben",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "給"
+          ],
+          "forms": {
+            "pres3": "gibt",
+            "pret": "gab",
+            "perf": "hat gegeben"
+          },
+          "note": "給予的對象用第三格，給的東西用第四格",
+          "gov": "+ Dat"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "有（存在）"
+          ],
+          "forms": {
+            "pres3": "gibt",
+            "pret": "gab",
+            "perf": "hat gegeben"
+          },
+          "note": "存在句用 es 作形式主詞，例如 Es gibt einen Bus.",
+          "gov": "+ Akk"
+        }
+      ],
+      "reason": "給予與 es gibt 的存在用法意思不同，兩者的句型與配價也不同。"
+    },
+    {
+      "word": "Geburtstag",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "蛋糕圖示也常指蛋糕或其他慶祝場合，而生日是一天。"
+    },
+    {
+      "word": "Geburtstag",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "生日蛋糕是慶生物品，不能作為生日這個日期的指稱。"
+    },
+    {
+      "word": "gefallen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "讓（某人）喜歡"
+      ],
+      "reason": "兩個譯法在此意思相同，可合成一條並保留德文的主語方向。"
+    },
+    {
+      "word": "gefallen",
+      "path": "senses[0].gov",
+      "type": "gov_wrong",
+      "severity": "medium",
+      "fix": "+ Dat",
+      "reason": "gefallen 的感受者用第三格，例如 Das gefällt mir。"
+    },
+    {
+      "word": "gehen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "走路",
+            "去（某地）"
+          ],
+          "forms": {
+            "pres3": "geht",
+            "pret": "ging",
+            "perf": "ist gegangen"
+          },
+          "note": "例如 zu Fuß gehen（步行）"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "行得通",
+            "運作"
+          ],
+          "forms": {
+            "pres3": "geht",
+            "pret": "ging",
+            "perf": "ist gegangen"
+          },
+          "note": "例如 Das geht nicht.（這樣不行）"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "過得（好或不好）"
+          ],
+          "forms": {
+            "pres3": "geht",
+            "pret": "ging",
+            "perf": "ist gegangen"
+          },
+          "note": "Wie geht es dir? 用第三格表示關心的對象",
+          "gov": "+ Dat"
+        }
+      ],
+      "reason": "步行、可行或運作，以及詢問近況是不同用法，其中問候句還以第三格標示對象。"
+    },
+    {
+      "word": "gehören",
+      "path": "senses[0].gov",
+      "type": "gov_wrong",
+      "severity": "medium",
+      "fix": "+ Dat",
+      "reason": "表示所有權時，所有者直接用第三格，與 gehören zu 的句型不同。"
+    },
+    {
+      "word": "Geld",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "歐元鈔票也常特指歐元或現金，無法泛指金錢。"
+    },
+    {
+      "word": "gerade",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adv.",
+          "zh": [
+            "正在",
+            "剛剛",
+            "正好"
+          ]
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "筆直的"
+          ],
+          "comp": "gerader",
+          "sup": "am geradesten"
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "偶數的"
+          ],
+          "comp": null,
+          "sup": null
+        }
+      ],
+      "reason": "數字的奇偶與物體筆直是不同義項，偶數義沒有比較級或最高級。"
+    },
+    {
+      "word": "Geschäft",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "商店"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Geschäfte"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "生意",
+            "交易"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Geschäfte"
+        }
+      ],
+      "reason": "商店是場所，生意或交易是商業活動，在常見句型中的指稱不同。"
+    },
+    {
+      "word": "geschlossen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "關閉的",
+        "未營業的"
+      ],
+      "reason": "商店標示 geschlossen 只說明目前不開放營業，有時也會持續多天。"
+    },
+    {
+      "word": "Glas",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "玻璃杯"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Gläser"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "玻璃"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": null
+        }
+      ],
+      "reason": "容器可數並用 Gläser，玻璃材質則通常用不可數的單數。"
+    },
+    {
+      "word": "gleich",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "相同的"
+          ],
+          "comp": null,
+          "sup": null,
+          "note": "例如 die gleiche Größe（相同的尺寸）"
+        },
+        {
+          "pos": "adv.",
+          "zh": [
+            "馬上"
+          ]
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "（對某人而言）都無所謂的"
+          ],
+          "comp": null,
+          "sup": null,
+          "note": "Das ist mir gleich.（我都可以）",
+          "gov": "+ Dat"
+        }
+      ],
+      "reason": "表示無所謂時要區分帶第三格表示在意者的句型與單純表示相同的形容詞義。"
+    },
+    {
+      "word": "Gleis",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "鐵軌",
+        "（車站的）股道"
+      ],
+      "reason": "Gleis 指列車行駛的軌道或編號股道，候車月台本身是 Bahnsteig。"
+    },
+    {
+      "word": "Gleis",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "車站標示 Gleis 3 指第 3 股道，旅客要到相應的月台候車。",
+      "reason": "號碼指股道，也可協助旅客找到相應的候車月台。"
+    },
+    {
+      "word": "gratulieren",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "祝賀（某人）"
+      ],
+      "reason": "恭喜和祝賀在這個義項沒有語義差異。"
+    },
+    {
+      "word": "grillen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "燒烤"
+      ],
+      "reason": "grillen 可用於魚、蔬菜等食材，只說烤肉會讓詞義顯得過窄。"
+    },
+    {
+      "word": "grillen",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "grilling food",
+      "reason": "用動作片語可直接呈現燒烤，避免搜尋到泛指烤肉聚會的畫面。"
+    },
+    {
+      "word": "Großmutter",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "年長女性圖示也常指任何年長女性，無法明確表達祖孫關係。"
+    },
+    {
+      "word": "Großvater",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "年長男性圖示也常指任何年長男性，無法明確表達祖孫關係。"
+    },
+    {
+      "word": "Gruß",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "問候"
+      ],
+      "reason": "問候已涵蓋致意的意思，備註也提供了書信結尾的用法。"
+    }
+  ]
+}
