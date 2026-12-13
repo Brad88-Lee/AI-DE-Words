@@ -1,0 +1,566 @@
+{
+  "batch": "W0002",
+  "checked": 100,
+  "reviewed": [
+    "benutzen",
+    "Beruf",
+    "besetzt",
+    "besichtigen",
+    "besser",
+    "beste",
+    "bestellen",
+    "besuchen",
+    "Bett",
+    "bezahlen",
+    "Bier",
+    "Bild",
+    "billig",
+    "Birne",
+    "bis",
+    "bisschen",
+    "Bitte",
+    "bitte",
+    "bitten",
+    "bitter",
+    "bleiben",
+    "Bleistift",
+    "Blick",
+    "Blume",
+    "Bogen",
+    "böse",
+    "brauchen",
+    "breit",
+    "Brief",
+    "Briefmarke",
+    "bringen",
+    "Brot",
+    "Brötchen",
+    "Bruder",
+    "Buch",
+    "Buchstabe",
+    "buchstabieren",
+    "Bus",
+    "Butter",
+    "Café",
+    "CD",
+    "Chef",
+    "circa",
+    "Computer",
+    "da",
+    "Dame",
+    "daneben",
+    "Dank",
+    "danke",
+    "danken",
+    "dann",
+    "Datum",
+    "dauern",
+    "dein",
+    "denn",
+    "der",
+    "dich",
+    "dieser",
+    "dir",
+    "Disco",
+    "Doktor",
+    "Doppelzimmer",
+    "Dorf",
+    "dort",
+    "draußen",
+    "drucken",
+    "drücken",
+    "Drucker",
+    "durch",
+    "Durchsage",
+    "dürfen",
+    "Durst",
+    "Dusche",
+    "duschen",
+    "E-Mail",
+    "Ecke",
+    "Ehemann",
+    "Ehepartner",
+    "Ei",
+    "eilig",
+    "ein",
+    "einfach",
+    "Eingang",
+    "einkaufen",
+    "einladen",
+    "Einladung",
+    "einmal",
+    "einsteigen",
+    "Eintritt",
+    "Einzelzimmer",
+    "Eltern",
+    "Empfänger",
+    "empfehlen",
+    "Ende",
+    "enden",
+    "entschuldigen",
+    "Entschuldigung",
+    "er",
+    "Ergebnis",
+    "erklären"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "bestellen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "點餐",
+            "訂購",
+            "預訂"
+          ],
+          "forms": {
+            "pres3": "bestellt",
+            "pret": "bestellte",
+            "perf": "hat bestellt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "轉達（問候、口信）"
+          ],
+          "forms": {
+            "pres3": "bestellt",
+            "pret": "bestellte",
+            "perf": "hat bestellt"
+          },
+          "note": "例如 Grüße bestellen：代為問候"
+        }
+      ],
+      "reason": "轉達問候或口信與點餐、訂購的意思不同，宜獨立列出。"
+    },
+    {
+      "word": "bestellen",
+      "path": "topics",
+      "type": "topics_bad",
+      "severity": "low",
+      "fix": [
+        "飲食",
+        "日常生活",
+        "家庭與人際"
+      ],
+      "reason": "代為轉達問候與口信也屬於人際往來。"
+    },
+    {
+      "word": "besuchen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "拜訪（某人）",
+        "參觀（某地）",
+        "參加（課程、活動）",
+        "就讀（學校）"
+      ],
+      "reason": "拜訪已涵蓋探望，而參加課程和就讀學校對應不同受詞。"
+    },
+    {
+      "word": "besuchen",
+      "path": "topics",
+      "type": "topics_bad",
+      "severity": "low",
+      "fix": [
+        "家庭與人際",
+        "學校與學習",
+        "日常生活"
+      ],
+      "reason": "參加課程與就讀學校都是常見用法，應納入學習主題。"
+    },
+    {
+      "word": "bezahlen",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "付款",
+        "付錢給（某人）"
+      ],
+      "reason": "bezahlen 也可直接以收錢的人為受詞，例如 jemanden für seine Arbeit bezahlen。"
+    },
+    {
+      "word": "Bild",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "圖畫",
+        "照片"
+      ],
+      "reason": "圖片概括了同列的圖畫和照片，沒有增加一個可區分的常用義。"
+    },
+    {
+      "word": "bis",
+      "path": "senses[1].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "直到（某事發生）"
+      ],
+      "reason": "bis 引導的是動作持續到的時間界線，單寫在某事以前可能讓人誤解成須提前完成。"
+    },
+    {
+      "word": "bitte",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "請",
+        "不客氣",
+        "給你（遞東西時）",
+        "（沒聽清楚時）什麼？"
+      ],
+      "reason": "遞交對方要的東西時也常單獨說 bitte。"
+    },
+    {
+      "word": "bleiben",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "留下來",
+        "維持（某種狀態）"
+      ],
+      "reason": "留下來可同時涵蓋停留的意思，也避免把 bleiben 誤解為留下物品。"
+    },
+    {
+      "word": "Blick",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "目光",
+        "一瞥",
+        "視野",
+        "看到的景色"
+      ],
+      "reason": "景色這一譯法應指從特定位置看到的景象，如 Blick aufs Meer。"
+    },
+    {
+      "word": "böse",
+      "path": "senses[0].gov",
+      "type": "gov_wrong",
+      "severity": "medium",
+      "fix": "+ Dat",
+      "reason": "表示生某人的氣時，jemandem böse sein 可直接接第三格。"
+    },
+    {
+      "word": "Brief",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "信封圖示也常指信封本身，無法只對應首義的信件。"
+    },
+    {
+      "word": "Bruder",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "哥哥或弟弟"
+      ],
+      "reason": "德文單數可指哥哥或弟弟，三條並列容易讓人以為還有專指一群兄弟的義項。"
+    },
+    {
+      "word": "Buchstabe",
+      "path": "senses[0].weak",
+      "type": "noun_extra_wrong",
+      "severity": "uncertain",
+      "fix": null,
+      "reason": "單數第三格和第四格用 Buchstaben，屬格用 Buchstabens，是否把這種混合變化列入 weak 待確認。"
+    },
+    {
+      "word": "Buchstabe",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "單數第三格和第四格為 Buchstaben，屬格為 Buchstabens。",
+      "reason": "補充單數各格有助於分清同形的複數與帶額外 s 的屬格。"
+    },
+    {
+      "word": "Bus",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "公車",
+        "巴士（如遊覽車）"
+      ],
+      "reason": "Bus 也可指遊覽車或長途巴士，並不限於市區公車。"
+    },
+    {
+      "word": "CD",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "可存放音樂或電腦資料，與 DVD 是不同規格。",
+      "reason": "光碟是較廣的類別，需要補充 CD 所指的特定格式。"
+    },
+    {
+      "word": "danken",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "向誰道謝用第三格，感謝的事由用 für 加第四格。",
+      "reason": "感謝對象和事由可同時出現，兩者的格不同。"
+    },
+    {
+      "word": "denn",
+      "path": "senses[1].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "呢（疑問語氣）",
+        "到底（追問時）"
+      ],
+      "reason": "Wie heißt du denn? 也可以是語氣平和的詢問，用到底會過度加重語氣。"
+    },
+    {
+      "word": "der",
+      "path": "senses[1].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "可當指示代名詞指人或物，作關係代名詞時用來引導關係子句。",
+      "reason": "補充兩種代名詞的句法功能，有助於辨別指示用法與關係用法。"
+    },
+    {
+      "word": "Doktor",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "醫生義常見於口語稱呼，博士頭銜縮寫為 Dr.。",
+      "reason": "補充醫生義的稱呼語境，可區分職業稱謂與博士頭銜。"
+    },
+    {
+      "word": "durch",
+      "path": "senses[0].zh",
+      "type": "hints_missed",
+      "severity": "medium",
+      "fix": [
+        "穿過",
+        "透過",
+        "由於",
+        "整個…期間（後置用法）"
+      ],
+      "reason": "整段時間的提示只出現在備註，應收進譯義並保留後置條件。"
+    },
+    {
+      "word": "durch",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "時間用法例：die ganze Nacht durch（整夜）。",
+      "reason": "譯義已說明後置條件，備註可保留實際句法例子。"
+    },
+    {
+      "word": "Durst",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "口渴的感覺"
+      ],
+      "reason": "Durst 是表示生理感覺的名詞，搭配 haben 時才可整體譯為口渴。"
+    },
+    {
+      "word": "Dusche",
+      "path": "senses[0].zh",
+      "type": "hints_missed",
+      "severity": "medium",
+      "fix": [
+        "淋浴間",
+        "淋浴設備",
+        "一次淋浴"
+      ],
+      "reason": "淋浴間指空間，沒有涵蓋輪次提示中用於沖澡的設備。"
+    },
+    {
+      "word": "Dusche",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "蓮蓬頭符號同時常指淋浴設備與沖澡，無法明確指向首義淋浴間。"
+    },
+    {
+      "word": "duschen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "淋浴（沖澡）"
+      ],
+      "reason": "洗澡也可以指泡澡，duschen 指的是用水從上方沖洗。"
+    },
+    {
+      "word": "Ecke",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "medium",
+      "fix": "um die Ecke 可指在轉角過去不遠處，也可指動作轉過街角。",
+      "reason": "原備註只收了位置用法，gehen 或 biegen 等動詞搭配時可表示轉過街角。"
+    },
+    {
+      "word": "einfach",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "簡單的",
+            "樸素的"
+          ],
+          "comp": "einfacher",
+          "sup": "am einfachsten"
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "單程的"
+          ],
+          "comp": null,
+          "sup": null,
+          "note": "例如 eine einfache Fahrkarte：單程車票"
+        },
+        {
+          "pos": "part.",
+          "zh": [
+            "就是",
+            "真是"
+          ],
+          "note": "語氣詞，加強語氣"
+        }
+      ],
+      "reason": "單程是交通上的獨立義項，也無法使用簡單義的比較級與最高級。"
+    },
+    {
+      "word": "einfach",
+      "path": "topics",
+      "type": "topics_bad",
+      "severity": "low",
+      "fix": [
+        "日常生活",
+        "交通與旅行"
+      ],
+      "reason": "一般事物的簡易性及單程票是明確的常用主題。"
+    },
+    {
+      "word": "Eingang",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "入口"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Eingänge"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "收件",
+            "入帳"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Eingänge",
+          "note": "例如確認收到電子郵件或款項"
+        }
+      ],
+      "reason": "行政用語也常用 Eingang 表示郵件或款項的收到，與出入口的意思不同。"
+    },
+    {
+      "word": "einladen",
+      "path": "topics",
+      "type": "topics_bad",
+      "severity": "low",
+      "fix": [
+        "家庭與人際",
+        "交通與旅行"
+      ],
+      "reason": "第二個意思是裝載貨物，也涉及交通運輸。"
+    },
+    {
+      "word": "Entschuldigung",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "道歉",
+            "請假單"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Entschuldigungen",
+          "note": "單獨說 Entschuldigung! 時可用於道歉或引起注意"
+        },
+        {
+          "pos": "interj.",
+          "zh": [
+            "對不起",
+            "不好意思"
+          ]
+        }
+      ],
+      "reason": "單獨用來道歉或打擾別人時是感嘆用法，應與名詞的道歉或請假單分開。"
+    },
+    {
+      "word": "erklären",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "解釋"
+          ],
+          "forms": {
+            "pres3": "erklärt",
+            "pret": "erklärte",
+            "perf": "hat erklärt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "宣告",
+            "聲明"
+          ],
+          "forms": {
+            "pres3": "erklärt",
+            "pret": "erklärte",
+            "perf": "hat erklärt"
+          },
+          "note": "例如 den Rücktritt erklären：宣布辭職"
+        }
+      ],
+      "reason": "解說內容與正式作出宣告各有不同的用法，應分成兩個義項。"
+    }
+  ]
+}
