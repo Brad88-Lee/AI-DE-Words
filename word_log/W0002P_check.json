@@ -1,0 +1,435 @@
+{
+ "tool": "de_pcheck",
+ "ok": true,
+ "p_check_id": "f475515ff8c48bb6",
+ "round": "W0002",
+ "errors": [],
+ "warns": [
+  {
+   "rule": "W6a",
+   "word": "bestellen",
+   "seq": 107,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w001"
+  },
+  {
+   "rule": "W6a",
+   "word": "Birne",
+   "seq": 114,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w002"
+  },
+  {
+   "rule": "W6d",
+   "word": "bis",
+   "seq": 115,
+   "path": "senses",
+   "msg": "hints.pos 的 adv. 沒有出現在任何義項",
+   "respond": true,
+   "id": "w003"
+  },
+  {
+   "rule": "W6a",
+   "word": "Bogen",
+   "seq": 125,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w004"
+  },
+  {
+   "rule": "W6b",
+   "word": "der",
+   "seq": 156,
+   "path": "senses",
+   "msg": "同時有 det. 與 pron. 義項（意思相同只立 det.，代名詞用法寫 note）",
+   "respond": true,
+   "id": "w005"
+  },
+  {
+   "rule": "W6d",
+   "word": "durch",
+   "seq": 169,
+   "path": "senses",
+   "msg": "hints.pos 的 adv. 沒有出現在任何義項",
+   "respond": true,
+   "id": "w006"
+  },
+  {
+   "rule": "W6a",
+   "word": "Eingang",
+   "seq": 183,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w007"
+  },
+  {
+   "rule": "W6a",
+   "word": "einladen",
+   "seq": 185,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w008"
+  },
+  {
+   "rule": "W6a",
+   "word": "erklären",
+   "seq": 200,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w009"
+  }
+ ],
+ "doubts": [],
+ "issues": {
+  "counts": {
+   "applied": 33,
+   "uncertain": 1
+  },
+  "attention": []
+ },
+ "unsure": [
+  {
+   "word": "Buchstabe",
+   "path": "senses[0].weak",
+   "reason": "屬格 -ns 的混合變化，是否算弱變化名詞沒把握"
+  },
+  {
+   "word": "Bogen",
+   "path": "senses[0].plural",
+   "reason": "標準複數 Bogen，南德奧地利作 Bögen"
+  },
+  {
+   "word": "besser",
+   "path": "senses[0].comp",
+   "reason": "本身是比較級，comp、sup 寫 null"
+  },
+  {
+   "word": "beste",
+   "path": "senses[0].comp",
+   "reason": "本身是最高級，comp、sup 寫 null"
+  }
+ ],
+ "hints_dropped": [],
+ "p_report": {
+  "tool": "de_check_word",
+  "rules_version": 2,
+  "round": "W0002",
+  "stage": "P",
+  "attempt": 1,
+  "expected": 100,
+  "got": 100,
+  "gate": "REPORT",
+  "counts": {
+   "ERROR": 0,
+   "WARN": 9,
+   "INFO": 22,
+   "respond": 9
+  },
+  "signature": "none",
+  "truncated": false,
+  "missing_ratio": 0.0,
+  "parse": {
+   "whole_ok": true,
+   "cut_tail": false,
+   "syntax_errors": 0
+  },
+  "errors": [],
+  "warns": [
+   {
+    "rule": "W6a",
+    "word": "bestellen",
+    "seq": 107,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Birne",
+    "seq": 114,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6d",
+    "word": "bis",
+    "seq": 115,
+    "path": "senses",
+    "msg": "hints.pos 的 adv. 沒有出現在任何義項",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Bogen",
+    "seq": 125,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6b",
+    "word": "der",
+    "seq": 156,
+    "path": "senses",
+    "msg": "同時有 det. 與 pron. 義項（意思相同只立 det.，代名詞用法寫 note）",
+    "respond": true
+   },
+   {
+    "rule": "W6d",
+    "word": "durch",
+    "seq": 169,
+    "path": "senses",
+    "msg": "hints.pos 的 adv. 沒有出現在任何義項",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Eingang",
+    "seq": 183,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "einladen",
+    "seq": 185,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "erklären",
+    "seq": 200,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   }
+  ],
+  "info": [
+   {
+    "rule": "I2",
+    "word": "bestellen",
+    "seq": 107,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「點（餐）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "bestellen",
+    "seq": 107,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「預約」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "besuchen",
+    "seq": 108,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「探望」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Bild",
+    "seq": 112,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「圖片」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Bitte",
+    "seq": 117,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「請託」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "bleiben",
+    "seq": 121,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「停留」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "bleiben",
+    "seq": 121,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「保持」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Bleistift",
+    "seq": 122,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Blei」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "Blick",
+    "seq": 123,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「眼光」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Bogen",
+    "seq": 125,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「答案紙」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Bruder",
+    "seq": 134,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「兄弟」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Bruder",
+    "seq": 134,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「哥哥／弟弟」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "CD",
+    "seq": 141,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「CD」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "dauern",
+    "seq": 153,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「持續（時間）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "dauern",
+    "seq": 153,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「需要（時間）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "drücken",
+    "seq": 167,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「擠腳」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "durch",
+    "seq": 169,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「經過」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "ein",
+    "seq": 181,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「一（個）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "einmal",
+    "seq": 187,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「連…都不」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "enden",
+    "seq": 195,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「終止」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "entschuldigen",
+    "seq": 196,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「請原諒」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "erklären",
+    "seq": 200,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「說明」沒有逐字出現在任何 zh"
+   }
+  ],
+  "doubts": [],
+  "pending": [],
+  "skipped": [
+   "S12、I3（回報檔，第 ② 段）"
+  ],
+  "stats": {
+   "entries": 100,
+   "error_entries": 0,
+   "senses_avg": 1.17,
+   "meanings_avg": 1.9,
+   "w3_nodata": 0,
+   "bands": [
+    {
+     "from": 1,
+     "to": 25,
+     "got": 25,
+     "errors": 0,
+     "warns": 4
+    },
+    {
+     "from": 26,
+     "to": 50,
+     "got": 25,
+     "errors": 0,
+     "warns": 0
+    },
+    {
+     "from": 51,
+     "to": 75,
+     "got": 25,
+     "errors": 0,
+     "warns": 2
+    },
+    {
+     "from": 76,
+     "to": 100,
+     "got": 25,
+     "errors": 0,
+     "warns": 3
+    }
+   ],
+   "by_rule": {
+    "I1": 1,
+    "I2": 21,
+    "W6a": 6,
+    "W6b": 1,
+    "W6d": 2
+   }
+  }
+ },
+ "signature": "none",
+ "f_preview": {
+  "counts": {
+   "ERROR": 0,
+   "WARN": 9,
+   "INFO": 22,
+   "respond": 9
+  },
+  "signature": "none"
+ }
+}
