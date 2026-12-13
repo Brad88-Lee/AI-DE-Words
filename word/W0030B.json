@@ -1,0 +1,528 @@
+{
+  "batch": "W0030",
+  "checked": 100,
+  "reviewed": [
+    "stehlen",
+    "Stellung",
+    "Sternschnuppe",
+    "Stichwort",
+    "Stirn",
+    "Stoff",
+    "Stofftasche",
+    "Stofftier",
+    "Stopp",
+    "Strandblick",
+    "Studentenwohnheim",
+    "stürmisch",
+    "Sudan",
+    "Super-Champion",
+    "Superangebot",
+    "Surf-Mode",
+    "Süße",
+    "Süßigkeiten essen",
+    "Symptom",
+    "Tach",
+    "tanken",
+    "Tankstelle",
+    "Taschenlampe",
+    "Täter",
+    "Tatort",
+    "Tausch-Börse",
+    "Tauschpartner",
+    "Technik",
+    "Technologie",
+    "Teddy",
+    "Teeladen",
+    "Teig",
+    "Teilzeit",
+    "Telefonkarte",
+    "Textabschnitt",
+    "Theaterfestival",
+    "Theaterstück",
+    "Themen-Spaziergang",
+    "Thunfisch",
+    "Tief",
+    "Tiefdruckgebiet",
+    "Tischtennis",
+    "Top-Preis",
+    "topmodern",
+    "Tourismus",
+    "touristisch",
+    "Trainer",
+    "transportieren",
+    "Treffpunkt",
+    "Trend",
+    "trennen",
+    "Treppenhaus",
+    "Trinkgeld",
+    "Trockenheit",
+    "Türkisch",
+    "TV-Erfolgsgeschichte",
+    "TV-Krimi",
+    "TV-Programm",
+    "Typ",
+    "übergeben",
+    "überhaupt",
+    "überqueren",
+    "überraschen",
+    "Überraschung",
+    "überzeugen",
+    "Ufer",
+    "ukrainisch",
+    "umweltfreundlich",
+    "Umweltschutz",
+    "unangenehm",
+    "und andere",
+    "ungemütlich",
+    "Unternehmen",
+    "Unternehmer",
+    "Untersuchung",
+    "Unterteil",
+    "unzufrieden",
+    "Unzufriedenheit",
+    "Urlaubs-Souvenir",
+    "Urlaubstag",
+    "Vanillesoße",
+    "Vegetarier",
+    "vegetarisch",
+    "Veranstaltungskalender",
+    "Verband",
+    "verbessern",
+    "verbinden",
+    "verbrauchen",
+    "Verdächtige",
+    "verfilmen",
+    "Verkauf",
+    "verlängern",
+    "Verletzung",
+    "Vernissage",
+    "Verpackung",
+    "verrückt",
+    "versalzen",
+    "verschicken",
+    "verschließen",
+    "Versicherung"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Stellung",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "位置",
+            "姿勢"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Stellungen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "職位"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Stellungen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "立場"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Stellungen"
+        }
+      ],
+      "reason": "身體或物體的位置、受僱的職位和對事情所持的立場是不同用法。"
+    },
+    {
+      "word": "Stirn",
+      "path": "given.sg_only",
+      "type": "given_doubt",
+      "severity": "medium",
+      "fix": false,
+      "reason": "Stirn 有複數 Stirnen，雖然談到個人的額頭時通常用單數。"
+    },
+    {
+      "word": "Stoff",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "布料",
+            "物質"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Stoffe"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "題材"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Stoffe"
+        }
+      ],
+      "reason": "布料與物質是實體材料，文學或故事的題材是另一個義項。"
+    },
+    {
+      "word": "Surf-Mode",
+      "path": "senses[0].plural",
+      "type": "plural_wrong",
+      "severity": "uncertain",
+      "fix": null,
+      "reason": "泛指衝浪風服飾可用單數，但這個複合詞在指多種流行款式時是否常用複數仍不確定。"
+    },
+    {
+      "word": "Tach",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "你好！"
+      ],
+      "reason": "Tach 是口語招呼語，用「你好」可保留原本的日常語氣。"
+    },
+    {
+      "word": "Teig",
+      "path": "senses[0].zh",
+      "type": "mainland_term",
+      "severity": "low",
+      "fix": [
+        "麵糰",
+        "麵糊"
+      ],
+      "reason": "揉成一糰的麵粉製品在臺灣通常寫作「麵糰」。"
+    },
+    {
+      "word": "Themen-Spaziergang",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "主題步行活動"
+      ],
+      "reason": "這個複合字只表示圍繞某個主題的散步活動，本身沒有必然由人導覽的意思。"
+    },
+    {
+      "word": "Themen-Spaziergang",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "themed walking tour",
+      "reason": "guided walk 缺少核心的主題元素，且暗示一定有導覽員。"
+    },
+    {
+      "word": "Top-Preis",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "優惠價"
+      ],
+      "reason": "Top-Preis 通常是廣告上稱讚價格優惠的說法，頭獎通常寫 Hauptpreis。"
+    },
+    {
+      "word": "touristisch",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "觀光的"
+          ],
+          "comp": null,
+          "sup": null
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "觀光色彩濃厚的"
+          ],
+          "comp": "touristischer",
+          "sup": "am touristischsten"
+        }
+      ],
+      "reason": "表示與觀光有關時通常不可比較，形容地方的觀光色彩深淺時可以用 touristischer。"
+    },
+    {
+      "word": "trennen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "分開",
+        "分類"
+      ],
+      "reason": "同一義項的「分開」與「分離」只是近義重述。"
+    },
+    {
+      "word": "TV-Krimi",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "電視犯罪劇"
+      ],
+      "reason": "TV-Krimi 也可指單集的犯罪題材電視電影，不一定是連續播出的影集。"
+    },
+    {
+      "word": "Typ",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "類型",
+            "型號"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Typen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "傢伙"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Typen"
+        }
+      ],
+      "reason": "表示物件的類型或型號與口語稱呼某個男人是不同用法。"
+    },
+    {
+      "word": "überhaupt",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": [
+        "根本",
+        "到底",
+        "一般而言"
+      ],
+      "reason": "überhaupt 的概括用法指整體或一般情況，「總之」則容易誤作總結前文的連接語。"
+    },
+    {
+      "word": "ukrainisch",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "烏克蘭的",
+        "烏克蘭語的"
+      ],
+      "reason": "ukrainisch 也常描述語言，例如 ukrainische Texte 指烏克蘭語寫成的文本。"
+    },
+    {
+      "word": "Unternehmen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "企業"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Unternehmen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "行動",
+            "計畫"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Unternehmen"
+        }
+      ],
+      "reason": "經營事業的組織和人們著手進行的行動或計畫是不同義項。"
+    },
+    {
+      "word": "Urlaubstag",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "休假日（計入假額的一天）"
+      ],
+      "reason": "Urlaubstag 指一次休假中的一天或可使用的一天假額，一般固定休息日是 freier Tag。"
+    },
+    {
+      "word": "verbinden",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "連接",
+            "轉接（電話）"
+          ],
+          "forms": {
+            "pres3": "verbindet",
+            "pret": "verband",
+            "perf": "hat verbunden"
+          },
+          "gov": "mit + Dat"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "包紮"
+          ],
+          "forms": {
+            "pres3": "verbindet",
+            "pret": "verband",
+            "perf": "hat verbunden"
+          }
+        }
+      ],
+      "reason": "連接或轉接用 mit 帶出連接對象，包紮傷口則有獨立意思和不同的用法。"
+    },
+    {
+      "word": "verbrauchen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "消耗",
+        "用完"
+      ],
+      "reason": "「消耗」和「耗用」同義，改列「用完」可涵蓋資源已經耗盡的用法。"
+    },
+    {
+      "word": "Verletzung",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "傷勢",
+            "傷害"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Verletzungen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "違反",
+            "侵害"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Verletzungen"
+        }
+      ],
+      "reason": "身體受傷和違反規定或侵害權利各有不同用法。"
+    },
+    {
+      "word": "Vernissage",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "藝術展開幕式"
+      ],
+      "reason": "Vernissage 也可指雕塑、攝影等藝術展覽的開幕活動。"
+    },
+    {
+      "word": "versalzen",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": [
+        "放太多鹽"
+      ],
+      "reason": "單說 versalzen 指加鹽過量，「搞砸」是 jemandem die Suppe versalzen 等固定說法的引申義。"
+    },
+    {
+      "word": "versalzen",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "jemandem die Suppe versalzen：壞了某人的好事。",
+      "reason": "把固定說法補進註記能交代「搞砸」的引申義需要什麼語境。"
+    },
+    {
+      "word": "Versicherung",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "保險"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Versicherungen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "保險公司"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Versicherungen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "保證"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Versicherungen"
+        }
+      ],
+      "reason": "投保的保障、提供保障的公司與口頭或書面的保證是不同用法。"
+    }
+  ]
+}
