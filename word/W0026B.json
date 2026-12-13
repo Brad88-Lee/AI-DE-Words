@@ -1,0 +1,620 @@
+{
+  "batch": "W0026",
+  "checked": 100,
+  "reviewed": [
+    "herausfinden",
+    "Hering",
+    "Herz",
+    "Herzinfarkt",
+    "Herzkrankheit",
+    "Herzog",
+    "hineinpassen",
+    "hinfallen",
+    "hingehen",
+    "hinunter",
+    "Hip-Hop-Fest",
+    "historisch",
+    "Hitzeperiode",
+    "Hoch",
+    "Hochdruckgebiet",
+    "höchstens",
+    "Hochzeitsfeier",
+    "Hoffnung",
+    "Höhepunkt",
+    "Holzkreuz",
+    "hoppla",
+    "Hörbuch",
+    "Hotelangestellte",
+    "Hügel",
+    "Hühnchenbrust",
+    "hungrig",
+    "ideal",
+    "Impfung",
+    "Import",
+    "Industriemeister",
+    "Inspektor",
+    "Interessierte",
+    "Internet-Eintrag",
+    "Internetplattform",
+    "IT-Abteilung",
+    "Jahrestemperatur",
+    "Jahrzehnt",
+    "je",
+    "jenseits",
+    "Jubiläum",
+    "Judo",
+    "Judo machen",
+    "Jurastudium",
+    "Jury",
+    "Kabel",
+    "Kaffeehaus",
+    "Kaiserdom",
+    "Kajak",
+    "Kälte",
+    "Kanne",
+    "Kartoffelpüree",
+    "Kartoffelsuppe",
+    "Kartoffelwesen",
+    "Karton",
+    "Kassette",
+    "Kaugummi",
+    "kaum",
+    "keiner",
+    "Keller-Bar",
+    "Kessel",
+    "Kfz-Steuer",
+    "Kfz-Werkstatt",
+    "Kilo",
+    "Kilogramm",
+    "Kinderbuch",
+    "Kinderwagen",
+    "Kindheit",
+    "Kindheitserinnerungen",
+    "Kissen",
+    "Kite-Surfen",
+    "Klang",
+    "Klappentext",
+    "kleben",
+    "Kleider",
+    "Kleingruppe",
+    "klettern",
+    "Klosterkirche",
+    "knapp",
+    "Knoblauch",
+    "Knoblauchsalami",
+    "Knödel",
+    "Kochgewohnheiten",
+    "kognitiv",
+    "Kohlenhydrate",
+    "kommentieren",
+    "Kommissar",
+    "Kommode",
+    "kommunikativ",
+    "Komplikation",
+    "kompliziert",
+    "Konferenzraum",
+    "Königstochter",
+    "Konkurrenz",
+    "Konsulat",
+    "Kontinent",
+    "Kontrolle",
+    "Konzerthalle",
+    "Konzertkarte",
+    "Kopfschmerztablette",
+    "Krankenwagen"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Herz",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "心臟"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Herzen",
+          "gen": "Herzens"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "內心"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Herzen",
+          "gen": "Herzens",
+          "note": "etwas liegt mir am Herzen 表示某事對我很重要"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "中心地帶"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Herzen",
+          "gen": "Herzens",
+          "note": "如 im Herzen der Stadt，指在市中心"
+        }
+      ],
+      "reason": "身體器官、感情所在和地理中心是不同用法，先列基本的器官義"
+    },
+    {
+      "word": "Herz",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "愛心圖示常指愛、喜歡或按讚，詞條首義則是心臟這個器官"
+    },
+    {
+      "word": "Herz",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "anatomical heart",
+      "reason": "heart 也會呈現象徵愛情的愛心，圖片應指向心臟器官"
+    },
+    {
+      "word": "hinfallen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "跌倒",
+        "掉到地上"
+      ],
+      "reason": "hinfallen 指人或物體倒落地面，掉下去容易被理解成任何從高處向下落的動作"
+    },
+    {
+      "word": "Hip-Hop-Fest",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "嘻哈文化節"
+      ],
+      "reason": "嘻哈活動也可包含街舞或塗鴉，單寫音樂節會限縮活動範圍"
+    },
+    {
+      "word": "Hoch",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "高氣壓區"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Hochs"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "高峰"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Hochs"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "歡呼聲"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Hochs",
+          "note": "ein Hoch auf jemanden 表示為某人歡呼"
+        }
+      ],
+      "reason": "氣象上的高氣壓區、狀態高峰與歡呼聲是獨立用法，歡呼也不一定伴隨乾杯"
+    },
+    {
+      "word": "Hochzeitsfeier",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "婚禮慶祝活動"
+      ],
+      "reason": "婚宴側重餐飲，而 Hochzeitsfeier 也可指婚禮後的派對等活動"
+    },
+    {
+      "word": "Hoffnung",
+      "path": "senses[0].gov",
+      "type": "gov_wrong",
+      "severity": "medium",
+      "fix": "auf + Akk",
+      "reason": "用名詞 Hoffnung 表達對某事的期盼時常接 auf 加受格"
+    },
+    {
+      "word": "Impfung",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "針筒圖示也常表示一般注射或抽血，首義特指預防接種"
+    },
+    {
+      "word": "Import",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "進口"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "進口商品"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Importe"
+        }
+      ],
+      "reason": "進口作為活動通常不可數，Importe 可指具體進口商品"
+    },
+    {
+      "word": "Industriemeister",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "具工業技術資格的現場主管"
+      ],
+      "reason": "Industriemeister 是德國進階職業資格及其持有者，工作包括生產管理與技術指導，工業技師容易被理解成台灣的技師證照"
+    },
+    {
+      "word": "Jahrestemperatur",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "uncertain",
+      "fix": null,
+      "reason": "年均溫常明寫為 Jahresmitteltemperatur，缺少教材句子無法確認此處是否特指平均值"
+    },
+    {
+      "word": "je",
+      "path": "senses[2].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "越……越……"
+      ],
+      "reason": "依情況而定是 je nachdem 的整個片語譯法，原註已保留這個用法"
+    },
+    {
+      "word": "Judo machen",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "practicing judo",
+      "reason": "單寫 judo 只命名運動，改寫後明確要求呈現練習柔道的動作"
+    },
+    {
+      "word": "Kaiserdom",
+      "path": "given.sg_only",
+      "type": "given_doubt",
+      "severity": "medium",
+      "fix": false,
+      "reason": "可指多座與皇帝或帝國有關的主教座堂，複數可用 Kaiserdome"
+    },
+    {
+      "word": "Kälte",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "發抖臉圖示表示人冷到發抖的反應，Kälte 首義指寒冷這個狀態"
+    },
+    {
+      "word": "Kartoffelwesen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "uncertain",
+      "fix": null,
+      "reason": "缺少教材圖文，無法確認是用馬鈴薯做成的人偶，還是故事中的虛構生物"
+    },
+    {
+      "word": "Karton",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "紙箱"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Kartons"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "厚紙板"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": null
+        }
+      ],
+      "reason": "紙箱是可數物件，厚紙板作為材料通常不可數"
+    },
+    {
+      "word": "Kessel",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "水壺",
+            "大鍋"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Kessel"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "鍋爐"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Kessel"
+        }
+      ],
+      "reason": "供盛裝或燒煮的容器與供暖等用途的鍋爐設備是不同用法"
+    },
+    {
+      "word": "Kfz-Steuer",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "機動車輛稅"
+      ],
+      "reason": "德國的稅目涵蓋機動車輛，汽車牌照稅容易被誤認成台灣特定的使用牌照稅"
+    },
+    {
+      "word": "Kilogramm",
+      "path": "given.sg_only",
+      "type": "given_doubt",
+      "severity": "medium",
+      "fix": false,
+      "reason": "數字後常用不變形式 Kilogramm，但其他用法可見複數 Kilogramme"
+    },
+    {
+      "word": "kleben",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "gluing paper",
+      "reason": "glue 也會以膠水瓶為圖片主體，詞條首義指黏貼的動作"
+    },
+    {
+      "word": "knapp",
+      "path": "senses",
+      "type": "pos_missing",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "緊缺的",
+            "差距很小的",
+            "緊身的"
+          ],
+          "comp": "knapper",
+          "sup": "am knappsten"
+        },
+        {
+          "pos": "adv.",
+          "zh": [
+            "略少於",
+            "勉強達到"
+          ],
+          "note": "如 knapp zehn Euro 指不到十歐元，knapp gewonnen 指險勝"
+        }
+      ],
+      "reason": "略少於及勉強達到是修飾數量或結果的副詞用法，與形容詞義應分列"
+    },
+    {
+      "word": "Kommissar",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "警務督察"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Kommissare",
+          "fem": "Kommissarin"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "專員"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Kommissare",
+          "fem": "Kommissarin"
+        }
+      ],
+      "reason": "警務職級與受委任負責特定事務的專員是獨立義項"
+    },
+    {
+      "word": "Kommissar",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "police inspector",
+      "reason": "police detective 偏重是否執行偵查，首義指的是警務職級"
+    },
+    {
+      "word": "Kommode",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "抽屜櫃"
+      ],
+      "reason": "五斗櫃容易讓學習者誤以為必須有五個抽屜，Kommode 未限定抽屜數量"
+    },
+    {
+      "word": "kommunikativ",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "善於溝通的",
+        "與溝通有關的"
+      ],
+      "reason": "溝通的指涉不明，第二義可清楚形容溝通相關的能力或活動"
+    },
+    {
+      "word": "Komplikation",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "使事情複雜的問題"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Komplikationen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "併發症"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Komplikationen"
+        }
+      ],
+      "reason": "醫療上的併發症與一般情況變得複雜所遇到的問題是不同用法"
+    },
+    {
+      "word": "Konkurrenz",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "競爭"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Konkurrenzen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "競爭對手"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null,
+          "note": "die Konkurrenz 可集合指競爭者"
+        }
+      ],
+      "reason": "競爭是活動或情勢，die Konkurrenz 也可作集合名詞指競爭者"
+    },
+    {
+      "word": "Kontrolle",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "查驗"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Kontrollen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "控制",
+            "管制"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null,
+          "note": "unter Kontrolle 指在掌控中"
+        }
+      ],
+      "reason": "查驗證件等行動可數，掌控狀態則通常不可數"
+    },
+    {
+      "word": "Kopfschmerztablette",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "緩解頭痛的藥片"
+      ],
+      "reason": "頭痛藥也可為藥水或其他劑型，Tablette 明確指藥片"
+    }
+  ]
+}
