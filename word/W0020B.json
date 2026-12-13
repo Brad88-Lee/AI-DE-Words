@@ -1,0 +1,673 @@
+{
+  "batch": "W0020",
+  "checked": 100,
+  "reviewed": [
+    "hängen",
+    "Hauptstadt",
+    "Heft",
+    "heiß",
+    "her",
+    "heraus",
+    "herein",
+    "herstellen",
+    "herunterladen",
+    "hin",
+    "hoffen",
+    "Homepage",
+    "innere",
+    "Insel",
+    "intelligent",
+    "Interesse",
+    "interessieren",
+    "Jeans",
+    "joggen",
+    "Katze",
+    "Kaufhaus",
+    "Kenntnisse",
+    "klappen",
+    "Klavier",
+    "kontrollieren",
+    "Körper",
+    "Kosmetik",
+    "kostenlos",
+    "Krankenkasse",
+    "Kredit",
+    "Kreuzung",
+    "Krimi",
+    "Kultur",
+    "kündigen",
+    "Kunst",
+    "lassen",
+    "leihen",
+    "liefern",
+    "Link",
+    "Löffel",
+    "Lüge",
+    "lügen",
+    "Magen",
+    "Mailbox",
+    "mancher",
+    "Mannschaft",
+    "meistens",
+    "merken",
+    "Messe",
+    "Messer",
+    "Mineralwasser",
+    "Mitarbeiter",
+    "Mittel",
+    "mittlere",
+    "Mobiltelefon",
+    "Mode",
+    "Motor",
+    "Motorroller",
+    "Nachricht",
+    "nass",
+    "nebenan",
+    "nervös",
+    "niemand",
+    "nirgends",
+    "Note",
+    "notwendig",
+    "Nudel",
+    "nützlich",
+    "offen",
+    "online",
+    "organisieren",
+    "packen",
+    "Paket",
+    "Parfüm",
+    "Passwort",
+    "Pferd",
+    "Pflanze",
+    "plötzlich",
+    "Portion",
+    "Poster",
+    "Postkarte",
+    "preiswert",
+    "privat",
+    "pro",
+    "probieren",
+    "Programm",
+    "Projekt",
+    "prüfen",
+    "Qualität",
+    "Quiz",
+    "Rad",
+    "rechnen",
+    "recht haben",
+    "reich",
+    "Reifen",
+    "Reinigung",
+    "renovieren",
+    "reservieren",
+    "Rest",
+    "Rind"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "hängen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "掛著"
+      ],
+      "reason": "不及物義表示某物處於懸掛狀態，保留掛著可清楚區別第二義項的掛某物"
+    },
+    {
+      "word": "herstellen",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "製造",
+        "建立（聯繫）"
+      ],
+      "reason": "製造和生產在此重複，Kontakt herstellen 的建立聯繫義也很常見"
+    },
+    {
+      "word": "hoffen",
+      "path": "senses[0].gov",
+      "type": "gov_wrong",
+      "severity": "medium",
+      "fix": "auf + Akk",
+      "reason": "希望某件事發生可用 auf 加受格，原註已指出這項常見搭配"
+    },
+    {
+      "word": "Insel",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "棕櫚小島圖示也常表示熱帶度假，單字則不限於這種島嶼"
+    },
+    {
+      "word": "Interesse",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "興趣"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Interessen",
+          "note": "對某事有興趣：Interesse an + Dat",
+          "gov": "an + Dat"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "利益"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Interessen",
+          "note": "表示應維護的利益時常用複數 Interessen"
+        }
+      ],
+      "reason": "興趣常接 an 加與格，利益義則有自己的常見搭配與複數用法"
+    },
+    {
+      "word": "Jeans",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "圖示也常泛指長褲，單看圖示無法確定布料是牛仔布"
+    },
+    {
+      "word": "kontrollieren",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "查驗"
+          ],
+          "forms": {
+            "pres3": "kontrolliert",
+            "pret": "kontrollierte",
+            "perf": "hat kontrolliert"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "控制",
+            "管制"
+          ],
+          "forms": {
+            "pres3": "kontrolliert",
+            "pret": "kontrollierte",
+            "perf": "hat kontrolliert"
+          }
+        }
+      ],
+      "reason": "查驗證件之類的核查與控制局勢或管制出入是不同的用法"
+    },
+    {
+      "word": "Kosmetik",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "口紅圖示也可直接表示口紅或唇妝，首義涵蓋各種化妝品"
+    },
+    {
+      "word": "Krankenkasse",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "medium",
+      "fix": "在德國多指承辦法定健康保險的機構",
+      "reason": "原註只寫法定健康保險，容易將承辦組織與保險制度本身混淆"
+    },
+    {
+      "word": "Kredit",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "貸款"
+      ],
+      "reason": "台灣的信貸常專指信用貸款，Kredit 也涵蓋有擔保的貸款"
+    },
+    {
+      "word": "Kreuzung",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "交叉路口"
+      ],
+      "reason": "十字路口只是交叉路口的一種，Kreuzung 也可以指其他形狀的交叉路口"
+    },
+    {
+      "word": "Krimi",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "偵探小說",
+        "犯罪推理影劇"
+      ],
+      "reason": "以影劇類型統整可保留電影與電視劇兩種用法，並避免把刑事劇理解成特定的警匪劇類型"
+    },
+    {
+      "word": "kündigen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "解約",
+            "辭職",
+            "退租"
+          ],
+          "forms": {
+            "pres3": "kündigt",
+            "pret": "kündigte",
+            "perf": "hat gekündigt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "解雇（某人）"
+          ],
+          "forms": {
+            "pres3": "kündigt",
+            "pret": "kündigte",
+            "perf": "hat gekündigt"
+          },
+          "gov": "+ Dat"
+        }
+      ],
+      "reason": "雇主以與格指明被解雇的人時，kündigen 是解雇，原譯只收了辭職和解約等用法"
+    },
+    {
+      "word": "Kunst",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "調色盤圖示主要表示繪畫或配色，藝術也包含其他形式"
+    },
+    {
+      "word": "Kunst",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "art painting 只描述繪畫，藝術這個概念沒有指定具體的圖片主體"
+    },
+    {
+      "word": "lassen",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "讓（某人做）",
+        "請人做（某事）",
+        "留下",
+        "停止（某事）"
+      ],
+      "reason": "讓與允許在此重疊，用於 Lass das 一類的句子時還有叫人停止的常見義"
+    },
+    {
+      "word": "leihen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "借給（某人）"
+      ],
+      "reason": "借出和借給某人在此義項重複"
+    },
+    {
+      "word": "leihen",
+      "path": "senses[1].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "向人借"
+      ],
+      "reason": "借入和向人借在此義項都是表示取用別人的物品"
+    },
+    {
+      "word": "leihen",
+      "path": "senses[1].refl_optional",
+      "type": "refl_wrong",
+      "severity": "medium",
+      "fix": true,
+      "reason": "借入義也可用 von 指明來源而省略反身代名詞，如 ein Buch von einem Freund leihen"
+    },
+    {
+      "word": "liefern",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "卡車圖示也常表示貨車、搬家或一般運輸，無法指明送貨的動作"
+    },
+    {
+      "word": "Link",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "鏈環圖示也常表示實體鍊條，首義指網路上的連結"
+    },
+    {
+      "word": "meistens",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "大多時候"
+      ],
+      "reason": "meistens 表示頻率，大多單獨使用也可修飾數量而顯得含糊"
+    },
+    {
+      "word": "Mineralwasser",
+      "path": "given.sg_only",
+      "type": "given_doubt",
+      "severity": "medium",
+      "fix": false,
+      "reason": "日常多用單數，但指不同種類的礦泉水時可用複數 Mineralwässer"
+    },
+    {
+      "word": "Mittel",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "方法",
+            "手段"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Mittel"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "藥劑",
+            "特定用途的製劑"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Mittel",
+          "note": "如藥物或清潔劑"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "資金"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Mittel",
+          "note": "資金義通常用複數 Mittel"
+        }
+      ],
+      "reason": "方法、用於特定目的的製劑及資金是獨立的常見用法，而用品單獨使用範圍過廣"
+    },
+    {
+      "word": "Motorroller",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "速克達"
+      ],
+      "reason": "機車也包括其他形式的摩托車，速克達才能指出原詞所指的車型"
+    },
+    {
+      "word": "Motorroller",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "motor scooter",
+      "reason": "scooter 也可指沒有馬達的滑板車，應指明是機動車輛"
+    },
+    {
+      "word": "nebenan",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "在隔壁"
+      ],
+      "reason": "在旁邊可泛指任意相鄰位置，nebenan 通常指隔壁的房間、店面或住處"
+    },
+    {
+      "word": "nirgends",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "哪裡都不",
+        "哪裡都沒有"
+      ],
+      "reason": "nirgends 也可否定其他動作，不能只譯成表示不存在的哪裡都沒有"
+    },
+    {
+      "word": "Note",
+      "path": "senses[1].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "單數可指一個音符，樂譜通常用複數 Noten",
+      "reason": "音符與樂譜的常用數不同，補註可避免把單張樂譜說成 eine Note"
+    },
+    {
+      "word": "Nudel",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "一盤義大利麵的圖示也可指整道料理，Nudel 指麵條本身且不限於這種搭配"
+    },
+    {
+      "word": "online",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "在線上",
+        "透過網路"
+      ],
+      "reason": "連線容易被理解成建立連線的動作，副詞義描述在線上的狀態或透過網路的方式"
+    },
+    {
+      "word": "Pflanze",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "幼苗圖示也常表示發芽或成長，這個名詞泛指各種植物"
+    },
+    {
+      "word": "pro",
+      "path": "senses[0].case",
+      "type": "case_wrong",
+      "severity": "medium",
+      "fix": [
+        "Akk",
+        "Dat"
+      ],
+      "reason": "pro 可接受格也可接與格，兩種格位可在有詞尾的用法中區分"
+    },
+    {
+      "word": "pro",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "如受格 pro angefangenen Tag、與格 pro angefangenem Tag",
+      "reason": "只示範無冠詞名詞看不出格位，補上詞尾例子可說明兩種用法"
+    },
+    {
+      "word": "Programm",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "節目",
+            "節目表"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Programme"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "電腦程式"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Programme"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "計畫"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Programme"
+        }
+      ],
+      "reason": "演出或廣播節目、電腦程式及計畫在日常用法中指不同事物"
+    },
+    {
+      "word": "Rad",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "輪子"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Räder"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "腳踏車"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Räder",
+          "note": "Fahrrad 的簡稱"
+        }
+      ],
+      "reason": "輪子是零件，腳踏車是交通工具，分開可避免混淆同一字形的兩個用法"
+    },
+    {
+      "word": "Reinigung",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "乾洗店"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Reinigungen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "清潔"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Reinigungen"
+        }
+      ],
+      "reason": "乾洗店是提供服務的場所，清潔則指清理的過程"
+    },
+    {
+      "word": "Rind",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "牛"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Rinder"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "牛肉"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": null
+        }
+      ],
+      "reason": "動物義可數且有複數 Rinder，食材義指牛肉時一般不可數"
+    },
+    {
+      "word": "Rind",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "domestic cattle",
+      "reason": "cow 通常指母牛，Rind 的動物義可指不同性別的牛"
+    },
+    {
+      "word": "Rind",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "圖示也常特指母牛或乳牛，詞條首義泛指牛"
+    }
+  ]
+}

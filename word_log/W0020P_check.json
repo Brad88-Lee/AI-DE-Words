@@ -1,0 +1,628 @@
+{
+ "tool": "de_pcheck",
+ "ok": true,
+ "p_check_id": "78aa2097de356a2a",
+ "round": "W0020",
+ "errors": [],
+ "warns": [
+  {
+   "rule": "W1",
+   "word": "hängen",
+   "seq": 1901,
+   "path": "senses[1]",
+   "msg": "與 given 不同的欄位：forms.perf（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w001"
+  },
+  {
+   "rule": "W6a",
+   "word": "kontrollieren",
+   "seq": 1925,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w002"
+  },
+  {
+   "rule": "W8a",
+   "word": "lügen",
+   "seq": 1942,
+   "path": "emoji",
+   "msg": "🤥 與同輪的「Lüge」重複",
+   "id": "w003",
+   "respond": false
+  },
+  {
+   "rule": "W6a",
+   "word": "Messe",
+   "seq": 1949,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w004"
+  },
+  {
+   "rule": "W6a",
+   "word": "Mittel",
+   "seq": 1953,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w005"
+  },
+  {
+   "rule": "W6a",
+   "word": "Mittel",
+   "seq": 1953,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w006"
+  },
+  {
+   "rule": "W8a",
+   "word": "Mobiltelefon",
+   "seq": 1955,
+   "path": "emoji",
+   "msg": "📱 已被「Handy」用過（de_used_emoji.txt）",
+   "id": "w007",
+   "respond": false
+  },
+  {
+   "rule": "W6a",
+   "word": "Note",
+   "seq": 1965,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w008"
+  },
+  {
+   "rule": "W6a",
+   "word": "Programm",
+   "seq": 1986,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w009"
+  },
+  {
+   "rule": "W6a",
+   "word": "Programm",
+   "seq": 1986,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w010"
+  },
+  {
+   "rule": "W6a",
+   "word": "Rad",
+   "seq": 1991,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w011"
+  },
+  {
+   "rule": "W6a",
+   "word": "Reinigung",
+   "seq": 1996,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w012"
+  },
+  {
+   "rule": "W1",
+   "word": "Rind",
+   "seq": 2000,
+   "path": "senses[1]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w013"
+  }
+ ],
+ "doubts": [
+  {
+   "id": "d001",
+   "word": "Mineralwasser",
+   "seq": 1951,
+   "path": "given.sg_only",
+   "given": true,
+   "suggest": "Mineralwässer",
+   "respond": true,
+   "from": [
+    {
+     "by": "A",
+     "reason": "Duden 列有複數 Mineralwässer（指不同種類的礦泉水），但日常幾乎只用單數，照鎖定值寫 null",
+     "suggest": "Mineralwässer"
+    },
+    {
+     "by": "B",
+     "reason": "日常多用單數，但指不同種類的礦泉水時可用複數 Mineralwässer",
+     "suggest": false
+    }
+   ]
+  }
+ ],
+ "issues": {
+  "counts": {
+   "applied": 39,
+   "given": 1
+  },
+  "attention": []
+ },
+ "unsure": [
+  {
+   "word": "privat",
+   "path": "senses[0].comp",
+   "reason": "privat 一般視為不可比較，comp、sup 寫 null；口語偶見 privater"
+  },
+  {
+   "word": "plötzlich",
+   "path": "senses[0].comp",
+   "reason": "視為不可比較，comp、sup 寫 null"
+  },
+  {
+   "word": "leihen",
+   "path": "senses[1].refl",
+   "reason": "借入用 sich（Dat）etwas leihen；不確定 sich 是否應標可省略"
+  },
+  {
+   "word": "Hauptstadt",
+   "path": "senses[0].parts",
+   "reason": "Haupt 不在字表，拆分沒把握"
+  }
+ ],
+ "hints_dropped": [],
+ "p_report": {
+  "tool": "de_check_word",
+  "rules_version": 2,
+  "round": "W0020",
+  "stage": "P",
+  "attempt": 1,
+  "expected": 100,
+  "got": 100,
+  "gate": "REPORT",
+  "counts": {
+   "ERROR": 0,
+   "WARN": 13,
+   "INFO": 37,
+   "respond": 11
+  },
+  "signature": "none",
+  "truncated": false,
+  "missing_ratio": 0.0,
+  "parse": {
+   "whole_ok": true,
+   "cut_tail": false,
+   "syntax_errors": 0
+  },
+  "errors": [],
+  "warns": [
+   {
+    "rule": "W1",
+    "word": "hängen",
+    "seq": 1901,
+    "path": "senses[1]",
+    "msg": "與 given 不同的欄位：forms.perf（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "kontrollieren",
+    "seq": 1925,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W8a",
+    "word": "lügen",
+    "seq": 1942,
+    "path": "emoji",
+    "msg": "🤥 與同輪的「Lüge」重複"
+   },
+   {
+    "rule": "W6a",
+    "word": "Messe",
+    "seq": 1949,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Mittel",
+    "seq": 1953,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Mittel",
+    "seq": 1953,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W8a",
+    "word": "Mobiltelefon",
+    "seq": 1955,
+    "path": "emoji",
+    "msg": "📱 已被「Handy」用過（de_used_emoji.txt）"
+   },
+   {
+    "rule": "W6a",
+    "word": "Note",
+    "seq": 1965,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Programm",
+    "seq": 1986,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Programm",
+    "seq": 1986,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Rad",
+    "seq": 1991,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Reinigung",
+    "seq": 1996,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Rind",
+    "seq": 2000,
+    "path": "senses[1]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   }
+  ],
+  "info": [
+   {
+    "rule": "I2",
+    "word": "hängen",
+    "seq": 1901,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「懸掛」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Hauptstadt",
+    "seq": 1902,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Haupt」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "her",
+    "seq": 1905,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「往這裡（朝說話者方向）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "her",
+    "seq": 1905,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「到這裡來」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "heraus",
+    "seq": 1906,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「出來（向說話者方向）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "herstellen",
+    "seq": 1908,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「生產」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "kontrollieren",
+    "seq": 1925,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「檢查」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "kontrollieren",
+    "seq": 1925,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「檢查」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Krankenkasse",
+    "seq": 1929,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「健康保險機構（常指法定健保機構）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Kredit",
+    "seq": 1930,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「信貸」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Kreuzung",
+    "seq": 1931,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「十字路口」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Krimi",
+    "seq": 1932,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「刑事劇」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Krimi",
+    "seq": 1932,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「推理片」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "lassen",
+    "seq": 1936,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「允許」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "leihen",
+    "seq": 1937,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「借（出）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "leihen",
+    "seq": 1937,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「借（入）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "leihen",
+    "seq": 1937,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「借出」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "liefern",
+    "seq": 1938,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「運送」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "meistens",
+    "seq": 1947,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「通常」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Mineralwasser",
+    "seq": 1951,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Mineral」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "Mittel",
+    "seq": 1953,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「用品」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Mittel",
+    "seq": 1953,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「用品」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Motorroller",
+    "seq": 1958,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Roller」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "Motorroller",
+    "seq": 1958,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「機車」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "notwendig",
+    "seq": 1966,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「必須的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "offen",
+    "seq": 1969,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「營業的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "online",
+    "seq": 1970,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「線上的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "organisieren",
+    "seq": 1971,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「籌劃」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Portion",
+    "seq": 1979,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「一份（食物）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Poster",
+    "seq": 1980,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「大型貼畫」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "preiswert",
+    "seq": 1982,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「價錢合理的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "probieren",
+    "seq": 1985,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「試吃（德國、瑞士用法）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Rad",
+    "seq": 1991,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「腳踏車（德國、奧地利用法）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "rechnen",
+    "seq": 1992,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「預料某事」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Reinigung",
+    "seq": 1996,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「洗衣店」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "reservieren",
+    "seq": 1998,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「訂位」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Rest",
+    "seq": 1999,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「餘下」沒有逐字出現在任何 zh"
+   }
+  ],
+  "doubts": [],
+  "pending": [],
+  "skipped": [
+   "S12、I3（回報檔，第 ② 段）"
+  ],
+  "stats": {
+   "entries": 100,
+   "error_entries": 0,
+   "senses_avg": 1.18,
+   "meanings_avg": 1.76,
+   "w3_nodata": 1,
+   "bands": [
+    {
+     "from": 1,
+     "to": 25,
+     "got": 25,
+     "errors": 0,
+     "warns": 2
+    },
+    {
+     "from": 26,
+     "to": 50,
+     "got": 25,
+     "errors": 0,
+     "warns": 2
+    },
+    {
+     "from": 51,
+     "to": 75,
+     "got": 25,
+     "errors": 0,
+     "warns": 4
+    },
+    {
+     "from": 76,
+     "to": 100,
+     "got": 25,
+     "errors": 0,
+     "warns": 5
+    }
+   ],
+   "by_rule": {
+    "I1": 3,
+    "I2": 34,
+    "W1": 2,
+    "W6a": 9,
+    "W8a": 2
+   }
+  }
+ },
+ "signature": "none",
+ "f_preview": {
+  "counts": {
+   "ERROR": 0,
+   "WARN": 13,
+   "INFO": 37,
+   "respond": 11
+  },
+  "signature": "none"
+ }
+}
