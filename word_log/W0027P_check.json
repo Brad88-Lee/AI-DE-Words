@@ -1,0 +1,487 @@
+{
+ "tool": "de_pcheck",
+ "ok": true,
+ "p_check_id": "bfd958802201d255",
+ "round": "W0027",
+ "errors": [],
+ "warns": [
+  {
+   "rule": "W6a",
+   "word": "Krippe",
+   "seq": 2603,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w001"
+  },
+  {
+   "rule": "W6a",
+   "word": "Krippe",
+   "seq": 2603,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w002"
+  },
+  {
+   "rule": "W6a",
+   "word": "Lehre",
+   "seq": 2621,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w003"
+  },
+  {
+   "rule": "W6a",
+   "word": "Lehre",
+   "seq": 2621,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w004"
+  },
+  {
+   "rule": "W6a",
+   "word": "Lohn",
+   "seq": 2641,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w005"
+  },
+  {
+   "rule": "W6a",
+   "word": "lösen",
+   "seq": 2643,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w006"
+  },
+  {
+   "rule": "W6a",
+   "word": "lösen",
+   "seq": 2643,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w007"
+  },
+  {
+   "rule": "W6a",
+   "word": "lösen",
+   "seq": 2643,
+   "path": "senses[3]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w008"
+  },
+  {
+   "rule": "W6d",
+   "word": "mal sehen",
+   "seq": 2651,
+   "path": "senses",
+   "msg": "hints.pos 的 v. 沒有出現在任何義項",
+   "respond": true,
+   "id": "w009"
+  },
+  {
+   "rule": "W6a",
+   "word": "Mediathek",
+   "seq": 2654,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w010"
+  },
+  {
+   "rule": "W6a",
+   "word": "Menü",
+   "seq": 2663,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w011"
+  },
+  {
+   "rule": "W6a",
+   "word": "Netzwerk",
+   "seq": 2697,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w012"
+  }
+ ],
+ "doubts": [
+  {
+   "id": "d001",
+   "word": "Kuschel-Ecke",
+   "seq": 2611,
+   "path": "given.sg_only",
+   "given": true,
+   "suggest": false,
+   "respond": true,
+   "from": [
+    {
+     "by": "A",
+     "reason": "Kuschelecke 是可數名詞，Duden 有複數 Kuschelecken",
+     "suggest": false
+    },
+    {
+     "by": "B",
+     "reason": "可指多處供人依偎或休息的角落，保留連字號時複數可寫 Kuschel-Ecken",
+     "suggest": false
+    }
+   ]
+  },
+  {
+   "id": "d002",
+   "word": "Mobilität",
+   "seq": 2677,
+   "path": "given.plural",
+   "given": "Mobilitäten",
+   "suggest": null,
+   "respond": true,
+   "from": [
+    {
+     "by": "A",
+     "reason": "hints.sg_only 指出來源不一；Duden 未列複數，實際幾乎只用單數",
+     "suggest": null
+    },
+    {
+     "by": "B",
+     "reason": "常用的行動能力或流動性義通常不可數，Mobilitäten 多見於專門用法",
+     "suggest": null,
+     "suggest_given": true
+    }
+   ]
+  },
+  {
+   "id": "d003",
+   "word": "Motorraum",
+   "seq": 2682,
+   "path": "given.sg_only",
+   "given": true,
+   "suggest": false,
+   "respond": true,
+   "from": [
+    {
+     "by": "A",
+     "reason": "Motorraum 可數，複數 Motorräume",
+     "suggest": false
+    },
+    {
+     "by": "B",
+     "reason": "不同車輛的引擎室可以計數，複數是 Motorräume",
+     "suggest": false
+    }
+   ]
+  }
+ ],
+ "issues": {
+  "counts": {
+   "applied": 28,
+   "given": 3
+  },
+  "attention": []
+ },
+ "unsure": [
+  {
+   "word": "Lackieren",
+   "path": "senses[0].plural",
+   "reason": "名詞化不定式，推定無複數"
+  },
+  {
+   "word": "Lernertyp",
+   "path": "senses[0].parts",
+   "reason": "Lerner 是否收進字表不確定"
+  },
+  {
+   "word": "medium",
+   "path": "senses[0].indecl",
+   "reason": "推定不變化"
+  },
+  {
+   "word": "Limonade",
+   "path": "emoji",
+   "reason": "🥤 也可能聯想到一般杯裝飲料"
+  }
+ ],
+ "hints_dropped": [],
+ "p_report": {
+  "tool": "de_check_word",
+  "rules_version": 2,
+  "round": "W0027",
+  "stage": "P",
+  "attempt": 1,
+  "expected": 100,
+  "got": 100,
+  "gate": "REPORT",
+  "counts": {
+   "ERROR": 0,
+   "WARN": 12,
+   "INFO": 13,
+   "respond": 12
+  },
+  "signature": "none",
+  "truncated": false,
+  "missing_ratio": 0.0,
+  "parse": {
+   "whole_ok": true,
+   "cut_tail": false,
+   "syntax_errors": 0
+  },
+  "errors": [],
+  "warns": [
+   {
+    "rule": "W6a",
+    "word": "Krippe",
+    "seq": 2603,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Krippe",
+    "seq": 2603,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Lehre",
+    "seq": 2621,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Lehre",
+    "seq": 2621,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Lohn",
+    "seq": 2641,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "lösen",
+    "seq": 2643,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "lösen",
+    "seq": 2643,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "lösen",
+    "seq": 2643,
+    "path": "senses[3]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6d",
+    "word": "mal sehen",
+    "seq": 2651,
+    "path": "senses",
+    "msg": "hints.pos 的 v. 沒有出現在任何義項",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Mediathek",
+    "seq": 2654,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Menü",
+    "seq": 2663,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Netzwerk",
+    "seq": 2697,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   }
+  ],
+  "info": [
+   {
+    "rule": "I1",
+    "word": "Kuschel-Ecke",
+    "seq": 2611,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「kuscheln」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Lebenslauf",
+    "seq": 2619,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Lauf」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "Limonade",
+    "seq": 2637,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「檸檬汽水等調味飲料」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Lohn",
+    "seq": 2641,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「薪資」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "lösen",
+    "seq": 2643,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「購買（票）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Medienverhalten",
+    "seq": 2656,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Medium」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Meerjungfrau",
+    "seq": 2660,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Jungfrau」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "Menü",
+    "seq": 2663,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「（電腦或裝置介面）選單」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "mild",
+    "seq": 2665,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「不辣的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Mitarbeiterporträt",
+    "seq": 2667,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Porträt」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Nachfolgemodell",
+    "seq": 2688,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Nachfolge」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Naturliebhaber",
+    "seq": 2694,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Liebhaber」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "neulich",
+    "seq": 2700,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「最近」沒有逐字出現在任何 zh"
+   }
+  ],
+  "doubts": [],
+  "pending": [],
+  "skipped": [
+   "S12、I3（回報檔，第 ② 段）"
+  ],
+  "stats": {
+   "entries": 100,
+   "error_entries": 0,
+   "senses_avg": 1.11,
+   "meanings_avg": 1.38,
+   "w3_nodata": 8,
+   "bands": [
+    {
+     "from": 1,
+     "to": 25,
+     "got": 25,
+     "errors": 0,
+     "warns": 4
+    },
+    {
+     "from": 26,
+     "to": 50,
+     "got": 25,
+     "errors": 0,
+     "warns": 4
+    },
+    {
+     "from": 51,
+     "to": 75,
+     "got": 25,
+     "errors": 0,
+     "warns": 3
+    },
+    {
+     "from": 76,
+     "to": 100,
+     "got": 25,
+     "errors": 0,
+     "warns": 1
+    }
+   ],
+   "by_rule": {
+    "I1": 7,
+    "I2": 6,
+    "W6a": 11,
+    "W6d": 1
+   }
+  }
+ },
+ "signature": "none",
+ "f_preview": {
+  "counts": {
+   "ERROR": 0,
+   "WARN": 12,
+   "INFO": 13,
+   "respond": 12
+  },
+  "signature": "none"
+ }
+}

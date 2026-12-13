@@ -1,0 +1,561 @@
+{
+  "batch": "W0027",
+  "checked": 100,
+  "reviewed": [
+    "Kriminalfilm",
+    "Krimiserie",
+    "Krippe",
+    "Kundenkarte",
+    "Kündigung",
+    "Kunsthalle",
+    "Kunsthistoriker",
+    "Künstler",
+    "Kursgebäude",
+    "Kurzgeschichte",
+    "Kuschel-Ecke",
+    "Küste",
+    "Lächeln",
+    "Lackieren",
+    "Landkarte",
+    "Landschafts- und Städtereise",
+    "Landschaftsgärtner",
+    "Latein",
+    "Lebenslauf",
+    "Lebensmittel-Konsum",
+    "Lehre",
+    "leiten",
+    "Lernertyp",
+    "Lerntipp",
+    "Leseort",
+    "Leser",
+    "Leserbeitrag",
+    "Lesung",
+    "Liebesfilm",
+    "Lieblingsdarsteller",
+    "Lieblingsdisco",
+    "Lieblingssendung",
+    "Lieblingsserie",
+    "Lieblingssessel",
+    "Lieblingsveranstaltung",
+    "Lieder mitsingen",
+    "Limonade",
+    "Liter",
+    "loben",
+    "Loch",
+    "Lohn",
+    "lohnen",
+    "lösen",
+    "Lücke",
+    "Luft",
+    "Mädchenbuch",
+    "Magazintext",
+    "Magenschmerzen",
+    "mager",
+    "Magermilch",
+    "mal sehen",
+    "Märchen",
+    "Märchenbuch",
+    "Mediathek",
+    "Medien",
+    "Medienverhalten",
+    "medium",
+    "Medizinstudium",
+    "Meeresluft",
+    "Meerjungfrau",
+    "Mehl",
+    "melodisch",
+    "Menü",
+    "Milchprodukt",
+    "mild",
+    "mit Puppen spielen",
+    "Mitarbeiterporträt",
+    "mithilfe",
+    "Mitleid",
+    "Mitschüler",
+    "Mittelalter",
+    "Mittelalterfest",
+    "Mittelpunkt",
+    "Mittelschule",
+    "mittwochs",
+    "Möbelstück",
+    "Mobilität",
+    "Mofa",
+    "monatlich",
+    "montags",
+    "Motivation",
+    "Motorraum",
+    "mündlich",
+    "Münze",
+    "Musical",
+    "Muskel",
+    "Muttersprachler",
+    "Nachfolgemodell",
+    "Nachrichten",
+    "nachts",
+    "nähen",
+    "national",
+    "Nationalgericht",
+    "Naturliebhaber",
+    "Neffe",
+    "Nerv",
+    "Netzwerk",
+    "Neueröffnung",
+    "neugierig",
+    "neulich"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Krippe",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "托嬰中心"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Krippen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "馬槽"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Krippen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "耶穌誕生場景模型"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Krippen"
+        }
+      ],
+      "reason": "馬槽是一種容器，聖誕節語境的 Krippe 則可指呈現整個誕生場景的模型"
+    },
+    {
+      "word": "Krippe",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "infant daycare",
+      "reason": "daycare 可指不同年齡層的照顧服務，首義特指幼兒托育場所"
+    },
+    {
+      "word": "Künstler",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "圖示也可直接指畫家，Künstler 還包括其他媒材或領域的藝術家"
+    },
+    {
+      "word": "Kuschel-Ecke",
+      "path": "given.sg_only",
+      "type": "given_doubt",
+      "severity": "medium",
+      "fix": false,
+      "reason": "可指多處供人依偎或休息的角落，保留連字號時複數可寫 Kuschel-Ecken"
+    },
+    {
+      "word": "Kuschel-Ecke",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "適合依偎休息的小角落"
+      ],
+      "reason": "依偎角的中文搭配不自然，改成描述用途的名詞片語較清楚"
+    },
+    {
+      "word": "Lackieren",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "applying lacquer",
+      "reason": "spray painting 限定了噴塗的方式，Lackieren 也可以用刷塗等方式上漆"
+    },
+    {
+      "word": "Lehre",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "學徒訓練"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Lehren"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "教訓"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Lehren"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "學說",
+            "教義"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Lehren"
+        }
+      ],
+      "reason": "從經驗得到的教訓與理論或宗教上的學說、教義指不同事物"
+    },
+    {
+      "word": "Limonade",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "調味甜飲（例如檸檬汽水）"
+      ],
+      "reason": "Limonade 可用檸檬以外的風味製作，飲料也可能沒有氣泡"
+    },
+    {
+      "word": "Limonade",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "杯裝飲料圖示也常用於奶昔、果汁或其他冷飲"
+    },
+    {
+      "word": "Limonade",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "flavored soft drink",
+      "reason": "lemonade 指檸檬飲料，德文詞條的範圍還包括其他風味的甜飲"
+    },
+    {
+      "word": "Lohn",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "工資"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Löhne"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "回報"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Löhne",
+          "note": "表示對付出或努力所得到的回報"
+        }
+      ],
+      "reason": "受僱工作的工資與對付出所得到的回報有不同常用語境，分列可保留其比喻用法"
+    },
+    {
+      "word": "lohnen",
+      "path": "senses[0].refl_optional",
+      "type": "refl_wrong",
+      "severity": "medium",
+      "fix": true,
+      "reason": "同樣表示值得時，也可省略反身代名詞，如 Es lohnt, früh zu buchen."
+    },
+    {
+      "word": "lösen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "解決（問題）"
+          ],
+          "forms": {
+            "pres3": "löst",
+            "pret": "löste",
+            "perf": "hat gelöst"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "解開"
+          ],
+          "forms": {
+            "pres3": "löst",
+            "pret": "löste",
+            "perf": "hat gelöst"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "購買（車票）"
+          ],
+          "forms": {
+            "pres3": "löst",
+            "pret": "löste",
+            "perf": "hat gelöst"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "使溶解"
+          ],
+          "forms": {
+            "pres3": "löst",
+            "pret": "löste",
+            "perf": "hat gelöst"
+          },
+          "note": "如 Zucker in Wasser lösen"
+        }
+      ],
+      "reason": "解決問題、解開物品及買票是不同用法，另補上常見的溶解義"
+    },
+    {
+      "word": "Mädchenbuch",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "以女孩為主要讀者的書"
+      ],
+      "reason": "少女讀物容易限於青少年，Mädchenbuch 也包括為較年幼的女孩出版的書"
+    },
+    {
+      "word": "Mediathek",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "多媒體資料館"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Mediatheken"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "線上影音平台"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Mediatheken",
+          "note": "常指廣播電視機構可隨選收看的影音服務"
+        }
+      ],
+      "reason": "實體多媒體資料館與線上隨選影音服務的用途不同，應各立義項"
+    },
+    {
+      "word": "Meeresluft",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": [
+        "海邊的空氣"
+      ],
+      "reason": "Luft 指空氣本身，海風則重在空氣流動，德文通常用 Meereswind 或 Seewind"
+    },
+    {
+      "word": "mild",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "溫和的",
+        "味道不強烈的",
+        "寬厚的"
+      ],
+      "reason": "用於食物時可描述辣味較輕或其他味道較淡，單寫不辣範圍太窄"
+    },
+    {
+      "word": "Mitleid",
+      "path": "senses[0].gov",
+      "type": "gov_wrong",
+      "severity": "medium",
+      "fix": "mit + Dat",
+      "reason": "指明同情的對象時可用 Mitleid mit jemandem，介系詞後接與格"
+    },
+    {
+      "word": "Mittelschule",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "各地所指校種不同，如奧地利與德國巴伐利亞有各自的中學制度",
+      "reason": "單譯中學容易讓人以為所有德語區的 Mittelschule 都指同一種學校"
+    },
+    {
+      "word": "mittwochs",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "每週三"
+      ],
+      "reason": "在星期三也可指單次事件，mittwochs 的常用義表示週三反覆發生的情況"
+    },
+    {
+      "word": "Möbelstück",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "single furniture piece",
+      "reason": "furniture 容易呈現整組家具，Stück 在首義明確指一件"
+    },
+    {
+      "word": "Mobilität",
+      "path": "given.plural",
+      "type": "given_doubt",
+      "severity": "medium",
+      "fix": null,
+      "reason": "常用的行動能力或流動性義通常不可數，Mobilitäten 多見於專門用法"
+    },
+    {
+      "word": "Mofa",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "低速輕型機車"
+      ],
+      "reason": "Mofa 指行駛速度受限的車型，輕型機車在台灣也包括設計時速更高的車種"
+    },
+    {
+      "word": "montags",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "每週一"
+      ],
+      "reason": "在星期一也可指單次事件，montags 的常用義表示週一反覆發生的情況"
+    },
+    {
+      "word": "Motorraum",
+      "path": "given.sg_only",
+      "type": "given_doubt",
+      "severity": "medium",
+      "fix": false,
+      "reason": "不同車輛的引擎室可以計數，複數是 Motorräume"
+    },
+    {
+      "word": "Muskel",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "屈臂圖示也常表示力量、加油或健身成果，首義指肌肉本身"
+    },
+    {
+      "word": "nachts",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "在夜裡"
+      ],
+      "reason": "nachts 指在夜間，是否每晚都發生要由上下文判斷"
+    },
+    {
+      "word": "Nationalgericht",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "具國家代表性的料理"
+      ],
+      "reason": "國民美食容易強調普及程度，Nationalgericht 側重料理能代表該國"
+    },
+    {
+      "word": "Netzwerk",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "電腦網路"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Netzwerke"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "人脈網"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Netzwerke"
+        }
+      ],
+      "reason": "電腦設備相連形成的網路與人際關係網在日常用法中指不同事物"
+    },
+    {
+      "word": "Neueröffnung",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "新開幕",
+        "重新開幕"
+      ],
+      "reason": "Neueröffnung 也可用於既有店家整修後再次營業的情況"
+    },
+    {
+      "word": "neulich",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "前不久"
+      ],
+      "reason": "最近還可指延續至今的時段，neulich 通常指不久前的某一次或某一天"
+    }
+  ]
+}
