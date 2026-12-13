@@ -1,0 +1,433 @@
+{
+ "p_check_id": "84db7a03b3d20636",
+ "decisions": [
+  {
+   "word": "Licht",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "光與燈意思相關，依數不數拆義項不必要；維持 A 的單一義項（符合 given 的 Lichter）"
+  },
+  {
+   "word": "Licht",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "首義是光，light 也常搜到燈具，beam of light 較貼近"
+  },
+  {
+   "word": "lieben",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "apply",
+   "reason": "紅心也常表示按讚或支持，有第二種常見聯想，依規則填 null"
+  },
+  {
+   "word": "links",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "apply",
+   "reason": "箭頭偏向「向左移動」，首義是「在左邊」，有第二種聯想"
+  },
+  {
+   "word": "lustig",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "有趣的是兩條提示都有的意思，刪掉會漏收提示；A 的寫法可以接受"
+  },
+  {
+   "word": "machen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "三個意思形態完全相同且同屬 machen 的一般用法，照拆分規則留在同一個義項"
+  },
+  {
+   "word": "man",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "人們與一般人只是換個說法的同義詞，合併成一個較清楚"
+  },
+  {
+   "word": "man",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "apply",
+   "reason": "補上動詞用第三人稱單數的提醒，有助學習"
+  },
+  {
+   "word": "Maschine",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "機器與飛機（班機）意思相關、形態相同，依規則不拆"
+  },
+  {
+   "word": "Maschine",
+   "path": "topics",
+   "type": "topics_bad",
+   "action": "apply",
+   "reason": "A 的義項有飛機，加上交通與旅行合理"
+  },
+  {
+   "word": "mehr",
+   "path": "senses[1].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "A 的「不再」加上 note 說明 nicht mehr 已清楚，B 的寫法較拗口"
+  },
+  {
+   "word": "Mensch",
+   "path": "senses",
+   "type": "pos_missing",
+   "action": "apply",
+   "reason": "Mensch! 作感嘆詞很常用，詞性與形態都不同，可以另立義項"
+  },
+  {
+   "word": "mit",
+   "path": "senses[1].zh",
+   "type": "hints_missed",
+   "action": "apply",
+   "reason": "補上提示的「一起」之義，比單寫「也」完整"
+  },
+  {
+   "word": "mitkommen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "跟得上與一起來是相關的引申義，形態相同，依規則不拆"
+  },
+  {
+   "word": "mitnehmen",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "帶人同行比搭便車涵蓋更廣，也補上受詞說明"
+  },
+  {
+   "word": "Mitte",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "中央與中間只是換個說法，保留中旬較有區別"
+  },
+  {
+   "word": "mögen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "mögen 的推測用法在 B1 不常用，且形態相同，維持 A 的單一義項"
+  },
+  {
+   "word": "Moment",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "一會兒與片刻同義，保留時刻較有區別"
+  },
+  {
+   "word": "müde",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "形容詞狀態不是可畫成具體圖片的名詞或動作"
+  },
+  {
+   "word": "Mund",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "skip",
+   "reason": "👄 的 Unicode 名稱就是 mouth，主要聯想是嘴，維持 A"
+  },
+  {
+   "word": "müssen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "必須與推測的一定意思相關、形態相同，A 已放在同一個義項"
+  },
+  {
+   "word": "nach",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "apply",
+   "reason": "補上地名與鐘點的常見用法，60 字以內"
+  },
+  {
+   "word": "Name",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "姓名是提示的意思，刪掉會漏收；名字與姓名指涉範圍不同"
+  },
+  {
+   "word": "nicht",
+   "path": "senses",
+   "type": "pos_wrong",
+   "action": "apply",
+   "reason": "Duden 把 nicht 標為 Partikel（否定語氣詞）"
+  },
+  {
+   "word": "nichts",
+   "path": "senses[0].zh",
+   "type": "hints_missed",
+   "action": "apply",
+   "reason": "補上提示「什麼都不」的動作否定用法"
+  },
+  {
+   "word": "nie",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "絕不是提示的意思，且括號寫法較怪，維持 A"
+  },
+  {
+   "word": "noch",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "還與仍然同義，合併後與「再」區分清楚"
+  },
+  {
+   "word": "Nummer",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "指衣鞋時是尺碼，尺寸容易誤解成長寬"
+  },
+  {
+   "word": "nur",
+   "path": "senses",
+   "type": "pos_wrong",
+   "action": "skip",
+   "reason": "Duden 把 nur 標為 Adverb，維持 A 的 adv. 與提示一致"
+  },
+  {
+   "word": "oft",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "apply",
+   "reason": "補上 am häufigsten 較常用的說明（A 回報也提過）"
+  },
+  {
+   "word": "ohne",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "apply",
+   "reason": "補例說明 ohne … zu 的用法"
+  },
+  {
+   "word": "Öl",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "油與石油意思相關，依可數與否拆義項不必要，維持 A 的單一義項（符合 given 的 Öle）"
+  },
+  {
+   "word": "Öl",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "首義油的圖片以食用油最具代表性"
+  },
+  {
+   "word": "Öl",
+   "path": "topics",
+   "type": "topics_bad",
+   "action": "skip",
+   "reason": "石油與科技與網路無關，維持 A"
+  },
+  {
+   "word": "Ordnung",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「整齊有序的狀態」冗長，規章也不比規定好，維持 A"
+  },
+  {
+   "word": "Papier",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "紙與文件意思相關，依可數與否拆義項不必要，維持 A"
+  },
+  {
+   "word": "Pause",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "休息是兩條提示的第一個意思，刪掉會漏收，維持 A"
+  },
+  {
+   "word": "Plan",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "計畫、地圖、時間表都屬 Plan 的相關用法，形態相同，依規則不拆"
+  },
+  {
+   "word": "Platz",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "座位、廣場、空間、名次同屬 Platz 的相關意思，形態相同，維持 A 的單一義項"
+  },
+  {
+   "word": "Polizei",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "skip",
+   "reason": "首義是警察，👮 正是警察，維持 A"
+  },
+  {
+   "word": "Postleitzahl",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "apply",
+   "reason": "補上實際用法，比照抄提示好"
+  },
+  {
+   "word": "Preis",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "價格與獎意思無關，依拆分規則②分開"
+  },
+  {
+   "word": "rauchen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "抽菸與冒煙意思相關、形態相同，依規則不拆"
+  },
+  {
+   "word": "rauchen",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "skip",
+   "reason": "🚬 最常用來表示抽菸，維持 A"
+  },
+  {
+   "word": "Rechnung",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "帳單與計算意思相關（Rechnung 本義為計算），形態相同，依規則不拆"
+  },
+  {
+   "word": "rechts",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "apply",
+   "reason": "箭頭偏向「向右移動」，首義是「在右邊」，有第二種聯想"
+  },
+  {
+   "word": "Reis",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "首義是米飯，cooked rice 較貼近"
+  }
+ ],
+ "extra": [],
+ "doubt_views": [],
+ "warn_views": [
+  {
+   "id": "w001",
+   "view": "fix",
+   "reason": "skip B 的拆分，F 維持 A 的單一義項，plural 與 given 相同"
+  },
+  {
+   "id": "w002",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w003",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w004",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w005",
+   "view": "accept",
+   "reason": "Duden 把 meiste 標為不定代名詞（viel 的最高級），不另立 adj. 義項"
+  },
+  {
+   "id": "w006",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w007",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w008",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w009",
+   "view": "accept",
+   "reason": "Duden 把 nicht 標為 Partikel，提示的 adv. 不採用"
+  },
+  {
+   "id": "w010",
+   "view": "fix",
+   "reason": "skip B 改 part. 的建議，F 維持 adv."
+  },
+  {
+   "id": "w011",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w012",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w013",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w014",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w015",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w016",
+   "view": "accept",
+   "reason": "「實踐」義沒有複數，Praxen 只用於「診所」，形態不同可拆；given 的 Praxen 由 senses[0] 符合"
+  },
+  {
+   "id": "w017",
+   "view": "accept",
+   "reason": "價格與獎意思無關，依拆分規則②分開"
+  },
+  {
+   "id": "w018",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w019",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  }
+ ]
+}
