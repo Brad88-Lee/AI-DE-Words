@@ -1,0 +1,348 @@
+{
+ "p_check_id": "640dc56121d6ceb0",
+ "decisions": [
+  {
+   "word": "Ring",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "環與圈重疊，戒指加環狀物較清楚"
+  },
+  {
+   "word": "Rucksack",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "後背包已涵蓋背包，台灣用語"
+  },
+  {
+   "word": "Rundgang",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "A 的參觀行程、巡視、走一圈已收齊提示，走一圈是提示原有的意思"
+  },
+  {
+   "word": "Rundgang",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "skip",
+   "reason": "Rundgang 常指導覽參觀，guided tour 具體可畫，不比建議差"
+  },
+  {
+   "word": "schimpfen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "罵某人用 mit + Dat、抱怨用 über + Akk，gov 不同可拆義項"
+  },
+  {
+   "word": "schrecklich",
+   "path": "senses",
+   "type": "pos_missing",
+   "action": "skip",
+   "reason": "Duden 把加強語氣用法列在形容詞下，形容詞當副詞用不另標 adv."
+  },
+  {
+   "word": "Sendung",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "節目也包括廣播，broadcast program 較準確"
+  },
+  {
+   "word": "speichern",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "skip",
+   "reason": "💾 是通用的儲存圖示，意思明確"
+  },
+  {
+   "word": "Sprechstunde",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "固定諮詢時段太冗長，改用 extra 寫諮詢時間"
+  },
+  {
+   "word": "stark",
+   "path": "topics",
+   "type": "topics_bad",
+   "action": "apply",
+   "reason": "stark 用於風力、味道、程度等，不限於身體"
+  },
+  {
+   "word": "stattfinden",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "A 已收齊提示（舉行、發生），維持原樣"
+  },
+  {
+   "word": "sterben",
+   "path": "senses[0].gov",
+   "type": "gov_wrong",
+   "action": "apply",
+   "reason": "an + Dat 是常用搭配，格式正確"
+  },
+  {
+   "word": "Stück",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "物件、份量與戲劇作品意思不同，量詞註解只適用前者"
+  },
+  {
+   "word": "surfen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "衝浪與上網意思不同，ist gesurft 的註解只適用衝浪"
+  },
+  {
+   "word": "Süßigkeiten",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "首義是各種甜食，assorted sweets 較貼切"
+  },
+  {
+   "word": "Tasse",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "註明通常有柄，可區分 Tasse 與 Glas"
+  },
+  {
+   "word": "Team",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "隊伍是提示的意思，運動隊伍常用，保留"
+  },
+  {
+   "word": "teilen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "除法用法另立義項，gov durch + Akk 形態不同"
+  },
+  {
+   "word": "Titel",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "標明片名，收進提示的片名"
+  },
+  {
+   "word": "Torte",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "建議的說法冗長不自然，奶油蛋糕是提示的台灣常用說法"
+  },
+  {
+   "word": "total",
+   "path": "senses",
+   "type": "pos_missing",
+   "action": "apply",
+   "reason": "非常不能放在形容詞義項，詞性與中文要一致，另立副詞義項"
+  },
+  {
+   "word": "Tour",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "行程對應提示的觀光行程，刪掉會漏收提示"
+  },
+  {
+   "word": "trainieren",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "skip",
+   "reason": "workout 具體可畫，差別不大"
+  },
+  {
+   "word": "Umzug",
+   "path": "topics",
+   "type": "topics_bad",
+   "action": "apply",
+   "reason": "遊行義屬節慶文化，補上藝術與文化"
+  },
+  {
+   "word": "Unfall",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "Unfall 不限於車禍，accident scene 較準確"
+  },
+  {
+   "word": "unterhalten",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "同意拆三個義項，但要保留提示的交談、娛樂，改用 extra 寫完整義項陣列"
+  },
+  {
+   "word": "Unterkunft",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "Unterkunft 指留宿的地方，住宿處是提示原文"
+  },
+  {
+   "word": "Veranstaltung",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "舉辦是動詞，名詞只留活動"
+  },
+  {
+   "word": "verletzen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "侵犯權利、違反規定是另一個常用義，應另列"
+  },
+  {
+   "word": "verreisen",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "出門旅行涵蓋出遠門與旅行，不重複"
+  },
+  {
+   "word": "versuchen",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "試吃多用 probieren，versuchen 主要是嘗試"
+  },
+  {
+   "word": "Volleyball",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "運動義無複數，球具義複數 Volleybälle，形態不同可拆"
+  },
+  {
+   "word": "Volleyball",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "skip",
+   "reason": "🏐 是代表排球運動的通用圖示"
+  },
+  {
+   "word": "Volleyball",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "圖片應指向首義的運動"
+  }
+ ],
+ "extra": [
+  {
+   "word": "Sprechstunde",
+   "path": "senses[0].zh",
+   "value": [
+    "門診時間",
+    "諮詢時間"
+   ],
+   "reason": "諮詢時間涵蓋教師、顧問的固定時段，比接見時間自然"
+  },
+  {
+   "word": "unterhalten",
+   "path": "senses",
+   "value": [
+    {
+     "pos": "v.",
+     "zh": [
+      "聊天",
+      "交談"
+     ],
+     "forms": {
+      "pres3": "unterhält",
+      "pret": "unterhielt",
+      "perf": "hat unterhalten"
+     },
+     "refl": "akk",
+     "gov": "mit + Dat",
+     "note": "聊某事用 über + Akk"
+    },
+    {
+     "pos": "v.",
+     "zh": [
+      "娛樂（某人）"
+     ],
+     "forms": {
+      "pres3": "unterhält",
+      "pret": "unterhielt",
+      "perf": "hat unterhalten"
+     }
+    },
+    {
+     "pos": "v.",
+     "zh": [
+      "供養（家人）",
+      "維持（機構）"
+     ],
+     "forms": {
+      "pres3": "unterhält",
+      "pret": "unterhielt",
+      "perf": "hat unterhalten"
+     }
+    }
+   ],
+   "reason": "照 B 拆成聊天（反身）、娛樂、供養三個義項，保留提示的交談、娛樂"
+  }
+ ],
+ "doubt_views": [
+  {
+   "id": "d001",
+   "view": "agree",
+   "reason": "Duden 的 der Service（服務）列有複數 Services，不是只有單數"
+  }
+ ],
+ "warn_views": [
+  {
+   "id": "w001",
+   "view": "accept",
+   "reason": "辦到義弱變化 hat geschafft、創造義強變化 hat geschaffen，形態不同，刻意拆分"
+  },
+  {
+   "id": "w002",
+   "view": "accept",
+   "reason": "節目與寄送物意思無關，拆義項符合規則"
+  },
+  {
+   "id": "w003",
+   "view": "accept",
+   "reason": "物件份量與戲劇作品意思無關，量詞註解只適用前者"
+  },
+  {
+   "id": "w004",
+   "view": "accept",
+   "reason": "衝浪與上網意思不同，ist gesurft 的註解只適用衝浪"
+  },
+  {
+   "id": "w005",
+   "view": "accept",
+   "reason": "搬家與遊行意思無關，拆義項符合規則"
+  },
+  {
+   "id": "w006",
+   "view": "fix",
+   "reason": "skip B 的義項陣列，用 extra 重寫（娛樂與供養意思無關，保留拆分）"
+  },
+  {
+   "id": "w007",
+   "view": "accept",
+   "reason": "身體上的傷害與侵犯權利、違反規定意思不同，分開較清楚"
+  },
+  {
+   "id": "w008",
+   "view": "accept",
+   "reason": "運動義無複數、球具義複數 Volleybälle，形態不同，given 由第二個義項符合"
+  }
+ ]
+}
