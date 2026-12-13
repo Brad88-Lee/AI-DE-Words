@@ -1,0 +1,496 @@
+{
+ "tool": "de_pcheck",
+ "ok": true,
+ "p_check_id": "6d0576fbbca50b9a",
+ "round": "W0010",
+ "errors": [],
+ "warns": [
+  {
+   "rule": "W1",
+   "word": "Einrichtung",
+   "seq": 904,
+   "path": "senses[0]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w001"
+  },
+  {
+   "rule": "W6a",
+   "word": "Eis",
+   "seq": 907,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w002"
+  },
+  {
+   "rule": "W6a",
+   "word": "erscheinen",
+   "seq": 918,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w003"
+  },
+  {
+   "rule": "W8a",
+   "word": "Fahrrad fahren",
+   "seq": 933,
+   "path": "emoji",
+   "msg": "🚴 已被「Rad fahren」用過（de_used_emoji.txt）",
+   "id": "w004",
+   "respond": false
+  },
+  {
+   "rule": "W6a",
+   "word": "Fall",
+   "seq": 936,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w005"
+  },
+  {
+   "rule": "W1",
+   "word": "Familiengeschichte",
+   "seq": 938,
+   "path": "senses[0]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w006"
+  },
+  {
+   "rule": "W6a",
+   "word": "faul",
+   "seq": 947,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w007"
+  },
+  {
+   "rule": "W6a",
+   "word": "Fernsehen",
+   "seq": 955,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w008"
+  },
+  {
+   "rule": "W6a",
+   "word": "feststecken",
+   "seq": 959,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w009"
+  },
+  {
+   "rule": "W1",
+   "word": "Figur",
+   "seq": 962,
+   "path": "senses[0]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w010"
+  },
+  {
+   "rule": "W6a",
+   "word": "Figur",
+   "seq": 962,
+   "path": "senses[2]",
+   "msg": "與 senses[1] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w011"
+  },
+  {
+   "rule": "W6a",
+   "word": "Föhn",
+   "seq": 972,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w012"
+  },
+  {
+   "rule": "W6a",
+   "word": "Form",
+   "seq": 973,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w013"
+  },
+  {
+   "rule": "W8a",
+   "word": "Fußball spielen",
+   "seq": 999,
+   "path": "emoji",
+   "msg": "⚽ 已被「Fußball」用過（de_used_emoji.txt）",
+   "id": "w014",
+   "respond": false
+  }
+ ],
+ "doubts": [
+  {
+   "id": "d001",
+   "word": "Fasching",
+   "seq": 944,
+   "path": "given.plural",
+   "given": "Fasching",
+   "suggest": "Faschinge",
+   "respond": true,
+   "from": [
+    {
+     "by": "A",
+     "reason": "Duden 的複數是 Faschinge 或 Faschings，複數與單數同形不符合 Duden",
+     "suggest": "Faschinge"
+    },
+    {
+     "by": "B",
+     "reason": "Duden 所列的複數形式包括 Faschinge 和 Faschings，與鎖定的同形複數不同。",
+     "suggest": "Faschinge"
+    }
+   ]
+  }
+ ],
+ "issues": {
+  "counts": {
+   "applied": 39,
+   "given": 1
+  },
+  "attention": []
+ },
+ "unsure": [
+  {
+   "word": "Februar",
+   "path": "senses[0].plural",
+   "reason": "Duden 列 Februare，但實際上很少用"
+  },
+  {
+   "word": "feststecken",
+   "path": "senses[0].forms.perf",
+   "reason": "不及物的「卡住」在南德與奧地利也用 ist festgesteckt"
+  },
+  {
+   "word": "farblos",
+   "path": "senses[0].comp",
+   "reason": "不確定是否常用比較級"
+  },
+  {
+   "word": "freiwillig",
+   "path": "senses[0].comp",
+   "reason": "視為不可比較，不完全確定"
+  },
+  {
+   "word": "Führerschein",
+   "path": "senses[0].parts",
+   "reason": "Führer 在此指駕駛者，拆法不完全確定"
+  }
+ ],
+ "hints_dropped": [],
+ "p_report": {
+  "tool": "de_check_word",
+  "rules_version": 2,
+  "round": "W0010",
+  "stage": "P",
+  "attempt": 1,
+  "expected": 100,
+  "got": 100,
+  "gate": "REPORT",
+  "counts": {
+   "ERROR": 0,
+   "WARN": 14,
+   "INFO": 15,
+   "respond": 12
+  },
+  "signature": "none",
+  "truncated": false,
+  "missing_ratio": 0.0,
+  "parse": {
+   "whole_ok": true,
+   "cut_tail": false,
+   "syntax_errors": 0
+  },
+  "errors": [],
+  "warns": [
+   {
+    "rule": "W1",
+    "word": "Einrichtung",
+    "seq": 904,
+    "path": "senses[0]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Eis",
+    "seq": 907,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "erscheinen",
+    "seq": 918,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W8a",
+    "word": "Fahrrad fahren",
+    "seq": 933,
+    "path": "emoji",
+    "msg": "🚴 已被「Rad fahren」用過（de_used_emoji.txt）"
+   },
+   {
+    "rule": "W6a",
+    "word": "Fall",
+    "seq": 936,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Familiengeschichte",
+    "seq": 938,
+    "path": "senses[0]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "faul",
+    "seq": 947,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Fernsehen",
+    "seq": 955,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "feststecken",
+    "seq": 959,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Figur",
+    "seq": 962,
+    "path": "senses[0]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Figur",
+    "seq": 962,
+    "path": "senses[2]",
+    "msg": "與 senses[1] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Föhn",
+    "seq": 972,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Form",
+    "seq": 973,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W8a",
+    "word": "Fußball spielen",
+    "seq": 999,
+    "path": "emoji",
+    "msg": "⚽ 已被「Fußball」用過（de_used_emoji.txt）"
+   }
+  ],
+  "info": [
+   {
+    "rule": "I2",
+    "word": "Einrichtung",
+    "seq": 904,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「家具擺設」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Einrichtung",
+    "seq": 904,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「社福機構」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "eintragen",
+    "seq": 905,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「填寫」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Elfchen-Gedicht",
+    "seq": 909,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Elfchen」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "Enkel",
+    "seq": 911,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「孫子／孫女」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Erdgeschoss",
+    "seq": 914,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Geschoss」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "Erdgeschoss",
+    "seq": 914,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「底層」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "erkennen",
+    "seq": 916,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「認清」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Fall",
+    "seq": 936,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「無論如何」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Fall",
+    "seq": 936,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「一定」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Fasching",
+    "seq": 944,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「狂歡節（奧地利、德國用法）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "fast",
+    "seq": 946,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「差不多」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Forum",
+    "seq": 976,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「論壇（網路論壇）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Fotoapparat",
+    "seq": 978,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「照相機」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Führerschein",
+    "seq": 996,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Führer」不在字表"
+   }
+  ],
+  "doubts": [],
+  "pending": [],
+  "skipped": [
+   "S12、I3（回報檔，第 ② 段）"
+  ],
+  "stats": {
+   "entries": 100,
+   "error_entries": 0,
+   "senses_avg": 1.24,
+   "meanings_avg": 1.76,
+   "w3_nodata": 3,
+   "bands": [
+    {
+     "from": 1,
+     "to": 25,
+     "got": 25,
+     "errors": 0,
+     "warns": 3
+    },
+    {
+     "from": 26,
+     "to": 50,
+     "got": 25,
+     "errors": 0,
+     "warns": 4
+    },
+    {
+     "from": 51,
+     "to": 75,
+     "got": 25,
+     "errors": 0,
+     "warns": 6
+    },
+    {
+     "from": 76,
+     "to": 100,
+     "got": 25,
+     "errors": 0,
+     "warns": 1
+    }
+   ],
+   "by_rule": {
+    "I1": 3,
+    "I2": 12,
+    "W1": 3,
+    "W6a": 9,
+    "W8a": 2
+   }
+  }
+ },
+ "signature": "none",
+ "f_preview": {
+  "counts": {
+   "ERROR": 0,
+   "WARN": 14,
+   "INFO": 15,
+   "respond": 12
+  },
+  "signature": "none"
+ }
+}

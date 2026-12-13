@@ -1,0 +1,814 @@
+{
+  "batch": "W0010",
+  "checked": 100,
+  "reviewed": [
+    "eine Pause machen",
+    "einen Brief schreiben",
+    "einfahren",
+    "Einrichtung",
+    "eintragen",
+    "Einweihungsparty",
+    "Eis",
+    "elegant",
+    "Elfchen-Gedicht",
+    "Englisch",
+    "Enkel",
+    "entspannen",
+    "entwerfen",
+    "Erdgeschoss",
+    "ergänzen",
+    "erkennen",
+    "erleben",
+    "erscheinen",
+    "erst",
+    "erstaunt",
+    "Essgewohnheit",
+    "Etikett",
+    "etwa",
+    "etwas",
+    "euch",
+    "Euro",
+    "Europa",
+    "Event",
+    "exklusiv",
+    "extrem",
+    "Fabrik",
+    "Fähigkeit",
+    "Fahrrad fahren",
+    "Fahrradfahrer",
+    "Fahrradhelm",
+    "Fall",
+    "Fallschirm",
+    "Familiengeschichte",
+    "Familienmitglied",
+    "Fanseite",
+    "Fantasiefigur",
+    "farbig",
+    "farblos",
+    "Fasching",
+    "Fasnacht",
+    "fast",
+    "faul",
+    "Favorit",
+    "Februar",
+    "fehlend",
+    "fein",
+    "feminin",
+    "Fenster putzen",
+    "Ferienwohnung",
+    "Fernsehen",
+    "Fernseher",
+    "Fest",
+    "Festival",
+    "feststecken",
+    "Feuerwerk",
+    "Feuerzeug",
+    "Figur",
+    "Finger",
+    "Finnisch",
+    "Fischsuppe",
+    "fit",
+    "Fitness",
+    "Fitnessstudio",
+    "fleißig",
+    "Flur",
+    "Fluss",
+    "Föhn",
+    "Form",
+    "formell",
+    "formulieren",
+    "Forum",
+    "Forumsbeitrag",
+    "Fotoapparat",
+    "fotografieren",
+    "Fragebogen",
+    "Frankreich",
+    "Französisch",
+    "Freitag",
+    "freiwillig",
+    "Freizeitaktivität",
+    "Freizeitpark",
+    "Fremdsprachen lernen",
+    "Freunde treffen",
+    "freundlich",
+    "Friseur",
+    "fröhlich",
+    "Frühjahr",
+    "Frühjahrs-Aktion",
+    "Frühling",
+    "Frühlings-Angebot",
+    "Führerschein",
+    "funktionieren",
+    "furchtbar",
+    "Fußball spielen",
+    "Fußballplatz"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "einfahren",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "（車輛）駛入",
+            "（火車）進站"
+          ],
+          "forms": {
+            "pres3": "fährt ein",
+            "pret": "fuhr ein",
+            "perf": "ist eingefahren"
+          },
+          "sep": "ein"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "收回（伸出的部件）"
+          ],
+          "forms": {
+            "pres3": "fährt ein",
+            "pret": "fuhr ein",
+            "perf": "hat eingefahren"
+          },
+          "sep": "ein",
+          "note": "例如 die Markise einfahren（收回遮陽篷）"
+        }
+      ],
+      "reason": "車輛駛入用 sein，操縱裝置收回部件用 haben，應分列。"
+    },
+    {
+      "word": "Einrichtung",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "室內陳設"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "設施",
+            "機構"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Einrichtungen",
+          "note": "如 soziale Einrichtung（社福機構）"
+        }
+      ],
+      "reason": "泛指室內陳設時常用單數，而個別設施與機構可以用 Einrichtungen 計數。"
+    },
+    {
+      "word": "eintragen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "填入（資料）",
+        "登記"
+      ],
+      "reason": "填入與填寫在原義項重複，登記則表示把資料列入名冊或紀錄。"
+    },
+    {
+      "word": "Eis",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "冰"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "冰淇淋"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": null
+        }
+      ],
+      "reason": "固態的水與食用的冰淇淋指不同事物。"
+    },
+    {
+      "word": "Eis",
+      "path": "topics",
+      "type": "topics_bad",
+      "severity": "low",
+      "fix": [
+        "日常生活",
+        "飲食",
+        "天氣與環境"
+      ],
+      "reason": "首義是日常所見的冰，冰淇淋才歸飲食。"
+    },
+    {
+      "word": "Elfchen-Gedicht",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "十一詞五行詩"
+      ],
+      "reason": "這種詩由十一個詞組成，十一字容易被理解成十一個漢字或字母。"
+    },
+    {
+      "word": "Elfchen-Gedicht",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "五行各有一、二、三、四、一個詞，合計十一個詞。",
+      "reason": "應給出按詞計算的行數分配，避免誤用字元計數。"
+    },
+    {
+      "word": "Enkel",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "Enkelin 指孫女或外孫女，德文不區分父系與母系。",
+      "reason": "陰性稱謂也適用於外孫女。"
+    },
+    {
+      "word": "Enkel",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "grandson",
+      "reason": "grandchild 不分性別，首義為孫子或外孫。"
+    },
+    {
+      "word": "entspannen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "放鬆（身心）",
+        "（情勢）緩和"
+      ],
+      "reason": "反身用法也可描述緊張局勢緩和，休息本身不一定表示已放鬆。"
+    },
+    {
+      "word": "Erdgeschoss",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "一樓（地面層）"
+      ],
+      "reason": "底層也可能被理解成地下室，這個詞專指與地面相接的一樓。"
+    },
+    {
+      "word": "erkennen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "辨認出",
+        "察覺（事實或狀況）"
+      ],
+      "reason": "認出和辨認可合併，並可另列發現某個事實的用法。"
+    },
+    {
+      "word": "erscheinen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "出現"
+          ],
+          "forms": {
+            "pres3": "erscheint",
+            "pret": "erschien",
+            "perf": "ist erschienen"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "（書刊）出版"
+          ],
+          "forms": {
+            "pres3": "erscheint",
+            "pret": "erschien",
+            "perf": "ist erschienen"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "顯得"
+          ],
+          "forms": {
+            "pres3": "erscheint",
+            "pret": "erschien",
+            "perf": "ist erschienen"
+          },
+          "gov": "+ Dat",
+          "note": "例如 Das erscheint mir sinnvoll.（這在我看來很合理）"
+        }
+      ],
+      "reason": "人的出現、書刊出版及描述某人的主觀印象是不同用法，印象義可接第三格。"
+    },
+    {
+      "word": "etwa",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "大約",
+        "例如"
+      ],
+      "reason": "etwa 也可用於引出例子，例如 etwa in Berlin 可表示例如在柏林。"
+    },
+    {
+      "word": "euch",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "你們（第三格或第四格）",
+        "你們自己"
+      ],
+      "reason": "只標受格會漏掉常見的與格用法，例如 Ich helfe euch。"
+    },
+    {
+      "word": "Euro",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "euro currency",
+      "reason": "單用 euro 可能命中足球賽事等結果，補上貨幣類別可對應本義。"
+    },
+    {
+      "word": "extrem",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "極端的"
+          ],
+          "comp": "extremer",
+          "sup": "am extremsten"
+        },
+        {
+          "pos": "adv.",
+          "zh": [
+            "極其"
+          ],
+          "note": "例如 extrem gut（好極了）"
+        }
+      ],
+      "reason": "extrem 表示程度極高時功能是加強另一個詞的語氣，與描述極端情形的形容詞義宜分列。"
+    },
+    {
+      "word": "Fall",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "情況",
+            "案例",
+            "案件"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Fälle",
+          "note": "auf jeden Fall：無論如何、一定；auf keinen Fall：絕對不"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "落下",
+            "墜落"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Fälle",
+          "note": "例如 freier Fall（自由落體）"
+        }
+      ],
+      "reason": "落下是物體的運動，與情況或案件的意思不同。"
+    },
+    {
+      "word": "Fallschirm",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "圖示也常指跳傘的人或跳傘活動，首義是降落傘這項裝備。"
+    },
+    {
+      "word": "Familiengeschichte",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "家族史"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null,
+          "parts": [
+            "Familie",
+            "Geschichte"
+          ],
+          "parts_form": [
+            "Familien",
+            "geschichte"
+          ]
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "家族故事"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Familiengeschichten",
+          "parts": [
+            "Familie",
+            "Geschichte"
+          ],
+          "parts_form": [
+            "Familien",
+            "geschichte"
+          ]
+        }
+      ],
+      "reason": "泛指一個家族的整體歷史與可單獨計數的家族故事有不同用法。"
+    },
+    {
+      "word": "Fantasiefigur",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "虛構角色"
+      ],
+      "reason": "兩條原譯都指想像中創造的角色，無須重複。"
+    },
+    {
+      "word": "farbig",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "彩色的"
+      ],
+      "reason": "彩色的與有色的在此義項重複。"
+    },
+    {
+      "word": "farblos",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "無色的"
+          ],
+          "comp": null,
+          "sup": null
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "平淡乏味的"
+          ],
+          "comp": "farbloser",
+          "sup": "am farblosesten"
+        }
+      ],
+      "reason": "字面上沒有顏色通常不分程度，形容表現平淡乏味時則可以比較。"
+    },
+    {
+      "word": "Fasching",
+      "path": "given.plural",
+      "type": "given_doubt",
+      "severity": "medium",
+      "fix": "Faschinge",
+      "reason": "Duden 所列的複數形式包括 Faschinge 和 Faschings，與鎖定的同形複數不同。"
+    },
+    {
+      "word": "fast",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "幾乎",
+        "將近（數量）"
+      ],
+      "reason": "表示即將達到某個數量時可譯為將近，差不多也容易被理解為略多於該數量。"
+    },
+    {
+      "word": "Favorit",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "最被看好的人或隊伍"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Favoriten",
+          "weak": true,
+          "fem": "Favoritin"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "最喜歡的選項"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Favoriten",
+          "weak": true
+        }
+      ],
+      "reason": "預測誰最有可能勝出與表達個人最喜歡的選項不是同一回事。"
+    },
+    {
+      "word": "feminin",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "女性化的"
+      ],
+      "reason": "有女人味的與女性化的在這個義項重複。"
+    },
+    {
+      "word": "Fernsehen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "電視媒體",
+            "電視廣播"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "收看電視節目"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": null
+        }
+      ],
+      "reason": "電視媒體與收看電視的活動應分清，電視設備另由 Fernseher 表示。"
+    },
+    {
+      "word": "Fernsehen",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "電視機圖示主要表示設備，首義是電視媒體。"
+    },
+    {
+      "word": "Fernsehen",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "television 容易搜到電視機，實體設備對應的是 Fernseher。"
+    },
+    {
+      "word": "Feuerzeug",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "pocket lighter",
+      "reason": "lighter 也可能被讀成較輕或較淺，應明確搜尋打火機。"
+    },
+    {
+      "word": "Figur",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "身材"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "（作品中的）人物"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Figuren"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "棋子"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Figuren"
+        }
+      ],
+      "reason": "身材常以單數描述，作品人物與棋子則是兩種不同的可數事物。"
+    },
+    {
+      "word": "fit",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "體能好的",
+            "狀態好的"
+          ],
+          "comp": "fitter",
+          "sup": "am fittesten"
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "熟練的（某領域）"
+          ],
+          "comp": "fitter",
+          "sup": "am fittesten",
+          "gov": "in + Dat",
+          "note": "例如 fit im Umgang mit Computern（熟悉電腦操作）"
+        }
+      ],
+      "reason": "fit 也可表示熟悉某項技能，其搭配與身體狀態的用法不同。"
+    },
+    {
+      "word": "Form",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "形狀",
+            "形式"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Formen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "模具"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Formen",
+          "note": "例如 eine Backform（一個烤模）"
+        }
+      ],
+      "reason": "模具是讓材料定形的器具，與物體本身的形狀或形式不同。"
+    },
+    {
+      "word": "formulieren",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "用文字或言語表述",
+        "擬定（文稿）"
+      ],
+      "reason": "formulieren 也常用於書面措辭，原第一譯法容易被理解為只用口語。"
+    },
+    {
+      "word": "fotografieren",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "拍照"
+      ],
+      "reason": "拍攝也可能指錄製影像，拍照可精確指拍下靜態照片。"
+    },
+    {
+      "word": "Freizeitpark",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "雲霄飛車是遊樂園裡的一種設施，圖示也可只指這項遊樂設施。"
+    },
+    {
+      "word": "Frühlings-Angebot",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "春季優惠"
+      ],
+      "reason": "Angebot 在促銷情境也可指組合優惠，不一定是降低單品售價。"
+    },
+    {
+      "word": "funktionieren",
+      "path": "topics",
+      "type": "topics_bad",
+      "severity": "low",
+      "fix": [
+        "科技與網路",
+        "日常生活"
+      ],
+      "reason": "運作義適用於設備，方法行不行得通也常用於日常生活。"
+    },
+    {
+      "word": "furchtbar",
+      "path": "senses",
+      "type": "pos_missing",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "可怕的",
+            "糟糕的"
+          ],
+          "comp": "furchtbarer",
+          "sup": "am furchtbarsten"
+        },
+        {
+          "pos": "adv.",
+          "zh": [
+            "極其"
+          ],
+          "note": "口語強調程度，例如 furchtbar nett（非常親切）"
+        }
+      ],
+      "reason": "furchtbar 修飾正面形容詞時只加強程度，並不表示那件事可怕或糟糕。"
+    }
+  ]
+}
