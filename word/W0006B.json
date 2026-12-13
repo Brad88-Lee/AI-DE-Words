@@ -1,0 +1,998 @@
+{
+  "batch": "W0006",
+  "checked": 100,
+  "reviewed": [
+    "Reiseführer",
+    "reisen",
+    "Reparatur",
+    "reparieren",
+    "Restaurant",
+    "Rezeption",
+    "richtig",
+    "riechen",
+    "ruhig",
+    "S-Bahn",
+    "Saft",
+    "sagen",
+    "Salat",
+    "Salz",
+    "Satz",
+    "Schalter",
+    "scheinen",
+    "schicken",
+    "Schild",
+    "Schinken",
+    "schlafen",
+    "schlecht",
+    "schließen",
+    "Schluss",
+    "Schlüssel",
+    "schmecken",
+    "schnell",
+    "schon",
+    "schön",
+    "Schrank",
+    "schreiben",
+    "Schuh",
+    "Schule",
+    "Schüler",
+    "schwer",
+    "Schwester",
+    "Schwimmbad",
+    "schwimmen",
+    "See",
+    "sehen",
+    "Sehenswürdigkeit",
+    "sehr",
+    "sein",
+    "seit",
+    "selbstständig",
+    "sich",
+    "Sie",
+    "sie",
+    "sitzen",
+    "so",
+    "Sofa",
+    "sofort",
+    "Sohn",
+    "sollen",
+    "Sonne",
+    "spät",
+    "später",
+    "Speisekarte",
+    "spielen",
+    "Sport",
+    "Sprache",
+    "sprechen",
+    "Stadt",
+    "stehen",
+    "Stelle",
+    "stellen",
+    "Stock",
+    "Straße",
+    "Straßenbahn",
+    "Student",
+    "studieren",
+    "Studium",
+    "Stunde",
+    "suchen",
+    "tanzen",
+    "Tasche",
+    "Taxi",
+    "Tee",
+    "Teil",
+    "Telefon",
+    "telefonieren",
+    "Termin",
+    "Test",
+    "teuer",
+    "Text",
+    "Thema",
+    "Ticket",
+    "Tisch",
+    "Tochter",
+    "Toilette",
+    "Tomate",
+    "tot",
+    "treffen",
+    "Treppe",
+    "trinken",
+    "tschüss",
+    "tun",
+    "über",
+    "übernachten",
+    "überweisen"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "richtig",
+      "path": "senses",
+      "type": "pos_missing",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "正確的",
+            "真正的"
+          ],
+          "comp": "richtiger",
+          "sup": "am richtigsten"
+        },
+        {
+          "pos": "adv.",
+          "zh": [
+            "真的",
+            "非常"
+          ],
+          "note": "口語加強程度，例如 richtig gut（真的很棒）"
+        }
+      ],
+      "reason": "口語 richtig gut 的 richtig 表示程度，與形容內容是否正確的用法不同。"
+    },
+    {
+      "word": "riechen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "聞",
+            "聞到"
+          ],
+          "forms": {
+            "pres3": "riecht",
+            "pret": "roch",
+            "perf": "hat gerochen"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "有…的氣味"
+          ],
+          "forms": {
+            "pres3": "riecht",
+            "pret": "roch",
+            "perf": "hat gerochen"
+          },
+          "note": "例如 Es riecht nach Kaffee.（聞起來有咖啡味）",
+          "gov": "nach + Dat"
+        }
+      ],
+      "reason": "人主動聞或聞到某物與物品本身散發氣味，在主語及常見搭配上不同。"
+    },
+    {
+      "word": "riechen",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "person sniffing",
+      "reason": "原搜尋詞容易指氣味本身，首義應呈現人用鼻子聞的動作。"
+    },
+    {
+      "word": "ruhig",
+      "path": "senses",
+      "type": "pos_missing",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "安靜的",
+            "平靜的"
+          ],
+          "comp": "ruhiger",
+          "sup": "am ruhigsten"
+        },
+        {
+          "pos": "part.",
+          "zh": [
+            "儘管（表示允許）"
+          ],
+          "note": "用於讓對方放心去做，例如 Frag ruhig!（儘管問）"
+        }
+      ],
+      "reason": "Frag ruhig 等常用語裡的 ruhig 表示鼓勵或允許，與聲量小或心情平靜的形容詞義不同。"
+    },
+    {
+      "word": "Saft",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "飲料盒圖示也常指盒裝飲品或包裝，無法明確辨別裡面是果汁。"
+    },
+    {
+      "word": "Salz",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "食鹽"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "鹽類"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Salze",
+          "note": "化學用語，可按化合物種類計數"
+        }
+      ],
+      "reason": "食用的鹽通常不可數，化學上不同種類的鹽可用 Salze 並應保留鎖定複數。"
+    },
+    {
+      "word": "Schalter",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "service counter",
+      "reason": "售票窗口只是其中一種服務櫃檯，原搜尋詞範圍過窄。"
+    },
+    {
+      "word": "scheinen",
+      "path": "senses[1].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "似乎"
+      ],
+      "reason": "似乎和看起來在這裡表達相同的推測。"
+    },
+    {
+      "word": "Schild",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "標示牌",
+        "招牌",
+        "吊牌或標籤"
+      ],
+      "reason": "Schild 是承載標示的牌面，單寫標誌容易被理解成抽象的符號。"
+    },
+    {
+      "word": "schlafen",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "帶睡意或打瞌睡的臉也常表示很睏，與已經睡著的動作不完全相符。"
+    },
+    {
+      "word": "schlecht",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "差的",
+            "壞掉的（食物）"
+          ],
+          "comp": "schlechter",
+          "sup": "am schlechtesten"
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "不舒服的（想吐）"
+          ],
+          "comp": "schlechter",
+          "sup": "am schlechtesten",
+          "note": "mir ist schlecht：我覺得不舒服（想吐）",
+          "gov": "+ Dat"
+        }
+      ],
+      "reason": "形容品質不佳與表示某人噁心的第三格句型應分開。"
+    },
+    {
+      "word": "schließen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "關上",
+            "結束（會議等）"
+          ],
+          "forms": {
+            "pres3": "schließt",
+            "pret": "schloss",
+            "perf": "hat geschlossen"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "簽訂（契約）"
+          ],
+          "forms": {
+            "pres3": "schließt",
+            "pret": "schloss",
+            "perf": "hat geschlossen"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "推斷"
+          ],
+          "forms": {
+            "pres3": "schließt",
+            "pret": "schloss",
+            "perf": "hat geschlossen"
+          },
+          "gov": "aus + Dat",
+          "note": "例如 aus den Zahlen auf einen Rückgang schließen（從數字推斷有下滑）"
+        }
+      ],
+      "reason": "關閉、締結協議與從線索推斷的句型和語義不同。"
+    },
+    {
+      "word": "Schluss",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "結尾",
+            "結束"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Schlüsse",
+          "note": "zum Schluss：最後"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "結論"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Schlüsse",
+          "note": "einen Schluss ziehen：得出結論"
+        }
+      ],
+      "reason": "推論得出的結論與活動或文章的末尾是不同意思。"
+    },
+    {
+      "word": "schmecken",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "嚐起來有…味道"
+          ],
+          "forms": {
+            "pres3": "schmeckt",
+            "pret": "schmeckte",
+            "perf": "hat geschmeckt"
+          },
+          "note": "例如 Es schmeckt nach Zitrone.（嚐起來有檸檬味）",
+          "gov": "nach + Dat"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "讓（某人）覺得好吃"
+          ],
+          "forms": {
+            "pres3": "schmeckt",
+            "pret": "schmeckte",
+            "perf": "hat geschmeckt"
+          },
+          "note": "例如 Die Suppe schmeckt mir.（我覺得這道湯好喝）",
+          "gov": "+ Dat"
+        }
+      ],
+      "reason": "說明食物具備的味道與某人覺得好吃時，應區分 nach 搭配與直接使用的與格。"
+    },
+    {
+      "word": "schmecken",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "舔嘴唇的表情常表示好吃或想吃，無法呈現首義的一般味道。"
+    },
+    {
+      "word": "schmecken",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "tasting food 容易呈現人試吃的動作，而詞條首義指食物具有什麼味道。"
+    },
+    {
+      "word": "schnell",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "快的"
+      ],
+      "reason": "快的與迅速的在這裡是同義譯法。"
+    },
+    {
+      "word": "schön",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "漂亮的",
+        "美好的"
+      ],
+      "reason": "好的過於寬泛，美好的已包含此處讓人感到愉快的意思。"
+    },
+    {
+      "word": "Schuh",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "男用皮鞋圖示容易把泛指的鞋子縮成正式皮鞋這一類。"
+    },
+    {
+      "word": "schwer",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "重的"
+          ],
+          "comp": "schwerer",
+          "sup": "am schwersten"
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "困難的"
+          ],
+          "comp": "schwerer",
+          "sup": "am schwersten"
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "嚴重的"
+          ],
+          "comp": "schwerer",
+          "sup": "am schwersten"
+        }
+      ],
+      "reason": "重量、難度及病情或損失的嚴重程度各是不同用法。"
+    },
+    {
+      "word": "Schwester",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "姊姊或妹妹"
+      ],
+      "reason": "德文單數指一位姊姊或妹妹，姊妹容易被理解為兩人以上。"
+    },
+    {
+      "word": "schwimmen",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "表示游到某地一般用 ist；單純描述游泳活動時也可用 hat geschwommen。",
+      "reason": "hat geschwommen 也可見於未強調移動方向的活動用法，不限於特定地區。"
+    },
+    {
+      "word": "See",
+      "path": "senses[1].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "海洋"
+      ],
+      "reason": "海與大海在這個義項是同義詞，和陽性湖泊義仍應分開。"
+    },
+    {
+      "word": "sehen",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "雙眼圖示也常表示盯著看、好奇或留意，無法單指一般的看見。"
+    },
+    {
+      "word": "Sehenswürdigkeit",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "tourist attraction",
+      "reason": "可參觀的景點不一定是地標，原搜尋詞漏掉不少景點類型。"
+    },
+    {
+      "word": "sehr",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "非常"
+      ],
+      "reason": "很與非常在此都是程度強化，可保留一條常用譯法。"
+    },
+    {
+      "word": "selbstständig",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "獨立的"
+          ],
+          "comp": "selbstständiger",
+          "sup": "am selbstständigsten",
+          "note": "也寫作 selbständig"
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "自營的"
+          ],
+          "comp": null,
+          "sup": null,
+          "note": "表示以自己的名義從事工作，例如 selbstständig tätig sein"
+        }
+      ],
+      "reason": "能獨立行事可比較程度，自營是不同的就業身分。"
+    },
+    {
+      "word": "selbstständig",
+      "path": "topics",
+      "type": "topics_bad",
+      "severity": "low",
+      "fix": [
+        "情緒與性格",
+        "工作與商業"
+      ],
+      "reason": "首義是獨立行事的特質，自營義才屬工作領域。"
+    },
+    {
+      "word": "Sie",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "您",
+        "各位（敬稱複數）"
+      ],
+      "reason": "台灣對多人表示敬意時通常用各位，您們不自然。"
+    },
+    {
+      "word": "sitzen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "坐著",
+            "位於（固定位置）"
+          ],
+          "forms": {
+            "pres3": "sitzt",
+            "pret": "saß",
+            "perf": "hat gesessen"
+          },
+          "note": "南德、奧地利、瑞士完成式用 ist gesessen"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "（衣服）合身"
+          ],
+          "forms": {
+            "pres3": "sitzt",
+            "pret": "saß",
+            "perf": "hat gesessen"
+          },
+          "note": "例如 Die Jacke sitzt gut.（這件外套很合身）"
+        }
+      ],
+      "reason": "坐姿或物體所在的位置，與衣著穿在身上是否合適，屬於不同用法。"
+    },
+    {
+      "word": "Sonne",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "太陽圖示也常作為晴天天氣符號，無法只指天體。"
+    },
+    {
+      "word": "Speisekarte",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "restaurant menu",
+      "reason": "單用 menu 也會搜到軟體選單，應明確指餐廳菜單。"
+    },
+    {
+      "word": "spielen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "玩耍",
+            "玩（牌、遊戲）",
+            "打球或踢球",
+            "出賽"
+          ],
+          "forms": {
+            "pres3": "spielt",
+            "pret": "spielte",
+            "perf": "hat gespielt"
+          },
+          "note": "Fußball spielen 也可只是踢球，未必在比賽"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "演奏（樂器）"
+          ],
+          "forms": {
+            "pres3": "spielt",
+            "pret": "spielte",
+            "perf": "hat gespielt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "演出",
+            "飾演（角色）"
+          ],
+          "forms": {
+            "pres3": "spielt",
+            "pret": "spielte",
+            "perf": "hat gespielt"
+          }
+        }
+      ],
+      "reason": "遊戲與運動、演奏樂器和扮演角色是可區分的常見用法。"
+    },
+    {
+      "word": "Stadt",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "天際線圖示容易指高樓群或市中心，無法泛指城市。"
+    },
+    {
+      "word": "stehen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "站著",
+            "位於"
+          ],
+          "forms": {
+            "pres3": "steht",
+            "pret": "stand",
+            "perf": "hat gestanden"
+          },
+          "note": "南德、奧地利、瑞士完成式用 ist gestanden"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "（某處）寫著"
+          ],
+          "forms": {
+            "pres3": "steht",
+            "pret": "stand",
+            "perf": "hat gestanden"
+          },
+          "note": "例如 Das steht im Brief.（信裡有寫）"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "（衣著）適合（某人）"
+          ],
+          "forms": {
+            "pres3": "steht",
+            "pret": "stand",
+            "perf": "hat gestanden"
+          },
+          "gov": "+ Dat",
+          "note": "例如 Die Farbe steht dir gut.（這顏色很適合你）"
+        }
+      ],
+      "reason": "站立、文字記載和穿戴效果是不同意思，衣著適合某人時還需以第三格標示對象。"
+    },
+    {
+      "word": "Stelle",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "位置",
+            "（文章的）段落",
+            "處境"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Stellen",
+          "note": "an deiner Stelle：如果我是你"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "職位"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Stellen",
+          "note": "eine Stelle suchen：找工作職位"
+        }
+      ],
+      "reason": "求職時的職位是工作義，應與位置、段落或所處情況分開。"
+    },
+    {
+      "word": "stellen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "（直立地）放"
+          ],
+          "forms": {
+            "pres3": "stellt",
+            "pret": "stellte",
+            "perf": "hat gestellt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "提出（問題）"
+          ],
+          "forms": {
+            "pres3": "stellt",
+            "pret": "stellte",
+            "perf": "hat gestellt"
+          },
+          "note": "eine Frage stellen：提問"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "調整（鐘錶等）"
+          ],
+          "forms": {
+            "pres3": "stellt",
+            "pret": "stellte",
+            "perf": "hat gestellt"
+          },
+          "note": "die Uhr stellen：調整鐘錶時間"
+        }
+      ],
+      "reason": "擺放、提問與調整設備的受詞和語義不同。"
+    },
+    {
+      "word": "telefonieren",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "通電話"
+      ],
+      "reason": "打電話與通電話在原義項重複，通話能涵蓋電話兩方的動作。"
+    },
+    {
+      "word": "Termin",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "預約（時段）",
+        "約定的日期或時間"
+      ],
+      "reason": "Termin 是約好的時間或安排好的會面，指定日期未交代這層約定。"
+    },
+    {
+      "word": "Toilette",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "馬桶圖示會被解讀為設備本身，首義則是廁所這個場所。"
+    },
+    {
+      "word": "Toilette",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "public restroom",
+      "reason": "toilet 也會搜到馬桶，public restroom 可指首義的廁所。"
+    },
+    {
+      "word": "tot",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "死去的"
+      ],
+      "reason": "死的與去世的在原義項只在語氣上不同，可用一條保留共同意思。"
+    },
+    {
+      "word": "treffen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "遇見（某人）"
+          ],
+          "forms": {
+            "pres3": "trifft",
+            "pret": "traf",
+            "perf": "hat getroffen"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "和（某人）碰面"
+          ],
+          "forms": {
+            "pres3": "trifft",
+            "pret": "traf",
+            "perf": "hat getroffen"
+          },
+          "refl": "akk",
+          "gov": "mit + Dat"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "擊中"
+          ],
+          "forms": {
+            "pres3": "trifft",
+            "pret": "traf",
+            "perf": "hat getroffen"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "做出（決定）"
+          ],
+          "forms": {
+            "pres3": "trifft",
+            "pret": "traf",
+            "perf": "hat getroffen"
+          },
+          "note": "eine Entscheidung treffen：作決定"
+        }
+      ],
+      "reason": "遇見人、約見、擊中與作決定的意思不同，其中約見用反身代名詞。"
+    },
+    {
+      "word": "tun",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": [
+        "做",
+        "放（到某處）",
+        "（搭配固定用語）疼痛"
+      ],
+      "reason": "疼痛只在 weh tun 這個搭配成立，單用 tun 不表示使人疼痛。"
+    },
+    {
+      "word": "tun",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "Der Fuß tut weh. 是腳痛。mit etwas zu tun haben 指和某事有關。",
+      "reason": "用完整句說明 weh tun 的主語可以是疼痛部位，避免把這個搭配當作一般使役動詞。"
+    },
+    {
+      "word": "übernachten",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "過夜"
+      ],
+      "reason": "住宿也可能泛指安排住處，過夜已涵蓋這個動詞所需的時間條件。"
+    },
+    {
+      "word": "überweisen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "匯款（轉帳）"
+          ],
+          "forms": {
+            "pres3": "überweist",
+            "pret": "überwies",
+            "perf": "hat überwiesen"
+          },
+          "note": "例如 Geld auf ein Konto überweisen（將款項匯到帳戶）"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "轉診（病人）"
+          ],
+          "forms": {
+            "pres3": "überweist",
+            "pret": "überwies",
+            "perf": "hat überwiesen"
+          },
+          "gov": "an + Akk",
+          "note": "也常說 zu + Dat，例如 zum Facharzt überweisen（轉診給專科醫師）"
+        }
+      ],
+      "reason": "金流移轉與把病人轉介給其他醫師是不同意思及句型。"
+    }
+  ]
+}
