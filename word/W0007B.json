@@ -1,0 +1,886 @@
+{
+  "batch": "W0007",
+  "checked": 100,
+  "reviewed": [
+    "Uhr",
+    "um",
+    "umziehen",
+    "und",
+    "unser",
+    "unten",
+    "unter",
+    "Unterricht",
+    "unterschreiben",
+    "Unterschrift",
+    "Urlaub",
+    "Vater",
+    "verboten",
+    "verdienen",
+    "Verein",
+    "verheiratet",
+    "verkaufen",
+    "Verkäufer",
+    "vermieten",
+    "Vermieter",
+    "verstehen",
+    "Verwandte",
+    "viel",
+    "vielleicht",
+    "von",
+    "vor",
+    "Vorname",
+    "Vorsicht",
+    "vorstellen",
+    "Vorwahl",
+    "wandern",
+    "wann",
+    "warten",
+    "warum",
+    "was",
+    "was für ein",
+    "waschen",
+    "Wasser",
+    "weg sein",
+    "wehtun",
+    "weiblich",
+    "Wein",
+    "weit",
+    "weiter",
+    "welcher",
+    "Welt",
+    "wenig",
+    "wer",
+    "werden",
+    "Wetter",
+    "wichtig",
+    "wie",
+    "wie viel",
+    "wiederholen",
+    "Wiederhören",
+    "Wiedersehen",
+    "willkommen",
+    "Wind",
+    "wir",
+    "wissen",
+    "wo",
+    "woher",
+    "wohin",
+    "wohnen",
+    "Wohnung",
+    "wollen",
+    "Wort",
+    "wunderbar",
+    "zahlen",
+    "Zeit",
+    "Zeitung",
+    "Zigarette",
+    "Zimmer",
+    "Zoll",
+    "zu",
+    "zu sein",
+    "zufrieden",
+    "Zug",
+    "zum Beispiel",
+    "zurück",
+    "zurzeit",
+    "zusammen",
+    "zwischen",
+    "2-Zimmer-Wohnung",
+    "Aalsuppe",
+    "abbiegen",
+    "Abend",
+    "abends",
+    "Abfall",
+    "Absage",
+    "absagen",
+    "Abschied",
+    "Abschiedsparty",
+    "abschließen",
+    "Abschluss",
+    "Abschlussprüfung",
+    "abstimmen",
+    "abtrocknen",
+    "abwaschen",
+    "ach"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Uhr",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "鐘錶"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Uhren"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "（幾）點鐘"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null,
+          "note": "報時用法不變複數，例如 13 Uhr（下午一點）"
+        }
+      ],
+      "reason": "可數的鐘錶和報時時不變化的 Uhr 用法不同。"
+    },
+    {
+      "word": "um",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "在（幾點）",
+        "圍繞",
+        "（差額）…之多",
+        "大約"
+      ],
+      "reason": "表示增減的 um 後接差額，譯成相差容易讓人誤以為 um 本身是動詞。"
+    },
+    {
+      "word": "unter",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "在…下面",
+        "到…下面",
+        "在…之中",
+        "少於"
+      ],
+      "reason": "unter 接第四格時可表示往下方移動，僅列位置會漏掉常見的方向義。"
+    },
+    {
+      "word": "Unterricht",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "課堂教學",
+        "上課時段"
+      ],
+      "reason": "名詞 Unterricht 指教學活動或上課時段，上課單獨列出容易被當成動詞。"
+    },
+    {
+      "word": "unterschreiben",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "簽名",
+        "簽署（文件）"
+      ],
+      "reason": "簽署的受詞通常是文件或契約，某事不能清楚提示這項限制。"
+    },
+    {
+      "word": "Vater",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "父親"
+      ],
+      "reason": "父親和爸爸是同一親屬關係的正式及口語說法。"
+    },
+    {
+      "word": "verdienen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "賺（錢）"
+          ],
+          "forms": {
+            "pres3": "verdient",
+            "pret": "verdiente",
+            "perf": "hat verdient"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "應得",
+            "值得（某種待遇）"
+          ],
+          "forms": {
+            "pres3": "verdient",
+            "pret": "verdiente",
+            "perf": "hat verdient"
+          }
+        }
+      ],
+      "reason": "賺取收入與值得某種對待是不同用法，例如 eine Strafe verdienen 不涉及收入。"
+    },
+    {
+      "word": "verkaufen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "出售"
+          ],
+          "forms": {
+            "pres3": "verkauft",
+            "pret": "verkaufte",
+            "perf": "hat verkauft"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "（商品）賣得（好或不好）"
+          ],
+          "forms": {
+            "pres3": "verkauft",
+            "pret": "verkaufte",
+            "perf": "hat verkauft"
+          },
+          "refl": "akk"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "推銷自己"
+          ],
+          "forms": {
+            "pres3": "verkauft",
+            "pret": "verkaufte",
+            "perf": "hat verkauft"
+          },
+          "refl": "akk",
+          "note": "常說 sich gut verkaufen，指善於展現自己的優點"
+        }
+      ],
+      "reason": "商品的銷售情況與人主動推銷自己使用相同的反身形式，但語義清楚不同。"
+    },
+    {
+      "word": "Verkäufer",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "店員",
+        "銷售員",
+        "賣方"
+      ],
+      "reason": "在買賣語境 Verkäufer 也可指賣方，不一定是在店內工作的員工。"
+    },
+    {
+      "word": "viel",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "很多"
+      ],
+      "reason": "很多的與許多在這個義項為同義，保留一條即可涵蓋名詞前及獨立用法。"
+    },
+    {
+      "word": "vielleicht",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "也許"
+      ],
+      "reason": "也許與可能在這個副詞義是同義詞。"
+    },
+    {
+      "word": "vor",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "在…前面",
+        "到…前面",
+        "…以前",
+        "因為"
+      ],
+      "reason": "雙向介系詞 vor 接第四格時也常表示往某物前方移動。"
+    },
+    {
+      "word": "Vorsicht",
+      "path": "senses",
+      "type": "pos_missing",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "謹慎"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "interj.",
+          "zh": [
+            "小心！"
+          ]
+        }
+      ],
+      "reason": "單獨喊 Vorsicht! 是提醒他人注意的感嘆用法，和表示謹慎的名詞用法不同。"
+    },
+    {
+      "word": "Vorsicht",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "警告圖示通常指危險或發出警示，首義則是個人的謹慎態度。"
+    },
+    {
+      "word": "vorstellen",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "介紹（某人）",
+        "介紹或展示（計畫、產品等）"
+      ],
+      "reason": "vorstellen 的受詞也常是計畫、產品等，並不限於介紹人物。"
+    },
+    {
+      "word": "wandern",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "健行"
+      ],
+      "reason": "健行與遠足在此是徒步出遊的同義譯法。"
+    },
+    {
+      "word": "wandern",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "登山鞋圖示常指鞋子或裝備，沒有明確呈現健行的動作。"
+    },
+    {
+      "word": "weg sein",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "（人）不在場",
+        "（東西）不見了"
+      ],
+      "reason": "sein 描述人已不在或物已不見的狀態，離開了容易被讀成離開的動作。"
+    },
+    {
+      "word": "wehtun",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "也寫作 weh tun，例如 Mein Fuß tut weh.（我的腳痛）",
+      "reason": "加入例句可說明常見主語，並避免備註只重複提示中的異體拼法。"
+    },
+    {
+      "word": "weiblich",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "女性的",
+        "雌性的",
+        "（文法上）陰性的"
+      ],
+      "reason": "描述動物時 weiblich 表示雌性，陰性則可用於文法分類。"
+    },
+    {
+      "word": "Wein",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "葡萄酒"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Weine"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "葡萄藤"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": null,
+          "note": "植物義常指種植的葡萄藤，例如沿牆生長的葡萄"
+        }
+      ],
+      "reason": "Weine 是酒類的複數，應和通常以單數表示種植植株的葡萄藤義分開。"
+    },
+    {
+      "word": "weiter",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "繼續",
+        "再往前",
+        "更遠"
+      ],
+      "reason": "作為 weit 的比較級時，weiter 也表示更遠，例如 weiter weg。"
+    },
+    {
+      "word": "wenig",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "很少"
+      ],
+      "reason": "少的和不多的是同義譯法，單列很少也能涵蓋不定數量。"
+    },
+    {
+      "word": "Wiederhören",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "再次通話（用於電話道別）"
+      ],
+      "reason": "再見是整個 auf Wiederhören 的譯法，名詞本身表示再透過電話交談。"
+    },
+    {
+      "word": "Wiederhören",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "auf Wiederhören 是通話結束時的「再見」。",
+      "reason": "完整譯法應放在固定用語的備註。"
+    },
+    {
+      "word": "Wiedersehen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "重逢"
+      ],
+      "reason": "重逢已涵蓋再見面，且清楚表達名詞用法。"
+    },
+    {
+      "word": "Wind",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "吹氣的臉也常表示人吐氣或吹氣，無法明確指自然界的風。"
+    },
+    {
+      "word": "Wohnung",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "公寓",
+        "住家（指一戶居住空間）"
+      ],
+      "reason": "住宅可能泛指整棟獨立房屋，Wohnung 通常指供一戶使用的居住單位。"
+    },
+    {
+      "word": "Wort",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "單字"
+      ],
+      "reason": "在詞彙計數的義項中，單字與詞是同義譯法。"
+    },
+    {
+      "word": "Wort",
+      "path": "senses[1].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "話語"
+      ],
+      "reason": "話語與言辭在這裡不用重複列出，並應保留 Worte 的複數區別。"
+    },
+    {
+      "word": "Zeit",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "時間"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null,
+          "note": "Zeit haben：有時間"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "時期",
+            "時代"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Zeiten",
+          "note": "例如 in schwierigen Zeiten（在艱難時期）"
+        }
+      ],
+      "reason": "可用的時間通常不可數，但不同時期或時代可以用 Zeiten 計數。"
+    },
+    {
+      "word": "Zoll",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "海關"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "關稅"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Zölle"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "英吋"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Zoll",
+          "note": "數字後通常寫 Zoll，如 27 Zoll（27 英吋）"
+        }
+      ],
+      "reason": "海關機構一般用單數，關稅用 Zölle，尺寸單位英吋則用不變化的 Zoll。"
+    },
+    {
+      "word": "zu",
+      "path": "senses",
+      "type": "pos_wrong",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "prep.",
+          "zh": [
+            "到",
+            "往",
+            "在",
+            "以（某方式）"
+          ],
+          "case": [
+            "Dat"
+          ],
+          "note": "zum＝zu dem，zur＝zu der"
+        },
+        {
+          "pos": "part.",
+          "zh": [
+            "太（程度過高）"
+          ]
+        },
+        {
+          "pos": "adv.",
+          "zh": [
+            "關著"
+          ],
+          "note": "例如 Die Tür ist zu.（門關著）"
+        },
+        {
+          "pos": "part.",
+          "zh": [
+            "（不定詞標記）"
+          ],
+          "note": "例如 etwas zu trinken（喝的東西）"
+        }
+      ],
+      "reason": "不定詞前的 zu 是標記不定詞的語氣詞，程度義太也應和關著的副詞義分列。"
+    },
+    {
+      "word": "zu sein",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "（門窗）關著",
+        "（商店）未營業"
+      ],
+      "reason": "商店語境要表達未營業，門窗語境才直接指沒有打開。"
+    },
+    {
+      "word": "zum Beispiel",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "縮寫為 z. B.，兩個字母之間留空格。",
+      "reason": "原備註直接沿用提示，可補充縮寫的使用情境。"
+    },
+    {
+      "word": "2-Zimmer-Wohnung",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "有兩間主要居室的公寓"
+      ],
+      "reason": "德語房源的兩間居室通常含客廳，台灣的兩房公寓多指兩間臥室。"
+    },
+    {
+      "word": "2-Zimmer-Wohnung",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "常見格局是一間客廳和一間臥室，廚房與衛浴不算在兩間居室內。",
+      "reason": "需說明房源廣告的計數方式，避免把主要居室誤讀成臥室數。"
+    },
+    {
+      "word": "abends",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": [
+        "在晚上",
+        "通常在晚上"
+      ],
+      "reason": "abends 可指晚上或泛指慣常的晚上，不一定表示每天都發生。"
+    },
+    {
+      "word": "absagen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "取消（活動、約定）"
+          ],
+          "forms": {
+            "pres3": "sagt ab",
+            "pret": "sagte ab",
+            "perf": "hat abgesagt"
+          },
+          "sep": "ab"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "婉拒（邀請）"
+          ],
+          "forms": {
+            "pres3": "sagt ab",
+            "pret": "sagte ab",
+            "perf": "hat abgesagt"
+          },
+          "sep": "ab",
+          "gov": "+ Dat",
+          "note": "jemandem absagen 表示回覆某人自己無法赴約或參加"
+        }
+      ],
+      "reason": "取消活動通常以活動為第四格受詞，告知某人無法赴約則常接第三格。"
+    },
+    {
+      "word": "abschließen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "鎖上"
+          ],
+          "forms": {
+            "pres3": "schließt ab",
+            "pret": "schloss ab",
+            "perf": "hat abgeschlossen"
+          },
+          "sep": "ab"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "完成（學業、工作等）"
+          ],
+          "forms": {
+            "pres3": "schließt ab",
+            "pret": "schloss ab",
+            "perf": "hat abgeschlossen"
+          },
+          "sep": "ab"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "簽訂（合約）"
+          ],
+          "forms": {
+            "pres3": "schließt ab",
+            "pret": "schloss ab",
+            "perf": "hat abgeschlossen"
+          },
+          "sep": "ab"
+        }
+      ],
+      "reason": "完成學業與締結合約的受詞和語義不同，應與鎖上義一起分立。"
+    },
+    {
+      "word": "Abschluss",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "結業",
+            "畢業"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Abschlüsse"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "學歷資格"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Abschlüsse",
+          "note": "例如 ein beruflicher Abschluss（職業教育資格）"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "（契約的）締結"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Abschlüsse",
+          "note": "例如 der Abschluss eines Vertrags（締結契約）"
+        }
+      ],
+      "reason": "完成學業、取得的資格及締結契約分別指行為、資格與法律行為。"
+    },
+    {
+      "word": "Abschlussprüfung",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "結業考試"
+      ],
+      "reason": "這個考試也可能是職訓或其他課程的結業考試，不一定專指學校的畢業考。"
+    },
+    {
+      "word": "Abschlussprüfung",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "final examination",
+      "reason": "首義是課程結束時的考試，單用 exam 會找到各種一般測驗。"
+    },
+    {
+      "word": "abstimmen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "表決（投票）"
+          ],
+          "forms": {
+            "pres3": "stimmt ab",
+            "pret": "stimmte ab",
+            "perf": "hat abgestimmt"
+          },
+          "sep": "ab",
+          "gov": "über + Akk"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "調整…以配合（某事物）"
+          ],
+          "forms": {
+            "pres3": "stimmt ab",
+            "pret": "stimmte ab",
+            "perf": "hat abgestimmt"
+          },
+          "sep": "ab",
+          "gov": "auf + Akk"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "和（某人）協調"
+          ],
+          "forms": {
+            "pres3": "stimmt ab",
+            "pret": "stimmte ab",
+            "perf": "hat abgestimmt"
+          },
+          "sep": "ab",
+          "gov": "mit + Dat",
+          "refl": "akk",
+          "note": "例如 sich mit dem Team abstimmen（和團隊協調）"
+        }
+      ],
+      "reason": "為了相互配合可用 auf 結構，而和某人協調常用反身代名詞及 mit 加第三格。"
+    }
+  ]
+}
