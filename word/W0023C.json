@@ -1,0 +1,320 @@
+{
+ "p_check_id": "c7d00ba705521272",
+ "decisions": [
+  {
+   "word": "Bäcker",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "「麵包店」是人物名詞的轉喻用法，形態相同、意思相關，A 放在同一義項即可；B 的拆法還讓兩個義項只差 fem"
+  },
+  {
+   "word": "Ballett",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "拆出的三個義項中兩個形態完全相同，且舞蹈、舞團意思相關；A 的單一義項符合鎖定複數"
+  },
+  {
+   "word": "Basketball spielen",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "首義是打球動作，playing basketball 較貼切"
+  },
+  {
+   "word": "bedienen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "服務客人與操作機器形態相同，B 拆開後兩個義項形態完全相同；sich am Buffet bedienen 的 an 是地點，不是 gov"
+  },
+  {
+   "word": "Befragung",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "A 的「意見調查」「詢問」已涵蓋，B 的譯法沒有更好"
+  },
+  {
+   "word": "begeistern",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "去掉同一義項裡換個說法的同義詞，也避免和第二義項「熱衷於」重複"
+  },
+  {
+   "word": "Begeisterung",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "去掉同義詞「熱衷」，名詞義更清楚"
+  },
+  {
+   "word": "Bergkräutertee",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "描述更貼近詞義，仍是 3 個英文字"
+  },
+  {
+   "word": "Berufskolleg",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "apply",
+   "reason": "補上巴登－符騰堡邦也使用此校種名稱，較完整"
+  },
+  {
+   "word": "Besteck",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「餐具」是台灣常用譯名，A 的 note 已說明指刀、叉、湯匙；B 的譯法較生硬"
+  },
+  {
+   "word": "Betrieb",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "「營運」與「人多熱鬧」意思無關，該拆成不同義項"
+  },
+  {
+   "word": "bewegen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "bewog 的「促使」義超出 B1 常用程度；「使感動」是「使移動」的引申，形態相同不需另拆"
+  },
+  {
+   "word": "beziehen",
+   "path": "senses[3].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "das Bett beziehen 是鋪床單、套被套枕套，譯法更準確"
+  },
+  {
+   "word": "Bilder zeichnen",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "首義是畫畫的動作，查詢詞較不會找到成品"
+  },
+  {
+   "word": "Bilderbuch",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "去掉同義詞，「繪本」是台灣常用說法"
+  },
+  {
+   "word": "Bonbon",
+   "path": "senses[0].gender",
+   "type": "gender_wrong",
+   "action": "skip",
+   "reason": "鎖定性別是 n，A 已在 note 說明也可用 der Bonbon；改成多值會與鎖定值不同"
+  },
+  {
+   "word": "Bratkartoffeln",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "明確指料理名稱，不會被讀成動作"
+  },
+  {
+   "word": "Bratwurst",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "合併同一義項裡換個說法的「煎香腸」「烤香腸」"
+  },
+  {
+   "word": "Brezel",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「蝴蝶餅」是台灣常見名稱，A 的 note 已補充德式椒鹽麵包；B 的譯名過長"
+  },
+  {
+   "word": "Briefpapier",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "stationery 泛指文具，改成寫信用紙較準確"
+  },
+  {
+   "word": "Buchdrucker",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "Buchdrucker 指一般印刷工（活版印刷業者），不限於印書籍，B 的譯法反而偏窄"
+  },
+  {
+   "word": "Bussi",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「一個輕吻」不像詞典譯名；A 的「親親」加 note 已清楚"
+  },
+  {
+   "word": "Buttermilch",
+   "path": "senses[0].zh",
+   "type": "mainland_term",
+   "action": "apply",
+   "reason": "「酪乳」是台灣乳品與烘焙常用名稱，A 也標了沒把握"
+  },
+  {
+   "word": "Carsharing",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "指分時共用汽車的服務，譯法更清楚"
+  },
+  {
+   "word": "Computerspiele spielen",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "首義是玩遊戲的動作"
+  },
+  {
+   "word": "dafür",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "Ich bin dafür 的「贊成」是常用意思，刪掉會讓學習者漏掉"
+  },
+  {
+   "word": "dagegen",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「反對」是最常用的意思；B 的「朝著它」不自然，比 A 更差"
+  },
+  {
+   "word": "daher",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "daher 本身是「從那裡」，「來」是 kommen 的意思"
+  },
+  {
+   "word": "Dauerfrost",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「持續霜凍」是氣象常用說法，B 的譯法過長"
+  },
+  {
+   "word": "dauernd",
+   "path": "senses",
+   "type": "pos_missing",
+   "action": "skip",
+   "reason": "Duden 只列形容詞，副詞用法是形容詞當副詞用，依規則不另標 adv."
+  },
+  {
+   "word": "Designmöbelhändler",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "明確指經銷者，避免誤解成設計家具的人"
+  },
+  {
+   "word": "Desinteresse",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「冷漠」偏離原意（較接近 Gleichgültigkeit），A 的譯法可以"
+  },
+  {
+   "word": "Deutschlehrer",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "查詢詞限定德文老師，仍是 3 個英文字"
+  },
+  {
+   "word": "Diät",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "Diät 指一段時間的飲食方式，「減重飲食」比「減肥餐」準確"
+  },
+  {
+   "word": "Diätprodukt",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "日常用法多指減肥食品，B 的譯法生硬且不常見"
+  }
+ ],
+ "extra": [],
+ "doubt_views": [
+  {
+   "id": "d001",
+   "view": "agree",
+   "reason": "Duden 列複數 Berufskollegs（另有 Berufskollegien），是可數的學校類型，不是僅單數"
+  }
+ ],
+ "warn_views": [
+  {
+   "id": "w001",
+   "view": "fix",
+   "reason": "skip B 的拆分，F 維持 A 的單一義項，fem 與鎖定值相符"
+  },
+  {
+   "id": "w002",
+   "view": "fix",
+   "reason": "skip B 的拆分，F 維持 A 的單一義項，複數 Ballette 與鎖定值相符"
+  },
+  {
+   "id": "w003",
+   "view": "fix",
+   "reason": "skip B 的拆分，F 沒有形態相同的兩個義項"
+  },
+  {
+   "id": "w005",
+   "view": "fix",
+   "reason": "skip B 的拆分，F 維持 A 的兩個義項（refl 不同）"
+  },
+  {
+   "id": "w006",
+   "view": "accept",
+   "reason": "「營運、熱鬧」不可數，plural 為 null 是正確的；鎖定複數由企業義項符合"
+  },
+  {
+   "id": "w007",
+   "view": "accept",
+   "reason": "「忙碌景象」不可數，plural 為 null 是正確的；鎖定複數由企業義項符合"
+  },
+  {
+   "id": "w008",
+   "view": "accept",
+   "reason": "「營運」與「人多熱鬧」意思無關，依規則可拆成形態相同的不同義項"
+  },
+  {
+   "id": "w009",
+   "view": "fix",
+   "reason": "skip B 的拆分，「使感動」留在「使移動」的義項裡"
+  },
+  {
+   "id": "w010",
+   "view": "fix",
+   "reason": "skip B 的修改，F 沒有 bewog 的義項"
+  },
+  {
+   "id": "w011",
+   "view": "accept",
+   "reason": "「領取、訂閱」與「搬進」意思無關，依規則分開列"
+  },
+  {
+   "id": "w012",
+   "view": "accept",
+   "reason": "「鋪床單、套枕套」與「領取、訂閱」意思無關，依規則分開列"
+  },
+  {
+   "id": "w013",
+   "view": "fix",
+   "reason": "skip B 的性別修改，F 維持鎖定的 n，der Bonbon 寫在 note"
+  }
+ ]
+}
