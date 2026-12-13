@@ -1,0 +1,642 @@
+{
+  "batch": "W0017",
+  "checked": 100,
+  "reviewed": [
+    "Terrasse",
+    "Textanfang",
+    "texten",
+    "Theater",
+    "Tiefgarage",
+    "tja",
+    "Tomatensalat",
+    "Top-Designer",
+    "Top-Party-Erlebnis",
+    "tragen",
+    "Traum",
+    "Traumhaus",
+    "Traumwetter",
+    "Traumwohnung",
+    "traurig",
+    "trotzdem",
+    "Tschechisch",
+    "Türkei",
+    "Turm",
+    "typisch",
+    "U-Bahn",
+    "üben",
+    "überall",
+    "überfliegen",
+    "überlegen",
+    "überprüfen",
+    "Überraschungsparty",
+    "übersetzen",
+    "Uhrzeit",
+    "um die Welt segeln",
+    "Umfrage",
+    "umsteigen",
+    "unbedingt",
+    "unfreundlich",
+    "Ungarisch",
+    "ungefähr",
+    "unglaublich",
+    "unglücklich",
+    "unhöflich",
+    "Uni",
+    "uninteressant",
+    "Universität",
+    "Unordnung",
+    "unregelmäßig",
+    "unsympathisch",
+    "Unterschied",
+    "Unwetter",
+    "Urlaubsfoto",
+    "Urlaubsort",
+    "Vanilleeis",
+    "Variante",
+    "verabreden",
+    "verabschieden",
+    "verbieten",
+    "vereinbaren",
+    "Vergangene",
+    "Vergangenheit",
+    "Vergleich",
+    "vergleichen",
+    "Verkehrsmittel",
+    "Verlag",
+    "vermuten",
+    "Vermutung",
+    "verschieben",
+    "verschiedene",
+    "verstärken",
+    "versteigern",
+    "verwenden",
+    "Verwendung",
+    "viele",
+    "viele Fremdsprachen lernen",
+    "vielen Dank",
+    "Viertel",
+    "Viertel nach",
+    "Viertel vor",
+    "Visitenkarte",
+    "Vitamin C",
+    "von … bis",
+    "vorbeifahren",
+    "vorlesen",
+    "Vorliebe",
+    "Vormittag",
+    "vorn",
+    "Vorschlag",
+    "vorschlagen",
+    "Vorspeise",
+    "vorspielen",
+    "waagerecht",
+    "Wahnsinn",
+    "wahnsinnig",
+    "Wald",
+    "Wanduhr",
+    "warm",
+    "Warmmiete",
+    "Wäsche",
+    "Wäsche waschen",
+    "Wecker",
+    "Wegbeschreibung",
+    "Weihnachten",
+    "weiß"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "texten",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "uncertain",
+      "fix": null,
+      "reason": "口語也有人用 texten 指透過手機傳訊息，教材採用的詞典是否收錄這個義項仍待確認"
+    },
+    {
+      "word": "Theater",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "悲喜面具表示戲劇或表演藝術，首義指劇院這個場所"
+    },
+    {
+      "word": "Top-Designer",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "designer at work",
+      "reason": "fashion designer 把頂尖設計師限定為服裝設計師，原詞也可指其他領域的設計師"
+    },
+    {
+      "word": "Traumwetter",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "絕佳的天氣取決於當下的目的，sunny weather 把詞義限縮為晴天"
+    },
+    {
+      "word": "traurig",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "sad person 指處於悲傷狀態的人，但詞條是描述心情的形容詞"
+    },
+    {
+      "word": "trotzdem",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "儘管如此",
+        "但還是"
+      ],
+      "reason": "仍然單獨使用只表示狀態持續，trotzdem 還帶有讓步語氣"
+    },
+    {
+      "word": "typisch",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "典型的"
+      ],
+      "reason": "特有的容易暗示只有某一類才有，typisch 指具有代表性的特徵"
+    },
+    {
+      "word": "überfliegen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "快速瀏覽"
+          ],
+          "forms": {
+            "pres3": "überfliegt",
+            "pret": "überflog",
+            "perf": "hat überflogen"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "飛越"
+          ],
+          "forms": {
+            "pres3": "überfliegt",
+            "pret": "überflog",
+            "perf": "hat überflogen"
+          }
+        }
+      ],
+      "reason": "快速讀過一篇文字與飛越某地的用法應各立義項，兩者的動詞形態相同"
+    },
+    {
+      "word": "überlegen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "考慮",
+            "思考"
+          ],
+          "forms": {
+            "pres3": "überlegt",
+            "pret": "überlegte",
+            "perf": "hat überlegt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "想出（辦法）",
+            "想好（做法）"
+          ],
+          "forms": {
+            "pres3": "überlegt",
+            "pret": "überlegte",
+            "perf": "hat überlegt"
+          },
+          "refl": "dat"
+        }
+      ],
+      "reason": "一般思考與 sich etwas überlegen 表示想出具體做法的用法宜分列，後者以與格反身代名詞呈現"
+    },
+    {
+      "word": "übersetzen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "翻譯"
+          ],
+          "forms": {
+            "pres3": "übersetzt",
+            "pret": "übersetzte",
+            "perf": "hat übersetzt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "搭船到對岸"
+          ],
+          "forms": {
+            "pres3": "setzt über",
+            "pret": "setzte über",
+            "perf": "ist übergesetzt"
+          },
+          "sep": "über"
+        }
+      ],
+      "reason": "搭船到對岸用可分動詞並以 sein 構成完成式，與不可分的翻譯義不同"
+    },
+    {
+      "word": "Uhrzeit",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "鐘錶顯示的時間"
+      ],
+      "reason": "Uhrzeit 指一天裡對應到鐘點的時間，原譯時間也可能被理解成時長或抽象的時間"
+    },
+    {
+      "word": "um die Welt segeln",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "global sailing voyage",
+      "reason": "sailing boat 只描述一艘帆船，詞條的主體是駕帆船環遊世界的行程"
+    },
+    {
+      "word": "unglaublich",
+      "path": "senses",
+      "type": "pos_missing",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "難以置信的",
+            "驚人的"
+          ],
+          "comp": "unglaublicher",
+          "sup": "am unglaublichsten"
+        },
+        {
+          "pos": "adv.",
+          "zh": [
+            "極其"
+          ],
+          "note": "用來加強另一個形容詞，如 unglaublich teuer"
+        }
+      ],
+      "reason": "用在另一個形容詞前時可作程度副詞，意為極其"
+    },
+    {
+      "word": "unregelmäßig",
+      "path": "topics",
+      "type": "topics_bad",
+      "severity": "low",
+      "fix": [
+        "抽象概念與其他"
+      ],
+      "reason": "此詞可形容日程、形狀或頻率等一般事物，原分類限於學習場景"
+    },
+    {
+      "word": "unsympathisch",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "讓人沒有好感的"
+      ],
+      "reason": "兩個原譯在此只重複表示觀感不好，令人反感有時還比原詞的語氣強"
+    },
+    {
+      "word": "Unterschied",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "差異"
+      ],
+      "reason": "差別與不同之處在此是同義譯詞"
+    },
+    {
+      "word": "Unwetter",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "劇烈天氣"
+      ],
+      "reason": "Unwetter 可由強降雨、冰雹或其他劇烈天氣構成，首義的暴風雨範圍過窄"
+    },
+    {
+      "word": "Urlaubsort",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "vacation destination",
+      "reason": "度假地點也可以是一座城市或鄉村，holiday resort 只指度假勝地或設施"
+    },
+    {
+      "word": "Vanilleeis",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "圖示也常泛指霜淇淋或冰淇淋，單靠圖示無法確認是香草口味"
+    },
+    {
+      "word": "Variante",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "不同版本"
+      ],
+      "reason": "變體和變化形式在此重複表示同一事物的不同版本"
+    },
+    {
+      "word": "verabschieden",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "道別"
+          ],
+          "forms": {
+            "pres3": "verabschiedet",
+            "pret": "verabschiedete",
+            "perf": "hat verabschiedet"
+          },
+          "refl": "akk",
+          "gov": "von + Dat"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "送別（某人）"
+          ],
+          "forms": {
+            "pres3": "verabschiedet",
+            "pret": "verabschiedete",
+            "perf": "hat verabschiedet"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "通過（法案）"
+          ],
+          "forms": {
+            "pres3": "verabschiedet",
+            "pret": "verabschiedete",
+            "perf": "hat verabschiedet"
+          }
+        }
+      ],
+      "reason": "送別某人與通過法案的意思無關，應各立義項"
+    },
+    {
+      "word": "vereinbaren",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "約定",
+            "商定"
+          ],
+          "forms": {
+            "pres3": "vereinbart",
+            "pret": "vereinbarte",
+            "perf": "hat vereinbart"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "兼顧",
+            "使相容"
+          ],
+          "forms": {
+            "pres3": "vereinbart",
+            "pret": "vereinbarte",
+            "perf": "hat vereinbart"
+          },
+          "gov": "mit + Dat",
+          "note": "如 Beruf mit Familie vereinbaren，指兼顧工作與家庭"
+        }
+      ],
+      "reason": "約定事項與使兩件事相容是不同用法，後者常搭配 mit 和與格"
+    },
+    {
+      "word": "Verkehrsmittel",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "means of transport",
+      "reason": "交通工具也包含私人汽車或自行車，public transport 限於大眾運輸"
+    },
+    {
+      "word": "Viertel",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "四分之一",
+            "一刻鐘"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Viertel"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "街區"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Viertel"
+        }
+      ],
+      "reason": "一刻鐘是四分之一小時，街區義則不再表示比例或時長"
+    },
+    {
+      "word": "von … bis",
+      "path": "senses[0].case",
+      "type": "case_wrong",
+      "severity": "high",
+      "fix": [
+        "Akk",
+        "Dat"
+      ],
+      "reason": "von 接與格，bis 單獨支配名詞時接受格，不能用與格概括整個結構"
+    },
+    {
+      "word": "von … bis",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "medium",
+      "fix": "von 支配與格，bis 單用可接受格，若接到 bis zu 之類的組合則由後一個介系詞決定格位",
+      "reason": "原註說明 von 的格位，但缺少 bis 和其他介系詞連用的格位規則"
+    },
+    {
+      "word": "vorbeifahren",
+      "path": "senses[1].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "開車去（某處）一趟"
+      ],
+      "reason": "bei jemandem vorbeifahren 可以是專程前往，順路去會額外限制動機與路線"
+    },
+    {
+      "word": "Vorliebe",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "偏好"
+      ],
+      "reason": "偏好已包含特別喜愛的意思，並符合此處的名詞用法"
+    },
+    {
+      "word": "vorn",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "vorn 和 vorne 都可表示位置在前方",
+      "reason": "原註逐字照抄提示，可用自己的話保留變體資訊"
+    },
+    {
+      "word": "vorspielen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "演奏給（某人）聽",
+            "表演給（某人）看"
+          ],
+          "forms": {
+            "pres3": "spielt vor",
+            "pret": "spielte vor",
+            "perf": "hat vorgespielt"
+          },
+          "sep": "vor",
+          "gov": "+ Dat"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "假裝給（某人）看"
+          ],
+          "forms": {
+            "pres3": "spielt vor",
+            "pret": "spielte vor",
+            "perf": "hat vorgespielt"
+          },
+          "sep": "vor",
+          "gov": "+ Dat"
+        }
+      ],
+      "reason": "實際演奏或表演與假裝某事以誤導對方是兩種用法，觀看或聆聽的人用與格"
+    },
+    {
+      "word": "wahnsinnig",
+      "path": "senses",
+      "type": "pos_missing",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "瘋狂的"
+          ],
+          "comp": "wahnsinniger",
+          "sup": "am wahnsinnigsten"
+        },
+        {
+          "pos": "adv.",
+          "zh": [
+            "極其"
+          ],
+          "note": "用來加強語氣，如 wahnsinnig teuer"
+        }
+      ],
+      "reason": "極其是獨立的程度副詞義，不能沿用形容詞的詞性或比較級"
+    },
+    {
+      "word": "Wäsche",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "待洗衣物",
+            "洗好的衣物",
+            "內衣褲"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "洗滌"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Wäschen"
+        }
+      ],
+      "reason": "衣物義一般不可數，Wäschen 可用於多次洗滌，拆分後仍能保留鎖定複數"
+    },
+    {
+      "word": "Weihnachten",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "christmas 泛指節日，沒有提供可畫成單張圖片的具體主體"
+    }
+  ]
+}
