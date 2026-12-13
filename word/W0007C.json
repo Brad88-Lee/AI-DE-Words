@@ -1,0 +1,407 @@
+{
+ "p_check_id": "fc0b30801dbc6bd3",
+ "decisions": [
+  {
+   "word": "Uhr",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "Uhr 在 Duden 是同一個名詞，報時的 13 Uhr 只是單位用法，不必拆義項或寫複數 null；維持 A"
+  },
+  {
+   "word": "um",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「（差額）…之多」不自然，A 的「（表示差額）相差」已清楚"
+  },
+  {
+   "word": "unter",
+   "path": "senses[0].zh",
+   "type": "zh_missing",
+   "action": "apply",
+   "reason": "同意：接 Akk 時的方向義常用"
+  },
+  {
+   "word": "Unterricht",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「課堂教學」「上課時段」不自然，且漏收提示的「上課」「教學」；維持 A"
+  },
+  {
+   "word": "unterschreiben",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：受詞通常是文件"
+  },
+  {
+   "word": "Vater",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：父親、爸爸只是語體不同的同義詞"
+  },
+  {
+   "word": "verdienen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "賺錢與應得形態相同，意思相關（得到相應的回報），依規則放同一個義項；維持 A"
+  },
+  {
+   "word": "verkaufen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "商品賣得好與推銷自己都是 sich verkaufen，形態相同、意思相關，不需再拆；維持 A"
+  },
+  {
+   "word": "Verkäufer",
+   "path": "senses[0].zh",
+   "type": "zh_missing",
+   "action": "apply",
+   "reason": "同意：買賣語境指賣方"
+  },
+  {
+   "word": "viel",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：很多的與許多同義，留「很多」符合提示"
+  },
+  {
+   "word": "vielleicht",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：也許與可能同義"
+  },
+  {
+   "word": "vor",
+   "path": "senses[0].zh",
+   "type": "zh_missing",
+   "action": "apply",
+   "reason": "同意：接 Akk 時的方向義常用"
+  },
+  {
+   "word": "Vorsicht",
+   "path": "senses",
+   "type": "pos_missing",
+   "action": "skip",
+   "reason": "Duden 只列名詞，Vorsicht! 是名詞的省略用法；而且改後漏收提示的「注意」；維持 A"
+  },
+  {
+   "word": "Vorsicht",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "skip",
+   "reason": "⚠️ 就是「小心、注意」的警示，與首義相符；維持 A"
+  },
+  {
+   "word": "vorstellen",
+   "path": "senses[0].zh",
+   "type": "zh_missing",
+   "action": "apply",
+   "reason": "同意：受詞也常是計畫、產品"
+  },
+  {
+   "word": "wandern",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：健行與遠足同義"
+  },
+  {
+   "word": "wandern",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "skip",
+   "reason": "🥾 是健行靴，聯想明確指向健行；維持 A"
+  },
+  {
+   "word": "weg sein",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "改後漏收提示的「離開了」；A 的三個意思都對；維持 A"
+  },
+  {
+   "word": "wehtun",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "apply",
+   "reason": "同意：例句說明常見主語"
+  },
+  {
+   "word": "weiblich",
+   "path": "senses[0].zh",
+   "type": "zh_missing",
+   "action": "apply",
+   "reason": "同意：補雌性，文法陰性標示更清楚"
+  },
+  {
+   "word": "Wein",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "葡萄藤義的複數同樣可用 Weine，B 寫 null 沒有根據；A 的「葡萄（藤）」已收；維持 A"
+  },
+  {
+   "word": "weiter",
+   "path": "senses[0].zh",
+   "type": "zh_missing",
+   "action": "apply",
+   "reason": "同意：weiter weg 的更遠義常用"
+  },
+  {
+   "word": "wenig",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "改成「很少」會和 senses[1] 的「很少」重複；維持 A"
+  },
+  {
+   "word": "Wiederhören",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「再次通話」不自然，提示就是「再見（電話道別）」；維持 A"
+  },
+  {
+   "word": "Wiederhören",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "skip",
+   "reason": "zh 維持 A 後，A 的備註「用於 auf Wiederhören」已足夠"
+  },
+  {
+   "word": "Wiedersehen",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：重逢已涵蓋再見面"
+  },
+  {
+   "word": "Wind",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "skip",
+   "reason": "🌬️ 是常用的「風」符號，聯想明確；維持 A"
+  },
+  {
+   "word": "Wohnung",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "括號說明冗長，提示就是「住宅；公寓」；維持 A"
+  },
+  {
+   "word": "Wort",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "提示有「單字；詞」「字；詞」，詞是要收的意思；維持 A"
+  },
+  {
+   "word": "Wort",
+   "path": "senses[1].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "提示有「話語；言辭」；維持 A"
+  },
+  {
+   "word": "Zeit",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "Zeit 在 Duden 是一個名詞，複數 Zeiten；把「時間」寫成無複數會與鎖定值衝突又沒必要；維持 A"
+  },
+  {
+   "word": "Zoll",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "海關與關稅都用 Zölle（鎖定值），B 把海關寫成無複數沒有根據；英吋義超出這一級常用範圍；維持 A"
+  },
+  {
+   "word": "zu",
+   "path": "senses",
+   "type": "pos_wrong",
+   "action": "skip",
+   "reason": "Duden：表示「太」與「關著」的 zu 是副詞，不定詞前的 zu 是連詞，A 照 Duden 寫，也符合提示的 conj.；維持 A"
+  },
+  {
+   "word": "zu sein",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：商店用「未營業」更貼切"
+  },
+  {
+   "word": "zum Beispiel",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "apply",
+   "reason": "同意：補充縮寫寫法"
+  },
+  {
+   "word": "2-Zimmer-Wohnung",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：德國房源的 Zimmer 含客廳，「兩房」會被誤解為兩間臥室"
+  },
+  {
+   "word": "2-Zimmer-Wohnung",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "apply",
+   "reason": "同意：說明計數方式"
+  },
+  {
+   "word": "abends",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：abends 是慣常的晚上，不一定每天"
+  },
+  {
+   "word": "absagen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：jemandem absagen 接 Dat，形態不同可拆"
+  },
+  {
+   "word": "abschließen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "完成學業與簽訂合約都是「把事情了結」，形態相同、意思相關，放同一個義項；維持 A"
+  },
+  {
+   "word": "Abschluss",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "結業、學歷與締結形態相同、意思相關，依規則放同一個義項；維持 A"
+  },
+  {
+   "word": "Abschlussprüfung",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：也用於職訓等課程的結業考"
+  },
+  {
+   "word": "Abschlussprüfung",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意：更具體"
+  },
+  {
+   "word": "abstimmen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：sich mit jemandem abstimmen 是反身＋mit，形態不同可拆"
+  }
+ ],
+ "extra": [],
+ "doubt_views": [],
+ "warn_views": [
+  {
+   "id": "w001",
+   "view": "fix",
+   "reason": "F 和 P 在這一塊不同：skip B 的拆分，Uhr 維持一個義項"
+  },
+  {
+   "id": "w002",
+   "view": "accept",
+   "reason": "搬家（ist）與換衣服（hat＋sich）完成式助動詞與反身都不同，依規則拆義項"
+  },
+  {
+   "id": "w003",
+   "view": "fix",
+   "reason": "F 和 P 在這一塊不同：skip B 的拆分，維持 A 的一個義項"
+  },
+  {
+   "id": "w004",
+   "view": "fix",
+   "reason": "F 和 P 在這一塊不同：skip B 的拆分，維持 A 的兩個義項"
+  },
+  {
+   "id": "w005",
+   "view": "accept",
+   "reason": "viel 以 pron.＋adv. 表示即可，num. 不是 Duden 的詞性"
+  },
+  {
+   "id": "w006",
+   "view": "accept",
+   "reason": "wenig 以 pron.＋adv. 表示即可，num. 不是 Duden 的詞性"
+  },
+  {
+   "id": "w007",
+   "view": "accept",
+   "reason": "不可分「重複」與可分「拿回來」sep 不同，依規則拆義項"
+  },
+  {
+   "id": "w008",
+   "view": "accept",
+   "reason": "Wörter（單字）與 Worte（話語）複數不同，依規則拆義項"
+  },
+  {
+   "id": "w009",
+   "view": "fix",
+   "reason": "F 和 P 在這一塊不同：skip B 的拆分，Zeit 維持一個義項、複數 Zeiten"
+  },
+  {
+   "id": "w010",
+   "view": "fix",
+   "reason": "F 和 P 在這一塊不同：skip B 的拆分，Zoll 維持一個義項、複數 Zölle"
+  },
+  {
+   "id": "w011",
+   "view": "fix",
+   "reason": "F 和 P 在這一塊不同：skip B 的拆分，不收英吋義項"
+  },
+  {
+   "id": "w012",
+   "view": "fix",
+   "reason": "F 和 P 在這一塊不同：skip B 的改寫，維持 A 的 conj. 義項"
+  },
+  {
+   "id": "w013",
+   "view": "fix",
+   "reason": "F 和 P 在這一塊不同：skip B 的改寫，維持 A 的三個義項"
+  },
+  {
+   "id": "w014",
+   "view": "accept",
+   "reason": "zum Beispiel 是不變化的固定用語，依 A 的規則標 phr."
+  },
+  {
+   "id": "w015",
+   "view": "fix",
+   "reason": "F 和 P 在這一塊不同：skip B 的三分，維持 A 的兩個義項（鎖上與完成意思無關）"
+  },
+  {
+   "id": "w016",
+   "view": "fix",
+   "reason": "F 和 P 在這一塊不同：skip B 的三分，簽訂併回完成義項"
+  },
+  {
+   "id": "w017",
+   "view": "fix",
+   "reason": "F 和 P 在這一塊不同：skip B 的三分，維持 A 的一個義項"
+  },
+  {
+   "id": "w018",
+   "view": "fix",
+   "reason": "F 和 P 在這一塊不同：skip B 的三分，維持 A 的一個義項"
+  }
+ ]
+}
