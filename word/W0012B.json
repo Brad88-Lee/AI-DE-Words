@@ -1,0 +1,300 @@
+{
+  "batch": "W0012",
+  "checked": 100,
+  "reviewed": [
+    "im",
+    "im Ausland leben",
+    "im Internet surfen",
+    "Image",
+    "Indien",
+    "indirekt",
+    "Informationstext",
+    "informell",
+    "informieren",
+    "Ingenieur",
+    "inklusive",
+    "Institution",
+    "Instrument",
+    "interessant",
+    "Internet-Profil",
+    "Internetverbindung",
+    "Interview",
+    "interviewen",
+    "Iran",
+    "IT-Spezialist",
+    "Italienisch",
+    "Jahr",
+    "Jahreszahl",
+    "Jahreszeit",
+    "Jahreszeiten-Poster",
+    "Januar",
+    "jemand",
+    "jeweils",
+    "jobben",
+    "Journalist",
+    "Jugendherberge",
+    "Juli",
+    "Juni",
+    "Kaffee kochen",
+    "Kalbfleisch",
+    "Kalender",
+    "kalt",
+    "Kamera",
+    "Kamillentee",
+    "Kanada",
+    "Karneval",
+    "Karnevalsfest",
+    "Kärtchen",
+    "Kartoffelsalat",
+    "Käse",
+    "Käsebrot",
+    "Käsebrötchen",
+    "Kasten",
+    "Katalog",
+    "Keller",
+    "Kellner",
+    "Kette",
+    "Kettenspiel",
+    "Kilometer",
+    "Kinderzimmer",
+    "Kinofilm",
+    "Kinogutschein",
+    "Kirche",
+    "Klassiker",
+    "Kleid",
+    "Kleidungsstück",
+    "Klimaanlage",
+    "klingen",
+    "Kloster",
+    "Klosterladen",
+    "Klosterlikör",
+    "klug",
+    "Kneipe",
+    "Knie",
+    "Kochrezept",
+    "Kombination",
+    "komisch",
+    "Kommunikation",
+    "Kompliment",
+    "Komponieren",
+    "Konferenz",
+    "Kontakt",
+    "Konzert",
+    "Konzertticket",
+    "Kopfschmerzen",
+    "Körperteil",
+    "Kosmetika",
+    "Kostüm",
+    "krank sein",
+    "Krankenhaus",
+    "Krankenschwester",
+    "Krankheit",
+    "Kräutertee",
+    "kreativ",
+    "Küchenkräuter",
+    "Küchenschrank",
+    "Kuckucksuhr",
+    "kühl",
+    "Kunststoff",
+    "Kurs-Auktion",
+    "Kursleiter",
+    "Kursraum",
+    "Kursstatistik",
+    "Kursteilnehmer",
+    "kurze Haare"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "im Internet surfen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "上網瀏覽"
+      ],
+      "reason": "surfen 指瀏覽網路內容，單寫上網容易和連上網路混淆"
+    },
+    {
+      "word": "Informationstext",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "說明性文章"
+      ],
+      "reason": "兩個譯詞在這個義項都指提供資訊的文章，合用一個譯詞即可"
+    },
+    {
+      "word": "informieren",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "告知（某人）"
+      ],
+      "reason": "通知和告知在這裡是同一個用法"
+    },
+    {
+      "word": "inklusive",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "medium",
+      "fix": "縮寫 inkl.，複數名詞的屬格形式無法辨認時可用與格",
+      "reason": "無冠詞本身並非一律改用與格的依據"
+    },
+    {
+      "word": "interessant",
+      "path": "topics",
+      "type": "topics_bad",
+      "severity": "medium",
+      "fix": [
+        "抽象概念與其他"
+      ],
+      "reason": "有趣的可修飾各類事物，並非專指情緒或性格"
+    },
+    {
+      "word": "jemand",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "某人"
+      ],
+      "reason": "某人和有人在這個代名詞義項指的是同一個未特定的人"
+    },
+    {
+      "word": "Karneval",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "狂歡節"
+      ],
+      "reason": "狂歡節和嘉年華在這個義項都指同一種節慶"
+    },
+    {
+      "word": "Kirche",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "教堂圖示也常用來表示基督宗教或在教堂舉行的婚禮"
+    },
+    {
+      "word": "Klassiker",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "經典作品"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Klassiker"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "經典作家"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Klassiker",
+          "fem": "Klassikerin"
+        }
+      ],
+      "reason": "人物義有陰性形，且指具有典範地位的作家，不限於古典時期"
+    },
+    {
+      "word": "Klimaanlage",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "空調設備"
+      ],
+      "reason": "Anlage 指提供空調的設備或系統，譯名應明示設備"
+    },
+    {
+      "word": "Kompliment",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "稱讚的話"
+      ],
+      "reason": "Kompliment 指一句表達讚美的話，原譯容易和稱讚的動作混淆"
+    },
+    {
+      "word": "Körperteil",
+      "path": "given.gender",
+      "type": "given_doubt",
+      "severity": "medium",
+      "fix": [
+        "n",
+        "m"
+      ],
+      "reason": "身體部位義有中性和陽性用法，鎖定值只列了中性"
+    },
+    {
+      "word": "Kostüm",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "戲服",
+            "變裝服"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Kostüme"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "女用套裝"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Kostüme"
+        }
+      ],
+      "reason": "泛稱服裝範圍過廣，表演或變裝服與女用套裝是兩種不同的用途"
+    },
+    {
+      "word": "Krankenschwester",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "護理師"
+      ],
+      "reason": "護理師和護士在本義項都指同一種護理人員，保留台灣現行常用稱呼"
+    },
+    {
+      "word": "kühl",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "涼的",
+        "冷淡的"
+      ],
+      "reason": "溫度義也用於陰涼處與低溫保存，涼爽的容易在這些用法多帶一層舒適的評價"
+    }
+  ]
+}
