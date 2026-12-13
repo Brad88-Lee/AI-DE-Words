@@ -1,0 +1,898 @@
+{
+  "batch": "W0005",
+  "checked": 100,
+  "reviewed": [
+    "leise",
+    "lernen",
+    "lesen",
+    "letzte",
+    "Leute",
+    "Licht",
+    "lieb",
+    "lieben",
+    "lieber",
+    "Lieblings-",
+    "Lied",
+    "liegen",
+    "links",
+    "Lkw",
+    "Lokal",
+    "Lösung",
+    "lustig",
+    "machen",
+    "Mädchen",
+    "man",
+    "Mann",
+    "männlich",
+    "Maschine",
+    "Meer",
+    "mehr",
+    "mein",
+    "meiste",
+    "Mensch",
+    "Miete",
+    "mieten",
+    "Milch",
+    "mit",
+    "mitbringen",
+    "mitkommen",
+    "mitmachen",
+    "mitnehmen",
+    "Mitte",
+    "Möbel",
+    "möchten",
+    "mögen",
+    "möglich",
+    "Moment",
+    "morgen",
+    "müde",
+    "Mund",
+    "müssen",
+    "Mutter",
+    "nach",
+    "nächste",
+    "Name",
+    "nehmen",
+    "nein",
+    "neu",
+    "nicht",
+    "nichts",
+    "nie",
+    "noch",
+    "normal",
+    "Nummer",
+    "nur",
+    "oben",
+    "Obst",
+    "oder",
+    "öffnen",
+    "oft",
+    "ohne",
+    "Öl",
+    "Oma",
+    "Opa",
+    "Ordnung",
+    "Ort",
+    "Papier",
+    "Papiere",
+    "Partner",
+    "Party",
+    "Pass",
+    "Pause",
+    "Plan",
+    "Platz",
+    "Polizei",
+    "Pommes frites",
+    "Post",
+    "Postleitzahl",
+    "Praktikum",
+    "Praxis",
+    "Preis",
+    "Problem",
+    "Prospekt",
+    "Prüfung",
+    "pünktlich",
+    "Rad fahren",
+    "rauchen",
+    "Raum",
+    "Rechnung",
+    "rechts",
+    "Regen",
+    "regnen",
+    "Reis",
+    "Reise",
+    "Reisebüro"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Licht",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "光"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "燈",
+            "可辨識的光點"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Lichter"
+        }
+      ],
+      "reason": "光作為物理現象通常不可數，單獨的燈或光源才以 Lichter 計數。"
+    },
+    {
+      "word": "Licht",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "beam of light",
+      "reason": "以光束作為搜尋主體可對應首義的光線，原詞也常搜到燈具。"
+    },
+    {
+      "word": "lieben",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "愛是抽象的情感，紅心也常表示按讚或支持。"
+    },
+    {
+      "word": "links",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "向左箭頭常表示向左移動或返回，首義則是在左側的位置。"
+    },
+    {
+      "word": "lustig",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "好笑的",
+        "愛開玩笑的"
+      ],
+      "reason": "lustig 描述逗人笑的特質，單寫有趣也容易被理解成引起興趣。"
+    },
+    {
+      "word": "machen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "做",
+            "製作"
+          ],
+          "forms": {
+            "pres3": "macht",
+            "pret": "machte",
+            "perf": "hat gemacht"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "讓（某人或某物變得如何）"
+          ],
+          "forms": {
+            "pres3": "macht",
+            "pret": "machte",
+            "perf": "hat gemacht"
+          },
+          "note": "例如 Das macht mich froh.（這讓我高興）"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "（價錢）共計"
+          ],
+          "forms": {
+            "pres3": "macht",
+            "pret": "machte",
+            "perf": "hat gemacht"
+          },
+          "note": "例如 Das macht zehn Euro.（一共十歐元）"
+        }
+      ],
+      "reason": "做事、引起狀態改變及報出總價各有不同的句型和意思。"
+    },
+    {
+      "word": "man",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "（泛指）人們"
+      ],
+      "reason": "人們和一般人在此都是泛指，可用單一譯法並保留備註中的省譯說明。"
+    },
+    {
+      "word": "man",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "作泛指主詞，動詞用第三人稱單數，翻成中文時常省略。",
+      "reason": "中文可譯成人們，應提醒德文動詞仍使用單數。"
+    },
+    {
+      "word": "Maschine",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "機器"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Maschinen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "飛機"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Maschinen",
+          "note": "例如 die Maschine nach Berlin（飛往柏林的班機）"
+        }
+      ],
+      "reason": "泛指機器與在旅運情境指班機是不同指稱，宜分開。"
+    },
+    {
+      "word": "Maschine",
+      "path": "topics",
+      "type": "topics_bad",
+      "severity": "low",
+      "fix": [
+        "科技與網路",
+        "交通與旅行"
+      ],
+      "reason": "指飛機或班機時是交通用語。"
+    },
+    {
+      "word": "mehr",
+      "path": "senses[1].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "更",
+        "（在否定句中）再"
+      ],
+      "reason": "不再的否定來自 nicht，mehr 在這個組合中表達往後不再持續的再。"
+    },
+    {
+      "word": "Mensch",
+      "path": "senses",
+      "type": "pos_missing",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "人",
+            "人類"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Menschen",
+          "weak": true
+        },
+        {
+          "pos": "interj.",
+          "zh": [
+            "天啊",
+            "喂（帶提醒或不耐煩的語氣）"
+          ]
+        }
+      ],
+      "reason": "句首獨立使用的 Mensch! 常用來表達驚訝或催促，有別於指人的名詞。"
+    },
+    {
+      "word": "mit",
+      "path": "senses[1].zh",
+      "type": "hints_missed",
+      "severity": "medium",
+      "fix": [
+        "一同",
+        "也（一併計入）"
+      ],
+      "reason": "單列也會漏掉提示中的一同參與或一起做之義。"
+    },
+    {
+      "word": "mitkommen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "一起來",
+            "一起去"
+          ],
+          "forms": {
+            "pres3": "kommt mit",
+            "pret": "kam mit",
+            "perf": "ist mitgekommen"
+          },
+          "sep": "mit"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "跟得上（進度或講解）"
+          ],
+          "forms": {
+            "pres3": "kommt mit",
+            "pret": "kam mit",
+            "perf": "ist mitgekommen"
+          },
+          "sep": "mit",
+          "note": "例如在課堂上表示能跟上老師的說明"
+        }
+      ],
+      "reason": "跟得上講解或進度不涉及移動，應和一起來去的意思分開。"
+    },
+    {
+      "word": "mitnehmen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "帶走",
+        "帶著（某物）",
+        "帶（某人）同行"
+      ],
+      "reason": "帶人同行不限於讓人搭便車，也可一起步行或搭其他交通工具。"
+    },
+    {
+      "word": "Mitte",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "中間",
+        "中旬"
+      ],
+      "reason": "中間與中央在此重複，但指月份時中旬是明確的譯法。"
+    },
+    {
+      "word": "mögen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "喜歡"
+          ],
+          "forms": {
+            "pres3": "mag",
+            "pret": "mochte",
+            "perf": "hat gemocht"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "或許（是）"
+          ],
+          "forms": {
+            "pres3": "mag",
+            "pret": "mochte",
+            "perf": "hat gemocht"
+          },
+          "note": "例如 Das mag sein.（也許是這樣）；作情態動詞時完成式用 hat … mögen"
+        }
+      ],
+      "reason": "Das mag sein 表達可能性，與表示喜好的用法不同。"
+    },
+    {
+      "word": "Moment",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "片刻",
+        "時刻"
+      ],
+      "reason": "片刻與一會兒都指短暫時間，保留時刻可呈現某一時間點的意思。"
+    },
+    {
+      "word": "müde",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "疲累是身體狀態，原搜尋詞沒有一個可直接描繪的物件或動作。"
+    },
+    {
+      "word": "Mund",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "圖示著重嘴唇，也常用來表示親吻或化妝，無法只指嘴部整體。"
+    },
+    {
+      "word": "müssen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "必須"
+          ],
+          "forms": {
+            "pres3": "muss",
+            "pret": "musste",
+            "perf": "hat gemusst"
+          },
+          "note": "作情態動詞時完成式用 hat … müssen"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "一定（是）"
+          ],
+          "forms": {
+            "pres3": "muss",
+            "pret": "musste",
+            "perf": "hat gemusst"
+          },
+          "note": "表示根據線索作出的強推測，例如 Das muss ein Fehler sein.（那一定是個錯誤）"
+        }
+      ],
+      "reason": "義務與強推測不同，推測句不表示任何人有義務做這件事。"
+    },
+    {
+      "word": "nach",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "去不帶冠詞的地名或回家可用 nach；表鐘點如 zehn nach drei（三點十分）。",
+      "reason": "地名和鐘點的常見搭配可避免把 nach 泛用於各種去某地的句子。"
+    },
+    {
+      "word": "Name",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "名字"
+      ],
+      "reason": "姓名已包含在名字的意思之中，且 Name 也可用於非人名。"
+    },
+    {
+      "word": "nicht",
+      "path": "senses",
+      "type": "pos_wrong",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "part.",
+          "zh": [
+            "不",
+            "沒有"
+          ]
+        }
+      ],
+      "reason": "nicht 在這裡是否定語氣詞，用於否定句子或句中的成分。"
+    },
+    {
+      "word": "nichts",
+      "path": "senses[0].zh",
+      "type": "hints_missed",
+      "severity": "medium",
+      "fix": [
+        "什麼都沒有",
+        "什麼都不（做）"
+      ],
+      "reason": "原兩條都表示沒有東西，漏了 nichts tun 等動作被完全否定的用法。"
+    },
+    {
+      "word": "nie",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "從不（從未）"
+      ],
+      "reason": "nie 表示某事在相關的時間範圍內一次也沒有發生，絕不容易被理解成表示意志或拒絕。"
+    },
+    {
+      "word": "noch",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "還（仍然）",
+        "再"
+      ],
+      "reason": "表示事情仍在持續時還與仍然是同義的，應與再一次或再多一點的用法區分。"
+    },
+    {
+      "word": "Nummer",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "號碼",
+        "尺碼（如鞋號）"
+      ],
+      "reason": "表示衣鞋大小時 Nummer 指編號的尺碼，不是物體的長寬尺寸。"
+    },
+    {
+      "word": "nur",
+      "path": "senses",
+      "type": "pos_wrong",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "part.",
+          "zh": [
+            "只"
+          ]
+        }
+      ],
+      "reason": "表示限定範圍的 nur 是焦點語氣詞，可修飾它所限定的詞或片語。"
+    },
+    {
+      "word": "oft",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "最高級亦常以 am häufigsten 表達，am öftesten 較少用。",
+      "reason": "補充常用表達可避免讓學習者以為只能用較少見的最高級。"
+    },
+    {
+      "word": "ohne",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "ohne … zu 表示未做某事便做了另一件事，例如 ohne zu fragen（沒先問就做）。",
+      "reason": "原譯沒有…就容易被看成條件關係，可補例說明被省略的動作。"
+    },
+    {
+      "word": "Öl",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "食用油",
+            "機油"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Öle"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "石油"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": null
+        }
+      ],
+      "reason": "食用或潤滑的油能按種類計數，作為原料或能源的石油通常不可數。"
+    },
+    {
+      "word": "Öl",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "cooking oil",
+      "reason": "原搜尋詞也常找到原油或工業用油，應和首義食用油對齊。"
+    },
+    {
+      "word": "Öl",
+      "path": "topics",
+      "type": "topics_bad",
+      "severity": "low",
+      "fix": [
+        "飲食",
+        "科技與網路"
+      ],
+      "reason": "機油與作為能源的石油也涉及工業技術。"
+    },
+    {
+      "word": "Ordnung",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "整齊有序的狀態",
+        "秩序",
+        "規章"
+      ],
+      "reason": "第一個譯法應指狀態，in Ordnung 的固定譯法則已在備註說明。"
+    },
+    {
+      "word": "Papier",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "紙"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": null,
+          "note": "泛指紙張材料時用單數"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "文件"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Papiere"
+        }
+      ],
+      "reason": "紙作材料不可數，文件可用 Papiere 計數。"
+    },
+    {
+      "word": "Pause",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "休息時間",
+        "暫停"
+      ],
+      "reason": "休息與休息時間在這個名詞義可合併，另保留中途暫停的用法。"
+    },
+    {
+      "word": "Plan",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "計畫",
+            "時程表"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Pläne"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "地圖",
+            "平面圖"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Pläne",
+          "note": "例如 Stadtplan（市區地圖）或樓層配置圖"
+        }
+      ],
+      "reason": "計畫或時程表安排未來事項，地圖或平面圖則表示空間配置。"
+    },
+    {
+      "word": "Platz",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "座位",
+            "位置",
+            "可用空間"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Plätze"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "廣場"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Plätze"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "名次"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Plätze",
+          "note": "例如 auf Platz eins（排名第一）"
+        }
+      ],
+      "reason": "可用的位置、城市廣場與競賽排名分屬不同意思。"
+    },
+    {
+      "word": "Polizei",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "制服人物圖示表示一名員警，而 Polizei 通常指警方這個組織或警方人員整體。"
+    },
+    {
+      "word": "Postleitzahl",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "寫郵寄地址時填在地名前，表格欄位可縮寫為 PLZ。",
+      "reason": "原備註照抄提示，加入投遞地址中的位置可提供實際用法。"
+    },
+    {
+      "word": "Preis",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "價格"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Preise"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "獎項",
+            "獎品"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Preise"
+        }
+      ],
+      "reason": "商品的價格與比賽獲得的獎項或獎品是不同義項。"
+    },
+    {
+      "word": "rauchen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "抽菸"
+          ],
+          "forms": {
+            "pres3": "raucht",
+            "pret": "rauchte",
+            "perf": "hat geraucht"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "冒煙"
+          ],
+          "forms": {
+            "pres3": "raucht",
+            "pret": "rauchte",
+            "perf": "hat geraucht"
+          },
+          "note": "例如 Der Schornstein raucht.（煙囪在冒煙）"
+        }
+      ],
+      "reason": "人吸菸與物體自身冒煙的意思及主語類型不同。"
+    },
+    {
+      "word": "rauchen",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "香菸圖示也常指香菸本身，未直接呈現抽菸的動作。"
+    },
+    {
+      "word": "Rechnung",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "帳單",
+            "發票"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Rechnungen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "計算"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Rechnungen",
+          "note": "例如 eine Rechnung aufstellen（列出算式）"
+        }
+      ],
+      "reason": "要求付款的單據與算術計算是不同義項。"
+    },
+    {
+      "word": "rechts",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "向右箭頭常表示向右移動或下一步，首義則是在右側的位置。"
+    },
+    {
+      "word": "Reis",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "cooked rice",
+      "reason": "首義是煮好的米飯，原搜尋詞也會找到生米或稻株。"
+    }
+  ]
+}

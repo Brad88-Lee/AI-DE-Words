@@ -1,0 +1,713 @@
+{
+ "tool": "de_pcheck",
+ "ok": true,
+ "p_check_id": "84db7a03b3d20636",
+ "round": "W0005",
+ "errors": [],
+ "warns": [
+  {
+   "rule": "W1",
+   "word": "Licht",
+   "seq": 406,
+   "path": "senses[0]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w001"
+  },
+  {
+   "rule": "W6a",
+   "word": "machen",
+   "seq": 418,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w002"
+  },
+  {
+   "rule": "W6a",
+   "word": "machen",
+   "seq": 418,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w003"
+  },
+  {
+   "rule": "W6a",
+   "word": "Maschine",
+   "seq": 423,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w004"
+  },
+  {
+   "rule": "W6d",
+   "word": "meiste",
+   "seq": 427,
+   "path": "senses",
+   "msg": "hints.pos 的 adj. 沒有出現在任何義項",
+   "respond": true,
+   "id": "w005"
+  },
+  {
+   "rule": "W6a",
+   "word": "mitkommen",
+   "seq": 434,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w006"
+  },
+  {
+   "rule": "W6a",
+   "word": "mögen",
+   "seq": 440,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w007"
+  },
+  {
+   "rule": "W6a",
+   "word": "müssen",
+   "seq": 446,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w008"
+  },
+  {
+   "rule": "W6d",
+   "word": "nicht",
+   "seq": 454,
+   "path": "senses",
+   "msg": "hints.pos 的 adv. 沒有出現在任何義項",
+   "respond": true,
+   "id": "w009"
+  },
+  {
+   "rule": "W6d",
+   "word": "nur",
+   "seq": 460,
+   "path": "senses",
+   "msg": "hints.pos 的 adv. 沒有出現在任何義項",
+   "respond": true,
+   "id": "w010"
+  },
+  {
+   "rule": "W1",
+   "word": "Öl",
+   "seq": 467,
+   "path": "senses[1]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w011"
+  },
+  {
+   "rule": "W1",
+   "word": "Papier",
+   "seq": 472,
+   "path": "senses[0]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w012"
+  },
+  {
+   "rule": "W6a",
+   "word": "Plan",
+   "seq": 478,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w013"
+  },
+  {
+   "rule": "W6a",
+   "word": "Platz",
+   "seq": 479,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w014"
+  },
+  {
+   "rule": "W6a",
+   "word": "Platz",
+   "seq": 479,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w015"
+  },
+  {
+   "rule": "W1",
+   "word": "Praxis",
+   "seq": 485,
+   "path": "senses[1]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w016"
+  },
+  {
+   "rule": "W6a",
+   "word": "Preis",
+   "seq": 486,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w017"
+  },
+  {
+   "rule": "W6a",
+   "word": "rauchen",
+   "seq": 492,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w018"
+  },
+  {
+   "rule": "W6a",
+   "word": "Rechnung",
+   "seq": 494,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w019"
+  },
+  {
+   "rule": "W8a",
+   "word": "regnen",
+   "seq": 497,
+   "path": "emoji",
+   "msg": "🌧 與同輪的「Regen」重複",
+   "id": "w020",
+   "respond": false
+  }
+ ],
+ "doubts": [],
+ "issues": {
+  "counts": {
+   "applied": 47
+  },
+  "attention": []
+ },
+ "unsure": [
+  {
+   "word": "Praxis",
+   "path": "senses[1].plural",
+   "reason": "「實踐」義一般不用複數，所以拆出義項並寫 null"
+  },
+  {
+   "word": "männlich",
+   "path": "senses[0].comp",
+   "reason": "「男性的」義視為不可比較"
+  },
+  {
+   "word": "oft",
+   "path": "senses[0].sup",
+   "reason": "am öftesten 較少用，口語多用 am häufigsten"
+  }
+ ],
+ "hints_dropped": [],
+ "p_report": {
+  "tool": "de_check_word",
+  "rules_version": 2,
+  "round": "W0005",
+  "stage": "P",
+  "attempt": 1,
+  "expected": 100,
+  "got": 100,
+  "gate": "REPORT",
+  "counts": {
+   "ERROR": 0,
+   "WARN": 20,
+   "INFO": 36,
+   "respond": 19
+  },
+  "signature": "none",
+  "truncated": false,
+  "missing_ratio": 0.0,
+  "parse": {
+   "whole_ok": true,
+   "cut_tail": false,
+   "syntax_errors": 0
+  },
+  "errors": [],
+  "warns": [
+   {
+    "rule": "W1",
+    "word": "Licht",
+    "seq": 406,
+    "path": "senses[0]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "machen",
+    "seq": 418,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "machen",
+    "seq": 418,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Maschine",
+    "seq": 423,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6d",
+    "word": "meiste",
+    "seq": 427,
+    "path": "senses",
+    "msg": "hints.pos 的 adj. 沒有出現在任何義項",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "mitkommen",
+    "seq": 434,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "mögen",
+    "seq": 440,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "müssen",
+    "seq": 446,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6d",
+    "word": "nicht",
+    "seq": 454,
+    "path": "senses",
+    "msg": "hints.pos 的 adv. 沒有出現在任何義項",
+    "respond": true
+   },
+   {
+    "rule": "W6d",
+    "word": "nur",
+    "seq": 460,
+    "path": "senses",
+    "msg": "hints.pos 的 adv. 沒有出現在任何義項",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Öl",
+    "seq": 467,
+    "path": "senses[1]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Papier",
+    "seq": 472,
+    "path": "senses[0]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Plan",
+    "seq": 478,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Platz",
+    "seq": 479,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Platz",
+    "seq": 479,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Praxis",
+    "seq": 485,
+    "path": "senses[1]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Preis",
+    "seq": 486,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "rauchen",
+    "seq": 492,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Rechnung",
+    "seq": 494,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W8a",
+    "word": "regnen",
+    "seq": 497,
+    "path": "emoji",
+    "msg": "🌧 與同輪的「Regen」重複"
+   }
+  ],
+  "info": [
+   {
+    "rule": "I2",
+    "word": "leise",
+    "seq": 401,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「輕聲的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Lieblings-",
+    "seq": 410,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「最愛的（複合詞前綴）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Lieblings-",
+    "seq": 410,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「最喜愛的…」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Lösung",
+    "seq": 416,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「解決方法」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "lustig",
+    "seq": 417,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「有趣的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "lustig",
+    "seq": 417,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「有趣的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "machen",
+    "seq": 418,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「使」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "machen",
+    "seq": 418,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「令」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "man",
+    "seq": 420,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「一般人」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "man",
+    "seq": 420,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「（泛指主詞時中文常省略）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "meiste",
+    "seq": 427,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「大多數的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "mit",
+    "seq": 432,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「與…一起」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "mit",
+    "seq": 432,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「（一起）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Mitte",
+    "seq": 437,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「中央」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Moment",
+    "seq": 442,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「一會兒」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Moment",
+    "seq": 442,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「一刻」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "müde",
+    "seq": 444,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「疲倦的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "müssen",
+    "seq": 446,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「得」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "nach",
+    "seq": 448,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「去（地名）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "nach",
+    "seq": 448,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「過（幾分）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "nach",
+    "seq": 448,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「已過」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Name",
+    "seq": 450,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「姓名」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "nehmen",
+    "seq": 451,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「取」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "nichts",
+    "seq": 455,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「沒有東西」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "nie",
+    "seq": 456,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「絕不」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Nummer",
+    "seq": 459,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「尺寸」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "nur",
+    "seq": 460,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「僅僅」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "nur",
+    "seq": 460,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「僅」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "ohne",
+    "seq": 466,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「不…」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Ordnung",
+    "seq": 470,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「規定」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Ordnung",
+    "seq": 470,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「沒問題」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Ordnung",
+    "seq": 470,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「正常」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Ort",
+    "seq": 471,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「地點」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Platz",
+    "seq": 479,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「位子」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Prospekt",
+    "seq": 488,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「宣傳冊」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Reis",
+    "seq": 498,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「稻米」沒有逐字出現在任何 zh"
+   }
+  ],
+  "doubts": [],
+  "pending": [],
+  "skipped": [
+   "S12、I3（回報檔，第 ② 段）"
+  ],
+  "stats": {
+   "entries": 100,
+   "error_entries": 0,
+   "senses_avg": 1.19,
+   "meanings_avg": 1.93,
+   "w3_nodata": 0,
+   "bands": [
+    {
+     "from": 1,
+     "to": 25,
+     "got": 25,
+     "errors": 0,
+     "warns": 4
+    },
+    {
+     "from": 26,
+     "to": 50,
+     "got": 25,
+     "errors": 0,
+     "warns": 4
+    },
+    {
+     "from": 51,
+     "to": 75,
+     "got": 25,
+     "errors": 0,
+     "warns": 4
+    },
+    {
+     "from": 76,
+     "to": 100,
+     "got": 25,
+     "errors": 0,
+     "warns": 8
+    }
+   ],
+   "by_rule": {
+    "I2": 36,
+    "W1": 4,
+    "W6a": 12,
+    "W6d": 3,
+    "W8a": 1
+   }
+  }
+ },
+ "signature": "none",
+ "f_preview": {
+  "counts": {
+   "ERROR": 0,
+   "WARN": 20,
+   "INFO": 36,
+   "respond": 19
+  },
+  "signature": "none"
+ }
+}
