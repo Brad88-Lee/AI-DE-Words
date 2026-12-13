@@ -1,0 +1,401 @@
+{
+ "p_check_id": "b86d0c34b90956db",
+ "decisions": [
+  {
+   "word": "ausgeben",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "冒充（sich als … ausgeben）超出 B1 常用範圍；花錢與分發都是「拿出去」的相關意思、形態相同，維持 A 的單一義項"
+  },
+  {
+   "word": "ausgehen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "熄滅／用完與事情結果無關，分開合理；von + Dat 的「假定」gov 不同，是 B1 常用的 davon ausgehen"
+  },
+  {
+   "word": "ausgehen",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "外出不限夜間，新查詢較貼近首義"
+  },
+  {
+   "word": "außer",
+   "path": "senses",
+   "type": "pos_missing",
+   "action": "skip",
+   "reason": "連接詞用法 A 已寫進 note；B 的 conj. 義項「除了」和介系詞義重複"
+  },
+  {
+   "word": "außerhalb",
+   "path": "senses[1].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「在城外」是常用意思（außerhalb wohnen），也是提示的內容，不刪"
+  },
+  {
+   "word": "aussprechen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "sich für/mit … aussprechen 超出 B1 常用範圍，維持 A"
+  },
+  {
+   "word": "Basketball",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "skip",
+   "reason": "🏀 是籃球運動的通用圖示，不致誤解"
+  },
+  {
+   "word": "Basketball",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "首義是運動，basketball game 較明確"
+  },
+  {
+   "word": "basteln",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "強調動手製作的過程"
+  },
+  {
+   "word": "beraten",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "給建議與商討（某事）形態相同、意思相關，不該拆成兩個義項；改用 extra 寫成一個義項並去掉易誤解的「諮詢」"
+  },
+  {
+   "word": "Besuch",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "「訪客」為集合用法不用複數，與「拜訪」複數不同，可拆"
+  },
+  {
+   "word": "Bewerbung",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "「求職申請」「申請資料」較能涵蓋 Bewerbung"
+  },
+  {
+   "word": "Brücke",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "apply",
+   "reason": "🌉 是夜景中的橋，易聯想成夜景"
+  },
+  {
+   "word": "Cafeteria",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "Cafeteria 不限員工，自助式餐廳較準確"
+  },
+  {
+   "word": "Creme",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "拆成化妝品與食物兩義同意，但「奶霜甜點」「濃稠的醬料」不自然；改用 extra 保留提示的奶油醬、奶油甜點"
+  },
+  {
+   "word": "dabei",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「隨身帶著」是提示內容，A 的 note 已說明搭配，維持 A"
+  },
+  {
+   "word": "derselbe",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「相同的」是提示內容，刪掉會漏收"
+  },
+  {
+   "word": "dunkel",
+   "path": "senses[0].attr",
+   "type": "comp_wrong",
+   "action": "apply",
+   "reason": "定語字幹省略 e：dunkle、dunkler"
+  },
+  {
+   "word": "E-Book",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "skip",
+   "reason": "digital book page 不自然；e-book reader 是最容易畫出的電子書形象"
+  },
+  {
+   "word": "egal",
+   "path": "senses[0].gov",
+   "type": "gov_wrong",
+   "action": "apply",
+   "reason": "Das ist mir egal 的人用與格"
+  },
+  {
+   "word": "einziehen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "收取款項的完成式用 haben，與搬入（sein）助動詞不同，應拆義項"
+  },
+  {
+   "word": "endlich",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "單獨使用多譯終於，催促用法移到 note"
+  },
+  {
+   "word": "endlich",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "apply",
+   "reason": "保留催促用法的說明"
+  },
+  {
+   "word": "erreichen",
+   "path": "senses[0].zh",
+   "type": "zh_missing",
+   "action": "apply",
+   "reason": "抵達（地點）是常用意思，加入後仍是 4 個"
+  },
+  {
+   "word": "Fan",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "Fan 不限運動迷"
+  },
+  {
+   "word": "fertig sein",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "筋疲力盡不接 mit + Dat，gov 不同可拆"
+  },
+  {
+   "word": "fett",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "粗體是「粗」的引申，形態相同、意思相關，不另拆義項"
+  },
+  {
+   "word": "frisch",
+   "path": "senses",
+   "type": "pos_missing",
+   "action": "skip",
+   "reason": "frisch gebacken 是形容詞作副詞用，依規則不另標 adv.；A 的「剛…的」已涵蓋"
+  },
+  {
+   "word": "Fundsachen",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "指已拾獲的失物，較準確"
+  },
+  {
+   "word": "ganz",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "整個的與全部的重複"
+  },
+  {
+   "word": "ganz",
+   "path": "senses[1].note",
+   "type": "note_bad",
+   "action": "apply",
+   "reason": "說明 ganz gut 的語氣"
+  },
+  {
+   "word": "Gegenteil",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "避免「反面」被理解為物理上的背面"
+  },
+  {
+   "word": "Gehalt",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "der Gehalt（含量）超出 B1 常用範圍，維持 A 的薪水"
+  },
+  {
+   "word": "Gericht",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "首義指一道菜"
+  },
+  {
+   "word": "Gesundheit",
+   "path": "senses",
+   "type": "pos_missing",
+   "action": "apply",
+   "reason": "打噴嚏時的 Gesundheit! 是獨立使用的感嘆語，常用"
+  },
+  {
+   "word": "Hamburger",
+   "path": "senses[1].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "避免與食物混淆"
+  }
+ ],
+ "extra": [
+  {
+   "word": "beraten",
+   "path": "senses",
+   "value": [
+    {
+     "pos": "v.",
+     "zh": [
+      "給（某人）建議",
+      "商討（某事）"
+     ],
+     "forms": {
+      "pres3": "berät",
+      "pret": "beriet",
+      "perf": "hat beraten"
+     },
+     "note": "和某人商量用 sich mit jemandem beraten"
+    }
+   ],
+   "reason": "兩個意思相關、形態相同，合併成一個義項；去掉易誤解的「諮詢」（回應 w005）"
+  },
+  {
+   "word": "Creme",
+   "path": "senses",
+   "value": [
+    {
+     "pos": "n.",
+     "zh": [
+      "乳霜"
+     ],
+     "gender": [
+      "f"
+     ],
+     "plural": "Cremes"
+    },
+    {
+     "pos": "n.",
+     "zh": [
+      "奶油醬",
+      "奶油甜點"
+     ],
+     "gender": [
+      "f"
+     ],
+     "plural": "Cremes"
+    }
+   ],
+   "reason": "化妝品與食物意思無關，拆兩義；食物義用提示的說法（回應 w008）"
+  }
+ ],
+ "doubt_views": [
+  {
+   "id": "d001",
+   "view": "agree",
+   "reason": "Duden 列有複數 Erlaubnisse（指多項許可），不是只有單數"
+  }
+ ],
+ "warn_views": [
+  {
+   "id": "w001",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w002",
+   "view": "accept",
+   "reason": "外出與熄滅／用完意思無關，依規則可拆"
+  },
+  {
+   "id": "w003",
+   "view": "accept",
+   "reason": "事情的結果與外出、熄滅意思無關，依規則可拆"
+  },
+  {
+   "id": "w004",
+   "view": "accept",
+   "reason": "籃球運動不可數（無複數），籃球（球）複數 Basketbälle，複數不同應拆"
+  },
+  {
+   "id": "w005",
+   "view": "fix",
+   "reason": "已用 extra 合併成一個義項"
+  },
+  {
+   "id": "w006",
+   "view": "accept",
+   "reason": "訪客為集合用法無複數，與拜訪（Besuche）複數不同，應拆"
+  },
+  {
+   "id": "w007",
+   "view": "accept",
+   "reason": "紙與葉子意思無關"
+  },
+  {
+   "id": "w008",
+   "view": "fix",
+   "reason": "已用 extra 改寫食物義的中文"
+  },
+  {
+   "id": "w009",
+   "view": "accept",
+   "reason": "在場與在這過程中意思無關"
+  },
+  {
+   "id": "w010",
+   "view": "accept",
+   "reason": "然而（讓步）與在場意思無關"
+  },
+  {
+   "id": "w011",
+   "view": "accept",
+   "reason": "冠詞類字依規則只立 det.，代名詞用法寫在 note"
+  },
+  {
+   "id": "w012",
+   "view": "accept",
+   "reason": "收取款項用 haben、搬入用 sein，助動詞不同應拆"
+  },
+  {
+   "id": "w013",
+   "view": "accept",
+   "reason": "科目與隔層意思無關"
+  },
+  {
+   "id": "w015",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w016",
+   "view": "accept",
+   "reason": "von 用在副詞用法（gegenüber von），adv. 不能有 gov，已寫在 note"
+  },
+  {
+   "id": "w017",
+   "view": "fix",
+   "reason": "skip B 的拆分，der Gehalt 超出 B1"
+  },
+  {
+   "id": "w018",
+   "view": "accept",
+   "reason": "菜餚與法院意思無關"
+  }
+ ]
+}
