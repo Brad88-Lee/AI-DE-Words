@@ -1,0 +1,644 @@
+{
+  "batch": "W0023",
+  "checked": 100,
+  "reviewed": [
+    "Autoscheibe",
+    "Autounfall",
+    "Bäcker",
+    "Badewanne",
+    "Badminton",
+    "Ballett",
+    "Bargeld",
+    "Basketball spielen",
+    "Bauchgegend",
+    "Bauernhof",
+    "Bauteil",
+    "Bayerisch",
+    "beantragen",
+    "bedienen",
+    "beeindruckend",
+    "Beet",
+    "Befehl",
+    "Befragung",
+    "begegnen",
+    "begeistern",
+    "Begeisterung",
+    "Beginn",
+    "Begriff",
+    "bekleben",
+    "Benutzername",
+    "Beratung",
+    "Bergkräutertee",
+    "Bericht",
+    "Berufe-Raten",
+    "Berufserfahrung",
+    "Berufskolleg",
+    "Berufsschule",
+    "Berufswahl",
+    "beschriften",
+    "Besteck",
+    "Betrieb",
+    "Betriebsklima",
+    "Bettdecke",
+    "bewegen",
+    "beziehen",
+    "Bilder zeichnen",
+    "Bilderbuch",
+    "Blut",
+    "bluten",
+    "Bonbon",
+    "Brasilien",
+    "Bratkartoffeln",
+    "Bratwurst",
+    "Brauhaus",
+    "Brezel",
+    "Briefkasten",
+    "Briefpapier",
+    "Briefumschlag",
+    "Brotkorb",
+    "brummig",
+    "Buchdrucker",
+    "Buchhaltung",
+    "Buchtipp",
+    "Bühne",
+    "Bundesland",
+    "Bundesministerium",
+    "Bürgermeister",
+    "Büroarbeit",
+    "Bürogemeinschaft",
+    "Busfahrer",
+    "Bussi",
+    "Buttermilch",
+    "Campingplatz",
+    "Carsharing",
+    "Carsharing-Nutzer",
+    "Chili-Schokolade",
+    "Chipkarte",
+    "Clown",
+    "Cola",
+    "Comic-Reihe",
+    "Comics lesen",
+    "Computeranimation",
+    "Computerprogramm",
+    "Computerspiele spielen",
+    "Cousin",
+    "dafür",
+    "dagegen",
+    "daher",
+    "Darsteller",
+    "darüber",
+    "Dauerfrost",
+    "dauernd",
+    "Deckenlicht",
+    "den Absender und den Empfänger ergänzen",
+    "Designermöbel",
+    "Designmöbelhändler",
+    "Desinteresse",
+    "Deutschlehrer",
+    "Deutschstunde",
+    "Diät",
+    "Diätgetränk",
+    "Diätprodukt",
+    "dienstags",
+    "Diskussionsrunde",
+    "Dokument"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Bäcker",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "麵包師傅"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Bäcker",
+          "fem": "Bäckerin",
+          "note": "陰性 Bäckerin 指女性麵包師傅"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "麵包店"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Bäcker",
+          "note": "口語可用人物稱呼指店家，如 zum Bäcker gehen"
+        }
+      ],
+      "reason": "麵包師傅是人物義，有獨立的陰性形，口語借指店家的用法宜分開"
+    },
+    {
+      "word": "Ballett",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "芭蕾舞"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "芭蕾舞劇"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Ballette"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "芭蕾舞團"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Ballette"
+        }
+      ],
+      "reason": "舞蹈形式通常不可數，舞劇及舞團是另外兩種可數的用法"
+    },
+    {
+      "word": "Basketball spielen",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "playing basketball",
+      "reason": "basketball 也會呈現單顆球，詞條的首義是打球動作"
+    },
+    {
+      "word": "bedienen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "服務（客人）"
+          ],
+          "forms": {
+            "pres3": "bedient",
+            "pret": "bediente",
+            "perf": "hat bedient"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "操作（機器）"
+          ],
+          "forms": {
+            "pres3": "bedient",
+            "pret": "bediente",
+            "perf": "hat bedient"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "自行取用"
+          ],
+          "forms": {
+            "pres3": "bedient",
+            "pret": "bediente",
+            "perf": "hat bedient"
+          },
+          "refl": "akk",
+          "gov": "an + Dat",
+          "note": "如 sich am Buffet bedienen，指在自助餐檯自行取用"
+        }
+      ],
+      "reason": "接待客人、操作設備和自行取用是不同用法，自行取用的來源可用 an 加與格"
+    },
+    {
+      "word": "Befragung",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "訪問調查",
+        "訊問"
+      ],
+      "reason": "意見調查只涵蓋問卷查詢，Befragung 也可指對證人等對象的訊問"
+    },
+    {
+      "word": "begeistern",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "使（某人）著迷"
+      ],
+      "reason": "使熱衷與使著迷在這裡描述的是同一種引起高度興趣的作用"
+    },
+    {
+      "word": "Begeisterung",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "熱情"
+      ],
+      "reason": "熱衷較常作動詞，熱情在此可清楚保留名詞義"
+    },
+    {
+      "word": "Bergkräutertee",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "mountain herbal tea",
+      "reason": "herbal tea 涵蓋各種花草茶，原詞特指用山區草本植物泡成的茶"
+    },
+    {
+      "word": "Berufskolleg",
+      "path": "given.sg_only",
+      "type": "given_doubt",
+      "severity": "medium",
+      "fix": false,
+      "reason": "此詞可指一所或多所職業學校，複數可用 Berufskollegs"
+    },
+    {
+      "word": "Berufskolleg",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "德國的職業學校類型，在北萊茵－西發利亞邦與巴登－符騰堡邦的制度有別",
+      "reason": "原註只提到一個邦，巴登－符騰堡邦也使用這個校種名稱"
+    },
+    {
+      "word": "Besteck",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "刀叉與湯匙"
+      ],
+      "reason": "餐具也包括碗盤，Besteck 的用餐義指刀、叉、匙等手持用具"
+    },
+    {
+      "word": "Betrieb",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "企業",
+            "工廠"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Betriebe"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "營運",
+            "運轉"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": null,
+          "note": "in Betrieb sein 指營運中或運轉中"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "忙碌景象"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": null,
+          "note": "viel Betrieb 可表示現場人多、活動頻繁"
+        }
+      ],
+      "reason": "人多熱鬧的景象不同於運轉或經營，應另列名詞義"
+    },
+    {
+      "word": "bewegen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "使移動"
+          ],
+          "forms": {
+            "pres3": "bewegt",
+            "pret": "bewegte",
+            "perf": "hat bewegt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "移動",
+            "活動"
+          ],
+          "forms": {
+            "pres3": "bewegt",
+            "pret": "bewegte",
+            "perf": "hat bewegt"
+          },
+          "refl": "akk"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "使感動"
+          ],
+          "forms": {
+            "pres3": "bewegt",
+            "pret": "bewegte",
+            "perf": "hat bewegt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "促使（某人做某事）"
+          ],
+          "forms": {
+            "pres3": "bewegt",
+            "pret": "bewog",
+            "perf": "hat bewogen"
+          },
+          "gov": "zu + Dat"
+        }
+      ],
+      "reason": "促使某人行動的用法以 bewog 和 hat bewogen 變化，與移動及使人感動的弱變化用法有別"
+    },
+    {
+      "word": "beziehen",
+      "path": "senses[3].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "鋪上床單",
+        "套上（枕套等）"
+      ],
+      "reason": "床單通常用鋪上，枕套等布套才用套上，兩種動作都可用 beziehen"
+    },
+    {
+      "word": "Bilder zeichnen",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "person drawing pictures",
+      "reason": "drawing 可指已完成的畫作，詞條描述的是畫畫的動作"
+    },
+    {
+      "word": "Bilderbuch",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "繪本"
+      ],
+      "reason": "圖畫書和繪本在此指同一類以插圖為主的書"
+    },
+    {
+      "word": "Bonbon",
+      "path": "senses[0].gender",
+      "type": "gender_wrong",
+      "severity": "medium",
+      "fix": [
+        "n",
+        "m"
+      ],
+      "reason": "das Bonbon 和 der Bonbon 都可指糖果，應將常見的陽性一併列入並保留鎖定的中性"
+    },
+    {
+      "word": "Bratkartoffeln",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "香煎馬鈴薯片"
+      ],
+      "reason": "這是煎熟的馬鈴薯料理名稱，原譯也容易被讀成下鍋煎的動作"
+    },
+    {
+      "word": "Bratwurst",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "德式煎烤香腸"
+      ],
+      "reason": "Bratwurst 指適合煎烤的香腸類型，購買時也可能尚未煮熟"
+    },
+    {
+      "word": "Brezel",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "德式椒鹽蝴蝶結麵包"
+      ],
+      "reason": "蝴蝶餅在台灣也常指蝴蝶形酥皮點心，補明德式椒鹽麵包可區分兩者"
+    },
+    {
+      "word": "Briefpapier",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "letter writing paper",
+      "reason": "stationery 泛指文具，首義只指寫信使用的紙"
+    },
+    {
+      "word": "Buchdrucker",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "書籍印刷工人"
+      ],
+      "reason": "印刷工人也可指從事其他材料或產品印刷的人，Buchdrucker 聚焦於書籍印刷"
+    },
+    {
+      "word": "Bussi",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "一個輕吻"
+      ],
+      "reason": "親親容易被理解成動作或撒嬌用語，Bussi 在此是可數的名詞"
+    },
+    {
+      "word": "Buttermilch",
+      "path": "senses[0].zh",
+      "type": "mainland_term",
+      "severity": "medium",
+      "fix": [
+        "酪乳"
+      ],
+      "reason": "台灣的乳品及烘焙語境常稱酪乳，白脫牛奶較不容易讓台灣學習者辨認"
+    },
+    {
+      "word": "Carsharing",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "汽車共享服務"
+      ],
+      "reason": "原譯也可指共用一輛汽車，Carsharing 指讓多人分時使用汽車的制度或服務"
+    },
+    {
+      "word": "Computerspiele spielen",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "playing computer games",
+      "reason": "video games 泛指電玩而且可能呈現遊戲產品，詞條描述玩電腦遊戲的動作"
+    },
+    {
+      "word": "dafür",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "為此",
+        "作為交換",
+        "作為補償"
+      ],
+      "reason": "單列贊成會把 dafür 當成動詞，既有註解已保留 dafür sein 的贊成義"
+    },
+    {
+      "word": "dagegen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "與此相對",
+        "朝著它"
+      ],
+      "reason": "反對及撞上是結合 sein 或 fahren 等動詞後的譯法，原註可保留這些搭配"
+    },
+    {
+      "word": "daher",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "因此",
+        "從那裡"
+      ],
+      "reason": "daher 只表示來源或原因，來是和 kommen 連用時才有的動作義"
+    },
+    {
+      "word": "Dauerfrost",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "氣溫持續低於冰點的天氣"
+      ],
+      "reason": "Dauerfrost 重點是氣溫持續低於冰點，原譯霜凍容易被理解成必須有霜形成"
+    },
+    {
+      "word": "dauernd",
+      "path": "senses",
+      "type": "pos_missing",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "持續的"
+          ],
+          "comp": null,
+          "sup": null
+        },
+        {
+          "pos": "adv.",
+          "zh": [
+            "老是"
+          ],
+          "note": "可指反覆發生的事情，如 dauernd anrufen"
+        }
+      ],
+      "reason": "老是用來修飾動作發生的頻率，應與形容詞持續的分列"
+    },
+    {
+      "word": "Designmöbelhändler",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "設計款家具經銷商"
+      ],
+      "reason": "設計家具商容易被理解成負責設計家具的人，Händler 指經銷者"
+    },
+    {
+      "word": "Desinteresse",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "缺乏興趣",
+        "冷漠"
+      ],
+      "reason": "不感興趣與漠不關心都容易被讀成謂語，改成可指狀態的名詞譯法較清楚"
+    },
+    {
+      "word": "Deutschlehrer",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "German language teacher",
+      "reason": "teacher 可指任何科目的教師，詞條指教德文的人"
+    },
+    {
+      "word": "Diät",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "飲食控制",
+        "減重飲食"
+      ],
+      "reason": "減肥餐指一頓餐點，Diät 通常指一段時間採行的飲食方式"
+    },
+    {
+      "word": "Diätprodukt",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "特殊飲食用食品"
+      ],
+      "reason": "為特殊飲食需求調製的食品也可用於疾病或成分限制，減肥食品會把用途限於減重"
+    }
+  ]
+}
