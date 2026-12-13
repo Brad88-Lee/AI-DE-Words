@@ -1,0 +1,781 @@
+{
+ "tool": "de_pcheck",
+ "ok": true,
+ "p_check_id": "b86d0c34b90956db",
+ "round": "W0019",
+ "errors": [],
+ "warns": [
+  {
+   "rule": "W6a",
+   "word": "ausgeben",
+   "seq": 1801,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w001"
+  },
+  {
+   "rule": "W6a",
+   "word": "ausgehen",
+   "seq": 1802,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w002"
+  },
+  {
+   "rule": "W6a",
+   "word": "ausgehen",
+   "seq": 1802,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w003"
+  },
+  {
+   "rule": "W1",
+   "word": "Basketball",
+   "seq": 1812,
+   "path": "senses[0]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w004"
+  },
+  {
+   "rule": "W6a",
+   "word": "beraten",
+   "seq": 1818,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w005"
+  },
+  {
+   "rule": "W1",
+   "word": "Besuch",
+   "seq": 1823,
+   "path": "senses[1]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w006"
+  },
+  {
+   "rule": "W6a",
+   "word": "Blatt",
+   "seq": 1825,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w007"
+  },
+  {
+   "rule": "W6a",
+   "word": "Creme",
+   "seq": 1836,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w008"
+  },
+  {
+   "rule": "W6a",
+   "word": "dabei",
+   "seq": 1837,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w009"
+  },
+  {
+   "rule": "W6a",
+   "word": "dabei",
+   "seq": 1837,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w010"
+  },
+  {
+   "rule": "W6d",
+   "word": "derselbe",
+   "seq": 1843,
+   "path": "senses",
+   "msg": "hints.pos 的 pron. 沒有出現在任何義項",
+   "respond": true,
+   "id": "w011"
+  },
+  {
+   "rule": "W1",
+   "word": "einziehen",
+   "seq": 1858,
+   "path": "senses[1]",
+   "msg": "與 given 不同的欄位：forms.perf（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w012"
+  },
+  {
+   "rule": "W6a",
+   "word": "Fach",
+   "seq": 1868,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w013"
+  },
+  {
+   "rule": "W8a",
+   "word": "Feier",
+   "seq": 1873,
+   "path": "emoji",
+   "msg": "🎉 已被「feiern」用過（de_used_emoji.txt）",
+   "id": "w014",
+   "respond": false
+  },
+  {
+   "rule": "W6a",
+   "word": "fett",
+   "seq": 1877,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w015"
+  },
+  {
+   "rule": "W9b",
+   "word": "gegenüber",
+   "seq": 1890,
+   "path": "senses",
+   "msg": "hints.gov 的 von 沒有出現在任何義項的 gov",
+   "respond": true,
+   "id": "w016"
+  },
+  {
+   "rule": "W1",
+   "word": "Gehalt",
+   "seq": 1891,
+   "path": "senses[1]",
+   "msg": "與 given 不同的欄位：gender、plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w017"
+  },
+  {
+   "rule": "W6a",
+   "word": "Gericht",
+   "seq": 1894,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w018"
+  }
+ ],
+ "doubts": [
+  {
+   "id": "d001",
+   "word": "Erlaubnis",
+   "seq": 1864,
+   "path": "given.sg_only",
+   "given": true,
+   "suggest": false,
+   "respond": true,
+   "from": [
+    {
+     "by": "B",
+     "reason": "Erlaubnisse 雖較少用，指不同種類或多項行政許可時仍有複數",
+     "suggest": false
+    }
+   ]
+  }
+ ],
+ "issues": {
+  "counts": {
+   "applied": 36,
+   "given": 1
+  },
+  "attention": []
+ },
+ "unsure": [
+  {
+   "word": "Basketball",
+   "path": "senses[0].plural",
+   "reason": "運動義依 Duden 無複數，球的複數另立義項"
+  },
+  {
+   "word": "Erlaubnis",
+   "path": "senses[0].plural",
+   "reason": "given 為 sg_only，Duden 列有罕用複數 Erlaubnisse"
+  },
+  {
+   "word": "eigen",
+   "path": "senses[0].comp",
+   "reason": "「自己的」義不可比較，填 null"
+  },
+  {
+   "word": "Gericht",
+   "path": "senses",
+   "reason": "菜餚與法院的排序依 A2 常用度，菜餚在前"
+  }
+ ],
+ "hints_dropped": [],
+ "p_report": {
+  "tool": "de_check_word",
+  "rules_version": 2,
+  "round": "W0019",
+  "stage": "P",
+  "attempt": 1,
+  "expected": 100,
+  "got": 100,
+  "gate": "REPORT",
+  "counts": {
+   "ERROR": 0,
+   "WARN": 18,
+   "INFO": 47,
+   "respond": 17
+  },
+  "signature": "none",
+  "truncated": false,
+  "missing_ratio": 0.0,
+  "parse": {
+   "whole_ok": true,
+   "cut_tail": false,
+   "syntax_errors": 0
+  },
+  "errors": [],
+  "warns": [
+   {
+    "rule": "W6a",
+    "word": "ausgeben",
+    "seq": 1801,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "ausgehen",
+    "seq": 1802,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "ausgehen",
+    "seq": 1802,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Basketball",
+    "seq": 1812,
+    "path": "senses[0]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "beraten",
+    "seq": 1818,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Besuch",
+    "seq": 1823,
+    "path": "senses[1]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Blatt",
+    "seq": 1825,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Creme",
+    "seq": 1836,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "dabei",
+    "seq": 1837,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "dabei",
+    "seq": 1837,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6d",
+    "word": "derselbe",
+    "seq": 1843,
+    "path": "senses",
+    "msg": "hints.pos 的 pron. 沒有出現在任何義項",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "einziehen",
+    "seq": 1858,
+    "path": "senses[1]",
+    "msg": "與 given 不同的欄位：forms.perf（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Fach",
+    "seq": 1868,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W8a",
+    "word": "Feier",
+    "seq": 1873,
+    "path": "emoji",
+    "msg": "🎉 已被「feiern」用過（de_used_emoji.txt）"
+   },
+   {
+    "rule": "W6a",
+    "word": "fett",
+    "seq": 1877,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W9b",
+    "word": "gegenüber",
+    "seq": 1890,
+    "path": "senses",
+    "msg": "hints.gov 的 von 沒有出現在任何義項的 gov",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Gehalt",
+    "seq": 1891,
+    "path": "senses[1]",
+    "msg": "與 given 不同的欄位：gender、plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Gericht",
+    "seq": 1894,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   }
+  ],
+  "info": [
+   {
+    "rule": "I2",
+    "word": "ausgehen",
+    "seq": 1802,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「（燈）熄滅」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "auspacken",
+    "seq": 1803,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「打開（行李）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "auspacken",
+    "seq": 1803,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「把東西從行李中拿出來」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "außer",
+    "seq": 1805,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「除了…以外」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "außer",
+    "seq": 1805,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「除…之外」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "außerhalb",
+    "seq": 1807,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「在…外面」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "außerhalb",
+    "seq": 1807,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「城外」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "beeilen",
+    "seq": 1815,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「加快」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "beraten",
+    "seq": 1818,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「諮詢」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "beraten",
+    "seq": 1818,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「提供建議」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "beraten",
+    "seq": 1818,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「諮詢」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Bewerbung",
+    "seq": 1824,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「應徵」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Bewerbung",
+    "seq": 1824,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「應徵」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Blatt",
+    "seq": 1825,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「紙張」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "bunt",
+    "seq": 1832,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「色彩繽紛的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Cafeteria",
+    "seq": 1833,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「自助餐廳」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Cafeteria",
+    "seq": 1833,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「員工餐廳」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Creme",
+    "seq": 1836,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「奶油醬」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Creme",
+    "seq": 1836,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「奶油甜點」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "dabei",
+    "seq": 1837,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「帶在身上」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "dabei",
+    "seq": 1837,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「隨身帶著」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "damals",
+    "seq": 1840,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「那時」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "dass",
+    "seq": 1841,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「（從屬連接詞）引導子句，中文通常省譯」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "dass",
+    "seq": 1841,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「（引導子句）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "derselbe",
+    "seq": 1843,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「相同的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "deshalb",
+    "seq": 1844,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「所以」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "einzeln",
+    "seq": 1857,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「單一的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "endlich",
+    "seq": 1859,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「總算」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "endlich",
+    "seq": 1859,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「（催促時）快點」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "erreichen",
+    "seq": 1867,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「達到」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Fach",
+    "seq": 1868,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「學科」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Fan",
+    "seq": 1871,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「迷」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "fantastisch",
+    "seq": 1872,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「很棒的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Feier",
+    "seq": 1873,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「慶祝會」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Flohmarkt",
+    "seq": 1879,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Floh」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "frisch",
+    "seq": 1881,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「剛…的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "froh",
+    "seq": 1882,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「快樂的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "früh",
+    "seq": 1883,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「早晨」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Fundsachen",
+    "seq": 1885,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Fund」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "Fundsachen",
+    "seq": 1885,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「拾得物」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "ganz",
+    "seq": 1887,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「完整的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "ganz",
+    "seq": 1887,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「全部的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Geburts-",
+    "seq": 1888,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「出生…（出生年、出生地、生日）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "gegenüber",
+    "seq": 1890,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「對…而言」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Geldbörse",
+    "seq": 1892,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Börse」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "Gerät",
+    "seq": 1893,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「裝置」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Grippe",
+    "seq": 1897,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「流感」沒有逐字出現在任何 zh"
+   }
+  ],
+  "doubts": [],
+  "pending": [],
+  "skipped": [
+   "S12、I3（回報檔，第 ② 段）"
+  ],
+  "stats": {
+   "entries": 100,
+   "error_entries": 0,
+   "senses_avg": 1.31,
+   "meanings_avg": 1.9,
+   "w3_nodata": 2,
+   "bands": [
+    {
+     "from": 1,
+     "to": 25,
+     "got": 25,
+     "errors": 0,
+     "warns": 7
+    },
+    {
+     "from": 26,
+     "to": 50,
+     "got": 25,
+     "errors": 0,
+     "warns": 4
+    },
+    {
+     "from": 51,
+     "to": 75,
+     "got": 25,
+     "errors": 0,
+     "warns": 3
+    },
+    {
+     "from": 76,
+     "to": 100,
+     "got": 25,
+     "errors": 0,
+     "warns": 4
+    }
+   ],
+   "by_rule": {
+    "I1": 3,
+    "I2": 44,
+    "W1": 4,
+    "W6a": 11,
+    "W6d": 1,
+    "W8a": 1,
+    "W9b": 1
+   }
+  }
+ },
+ "signature": "none",
+ "f_preview": {
+  "counts": {
+   "ERROR": 0,
+   "WARN": 18,
+   "INFO": 47,
+   "respond": 17
+  },
+  "signature": "none"
+ }
+}
