@@ -1,0 +1,945 @@
+{
+  "batch": "W0004",
+  "checked": 100,
+  "reviewed": [
+    "haben",
+    "Hähnchen",
+    "Halbpension",
+    "Halle",
+    "hallo",
+    "halten",
+    "Haltestelle",
+    "Hand",
+    "Handy",
+    "Haus",
+    "Hausaufgabe",
+    "Hausmann",
+    "Heimat",
+    "heiraten",
+    "heißen",
+    "helfen",
+    "hell",
+    "Herd",
+    "Herr",
+    "herzlich",
+    "heute",
+    "hier",
+    "Hilfe",
+    "hinten",
+    "Hobby",
+    "hoch",
+    "Hochzeit",
+    "holen",
+    "hören",
+    "Hotel",
+    "Hund",
+    "Hunger",
+    "ich",
+    "ihr",
+    "immer",
+    "in",
+    "Information",
+    "international",
+    "Internet",
+    "ja",
+    "Jacke",
+    "jeder",
+    "jetzt",
+    "Job",
+    "Jugendliche",
+    "jung",
+    "Junge",
+    "Kaffee",
+    "kaputt",
+    "Karte",
+    "Kartoffel",
+    "Kasse",
+    "kaufen",
+    "kein",
+    "kennen",
+    "kennenlernen",
+    "Kind",
+    "Kindergarten",
+    "Kino",
+    "Kiosk",
+    "klar",
+    "Klasse",
+    "Kleidung",
+    "klein",
+    "kochen",
+    "Koffer",
+    "Kollege",
+    "kommen",
+    "können",
+    "Konto",
+    "Kopf",
+    "kosten",
+    "krank",
+    "Kreditkarte",
+    "kriegen",
+    "Küche",
+    "Kuchen",
+    "Kugelschreiber",
+    "Kühlschrank",
+    "kulturell",
+    "kümmern",
+    "Kunde",
+    "Kurs",
+    "kurz",
+    "lachen",
+    "Laden",
+    "Land",
+    "lang",
+    "lange",
+    "langsam",
+    "laufen",
+    "laut",
+    "Leben",
+    "leben",
+    "Lebensmittel",
+    "ledig",
+    "legen",
+    "Lehrer",
+    "leicht",
+    "leider"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "haben",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "有"
+      ],
+      "reason": "擁有已包含在表示所有的有之中。"
+    },
+    {
+      "word": "Hähnchen",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": [
+        "雞肉",
+        "小雞（尤指小公雞）"
+      ],
+      "reason": "Hähnchen 在食材語境不限於烤雞，在動物語境也可指小公雞。"
+    },
+    {
+      "word": "Hähnchen",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "常用於餐飲，烤雞可說 Brathähnchen，Hühnchen 是近義詞。",
+      "reason": "Hühnchen 是另一個指小雞或雞肉的詞，應避免把兩者當成同一詞的拼寫變體。"
+    },
+    {
+      "word": "Hähnchen",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "雞腿圖示指特定部位，容易讓人把泛指的雞肉誤解成雞腿。"
+    },
+    {
+      "word": "Hähnchen",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "chicken meat",
+      "reason": "烤全雞只是雞肉的一種料理，圖片搜尋應以首義食材為主。"
+    },
+    {
+      "word": "hallo",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "哈囉"
+      ],
+      "reason": "三種譯法在此都表示同一種招呼。"
+    },
+    {
+      "word": "halten",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "握住",
+        "維持（某種狀態）"
+      ],
+      "reason": "握住與拿著在此重複，維持狀態可避免把保持理解為任何意思。"
+    },
+    {
+      "word": "Hand",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "張開手掌的圖示也常表示停止或擊掌，容易被理解為手勢。"
+    },
+    {
+      "word": "Hausmann",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "man doing housework",
+      "reason": "家庭主夫不一定是父親，搜尋詞應呈現料理家務的男性。"
+    },
+    {
+      "word": "Heimat",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "故鄉"
+      ],
+      "reason": "故鄉和家鄉在這個義項是同義詞。"
+    },
+    {
+      "word": "heiraten",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "（和某人）結婚"
+      ],
+      "reason": "德文動詞不依主語角色區分娶與嫁，可以直接接結婚對象。"
+    },
+    {
+      "word": "heißen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "名叫"
+          ],
+          "forms": {
+            "pres3": "heißt",
+            "pret": "hieß",
+            "perf": "hat geheißen"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "意思是"
+          ],
+          "forms": {
+            "pres3": "heißt",
+            "pret": "hieß",
+            "perf": "hat geheißen"
+          },
+          "note": "das heißt 意為「也就是說」"
+        }
+      ],
+      "reason": "人的名稱與用來說明字詞或情形的意思是不同義項。"
+    },
+    {
+      "word": "Herd",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "爐灶"
+      ],
+      "reason": "爐子也可能指暖爐或其他加熱器，爐灶明確對應此處的烹調設備。"
+    },
+    {
+      "word": "herzlich",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "親切的",
+        "衷心的"
+      ],
+      "reason": "形容接待或對待人的態度時也常用 herzlich 表示親切，衷心與誠摯則是同一類譯法。"
+    },
+    {
+      "word": "Hilfe",
+      "path": "senses",
+      "type": "pos_missing",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "幫助",
+            "救援"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Hilfen"
+        },
+        {
+          "pos": "interj.",
+          "zh": [
+            "救命！"
+          ]
+        }
+      ],
+      "reason": "單獨喊 Hilfe! 是呼救的感嘆用法，應與表示幫助的名詞區分。"
+    },
+    {
+      "word": "hinten",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "在後面"
+      ],
+      "reason": "副詞 hinten 表示所處的位置，用在後面可與名詞後面區分。"
+    },
+    {
+      "word": "Hochzeit",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "圖示也常指婚禮教堂或場地，無法明確表示婚禮這個儀式。"
+    },
+    {
+      "word": "holen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "去取（某物）",
+        "去請（某人來）"
+      ],
+      "reason": "去拿與去取在這個用法可以合併，另保留去請人的意思。"
+    },
+    {
+      "word": "in",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "在…裡",
+        "到…裡",
+        "（時間）…之後",
+        "在…之內"
+      ],
+      "reason": "in 加時間可表示經過多久後發生，也可表示在這段時間內完成。"
+    },
+    {
+      "word": "in",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "位置與時間常接第三格，往裡移動時接第四格，例如 im Mai、ins Haus。",
+      "reason": "原備註只說明空間用法，可加入常見的時間搭配與格。"
+    },
+    {
+      "word": "Information",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "資訊"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Informationen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "服務台",
+            "詢問處"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Informationen",
+          "note": "例如車站、機場或場館的詢問處"
+        }
+      ],
+      "reason": "提供的資訊與提供詢問的地點是不同指稱。"
+    },
+    {
+      "word": "ja",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": [
+        "是的",
+        "好",
+        "你也知道（提示已知情況）",
+        "竟然（表示驚訝）"
+      ],
+      "reason": "語氣詞 ja 可提示已知情況或表示意外，單譯真是無法交代這兩種常見用法。"
+    },
+    {
+      "word": "Jacke",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "大衣圖示常指較長而厚重的外衣，無法明確表示首義的夾克。"
+    },
+    {
+      "word": "jeder",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "每個"
+      ],
+      "reason": "每個與各個在這個義項沒有可區分的用法。"
+    },
+    {
+      "word": "Job",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "日常用語，可指固定職位、兼職或臨時工作。",
+      "reason": "Job 也廣泛用於正式職位，原說明容易讓人以為主要指打工。"
+    },
+    {
+      "word": "Karte",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "卡片（含付款用的卡）",
+            "紙牌"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Karten"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "票券"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Karten"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "地圖"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Karten"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "菜單"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Karten"
+        }
+      ],
+      "reason": "票券、地圖與菜單各有獨立用途，付款用卡的提示也應在卡片義中明示。"
+    },
+    {
+      "word": "Kasse",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "checkout counter",
+      "reason": "cash register 主要指收銀機，首義指結帳櫃台。"
+    },
+    {
+      "word": "kennenlernen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "結識（某人）",
+        "逐漸熟悉（地方或事物）"
+      ],
+      "reason": "認識某人和結識是同義譯法，與熟悉某地或某物的用法可分開表達。"
+    },
+    {
+      "word": "Klasse",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "班級",
+            "年級"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Klassen",
+          "note": "口語 Klasse! 意為「太棒了」"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "（車廂等）等級"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Klassen"
+        }
+      ],
+      "reason": "學校的班級或年級和旅運服務等級應分立，並保留常見的口語備註。"
+    },
+    {
+      "word": "Klasse",
+      "path": "topics",
+      "type": "topics_bad",
+      "severity": "low",
+      "fix": [
+        "學校與學習",
+        "交通與旅行"
+      ],
+      "reason": "車廂等級是明確的交通用法。"
+    },
+    {
+      "word": "kochen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "烹調",
+            "把（食物）煮熟"
+          ],
+          "forms": {
+            "pres3": "kocht",
+            "pret": "kochte",
+            "perf": "hat gekocht"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "（液體）沸騰"
+          ],
+          "forms": {
+            "pres3": "kocht",
+            "pret": "kochte",
+            "perf": "hat gekocht"
+          }
+        }
+      ],
+      "reason": "人烹煮食物與液體本身達到沸點是不同用法。"
+    },
+    {
+      "word": "kochen",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "煎蛋圖示很容易特指煎蛋或早餐，無法明確表示一般的烹調。"
+    },
+    {
+      "word": "kommen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "來",
+            "抵達"
+          ],
+          "forms": {
+            "pres3": "kommt",
+            "pret": "kam",
+            "perf": "ist gekommen"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "來自"
+          ],
+          "forms": {
+            "pres3": "kommt",
+            "pret": "kam",
+            "perf": "ist gekommen"
+          },
+          "gov": "aus + Dat"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "輪到（某人）"
+          ],
+          "forms": {
+            "pres3": "kommt",
+            "pret": "kam",
+            "perf": "ist gekommen"
+          },
+          "note": "例如按順序叫人時說 Jetzt komme ich.（現在輪到我了）"
+        }
+      ],
+      "reason": "表示輪流次序的用法和移動抵達不同，應另列以便辨識。"
+    },
+    {
+      "word": "kosten",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "價錢是",
+            "耗費"
+          ],
+          "forms": {
+            "pres3": "kostet",
+            "pret": "kostete",
+            "perf": "hat gekostet"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "品嘗"
+          ],
+          "forms": {
+            "pres3": "kostet",
+            "pret": "kostete",
+            "perf": "hat gekostet"
+          },
+          "note": "例如 Möchten Sie den Kuchen kosten?（您想嘗嘗蛋糕嗎？）"
+        }
+      ],
+      "reason": "kosten 也可指試吃或品嘗，其意思與金額或耗費無關。"
+    },
+    {
+      "word": "kosten",
+      "path": "topics",
+      "type": "topics_bad",
+      "severity": "low",
+      "fix": [
+        "日常生活",
+        "金融與會計",
+        "飲食"
+      ],
+      "reason": "品嘗義也涉及飲食。"
+    },
+    {
+      "word": "Kreditkarte",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "付款卡圖示也常代表金融卡或一般刷卡支付，無法單指信用卡。"
+    },
+    {
+      "word": "kriegen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "得到",
+            "收到"
+          ],
+          "forms": {
+            "pres3": "kriegt",
+            "pret": "kriegte",
+            "perf": "hat gekriegt"
+          },
+          "note": "口語"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "抓到（某人或動物）"
+          ],
+          "forms": {
+            "pres3": "kriegt",
+            "pret": "kriegte",
+            "perf": "hat gekriegt"
+          },
+          "note": "口語"
+        }
+      ],
+      "reason": "追上或抓到人、動物，與收到東西有不同的詞義。"
+    },
+    {
+      "word": "Küche",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "廚房"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Küchen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "（特定地區或風格的）料理"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Küchen",
+          "note": "例如 deutsche Küche（德國料理）"
+        }
+      ],
+      "reason": "烹飪的空間與料理風格指不同事物，宜分立。"
+    },
+    {
+      "word": "kümmern",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "照顧",
+            "關心",
+            "負責處理"
+          ],
+          "forms": {
+            "pres3": "kümmert",
+            "pret": "kümmerte",
+            "perf": "hat gekümmert"
+          },
+          "refl": "akk",
+          "gov": "um + Akk"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "讓（某人）在意"
+          ],
+          "forms": {
+            "pres3": "kümmert",
+            "pret": "kümmerte",
+            "perf": "hat gekümmert"
+          },
+          "gov": "+ Akk",
+          "note": "例如 Das kümmert mich nicht.（我不在意這件事）"
+        }
+      ],
+      "reason": "Das kümmert mich nicht 一類的常見用法沒有反身代名詞，並以第四格表示在意的人。"
+    },
+    {
+      "word": "Laden",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "商店"
+      ],
+      "reason": "店鋪與商店在這個用法指同一類場所。"
+    },
+    {
+      "word": "lang",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "例如 zwei Stunden lang（長達兩小時），單獨表示很久常用 lange。",
+      "reason": "lang 也可在時間量詞後表示持續多久，原備註漏了這個常見搭配。"
+    },
+    {
+      "word": "lange",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "很久"
+      ],
+      "reason": "很久與長時間是同義譯法。"
+    },
+    {
+      "word": "langsam",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": [
+        "慢的"
+      ],
+      "reason": "形容詞欄應保留形容詞譯法，副詞式使用可寫進備註。"
+    },
+    {
+      "word": "langsam",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "修飾動作時可譯成慢慢地，例如 langsam sprechen（慢慢地說話）。",
+      "reason": "這個詞仍是形容詞，修飾動詞的用法可用例句補充。"
+    },
+    {
+      "word": "laufen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "跑",
+            "走路"
+          ],
+          "forms": {
+            "pres3": "läuft",
+            "pret": "lief",
+            "perf": "ist gelaufen"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "（機器、程式）運轉"
+          ],
+          "forms": {
+            "pres3": "läuft",
+            "pret": "lief",
+            "perf": "ist gelaufen"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "（電影）上映",
+            "（節目）播出"
+          ],
+          "forms": {
+            "pres3": "läuft",
+            "pret": "lief",
+            "perf": "ist gelaufen"
+          }
+        }
+      ],
+      "reason": "移動、設備運轉和影視播映應分義，節目通常譯作播出。"
+    },
+    {
+      "word": "Leben",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "生活"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "生命"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Leben"
+        }
+      ],
+      "reason": "日常生活多用不可數單數，可計數的性命則可用同形複數 Leben。"
+    },
+    {
+      "word": "Lebensmittel",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "單數可指一種食品，談日常採買的食品時一般用複數。",
+      "reason": "原備註照抄提示，可改寫成可辨別單複數語境的說明。"
+    },
+    {
+      "word": "ledig",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": [
+        "未婚的"
+      ],
+      "reason": "ledig 表示婚姻狀況，仍有交往對象的人也可以是未婚。"
+    },
+    {
+      "word": "legen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "放置（通常為平放）"
+      ],
+      "reason": "兩個原譯詞是同一用法，合併可保留平放這個學習重點。"
+    },
+    {
+      "word": "leicht",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "輕的"
+          ],
+          "comp": "leichter",
+          "sup": "am leichtesten"
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "容易的"
+          ],
+          "comp": "leichter",
+          "sup": "am leichtesten"
+        }
+      ],
+      "reason": "重量較輕與難度較低是不同義項。"
+    },
+    {
+      "word": "leider",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "可惜的是"
+      ],
+      "reason": "兩條譯法同義，副詞義用可惜的是可直接修飾整句。"
+    }
+  ]
+}
