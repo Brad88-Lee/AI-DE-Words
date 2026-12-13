@@ -1,0 +1,360 @@
+{
+ "p_check_id": "3d24fc668e0f9bb6",
+ "decisions": [
+  {
+   "word": "Feuerwehr",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "skip",
+   "reason": "🚒 消防車是消防隊最典型的代表圖示，不易誤解"
+  },
+  {
+   "word": "Feuerwehr",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "skip",
+   "reason": "fire brigade 已是消防隊本身，不比 B 的寫法差"
+  },
+  {
+   "word": "Firmengründung",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：名詞用公司設立較貼切"
+  },
+  {
+   "word": "Firmenjubiläum",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：避免和零售週年慶混淆"
+  },
+  {
+   "word": "Fitnesstraining machen",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "skip",
+   "reason": "workout 已能呈現做健身訓練"
+  },
+  {
+   "word": "Fließband",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "am Fließband arbeiten 常指生產線；流水作業線不是台灣常用說法，維持 A"
+  },
+  {
+   "word": "Fließband",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "skip",
+   "reason": "assembly line 對應最常用的生產線義，維持 A"
+  },
+  {
+   "word": "Folge",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "後續是 zh_hints 的一條，改了會漏收提示"
+  },
+  {
+   "word": "Frischkäse",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "同意不該只限奶油乳酪，但未熟成的鮮乳酪不自然，改用 extra"
+  },
+  {
+   "word": "Frischkäse",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "skip",
+   "reason": "改用 extra 寫 fresh cheese"
+  },
+  {
+   "word": "Frost",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：Frost 指冰點以下，不一定是嚴寒"
+  },
+  {
+   "word": "Fußballbild",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "同意不限球員卡，但 B 的譯法太長，改用 extra"
+  },
+  {
+   "word": "Fußballbild",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "skip",
+   "reason": "soccer trading card 搜圖較具體，與 extra 的圖卡一致"
+  },
+  {
+   "word": "Fußballbilder sammeln",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "改用 extra，與 Fußballbild 譯法一致"
+  },
+  {
+   "word": "Fußballbilder sammeln",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "skip",
+   "reason": "collecting soccer cards 搜圖較具體，維持 A"
+  },
+  {
+   "word": "Gaststätte",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意：首義是餐館，不是酒館"
+  },
+  {
+   "word": "Gebirge",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "skip",
+   "reason": "🏔️ 呈現山脈，意思明確"
+  },
+  {
+   "word": "Gegenwart",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "同意拆義項，但現今取代現在、當今會失去最常用的譯法，改用 extra 寫整個義項陣列"
+  },
+  {
+   "word": "Geschäftsidee",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：不限於創業"
+  },
+  {
+   "word": "Geschenkpapier",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意：特指包禮物的紙"
+  },
+  {
+   "word": "Geschichten-Lotterie",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "uncertain 一律 skip"
+  },
+  {
+   "word": "Geschlecht",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "性別與文法上的性意思相關、形態相同，依規則放同一個義項"
+  },
+  {
+   "word": "Glühbirne",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "日常德語 Glühbirne 泛稱燈泡，維持 A"
+  },
+  {
+   "word": "Glühbirne",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "skip",
+   "reason": "維持 light bulb，與燈泡一致"
+  },
+  {
+   "word": "Grafik",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "版畫作品超出 B1 常用範圍，圖表、圖像、平面設計意思相關，維持一個義項"
+  },
+  {
+   "word": "großartig",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：同義詞只留一個"
+  },
+  {
+   "word": "Gurkenkönig",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "apply",
+   "reason": "同意：措辭較謹慎"
+  },
+  {
+   "word": "Gymnastik machen",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意：較具體"
+  },
+  {
+   "word": "Hammer",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：鎚子不限材質，也對應提示"
+  },
+  {
+   "word": "Handball",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意：首義是手球運動"
+  },
+  {
+   "word": "häufig",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "經常的是 zh_hints 的一條，刪掉會漏收提示"
+  },
+  {
+   "word": "Hauptdarsteller",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "同意主角易指角色，但主要演員不自然，改用 extra 寫主演"
+  },
+  {
+   "word": "Hauptschule",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：普通中學會被誤解為一般中學"
+  },
+  {
+   "word": "Hebamme",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：助產師是台灣現行稱呼"
+  },
+  {
+   "word": "heimlich",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "偷偷地是 zh_hints 的一條，維持 A"
+  },
+  {
+   "word": "heimlich",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "skip",
+   "reason": "zh 已有偷偷地，note 多餘"
+  }
+ ],
+ "extra": [
+  {
+   "word": "Frischkäse",
+   "path": "senses[0].zh",
+   "value": [
+    "新鮮乳酪",
+    "奶油乳酪"
+   ],
+   "reason": "Frischkäse 泛指未熟成的新鮮乳酪，日常最常見的是奶油乳酪"
+  },
+  {
+   "word": "Frischkäse",
+   "path": "image_query",
+   "value": "fresh cheese",
+   "reason": "對應第一個意思新鮮乳酪"
+  },
+  {
+   "word": "Fußballbild",
+   "path": "senses[0].zh",
+   "value": [
+    "足球收藏圖卡"
+   ],
+   "reason": "涵蓋貼紙與卡片，不限球員卡"
+  },
+  {
+   "word": "Fußballbilder sammeln",
+   "path": "senses[0].zh",
+   "value": [
+    "收集足球圖卡"
+   ],
+   "reason": "與 Fußballbild 譯法一致"
+  },
+  {
+   "word": "Gegenwart",
+   "path": "senses",
+   "value": [
+    {
+     "pos": "n.",
+     "zh": [
+      "現在",
+      "當今"
+     ],
+     "gender": [
+      "f"
+     ],
+     "plural": null
+    },
+    {
+     "pos": "n.",
+     "zh": [
+      "在場"
+     ],
+     "gender": [
+      "f"
+     ],
+     "plural": null,
+     "note": "in Gegenwart von jemandem 指某人在場時"
+    }
+   ],
+   "reason": "時間上的現在與在場意思無關，拆兩個義項，保留現在、當今（回應 w002）"
+  },
+  {
+   "word": "Hauptdarsteller",
+   "path": "senses[0].zh",
+   "value": [
+    "主演"
+   ],
+   "reason": "主演指擔任主角的演員，台灣常用"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": [
+  {
+   "id": "w001",
+   "view": "accept",
+   "reason": "後果與（影集的）一集意思無關，依規則可拆義項"
+  },
+  {
+   "id": "w002",
+   "view": "fix",
+   "reason": "已用 extra 重寫義項陣列：現在、當今／在場兩個意思無關的義項，F 與 P 不同"
+  },
+  {
+   "id": "w004",
+   "view": "fix",
+   "reason": "skip B 的拆分，F 維持一個義項"
+  },
+  {
+   "id": "w005",
+   "view": "fix",
+   "reason": "skip B 的拆分，F 維持一個義項"
+  },
+  {
+   "id": "w006",
+   "view": "accept",
+   "reason": "Gummiband 的 Band 是 das Band（帶子），性別 n 正確"
+  },
+  {
+   "id": "w007",
+   "view": "accept",
+   "reason": "das Band 的複數是 Bänder，Gummibänder 正確"
+  }
+ ]
+}
