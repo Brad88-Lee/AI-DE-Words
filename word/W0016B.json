@@ -1,0 +1,592 @@
+{
+  "batch": "W0016",
+  "checked": 100,
+  "reviewed": [
+    "singen",
+    "Singer-Songwriter",
+    "Single",
+    "Situation",
+    "Sitzplan",
+    "Sitzung",
+    "Ski fahren",
+    "Slowakisch",
+    "Slowenisch",
+    "Smalltalk",
+    "SMS",
+    "Socke",
+    "Sommer",
+    "Sommerurlaub",
+    "Sonderangebot",
+    "sonnig",
+    "Sonntag",
+    "sortieren",
+    "Spalte",
+    "Spanien",
+    "Spanisch",
+    "Spanischkurs",
+    "Spaß",
+    "spazieren gehen",
+    "Speise",
+    "Spiel",
+    "Spieler",
+    "Spielfigur",
+    "Spielplatz",
+    "Spirituosen",
+    "sportlich",
+    "Sprachkenntnisse",
+    "Sprechtraining",
+    "springen",
+    "spülen",
+    "Spülmaschine",
+    "staatlich",
+    "Stab",
+    "Stadtmitte",
+    "Stadtplan",
+    "Stadtteil-Bibliothek",
+    "Stadtviertel",
+    "Stall",
+    "Stapel",
+    "Starbrille",
+    "Startpreis",
+    "staubsaugen",
+    "Steckbrief",
+    "stecken bleiben",
+    "stehen bleiben",
+    "steigen",
+    "Stellplatz",
+    "Stichpunkt",
+    "Stift",
+    "stimmen",
+    "Straßenverkehr",
+    "Stress",
+    "Strumpf",
+    "Strumpfhose",
+    "Studienplatz",
+    "Stuhl",
+    "Stundenkilometer",
+    "Sturm",
+    "Süden",
+    "super",
+    "Super-Badestrand",
+    "Super-Brille",
+    "Super-Preis",
+    "supergünstig",
+    "Superstar",
+    "Suppe",
+    "süß",
+    "Swimmingpool",
+    "sympathisch",
+    "Szene",
+    "Tabelle",
+    "Tablette",
+    "Tafel",
+    "Tag",
+    "Tagebuch",
+    "Tagebucheintrag",
+    "Tagesablauf",
+    "Tageszeit",
+    "täglich",
+    "Tante",
+    "Tanzkurs",
+    "Tätigkeit",
+    "tausendmal",
+    "Techniker",
+    "Teilnehmer",
+    "Telefonat",
+    "Telefongespräch",
+    "Telefonnummer",
+    "Telefonstrategie",
+    "Teller",
+    "Temperatur",
+    "temporal",
+    "Tennis spielen",
+    "Teppich",
+    "Terminkalender"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "singen",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "麥克風圖示也常表示演講、採訪或錄音"
+    },
+    {
+      "word": "Sitzung",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "會議"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Sitzungen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "一次治療"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Sitzungen"
+        }
+      ],
+      "reason": "會議和一次治療屬於不同的用法，療程還容易被理解成多次治療的完整過程"
+    },
+    {
+      "word": "Smalltalk",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "people chatting",
+      "reason": "small talk 只是概念名稱，改寫後可指定圖片中的人物和動作"
+    },
+    {
+      "word": "Sommer",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "夏天是季節，summer 本身未描述具體的圖片主體"
+    },
+    {
+      "word": "Sonderangebot",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "特價商品",
+        "特價優惠"
+      ],
+      "reason": "單項特價也可以是優惠，並不一定屬於某個促銷活動"
+    },
+    {
+      "word": "Sonderangebot",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "discounted item",
+      "reason": "sale sign 指促銷告示，首義指正以特價販售的商品"
+    },
+    {
+      "word": "sonnig",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "陽光充足的",
+        "開朗的"
+      ],
+      "reason": "晴朗的和陽光充足的在本義項重疊，保留可同時形容地點與天氣的譯詞"
+    },
+    {
+      "word": "sonnig",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "sunny day 命名的是一天的天氣狀況，詞條本身是描述陽光條件的形容詞"
+    },
+    {
+      "word": "Spalte",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "（表格或報紙的直）欄"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Spalten"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "裂縫"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Spalten"
+        }
+      ],
+      "reason": "版面上的直欄與物體上的裂縫在日常用法中指不同的事物"
+    },
+    {
+      "word": "Spanischkurs",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "Spanish language class",
+      "reason": "language class 涵蓋各種語言，圖片標籤應指明西班牙語"
+    },
+    {
+      "word": "Spaß",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": [
+        "樂趣"
+      ],
+      "reason": "好玩是 Spaß machen 整個搭配的譯法，單獨的 Spaß 是名詞"
+    },
+    {
+      "word": "Speise",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "prepared dish",
+      "reason": "meal 常指整頓飯，Speise 在首義可指一道做好的餐點"
+    },
+    {
+      "word": "Spiel",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "board game 只指桌上遊戲，會把首義所指的一般遊戲限縮為單一類型"
+    },
+    {
+      "word": "Spirituosen",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "杯中琥珀色酒液也常被理解成威士忌或調酒，無法指明烈酒這個類別"
+    },
+    {
+      "word": "spülen",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "rinsing dishes",
+      "reason": "washing dishes 未指定正在沖洗，圖片應呈現用水沖洗的動作"
+    },
+    {
+      "word": "Stadtteil-Bibliothek",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "neighborhood library",
+      "reason": "library 涵蓋所有圖書館，詞條指服務特定街區的圖書館"
+    },
+    {
+      "word": "Stadtviertel",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "市區內的街區"
+      ],
+      "reason": "城區容易被理解成整個城市的建成區，Viertel 指市區裡的一個區塊"
+    },
+    {
+      "word": "Starbrille",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "白內障術後矯正眼鏡"
+      ],
+      "reason": "Star 在這個固定複合詞指白內障，缺少教材句子便不能從同輪的廣告用語推定明星義"
+    },
+    {
+      "word": "Starbrille",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "medium",
+      "fix": "傳統上用於白內障手術後未植入人工水晶體時的視力矯正",
+      "reason": "原註將有依據的醫療用法寫成次義，也沒有交代眼鏡的使用時機"
+    },
+    {
+      "word": "Starbrille",
+      "path": "topics",
+      "type": "topics_bad",
+      "severity": "medium",
+      "fix": [
+        "健康與身體"
+      ],
+      "reason": "詞條指用於視力矯正的醫療用眼鏡，最相關的是健康與身體"
+    },
+    {
+      "word": "Starbrille",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "medium",
+      "fix": "aphakic glasses",
+      "reason": "designer glasses 描述設計師眼鏡，無法呈現白內障術後矯正用途"
+    },
+    {
+      "word": "Steckbrief",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "個人簡介"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Steckbriefe",
+          "parts": [
+            "stecken",
+            "Brief"
+          ],
+          "parts_form": [
+            "Steck",
+            "brief"
+          ],
+          "note": "常指用條列方式整理的個人資料"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "通緝令"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Steckbriefe",
+          "parts": [
+            "stecken",
+            "Brief"
+          ],
+          "parts_form": [
+            "Steck",
+            "brief"
+          ],
+          "note": "原指公開張貼的通緝文書"
+        }
+      ],
+      "reason": "自我介紹用的資料卡與通緝文書用途不同，應各立義項"
+    },
+    {
+      "word": "steigen",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "上升",
+        "上漲",
+        "爬（山、樓梯）",
+        "上（車）"
+      ],
+      "reason": "in den Bus steigen 一類的上車用法在日常德語很常見"
+    },
+    {
+      "word": "Stichpunkt",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "條列的重點"
+      ],
+      "reason": "Stichpunkt 是條列中的一點，可用數個字表達，關鍵字容易與 Stichwort 混淆"
+    },
+    {
+      "word": "Strumpf",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "長襪"
+      ],
+      "reason": "一般襪子也包括短襪，把它列為同義譯詞容易模糊 Strumpf 與 Socke 的常見差別"
+    },
+    {
+      "word": "Stundenkilometer",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "公里／小時"
+      ],
+      "reason": "台灣常用每小時幾公里或公里／小時表示此速度單位，公里每小時語序不自然"
+    },
+    {
+      "word": "super",
+      "path": "senses[1].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "超級"
+      ],
+      "reason": "超級與非常在此都是修飾形容詞的程度副詞，留口語語氣較接近的一個即可"
+    },
+    {
+      "word": "Super-Badestrand",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "沙灘傘圖示也常指海邊休閒或度假，未凸顯可下水游泳的場所"
+    },
+    {
+      "word": "Super-Badestrand",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "swimming beach",
+      "reason": "beach 涵蓋任何沙灘，Badestrand 指適合下水游泳的海灘"
+    },
+    {
+      "word": "Super-Preis",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "超優惠價格"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Super-Preise"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "超級大獎"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Super-Preise"
+        }
+      ],
+      "reason": "商品價格與競賽獎項是 Preis 的兩個不同用法，應分開呈現以免混淆"
+    },
+    {
+      "word": "Szene",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "場景"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Szenen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "（某領域的）圈子"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Szenen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "一場爭吵"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Szenen",
+          "note": "jemandem eine Szene machen 指對某人大吵大鬧"
+        }
+      ],
+      "reason": "戲劇場景、活動圈子與爭吵的意義不同，且大吵大鬧是搭配的動詞譯法"
+    },
+    {
+      "word": "Tabelle",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "data table",
+      "reason": "spreadsheet 把表格限縮成試算表，Tabelle 也可以指紙本表格"
+    },
+    {
+      "word": "Tablette",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "圖示是膠囊，也常泛指藥品，而 Tablette 的首義指壓製成片的藥片"
+    },
+    {
+      "word": "Tablette",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "medicine tablet",
+      "reason": "pills 也可呈現膠囊，medicine tablet 較精確地描述片狀藥物"
+    },
+    {
+      "word": "Tafel",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "黑板",
+            "告示牌"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Tafeln",
+          "note": "例如 Infotafel（資訊看板）"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "一整片（巧克力）"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Tafeln"
+        }
+      ],
+      "reason": "黑板與告示牌都是板面，巧克力搭配則是整片商品的計量方式"
+    },
+    {
+      "word": "Temperatur",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "圖示表示測量用的溫度計，也常用於體溫或發燒"
+    },
+    {
+      "word": "Temperatur",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "溫度是量測值，thermometer 指工具而非這個量測值"
+    }
+  ]
+}
