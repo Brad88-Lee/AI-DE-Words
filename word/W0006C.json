@@ -1,0 +1,443 @@
+{
+ "p_check_id": "76ed2677d4be9b3f",
+ "decisions": [
+  {
+   "word": "richtig",
+   "path": "senses",
+   "type": "pos_missing",
+   "action": "skip",
+   "reason": "Duden 把 richtig gut 歸在形容詞用法，A 已寫進 note；且 B 的版本漏掉提示的「準確的」"
+  },
+  {
+   "word": "riechen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "「有…的氣味」要接 nach + Dat，gov 不同可以拆義項；提示都有收"
+  },
+  {
+   "word": "riechen",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "smell 偏指氣味本身，person sniffing 較能畫出首義「聞」"
+  },
+  {
+   "word": "ruhig",
+   "path": "senses",
+   "type": "pos_missing",
+   "action": "apply",
+   "reason": "Frag ruhig! 的語氣詞用法 Duden 另列，詞性不同"
+  },
+  {
+   "word": "Saft",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "skip",
+   "reason": "🧃 一般就理解為果汁，沒有明顯的第二聯想"
+  },
+  {
+   "word": "Salz",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "Duden 的 Salz 複數就是 Salze，A 單一義項加 note 說明化學用法已足夠，不必拆"
+  },
+  {
+   "word": "Schalter",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "service counter 比 ticket counter 更貼近「服務窗口、櫃檯」"
+  },
+  {
+   "word": "scheinen",
+   "path": "senses[1].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "似乎與看起來是同義的換說法，留一個即可"
+  },
+  {
+   "word": "Schild",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「吊牌或標籤」寫法不自然，A 的四個意思已涵蓋提示"
+  },
+  {
+   "word": "schlafen",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "skip",
+   "reason": "😴 是睡著的臉，意思明確"
+  },
+  {
+   "word": "schlecht",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "mir ist schlecht 是 sein 的句型，不是 schlecht 的支配；A 合併並用 note 說明較清楚，B 的版本也漏了「壞的」"
+  },
+  {
+   "word": "schließen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "關上與簽訂意思相關、形態相同，應合併；推斷義對 A1 字表不必加"
+  },
+  {
+   "word": "Schluss",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "結尾與結論意思相關、形態相同，應放在同一個義項"
+  },
+  {
+   "word": "schmecken",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "nach + Dat 與 + Dat 兩種支配不同，可拆義項；提示的「嚐起來」「好吃」都有收"
+  },
+  {
+   "word": "schmecken",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "apply",
+   "reason": "首義改為「嚐起來有…味道」後，😋 不再貼切"
+  },
+  {
+   "word": "schmecken",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "首義是食物的味道，難以畫成具體圖片"
+  },
+  {
+   "word": "schnell",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "快的與迅速的是同義換說法"
+  },
+  {
+   "word": "schön",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「好的」是提示裡的意思（美的；好的），刪掉會漏收"
+  },
+  {
+   "word": "Schuh",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "skip",
+   "reason": "👞 一般就是鞋子的代表符號"
+  },
+  {
+   "word": "schwer",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "重、難、嚴重是同一字的引申義，形態相同，應合併"
+  },
+  {
+   "word": "Schwester",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「姊姊或妹妹」寫法不自然，且漏掉提示的「姊妹」"
+  },
+  {
+   "word": "schwimmen",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "apply",
+   "reason": "B 的說明更準確：hat 用於單純描述游泳活動，不只是地區差異"
+  },
+  {
+   "word": "See",
+   "path": "senses[1].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "A 的「海」「大海」都在提示裡，海洋偏指大洋，不必改"
+  },
+  {
+   "word": "sehen",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "skip",
+   "reason": "👀 表示看，意思明確"
+  },
+  {
+   "word": "Sehenswürdigkeit",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "tourist attraction 比 landmark 更貼近景點"
+  },
+  {
+   "word": "sehr",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "很與非常是同義換說法"
+  },
+  {
+   "word": "selbstständig",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "自營義不可比較，comp、sup 與獨立義不同，可拆義項"
+  },
+  {
+   "word": "selbstständig",
+   "path": "topics",
+   "type": "topics_bad",
+   "action": "apply",
+   "reason": "首義是獨立的（性格特質），主分類跟著首義"
+  },
+  {
+   "word": "Sie",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "「各位」比「您們」更合台灣用法"
+  },
+  {
+   "word": "sitzen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "坐、位於、合身形態相同、意思相關，應合併"
+  },
+  {
+   "word": "Sonne",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "skip",
+   "reason": "☀️ 就是太陽"
+  },
+  {
+   "word": "Speisekarte",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "restaurant menu 避免搜到軟體選單"
+  },
+  {
+   "word": "spielen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "玩、比賽、演奏、演出形態相同，A 合併在同一個義項符合規則"
+  },
+  {
+   "word": "Stadt",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "skip",
+   "reason": "🏙️ 足以代表城市"
+  },
+  {
+   "word": "stehen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "站與寫著形態相同、意思相關，拆開會產生重複形態的義項；A 合併版可接受"
+  },
+  {
+   "word": "Stelle",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "位置與職位是同一字的引申義，形態相同，應合併"
+  },
+  {
+   "word": "stellen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "放、提出、調整形態相同，應放在同一個義項"
+  },
+  {
+   "word": "telefonieren",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "提示是「打電話」，刪掉會漏收"
+  },
+  {
+   "word": "Termin",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "提示有「指定日期」，B 的版本漏收"
+  },
+  {
+   "word": "Toilette",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "skip",
+   "reason": "🚽 普遍代表廁所，A 的 zh 也有馬桶"
+  },
+  {
+   "word": "Toilette",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "skip",
+   "reason": "toilet 涵蓋廁所與馬桶，與 A 的兩個意思一致"
+  },
+  {
+   "word": "tot",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "死的與去世的是同義換說法"
+  },
+  {
+   "word": "treffen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "遇見、擊中、做出決定意思無關，應拆開；反身的碰面另成義項"
+  },
+  {
+   "word": "tun",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "提示就是「（weh tun）使…疼痛」，A 已在 note 說明 weh tun，B 的寫法不自然"
+  },
+  {
+   "word": "tun",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "skip",
+   "reason": "A 的 note 已說明 weh tun 與 zu tun haben，跟著 zh 一起保留"
+  },
+  {
+   "word": "übernachten",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "提示只有「過夜」，住宿是換說法"
+  },
+  {
+   "word": "überweisen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "轉診要接 an + Akk，gov 不同可拆義項"
+  }
+ ],
+ "extra": [],
+ "doubt_views": [],
+ "warn_views": [
+  {
+   "id": "w001",
+   "view": "accept",
+   "reason": "書與導遊意思無關，導遊才有陰性形"
+  },
+  {
+   "id": "w002",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 單一義項"
+  },
+  {
+   "id": "w003",
+   "view": "accept",
+   "reason": "句子與跳躍意思無關"
+  },
+  {
+   "id": "w004",
+   "view": "accept",
+   "reason": "窗口與開關意思無關"
+  },
+  {
+   "id": "w005",
+   "view": "accept",
+   "reason": "照耀與似乎意思無關"
+  },
+  {
+   "id": "w006",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 合併的義項"
+  },
+  {
+   "id": "w007",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 合併的義項"
+  },
+  {
+   "id": "w008",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 合併的義項"
+  },
+  {
+   "id": "w009",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 合併的義項"
+  },
+  {
+   "id": "w010",
+   "view": "accept",
+   "reason": "姊妹與護理師意思無關"
+  },
+  {
+   "id": "w011",
+   "view": "accept",
+   "reason": "湖（陽性）與海（陰性）性別不同"
+  },
+  {
+   "id": "w012",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 合併的義項"
+  },
+  {
+   "id": "w013",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 合併的義項"
+  },
+  {
+   "id": "w014",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 合併的義項"
+  },
+  {
+   "id": "w015",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 合併的義項"
+  },
+  {
+   "id": "w016",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 合併的義項"
+  },
+  {
+   "id": "w017",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 合併的義項"
+  },
+  {
+   "id": "w018",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 合併的義項"
+  },
+  {
+   "id": "w019",
+   "view": "accept",
+   "reason": "樓層與棍子意思無關、複數不同"
+  },
+  {
+   "id": "w020",
+   "view": "accept",
+   "reason": "擊中與遇見意思無關"
+  },
+  {
+   "id": "w021",
+   "view": "accept",
+   "reason": "做出決定與遇見意思無關"
+  }
+ ]
+}
