@@ -1,0 +1,343 @@
+{
+ "p_check_id": "78aa2097de356a2a",
+ "decisions": [
+  {
+   "word": "hängen",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "掛著與懸掛是同義換說法，保留掛著即可，與第二義項的掛（某物）區隔清楚"
+  },
+  {
+   "word": "herstellen",
+   "path": "senses[0].zh",
+   "type": "zh_missing",
+   "action": "apply",
+   "reason": "製造與生產重複，補上 Kontakt herstellen 的建立聯繫義"
+  },
+  {
+   "word": "hoffen",
+   "path": "senses[0].gov",
+   "type": "gov_wrong",
+   "action": "skip",
+   "reason": "hoffen 最常單用或接 dass 子句，auf + Akk 只是常見搭配之一，已寫在 note，不宜定為整個義項的 gov"
+  },
+  {
+   "word": "Insel",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "skip",
+   "reason": "🏝️ 就是島嶼的圖示，意思明確，保留"
+  },
+  {
+   "word": "Interesse",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "興趣義接 an + Dat，與利益義的搭配不同（gov 不同），可以拆成兩個義項"
+  },
+  {
+   "word": "Jeans",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "skip",
+   "reason": "👖 的圖示就是藍色牛仔褲，Unicode 名稱也是 jeans，意思明確，保留"
+  },
+  {
+   "word": "kontrollieren",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "查驗與控制、管制意思相關、形態完全相同，依規則應放在同一個義項；B 的版本也拿掉了提示裡的檢查"
+  },
+  {
+   "word": "Kosmetik",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "apply",
+   "reason": "💄 容易被理解成口紅本身，首義泛指化妝品，改 null 較穩"
+  },
+  {
+   "word": "Krankenkasse",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "apply",
+   "reason": "說明是承辦法定健保的機構，避免與保險制度混淆，較清楚"
+  },
+  {
+   "word": "Kredit",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "信貸在台灣常專指信用貸款，只留貸款較準確"
+  },
+  {
+   "word": "Kreuzung",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "交叉路口涵蓋十字路口，兩者是同義換說法，留較上位的交叉路口"
+  },
+  {
+   "word": "Krimi",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「犯罪推理影劇」不是自然的台灣用語，A 的偵探小說、刑事劇、推理片較自然且完整收了提示"
+  },
+  {
+   "word": "kündigen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "jemandem kündigen（+ Dat）是解雇，形態（gov）不同，拆成獨立義項並補上這個常見意思"
+  },
+  {
+   "word": "Kunst",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "skip",
+   "reason": "🎨 是通用的藝術圖示，意思明確，保留"
+  },
+  {
+   "word": "Kunst",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "skip",
+   "reason": "art painting 可畫成具體圖片，與保留的 🎨 一致"
+  },
+  {
+   "word": "lassen",
+   "path": "senses[0].zh",
+   "type": "zh_missing",
+   "action": "apply",
+   "reason": "讓與允許重疊，標出（某人做）的用法並補上 Lass das 的停止義，提示的允許義已由讓涵蓋"
+  },
+  {
+   "word": "leihen",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "借出與借給（某人）重複，保留一個即可"
+  },
+  {
+   "word": "leihen",
+   "path": "senses[1].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "借入與向人借重複，保留一個即可"
+  },
+  {
+   "word": "leihen",
+   "path": "senses[1].refl_optional",
+   "type": "refl_wrong",
+   "action": "apply",
+   "reason": "Duden 寫作 [sich] etwas leihen，借入義的 sich 可省略（von jemandem Geld leihen），A 也列為沒把握"
+  },
+  {
+   "word": "liefern",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "skip",
+   "reason": "🚚 的 Unicode 名稱就是 delivery truck，與送貨意思吻合，保留"
+  },
+  {
+   "word": "Link",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "skip",
+   "reason": "🔗 在網路上普遍用來代表超連結，意思明確，保留"
+  },
+  {
+   "word": "meistens",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "大多時候清楚表達頻率義，較大多、通常不易誤解"
+  },
+  {
+   "word": "Mittel",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "方法、藥劑、用品意思相關（都是達成目的的手段）、形態相同，應放在同一個義項；B 的版本拿掉了提示的用品，且「特定用途的製劑」不自然"
+  },
+  {
+   "word": "Motorroller",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "台灣口語的機車多半就是速克達，保留機車對學習者較直接，A 的兩個意思都對"
+  },
+  {
+   "word": "Motorroller",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "motor scooter 排除沒有馬達的滑板車"
+  },
+  {
+   "word": "nebenan",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "nebenan 指隔壁，在旁邊太泛"
+  },
+  {
+   "word": "nirgends",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "補上提示的哪裡都不，兩個提示都收進"
+  },
+  {
+   "word": "Note",
+   "path": "senses[1].note",
+   "type": "note_bad",
+   "action": "apply",
+   "reason": "說明音符與樂譜的單複數用法，正確且有用"
+  },
+  {
+   "word": "Nudel",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "apply",
+   "reason": "🍝 是一盤義大利麵，容易聯想成整道料理，不專指麵條"
+  },
+  {
+   "word": "online",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "連線容易被理解成連線的動作，在線上、透過網路較貼切"
+  },
+  {
+   "word": "Pflanze",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "apply",
+   "reason": "🌱 是幼苗，常表示發芽或成長，不專指植物"
+  },
+  {
+   "word": "pro",
+   "path": "senses[0].case",
+   "type": "case_wrong",
+   "action": "skip",
+   "reason": "Duden 定 pro 為接 Akk 的介系詞，與格只是少見的變體，不宜列為雙格"
+  },
+  {
+   "word": "pro",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "skip",
+   "reason": "與不採用的雙格搭配；A 的「多不加冠詞」說明對學習者較有用"
+  },
+  {
+   "word": "Programm",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "節目、程式、計畫都是預先排定的內容，意思相關、形態相同，依規則放同一個義項"
+  },
+  {
+   "word": "Rad",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "腳踏車義由輪子而來（Fahrrad 的簡稱），意思相關、形態相同，A 已用 note 說明"
+  },
+  {
+   "word": "Reinigung",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "乾洗店是做清潔的地方，意思相關、形態相同，依規則放同一個義項"
+  },
+  {
+   "word": "Rind",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "牛肉義只是物質名詞用法，名詞本身的複數仍是 Rinder，不需另立 plural null 的義項；維持 A 的單一義項並符合鎖定的 plural"
+  },
+  {
+   "word": "Rind",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "skip",
+   "reason": "cow 是最直觀的圖片主體，domestic cattle 反而較生硬"
+  },
+  {
+   "word": "Rind",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "skip",
+   "reason": "🐄 是牛最通用的圖示，意思明確，保留"
+  }
+ ],
+ "extra": [],
+ "doubt_views": [
+  {
+   "id": "d001",
+   "view": "disagree",
+   "reason": "Mineralwässer 只是指不同種類的專業用法（Sortenplural），日常與學習者層級幾乎只用單數，鎖定 sg_only 合理"
+  }
+ ],
+ "warn_views": [
+  {
+   "id": "w001",
+   "view": "accept",
+   "reason": "hängen 不及物（hing, hat gehangen）與及物（hängte, hat gehängt）形態不同，依規則拆義項，第一義項符合鎖定值"
+  },
+  {
+   "id": "w002",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w004",
+   "view": "accept",
+   "reason": "Messe 的展覽會與彌撒意思無關，依規則拆義項"
+  },
+  {
+   "id": "w005",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w006",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w008",
+   "view": "accept",
+   "reason": "Note 的成績與音符意思無關，依規則拆義項"
+  },
+  {
+   "id": "w009",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w010",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w011",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w012",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w013",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項，plural 符合鎖定值"
+  }
+ ]
+}
