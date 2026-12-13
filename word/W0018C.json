@@ -1,0 +1,442 @@
+{
+ "p_check_id": "edc1f86d8a0b2209",
+ "decisions": [
+  {
+   "word": "Weißbier",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "apply",
+   "reason": "複合字字面與實際義不同，補字面說明"
+  },
+  {
+   "word": "welche",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "「一些」的不定代名詞用法與疑問「哪個」意思不同，可另立 pron. 義項"
+  },
+  {
+   "word": "Wendung",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "同意拆分，但「語句」不貼切，改用 extra 寫整個義項陣列"
+  },
+  {
+   "word": "Werkstatt",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：工作坊在台灣多指課程，工坊符合提示"
+  },
+  {
+   "word": "Werkstatt",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "repair shop 較明確"
+  },
+  {
+   "word": "wie oft",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "多久一次、幾次較自然"
+  },
+  {
+   "word": "wieder",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "zh_hints 有「再；又；回來」，保留 A 以收齊提示"
+  },
+  {
+   "word": "wieder",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "skip",
+   "reason": "zh 保留「回來」，note 維持 A"
+  },
+  {
+   "word": "Wiener Schnitzel",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "Wiener Schnitzel 依定義為小牛肉"
+  },
+  {
+   "word": "Winter",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "skip",
+   "reason": "冬天可畫成雪景，保留 A 的 image_query"
+  },
+  {
+   "word": "wirklich",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "zh_hints 有「真的」，保留 A"
+  },
+  {
+   "word": "wischen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "擦與滑螢幕都是抹過表面的動作，意思相關、形態相同，維持一個義項"
+  },
+  {
+   "word": "Wohngemeinschaft",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「合租公寓」是台灣常見譯法，B 的譯法不自然"
+  },
+  {
+   "word": "Wohnmobil",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "motorhome 涵蓋範圍較合適"
+  },
+  {
+   "word": "Wohnraum",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "Wohnraum 的「起居室」義有複數，與 given 相符；不拆"
+  },
+  {
+   "word": "Wohnungsanzeige",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "B 的「找房廣告」語意含糊，維持 A"
+  },
+  {
+   "word": "wolkenlos",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "wolkenlos 強調無雲"
+  },
+  {
+   "word": "Wunsch",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "請求比要求貼切，祝願符合提示"
+  },
+  {
+   "word": "würfeln",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "擲骰子與切丁意思無關，可分立"
+  },
+  {
+   "word": "würfeln",
+   "path": "topics",
+   "type": "topics_bad",
+   "action": "apply",
+   "reason": "切丁屬飲食"
+  },
+  {
+   "word": "zählen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "B 的拆法漏收提示的「計算」「重要」，維持 A"
+  },
+  {
+   "word": "Zahlenschlange",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "uncertain 一律 skip"
+  },
+  {
+   "word": "zeichnen",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "zh_hints 有「繪製」，保留 A"
+  },
+  {
+   "word": "Zeitpunkt",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "zh_hints 有「時間點；時刻」，保留 A"
+  },
+  {
+   "word": "zelten",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "A 已收「露營」與住帳篷之義，維持 A"
+  },
+  {
+   "word": "zerschneiden",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "B 的譯法不自然，維持 A"
+  },
+  {
+   "word": "zerschneiden",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "cutting into pieces 較貼近字義"
+  },
+  {
+   "word": "ziemlich",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "差不多不是 ziemlich 的常用義"
+  },
+  {
+   "word": "zu Fuß",
+   "path": "senses",
+   "type": "pos_wrong",
+   "action": "apply",
+   "reason": "不變化的固定用語標 phr."
+  },
+  {
+   "word": "zu zweit",
+   "path": "senses",
+   "type": "pos_wrong",
+   "action": "apply",
+   "reason": "不變化的固定用語標 phr."
+  },
+  {
+   "word": "Zürcher Geschnetzeltes",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "補出小牛肉"
+  },
+  {
+   "word": "zurückfahren",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "減縮產量的用法超出 B1 程度，維持 A"
+  },
+  {
+   "word": "zurückrufen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "三義都屬「叫回」相關、形態相同，維持 A 一個義項"
+  },
+  {
+   "word": "zusagen",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "zh_hints 有「應允」，保留 A"
+  },
+  {
+   "word": "zusammengehören",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同屬一組、彼此相配較自然"
+  },
+  {
+   "word": "ändern",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "zh_hints 有「更改」，保留 A"
+  },
+  {
+   "word": "ändern",
+   "path": "senses[1].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "變化與有所改變重複，合成一個"
+  },
+  {
+   "word": "anders",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "zh_hints 有「另外」，保留 A"
+  },
+  {
+   "word": "Anzug",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "tailored suit 不限場合"
+  },
+  {
+   "word": "ärgern",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "zh_hints 有「惹惱」，保留 A"
+  },
+  {
+   "word": "ärgern",
+   "path": "senses[1].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "zh_hints 有「生氣；惱怒」，保留 A"
+  },
+  {
+   "word": "auf jeden Fall",
+   "path": "senses",
+   "type": "pos_wrong",
+   "action": "apply",
+   "reason": "不變化的固定用語標 phr."
+  },
+  {
+   "word": "auf keinen Fall",
+   "path": "senses",
+   "type": "pos_wrong",
+   "action": "apply",
+   "reason": "不變化的固定用語標 phr."
+  },
+  {
+   "word": "aufmachen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "sich aufmachen 動身需 refl，另立義項"
+  }
+ ],
+ "extra": [
+  {
+   "word": "Wendung",
+   "path": "senses",
+   "value": [
+    {
+     "pos": "n.",
+     "zh": [
+      "轉折",
+      "轉變"
+     ],
+     "gender": [
+      "f"
+     ],
+     "plural": "Wendungen"
+    },
+    {
+     "pos": "n.",
+     "zh": [
+      "說法",
+      "慣用語"
+     ],
+     "gender": [
+      "f"
+     ],
+     "plural": "Wendungen"
+    }
+   ],
+   "reason": "情勢的轉折與語言上的說法意思無關，分立義項"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": [
+  {
+   "id": "w001",
+   "view": "accept",
+   "reason": "不定代名詞「一些」與疑問限定詞「哪個」意思不同，屬可拆的例外"
+  },
+  {
+   "id": "w002",
+   "view": "accept",
+   "reason": "sich an jn. wenden 多用 wandte、gewandt，形態不同而拆；第一義符合 given"
+  },
+  {
+   "id": "w003",
+   "view": "accept",
+   "reason": "轉折與說法意思無關，依拆分條件分立"
+  },
+  {
+   "id": "w004",
+   "view": "fix",
+   "reason": "skip B 的拆分，F 維持一個義項"
+  },
+  {
+   "id": "w005",
+   "view": "accept",
+   "reason": "wohl 的形容詞用法罕見，超出 B1 程度"
+  },
+  {
+   "id": "w006",
+   "view": "fix",
+   "reason": "skip B 的拆分，F 的 plural 與 given 相同"
+  },
+  {
+   "id": "w007",
+   "view": "accept",
+   "reason": "擲骰子與切丁意思無關"
+  },
+  {
+   "id": "w008",
+   "view": "fix",
+   "reason": "skip B 的拆分，F 維持 A 的兩個義項"
+  },
+  {
+   "id": "w009",
+   "view": "accept",
+   "reason": "搬家用 ist gezogen，完成式助動詞不同而拆，規則明列"
+  },
+  {
+   "id": "w010",
+   "view": "accept",
+   "reason": "es zieht 有穿堂風與拉意思無關"
+  },
+  {
+   "id": "w011",
+   "view": "accept",
+   "reason": "zu Fuß 是不變化的固定用語，依規則標 phr."
+  },
+  {
+   "id": "w012",
+   "view": "accept",
+   "reason": "zu zweit 是不變化的固定用語，依規則標 phr."
+  },
+  {
+   "id": "w013",
+   "view": "fix",
+   "reason": "skip B 的拆分，F 維持一個義項"
+  },
+  {
+   "id": "w014",
+   "view": "fix",
+   "reason": "skip B 的拆分，F 維持一個義項"
+  },
+  {
+   "id": "w015",
+   "view": "accept",
+   "reason": "拋給與用力關上意思無關"
+  },
+  {
+   "id": "w016",
+   "view": "accept",
+   "reason": "文章與冠詞意思無關"
+  },
+  {
+   "id": "w017",
+   "view": "accept",
+   "reason": "商品與文章意思無關"
+  },
+  {
+   "id": "w018",
+   "view": "accept",
+   "reason": "auf jeden Fall 是不變化的固定用語，依規則標 phr."
+  },
+  {
+   "id": "w019",
+   "view": "accept",
+   "reason": "auf keinen Fall 是不變化的固定用語，依規則標 phr."
+  }
+ ]
+}
