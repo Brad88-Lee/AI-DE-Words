@@ -1,0 +1,249 @@
+{
+ "p_check_id": "e7d9622268203aa1",
+ "decisions": [
+  {
+   "word": "viel sprechen",
+   "path": "topics",
+   "type": "topics_bad",
+   "action": "apply",
+   "reason": "同意：詞組只描述行為，不一定涉及性格"
+  },
+  {
+   "word": "vielseitig",
+   "path": "senses[0].zh",
+   "type": "zh_missing",
+   "action": "apply",
+   "reason": "同意：補上形容器具、材料的用途廣泛"
+  },
+  {
+   "word": "Vokabelkärtchen",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意：加 vocabulary 才指到單字卡"
+  },
+  {
+   "word": "Vollkornnudel",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：Vollkorn 是全穀，不限小麥"
+  },
+  {
+   "word": "Vollkornnudel",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意：與改後的「全穀麵條」一致"
+  },
+  {
+   "word": "Vollpension",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：去掉括號，說法更直接"
+  },
+  {
+   "word": "voneinander",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「從對方」單獨保留失去「互相」的意思；改用 extra 只留「從彼此」"
+  },
+  {
+   "word": "voneinander",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "apply",
+   "reason": "同意：補常見搭配，避免直譯誤解"
+  },
+  {
+   "word": "wachsen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "「上蠟」的 wachsen 少見，超出 A2～B1 常用範圍；原本的義項也不必改"
+  },
+  {
+   "word": "wachsen",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "apply",
+   "reason": "同意：🌱 也常聯想到幼苗、園藝"
+  },
+  {
+   "word": "Walken",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意：Walken 不限北歐式健走"
+  },
+  {
+   "word": "walken",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意：與名詞 Walken 一致"
+  },
+  {
+   "word": "Wanderung",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "apply",
+   "reason": "同意：🥾 也會聯想到靴子、登山裝備"
+  },
+  {
+   "word": "Wechselgeld",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：補上店家備用找零的錢"
+  },
+  {
+   "word": "weggehen",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：「離開」已涵蓋「走開」，不放換個說法的同義詞"
+  },
+  {
+   "word": "Weihnachtsgruß",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意：聖誕卡只是祝福的一種形式"
+  },
+  {
+   "word": "Werkzeug",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "apply",
+   "reason": "同意：🛠️ 也常表示修理、維護"
+  },
+  {
+   "word": "wiegen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "「搖晃」的 wiegen 是少用的弱變化同形詞，超出 B1 常用範圍；改用 extra 只把「稱重」改成「秤重」"
+  },
+  {
+   "word": "wiegen",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "skip",
+   "reason": "weighing scale 的磅秤圖片最能直接表示秤重，不必改"
+  },
+  {
+   "word": "wirtschaftlich",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：「經濟方面的」不可比較、「划算的」可比較，形態不同要拆"
+  },
+  {
+   "word": "wovon",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：問出發地點用 woher，wovon 是來源或依靠的事物"
+  },
+  {
+   "word": "Yoga",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "apply",
+   "reason": "同意：🧘 也常指冥想、靜坐"
+  },
+  {
+   "word": "Zeitungsmeldung",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：Meldung 是簡短的消息報導"
+  },
+  {
+   "word": "Zugangsdaten",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：帳號密碼只是登入資料的例子"
+  },
+  {
+   "word": "zugeben",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：「承認」與烹調的「加入（材料）」意思無關，可拆成兩個義項"
+  },
+  {
+   "word": "Zukunftsfrage",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：「關乎未來的議題」較貼切"
+  }
+ ],
+ "extra": [
+  {
+   "word": "voneinander",
+   "path": "senses[0].zh",
+   "value": [
+    "從彼此"
+   ],
+   "reason": "「從彼此」與「從對方」只是換個說法，保留表示互相的「從彼此」"
+  },
+  {
+   "word": "wiegen",
+   "path": "senses",
+   "value": [
+    {
+     "pos": "v.",
+     "zh": [
+      "秤重",
+      "重（多少）"
+     ],
+     "forms": {
+      "pres3": "wiegt",
+      "pret": "wog",
+      "perf": "hat gewogen"
+     }
+    }
+   ],
+   "reason": "秤量重量的正字是「秤」；不拆出少用的「搖晃」義（回應 w004）"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": [
+  {
+   "id": "w001",
+   "view": "accept",
+   "reason": "「介紹」與「想像」意思無關，可分成不同義項"
+  },
+  {
+   "id": "w002",
+   "view": "accept",
+   "reason": "「演出、場次」與「介紹」意思無關，可分成不同義項"
+  },
+  {
+   "id": "w003",
+   "view": "accept",
+   "reason": "「工廠」與「作品」意思無關，可分成不同義項"
+  },
+  {
+   "id": "w004",
+   "view": "fix",
+   "reason": "skip B 的拆分，用 extra 只留符合 given 的秤重義項"
+  },
+  {
+   "id": "w005",
+   "view": "accept",
+   "reason": "「經濟」無複數、「餐館」有複數 Wirtschaften，形態與意思都不同，拆分正確"
+  },
+  {
+   "id": "w006",
+   "view": "accept",
+   "reason": "「承認」與烹調的「加入（材料）」意思無關，可分成不同義項"
+  }
+ ]
+}
