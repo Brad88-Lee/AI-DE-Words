@@ -1,0 +1,290 @@
+{
+"p_check_id": "cf769d92d20631e2",
+"decisions": [
+{
+"word": "Profilname",
+"path": "senses[0].zh",
+"type": "zh_unclear",
+"action": "apply",
+"reason": "同意：Profilname 是個人檔案名稱，使用者名稱是 Benutzername"
+},
+{
+"word": "Prüfungszimmer",
+"path": "senses[0].zh",
+"type": "zh_unclear",
+"action": "skip",
+"reason": "「考試用的房間」不比考場自然，維持 A"
+},
+{
+"word": "Public Relations",
+"path": "senses[0].zh",
+"type": "zh_unclear",
+"action": "apply",
+"reason": "同意：公共關係與公關重複，保留常用的簡稱"
+},
+{
+"word": "Punkt",
+"path": "senses[0].zh",
+"type": "zh_unclear",
+"action": "apply",
+"reason": "同意：計分時是一分，「分（計分單位）」較清楚"
+},
+{
+"word": "Puppe",
+"path": "senses[0].zh",
+"type": "zh_unclear",
+"action": "apply",
+"reason": "同意：娃娃與玩偶重複"
+},
+{
+"word": "putzen",
+"path": "senses[0].zh",
+"type": "zh_unclear",
+"action": "skip",
+"reason": "zh_hints 有打掃，刪掉會漏收提示，維持 A"
+},
+{
+"word": "raten",
+"path": "senses",
+"type": "sense_structure",
+"action": "apply",
+"reason": "同意：建議義要接與格（+ Dat），形態不同所以拆義項"
+},
+{
+"word": "Ratgeber",
+"path": "senses",
+"type": "sense_structure",
+"action": "apply",
+"reason": "同意：人物義有陰性形，書籍義沒有，拆成兩個義項"
+},
+{
+"word": "Ratgebertext",
+"path": "senses[0].zh",
+"type": "zh_unclear",
+"action": "apply",
+"reason": "同意：兩個譯詞重複，直述用途較清楚"
+},
+{
+"word": "reden",
+"path": "senses[0].gov",
+"type": "gov_wrong",
+"action": "skip",
+"reason": "reden 的說話義不需要介系詞，gov 加在整個義項會誤導；note 已寫 über etwas reden"
+},
+{
+"word": "Regel",
+"path": "senses[0].zh",
+"type": "zh_unclear",
+"action": "skip",
+"reason": "zh_hints 有通則，刪掉會漏收提示，維持 A"
+},
+{
+"word": "Reihe",
+"path": "senses[0].zh",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：輪到某人來自 an der Reihe sein，已寫在 note"
+},
+{
+"word": "reiten",
+"path": "senses[0].zh",
+"type": "zh_unclear",
+"action": "apply",
+"reason": "同意：reiten 指騎馬（或騎其他動物），單寫騎太廣"
+},
+{
+"word": "Rezept",
+"path": "senses",
+"type": "sense_structure",
+"action": "skip",
+"reason": "食譜與處方都指寫明做法或用量的單子，意思相關、形態相同，維持 A 一個義項"
+},
+{
+"word": "Rote Grütze",
+"path": "senses[0].zh",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：Rote Grütze 是用澱粉煮稠的莓果甜點，不是果凍"
+},
+{
+"word": "Rücken",
+"path": "senses[0].zh",
+"type": "zh_unclear",
+"action": "apply",
+"reason": "同意：背與背部重複"
+},
+{
+"word": "rückwärts",
+"path": "senses[0].zh",
+"type": "zh_unclear",
+"action": "skip",
+"reason": "A 的向後、倒退是提示原文，換掉不比較好"
+},
+{
+"word": "rufen",
+"path": "senses[0].zh",
+"type": "zh_unclear",
+"action": "skip",
+"reason": "A 的叫、呼喊是提示原文；「叫（某人）來」太窄，維持 A"
+},
+{
+"word": "Ruhe",
+"path": "senses[0].zh",
+"type": "zh_unclear",
+"action": "skip",
+"reason": "Ruhe 最常用的是安靜（Ruhe bitte!），也是提示，不能刪"
+},
+{
+"word": "rund",
+"path": "senses[1].note",
+"type": "note_bad",
+"action": "apply",
+"reason": "同意：補上數字前的大約用法，較不會混淆"
+},
+{
+"word": "Sahne",
+"path": "image_query",
+"type": "image_query_bad",
+"action": "skip",
+"reason": "liquid cream 的圖片不易辨認，whipped cream 是最常見的樣子，維持 A"
+},
+{
+"word": "Schauspielkunst",
+"path": "senses[0].zh",
+"type": "zh_unclear",
+"action": "apply",
+"reason": "同意：表演藝術涵蓋太廣，Schauspielkunst 指演戲的藝術"
+},
+{
+"word": "Schinkenbrot",
+"path": "senses[0].zh",
+"type": "zh_unclear",
+"action": "apply",
+"reason": "同意：Schinkenbrot 通常是鋪火腿的麵包片"
+},
+{
+"word": "Schinkenbrot",
+"path": "emoji",
+"type": "emoji_bad",
+"action": "apply",
+"reason": "同意：🥪 是三明治，不能代表單片麵包鋪火腿"
+},
+{
+"word": "Schinkenbrot",
+"path": "image_query",
+"type": "image_query_bad",
+"action": "apply",
+"reason": "同意：ham on bread 較符合單片麵包鋪火腿"
+},
+{
+"word": "Schlafraum",
+"path": "image_query",
+"type": "image_query_bad",
+"action": "skip",
+"reason": "Schlafraum 常指團體寢室，dormitory room 已經貼切"
+},
+{
+"word": "schneien",
+"path": "senses[0].note",
+"type": "note_bad",
+"action": "apply",
+"reason": "同意：原註會讓人以為不能用其他時態"
+},
+{
+"word": "schnell fahren",
+"path": "senses[0].zh",
+"type": "zh_unclear",
+"action": "apply",
+"reason": "同意：fahren 也可指騎車，開快車帶有超速含意"
+},
+{
+"word": "Schnupfen",
+"path": "senses[0].zh",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "Schnupfen 是傷風／流鼻涕，鼻炎太醫學；感冒是提示，維持 A"
+},
+{
+"word": "Schreibtraining",
+"path": "senses[0].zh",
+"type": "zh_unclear",
+"action": "apply",
+"reason": "同意：寫作練習與寫作訓練重複"
+},
+{
+"word": "segeln",
+"path": "senses[0].zh",
+"type": "zh_unclear",
+"action": "apply",
+"reason": "同意：航行太廣，segeln 要有帆"
+},
+{
+"word": "Sekt",
+"path": "emoji",
+"type": "emoji_bad",
+"action": "skip",
+"reason": "Sekt 就是德國氣泡酒，🍾 開瓶氣泡酒正好代表，維持 A"
+},
+{
+"word": "selbst",
+"path": "senses[0].zh",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "親自是提示，且 selbst 常譯親自，維持 A"
+},
+{
+"word": "selbst",
+"path": "senses[0].note",
+"type": "note_bad",
+"action": "skip",
+"reason": "上一筆已 skip，A 的 note 已足夠"
+},
+{
+"word": "Silvester",
+"path": "senses[0].zh",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：台灣的除夕指農曆年前一天，Silvester 是國曆 12 月 31 日"
+}
+],
+"extra": [],
+"doubt_views": [
+{
+"id": "d001",
+"view": "agree",
+"reason": "Duden 收 die Rösti（陰性），瑞士常用單數指一份薯餅，不是僅有複數"
+}
+],
+"warn_views": [
+{
+"id": "w002",
+"view": "fix",
+"reason": "skip B 拆義項的建議，F 維持 A 的單一義項"
+},
+{
+"id": "w003",
+"view": "accept",
+"reason": "搖滾樂義沒有複數，形態不同，拆義項正確；裙子義符合 given"
+},
+{
+"id": "w004",
+"view": "accept",
+"reason": "騷莎舞／音樂是陽性、無複數，與莎莎醬性別不同，拆義項正確"
+},
+{
+"id": "w006",
+"view": "accept",
+"reason": "城堡與鎖意思無關，照規則拆成兩個義項"
+},
+{
+"id": "w007",
+"view": "accept",
+"reason": "Seht mal 是固定的命令式用語，不再變化，標 phr. 符合多字詞條規則"
+},
+{
+"id": "w008",
+"view": "accept",
+"reason": "Duden 把 selbst 分成指示代名詞與副詞（甚至），沒有獨立的 part. 用法"
+}
+]
+}
