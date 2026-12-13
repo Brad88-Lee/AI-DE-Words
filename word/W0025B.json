@@ -1,0 +1,502 @@
+{
+  "batch": "W0025",
+  "checked": 100,
+  "reviewed": [
+    "feucht",
+    "Feuerwehr",
+    "Filiale",
+    "Filmmuseum",
+    "Filmteam",
+    "Fingerabdruck",
+    "Firmenberater",
+    "Firmengeschichte",
+    "Firmengründung",
+    "Firmenjubiläum",
+    "Fitness- und Ernährungsplan",
+    "Fitnessplan",
+    "Fitnessraum",
+    "Fitnesstraining",
+    "Fitnesstraining machen",
+    "flexibel",
+    "Fließband",
+    "Folge",
+    "Fortgeschrittene",
+    "Forumstext",
+    "Fotoworkshop",
+    "freiberuflich",
+    "Friedhof",
+    "Frischkäse",
+    "Frosch",
+    "Frost",
+    "Früchtetee",
+    "Frühstücks-Café",
+    "Frühstückskarte",
+    "Frühstücksraum",
+    "Fußballbild",
+    "Fußballbilder sammeln",
+    "Fußmatte",
+    "Gartenarbeit",
+    "Gärtner",
+    "Gästebuch",
+    "Gaststätte",
+    "Gebirge",
+    "gebrauchen",
+    "Gebrauchsanweisung",
+    "Gebrauchsgegenstand",
+    "Geburt",
+    "Gegend",
+    "Gegenwart",
+    "Geldbeutel",
+    "Geldschein",
+    "Gemeinsamkeit",
+    "Gemeinschaft",
+    "Gemüsesuppe",
+    "Geräusch",
+    "Geruch",
+    "Gesamtschule",
+    "Geschäftsidee",
+    "Geschäftsleute",
+    "Geschenkpapier",
+    "Geschichten erzählen",
+    "Geschichten-Lotterie",
+    "Geschlecht",
+    "Geschmackssache",
+    "Gesichtscreme",
+    "Gesprächsausschnitt",
+    "gesundheitlich",
+    "Gesundheitskarte",
+    "Getränkeverpackung",
+    "Getreide",
+    "Getreideprodukt",
+    "Gewichtheben",
+    "Gewohnheit",
+    "Gläschen",
+    "Glastür",
+    "Glühbirne",
+    "Golf",
+    "Grafik",
+    "Gramm",
+    "Grenze",
+    "großartig",
+    "Großstadt-Fan",
+    "Grundschule",
+    "Gummiband",
+    "Gurkenkönig",
+    "Gymnasium",
+    "Gymnastik",
+    "Gymnastik machen",
+    "Hagel",
+    "Hähnchenbrust",
+    "Hälfte",
+    "Hammer",
+    "Handball",
+    "Handschuh",
+    "haptisch",
+    "häufig",
+    "Hauptdarsteller",
+    "Hauptrolle",
+    "Hauptschule",
+    "Hauptstadtwetter",
+    "Hausarzt",
+    "Haushaltshilfe",
+    "Hebamme",
+    "heimlich",
+    "hellgrün"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Feuerwehr",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "圖示也常直接指消防車，詞條首義是負責消防工作的隊伍"
+    },
+    {
+      "word": "Feuerwehr",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "team of firefighters",
+      "reason": "把圖片主體具體寫成消防人員團隊，可避免只呈現一輛消防車"
+    },
+    {
+      "word": "Firmengründung",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "公司設立"
+      ],
+      "reason": "公司設立較清楚地指稱建立公司的程序或事件，原譯較像動詞片語"
+    },
+    {
+      "word": "Firmenjubiläum",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "公司成立週年紀念"
+      ],
+      "reason": "台灣的週年慶也常指零售促銷，Firmenjubiläum 是公司成立的週年紀念"
+    },
+    {
+      "word": "Fitnesstraining machen",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "person exercising",
+      "reason": "workout 也可呈現器材或課表，詞條指實際做健身訓練的動作"
+    },
+    {
+      "word": "Fließband",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "輸送帶",
+        "流水作業線"
+      ],
+      "reason": "原詞先指會移動的帶狀設備，生產線則還包括未使用輸送帶的生產方式"
+    },
+    {
+      "word": "Fließband",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "medium",
+      "fix": "conveyor belt",
+      "reason": "assembly line 指整條裝配線，首義的具體主體是輸送帶"
+    },
+    {
+      "word": "Folge",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "結果"
+      ],
+      "reason": "後續可以泛指接下來的行動，這裡的 Folge 指由某件事造成的結果"
+    },
+    {
+      "word": "Frischkäse",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "未熟成的鮮乳酪"
+      ],
+      "reason": "奶油乳酪是 Frischkäse 的一種，原詞也包括茅屋乳酪等其他未熟成的乳酪"
+    },
+    {
+      "word": "Frischkäse",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "medium",
+      "fix": "fresh cheese varieties",
+      "reason": "cream cheese 只能代表奶油乳酪，首義涵蓋多種鮮乳酪"
+    },
+    {
+      "word": "Frost",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "霜凍",
+        "冰點以下的低溫"
+      ],
+      "reason": "Frost 可指剛低於冰點的氣溫，嚴寒容易讓人以為一定是極低溫"
+    },
+    {
+      "word": "Fußballbild",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "足球主題的收藏圖片"
+      ],
+      "reason": "Fußballbild 可是貼紙或圖卡，僅憑詞條無法把形式限定為球員卡"
+    },
+    {
+      "word": "Fußballbild",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "soccer collectible pictures",
+      "reason": "soccer trading card 只會呈現交易卡，收藏圖片也可能做成貼紙"
+    },
+    {
+      "word": "Fußballbilder sammeln",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "收集足球圖片"
+      ],
+      "reason": "原譯自行把所收集的物品限於球員卡，詞條也可用於收集足球貼紙或其他足球圖片"
+    },
+    {
+      "word": "Fußballbilder sammeln",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "collecting soccer pictures",
+      "reason": "collecting soccer cards 限定了圖片的載體，原詞沒有指明必為卡片"
+    },
+    {
+      "word": "Gaststätte",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "restaurant interior",
+      "reason": "tavern 容易呈現以飲酒為主的酒館，首義泛指餐館"
+    },
+    {
+      "word": "Gebirge",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "圖示也常表示單座雪山，Gebirge 泛指山系或山區"
+    },
+    {
+      "word": "Gegenwart",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "現今"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "在場"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null,
+          "note": "in Gegenwart von jemandem 指某人在場時"
+        }
+      ],
+      "reason": "時間上的現在與某人在場的用法不同，應各立義項"
+    },
+    {
+      "word": "Geschäftsidee",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "商業點子"
+      ],
+      "reason": "已成立的企業也可以有新的商業點子，創業點子容易把語境限於新創公司"
+    },
+    {
+      "word": "Geschenkpapier",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "gift wrapping paper",
+      "reason": "wrapping paper 也可用於一般物品包裝，詞條特指包禮物用的紙"
+    },
+    {
+      "word": "Geschichten-Lotterie",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "uncertain",
+      "fix": null,
+      "reason": "缺少該教材活動的操作說明，無法確認抽籤決定的是整個故事還是故事元素"
+    },
+    {
+      "word": "Geschlecht",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "low",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "性別"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Geschlechter"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "文法性別"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Geschlechter"
+        }
+      ],
+      "reason": "生物或社會的性別與文法上名詞的性別分類是不同的用法"
+    },
+    {
+      "word": "Glühbirne",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "白熾燈泡"
+      ],
+      "reason": "Glühbirne 的本義是靠燈絲發光的燈泡，泛稱燈泡也包括其他照明技術"
+    },
+    {
+      "word": "Glühbirne",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "incandescent light bulb",
+      "reason": "light bulb 可能呈現其他類型的燈泡，圖片應呈現內有燈絲的白熾燈泡"
+    },
+    {
+      "word": "Grafik",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "圖表",
+            "圖像"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Grafiken"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "版畫作品"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Grafiken",
+          "note": "在藝術語境可指版畫等以圖像呈現的作品"
+        }
+      ],
+      "reason": "資訊圖表與版畫等藝術作品是不同的用法，平面設計則是較廣的工作領域"
+    },
+    {
+      "word": "großartig",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "很棒的"
+      ],
+      "reason": "很棒的與了不起的在這個義項都是相同的正面評價"
+    },
+    {
+      "word": "Gurkenkönig",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "見於奧地利兒童小說《Wir pfeifen auf den Gurkenkönig》",
+      "reason": "可以確認小說書名中有這個詞，但缺少證據可斷定詞是從該小說而來"
+    },
+    {
+      "word": "Gymnastik machen",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "doing gymnastic exercises",
+      "reason": "doing exercises 涵蓋各類運動，詞條具體指做體操或健身操"
+    },
+    {
+      "word": "Hammer",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "鎚子"
+      ],
+      "reason": "Hammer 也包括木鎚與橡膠鎚，鐵鎚把工具的材質限得太窄"
+    },
+    {
+      "word": "Handball",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "handball match",
+      "reason": "handball 也可呈現球具，首義則是手球運動"
+    },
+    {
+      "word": "häufig",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "頻繁的"
+      ],
+      "reason": "經常的與頻繁的重複表達高頻率"
+    },
+    {
+      "word": "Hauptdarsteller",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "主要演員"
+      ],
+      "reason": "Hauptdarsteller 指演出的人，主角通常是劇情中的主要角色"
+    },
+    {
+      "word": "Hauptschule",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "職業預備型中學"
+      ],
+      "reason": "普通中學容易讓台灣學習者以為泛指一般中學，原詞是德國特定的中學類型"
+    },
+    {
+      "word": "Hebamme",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "助產師"
+      ],
+      "reason": "助產師是台灣現行常用的專業稱呼"
+    },
+    {
+      "word": "heimlich",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "秘密進行的"
+      ],
+      "reason": "偷偷地用於修飾動作，形容詞義宜用可修飾名詞的秘密進行的"
+    },
+    {
+      "word": "heimlich",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "修飾動詞時可譯成偷偷地，如 heimlich rauchen",
+      "reason": "補上副詞式用法可保留原提示的偷偷地，並說明它在句中的作用"
+    }
+  ]
+}
