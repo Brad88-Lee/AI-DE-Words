@@ -1,0 +1,449 @@
+{
+ "tool": "de_pcheck",
+ "ok": true,
+ "p_check_id": "ea32404dcd18e52b",
+ "round": "W0022",
+ "errors": [],
+ "warns": [
+  {
+   "rule": "W6a",
+   "word": "wählen",
+   "seq": 2108,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w001"
+  },
+  {
+   "rule": "W1",
+   "word": "Wettbewerb",
+   "seq": 2122,
+   "path": "senses[1]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w002"
+  },
+  {
+   "rule": "W6a",
+   "word": "abnehmen",
+   "seq": 2135,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w003"
+  },
+  {
+   "rule": "W6a",
+   "word": "abnehmen",
+   "seq": 2135,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w004"
+  },
+  {
+   "rule": "W6a",
+   "word": "Absatz",
+   "seq": 2136,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w005"
+  },
+  {
+   "rule": "W1",
+   "word": "Absatz",
+   "seq": 2136,
+   "path": "senses[2]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w006"
+  },
+  {
+   "rule": "W6d",
+   "word": "all",
+   "seq": 2147,
+   "path": "senses",
+   "msg": "hints.pos 的 pron. 沒有出現在任何義項",
+   "respond": true,
+   "id": "w007"
+  },
+  {
+   "rule": "W6a",
+   "word": "ausdrücken",
+   "seq": 2188,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w008"
+  },
+  {
+   "rule": "W6a",
+   "word": "ausfallen",
+   "seq": 2189,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w009"
+  },
+  {
+   "rule": "W6a",
+   "word": "ausfallen",
+   "seq": 2189,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w010"
+  },
+  {
+   "rule": "W6a",
+   "word": "ausfallen",
+   "seq": 2189,
+   "path": "senses[3]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w011"
+  },
+  {
+   "rule": "W6a",
+   "word": "Ausschnitt",
+   "seq": 2194,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w012"
+  }
+ ],
+ "doubts": [
+  {
+   "id": "d001",
+   "word": "Alzheimer",
+   "seq": 2153,
+   "path": "given.gender",
+   "given": [
+    "n"
+   ],
+   "suggest": [
+    "m"
+   ],
+   "respond": true,
+   "from": [
+    {
+     "by": "A",
+     "reason": "Duden 列為 der Alzheimer（Alzheimerkrankheit 的簡稱），陽性",
+     "suggest": [
+      "m"
+     ]
+    },
+    {
+     "by": "B",
+     "reason": "疾病簡稱的常用詞形是陽性的 der Alzheimer，鎖定值只列了中性",
+     "suggest": [
+      "m"
+     ]
+    }
+   ]
+  }
+ ],
+ "issues": {
+  "counts": {
+   "applied": 33,
+   "given": 1,
+   "uncertain": 1
+  },
+  "attention": []
+ },
+ "unsure": [
+  {
+   "word": "Auswahlkasten",
+   "path": "senses[0].zh",
+   "reason": "教材用語，指練習中供選字的框，中文譯法沒把握"
+  },
+  {
+   "word": "ausgezeichnet",
+   "path": "senses[0].comp",
+   "reason": "Duden 通常不比較，故填 null"
+  },
+  {
+   "word": "Aus-alt-mach-neu-Markt",
+   "path": "senses[0].zh",
+   "reason": "教材自創詞，譯法沒把握"
+  }
+ ],
+ "hints_dropped": [],
+ "p_report": {
+  "tool": "de_check_word",
+  "rules_version": 2,
+  "round": "W0022",
+  "stage": "P",
+  "attempt": 1,
+  "expected": 100,
+  "got": 100,
+  "gate": "REPORT",
+  "counts": {
+   "ERROR": 0,
+   "WARN": 12,
+   "INFO": 13,
+   "respond": 12
+  },
+  "signature": "none",
+  "truncated": false,
+  "missing_ratio": 0.0,
+  "parse": {
+   "whole_ok": true,
+   "cut_tail": false,
+   "syntax_errors": 0
+  },
+  "errors": [],
+  "warns": [
+   {
+    "rule": "W6a",
+    "word": "wählen",
+    "seq": 2108,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Wettbewerb",
+    "seq": 2122,
+    "path": "senses[1]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "abnehmen",
+    "seq": 2135,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "abnehmen",
+    "seq": 2135,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Absatz",
+    "seq": 2136,
+    "path": "senses[2]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Absatz",
+    "seq": 2136,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6d",
+    "word": "all",
+    "seq": 2147,
+    "path": "senses",
+    "msg": "hints.pos 的 pron. 沒有出現在任何義項",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "ausdrücken",
+    "seq": 2188,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "ausfallen",
+    "seq": 2189,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "ausfallen",
+    "seq": 2189,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "ausfallen",
+    "seq": 2189,
+    "path": "senses[3]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Ausschnitt",
+    "seq": 2194,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   }
+  ],
+  "info": [
+   {
+    "rule": "I2",
+    "word": "wählen",
+    "seq": 2108,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「撥（號）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Webseite",
+    "seq": 2111,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Web」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "weg",
+    "seq": 2115,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「走了」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Wettbewerb",
+    "seq": 2122,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「比賽」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "witzig",
+    "seq": 2124,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「有趣的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "witzig",
+    "seq": 2124,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「好笑的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Zeugnis",
+    "seq": 2128,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「證書」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "zuhören",
+    "seq": 2132,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「聆聽」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Aktentasche",
+    "seq": 2143,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Akte」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Arbeitsvorgang",
+    "seq": 2171,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Vorgang」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "aufschreiben",
+    "seq": 2184,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「記下」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "ausfallen",
+    "seq": 2189,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「掉落」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Austauschprogramm",
+    "seq": 2196,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Austausch」不在字表"
+   }
+  ],
+  "doubts": [],
+  "pending": [],
+  "skipped": [
+   "S12、I3（回報檔，第 ② 段）"
+  ],
+  "stats": {
+   "entries": 100,
+   "error_entries": 0,
+   "senses_avg": 1.19,
+   "meanings_avg": 1.64,
+   "w3_nodata": 2,
+   "bands": [
+    {
+     "from": 1,
+     "to": 25,
+     "got": 25,
+     "errors": 0,
+     "warns": 2
+    },
+    {
+     "from": 26,
+     "to": 50,
+     "got": 25,
+     "errors": 0,
+     "warns": 5
+    },
+    {
+     "from": 51,
+     "to": 75,
+     "got": 25,
+     "errors": 0,
+     "warns": 0
+    },
+    {
+     "from": 76,
+     "to": 100,
+     "got": 25,
+     "errors": 0,
+     "warns": 5
+    }
+   ],
+   "by_rule": {
+    "I1": 4,
+    "I2": 9,
+    "W1": 2,
+    "W6a": 9,
+    "W6d": 1
+   }
+  }
+ },
+ "signature": "none",
+ "f_preview": {
+  "counts": {
+   "ERROR": 0,
+   "WARN": 12,
+   "INFO": 13,
+   "respond": 12
+  },
+  "signature": "none"
+ }
+}
