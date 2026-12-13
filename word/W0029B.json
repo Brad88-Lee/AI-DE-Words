@@ -1,0 +1,437 @@
+{
+  "batch": "W0029",
+  "checked": 100,
+  "reviewed": [
+    "rumänisch",
+    "Rundfunk",
+    "Sachbuch",
+    "Sachen auf dem Flohmarkt verkaufen",
+    "Sachtext",
+    "Salami",
+    "Salzhaff",
+    "Samstagabend",
+    "Sandstraße",
+    "satt",
+    "Satzanfang",
+    "Satzende",
+    "Satzteil",
+    "Schafskäse",
+    "Schal",
+    "Schallplatte",
+    "Schauer",
+    "Schauspielhaus",
+    "Scheibe",
+    "Schein",
+    "Schema",
+    "schick",
+    "Schifffahrt",
+    "Schlaf",
+    "schließlich",
+    "Schlittenfahrt",
+    "schmal",
+    "schmelzen",
+    "Schmuck",
+    "Schneeflocke",
+    "Schreibtisch",
+    "Schreiner",
+    "Schuhkarton",
+    "Schuhsohle",
+    "Schulabschluss",
+    "Schulalltag",
+    "Schulbuch",
+    "Schulbuch-Verlag",
+    "Schüleraustausch",
+    "Schulsachen",
+    "Schulsystem",
+    "Schultyp",
+    "schweigen",
+    "Schweinehund",
+    "Schweizer",
+    "Schwiegersohn",
+    "Schwiegervater",
+    "Second-Hand-Shop",
+    "Segel- und Surf-Schule",
+    "Segelschiff",
+    "Segelsport-Event",
+    "sehenswert",
+    "seitdem",
+    "Sekundarschule",
+    "Sekunde",
+    "Semester",
+    "Semesterferien",
+    "Sender",
+    "Senf",
+    "Serie",
+    "Serviette",
+    "Sicherheitsschloss",
+    "sichern",
+    "sinken",
+    "sinnvoll",
+    "Skateboard",
+    "Skateboard fahren",
+    "Skihase",
+    "Skikurs",
+    "sodass",
+    "Sofa-Landschaft",
+    "Sommerregen",
+    "Sommertag",
+    "Sommertyp",
+    "Sonderzeichen",
+    "sowohl … als auch",
+    "sozial",
+    "sperren",
+    "Spiegel",
+    "Spielanweisung",
+    "Spielfilm",
+    "Spielfilmlänge",
+    "Spirituose",
+    "Sportart",
+    "Sportprofil",
+    "Sporttyp",
+    "Sportverein",
+    "Sprachlernerfahrung",
+    "Sprachlerngeschichte",
+    "Sprachpraxis",
+    "Sprachreise",
+    "stabil",
+    "Stadtbesichtigung",
+    "Stadtbummel",
+    "Stadtrand",
+    "Stadtspaziergang",
+    "Start",
+    "Statement",
+    "Stau",
+    "Steak"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Rundfunk",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "廣播",
+        "廣播事業"
+      ],
+      "reason": "Rundfunk 指廣播或整體廣播事業，個別廣播電台通常叫 Rundfunksender。"
+    },
+    {
+      "word": "Sachtext",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": [
+        "非虛構的實用文本"
+      ],
+      "reason": "Sachtext 涵蓋報導、說明文等以事實為基礎的文本，並不限於說明文這種文體。"
+    },
+    {
+      "word": "Salzhaff",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "uncertain",
+      "fix": null,
+      "reason": "Salzhaff 可指德國波羅的海沿岸的特定潟湖，尚無法確認「鹽灣潟湖」是通行中文地名。"
+    },
+    {
+      "word": "Sandstraße",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "sandy road",
+      "reason": "dirt road 也可能是泥土路，sandy road 才指出這個詞所指的沙質路面。"
+    },
+    {
+      "word": "Schafskäse",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "sheep milk cheese",
+      "reason": "菲達起司只是羊奶起司的一種，也可混入山羊奶。"
+    },
+    {
+      "word": "Schauer",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "陣雨"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Schauer"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "一陣寒顫"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Schauer"
+        }
+      ],
+      "reason": "表示陣雨的 Schauer 和 ein Schauer läuft mir über den Rücken 裡的寒顫是兩個不同意思。"
+    },
+    {
+      "word": "Schein",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "鈔票"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Scheine"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "證明書"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Scheine"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "光"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "假象"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": null
+        }
+      ],
+      "reason": "鈔票、證明書、光與假象各有不同指涉，複數相同或同為單數用法也不能合成同一義項。"
+    },
+    {
+      "word": "Schifffahrt",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "ships underway",
+      "reason": "cargo ship 是貨輪本身，ships underway 可以呈現第一義的航運活動。"
+    },
+    {
+      "word": "Schlittenfahrt",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "雪橇之旅"
+      ],
+      "reason": "Schlittenfahrt 指搭雪橇的一段行程，名詞義用「雪橇之旅」較清楚。"
+    },
+    {
+      "word": "Schulabschluss",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "畢業資格",
+        "學歷"
+      ],
+      "reason": "Schulabschluss 指完成學校教育後取得的資格，畢業文憑這份文件通常叫 Abschlusszeugnis。"
+    },
+    {
+      "word": "Schüleraustausch",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "學生交流",
+        "交換學生計畫"
+      ],
+      "reason": "Schüleraustausch 指校際學生互訪或交換就讀的活動，「學生交換」容易讓人誤解交換的對象。"
+    },
+    {
+      "word": "Schulsystem",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "學校教育體制"
+      ],
+      "reason": "這裡的「學制」與「教育體制」重疊，合成一項更能指明是學校教育的制度。"
+    },
+    {
+      "word": "Schweinehund",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "惰性"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": null,
+          "parts": [
+            "Schwein",
+            "Hund"
+          ],
+          "parts_form": [
+            "Schweine",
+            "hund"
+          ],
+          "note": "用於 der innere Schweinehund，指內心的惰性。字面：豬＋狗。"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "卑鄙小人"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Schweinehunde",
+          "parts": [
+            "Schwein",
+            "Hund"
+          ],
+          "parts_form": [
+            "Schweine",
+            "hund"
+          ],
+          "note": "罵人的用語。字面：豬＋狗。"
+        }
+      ],
+      "reason": "固定說法裡的惰性和直接罵人卑鄙的用法意思不同，罵人的義項也有複數。"
+    },
+    {
+      "word": "Sender",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "電台",
+            "電視頻道"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Sender"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "發射器"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Sender"
+        }
+      ],
+      "reason": "電台或電視頻道是廣播媒體，發射器則是傳送訊號的設備。"
+    },
+    {
+      "word": "sichern",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "保護",
+        "確保",
+        "固定",
+        "備份"
+      ],
+      "reason": "Gepäck sichern 一類常見用法指固定物品以防移動。"
+    },
+    {
+      "word": "Skihase",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "uncertain",
+      "fix": null,
+      "reason": "這個滑雪暱稱的指涉會依地區與語境而變，難以確認是否應限於年輕女性。"
+    },
+    {
+      "word": "sozial",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "社會的",
+        "社會福利的",
+        "關心他人福祉的"
+      ],
+      "reason": "sozial 形容人的態度或行為時，也常表示關心他人或群體的福祉。"
+    },
+    {
+      "word": "sperren",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "封鎖",
+        "停用（帳號）",
+        "凍結（帳戶）",
+        "禁賽"
+      ],
+      "reason": "單寫「禁止」範圍過廣，sperren 在這些用法中指停用或禁止特定對象進入、使用或參賽。"
+    },
+    {
+      "word": "Spirituose",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "🥃 也常用來特指威士忌或泛指杯中的酒，容易把烈酒類別誤認為某種酒。"
+    },
+    {
+      "word": "Sportprofil",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": [
+        "運動專長方向（學校）"
+      ],
+      "reason": "學校用 Sportprofil 指以體育為重點的課程方向，「運動檔案」容易誤解為個人運動紀錄。"
+    },
+    {
+      "word": "Steak",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "牛排",
+        "厚切肉排"
+      ],
+      "reason": "單用 Steak 通常指牛排，也可以指豬肉等其他厚切肉排。"
+    }
+  ]
+}

@@ -1,0 +1,434 @@
+{
+ "tool": "de_pcheck",
+ "ok": true,
+ "p_check_id": "e602168fd715e7f7",
+ "round": "W0029",
+ "errors": [],
+ "warns": [
+  {
+   "rule": "W6a",
+   "word": "Schauer",
+   "seq": 2817,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w001"
+  },
+  {
+   "rule": "W6a",
+   "word": "Schein",
+   "seq": 2820,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w002"
+  },
+  {
+   "rule": "W1",
+   "word": "Schein",
+   "seq": 2820,
+   "path": "senses[2]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w003"
+  },
+  {
+   "rule": "W1",
+   "word": "Schein",
+   "seq": 2820,
+   "path": "senses[3]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w004"
+  },
+  {
+   "rule": "W6a",
+   "word": "Schein",
+   "seq": 2820,
+   "path": "senses[3]",
+   "msg": "與 senses[2] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w005"
+  },
+  {
+   "rule": "W8a",
+   "word": "Schlaf",
+   "seq": 2824,
+   "path": "emoji",
+   "msg": "😴 已被「schlafen」用過（de_used_emoji.txt）",
+   "id": "w006",
+   "respond": false
+  },
+  {
+   "rule": "W1",
+   "word": "Schweinehund",
+   "seq": 2844,
+   "path": "senses[1]",
+   "msg": "與 given 不同的欄位：sg_only（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w007"
+  },
+  {
+   "rule": "W7a",
+   "word": "Sender",
+   "seq": 2858,
+   "path": "senses[0]",
+   "msg": "可能是大陸用語：視頻",
+   "id": "w008",
+   "respond": false
+  },
+  {
+   "rule": "W6a",
+   "word": "Sender",
+   "seq": 2858,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w009"
+  },
+  {
+   "rule": "W8a",
+   "word": "Skateboard fahren",
+   "seq": 2867,
+   "path": "emoji",
+   "msg": "🛹 與同輪的「Skateboard」重複",
+   "id": "w010",
+   "respond": false
+  },
+  {
+   "rule": "W7a",
+   "word": "Sportart",
+   "seq": 2884,
+   "path": "senses[0]",
+   "msg": "可能是大陸用語：項目",
+   "id": "w011",
+   "respond": false
+  }
+ ],
+ "doubts": [],
+ "issues": {
+  "counts": {
+   "applied": 19,
+   "uncertain": 2
+  },
+  "attention": []
+ },
+ "unsure": [
+  {
+   "word": "Salzhaff",
+   "path": "senses[0].zh",
+   "reason": "Salzhaff 是波羅的海岸的特定潟湖名，中文譯名沒有通行說法"
+  },
+  {
+   "word": "Skihase",
+   "path": "senses[0].zh",
+   "reason": "口語戲稱，奧地利亦指滑雪初學者，意思依地區而異"
+  },
+  {
+   "word": "Skihase",
+   "path": "senses[0].weak",
+   "reason": "依 Hase 推為弱變化"
+  },
+  {
+   "word": "Sportprofil",
+   "path": "senses[0].zh",
+   "reason": "指學校的運動專長方向，中文沒有固定譯法"
+  },
+  {
+   "word": "Sommertyp",
+   "path": "senses[0].zh",
+   "reason": "色彩分析的類型名稱，譯法不固定"
+  },
+  {
+   "word": "Skateboard fahren",
+   "path": "senses[0].forms.perf",
+   "reason": "南德與口語用 ist，北德也有人用 hat"
+  }
+ ],
+ "hints_dropped": [],
+ "p_report": {
+  "tool": "de_check_word",
+  "rules_version": 2,
+  "round": "W0029",
+  "stage": "P",
+  "attempt": 1,
+  "expected": 100,
+  "got": 100,
+  "gate": "REPORT",
+  "counts": {
+   "ERROR": 0,
+   "WARN": 11,
+   "INFO": 16,
+   "respond": 7
+  },
+  "signature": "none",
+  "truncated": false,
+  "missing_ratio": 0.0,
+  "parse": {
+   "whole_ok": true,
+   "cut_tail": false,
+   "syntax_errors": 0
+  },
+  "errors": [],
+  "warns": [
+   {
+    "rule": "W6a",
+    "word": "Schauer",
+    "seq": 2817,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Schein",
+    "seq": 2820,
+    "path": "senses[2]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Schein",
+    "seq": 2820,
+    "path": "senses[3]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Schein",
+    "seq": 2820,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Schein",
+    "seq": 2820,
+    "path": "senses[3]",
+    "msg": "與 senses[2] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W8a",
+    "word": "Schlaf",
+    "seq": 2824,
+    "path": "emoji",
+    "msg": "😴 已被「schlafen」用過（de_used_emoji.txt）"
+   },
+   {
+    "rule": "W1",
+    "word": "Schweinehund",
+    "seq": 2844,
+    "path": "senses[1]",
+    "msg": "與 given 不同的欄位：sg_only（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Sender",
+    "seq": 2858,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W7a",
+    "word": "Sender",
+    "seq": 2858,
+    "path": "senses[0]",
+    "msg": "可能是大陸用語：視頻"
+   },
+   {
+    "rule": "W8a",
+    "word": "Skateboard fahren",
+    "seq": 2867,
+    "path": "emoji",
+    "msg": "🛹 與同輪的「Skateboard」重複"
+   },
+   {
+    "rule": "W7a",
+    "word": "Sportart",
+    "seq": 2884,
+    "path": "senses[0]",
+    "msg": "可能是大陸用語：項目"
+   }
+  ],
+  "info": [
+   {
+    "rule": "I1",
+    "word": "Salzhaff",
+    "seq": 2807,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Haff」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Schallplatte",
+    "seq": 2816,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Schall」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Schallplatte",
+    "seq": 2816,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Platte」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Schauspielhaus",
+    "seq": 2818,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Schauspiel」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "Scheibe",
+    "seq": 2819,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「玻璃窗」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Schifffahrt",
+    "seq": 2823,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Fahrt」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Schlittenfahrt",
+    "seq": 2826,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Schlitten」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Schlittenfahrt",
+    "seq": 2826,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Fahrt」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Schneeflocke",
+    "seq": 2830,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Flocke」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Schüleraustausch",
+    "seq": 2839,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Austausch」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Segelschiff",
+    "seq": 2850,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Segel」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Segelsport-Event",
+    "seq": 2851,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Segelsport」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "seitdem",
+    "seq": 2853,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「（連接詞）自從…以來」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Skihase",
+    "seq": 2868,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Hase」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Stadtbesichtigung",
+    "seq": 2893,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Besichtigung」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Stadtbummel",
+    "seq": 2894,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Bummel」不在字表"
+   }
+  ],
+  "doubts": [],
+  "pending": [],
+  "skipped": [
+   "S12、I3（回報檔，第 ② 段）"
+  ],
+  "stats": {
+   "entries": 100,
+   "error_entries": 0,
+   "senses_avg": 1.08,
+   "meanings_avg": 1.44,
+   "w3_nodata": 15,
+   "bands": [
+    {
+     "from": 1,
+     "to": 25,
+     "got": 25,
+     "errors": 0,
+     "warns": 6
+    },
+    {
+     "from": 26,
+     "to": 50,
+     "got": 25,
+     "errors": 0,
+     "warns": 1
+    },
+    {
+     "from": 51,
+     "to": 75,
+     "got": 25,
+     "errors": 0,
+     "warns": 3
+    },
+    {
+     "from": 76,
+     "to": 100,
+     "got": 25,
+     "errors": 0,
+     "warns": 1
+    }
+   ],
+   "by_rule": {
+    "I1": 14,
+    "I2": 2,
+    "W1": 3,
+    "W6a": 4,
+    "W7a": 2,
+    "W8a": 2
+   }
+  }
+ },
+ "signature": "none",
+ "f_preview": {
+  "counts": {
+   "ERROR": 0,
+   "WARN": 11,
+   "INFO": 16,
+   "respond": 7
+  },
+  "signature": "none"
+ }
+}
