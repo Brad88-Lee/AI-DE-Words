@@ -1,0 +1,446 @@
+{
+ "tool": "de_pcheck",
+ "ok": true,
+ "p_check_id": "2d9a090122250a57",
+ "round": "W0009",
+ "errors": [],
+ "warns": [
+  {
+   "rule": "W6a",
+   "word": "Charakter",
+   "seq": 832,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w001"
+  },
+  {
+   "rule": "W8a",
+   "word": "Couch",
+   "seq": 837,
+   "path": "emoji",
+   "msg": "🛋️ 已被「Sofa」用過（de_used_emoji.txt）",
+   "id": "w002",
+   "respond": false
+  },
+  {
+   "rule": "W6b",
+   "word": "das",
+   "seq": 843,
+   "path": "senses",
+   "msg": "同時有 det. 與 pron. 義項（意思相同只立 det.，代名詞用法寫 note）",
+   "respond": true,
+   "id": "w003"
+  },
+  {
+   "rule": "W6a",
+   "word": "decken",
+   "seq": 845,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w004"
+  },
+  {
+   "rule": "W6a",
+   "word": "decken",
+   "seq": 845,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w005"
+  },
+  {
+   "rule": "W6b",
+   "word": "die",
+   "seq": 863,
+   "path": "senses",
+   "msg": "同時有 det. 與 pron. 義項（意思相同只立 det.，代名詞用法寫 note）",
+   "respond": true,
+   "id": "w006"
+  },
+  {
+   "rule": "W6a",
+   "word": "durchkommen",
+   "seq": 885,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w007"
+  },
+  {
+   "rule": "W6a",
+   "word": "durchkommen",
+   "seq": 885,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w008"
+  },
+  {
+   "rule": "W6d",
+   "word": "ein bisschen",
+   "seq": 896,
+   "path": "senses",
+   "msg": "hints.pos 的 adv. 沒有出現在任何義項",
+   "respond": true,
+   "id": "w009"
+  },
+  {
+   "rule": "W6d",
+   "word": "ein paar",
+   "seq": 899,
+   "path": "senses",
+   "msg": "hints.pos 的 num. 沒有出現在任何義項",
+   "respond": true,
+   "id": "w010"
+  }
+ ],
+ "doubts": [],
+ "issues": {
+  "counts": {
+   "applied": 41
+  },
+  "attention": []
+ },
+ "unsure": [
+  {
+   "word": "blau",
+   "path": "senses[0].sup",
+   "reason": "Duden 作 am blau(e)sten，取 am blauesten"
+  },
+  {
+   "word": "Drehbuchausschnitt",
+   "path": "senses[0].plural",
+   "reason": "given 未提供，依 Ausschnitt 推得 Drehbuchausschnitte"
+  },
+  {
+   "word": "Couch",
+   "path": "senses[0].plural",
+   "reason": "Duden 收 Couchs 與 Couches"
+  }
+ ],
+ "hints_dropped": [],
+ "p_report": {
+  "tool": "de_check_word",
+  "rules_version": 2,
+  "round": "W0009",
+  "stage": "P",
+  "attempt": 1,
+  "expected": 100,
+  "got": 100,
+  "gate": "REPORT",
+  "counts": {
+   "ERROR": 0,
+   "WARN": 10,
+   "INFO": 22,
+   "respond": 9
+  },
+  "signature": "none",
+  "truncated": false,
+  "missing_ratio": 0.0,
+  "parse": {
+   "whole_ok": true,
+   "cut_tail": false,
+   "syntax_errors": 0
+  },
+  "errors": [],
+  "warns": [
+   {
+    "rule": "W6a",
+    "word": "Charakter",
+    "seq": 832,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W8a",
+    "word": "Couch",
+    "seq": 837,
+    "path": "emoji",
+    "msg": "🛋️ 已被「Sofa」用過（de_used_emoji.txt）"
+   },
+   {
+    "rule": "W6b",
+    "word": "das",
+    "seq": 843,
+    "path": "senses",
+    "msg": "同時有 det. 與 pron. 義項（意思相同只立 det.，代名詞用法寫 note）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "decken",
+    "seq": 845,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "decken",
+    "seq": 845,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6b",
+    "word": "die",
+    "seq": 863,
+    "path": "senses",
+    "msg": "同時有 det. 與 pron. 義項（意思相同只立 det.，代名詞用法寫 note）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "durchkommen",
+    "seq": 885,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "durchkommen",
+    "seq": 885,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6d",
+    "word": "ein bisschen",
+    "seq": 896,
+    "path": "senses",
+    "msg": "hints.pos 的 adv. 沒有出現在任何義項",
+    "respond": true
+   },
+   {
+    "rule": "W6d",
+    "word": "ein paar",
+    "seq": 899,
+    "path": "senses",
+    "msg": "hints.pos 的 num. 沒有出現在任何義項",
+    "respond": true
+   }
+  ],
+  "info": [
+   {
+    "rule": "I2",
+    "word": "blitzen",
+    "seq": 810,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「打閃」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "blitzen",
+    "seq": 810,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「閃爍」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Bluse",
+    "seq": 813,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「女用上衣」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Bluse",
+    "seq": 813,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「上衣」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Braten",
+    "seq": 816,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「烤肉」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Bürokaufmann",
+    "seq": 825,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Kaufmann」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Campingstuhl",
+    "seq": 826,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Camping」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Castingshow",
+    "seq": 829,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Show」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Deutschkurs",
+    "seq": 857,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Deutsch」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "Ding",
+    "seq": 868,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「東西」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Ding",
+    "seq": 868,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「東西」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Ding",
+    "seq": 868,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「玩意兒」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Diplom-Informatiker",
+    "seq": 869,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Informatiker」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "doch",
+    "seq": 872,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「（否定問句的肯定回答）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "doch",
+    "seq": 872,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「才不是那樣（反駁前面的否定）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "doch",
+    "seq": 872,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「（連接詞）但是」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Dreck",
+    "seq": 876,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「髒東西」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Drehbuchausschnitt",
+    "seq": 877,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Drehbuch」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "dumm",
+    "seq": 881,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「笨的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "ebenfalls",
+    "seq": 887,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「也一樣」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "eckig",
+    "seq": 890,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「方的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "ehrlich",
+    "seq": 891,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「老實的」沒有逐字出現在任何 zh"
+   }
+  ],
+  "doubts": [],
+  "pending": [],
+  "skipped": [
+   "S12、I3（回報檔，第 ② 段）"
+  ],
+  "stats": {
+   "entries": 100,
+   "error_entries": 0,
+   "senses_avg": 1.16,
+   "meanings_avg": 1.65,
+   "w3_nodata": 5,
+   "bands": [
+    {
+     "from": 1,
+     "to": 25,
+     "got": 25,
+     "errors": 0,
+     "warns": 0
+    },
+    {
+     "from": 26,
+     "to": 50,
+     "got": 25,
+     "errors": 0,
+     "warns": 5
+    },
+    {
+     "from": 51,
+     "to": 75,
+     "got": 25,
+     "errors": 0,
+     "warns": 1
+    },
+    {
+     "from": 76,
+     "to": 100,
+     "got": 25,
+     "errors": 0,
+     "warns": 4
+    }
+   ],
+   "by_rule": {
+    "I1": 6,
+    "I2": 16,
+    "W6a": 5,
+    "W6b": 2,
+    "W6d": 2,
+    "W8a": 1
+   }
+  }
+ },
+ "signature": "none",
+ "f_preview": {
+  "counts": {
+   "ERROR": 0,
+   "WARN": 10,
+   "INFO": 22,
+   "respond": 9
+  },
+  "signature": "none"
+ }
+}

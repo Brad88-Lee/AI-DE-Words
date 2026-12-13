@@ -1,0 +1,686 @@
+{
+  "batch": "W0009",
+  "checked": 100,
+  "reviewed": [
+    "Bibliothek",
+    "bieten",
+    "Bildlexikon",
+    "Bildschirm",
+    "bis bald",
+    "bis zu",
+    "bitte schön",
+    "bitte sehr",
+    "blau",
+    "blitzen",
+    "blond",
+    "blonde Haare",
+    "Bluse",
+    "boah",
+    "Boden",
+    "Braten",
+    "brauchbar",
+    "braun",
+    "braune Haare",
+    "Brille",
+    "Brillenmodell",
+    "Brust",
+    "bügeln",
+    "Büro",
+    "Bürokaufmann",
+    "Campingstuhl",
+    "Cappuccino",
+    "Casting",
+    "Castingshow",
+    "Cent",
+    "Chance",
+    "Charakter",
+    "Chat",
+    "Chef werden",
+    "Comic",
+    "Computerspiel",
+    "Couch",
+    "dabeihaben",
+    "Dach",
+    "Dänemark",
+    "danke schön",
+    "darauf",
+    "das",
+    "davon",
+    "decken",
+    "den Boden wischen",
+    "den Führerschein machen",
+    "denken",
+    "Designer",
+    "Designer-Brille",
+    "Designer-Modell",
+    "Designer-Tasche",
+    "Dessert",
+    "deutsch",
+    "Deutsch lernen",
+    "Deutsche",
+    "Deutschkurs",
+    "Deutschland",
+    "Dezember",
+    "diagonal",
+    "Dialog",
+    "dick",
+    "die",
+    "Dienstag",
+    "Dienstreise",
+    "digital",
+    "diktieren",
+    "Ding",
+    "Diplom-Informatiker",
+    "direkt",
+    "Diskothek",
+    "doch",
+    "donnern",
+    "Donnerstag",
+    "dorthin",
+    "Dreck",
+    "Drehbuchausschnitt",
+    "dringend",
+    "dritt",
+    "du",
+    "dumm",
+    "dunkelgrün",
+    "dünn",
+    "durch Europa reisen",
+    "durchkommen",
+    "E-Mails schreiben",
+    "ebenfalls",
+    "Echo",
+    "echt",
+    "eckig",
+    "ehrlich",
+    "Eiersalat",
+    "eigene",
+    "Eigenschaft",
+    "eigentlich",
+    "ein bisschen",
+    "ein Buch schreiben",
+    "ein Musikinstrument lernen",
+    "ein paar",
+    "eine große Familie haben"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "bieten",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "提供"
+          ],
+          "forms": {
+            "pres3": "bietet",
+            "pret": "bot",
+            "perf": "hat geboten"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "出價"
+          ],
+          "forms": {
+            "pres3": "bietet",
+            "pret": "bot",
+            "perf": "hat geboten"
+          },
+          "gov": "auf + Akk",
+          "note": "例如 auf ein Bild bieten（對一幅畫出價）"
+        }
+      ],
+      "reason": "提供與競標的意思和句型不同，出價標的常用 auf 加第四格。"
+    },
+    {
+      "word": "bis zu",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "zu dem、zu der 分別縮為 zum、zur，例如 bis zur Haltestelle（到站牌為止）。",
+      "reason": "縮合發生在 zu 與後方冠詞之間，bis 的形式不變。"
+    },
+    {
+      "word": "blitzen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "（天空）出現閃電",
+        "發出閃光"
+      ],
+      "reason": "打閃電在台灣用語不自然，可說天空出現閃電。"
+    },
+    {
+      "word": "blond",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "金髮人物圖示也可能指某種人物或造型，首義只描述髮色。"
+    },
+    {
+      "word": "Bluse",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "女用襯衫"
+      ],
+      "reason": "女用上衣包括許多服裝類型，襯衫較能保留本詞所指的款式。"
+    },
+    {
+      "word": "Boden",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "ground surface",
+      "reason": "floor 主要對應室內地板，首義是較廣泛的地面。"
+    },
+    {
+      "word": "Braten",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "烤製的肉類料理"
+      ],
+      "reason": "這個名詞指烤好的肉或一道料理，烤肉也常指烹烤活動。"
+    },
+    {
+      "word": "Büro",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "圖示呈現整棟辦公大樓，詞條首義是辦公室。"
+    },
+    {
+      "word": "Bürokaufmann",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "德國舊職訓名稱，相關的新制職稱為 Kaufmann für Büromanagement。",
+      "reason": "原說明缺少舊職稱的時代背景。"
+    },
+    {
+      "word": "Cent",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "分（如歐元或美元的百分之一）"
+      ],
+      "reason": "Cent 也用於美元等其他貨幣的百分之一。"
+    },
+    {
+      "word": "Charakter",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "性格",
+            "特性"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Charaktere"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "（作品中的）角色"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Charaktere"
+        }
+      ],
+      "reason": "人或事物的特性與小說、遊戲等作品中的角色是不同用法。"
+    },
+    {
+      "word": "Charakter",
+      "path": "topics",
+      "type": "topics_bad",
+      "severity": "low",
+      "fix": [
+        "情緒與性格",
+        "藝術與文化"
+      ],
+      "reason": "作品中的角色也屬藝術與文化題材。"
+    },
+    {
+      "word": "Chat",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "線上對話"
+      ],
+      "reason": "這個名詞指線上進行的一段對話，也可指該段對話的內容。"
+    },
+    {
+      "word": "Computerspiel",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "遊戲控制器也常指遊戲主機或設備，無法直接代表電腦上的遊戲。"
+    },
+    {
+      "word": "darauf",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "在那上面",
+        "到那上面",
+        "之後",
+        "對此"
+      ],
+      "reason": "代替 auf 加事物時也常抽象地承接前文，例如 sich darauf freuen。"
+    },
+    {
+      "word": "das",
+      "path": "senses[1].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "可指前文事物或情況，例如 Das ist interessant.，也可引導關係子句。",
+      "reason": "原備註只重複提示的句型開頭，未交代代名詞的指示功能。"
+    },
+    {
+      "word": "decken",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "擺好（桌上的餐具）"
+          ],
+          "forms": {
+            "pres3": "deckt",
+            "pret": "deckte",
+            "perf": "hat gedeckt"
+          },
+          "note": "常用：den Tisch decken 擺餐桌"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "覆蓋"
+          ],
+          "forms": {
+            "pres3": "deckt",
+            "pret": "deckte",
+            "perf": "hat gedeckt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "支應（費用）"
+          ],
+          "forms": {
+            "pres3": "deckt",
+            "pret": "deckte",
+            "perf": "hat gedeckt"
+          },
+          "note": "Einnahmen decken die Kosten：收入足以支應成本"
+        }
+      ],
+      "reason": "擺餐具、蓋住物體及支應費用是不同的用法。"
+    },
+    {
+      "word": "denken",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "思考中的臉也常表示疑惑或懷疑，無法明確指一般的思考。"
+    },
+    {
+      "word": "Designer-Brille",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "設計師款眼鏡"
+      ],
+      "reason": "Designer- 強調設計師款式，名牌容易額外暗示品牌知名度。"
+    },
+    {
+      "word": "Designer-Modell",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "設計師款式"
+      ],
+      "reason": "名牌款額外暗示品牌知名度，原詞的重點在於設計師款。"
+    },
+    {
+      "word": "Designer-Tasche",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "設計師款包包"
+      ],
+      "reason": "Designer- 的核心是設計師款，包包不一定出自知名品牌。"
+    },
+    {
+      "word": "deutsch",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "德國的",
+        "德語的"
+      ],
+      "reason": "德國人的已包含在表示國家或國籍的德國的之中。"
+    },
+    {
+      "word": "die",
+      "path": "senses[1].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "那位（陰性單數）",
+        "那些（複數）"
+      ],
+      "reason": "帶指示作用的 die 直譯為一般的她或他們，容易與 sie 混淆。"
+    },
+    {
+      "word": "Dienstreise",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "出差行程"
+      ],
+      "reason": "Dienstreise 指一趟因工作安排的旅行，出差行程較清楚呈現名詞用法。"
+    },
+    {
+      "word": "Ding",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "物品",
+        "事情"
+      ],
+      "reason": "東西、物品與玩意兒重複指具體事物，可另保留抽象的事情。"
+    },
+    {
+      "word": "Diplom-Informatiker",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "具德國舊制資訊科學學位者"
+      ],
+      "reason": "該稱號指持有特定資訊科學 Diplom 的人，並不限定其職位。"
+    },
+    {
+      "word": "direkt",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "直接的"
+          ],
+          "comp": "direkter",
+          "sup": "am direktesten"
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "直達的"
+          ],
+          "comp": null,
+          "sup": null,
+          "note": "例如 eine direkte Verbindung（直達車次或路線）"
+        },
+        {
+          "pos": "adv.",
+          "zh": [
+            "就在",
+            "立刻"
+          ],
+          "note": "例如 direkt neben der Bank 就在銀行旁邊"
+        }
+      ],
+      "reason": "直接程度可以比較，而直達指途中無須轉乘，通常是有無之分。"
+    },
+    {
+      "word": "doch",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "有啊或會啊（反駁否定時）",
+        "不是嗎",
+        "吧",
+        "明明"
+      ],
+      "reason": "反駁否定時應肯定被否定的內容，一律譯為是的容易誤解。"
+    },
+    {
+      "word": "doch",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "Du kommst nicht? – Doch!（你不來嗎？我會來啊！）",
+      "reason": "用一組問答可以看出 doch 如何反駁前面的否定。"
+    },
+    {
+      "word": "donnern",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "打雷主要是聲音，圖片容易呈現閃電而誤指另一種天氣現象。"
+    },
+    {
+      "word": "Dreck",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "污垢",
+        "泥土"
+      ],
+      "reason": "髒東西與污垢在此重複，泥土可保留作為戶外語境的用法。"
+    },
+    {
+      "word": "dumm",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "愚蠢的",
+        "糟糕的（情況）"
+      ],
+      "reason": "笨的和愚蠢的在此重複，糟糕的應限定在形容情況時使用。"
+    },
+    {
+      "word": "durchkommen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "順利通過（某處）"
+          ],
+          "forms": {
+            "pres3": "kommt durch",
+            "pret": "kam durch",
+            "perf": "ist durchgekommen"
+          },
+          "sep": "durch"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "（考試）及格"
+          ],
+          "forms": {
+            "pres3": "kommt durch",
+            "pret": "kam durch",
+            "perf": "ist durchgekommen"
+          },
+          "sep": "durch"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "（電話）打得通"
+          ],
+          "forms": {
+            "pres3": "kommt durch",
+            "pret": "kam durch",
+            "perf": "ist durchgekommen"
+          },
+          "sep": "durch",
+          "note": "例如 Ich komme telefonisch nicht durch.（我打不通電話）"
+        }
+      ],
+      "reason": "穿過某處、通過考試與電話聯絡上對方意思不同。"
+    },
+    {
+      "word": "Echo",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "回音",
+        "（外界的）回響"
+      ],
+      "reason": "補明語境可區分聲波反射與事件引起的反應。"
+    },
+    {
+      "word": "echt",
+      "path": "senses[1].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "真的很（加強語氣）"
+      ],
+      "reason": "真的嗎是獨立發問的用法，程度副詞義與提問例子宜分清。"
+    },
+    {
+      "word": "echt",
+      "path": "senses[1].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "echt gut 是口語的「真的很棒」，單說 Echt? 表示「真的嗎？」",
+      "reason": "補上實際譯法可說明兩種用法，而不只是重複提示。"
+    },
+    {
+      "word": "eckig",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": [
+        "有稜角的"
+      ],
+      "reason": "三角形等也可以是 eckig，方的容易讓人誤以為只形容方形。"
+    },
+    {
+      "word": "eigentlich",
+      "path": "senses",
+      "type": "pos_missing",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adv.",
+          "zh": [
+            "其實",
+            "本來"
+          ]
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "真正的",
+            "實際的"
+          ],
+          "comp": null,
+          "sup": null
+        },
+        {
+          "pos": "part.",
+          "zh": [
+            "呢（轉入提問時）"
+          ],
+          "note": "Wie heißt du eigentlich? 常是順勢提問，語氣未必強烈"
+        }
+      ],
+      "reason": "疑問句中的 eigentlich 可用來順勢提問，與副詞本來或其實的意思不同。"
+    },
+    {
+      "word": "ein bisschen",
+      "path": "senses",
+      "type": "pos_wrong",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "pron.",
+          "zh": [
+            "一點點"
+          ],
+          "note": "可指少量事物，如 ein bisschen Wasser，也可修飾程度，如 ein bisschen müde"
+        }
+      ],
+      "reason": "這個不定代名詞可表示少量事物，修飾程度是常見的句法功能。"
+    },
+    {
+      "word": "ein paar",
+      "path": "senses",
+      "type": "pos_wrong",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "pron.",
+          "zh": [
+            "幾個",
+            "一些"
+          ],
+          "note": "表示少量、不確定的數量，與 ein Paar（一雙、一對）不同"
+        }
+      ],
+      "reason": "ein paar 表示不定數量，與恰好兩個的 ein Paar 不同。"
+    },
+    {
+      "word": "eine große Familie haben",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "家裡人口多"
+      ],
+      "reason": "große Familie 說的是家人多，大家庭有時另指幾代同住。"
+    }
+  ]
+}
