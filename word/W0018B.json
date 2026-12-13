@@ -1,0 +1,797 @@
+{
+  "batch": "W0018",
+  "checked": 100,
+  "reviewed": [
+    "Weißbier",
+    "weitere",
+    "weiterfahren",
+    "weitergehen",
+    "weiterhören",
+    "weiterlesen",
+    "welche",
+    "wenden",
+    "Wendung",
+    "Werkstatt",
+    "Westen",
+    "Wetterassoziation",
+    "WG-Zimmer",
+    "wie oft",
+    "wieder",
+    "Wiederholung",
+    "Wiener Schnitzel",
+    "Wiese",
+    "windig",
+    "Winter",
+    "wirklich",
+    "wischen",
+    "Woche",
+    "Wochenende",
+    "Wochentag",
+    "wohl",
+    "Wohngemeinschaft",
+    "Wohnmobil",
+    "Wohnort",
+    "Wohnraum",
+    "Wohnungsanzeige",
+    "Wohnungsmarkt",
+    "Wohnzimmer",
+    "Wolke",
+    "wolkenlos",
+    "Wörterbuch",
+    "wow",
+    "Wunsch",
+    "Würfel",
+    "würfeln",
+    "Würfelspiel",
+    "Yoga-Lehrer",
+    "Zahl",
+    "zählen",
+    "Zahlenreihe",
+    "Zahlenschlange",
+    "Zahn",
+    "zeichnen",
+    "Zeichnung",
+    "zeigen",
+    "Zeile",
+    "Zeitpunkt",
+    "Zeitschrift",
+    "Zeitung lesen",
+    "Zeitungstext",
+    "Zelt",
+    "zelten",
+    "Zentrum",
+    "zerschneiden",
+    "Zettel",
+    "ziehen",
+    "Ziel",
+    "ziemlich",
+    "Zimmergröße",
+    "Zimmermädchen",
+    "Zitrone",
+    "zu Fuß",
+    "zu zweit",
+    "zuerst",
+    "Zukunft",
+    "zuletzt",
+    "zumachen",
+    "zuordnen",
+    "Zürcher Geschnetzeltes",
+    "zurückbleiben",
+    "zurückfahren",
+    "zurückkommen",
+    "zurückrufen",
+    "zusagen",
+    "zusammenarbeiten",
+    "zusammengehören",
+    "zusammenleben",
+    "zusammensetzen",
+    "zusammenstellen",
+    "Zustand",
+    "zuwerfen",
+    "Zwiebel",
+    "Ahnung",
+    "aktiv",
+    "ändern",
+    "anders",
+    "Anzug",
+    "Apparat",
+    "ärgern",
+    "arm",
+    "Artikel",
+    "auf jeden Fall",
+    "auf keinen Fall",
+    "aufmachen",
+    "aufregend"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Weißbier",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "字面是白啤酒，在巴伐利亞通常指小麥啤酒",
+      "reason": "複合字的字面義未提示原詞通常指以小麥釀製的啤酒"
+    },
+    {
+      "word": "welche",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "det.",
+          "zh": [
+            "哪個",
+            "哪些"
+          ],
+          "note": "疑問用法也可單用，如 Welche gefällt dir？"
+        },
+        {
+          "pos": "pron.",
+          "zh": [
+            "一些"
+          ],
+          "note": "可代替前文提到的名詞，如 Ich habe welche."
+        }
+      ],
+      "reason": "疑問的哪些和不定代名詞的一些是不同用法，不能只靠疑問限定詞的註解帶過"
+    },
+    {
+      "word": "Wendung",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "轉折",
+            "轉變"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Wendungen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "語句",
+            "慣用說法"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Wendungen"
+        }
+      ],
+      "reason": "事件的轉折和語言上的說法屬不同用法，分列可讓常見搭配更清楚"
+    },
+    {
+      "word": "Werkstatt",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "修理廠",
+        "工坊"
+      ],
+      "reason": "工作坊在台灣常指課程或活動，Werkstatt 的基本義是修理或製作物品的場所"
+    },
+    {
+      "word": "Werkstatt",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "repair shop",
+      "reason": "workshop 也常指課程，repair shop 可明確描述首義的修理廠"
+    },
+    {
+      "word": "wie oft",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "多久一次",
+        "幾次"
+      ],
+      "reason": "多常的中文語序不自然，詢問固定頻率時可用多久一次，詢問做過的次數時可用幾次"
+    },
+    {
+      "word": "wieder",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "再次"
+      ],
+      "reason": "再與又在這個義項相近，回來則來自 wieder da 等搭配而非副詞本身"
+    },
+    {
+      "word": "wieder",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "可作可分動詞的前綴，如 wiedersehen。wieder da 表示回來了",
+      "reason": "把回來放在固定搭配中可區分副詞義和整句意思"
+    },
+    {
+      "word": "Wiener Schnitzel",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "維也納炸小牛肉排"
+      ],
+      "reason": "傳統名稱指用小牛肉製成的炸肉排，泛稱炸肉排會漏掉肉類的區別"
+    },
+    {
+      "word": "Winter",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "冬天是季節，winter 本身沒有指定可畫成圖片的具體主體"
+    },
+    {
+      "word": "wirklich",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "確實"
+      ],
+      "reason": "真的和確實在這個副詞義都是強調某事為真"
+    },
+    {
+      "word": "wischen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "擦拭"
+          ],
+          "forms": {
+            "pres3": "wischt",
+            "pret": "wischte",
+            "perf": "hat gewischt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "滑動（螢幕）"
+          ],
+          "forms": {
+            "pres3": "wischt",
+            "pret": "wischte",
+            "perf": "hat gewischt"
+          }
+        }
+      ],
+      "reason": "擦拭表面以清潔和滑動觸控螢幕是目的不同的動作"
+    },
+    {
+      "word": "Wohngemeinschaft",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "共同居住的住戶",
+        "合租生活"
+      ],
+      "reason": "Wohngemeinschaft 的核心是共同生活的一群人或居住安排，單譯公寓會讓人以為只指房屋本身"
+    },
+    {
+      "word": "Wohnmobil",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "motorhome",
+      "reason": "camper van 只描述廂型露營車，Wohnmobil 也包括較大型的自走式露營車"
+    },
+    {
+      "word": "Wohnraum",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "居住空間"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": null,
+          "parts": [
+            "wohnen",
+            "Raum"
+          ],
+          "parts_form": [
+            "Wohn",
+            "raum"
+          ]
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "居住用的房間"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Wohnräume",
+          "parts": [
+            "wohnen",
+            "Raum"
+          ],
+          "parts_form": [
+            "Wohn",
+            "raum"
+          ]
+        }
+      ],
+      "reason": "泛指住宅空間時通常不可數，Wohnräume 可用來表示個別居住用房間，起居室則容易被理解成只指客廳"
+    },
+    {
+      "word": "Wohnungsanzeige",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "住宅租售廣告",
+        "找房廣告"
+      ],
+      "reason": "Wohnungsanzeige 可刊登出租、出售或求租資訊，單寫租屋廣告範圍過窄"
+    },
+    {
+      "word": "wolkenlos",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "無雲的"
+      ],
+      "reason": "晴朗的天空仍可能有少量雲，wolkenlos 強調沒有雲"
+    },
+    {
+      "word": "Wunsch",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "願望",
+        "祝願",
+        "請求"
+      ],
+      "reason": "要求的語氣偏強，Wunsch 在對話中也可表示希望對方協助的請求"
+    },
+    {
+      "word": "würfeln",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "擲骰子"
+          ],
+          "forms": {
+            "pres3": "würfelt",
+            "pret": "würfelte",
+            "perf": "hat gewürfelt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "切丁"
+          ],
+          "forms": {
+            "pres3": "würfelt",
+            "pret": "würfelte",
+            "perf": "hat gewürfelt"
+          }
+        }
+      ],
+      "reason": "擲骰子是遊戲動作，切丁是料理做法，兩義不宜放在同一義項"
+    },
+    {
+      "word": "würfeln",
+      "path": "topics",
+      "type": "topics_bad",
+      "severity": "low",
+      "fix": [
+        "運動與休閒",
+        "飲食"
+      ],
+      "reason": "擲骰子是首義，切丁則應補上飲食類"
+    },
+    {
+      "word": "zählen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "數（數目）"
+          ],
+          "forms": {
+            "pres3": "zählt",
+            "pret": "zählte",
+            "perf": "hat gezählt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "算數",
+            "有分量"
+          ],
+          "forms": {
+            "pres3": "zählt",
+            "pret": "zählte",
+            "perf": "hat gezählt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "指望（某人）"
+          ],
+          "forms": {
+            "pres3": "zählt",
+            "pret": "zählte",
+            "perf": "hat gezählt"
+          },
+          "gov": "auf + Akk"
+        }
+      ],
+      "reason": "計數與表示某事有效或有分量是不同用法，指望某人則另有 auf 加受格的搭配"
+    },
+    {
+      "word": "Zahlenschlange",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "uncertain",
+      "fix": null,
+      "reason": "缺少教材句子，無法確認數字接龍指的是接續遊戲還是依序排列的數字練習"
+    },
+    {
+      "word": "zeichnen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "畫圖"
+      ],
+      "reason": "畫圖與繪製在本義項重複描述同一個動作"
+    },
+    {
+      "word": "Zeitpunkt",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "特定時刻"
+      ],
+      "reason": "時間點與時刻同義，可合為一個清楚指出特定時間的譯詞"
+    },
+    {
+      "word": "zelten",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "搭帳篷露營"
+      ],
+      "reason": "單寫露營也可能包含住在露營車內，原詞明確指搭帳篷過夜"
+    },
+    {
+      "word": "zerschneiden",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "切成幾塊",
+        "剪成幾片"
+      ],
+      "reason": "zer- 表示切剪後分成數塊，切開容易只指切一個開口而剪碎又把結果限於碎片"
+    },
+    {
+      "word": "zerschneiden",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "cutting into pieces",
+      "reason": "cutting paper 限定材料是紙，也未顯示動作結果是分成數塊"
+    },
+    {
+      "word": "ziemlich",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": [
+        "相當"
+      ],
+      "reason": "差不多通常表示約略數量或相似，ziemlich 的常用義則表示程度頗高"
+    },
+    {
+      "word": "zu Fuß",
+      "path": "senses",
+      "type": "pos_wrong",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "phr.",
+          "zh": [
+            "步行"
+          ]
+        }
+      ],
+      "reason": "zu Fuß 是作副詞用的固定介系詞片語，依教材規則應標固定用語"
+    },
+    {
+      "word": "zu zweit",
+      "path": "senses",
+      "type": "pos_wrong",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "phr.",
+          "zh": [
+            "兩個人一起"
+          ]
+        }
+      ],
+      "reason": "zu zweit 是固定介系詞片語，依教材規則應標固定用語"
+    },
+    {
+      "word": "Zürcher Geschnetzeltes",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "蘇黎世式奶油燴小牛肉片"
+      ],
+      "reason": "傳統菜名指以小牛肉片製作的料理，原譯未交代所用肉類"
+    },
+    {
+      "word": "zurückfahren",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "開車返回",
+            "搭車返回"
+          ],
+          "forms": {
+            "pres3": "fährt zurück",
+            "pret": "fuhr zurück",
+            "perf": "ist zurückgefahren"
+          },
+          "sep": "zurück"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "減縮（產量或規模）"
+          ],
+          "forms": {
+            "pres3": "fährt zurück",
+            "pret": "fuhr zurück",
+            "perf": "hat zurückgefahren"
+          },
+          "sep": "zurück"
+        }
+      ],
+      "reason": "返回用 sein，及物的減縮用法則用 haben，兩義的完成式不同"
+    },
+    {
+      "word": "zurückrufen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "回電話"
+          ],
+          "forms": {
+            "pres3": "ruft zurück",
+            "pret": "rief zurück",
+            "perf": "hat zurückgerufen"
+          },
+          "sep": "zurück"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "叫（某人）回來"
+          ],
+          "forms": {
+            "pres3": "ruft zurück",
+            "pret": "rief zurück",
+            "perf": "hat zurückgerufen"
+          },
+          "sep": "zurück"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "召回（商品）"
+          ],
+          "forms": {
+            "pres3": "ruft zurück",
+            "pret": "rief zurück",
+            "perf": "hat zurückgerufen"
+          },
+          "sep": "zurück"
+        }
+      ],
+      "reason": "回電、呼喚某人回來及召回已售商品各有獨立的常見用法"
+    },
+    {
+      "word": "zusagen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "答應"
+      ],
+      "reason": "答應與應允在第一個義項重複"
+    },
+    {
+      "word": "zusammengehören",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "同屬一組",
+        "彼此相配"
+      ],
+      "reason": "屬於一起的中文搭配不自然，成對又過度限縮為兩個事物"
+    },
+    {
+      "word": "ändern",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "改變（某事）",
+        "修改"
+      ],
+      "reason": "更改與修改在此重複，保留一般的改變和對現有內容做修改的說法即可"
+    },
+    {
+      "word": "ändern",
+      "path": "senses[1].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "產生變化"
+      ],
+      "reason": "變化和有所改變在反身義中意義相同"
+    },
+    {
+      "word": "anders",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "以不同的方式"
+      ],
+      "reason": "另外容易被理解成額外或還有，anders 此處強調做法與原先不同"
+    },
+    {
+      "word": "Anzug",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "tailored suit",
+      "reason": "西裝也可用於婚禮等非商務場合，business suit 額外限定了用途"
+    },
+    {
+      "word": "ärgern",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "惹（某人）生氣"
+      ],
+      "reason": "惹惱和使生氣在這裡重複描述同一個動作"
+    },
+    {
+      "word": "ärgern",
+      "path": "senses[1].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "感到生氣"
+      ],
+      "reason": "生氣與惱怒是同義的情緒譯詞"
+    },
+    {
+      "word": "auf jeden Fall",
+      "path": "senses",
+      "type": "pos_wrong",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "phr.",
+          "zh": [
+            "無論如何",
+            "一定"
+          ]
+        }
+      ],
+      "reason": "auf jeden Fall 是有固定形式的片語，依教材規則應標固定用語"
+    },
+    {
+      "word": "auf keinen Fall",
+      "path": "senses",
+      "type": "pos_wrong",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "phr.",
+          "zh": [
+            "絕對不"
+          ]
+        }
+      ],
+      "reason": "auf keinen Fall 是有固定形式的片語，依教材規則應標固定用語"
+    },
+    {
+      "word": "aufmachen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "打開",
+            "開門營業"
+          ],
+          "forms": {
+            "pres3": "macht auf",
+            "pret": "machte auf",
+            "perf": "hat aufgemacht"
+          },
+          "sep": "auf"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "動身"
+          ],
+          "forms": {
+            "pres3": "macht auf",
+            "pret": "machte auf",
+            "perf": "hat aufgemacht"
+          },
+          "sep": "auf",
+          "refl": "akk"
+        }
+      ],
+      "reason": "sich aufmachen 常指動身前往某地，須和不帶反身代名詞的打開義分列"
+    }
+  ]
+}
