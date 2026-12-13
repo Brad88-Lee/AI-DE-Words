@@ -1,0 +1,705 @@
+{
+ "tool": "de_pcheck",
+ "ok": true,
+ "p_check_id": "a31e049fcfc9b824",
+ "round": "W0001",
+ "errors": [],
+ "warns": [
+  {
+   "rule": "W8a",
+   "word": "Abflug",
+   "seq": 6,
+   "path": "emoji",
+   "msg": "🛫 與同輪的「abfliegen」重複",
+   "id": "w001",
+   "respond": false
+  },
+  {
+   "rule": "W6d",
+   "word": "allein",
+   "seq": 13,
+   "path": "senses",
+   "msg": "hints.pos 的 adj. 沒有出現在任何義項",
+   "respond": true,
+   "id": "w002"
+  },
+  {
+   "rule": "W8a",
+   "word": "anrufen",
+   "seq": 34,
+   "path": "emoji",
+   "msg": "📞 與同輪的「Anruf」重複",
+   "id": "w003",
+   "respond": false
+  },
+  {
+   "rule": "W6a",
+   "word": "Anzeige",
+   "seq": 39,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w004"
+  },
+  {
+   "rule": "W6a",
+   "word": "Anzeige",
+   "seq": 39,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w005"
+  },
+  {
+   "rule": "W6a",
+   "word": "Ausgang",
+   "seq": 62,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w006"
+  },
+  {
+   "rule": "W6a",
+   "word": "ausmachen",
+   "seq": 67,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w007"
+  },
+  {
+   "rule": "W6a",
+   "word": "ausmachen",
+   "seq": 67,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w008"
+  },
+  {
+   "rule": "W1",
+   "word": "ausziehen",
+   "seq": 72,
+   "path": "senses[2]",
+   "msg": "與 given 不同的欄位：forms.perf（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w009"
+  },
+  {
+   "rule": "W1",
+   "word": "Bank",
+   "seq": 87,
+   "path": "senses[1]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w010"
+  },
+  {
+   "rule": "W6d",
+   "word": "beide",
+   "seq": 95,
+   "path": "senses",
+   "msg": "hints.pos 的 num. 沒有出現在任何義項",
+   "respond": true,
+   "id": "w011"
+  }
+ ],
+ "doubts": [],
+ "issues": {
+  "counts": {
+   "applied": 35,
+   "uncertain": 1
+  },
+  "attention": []
+ },
+ "unsure": [
+  {
+   "word": "Appetit",
+   "path": "senses[0].plural",
+   "reason": "Duden 註明複數少用，填 null"
+  },
+  {
+   "word": "bar",
+   "path": "senses[0].comp",
+   "reason": "視為不可比較的形容詞"
+  },
+  {
+   "word": "automatisch",
+   "path": "senses[0].comp",
+   "reason": "視為不可比較的形容詞"
+  },
+  {
+   "word": "an sein",
+   "path": "senses[0].forms.perf",
+   "reason": "多字詞條完成式寫成分開的 ist an gewesen"
+  }
+ ],
+ "hints_dropped": [],
+ "p_report": {
+  "tool": "de_check_word",
+  "rules_version": 2,
+  "round": "W0001",
+  "stage": "P",
+  "attempt": 1,
+  "expected": 100,
+  "got": 100,
+  "gate": "REPORT",
+  "counts": {
+   "ERROR": 0,
+   "WARN": 11,
+   "INFO": 56,
+   "respond": 9
+  },
+  "signature": "none",
+  "truncated": false,
+  "missing_ratio": 0.0,
+  "parse": {
+   "whole_ok": true,
+   "cut_tail": false,
+   "syntax_errors": 0
+  },
+  "errors": [],
+  "warns": [
+   {
+    "rule": "W8a",
+    "word": "Abflug",
+    "seq": 6,
+    "path": "emoji",
+    "msg": "🛫 與同輪的「abfliegen」重複"
+   },
+   {
+    "rule": "W6d",
+    "word": "allein",
+    "seq": 13,
+    "path": "senses",
+    "msg": "hints.pos 的 adj. 沒有出現在任何義項",
+    "respond": true
+   },
+   {
+    "rule": "W8a",
+    "word": "anrufen",
+    "seq": 34,
+    "path": "emoji",
+    "msg": "📞 與同輪的「Anruf」重複"
+   },
+   {
+    "rule": "W6a",
+    "word": "Anzeige",
+    "seq": 39,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Anzeige",
+    "seq": 39,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Ausgang",
+    "seq": 62,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "ausmachen",
+    "seq": 67,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "ausmachen",
+    "seq": 67,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "ausziehen",
+    "seq": 72,
+    "path": "senses[2]",
+    "msg": "與 given 不同的欄位：forms.perf（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Bank",
+    "seq": 87,
+    "path": "senses[1]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6d",
+    "word": "beide",
+    "seq": 95,
+    "path": "senses",
+    "msg": "hints.pos 的 num. 沒有出現在任何義項",
+    "respond": true
+   }
+  ],
+  "info": [
+   {
+    "rule": "I2",
+    "word": "ab",
+    "seq": 1,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「從…起」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "ab",
+    "seq": 1,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「（時刻表）出發」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "ab",
+    "seq": 1,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「（鈕扣等）掉了」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "aber",
+    "seq": 2,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「可是」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "aber",
+    "seq": 2,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「不過」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "aber",
+    "seq": 2,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「可是」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Abflug",
+    "seq": 6,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「出發（班機）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "abholen",
+    "seq": 8,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「接（人）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "abholen",
+    "seq": 8,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「取（物）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Achtung",
+    "seq": 10,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「注意！小心！」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "allein",
+    "seq": 13,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「單獨」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "allein",
+    "seq": 13,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「單單」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Alter",
+    "seq": 16,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「年紀」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "an",
+    "seq": 17,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「靠近」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "an",
+    "seq": 17,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「靠近」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "an",
+    "seq": 17,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「（燈）開著」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "an",
+    "seq": 17,
+    "path": "senses",
+    "msg": "zh_hints[2] 的「於（時間）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "anbieten",
+    "seq": 19,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「請（用）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "anbieten",
+    "seq": 19,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「招待」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Angebot",
+    "seq": 23,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「提供的東西」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Angebot",
+    "seq": 23,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「所提供的選項」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Angebot",
+    "seq": 23,
+    "path": "senses",
+    "msg": "zh_hints[2] 的「供給」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "anrufen",
+    "seq": 34,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「打電話給」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Ansage",
+    "seq": 35,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「宣告」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Anschluss",
+    "seq": 36,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「接駁」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Anschluss",
+    "seq": 36,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「（電話）線路」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Anschluss",
+    "seq": 36,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「接駁」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Anschluss",
+    "seq": 36,
+    "path": "senses",
+    "msg": "zh_hints[2] 的「接駁」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Anschluss",
+    "seq": 36,
+    "path": "senses",
+    "msg": "zh_hints[2] 的「連線」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Anschluss",
+    "seq": 36,
+    "path": "senses",
+    "msg": "zh_hints[2] 的「接續班次」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Antwort",
+    "seq": 37,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「回答」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Antwort",
+    "seq": 37,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「回覆」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "anziehen",
+    "seq": 40,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「穿（衣服）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Apartment",
+    "seq": 41,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「公寓套房」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Arbeitsplatz",
+    "seq": 47,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「工作職位」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "auch",
+    "seq": 50,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「真是」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "auf",
+    "seq": 51,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「去（活動）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "auf sein",
+    "seq": 52,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「起床了」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "aus",
+    "seq": 58,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「（燈）關著」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "aus",
+    "seq": 58,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「用…製成」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Auskunft",
+    "seq": 63,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「查詢台」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "ausmachen",
+    "seq": 67,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「使…覺得困擾」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "ausmachen",
+    "seq": 67,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「…不介意」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "ausziehen",
+    "seq": 72,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「脫（衣服）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Bad",
+    "seq": 79,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「洗澡」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "baden",
+    "seq": 80,
+    "path": "senses",
+    "msg": "zh_hints[2] 的「洗澡（泡澡）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Bahn",
+    "seq": 81,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「（電車）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "bald",
+    "seq": 84,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「很快」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "bar",
+    "seq": 88,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「現金的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "bar",
+    "seq": 88,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「（付款時）以現金」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "bedeuten",
+    "seq": 92,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「表示」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "beide",
+    "seq": 95,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「兩者」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "beide",
+    "seq": 95,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「雙方」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "beide",
+    "seq": 95,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「兩個的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "beide",
+    "seq": 95,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「雙方」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Bekannte",
+    "seq": 99,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「認識的人」沒有逐字出現在任何 zh"
+   }
+  ],
+  "doubts": [],
+  "pending": [],
+  "skipped": [
+   "S12、I3（回報檔，第 ② 段）"
+  ],
+  "stats": {
+   "entries": 100,
+   "error_entries": 0,
+   "senses_avg": 1.19,
+   "meanings_avg": 2.02,
+   "w3_nodata": 0,
+   "bands": [
+    {
+     "from": 1,
+     "to": 25,
+     "got": 25,
+     "errors": 0,
+     "warns": 2
+    },
+    {
+     "from": 26,
+     "to": 50,
+     "got": 25,
+     "errors": 0,
+     "warns": 3
+    },
+    {
+     "from": 51,
+     "to": 75,
+     "got": 25,
+     "errors": 0,
+     "warns": 4
+    },
+    {
+     "from": 76,
+     "to": 100,
+     "got": 25,
+     "errors": 0,
+     "warns": 2
+    }
+   ],
+   "by_rule": {
+    "I2": 56,
+    "W1": 2,
+    "W6a": 5,
+    "W6d": 2,
+    "W8a": 2
+   }
+  }
+ },
+ "signature": "none",
+ "f_preview": {
+  "counts": {
+   "ERROR": 0,
+   "WARN": 11,
+   "INFO": 56,
+   "respond": 9
+  },
+  "signature": "none"
+ }
+}
