@@ -1,0 +1,350 @@
+{
+ "p_check_id": "cd1b255ddbd4788a",
+ "decisions": [
+  {
+   "word": "nicht-alkoholische Getränke",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意：涵蓋各類無酒精飲料"
+  },
+  {
+   "word": "Oberteil",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意：top shirt 不自然"
+  },
+  {
+   "word": "Objekt",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "受詞與物體、對象意思相關且形態相同，依規則不拆義項"
+  },
+  {
+   "word": "öffentlich-rechtlich",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：指公法上的法律地位"
+  },
+  {
+   "word": "Öko-Wellness-Bauernhof",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意：較貼近詞義"
+  },
+  {
+   "word": "Oper",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "歌劇與歌劇院是轉喻、形態相同，依規則放同一義項"
+  },
+  {
+   "word": "Oper",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意：首義是歌劇演出"
+  },
+  {
+   "word": "operieren",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意：呈現動作"
+  },
+  {
+   "word": "Organisation",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "籌劃義在 Duden 也可有複數，形態相同、意思相關，不拆；且「組織機構」不如「組織」自然"
+  },
+  {
+   "word": "Packung",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「包裝容器」「一包或一盒」說法生硬，改用 extra"
+  },
+  {
+   "word": "Paprika",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：香料義只用陽性、無複數，形態不同可拆"
+  },
+  {
+   "word": "Paprikagemüse",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：詞本身未限定燉煮"
+  },
+  {
+   "word": "Paprikagemüse",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意：配合甜椒料理"
+  },
+  {
+   "word": "Paprikasuppe",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意：避免誤為胡椒湯"
+  },
+  {
+   "word": "Parkplatz",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "停車場與停車位意思相關、形態相同，依規則放同一義項"
+  },
+  {
+   "word": "Performance",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "表演與表現意思相關、形態相同，不拆義項"
+  },
+  {
+   "word": "Pfeffersalami",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意：指明胡椒口味"
+  },
+  {
+   "word": "Pfund",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "zh 加括號說明較累贅，換算寫進 note 即可"
+  },
+  {
+   "word": "Pfund",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "skip",
+   "reason": "「數字後可用」失去原註「數字後不變」的重點，改用 extra 寫兩者兼具的 note"
+  },
+  {
+   "word": "Podcast",
+   "path": "senses[0].zh",
+   "type": "mainland_term",
+   "action": "skip",
+   "reason": "同意播客偏大陸用語，但「網路隨選音訊節目」太冗長，改用 extra"
+  },
+  {
+   "word": "Presse",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：壓榨機與新聞界意思無關且複數不同，可拆"
+  },
+  {
+   "word": "Puppentheater",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "表演與劇場意思相關、形態相同，不拆；改用 extra 調整 zh"
+  },
+  {
+   "word": "Puppentheater",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意：首義是偶戲表演"
+  },
+  {
+   "word": "Quark",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：乳酪與口語的胡說意思無關，可拆"
+  },
+  {
+   "word": "Quatsch",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：名詞義用無稽之談較清楚"
+  },
+  {
+   "word": "Regie",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：名詞義用導演工作"
+  },
+  {
+   "word": "Reifenpanne",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「輪胎故障」不自然；改用 extra 保留爆胎並補漏氣"
+  },
+  {
+   "word": "Reiseveranstalter",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「旅遊行程主辦業者」生硬，A 的旅行社是台灣常用對應"
+  },
+  {
+   "word": "reklamieren",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「就瑕疵提出申訴」生硬，A 的投訴、要求退換較常用"
+  },
+  {
+   "word": "roh",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "粗暴義由「生、粗」引申而來、形態相同，依規則放同一義項"
+  }
+ ],
+ "extra": [
+  {
+   "word": "Packung",
+   "path": "senses[0].zh",
+   "value": [
+    "包裝盒",
+    "一包",
+    "一盒"
+   ],
+   "reason": "指裝成一份的容器或量，避免「包裝」被讀成動作"
+  },
+  {
+   "word": "Pfund",
+   "path": "senses[0].note",
+   "value": "德國指 500 公克，英美制一磅約 454 公克；數字後不變：zwei Pfund",
+   "reason": "補英美制換算並保留數字後不變的說明"
+  },
+  {
+   "word": "Podcast",
+   "path": "senses[0].zh",
+   "value": [
+    "網路音訊節目"
+   ],
+   "reason": "避免大陸用語播客，用台灣可理解的說法"
+  },
+  {
+   "word": "Puppentheater",
+   "path": "senses",
+   "value": [
+    {
+     "pos": "n.",
+     "zh": [
+      "偶戲",
+      "偶戲劇場"
+     ],
+     "gender": [
+      "n"
+     ],
+     "plural": "Puppentheater",
+     "parts": [
+      "Puppe",
+      "Theater"
+     ],
+     "parts_form": [
+      "Puppen",
+      "theater"
+     ]
+    }
+   ],
+   "reason": "偶不限木製；表演與場地相關，放同一義項"
+  },
+  {
+   "word": "Reifenpanne",
+   "path": "senses[0].zh",
+   "value": [
+    "爆胎",
+    "輪胎漏氣"
+   ],
+   "reason": "涵蓋漏氣情形，保留常用的爆胎"
+  }
+ ],
+ "doubt_views": [
+  {
+   "id": "d001",
+   "view": "agree",
+   "reason": "Duden 的複數是 Nicknames（英語借詞加 -s）"
+  }
+ ],
+ "warn_views": [
+  {
+   "id": "w001",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w002",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w003",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項（複數符合 given）"
+  },
+  {
+   "id": "w004",
+   "view": "accept",
+   "reason": "香料義只用陽性、不可數，形態與蔬菜義不同，是該拆的義項"
+  },
+  {
+   "id": "w005",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w007",
+   "view": "accept",
+   "reason": "重量單位與英鎊意思無關，依規則拆義項"
+  },
+  {
+   "id": "w006",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w009",
+   "view": "accept",
+   "reason": "壓榨機與新聞界意思無關，壓榨機可數、新聞界無複數，是該拆的義項"
+  },
+  {
+   "id": "w010",
+   "view": "accept",
+   "reason": "過程與訴訟意思無關，依規則拆義項"
+  },
+  {
+   "id": "w011",
+   "view": "fix",
+   "reason": "skip B 的拆分，改用 extra 調整單一義項的 zh"
+  },
+  {
+   "id": "w012",
+   "view": "accept",
+   "reason": "乳酪與口語的胡說意思無關，依規則拆義項"
+  },
+  {
+   "id": "w013",
+   "view": "accept",
+   "reason": "右邊的與合適的意思無關，依規則拆義項"
+  },
+  {
+   "id": "w014",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  }
+ ]
+}
