@@ -1,0 +1,281 @@
+{
+ "p_check_id": "63d6c09b7d785fd2",
+ "decisions": [
+  {
+   "word": "texten",
+   "path": "senses[0].zh",
+   "type": "zh_missing",
+   "action": "skip",
+   "reason": "uncertain，一律 skip"
+  },
+  {
+   "word": "Theater",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "skip",
+   "reason": "🎭 是劇院／戲劇最通用的代表圖示，首義兩個意思都對得上"
+  },
+  {
+   "word": "Top-Designer",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "skip",
+   "reason": "Top-Designer 在德語多指時尚設計師，fashion designer 較具體好畫"
+  },
+  {
+   "word": "Traumwetter",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "skip",
+   "reason": "「絕佳的天氣」一般就是晴朗好天氣，sunny weather 具體可畫"
+  },
+  {
+   "word": "traurig",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "image_query 只給名詞或動作；形容詞改 null"
+  },
+  {
+   "word": "trotzdem",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "「但還是」比「仍然」更能表現讓步語氣"
+  },
+  {
+   "word": "typisch",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "typisch für 正是「…特有的」，保留兩個意思較完整"
+  },
+  {
+   "word": "überfliegen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "快速瀏覽是飛越的引申，意思相關、形態相同，依規則放同一義項（回應 w001）"
+  },
+  {
+   "word": "überlegen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "sich etwas überlegen 與 überlegen 意思基本相同，A 以 refl_optional 表示即可"
+  },
+  {
+   "word": "übersetzen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "可分的「擺渡到對岸」遠超 A1～B1 常用範圍，不列（回應 w002）"
+  },
+  {
+   "word": "Uhrzeit",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「鐘錶顯示的時間」不自然；時間、時刻已清楚"
+  },
+  {
+   "word": "um die Welt segeln",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "skip",
+   "reason": "global sailing voyage 不比 sailing boat 好畫"
+  },
+  {
+   "word": "unglaublich",
+   "path": "senses",
+   "type": "pos_missing",
+   "action": "skip",
+   "reason": "加強語氣用法是形容詞當副詞用，Duden 列在形容詞下，不另標 adv."
+  },
+  {
+   "word": "unregelmäßig",
+   "path": "topics",
+   "type": "topics_bad",
+   "action": "apply",
+   "reason": "可形容各種事物，不限學習場景"
+  },
+  {
+   "word": "unsympathisch",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「讓人沒有好感的」冗長，A 的譯法自然"
+  },
+  {
+   "word": "Unterschied",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "差別與不同之處是同義換說法，改為單一「差異」"
+  },
+  {
+   "word": "Unwetter",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「劇烈天氣」不是台灣慣用說法，A 的暴風雨、惡劣天氣較好"
+  },
+  {
+   "word": "Urlaubsort",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "vacation destination 較貼近「度假地點」"
+  },
+  {
+   "word": "Vanilleeis",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "skip",
+   "reason": "🍦 一般就是香草霜淇淋的樣子，意思明確"
+  },
+  {
+   "word": "Variante",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「變體」是 Variante 的標準譯法，刪掉反而不精確"
+  },
+  {
+   "word": "verabschieden",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "送別與通過法案意思無關，應拆義項；並刪去重複的告別"
+  },
+  {
+   "word": "vereinbaren",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "「兼顧」義超出這個程度的常用範圍，不新增"
+  },
+  {
+   "word": "Verkehrsmittel",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "交通工具不限大眾運輸"
+  },
+  {
+   "word": "Viertel",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "街區義與四分之一、一刻鐘無關，應拆義項"
+  },
+  {
+   "word": "von … bis",
+   "path": "senses[0].case",
+   "type": "case_wrong",
+   "action": "apply",
+   "reason": "von 接與格、bis 單用接受格，兩格都要列"
+  },
+  {
+   "word": "von … bis",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "apply",
+   "reason": "補上 bis 的格位說明，與 case 一致"
+  },
+  {
+   "word": "vorbeifahren",
+   "path": "senses[1].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "bei jemandem vorbeifahren 一般就是「順路去」，B 的譯法不自然"
+  },
+  {
+   "word": "Vorliebe",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "偏好、特別喜愛只是換說法，留一個即可"
+  },
+  {
+   "word": "vorn",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "apply",
+   "reason": "用自己的話寫，資訊不變"
+  },
+  {
+   "word": "vorspielen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "演奏表演與假裝騙人意思無關，拆義項並補 gov"
+  },
+  {
+   "word": "wahnsinnig",
+   "path": "senses",
+   "type": "pos_missing",
+   "action": "skip",
+   "reason": "Duden 把加強語氣用法列在形容詞下，不另立 adv.；zh_hints 也把「極其」歸在同一詞條"
+  },
+  {
+   "word": "Wäsche",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "Duden 不分義項、複數就是 Wäschen；拆出無複數義項沒有依據（回應 w008）"
+  },
+  {
+   "word": "Weihnachten",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "skip",
+   "reason": "christmas 的圖片主體明確（聖誕樹等），可保留"
+  }
+ ],
+ "extra": [],
+ "doubt_views": [
+  {
+   "id": "d001",
+   "view": "disagree",
+   "reason": "Duden 的 Wäsche 複數就是 Wäschen，鎖定值沒錯"
+  }
+ ],
+ "warn_views": [
+  {
+   "id": "w001",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w002",
+   "view": "fix",
+   "reason": "skip B 新增的可分義項，F 只有翻譯義"
+  },
+  {
+   "id": "w003",
+   "view": "accept",
+   "reason": "送別與通過法案意思無關，依規則②拆開"
+  },
+  {
+   "id": "w005",
+   "view": "accept",
+   "reason": "Duden 把 viel 當不定代名詞／數詞，只立 pron.，限定詞用法寫在 note"
+  },
+  {
+   "id": "w006",
+   "view": "accept",
+   "reason": "街區義與比例義無關，依規則②拆開"
+  },
+  {
+   "id": "w007",
+   "view": "accept",
+   "reason": "演奏表演與假裝騙人意思無關，依規則②拆開"
+  },
+  {
+   "id": "w008",
+   "view": "fix",
+   "reason": "skip B 的拆分，F 維持單一義項、複數 Wäschen"
+  }
+ ]
+}
