@@ -1,0 +1,444 @@
+{
+ "tool": "de_pcheck",
+ "ok": true,
+ "p_check_id": "7816f4f85e2f511b",
+ "round": "W0014",
+ "errors": [],
+ "warns": [
+  {
+   "rule": "W6a",
+   "word": "negativ",
+   "seq": 1329,
+   "path": "senses[2]",
+   "msg": "與 senses[1] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w001"
+  },
+  {
+   "rule": "W6d",
+   "word": "nicht mehr",
+   "seq": 1336,
+   "path": "senses",
+   "msg": "hints.pos 的 adv. 沒有出現在任何義項",
+   "respond": true,
+   "id": "w002"
+  },
+  {
+   "rule": "W6d",
+   "word": "nicht so",
+   "seq": 1337,
+   "path": "senses",
+   "msg": "hints.pos 的 adv. 沒有出現在任何義項",
+   "respond": true,
+   "id": "w003"
+  },
+  {
+   "rule": "W6d",
+   "word": "noch einmal",
+   "seq": 1339,
+   "path": "senses",
+   "msg": "hints.pos 的 adv. 沒有出現在任何義項",
+   "respond": true,
+   "id": "w004"
+  },
+  {
+   "rule": "W6d",
+   "word": "okay",
+   "seq": 1350,
+   "path": "senses",
+   "msg": "hints.pos 的 adv. 沒有出現在任何義項",
+   "respond": true,
+   "id": "w005"
+  },
+  {
+   "rule": "W6a",
+   "word": "Optik",
+   "seq": 1355,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w006"
+  },
+  {
+   "rule": "W1",
+   "word": "passieren",
+   "seq": 1371,
+   "path": "senses[1]",
+   "msg": "與 given 不同的欄位：forms.perf（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w007"
+  },
+  {
+   "rule": "W6a",
+   "word": "Persönlichkeit",
+   "seq": 1377,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w008"
+  },
+  {
+   "rule": "W6a",
+   "word": "Pflaster",
+   "seq": 1379,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w009"
+  },
+  {
+   "rule": "W1",
+   "word": "Plastik",
+   "seq": 1385,
+   "path": "senses[1]",
+   "msg": "與 given 不同的欄位：gender、sg_only（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w010"
+  },
+  {
+   "rule": "W6a",
+   "word": "positiv",
+   "seq": 1393,
+   "path": "senses[2]",
+   "msg": "與 senses[1] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w011"
+  }
+ ],
+ "doubts": [],
+ "issues": {
+  "counts": {
+   "applied": 31
+  },
+  "attention": []
+ },
+ "unsure": [
+  {
+   "word": "Nachbar",
+   "path": "senses[0].weak",
+   "reason": "Duden 屬格 des Nachbarn（少數 Nachbars），依 n-Deklination 標 weak"
+  },
+  {
+   "word": "okay",
+   "path": "senses[1].indecl",
+   "reason": "口語形容詞，多作表語；標為不變化、不可比較"
+  },
+  {
+   "word": "plus",
+   "path": "senses[1].case",
+   "reason": "Duden 標接 Gen（商業用語），口語也接 Dat"
+  },
+  {
+   "word": "Pantomime-Spiel",
+   "path": "senses[0].plural",
+   "reason": "依末成分 Spiel 推出 Pantomime-Spiele"
+  },
+  {
+   "word": "Pech",
+   "path": "senses[0].plural",
+   "reason": "「倒楣」義無複數，填 null"
+  }
+ ],
+ "hints_dropped": [
+  {
+   "word": "Person",
+   "hint": "zh_hints:0",
+   "reason": "「（pro Person）每人」是固定搭配的意思，寫進 note，不另立 zh"
+  }
+ ],
+ "p_report": {
+  "tool": "de_check_word",
+  "rules_version": 2,
+  "round": "W0014",
+  "stage": "P",
+  "attempt": 1,
+  "expected": 100,
+  "got": 100,
+  "gate": "REPORT",
+  "counts": {
+   "ERROR": 0,
+   "WARN": 11,
+   "INFO": 17,
+   "respond": 11
+  },
+  "signature": "none",
+  "truncated": false,
+  "missing_ratio": 0.0,
+  "parse": {
+   "whole_ok": true,
+   "cut_tail": false,
+   "syntax_errors": 0
+  },
+  "errors": [],
+  "warns": [
+   {
+    "rule": "W6a",
+    "word": "negativ",
+    "seq": 1329,
+    "path": "senses[2]",
+    "msg": "與 senses[1] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6d",
+    "word": "nicht mehr",
+    "seq": 1336,
+    "path": "senses",
+    "msg": "hints.pos 的 adv. 沒有出現在任何義項",
+    "respond": true
+   },
+   {
+    "rule": "W6d",
+    "word": "nicht so",
+    "seq": 1337,
+    "path": "senses",
+    "msg": "hints.pos 的 adv. 沒有出現在任何義項",
+    "respond": true
+   },
+   {
+    "rule": "W6d",
+    "word": "noch einmal",
+    "seq": 1339,
+    "path": "senses",
+    "msg": "hints.pos 的 adv. 沒有出現在任何義項",
+    "respond": true
+   },
+   {
+    "rule": "W6d",
+    "word": "okay",
+    "seq": 1350,
+    "path": "senses",
+    "msg": "hints.pos 的 adv. 沒有出現在任何義項",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Optik",
+    "seq": 1355,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "passieren",
+    "seq": 1371,
+    "path": "senses[1]",
+    "msg": "與 given 不同的欄位：forms.perf（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Persönlichkeit",
+    "seq": 1377,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Pflaster",
+    "seq": 1379,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Plastik",
+    "seq": 1385,
+    "path": "senses[1]",
+    "msg": "與 given 不同的欄位：gender、sg_only（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "positiv",
+    "seq": 1393,
+    "path": "senses[2]",
+    "msg": "與 senses[1] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   }
+  ],
+  "info": [
+   {
+    "rule": "I2",
+    "word": "Mütze",
+    "seq": 1307,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「帽子（無簷帽）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Nähe",
+    "seq": 1316,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「近處」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "neben",
+    "seq": 1326,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「在…旁邊」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "nennen",
+    "seq": 1330,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「稱呼」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "nennen",
+    "seq": 1330,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「叫做」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "nennen",
+    "seq": 1330,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「稱為」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "nennen",
+    "seq": 1330,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「叫做」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "nett",
+    "seq": 1332,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「好的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "nett",
+    "seq": 1332,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「友善的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "notieren",
+    "seq": 1342,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「記錄」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Pantomime-Spiel",
+    "seq": 1366,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Pantomime」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "passen",
+    "seq": 1370,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「合適」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "passen",
+    "seq": 1370,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「合適」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "passen",
+    "seq": 1370,
+    "path": "senses",
+    "msg": "zh_hints[1] 的「搭配」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Pech",
+    "seq": 1372,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「倒楣」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Person",
+    "seq": 1374,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「每人」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Produktmerkmal",
+    "seq": 1400,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Merkmal」不在字表"
+   }
+  ],
+  "doubts": [],
+  "pending": [],
+  "skipped": [
+   "S12、I3（回報檔，第 ② 段）"
+  ],
+  "stats": {
+   "entries": 100,
+   "error_entries": 0,
+   "senses_avg": 1.16,
+   "meanings_avg": 1.58,
+   "w3_nodata": 3,
+   "bands": [
+    {
+     "from": 1,
+     "to": 25,
+     "got": 25,
+     "errors": 0,
+     "warns": 0
+    },
+    {
+     "from": 26,
+     "to": 50,
+     "got": 25,
+     "errors": 0,
+     "warns": 5
+    },
+    {
+     "from": 51,
+     "to": 75,
+     "got": 25,
+     "errors": 0,
+     "warns": 2
+    },
+    {
+     "from": 76,
+     "to": 100,
+     "got": 25,
+     "errors": 0,
+     "warns": 4
+    }
+   ],
+   "by_rule": {
+    "I1": 2,
+    "I2": 15,
+    "W1": 2,
+    "W6a": 5,
+    "W6d": 4
+   }
+  }
+ },
+ "signature": "none",
+ "f_preview": {
+  "counts": {
+   "ERROR": 0,
+   "WARN": 11,
+   "INFO": 17,
+   "respond": 11
+  },
+  "signature": "none"
+ }
+}

@@ -1,0 +1,564 @@
+{
+  "batch": "W0014",
+  "checked": 100,
+  "reviewed": [
+    "Musiker",
+    "Musikinstrument",
+    "Musikproduktion",
+    "Musikschule",
+    "Müsli",
+    "Muttersprache",
+    "Mütze",
+    "na los",
+    "na schön",
+    "Nachbar",
+    "Nachbarhaus",
+    "Nachmittag",
+    "nachmittags",
+    "nachsprechen",
+    "Nacht",
+    "Nähe",
+    "Namensschild",
+    "nämlich",
+    "Nase",
+    "Natur",
+    "natürlich",
+    "Naturmedizin",
+    "Navi",
+    "Navigator",
+    "Nebel",
+    "neben",
+    "Nebenkosten",
+    "neblig",
+    "negativ",
+    "nennen",
+    "nerven",
+    "nett",
+    "Neujahr",
+    "Neuschnee",
+    "neutral",
+    "nicht mehr",
+    "nicht so",
+    "Niederländisch",
+    "noch einmal",
+    "Norden",
+    "Norwegen",
+    "notieren",
+    "Notiz",
+    "Notizbuch",
+    "November",
+    "nun",
+    "ob",
+    "oh nein",
+    "Ohr",
+    "okay",
+    "Oktober",
+    "Oktoberfest",
+    "Onkel",
+    "Open-Air-Party",
+    "Optik",
+    "Orange",
+    "orange",
+    "Orangensaft",
+    "Orchesterprobe",
+    "ordentlich",
+    "ordnen",
+    "Osten",
+    "Ostern",
+    "Österreich",
+    "Paar",
+    "Pantomime-Spiel",
+    "Papa",
+    "Park",
+    "parken",
+    "passen",
+    "passieren",
+    "Pech",
+    "peinlich",
+    "Person",
+    "persönlich",
+    "Persönliches",
+    "Persönlichkeit",
+    "Pfeffer",
+    "Pflaster",
+    "Physik",
+    "Picknick",
+    "Pizza",
+    "Plakat",
+    "planen",
+    "Plastik",
+    "plus",
+    "Politiker",
+    "Politiker werden",
+    "Polizist",
+    "Polnisch",
+    "Portugal",
+    "Position",
+    "positiv",
+    "praktisch",
+    "Privatreise",
+    "Problemurlaub",
+    "Problemurlaubs-Blog",
+    "Produkt",
+    "Produktinformation",
+    "Produktmerkmal"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Mütze",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "soft cap",
+      "reason": "knit hat 只指針織毛帽，首義涵蓋其他材質的無簷帽"
+    },
+    {
+      "word": "nachmittags",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "在下午"
+      ],
+      "reason": "nachmittags 可以指下午或習慣在下午做某事，並未指定每天"
+    },
+    {
+      "word": "Nacht",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "圖示也常指城市夜景，有超出夜晚本身的常見聯想"
+    },
+    {
+      "word": "Nähe",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "附近",
+        "親近感"
+      ],
+      "reason": "附近與近處在此同義，表示人際關係時用名詞親近感較明確"
+    },
+    {
+      "word": "nämlich",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "medium",
+      "fix": "放在句中補述原因，維持主句語序，也可引出具體說明",
+      "reason": "只解釋原因義會漏掉第二個譯義的用法，主句語序也有助於區別原因連接詞"
+    },
+    {
+      "word": "Naturmedizin",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "herbal medicine 只呈現草藥，自然療法也涵蓋其他療法"
+    },
+    {
+      "word": "neben",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "prep.",
+          "zh": [
+            "在……旁邊"
+          ],
+          "case": [
+            "Akk",
+            "Dat"
+          ],
+          "note": "表示所在位置時用與格，表示移往旁邊時用受格"
+        },
+        {
+          "pos": "prep.",
+          "zh": [
+            "除了……還有"
+          ],
+          "case": [
+            "Dat"
+          ]
+        }
+      ],
+      "reason": "表示附加時只接與格，空間義才依位置或方向選擇格位"
+    },
+    {
+      "word": "negativ",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "負面的",
+            "消極的"
+          ],
+          "comp": "negativer",
+          "sup": "am negativsten"
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "陰性的（檢驗）"
+          ],
+          "comp": null,
+          "sup": null
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "負的（數值）"
+          ],
+          "comp": null,
+          "sup": null
+        }
+      ],
+      "reason": "檢驗陰性與數值小於零都表示類別，應與可比較的負面評價分開"
+    },
+    {
+      "word": "nennen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "稱（某人或某物）為",
+        "說出（名稱）"
+      ],
+      "reason": "叫做容易被理解成主語本身的名稱，nennen 在這裡是替受詞命名或說出其名稱"
+    },
+    {
+      "word": "nerven",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "使（某人）心煩"
+      ],
+      "reason": "使人心煩和惹惱某人在本義項重疊"
+    },
+    {
+      "word": "nett",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "親切的",
+        "令人愉快的"
+      ],
+      "reason": "親切的與友善的在此重複，形容相處或活動愉快時用令人愉快的更清楚"
+    },
+    {
+      "word": "nicht mehr",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "不再"
+      ],
+      "reason": "不再和已經不在本義項都是表示原有狀況已停止"
+    },
+    {
+      "word": "notieren",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "記下"
+      ],
+      "reason": "記下與記錄在這裡指同一個把資訊寫下來的動作"
+    },
+    {
+      "word": "oh nein",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "糟了",
+        "天啊"
+      ],
+      "reason": "噢不逐字套用外語語序，改成台灣常用的驚呼說法可清楚傳達語氣"
+    },
+    {
+      "word": "okay",
+      "path": "senses",
+      "type": "pos_wrong",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "interj.",
+          "zh": [
+            "好",
+            "沒問題"
+          ],
+          "note": "單獨使用時表示同意或接受"
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "還可以的"
+          ],
+          "comp": null,
+          "sup": null,
+          "note": "多作表語，口語定語也可有詞尾，如 ein okayer Film"
+        }
+      ],
+      "reason": "單獨回應時屬感嘆用法，形容詞在口語作定語時也可帶詞尾"
+    },
+    {
+      "word": "Oktoberfest",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "十月啤酒節"
+      ],
+      "reason": "此名稱也用於慕尼黑以外的同類活動"
+    },
+    {
+      "word": "Oktoberfest",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "最著名的是慕尼黑啤酒節，其他城市也會舉辦同名活動",
+      "reason": "補一句地名用法可保留原譯所指的知名節慶"
+    },
+    {
+      "word": "Ostern",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "easter eggs 指復活節彩蛋，未描述詞條的節日義本身"
+    },
+    {
+      "word": "Paar",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "couple 容易呈現情侶，首義涵蓋任一配成一對的人或物"
+    },
+    {
+      "word": "parken",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "停車標誌主要標示可停車的地點，與停車的動作不同"
+    },
+    {
+      "word": "passen",
+      "path": "senses[0].gov",
+      "type": "gov_wrong",
+      "severity": "medium",
+      "fix": "+ Dat",
+      "reason": "合身或適合某人時，所搭配的人使用與格"
+    },
+    {
+      "word": "passen",
+      "path": "senses[1].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "與……相配"
+      ],
+      "reason": "與某物相配及搭配在這個義項意義重複"
+    },
+    {
+      "word": "passieren",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "發生"
+          ],
+          "forms": {
+            "pres3": "passiert",
+            "pret": "passierte",
+            "perf": "ist passiert"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "通過（某處）"
+          ],
+          "forms": {
+            "pres3": "passiert",
+            "pret": "passierte",
+            "perf": "hat passiert"
+          }
+        }
+      ],
+      "reason": "及物用法可表示通過邊界或地點，完成式用 haben，須與發生義分開"
+    },
+    {
+      "word": "Pech",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": [
+        "壞運氣"
+      ],
+      "reason": "Pech 是名詞，壞運氣比單獨的倒楣更符合這個詞性"
+    },
+    {
+      "word": "peinlich",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "令人尷尬的"
+      ],
+      "reason": "尷尬的和難堪的在這個義項指相同的感受"
+    },
+    {
+      "word": "persönlich",
+      "path": "senses",
+      "type": "pos_missing",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "個人的",
+            "私人的"
+          ],
+          "comp": "persönlicher",
+          "sup": "am persönlichsten"
+        },
+        {
+          "pos": "adv.",
+          "zh": [
+            "親自"
+          ],
+          "note": "表示由本人出面，如 persönlich vorbeikommen"
+        }
+      ],
+      "reason": "親自有由本人出面的獨立副詞義，直接列在形容詞中會混淆詞性"
+    },
+    {
+      "word": "Persönliches",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "私事"
+      ],
+      "reason": "私事和個人的事在這裡只是同一個義項的兩種說法"
+    },
+    {
+      "word": "Persönlichkeit",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "個性",
+            "人格"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Persönlichkeiten"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "知名人物"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Persönlichkeiten"
+        }
+      ],
+      "reason": "人的性格與有知名度的人物是兩個不同的指涉"
+    },
+    {
+      "word": "Pfeffer",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "peppercorns",
+      "reason": "胡椒義也包括白胡椒等品種，black pepper 把範圍限於黑胡椒"
+    },
+    {
+      "word": "Plastik",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "塑膠"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "雕塑作品"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Plastiken"
+        }
+      ],
+      "reason": "常用的雕塑義是陰性且有複數，與中性的塑膠義應分開"
+    },
+    {
+      "word": "positiv",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "正面的",
+            "積極的"
+          ],
+          "comp": "positiver",
+          "sup": "am positivsten"
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "陽性的（檢驗）"
+          ],
+          "comp": null,
+          "sup": null
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "正的（數值）"
+          ],
+          "comp": null,
+          "sup": null
+        }
+      ],
+      "reason": "檢驗陽性與數值大於零都表示類別，應與可比較的正面評價分開"
+    }
+  ]
+}
