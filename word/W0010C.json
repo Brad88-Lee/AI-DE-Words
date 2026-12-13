@@ -1,0 +1,381 @@
+{
+ "p_check_id": "6d0576fbbca50b9a",
+ "decisions": [
+  {
+   "word": "einfahren",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：車輛駛入用 sein，操縱裝置收回部件用 haben，應分列。"
+  },
+  {
+   "word": "Einrichtung",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：泛指室內陳設時常用單數，而個別設施與機構可以用 Einrichtungen 計數。"
+  },
+  {
+   "word": "eintragen",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：填入與填寫在原義項重複，登記則表示把資料列入名冊或紀錄。"
+  },
+  {
+   "word": "Eis",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "冰與冰淇淋意思相關、形態相同，依規則放在同一個義項（回應 w002）"
+  },
+  {
+   "word": "Eis",
+   "path": "topics",
+   "type": "topics_bad",
+   "action": "skip",
+   "reason": "Eis 在 A1 常指冰淇淋，A 以飲食為主分類、天氣與環境為次已足夠，不必再加日常生活"
+  },
+  {
+   "word": "Elfchen-Gedicht",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：這種詩由十一個詞組成，十一字容易被理解成十一個漢字或字母。"
+  },
+  {
+   "word": "Elfchen-Gedicht",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "apply",
+   "reason": "同意：應給出按詞計算的行數分配，避免誤用字元計數。"
+  },
+  {
+   "word": "Enkel",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "apply",
+   "reason": "同意：陰性稱謂也適用於外孫女。"
+  },
+  {
+   "word": "Enkel",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意：grandchild 不分性別，首義為孫子或外孫。"
+  },
+  {
+   "word": "entspannen",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「緩和」已在 senses[1]，套用後兩個義項重複同義詞"
+  },
+  {
+   "word": "Erdgeschoss",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：底層也可能被理解成地下室，這個詞專指與地面相接的一樓。"
+  },
+  {
+   "word": "erkennen",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：認出和辨認可合併，並可另列發現某個事實的用法。"
+  },
+  {
+   "word": "erscheinen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "出現與出版意思相關、形態相同，應合併；改用 extra 寫兩個義項（回應 w003）"
+  },
+  {
+   "word": "etwa",
+   "path": "senses[0].zh",
+   "type": "zh_missing",
+   "action": "apply",
+   "reason": "同意：etwa 也可用於引出例子，例如 etwa in Berlin 可表示例如在柏林。"
+  },
+  {
+   "word": "euch",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：只標受格會漏掉常見的與格用法，例如 Ich helfe euch。"
+  },
+  {
+   "word": "Euro",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意：單用 euro 可能命中足球賽事等結果，補上貨幣類別可對應本義。"
+  },
+  {
+   "word": "extrem",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：extrem 表示程度極高時功能是加強另一個詞的語氣，與描述極端情形的形容詞義宜分列。"
+  },
+  {
+   "word": "Fall",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "「落下」義在 B1 以前不常用，A 只列情況、案件的義項已足（回應 w005）"
+  },
+  {
+   "word": "Fallschirm",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "skip",
+   "reason": "🪂 畫的就是降落傘，Emoji 12.0、未重複，意思明確，保留"
+  },
+  {
+   "word": "Familiengeschichte",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "家族史與家族故事意思相關，Duden 兩者都有複數 Familiengeschichten，不必為單複數拆義項（回應 w006）"
+  },
+  {
+   "word": "Fantasiefigur",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：兩條原譯都指想像中創造的角色，無須重複。"
+  },
+  {
+   "word": "farbig",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：彩色的與有色的在此義項重複。"
+  },
+  {
+   "word": "farblos",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：字面上沒有顏色通常不分程度，形容表現平淡乏味時則可以比較。"
+  },
+  {
+   "word": "fast",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：表示即將達到某個數量時可譯為將近，差不多也容易被理解為略多於該數量。"
+  },
+  {
+   "word": "Favorit",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "熱門人選與最愛都是「被偏好的對象」，意思相關，A 合併成一個義項較簡潔"
+  },
+  {
+   "word": "feminin",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：有女人味的與女性化的在這個義項重複。"
+  },
+  {
+   "word": "Fernsehen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "電視媒體與看電視意思相關、形態相同，維持一個義項（回應 w008）"
+  },
+  {
+   "word": "Fernsehen",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "skip",
+   "reason": "📺 是代表電視最常見的圖示，用在 Fernsehen 不致誤解，保留"
+  },
+  {
+   "word": "Fernsehen",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "skip",
+   "reason": "television 可以畫成圖片，保留 A 的值"
+  },
+  {
+   "word": "Feuerzeug",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意：lighter 也可能被讀成較輕或較淺，應明確搜尋打火機。"
+  },
+  {
+   "word": "Figur",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "Duden 身材義也有複數 Figuren，人物與棋子形態相同、意思相關，維持 A 的一個義項（回應 w010、w011）"
+  },
+  {
+   "word": "fit",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：fit 也可表示熟悉某項技能，其搭配與身體狀態的用法不同。"
+  },
+  {
+   "word": "Form",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "形狀與模具意思相關（模具決定形狀）、形態相同，維持一個義項（回應 w013）"
+  },
+  {
+   "word": "formulieren",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：formulieren 也常用於書面措辭，原第一譯法容易被理解為只用口語。"
+  },
+  {
+   "word": "fotografieren",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：拍攝也可能指錄製影像，拍照可精確指拍下靜態照片。"
+  },
+  {
+   "word": "Freizeitpark",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "apply",
+   "reason": "同意：雲霄飛車是遊樂園裡的一種設施，圖示也可只指這項遊樂設施。"
+  },
+  {
+   "word": "Frühlings-Angebot",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：Angebot 在促銷情境也可指組合優惠，不一定是降低單品售價。"
+  },
+  {
+   "word": "funktionieren",
+   "path": "topics",
+   "type": "topics_bad",
+   "action": "apply",
+   "reason": "同意：運作義適用於設備，方法行不行得通也常用於日常生活。"
+  },
+  {
+   "word": "furchtbar",
+   "path": "senses",
+   "type": "pos_missing",
+   "action": "apply",
+   "reason": "同意：furchtbar 修飾正面形容詞時只加強程度，並不表示那件事可怕或糟糕。"
+  }
+ ],
+ "extra": [
+  {
+   "word": "erscheinen",
+   "path": "senses",
+   "value": [
+    {
+     "pos": "v.",
+     "zh": [
+      "出現",
+      "（書刊）出版"
+     ],
+     "forms": {
+      "pres3": "erscheint",
+      "pret": "erschien",
+      "perf": "ist erschienen"
+     }
+    },
+    {
+     "pos": "v.",
+     "zh": [
+      "顯得"
+     ],
+     "forms": {
+      "pres3": "erscheint",
+      "pret": "erschien",
+      "perf": "ist erschienen"
+     },
+     "gov": "+ Dat",
+     "note": "例如 Das erscheint mir sinnvoll.（這在我看來很合理）"
+    }
+   ],
+   "reason": "出現與出版意思相關、形態相同而合併；顯得接第三格，另立義項（回應 w003）"
+  }
+ ],
+ "doubt_views": [
+  {
+   "id": "d001",
+   "view": "agree",
+   "reason": "Duden 列 Fasching 的複數為 Faschinge 與 Faschings，不與單數同形"
+  }
+ ],
+ "warn_views": [
+  {
+   "id": "w001",
+   "view": "accept",
+   "reason": "室內陳設義常用單數，設施與機構義才計數，複數不同而拆義項；given 的複數由 senses[1] 符合"
+  },
+  {
+   "id": "w002",
+   "view": "fix",
+   "reason": "skip B 的拆分，Eis 維持一個義項"
+  },
+  {
+   "id": "w003",
+   "view": "fix",
+   "reason": "skip B 的三義項，改用 extra 合併出現與出版"
+  },
+  {
+   "id": "w005",
+   "view": "fix",
+   "reason": "skip B 的拆分，Fall 維持一個義項"
+  },
+  {
+   "id": "w006",
+   "view": "fix",
+   "reason": "skip B 的拆分，Familiengeschichte 維持一個義項"
+  },
+  {
+   "id": "w007",
+   "view": "accept",
+   "reason": "懶惰與腐壞意思無關，依拆分條件②分開"
+  },
+  {
+   "id": "w008",
+   "view": "fix",
+   "reason": "skip B 的拆分，Fernsehen 維持一個義項"
+  },
+  {
+   "id": "w009",
+   "view": "accept",
+   "reason": "卡住與用別針固定意思無關，依拆分條件②分開"
+  },
+  {
+   "id": "w010",
+   "view": "fix",
+   "reason": "skip B 的拆分，Figur 維持一個義項，複數為 Figuren"
+  },
+  {
+   "id": "w011",
+   "view": "fix",
+   "reason": "skip B 的拆分，Figur 維持一個義項"
+  },
+  {
+   "id": "w012",
+   "view": "accept",
+   "reason": "吹風機與焚風意思無關，依拆分條件②分開"
+  },
+  {
+   "id": "w013",
+   "view": "fix",
+   "reason": "skip B 的拆分，Form 維持一個義項"
+  }
+ ]
+}
