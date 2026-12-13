@@ -1,0 +1,306 @@
+{
+ "p_check_id": "a31e049fcfc9b824",
+ "decisions": [
+  {
+   "word": "ab",
+   "path": "senses[0].case",
+   "type": "case_wrong",
+   "action": "apply",
+   "reason": "Duden：ab 表時間時可接第四格（ab nächsten Montag）"
+  },
+  {
+   "word": "ab",
+   "path": "senses[1].zh",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "A 的譯法照提示且自然，「掉了」是台灣口語，改寫沒有更好"
+  },
+  {
+   "word": "aber",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "可是、不過與但是同義，同義項不放換個說法的同義詞"
+  },
+  {
+   "word": "Abfahrt",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "離站列車較能呈現第一個意思「出發」"
+  },
+  {
+   "word": "Achtung",
+   "path": "senses[1].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "名詞 Achtung 指尊重、敬意，「重視」偏向看重事物"
+  },
+  {
+   "word": "allein",
+   "path": "senses",
+   "type": "pos_wrong",
+   "action": "skip",
+   "reason": "Duden 把 allein 列為形容詞（allein sein）與副詞，刪掉 adj. 義項會漏掉常見詞性"
+  },
+  {
+   "word": "allein",
+   "path": "topics",
+   "type": "topics_bad",
+   "action": "skip",
+   "reason": "保留形容詞「獨自」義項，日常生活仍合適"
+  },
+  {
+   "word": "an",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "「貼著…」補出接觸義，「靠近」已由「在…旁」涵蓋"
+  },
+  {
+   "word": "Angebot",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "「供應品項」比「供應」更貼近名詞義"
+  },
+  {
+   "word": "anklicken",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "apply",
+   "reason": "滑鼠圖示也代表滑鼠本身，有第二種聯想就填 null"
+  },
+  {
+   "word": "ankommen",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "抵達與到達同義"
+  },
+  {
+   "word": "anrufen",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "一條譯法即可涵蓋有無受詞兩種用法"
+  },
+  {
+   "word": "Ansage",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "「廣播通知」較明確，「公告」涵蓋宣告"
+  },
+  {
+   "word": "Antwort",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "「答覆」是明確的名詞，避免與動詞「回答」混淆"
+  },
+  {
+   "word": "Anzeige",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "顯示（螢幕、儀表）是常見且無關的意思，分立義項合理"
+  },
+  {
+   "word": "Anzeige",
+   "path": "topics",
+   "type": "topics_bad",
+   "action": "apply",
+   "reason": "配合新增的顯示義項"
+  },
+  {
+   "word": "anziehen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "有無 sich 意思不同（自己穿衣／穿上、替人穿），依規則拆義項；仍符合 given"
+  },
+  {
+   "word": "anziehen",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "第一個意思是穿上衣物"
+  },
+  {
+   "word": "Appetit",
+   "path": "senses[0].plural",
+   "type": "plural_wrong",
+   "action": "skip",
+   "reason": "severity 是 uncertain，一律 skip"
+  },
+  {
+   "word": "Appetit",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "胃口與食慾同義"
+  },
+  {
+   "word": "Arbeitsplatz",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "「職位」較簡潔，意思不變"
+  },
+  {
+   "word": "auch",
+   "path": "senses[1].zh",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「又（反問…）」只涵蓋反問一種用法，且丟掉提示的「真是」；A 的譯法與 note 已說明語氣用法"
+  },
+  {
+   "word": "auch",
+   "path": "senses[1].note",
+   "type": "note_bad",
+   "action": "skip",
+   "reason": "zh 維持「真是」，改成反問例句會和 zh 不一致"
+  },
+  {
+   "word": "auf",
+   "path": "senses[1].zh",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "副詞 auf 表狀態，「已經起床」比動作「起床」正確"
+  },
+  {
+   "word": "auf sein",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "商店開著即營業中，拆開更清楚"
+  },
+  {
+   "word": "Ausgang",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "「結果、結局」與場所「出口」意思無關，分立義項"
+  },
+  {
+   "word": "ausländisch",
+   "path": "topics",
+   "type": "topics_bad",
+   "action": "skip",
+   "reason": "與同輪 Ausländer 的分類一致，維持社會與法律"
+  },
+  {
+   "word": "Ausweis",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「身分證」是最常見的用法，保留有助理解，也和 image_query 一致"
+  },
+  {
+   "word": "ausziehen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "與 anziehen 同理，有無 sich 拆義項；搬出義仍用 ist；符合 given"
+  },
+  {
+   "word": "Bad",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「洗澡」照提示且是台灣常用說法，「沐浴」偏書面"
+  },
+  {
+   "word": "Bad",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "apply",
+   "reason": "浴缸也常聯想到泡澡，有第二種聯想就填 null"
+  },
+  {
+   "word": "Bahn",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "第一個意思是鐵路"
+  },
+  {
+   "word": "bald",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "「很快」可能被理解成速度快"
+  },
+  {
+   "word": "bar",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「現金形式的」不自然，且丟掉提示的「以現金」"
+  },
+  {
+   "word": "bar",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "apply",
+   "reason": "補上定語用法，保留付款搭配"
+  },
+  {
+   "word": "beide",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "丟掉提示的「雙方」，A 的譯法已涵蓋人與物"
+  }
+ ],
+ "extra": [],
+ "doubt_views": [],
+ "warn_views": [
+  {
+   "id": "w002",
+   "view": "fix",
+   "reason": "skip B 對 allein 的整個義項修改，F 保留 adj. 義項"
+  },
+  {
+   "id": "w004",
+   "view": "accept",
+   "reason": "廣告與報案意思無關，依規則拆義項"
+  },
+  {
+   "id": "w005",
+   "view": "accept",
+   "reason": "顯示裝置與廣告意思無關，依規則拆義項"
+  },
+  {
+   "id": "w006",
+   "view": "accept",
+   "reason": "出口與結果意思無關，依規則拆義項"
+  },
+  {
+   "id": "w007",
+   "view": "accept",
+   "reason": "關掉與約定意思無關，依規則拆義項"
+  },
+  {
+   "id": "w008",
+   "view": "accept",
+   "reason": "使困擾與關掉意思無關，依規則拆義項"
+  },
+  {
+   "id": "w009",
+   "view": "accept",
+   "reason": "搬出義完成式用 ist，助動詞不同依規則拆義項"
+  },
+  {
+   "id": "w010",
+   "view": "accept",
+   "reason": "長椅與銀行意思無關且複數不同（Bänke），依規則拆義項"
+  },
+  {
+   "id": "w011",
+   "view": "accept",
+   "reason": "依冠詞類字規則只立 det. 義項，數詞性的用法已由「兩個（都）」涵蓋"
+  }
+ ]
+}
