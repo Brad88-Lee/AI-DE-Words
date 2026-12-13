@@ -1,0 +1,469 @@
+{
+ "tool": "de_pcheck",
+ "ok": true,
+ "p_check_id": "8919e7374df34adb",
+ "round": "W0024",
+ "errors": [],
+ "warns": [
+  {
+   "rule": "W6a",
+   "word": "drehen",
+   "seq": 2308,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w001"
+  },
+  {
+   "rule": "W6a",
+   "word": "einbrechen",
+   "seq": 2320,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w002"
+  },
+  {
+   "rule": "W6a",
+   "word": "einrichten",
+   "seq": 2336,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w003"
+  },
+  {
+   "rule": "W6a",
+   "word": "einrichten",
+   "seq": 2336,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w004"
+  },
+  {
+   "rule": "W6a",
+   "word": "einschlagen",
+   "seq": 2340,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w005"
+  },
+  {
+   "rule": "W6a",
+   "word": "Engagement",
+   "seq": 2353,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w006"
+  },
+  {
+   "rule": "W6a",
+   "word": "erhalten",
+   "seq": 2367,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w007"
+  },
+  {
+   "rule": "W6a",
+   "word": "Erinnerung",
+   "seq": 2369,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w008"
+  },
+  {
+   "rule": "W6a",
+   "word": "Feld",
+   "seq": 2390,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w009"
+  },
+  {
+   "rule": "W6a",
+   "word": "Feld",
+   "seq": 2390,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w010"
+  }
+ ],
+ "doubts": [
+  {
+   "id": "d001",
+   "word": "Einkaufsbummel",
+   "seq": 2329,
+   "path": "given.sg_only",
+   "given": true,
+   "suggest": false,
+   "respond": true,
+   "from": [
+    {
+     "by": "B",
+     "reason": "可數不同次的購物行程，複數與單數同形 Einkaufsbummel",
+     "suggest": false
+    }
+   ]
+  },
+  {
+   "id": "d002",
+   "word": "Erholung",
+   "seq": 2368,
+   "path": "given.plural",
+   "given": "Erholungen",
+   "suggest": null,
+   "respond": true,
+   "from": [
+    {
+     "by": "A",
+     "reason": "Duden 標 Erholung 無複數，hints 也標 sg_only",
+     "suggest": null
+    },
+    {
+     "by": "B",
+     "reason": "表示休養或放鬆時通常作不可數名詞，這些常用義一般無複數",
+     "suggest": null,
+     "suggest_given": true
+    }
+   ]
+  },
+  {
+   "id": "d003",
+   "word": "Extra-Service",
+   "seq": 2380,
+   "path": "given.sg_only",
+   "given": true,
+   "suggest": false,
+   "respond": true,
+   "from": [
+    {
+     "by": "B",
+     "reason": "分別指多項額外服務時可用複數 Extra-Services",
+     "suggest": false
+    }
+   ]
+  },
+  {
+   "id": "d004",
+   "word": "Fahrzeugklasse",
+   "seq": 2385,
+   "path": "given.sg_only",
+   "given": true,
+   "suggest": "Fahrzeugklassen",
+   "respond": true,
+   "from": [
+    {
+     "by": "A",
+     "reason": "Klasse 可數，不同車輛等級常用複數 Fahrzeugklassen",
+     "suggest": "Fahrzeugklassen"
+    },
+    {
+     "by": "B",
+     "reason": "可數不同車輛等級，複數是 Fahrzeugklassen",
+     "suggest": false
+    }
+   ]
+  }
+ ],
+ "issues": {
+  "counts": {
+   "applied": 30,
+   "given": 4,
+   "uncertain": 1
+  },
+  "attention": []
+ },
+ "unsure": [
+  {
+   "word": "Domizil-Redaktion",
+   "path": "senses[0].zh",
+   "reason": "Domizil 推測是教材中居家雜誌的名稱，譯義沒把握"
+  },
+  {
+   "word": "durchschnittlich",
+   "path": "senses[0].comp",
+   "reason": "「平均的」不可比較；「普通的」可比較，取 null"
+  },
+  {
+   "word": "entlang",
+   "path": "senses[0].case",
+   "reason": "後置接 Akk，前置接 Dat／Gen，三格都列"
+  },
+  {
+   "word": "einbrechen",
+   "path": "senses[0].forms.perf",
+   "reason": "闖入某處時 hat／ist 都有人用"
+  },
+  {
+   "word": "Fakt",
+   "path": "senses[0].gender",
+   "reason": "Duden 列 der／das Fakt"
+  }
+ ],
+ "hints_dropped": [],
+ "p_report": {
+  "tool": "de_check_word",
+  "rules_version": 2,
+  "round": "W0024",
+  "stage": "P",
+  "attempt": 1,
+  "expected": 100,
+  "got": 100,
+  "gate": "REPORT",
+  "counts": {
+   "ERROR": 0,
+   "WARN": 10,
+   "INFO": 13,
+   "respond": 10
+  },
+  "signature": "none",
+  "truncated": false,
+  "missing_ratio": 0.0,
+  "parse": {
+   "whole_ok": true,
+   "cut_tail": false,
+   "syntax_errors": 0
+  },
+  "errors": [],
+  "warns": [
+   {
+    "rule": "W6a",
+    "word": "drehen",
+    "seq": 2308,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "einbrechen",
+    "seq": 2320,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "einrichten",
+    "seq": 2336,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "einrichten",
+    "seq": 2336,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "einschlagen",
+    "seq": 2340,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Engagement",
+    "seq": 2353,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "erhalten",
+    "seq": 2367,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Erinnerung",
+    "seq": 2369,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Feld",
+    "seq": 2390,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Feld",
+    "seq": 2390,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   }
+  ],
+  "info": [
+   {
+    "rule": "I1",
+    "word": "Dom-Führung",
+    "seq": 2302,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Dom」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Domizil-Redaktion",
+    "seq": 2303,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Domizil」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Domizil-Redaktion",
+    "seq": 2303,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Redaktion」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "DVD-Box",
+    "seq": 2313,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Box」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Einkaufsbummel",
+    "seq": 2329,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Bummel」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "einsam",
+    "seq": 2338,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「孤獨的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Eishockey",
+    "seq": 2345,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Hockey」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "eröffnen",
+    "seq": 2374,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「開幕」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Fachhochschule",
+    "seq": 2381,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Hochschule」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Fantasiewesen",
+    "seq": 2387,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Wesen」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "Feld",
+    "seq": 2390,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「（表單等）欄位」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "fest",
+    "seq": 2397,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「穩固的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Festanstellung",
+    "seq": 2398,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Anstellung」不在字表"
+   }
+  ],
+  "doubts": [],
+  "pending": [],
+  "skipped": [
+   "S12、I3（回報檔，第 ② 段）"
+  ],
+  "stats": {
+   "entries": 100,
+   "error_entries": 0,
+   "senses_avg": 1.14,
+   "meanings_avg": 1.5,
+   "w3_nodata": 8,
+   "bands": [
+    {
+     "from": 1,
+     "to": 25,
+     "got": 25,
+     "errors": 0,
+     "warns": 2
+    },
+    {
+     "from": 26,
+     "to": 50,
+     "got": 25,
+     "errors": 0,
+     "warns": 3
+    },
+    {
+     "from": 51,
+     "to": 75,
+     "got": 25,
+     "errors": 0,
+     "warns": 3
+    },
+    {
+     "from": 76,
+     "to": 100,
+     "got": 25,
+     "errors": 0,
+     "warns": 2
+    }
+   ],
+   "by_rule": {
+    "I1": 9,
+    "I2": 4,
+    "W6a": 10
+   }
+  }
+ },
+ "signature": "none",
+ "f_preview": {
+  "counts": {
+   "ERROR": 0,
+   "WARN": 10,
+   "INFO": 13,
+   "respond": 10
+  },
+  "signature": "none"
+ }
+}

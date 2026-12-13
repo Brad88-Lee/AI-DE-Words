@@ -1,0 +1,644 @@
+{
+  "batch": "W0024",
+  "checked": 100,
+  "reviewed": [
+    "Dokumentarfilm",
+    "Dom-Führung",
+    "Domizil-Redaktion",
+    "donnerstags",
+    "doppelt",
+    "Dose",
+    "draußen übernachten",
+    "drehen",
+    "Druckgefühl",
+    "durchschnittlich",
+    "Durchschnittsfamilie",
+    "DVD",
+    "DVD-Box",
+    "E-Book-Reader",
+    "EC-Karte",
+    "effektiv",
+    "ein Paket packen",
+    "ein Paket wiegen",
+    "einbauen",
+    "einbrechen",
+    "Einbrecher",
+    "Einbruch",
+    "eine Briefmarke aufkleben",
+    "eineinhalb",
+    "einen Brief zum Briefkasten bringen",
+    "eingeben",
+    "einigen",
+    "Einkauf",
+    "Einkaufsbummel",
+    "Einkaufsgespräch",
+    "Einkaufszettel",
+    "Einkommen",
+    "einloggen",
+    "Einrad",
+    "Einrad fahren",
+    "einrichten",
+    "Einrichtungstipp",
+    "einsam",
+    "einsammeln",
+    "einschlagen",
+    "Einsparung",
+    "Eintrittskarte",
+    "einverstanden",
+    "Einweihung",
+    "Eishockey",
+    "Eishockey spielen",
+    "eisig",
+    "Eistee",
+    "elektrisch",
+    "Elektroinstallateur",
+    "Empfangshalle",
+    "Empfehlung",
+    "Engagement",
+    "Enkelkind",
+    "entfernt",
+    "entkommen",
+    "entlang",
+    "Entspannung",
+    "Enttäuschung",
+    "Erdgeschosswohnung",
+    "Erdnuss",
+    "Ereignis",
+    "Erfahrungsbericht",
+    "erfinden",
+    "erfolgreich",
+    "Ergonomie",
+    "erhalten",
+    "Erholung",
+    "Erinnerung",
+    "erkältet",
+    "Erlebnis",
+    "Ernährung",
+    "ernten",
+    "eröffnen",
+    "Espresso",
+    "Essig",
+    "Experte",
+    "Export",
+    "Extra",
+    "Extra-Service",
+    "Fachhochschule",
+    "Fachoberschule",
+    "Fähre",
+    "Fahrzeug",
+    "Fahrzeugklasse",
+    "Fakt",
+    "Fantasiewesen",
+    "faszinieren",
+    "Fehler korrigieren",
+    "Feld",
+    "Fernbedienung",
+    "Fernsehabend",
+    "Fernsehgerät",
+    "Fernsehgewohnheit",
+    "Fernsehprogramm",
+    "Fernsehzeitung",
+    "fest",
+    "Festanstellung",
+    "Fett",
+    "fettarm"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Domizil-Redaktion",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "uncertain",
+      "fix": null,
+      "reason": "沒有教材句子可確認 Domizil 是刊名或描述主題，因此居家雜誌編輯部仍待確認"
+    },
+    {
+      "word": "Dose",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "圖示也可表示番茄罐頭或其他罐頭食品，首義是一般容器"
+    },
+    {
+      "word": "draußen übernachten",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "sleeping outdoors",
+      "reason": "camping outdoors 容易限定為露營，但在戶外過夜也可以不搭帳篷"
+    },
+    {
+      "word": "drehen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "轉動"
+          ],
+          "forms": {
+            "pres3": "dreht",
+            "pret": "drehte",
+            "perf": "hat gedreht"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "拍攝（影片）"
+          ],
+          "forms": {
+            "pres3": "dreht",
+            "pret": "drehte",
+            "perf": "hat gedreht"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "旋轉",
+            "轉身"
+          ],
+          "forms": {
+            "pres3": "dreht",
+            "pret": "drehte",
+            "perf": "hat gedreht"
+          },
+          "refl": "akk"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "以（某事）為主題"
+          ],
+          "forms": {
+            "pres3": "dreht",
+            "pret": "drehte",
+            "perf": "hat gedreht"
+          },
+          "refl": "akk",
+          "gov": "um + Akk",
+          "note": "常用 es dreht sich um …"
+        }
+      ],
+      "reason": "轉動物件與拍攝影片用途不同，兩個反身用法仍依搭配分列"
+    },
+    {
+      "word": "ein Paket packen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "把東西裝成包裹"
+      ],
+      "reason": "打包包裹的中文語序與用詞重複，改譯可清楚表示整理物品成包裹的動作"
+    },
+    {
+      "word": "einbauen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "裝入（某處）"
+      ],
+      "reason": "安裝和裝設在此同義，einbauen 特別強調把部件裝進原有結構"
+    },
+    {
+      "word": "einbrechen",
+      "path": "senses[0].forms.perf",
+      "type": "forms_wrong",
+      "severity": "high",
+      "fix": "ist eingebrochen",
+      "reason": "標準德語的闖入及入室行竊義以 sein 構成完成式"
+    },
+    {
+      "word": "einbrechen",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "medium",
+      "fix": "指破門等方式闖入某處時，地點常用 in 加受格",
+      "reason": "原註把 sein 當成次要形式，改成說明闖入地點的搭配可避免混淆"
+    },
+    {
+      "word": "Einbrecher",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "入室竊賊"
+      ],
+      "reason": "竊賊也包括扒手等其他類型，Einbrecher 特指闖入建築物行竊的人"
+    },
+    {
+      "word": "eine Briefmarke aufkleben",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "affixing postage stamp",
+      "reason": "sticking stamp 未明確指郵票，可能被理解成貼上其他印花或標記"
+    },
+    {
+      "word": "Einkaufsbummel",
+      "path": "given.sg_only",
+      "type": "given_doubt",
+      "severity": "medium",
+      "fix": false,
+      "reason": "可數不同次的購物行程，複數與單數同形 Einkaufsbummel"
+    },
+    {
+      "word": "Einkaufsbummel",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "購物袋可表示購物或購物成果，無法辨別悠閒逛街的行程"
+    },
+    {
+      "word": "einrichten",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "布置（房間）"
+          ],
+          "forms": {
+            "pres3": "richtet ein",
+            "pret": "richtete ein",
+            "perf": "hat eingerichtet"
+          },
+          "sep": "ein"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "設立（機構等）"
+          ],
+          "forms": {
+            "pres3": "richtet ein",
+            "pret": "richtete ein",
+            "perf": "hat eingerichtet"
+          },
+          "sep": "ein"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "設定（帳號等）"
+          ],
+          "forms": {
+            "pres3": "richtet ein",
+            "pret": "richtete ein",
+            "perf": "hat eingerichtet"
+          },
+          "sep": "ein"
+        }
+      ],
+      "reason": "布置室內、成立機構與設定網路帳號是不同情境的獨立用法"
+    },
+    {
+      "word": "einschlagen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "打破（窗戶）",
+            "敲進（釘子）"
+          ],
+          "forms": {
+            "pres3": "schlägt ein",
+            "pret": "schlug ein",
+            "perf": "hat eingeschlagen"
+          },
+          "sep": "ein",
+          "note": "雷擊時也可用 ist eingeschlagen"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "採取（路線或方針）"
+          ],
+          "forms": {
+            "pres3": "schlägt ein",
+            "pret": "schlug ein",
+            "perf": "hat eingeschlagen"
+          },
+          "sep": "ein",
+          "note": "雷擊時也可用 ist eingeschlagen"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "（雷）擊中"
+          ],
+          "sep": "ein",
+          "forms": {
+            "pres3": "schlägt ein",
+            "pret": "schlug ein",
+            "perf": "ist eingeschlagen"
+          }
+        }
+      ],
+      "reason": "雷擊義標準完成式用 sein，敲打與選擇路線或方針等及物用法則用 haben"
+    },
+    {
+      "word": "einverstanden",
+      "path": "senses[0].gov",
+      "type": "gov_wrong",
+      "severity": "medium",
+      "fix": "mit + Dat",
+      "reason": "表示同意某項提議時，原註的 mit 搭配後接與格"
+    },
+    {
+      "word": "Empfangshalle",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "reception lobby",
+      "reason": "接待大廳也可設於公司或其他場所，hotel lobby 只指飯店大廳"
+    },
+    {
+      "word": "Engagement",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "投入",
+            "積極參與"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Engagements",
+          "note": "法語借字，讀音近法語"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "演出合約"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Engagements"
+        }
+      ],
+      "reason": "積極投入某事與表演者簽下的演出合約指不同的事物"
+    },
+    {
+      "word": "entlang",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "medium",
+      "fix": "置於名詞後多接受格，置於名詞前多接屬格，也可接與格",
+      "reason": "原註只解釋後置時的受格，補上前置用法可說明其餘兩個格位"
+    },
+    {
+      "word": "erfinden",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "inventing a device",
+      "reason": "invention 也可描述完成的發明品，首義的詞性是表示動作的動詞"
+    },
+    {
+      "word": "erhalten",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "收到"
+          ],
+          "forms": {
+            "pres3": "erhält",
+            "pret": "erhielt",
+            "perf": "hat erhalten"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "保持",
+            "保存"
+          ],
+          "forms": {
+            "pres3": "erhält",
+            "pret": "erhielt",
+            "perf": "hat erhalten"
+          }
+        }
+      ],
+      "reason": "收到物品與讓物品保有原狀是兩個不同用法"
+    },
+    {
+      "word": "Erholung",
+      "path": "given.plural",
+      "type": "given_doubt",
+      "severity": "medium",
+      "fix": null,
+      "reason": "表示休養或放鬆時通常作不可數名詞，這些常用義一般無複數"
+    },
+    {
+      "word": "Erinnerung",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "回憶",
+            "記憶"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Erinnerungen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "提醒通知"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Erinnerungen"
+        }
+      ],
+      "reason": "前者是對過往事情的記憶，後者是提醒人採取行動的訊息"
+    },
+    {
+      "word": "erkältet",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "打噴嚏也可能表示過敏，不能單靠圖示辨認感冒"
+    },
+    {
+      "word": "erkältet",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "感冒是身體狀態，person with cold 未指定能辨識該狀態的具體畫面"
+    },
+    {
+      "word": "ernten",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "採收（作物）",
+        "博得（稱讚等）"
+      ],
+      "reason": "收割偏向田間割下作物，ernten 也常用於採摘水果等其他採收方式"
+    },
+    {
+      "word": "ernten",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "圖示常表示稻穗或稻米，與採收作物的動作有別"
+    },
+    {
+      "word": "ernten",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "harvesting crops",
+      "reason": "harvest 也能指收成的結果，詞條首義描述正在採收作物"
+    },
+    {
+      "word": "eröffnen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "開設",
+        "宣布（活動）開始",
+        "開立（帳戶）"
+      ],
+      "reason": "開幕在中文常由活動本身作主詞，eröffnen 在這個用法中則是由人使活動開始"
+    },
+    {
+      "word": "Extra-Service",
+      "path": "given.sg_only",
+      "type": "given_doubt",
+      "severity": "medium",
+      "fix": false,
+      "reason": "分別指多項額外服務時可用複數 Extra-Services"
+    },
+    {
+      "word": "Fahrzeugklasse",
+      "path": "given.sg_only",
+      "type": "given_doubt",
+      "severity": "medium",
+      "fix": false,
+      "reason": "可數不同車輛等級，複數是 Fahrzeugklassen"
+    },
+    {
+      "word": "Feld",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "田地"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Felder"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "欄位（表單等）"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Felder"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "領域"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Felder"
+        }
+      ],
+      "reason": "表單中可填寫的欄位與可研究或從事的領域是不同用途"
+    },
+    {
+      "word": "Fernsehprogramm",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": [
+        "電視節目",
+        "電視節目表"
+      ],
+      "reason": "Fernsehprogramm 指播出的內容或節目安排，電視台本身通常用 Fernsehsender"
+    },
+    {
+      "word": "Fernsehzeitung",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "電視節目指南雜誌"
+      ],
+      "reason": "Fernsehzeitung 以電視節目資訊為主，原詞本身沒有指定每週出版"
+    },
+    {
+      "word": "fest",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "牢固的",
+        "固定的",
+        "堅定的",
+        "固態的"
+      ],
+      "reason": "feste Nahrung 和 feste Stoffe 等常見搭配中的 fest 指固態"
+    },
+    {
+      "word": "Festanstellung",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "不定期聘用的職位"
+      ],
+      "reason": "Festanstellung 強調僱用關係沒有預定的結束日期，可為全職或兼職，正職容易被理解成只指全職"
+    }
+  ]
+}
