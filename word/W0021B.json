@@ -1,0 +1,661 @@
+{
+  "batch": "W0021",
+  "checked": 100,
+  "reviewed": [
+    "Rindfleisch",
+    "Ring",
+    "romantisch",
+    "Rose",
+    "Rucksack",
+    "Rundgang",
+    "sauer",
+    "schade",
+    "schädlich",
+    "schaffen",
+    "scharf",
+    "Schere",
+    "Schiff",
+    "schimpfen",
+    "Schirm",
+    "schneiden",
+    "schrecklich",
+    "schwach",
+    "Schwein",
+    "schwierig",
+    "Seife",
+    "Sendung",
+    "Service",
+    "setzen",
+    "sicher",
+    "Ski",
+    "sogar",
+    "sonst",
+    "spannend",
+    "sparen",
+    "Spaziergang",
+    "speichern",
+    "Sportplatz",
+    "Sprechstunde",
+    "Star",
+    "stark",
+    "stattfinden",
+    "sterben",
+    "Stiefel",
+    "Stipendium",
+    "Stockwerk",
+    "stören",
+    "Strand",
+    "streiten",
+    "streng",
+    "stressig",
+    "Stück",
+    "Supermarkt",
+    "surfen",
+    "Süßigkeiten",
+    "T-Shirt",
+    "Tablet",
+    "Taschengeld",
+    "Tasse",
+    "tauschen",
+    "Team",
+    "teilen",
+    "teilnehmen",
+    "Tennis",
+    "tief",
+    "Tier",
+    "Tipp",
+    "Titel",
+    "toll",
+    "Topf",
+    "Torte",
+    "total",
+    "Tour",
+    "Tourist",
+    "trainieren",
+    "Training",
+    "träumen",
+    "trocken",
+    "Tür",
+    "übermorgen",
+    "Übersetzung",
+    "Umzug",
+    "Unfall",
+    "unterhalten",
+    "Unterkunft",
+    "unternehmen",
+    "untersuchen",
+    "unterwegs sein",
+    "verabredet sein",
+    "Veranstaltung",
+    "vergessen",
+    "Verkehr",
+    "verletzen",
+    "verlieben",
+    "verlieren",
+    "verpassen",
+    "verreisen",
+    "verschieden",
+    "Verspätung",
+    "versuchen",
+    "Vertrag",
+    "Vogel",
+    "voll",
+    "Volleyball",
+    "vorbei"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Ring",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "戒指",
+        "環狀物"
+      ],
+      "reason": "環和圈在這個義項重疊，環狀物可保留一般物件的用法"
+    },
+    {
+      "word": "Rucksack",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "後背包"
+      ],
+      "reason": "後背包已清楚指明背負方式，第二個譯詞背包在此重複"
+    },
+    {
+      "word": "Rundgang",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "參觀行程",
+        "巡查"
+      ],
+      "reason": "走一圈只宜用來解釋字面意思，現有譯詞容易讓人把名詞當成動詞片語"
+    },
+    {
+      "word": "Rundgang",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "visitors walking around",
+      "reason": "Rundgang 可以自行進行，guided tour 則限定有導覽人員"
+    },
+    {
+      "word": "schimpfen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "罵（某人）"
+          ],
+          "forms": {
+            "pres3": "schimpft",
+            "pret": "schimpfte",
+            "perf": "hat geschimpft"
+          },
+          "note": "mit jemandem schimpfen 表示責罵對方",
+          "gov": "mit + Dat"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "抱怨（某事）"
+          ],
+          "forms": {
+            "pres3": "schimpft",
+            "pret": "schimpfte",
+            "perf": "hat geschimpft"
+          },
+          "note": "über jemanden schimpfen 也可指抱怨某人",
+          "gov": "über + Akk"
+        }
+      ],
+      "reason": "直接責罵某人和抱怨某人或某事的搭配不同，應分列格位"
+    },
+    {
+      "word": "schrecklich",
+      "path": "senses",
+      "type": "pos_missing",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "可怕的",
+            "糟糕的"
+          ],
+          "comp": "schrecklicher",
+          "sup": "am schrecklichsten"
+        },
+        {
+          "pos": "adv.",
+          "zh": [
+            "極其"
+          ],
+          "note": "可加強程度，如 schrecklich teuer"
+        }
+      ],
+      "reason": "schrecklich teuer 中的 schrecklich 是程度副詞，並非說價格令人害怕"
+    },
+    {
+      "word": "Sendung",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "broadcast program",
+      "reason": "Sendung 的節目義也包括廣播，TV program 把它限於電視"
+    },
+    {
+      "word": "Service",
+      "path": "given.sg_only",
+      "type": "given_doubt",
+      "severity": "medium",
+      "fix": false,
+      "reason": "泛稱服務時多用單數，分項指不同服務時則可用複數 Services"
+    },
+    {
+      "word": "speichern",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "圖示也常直接代表磁片這種媒體，speichern 指儲存的動作"
+    },
+    {
+      "word": "Sprechstunde",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "門診時間",
+        "固定諮詢時段"
+      ],
+      "reason": "接見時間容易被理解成正式會見，教師或顧問的 Sprechstunde 通常是可前往諮詢的固定時段"
+    },
+    {
+      "word": "stark",
+      "path": "topics",
+      "type": "topics_bad",
+      "severity": "medium",
+      "fix": [
+        "抽象概念與其他"
+      ],
+      "reason": "常用義也形容風力、味道與嚴重程度，僅標健康與身體會把詞義限於身體強弱"
+    },
+    {
+      "word": "stattfinden",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "舉行",
+        "進行"
+      ],
+      "reason": "發生也可用於突發事故，stattfinden 常表示會議、活動或某個過程的進行"
+    },
+    {
+      "word": "sterben",
+      "path": "senses[0].gov",
+      "type": "gov_wrong",
+      "severity": "medium",
+      "fix": "an + Dat",
+      "reason": "用 an 指出致死的疾病時後接與格，應明列這個常用搭配"
+    },
+    {
+      "word": "Stück",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "塊",
+            "件"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Stücke",
+          "note": "作量詞時常用不變的形式，如 zwei Stück Kuchen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "一齣戲"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Stücke"
+        }
+      ],
+      "reason": "物件或份量與戲劇作品義用途不同，且份量義的量詞註解不適用於戲劇義"
+    },
+    {
+      "word": "surfen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "衝浪"
+          ],
+          "forms": {
+            "pres3": "surft",
+            "pret": "surfte",
+            "perf": "hat gesurft"
+          },
+          "note": "衝浪表示移動到某處時用 ist gesurft"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "上網瀏覽"
+          ],
+          "forms": {
+            "pres3": "surft",
+            "pret": "surfte",
+            "perf": "hat gesurft"
+          },
+          "note": "常用 im Internet surfen"
+        }
+      ],
+      "reason": "水上運動義和瀏覽網路義應各立義項，移動時可用 sein 的註記只適用於水上運動"
+    },
+    {
+      "word": "Süßigkeiten",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "assorted sweets",
+      "reason": "candy 容易只呈現糖果，首義涵蓋不同種類的甜食"
+    },
+    {
+      "word": "Tasse",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "杯子（通常有柄）",
+        "一杯"
+      ],
+      "reason": "通常有柄的特徵可幫助學習者區分 Tasse 與喝水用的 Glas"
+    },
+    {
+      "word": "Team",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "團隊"
+      ],
+      "reason": "團隊和隊伍在這個義項都指一起合作或參賽的一群人"
+    },
+    {
+      "word": "teilen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "分開",
+            "分享",
+            "分擔"
+          ],
+          "forms": {
+            "pres3": "teilt",
+            "pret": "teilte",
+            "perf": "hat geteilt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "除以"
+          ],
+          "forms": {
+            "pres3": "teilt",
+            "pret": "teilte",
+            "perf": "hat geteilt"
+          },
+          "gov": "durch + Akk"
+        }
+      ],
+      "reason": "算術除法的用法應另立，除數以 durch 加受格表示"
+    },
+    {
+      "word": "Titel",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "標題（如片名）",
+        "頭銜"
+      ],
+      "reason": "標題常被理解為文章的標題，指明片名可涵蓋原提示的作品名稱用法"
+    },
+    {
+      "word": "Torte",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "夾餡或有裝飾的蛋糕"
+      ],
+      "reason": "Torte 常有夾餡或裝飾，例如有果醬夾層的薩赫蛋糕，奶油蛋糕範圍過窄"
+    },
+    {
+      "word": "total",
+      "path": "senses",
+      "type": "pos_missing",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "完全的"
+          ],
+          "comp": null,
+          "sup": null
+        },
+        {
+          "pos": "adv.",
+          "zh": [
+            "非常"
+          ],
+          "note": "口語加強語氣，如 total müde"
+        }
+      ],
+      "reason": "非常是修飾形容詞的程度副詞義，不能放在形容詞義項"
+    },
+    {
+      "word": "Tour",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "旅程",
+        "路線"
+      ],
+      "reason": "旅程和行程在這裡重複，另留路線對應原提示的路線義"
+    },
+    {
+      "word": "trainieren",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "athlete training",
+      "reason": "workout 容易限於健身課表，詞條也指運動員進行其他種類的訓練"
+    },
+    {
+      "word": "Umzug",
+      "path": "topics",
+      "type": "topics_bad",
+      "severity": "low",
+      "fix": [
+        "日常生活",
+        "藝術與文化"
+      ],
+      "reason": "搬家屬日常生活，遊行義也常用於節慶文化活動"
+    },
+    {
+      "word": "Unfall",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "accident scene",
+      "reason": "car accident 把事故限於車禍，Unfall 也可用於其他意外"
+    },
+    {
+      "word": "unterhalten",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "聊天"
+          ],
+          "forms": {
+            "pres3": "unterhält",
+            "pret": "unterhielt",
+            "perf": "hat unterhalten"
+          },
+          "refl": "akk",
+          "note": "和某人聊用 mit + Dat，聊某事用 über + Akk",
+          "gov": "mit + Dat"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "逗樂（某人）"
+          ],
+          "forms": {
+            "pres3": "unterhält",
+            "pret": "unterhielt",
+            "perf": "hat unterhalten"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "供養（家人）",
+            "維持（機構）"
+          ],
+          "forms": {
+            "pres3": "unterhält",
+            "pret": "unterhielt",
+            "perf": "hat unterhalten"
+          }
+        }
+      ],
+      "reason": "聊天是反身用法，逗樂與供養或維持則是不同的非反身義項"
+    },
+    {
+      "word": "Unterkunft",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "住宿處"
+      ],
+      "reason": "住宿可指住的動作，Unterkunft 在這裡是可供留宿的地方"
+    },
+    {
+      "word": "Veranstaltung",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": [
+        "活動"
+      ],
+      "reason": "此處名詞指安排舉行的活動，舉辦是動詞"
+    },
+    {
+      "word": "verletzen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "受傷"
+          ],
+          "forms": {
+            "pres3": "verletzt",
+            "pret": "verletzte",
+            "perf": "hat verletzt"
+          },
+          "refl": "akk"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "傷害"
+          ],
+          "forms": {
+            "pres3": "verletzt",
+            "pret": "verletzte",
+            "perf": "hat verletzt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "侵犯（權利）",
+            "違反（規定）"
+          ],
+          "forms": {
+            "pres3": "verletzt",
+            "pret": "verletzte",
+            "perf": "hat verletzt"
+          }
+        }
+      ],
+      "reason": "verletzen 以權利或規定作受詞時常表示侵犯或違反，應與身體受傷及傷害義分開"
+    },
+    {
+      "word": "verreisen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "出門旅行"
+      ],
+      "reason": "出遠門和去旅行在此語境重疊，出門旅行可保留離開住處到外地的意思"
+    },
+    {
+      "word": "versuchen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "嘗試（做某事）"
+      ],
+      "reason": "試吃不是日常標準德語的主要用法，且容易讓初學者和 probieren 混淆"
+    },
+    {
+      "word": "Volleyball",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "排球（運動）"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "排球（球具）"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Volleybälle"
+        }
+      ],
+      "reason": "運動義一般無複數，Volleybälle 指打排球所用的球"
+    },
+    {
+      "word": "Volleyball",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "圖示可直接指一顆排球，而首義指這項運動"
+    },
+    {
+      "word": "Volleyball",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "volleyball match",
+      "reason": "volleyball 也可呈現單顆排球，圖片應指向首義的運動"
+    }
+  ]
+}
