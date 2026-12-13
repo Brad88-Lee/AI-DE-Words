@@ -1,0 +1,461 @@
+{
+ "p_check_id": "c12b1b05aa2bb441",
+ "decisions": [
+  {
+   "word": "zunehmen",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「變胖」是台灣自然說法且對應提示，A 的值不需改"
+  },
+  {
+   "word": "Zuschauer",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意：單數指一個觀看的人"
+  },
+  {
+   "word": "abhängen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "B1 程度主要是「取決於」；另加的兩個弱變化義項形態相同、意思相關（取下／甩開都是「使脫離」），A 的單一義項較合適"
+  },
+  {
+   "word": "abheben",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "起飛用 ist 要拆，但提款與拿起話筒意思相關、形態相同應合併，改用 extra 寫整個義項陣列"
+  },
+  {
+   "word": "abmachen",
+   "path": "senses[1].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：取下與拆下是同一用法"
+  },
+  {
+   "word": "abwesend",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：不在場與心不在焉意思無關，且可比較性不同"
+  },
+  {
+   "word": "allerdings",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：不過與然而是同義，獨立回答的肯定語氣用「的確」"
+  },
+  {
+   "word": "allgemein",
+   "path": "senses[0].comp",
+   "type": "comp_wrong",
+   "action": "apply",
+   "reason": "同意：allgemeiner 可用（eine allgemeinere Aussage）"
+  },
+  {
+   "word": "allgemein",
+   "path": "senses[0].sup",
+   "type": "comp_wrong",
+   "action": "apply",
+   "reason": "同意：與 comp 一致"
+  },
+  {
+   "word": "Altenheim",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意：retirement home 較貼近安養院"
+  },
+  {
+   "word": "Altersheim",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意：與 Altenheim 一致"
+  },
+  {
+   "word": "Amt",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "機關與職位同形態，A 放在同一義項即可，提示「機關；官署」已收"
+  },
+  {
+   "word": "Anbieter",
+   "path": "senses[0].fem",
+   "type": "fem_wrong",
+   "action": "apply",
+   "reason": "同意：Anbieterin 常用"
+  },
+  {
+   "word": "Angehörige",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "「成員」超出 B1 常用範圍且形態相同，維持 A"
+  },
+  {
+   "word": "Anlage",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "投資、天賦超出 B1 常用範圍，維持 A 的兩個義項"
+  },
+  {
+   "word": "anschließen",
+   "path": "senses[0].gov",
+   "type": "gov_wrong",
+   "action": "apply",
+   "reason": "同意：etwas an etwas anschließen 用 an + Akk"
+  },
+  {
+   "word": "anschnallen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：sich anschnallen 與及物用法 refl 不同，該拆"
+  },
+  {
+   "word": "anschnallen",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意：第一義是繫安全帶的動作"
+  },
+  {
+   "word": "Anspruch",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：Anspruch auf 與 Ansprüche an 的 gov 不同，該拆"
+  },
+  {
+   "word": "anstellen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：補上常用的「闖禍」義（Was hast du angestellt?），與其他義項意思無關"
+  },
+  {
+   "word": "anstrengen",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：sich anstrengen 是主動努力"
+  },
+  {
+   "word": "Antrag",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：申請帶 auf + Akk，提案不帶，gov 不同"
+  },
+  {
+   "word": "anzeigen",
+   "path": "senses[0].zh",
+   "type": "mainland_term",
+   "action": "apply",
+   "reason": "同意：台灣慣用「檢舉」"
+  },
+  {
+   "word": "auffallen",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "apply",
+   "reason": "同意：與格是注意到的人，A 寫反了"
+  },
+  {
+   "word": "auffallen",
+   "path": "senses[0].gov",
+   "type": "gov_wrong",
+   "action": "apply",
+   "reason": "同意：jemandem auffallen"
+  },
+  {
+   "word": "aufführen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：sich aufführen 有 refl，該另立義項"
+  },
+  {
+   "word": "aufhalten",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：替人撐著門是常用而意思不同的用法"
+  },
+  {
+   "word": "aufladen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "充電、儲值、裝載都是「裝上」，意思相關、形態相同，維持 A 的單一義項"
+  },
+  {
+   "word": "auflösen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：反身的溶解 refl 不同；使溶解與解散意思無關"
+  },
+  {
+   "word": "aufmerksam",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：「留心的」較自然"
+  },
+  {
+   "word": "aufnehmen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "吸收與接納意思相關（收進來），開始用法超出需要；維持 A 的兩個義項"
+  },
+  {
+   "word": "auftreten",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：登台演出與問題發生意思無關"
+  },
+  {
+   "word": "Ausfahrt",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意：第一義是一般車輛出口"
+  },
+  {
+   "word": "ausrichten",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：使對準帶 auf + Akk，gov 不同"
+  },
+  {
+   "word": "ausschließen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "排除參與者與排除可能性意思相關，A 的「排除」已涵蓋，維持單一義項"
+  }
+ ],
+ "extra": [
+  {
+   "word": "abheben",
+   "path": "senses",
+   "value": [
+    {
+     "pos": "v.",
+     "zh": [
+      "提領（款項）",
+      "拿起（話筒）"
+     ],
+     "forms": {
+      "pres3": "hebt ab",
+      "pret": "hob ab",
+      "perf": "hat abgehoben"
+     },
+     "sep": "ab"
+    },
+    {
+     "pos": "v.",
+     "zh": [
+      "（飛機）起飛"
+     ],
+     "forms": {
+      "pres3": "hebt ab",
+      "pret": "hob ab",
+      "perf": "ist abgehoben"
+     },
+     "sep": "ab"
+    },
+    {
+     "pos": "v.",
+     "zh": [
+      "顯得突出"
+     ],
+     "forms": {
+      "pres3": "hebt ab",
+      "pret": "hob ab",
+      "perf": "hat abgehoben"
+     },
+     "sep": "ab",
+     "refl": "akk",
+     "gov": "von + Dat"
+    }
+   ],
+   "reason": "起飛用 ist 另立義項，sich abheben von 另立；提款與拿起話筒合併（回應 w005）"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": [
+  {
+   "id": "w001",
+   "view": "fix",
+   "reason": "skip B 的 abhängen 義項修改，F 只有符合 given 的單一義項"
+  },
+  {
+   "id": "w002",
+   "view": "fix",
+   "reason": "同 w001"
+  },
+  {
+   "id": "w003",
+   "view": "fix",
+   "reason": "同 w001，F 沒有這個義項"
+  },
+  {
+   "id": "w004",
+   "view": "accept",
+   "reason": "飛機起飛的完成式是 ist abgehoben，助動詞不同正是拆義項的條件"
+  },
+  {
+   "id": "w005",
+   "view": "fix",
+   "reason": "已用 extra 把拿起話筒併進提款義項"
+  },
+  {
+   "id": "w006",
+   "view": "accept",
+   "reason": "約定與取下意思無關"
+  },
+  {
+   "id": "w007",
+   "view": "accept",
+   "reason": "absolut 的副詞用法屬形容詞當副詞用，依規則不另標 adv."
+  },
+  {
+   "id": "w008",
+   "view": "fix",
+   "reason": "skip B 的 Amt 義項修改，F 維持單一義項"
+  },
+  {
+   "id": "w009",
+   "view": "fix",
+   "reason": "skip B 的 Angehörige 義項修改，F 維持單一義項"
+  },
+  {
+   "id": "w010",
+   "view": "accept",
+   "reason": "設施與（信件的）附件意思無關"
+  },
+  {
+   "id": "w011",
+   "view": "fix",
+   "reason": "skip B 的 Anlage 義項修改，F 沒有這個義項"
+  },
+  {
+   "id": "w012",
+   "view": "fix",
+   "reason": "同 w011"
+  },
+  {
+   "id": "w013",
+   "view": "accept",
+   "reason": "接受與假設意思無關"
+  },
+  {
+   "id": "w014",
+   "view": "accept",
+   "reason": "打開機器與僱用意思無關"
+  },
+  {
+   "id": "w015",
+   "view": "accept",
+   "reason": "闖禍與打開機器意思無關"
+  },
+  {
+   "id": "w016",
+   "view": "accept",
+   "reason": "檢舉與顯示意思無關"
+  },
+  {
+   "id": "w017",
+   "view": "accept",
+   "reason": "演出與列舉意思無關"
+  },
+  {
+   "id": "w018",
+   "view": "accept",
+   "reason": "放棄與寄出、託運意思無關"
+  },
+  {
+   "id": "w019",
+   "view": "accept",
+   "reason": "替人撐著門與擋住、使耽擱意思不同"
+  },
+  {
+   "id": "w020",
+   "view": "accept",
+   "reason": "撿起與保存意思無關"
+  },
+  {
+   "id": "w021",
+   "view": "accept",
+   "reason": "撿起與撤銷意思無關"
+  },
+  {
+   "id": "w022",
+   "view": "fix",
+   "reason": "skip B 的 aufladen 義項修改，F 維持單一義項"
+  },
+  {
+   "id": "w023",
+   "view": "accept",
+   "reason": "使物質溶解與解散組織意思無關"
+  },
+  {
+   "id": "w024",
+   "view": "accept",
+   "reason": "錄音、照片與接納、錄取意思無關"
+  },
+  {
+   "id": "w025",
+   "view": "accept",
+   "reason": "接納與錄製意思無關"
+  },
+  {
+   "id": "w026",
+   "view": "fix",
+   "reason": "skip B 的 aufnehmen 義項修改，F 沒有這個義項"
+  },
+  {
+   "id": "w027",
+   "view": "fix",
+   "reason": "同 w026"
+  },
+  {
+   "id": "w028",
+   "view": "accept",
+   "reason": "登台演出與問題、症狀出現意思無關"
+  },
+  {
+   "id": "w029",
+   "view": "accept",
+   "reason": "支出與版本意思無關"
+  },
+  {
+   "id": "w030",
+   "view": "accept",
+   "reason": "支出與發放意思無關"
+  },
+  {
+   "id": "w031",
+   "view": "accept",
+   "reason": "轉達與舉辦意思無關"
+  },
+  {
+   "id": "w032",
+   "view": "fix",
+   "reason": "skip B 的 ausschließen 義項修改，F 維持單一義項"
+  }
+ ]
+}
