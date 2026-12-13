@@ -1,0 +1,442 @@
+{
+  "batch": "W0031",
+  "checked": 100,
+  "reviewed": [
+    "verstecken",
+    "verteilen",
+    "vertrauen",
+    "Verzeihen Sie",
+    "Video",
+    "viel sprechen",
+    "vielseitig",
+    "Vietnamesisch",
+    "visuell",
+    "Visum",
+    "Vokabelkärtchen",
+    "Volkshochschule",
+    "völlig",
+    "Vollkornnudel",
+    "Vollmilch",
+    "Vollpension",
+    "voneinander",
+    "Vorbereitung",
+    "vorhaben",
+    "Vorhang",
+    "vorletzte",
+    "vormittags",
+    "vornehmen",
+    "Vorstellung",
+    "Vortrag",
+    "vortragen",
+    "wachsen",
+    "Wahrheit",
+    "Wahrheitsspiel",
+    "Walken",
+    "walken",
+    "Wand",
+    "Wanderer",
+    "Wanderung",
+    "Wärme",
+    "Wasserwandern",
+    "Wechselgeld",
+    "weggehen",
+    "weglaufen",
+    "wegnehmen",
+    "wegwerfen",
+    "Weihnachtsfeier",
+    "Weihnachtsgruß",
+    "Weintraube",
+    "weiterempfehlen",
+    "weitergeben",
+    "Weltmarkt",
+    "Werbebroschüre",
+    "Werbetext",
+    "Werk",
+    "Werkstattladen",
+    "Werkzeug",
+    "Wertgegenstand",
+    "Westwind",
+    "Wetterkarte",
+    "Wettkampf",
+    "Wichtigkeit",
+    "widersprechen",
+    "wiederfinden",
+    "wiegen",
+    "Windjammerparade",
+    "winken",
+    "Wintermonat",
+    "Wintersport",
+    "Wintertyp",
+    "Wirtschaft",
+    "wirtschaftlich",
+    "Witze erzählen",
+    "Wochenarbeitszeit",
+    "Wohnheim",
+    "Wohnungsschlüssel",
+    "Wohnungstür",
+    "womit",
+    "worauf",
+    "woraus",
+    "Wörter übersetzen",
+    "wovon",
+    "Wursttheke",
+    "Wurstwaren",
+    "Wüste",
+    "Yacht",
+    "Yoga",
+    "Yoga machen",
+    "Zahnarzt",
+    "Zahnschmerzen",
+    "zeitlich",
+    "Zeitschriften lesen",
+    "Zeitungsartikel",
+    "Zeitungsmeldung",
+    "Zeuge",
+    "Zimmerschlüssel",
+    "Zimmerservice",
+    "zitieren",
+    "zögern",
+    "Zufriedenheit",
+    "Zugangsdaten",
+    "zugeben",
+    "zugleich",
+    "Zukunftsfrage",
+    "Zukunftsproblem"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "viel sprechen",
+      "path": "topics",
+      "type": "topics_bad",
+      "severity": "low",
+      "fix": [
+        "日常生活"
+      ],
+      "reason": "說很多話可以只描述當下的行為，詞組本身沒有指明情緒或個性。"
+    },
+    {
+      "word": "vielseitig",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "多才多藝的",
+        "多方面的",
+        "用途廣泛的"
+      ],
+      "reason": "vielseitig 形容器具或材料時常指能用於多種用途。"
+    },
+    {
+      "word": "Vokabelkärtchen",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "vocabulary flashcard",
+      "reason": "flashcards 也包括其他科目的學習卡，加入 vocabulary 才能指到單字卡。"
+    },
+    {
+      "word": "Vollkornnudel",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "全穀麵條"
+      ],
+      "reason": "Vollkorn 表示保留完整穀粒的成分，不限定使用小麥。"
+    },
+    {
+      "word": "Vollkornnudel",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "whole grain pasta",
+      "reason": "whole wheat pasta 只指全麥麵，whole grain pasta 也涵蓋其他全穀原料。"
+    },
+    {
+      "word": "Vollpension",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "含三餐的住宿"
+      ],
+      "reason": "「含三餐的住宿」可直接說明 Vollpension 這種住宿方案所包含的服務。"
+    },
+    {
+      "word": "voneinander",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "從對方"
+      ],
+      "reason": "「從彼此」和「從對方」重複，後者單獨保留也能涵蓋互相的意思。"
+    },
+    {
+      "word": "voneinander",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "voneinander lernen：互相學習。sich voneinander unterscheiden：彼此不同。",
+      "reason": "不同動詞搭配時中文不一定直譯為「從對方」，補充常見用法可避免誤解。"
+    },
+    {
+      "word": "wachsen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "生長",
+            "成長",
+            "（頭髮、指甲）長長"
+          ],
+          "forms": {
+            "pres3": "wächst",
+            "pret": "wuchs",
+            "perf": "ist gewachsen"
+          },
+          "note": "sich die Haare wachsen lassen：留長頭髮。"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "上蠟"
+          ],
+          "forms": {
+            "pres3": "wachst",
+            "pret": "wachste",
+            "perf": "hat gewachst"
+          }
+        }
+      ],
+      "reason": "上蠟的 wachsen 是弱變化動詞，與表示生長的強變化動詞字形相同但意思和變化不同。"
+    },
+    {
+      "word": "wachsen",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "🌱 首先表示幼苗，也常用於園藝，無法單獨指出「生長」的動作。"
+    },
+    {
+      "word": "Walken",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "fitness walking",
+      "reason": "北歐式健走會使用手杖，Walken 也涵蓋一般不使用手杖的健走。"
+    },
+    {
+      "word": "walken",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "fitness walking",
+      "reason": "北歐式健走只是健走的一種，fitness walking 能對應第一義的一般健走。"
+    },
+    {
+      "word": "Wanderung",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "🥾 與 wandern 的重複符合名詞和動詞的共用條件，但圖示也常被理解為靴子或登山裝備。"
+    },
+    {
+      "word": "Wechselgeld",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "找的錢",
+        "找零用的錢"
+      ],
+      "reason": "Wechselgeld 可以是找回的紙鈔或硬幣，也可指店家事先備妥的找零用錢。"
+    },
+    {
+      "word": "weggehen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "離開",
+        "出門遊玩"
+      ],
+      "reason": "「離開」已涵蓋「走開」，另保留出門從事休閒活動的用法。"
+    },
+    {
+      "word": "Weihnachtsgruß",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "christmas card 指聖誕卡，但 Weihnachtsgruß 是可口頭傳達或寫在卡片上的問候。"
+    },
+    {
+      "word": "Werkzeug",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "🛠️ 除了工具本身，也常表示修理或維護作業。"
+    },
+    {
+      "word": "wiegen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "秤重",
+            "重（多少）"
+          ],
+          "forms": {
+            "pres3": "wiegt",
+            "pret": "wog",
+            "perf": "hat gewogen"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "輕輕搖晃",
+            "搖（嬰兒入睡）"
+          ],
+          "forms": {
+            "pres3": "wiegt",
+            "pret": "wiegte",
+            "perf": "hat gewiegt"
+          }
+        }
+      ],
+      "reason": "搖晃的 wiegen 是弱變化動詞，與輪次鎖定的秤重義共用原形但過去式和完成式不同。"
+    },
+    {
+      "word": "wiegen",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "weighing an object",
+      "reason": "weighing scale 是磅秤這個名詞，第一義指用秤量重量的動作。"
+    },
+    {
+      "word": "wirtschaftlich",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "經濟方面的"
+          ],
+          "comp": null,
+          "sup": null
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "符合成本效益的",
+            "划算的"
+          ],
+          "comp": "wirtschaftlicher",
+          "sup": "am wirtschaftlichsten"
+        }
+      ],
+      "reason": "表示與經濟有關時不可比較，表示成本效益高低時才使用比較級和最高級。"
+    },
+    {
+      "word": "wovon",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "關於什麼",
+        "從什麼",
+        "靠什麼"
+      ],
+      "reason": "wovon 對應 von 的對象、來源或依靠的事物，問純粹的出發地點通常用 woher。"
+    },
+    {
+      "word": "Yoga",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "🧘 也常指靜坐或冥想，無法單獨辨別是否在做瑜伽。"
+    },
+    {
+      "word": "Zeitungsmeldung",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "報紙上的簡短報導"
+      ],
+      "reason": "Meldung 在報紙上通常指一則簡短的消息或報導，「報紙新聞」未指出這個文體特徵。"
+    },
+    {
+      "word": "Zugangsdaten",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "登入資料"
+      ],
+      "reason": "帳號密碼是登入資料的例子，另外列成意思容易讓人以為登入憑證只能是帳號加密碼。"
+    },
+    {
+      "word": "zugeben",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "承認"
+          ],
+          "forms": {
+            "pres3": "gibt zu",
+            "pret": "gab zu",
+            "perf": "hat zugegeben"
+          },
+          "sep": "zu"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "加入（材料）"
+          ],
+          "forms": {
+            "pres3": "gibt zu",
+            "pret": "gab zu",
+            "perf": "hat zugegeben"
+          },
+          "sep": "zu"
+        }
+      ],
+      "reason": "烹調指示常用 zugeben 表示加入食材，與承認的意思不同。"
+    },
+    {
+      "word": "Zukunftsfrage",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "關乎未來的議題"
+      ],
+      "reason": "Zukunftsfrage 指影響未來或必須為未來處理的議題，現在就可能需要作答。"
+    }
+  ]
+}
