@@ -1,0 +1,797 @@
+{
+  "batch": "W0019",
+  "checked": 100,
+  "reviewed": [
+    "ausgeben",
+    "ausgehen",
+    "auspacken",
+    "ausruhen",
+    "außer",
+    "außerdem",
+    "außerhalb",
+    "aussprechen",
+    "austauschen",
+    "austragen",
+    "Babysitter",
+    "Basketball",
+    "basteln",
+    "Baustelle",
+    "beeilen",
+    "beliebt",
+    "bequem",
+    "beraten",
+    "berichten",
+    "berühmt",
+    "Bescheid",
+    "bestätigen",
+    "Besuch",
+    "Bewerbung",
+    "Blatt",
+    "blöd",
+    "Blog",
+    "Bohne",
+    "braten",
+    "Brücke",
+    "buchen",
+    "bunt",
+    "Cafeteria",
+    "chatten",
+    "Club",
+    "Creme",
+    "dabei",
+    "dafür sein",
+    "dagegen sein",
+    "damals",
+    "dass",
+    "Datei",
+    "derselbe",
+    "deshalb",
+    "deutlich",
+    "diskutieren",
+    "drinnen",
+    "drüben",
+    "dunkel",
+    "E-Book",
+    "egal",
+    "eigen",
+    "einige",
+    "Einkaufszentrum",
+    "einpacken",
+    "einverstanden sein",
+    "einzeln",
+    "einziehen",
+    "endlich",
+    "eng",
+    "Erfahrung",
+    "erinnern",
+    "erkältet sein",
+    "Erlaubnis",
+    "erlaubt sein",
+    "Ermäßigung",
+    "erreichen",
+    "Fach",
+    "Fahrplan",
+    "fallen",
+    "Fan",
+    "fantastisch",
+    "Feier",
+    "Fenster",
+    "Ferien",
+    "fertig sein",
+    "fett",
+    "fit sein",
+    "Flohmarkt",
+    "Flug",
+    "frisch",
+    "froh",
+    "früh",
+    "fühlen",
+    "Fundsachen",
+    "Gabel",
+    "ganz",
+    "Geburts-",
+    "Gegenteil",
+    "gegenüber",
+    "Gehalt",
+    "Geldbörse",
+    "Gerät",
+    "Gericht",
+    "Gesicht",
+    "Gesundheit",
+    "Grippe",
+    "gültig sein",
+    "Hamburger",
+    "Handtuch"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "ausgeben",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "花（錢）"
+          ],
+          "forms": {
+            "pres3": "gibt aus",
+            "pret": "gab aus",
+            "perf": "hat ausgegeben"
+          },
+          "sep": "aus"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "分發"
+          ],
+          "forms": {
+            "pres3": "gibt aus",
+            "pret": "gab aus",
+            "perf": "hat ausgegeben"
+          },
+          "sep": "aus"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "冒充"
+          ],
+          "forms": {
+            "pres3": "gibt aus",
+            "pret": "gab aus",
+            "perf": "hat ausgegeben"
+          },
+          "sep": "aus",
+          "refl": "akk",
+          "note": "常用 sich als jemand ausgeben"
+        }
+      ],
+      "reason": "花錢和分發物品是不同義項，假冒身分則有常見的反身用法"
+    },
+    {
+      "word": "ausgehen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "外出（玩樂）"
+          ],
+          "forms": {
+            "pres3": "geht aus",
+            "pret": "ging aus",
+            "perf": "ist ausgegangen"
+          },
+          "sep": "aus"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "（燈、火）熄滅",
+            "用完"
+          ],
+          "forms": {
+            "pres3": "geht aus",
+            "pret": "ging aus",
+            "perf": "ist ausgegangen"
+          },
+          "sep": "aus"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "（事情）結果是"
+          ],
+          "forms": {
+            "pres3": "geht aus",
+            "pret": "ging aus",
+            "perf": "ist ausgegangen"
+          },
+          "sep": "aus"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "假定",
+            "以……為出發點"
+          ],
+          "forms": {
+            "pres3": "geht aus",
+            "pret": "ging aus",
+            "perf": "ist ausgegangen"
+          },
+          "sep": "aus",
+          "gov": "von + Dat"
+        }
+      ],
+      "reason": "事件的結果與熄滅或用完應分開，也應補入常見的 von etwas ausgehen"
+    },
+    {
+      "word": "ausgehen",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "people going out",
+      "reason": "night out 將外出玩樂限於夜間，ausgehen 也用於白天的活動"
+    },
+    {
+      "word": "außer",
+      "path": "senses",
+      "type": "pos_missing",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "prep.",
+          "zh": [
+            "除了……以外"
+          ],
+          "case": [
+            "Dat"
+          ]
+        },
+        {
+          "pos": "conj.",
+          "zh": [
+            "除了",
+            "除非"
+          ],
+          "note": "可引出除外的子句或不定詞，außer wenn 意為除非"
+        }
+      ],
+      "reason": "除外用法也可引導子句或不定詞，應把原註已指出的連接詞用法列成義項"
+    },
+    {
+      "word": "außerhalb",
+      "path": "senses[1].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "在外面"
+      ],
+      "reason": "在城外只適用於語境所指的範圍是城市時，單獨的 außerhalb 也可指其他範圍之外"
+    },
+    {
+      "word": "aussprechen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "發音",
+            "說出（意見）"
+          ],
+          "forms": {
+            "pres3": "spricht aus",
+            "pret": "sprach aus",
+            "perf": "hat ausgesprochen"
+          },
+          "sep": "aus"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "表態支持"
+          ],
+          "forms": {
+            "pres3": "spricht aus",
+            "pret": "sprach aus",
+            "perf": "hat ausgesprochen"
+          },
+          "sep": "aus",
+          "refl": "akk",
+          "gov": "für + Akk",
+          "note": "表態反對時改用 gegen 加受格"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "把誤會談開"
+          ],
+          "forms": {
+            "pres3": "spricht aus",
+            "pret": "sprach aus",
+            "perf": "hat ausgesprochen"
+          },
+          "sep": "aus",
+          "refl": "akk",
+          "gov": "mit + Dat"
+        }
+      ],
+      "reason": "發音或說出與表態、把誤會談開的用法不同，後兩者要用反身代名詞"
+    },
+    {
+      "word": "Basketball",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "圖示也常直接指一顆籃球，而詞條首義特指籃球運動"
+    },
+    {
+      "word": "Basketball",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "basketball game",
+      "reason": "basketball 也會呈現空白背景中的球，補上 game 才能指明首義的運動"
+    },
+    {
+      "word": "basteln",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "making crafts",
+      "reason": "handicrafts 容易呈現完成的手工藝品，詞條指動手製作的過程"
+    },
+    {
+      "word": "beraten",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "給（某人）建議"
+          ],
+          "forms": {
+            "pres3": "berät",
+            "pret": "beriet",
+            "perf": "hat beraten"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "商討（某事）"
+          ],
+          "forms": {
+            "pres3": "berät",
+            "pret": "beriet",
+            "perf": "hat beraten"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "一起商議"
+          ],
+          "forms": {
+            "pres3": "berät",
+            "pret": "beriet",
+            "perf": "hat beraten"
+          },
+          "refl": "akk"
+        }
+      ],
+      "reason": "給予建議與商議的角色和意義不同，原譯諮詢還可能把給予建議的人誤解成提問者"
+    },
+    {
+      "word": "Besuch",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "拜訪"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Besuche"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "訪客"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": null,
+          "note": "集合用法，如 Wir haben Besuch."
+        }
+      ],
+      "reason": "Besuche 表示多次拜訪，集合名詞 Besuch 表示到訪的人並以單數使用"
+    },
+    {
+      "word": "Bewerbung",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "求職申請",
+        "申請資料"
+      ],
+      "reason": "應徵容易被理解為動作，而 Bewerbung 可指提出的申請或寄出的申請資料"
+    },
+    {
+      "word": "Brücke",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "圖示也常被看成夜景或特定地標，首義泛指橋"
+    },
+    {
+      "word": "Cafeteria",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "自助式餐廳"
+      ],
+      "reason": "員工餐廳是可能的情境，Cafeteria 也可服務學生或一般顧客"
+    },
+    {
+      "word": "Creme",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "乳霜"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Cremes"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "濃稠的醬料",
+            "奶霜甜點"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Cremes"
+        }
+      ],
+      "reason": "用於皮膚的乳霜與料理中的醬料或甜點用途不同，奶油醬也容易被誤解為以奶油為主的醬汁"
+    },
+    {
+      "word": "dabei",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "在場",
+        "參加其中"
+      ],
+      "reason": "隨身帶著是 dabei haben 的整體譯義，原註已保留這個搭配"
+    },
+    {
+      "word": "derselbe",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "同一個"
+      ],
+      "reason": "相同的也可指外觀或種類一樣的兩件事物，derselbe 表示的則是同一個事物"
+    },
+    {
+      "word": "dunkel",
+      "path": "senses[0].attr",
+      "type": "comp_wrong",
+      "severity": "medium",
+      "fix": "dunkl",
+      "reason": "常用定語變化如 dunkler、dunkle、dunkles 會省略字幹中的 e"
+    },
+    {
+      "word": "E-Book",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "medium",
+      "fix": "digital book page",
+      "reason": "e-book reader 指電子書閱讀器，詞條指電子書本身"
+    },
+    {
+      "word": "egal",
+      "path": "senses[0].gov",
+      "type": "gov_wrong",
+      "severity": "medium",
+      "fix": "+ Dat",
+      "reason": "指明誰覺得無所謂時，表語 egal 所搭配的人用與格"
+    },
+    {
+      "word": "einziehen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "搬入"
+          ],
+          "forms": {
+            "pres3": "zieht ein",
+            "pret": "zog ein",
+            "perf": "ist eingezogen"
+          },
+          "sep": "ein",
+          "gov": "in + Akk"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "收取（款項）",
+            "收繳（證件）"
+          ],
+          "forms": {
+            "pres3": "zieht ein",
+            "pret": "zog ein",
+            "perf": "hat eingezogen"
+          },
+          "sep": "ein",
+          "gov": "+ Akk"
+        }
+      ],
+      "reason": "搬入的完成式用 sein，收取款項或收繳證件時是及物用法，完成式用 haben"
+    },
+    {
+      "word": "endlich",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "終於"
+      ],
+      "reason": "快點是命令句在催促時的整句譯法，endlich 單獨使用通常是終於"
+    },
+    {
+      "word": "endlich",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "medium",
+      "fix": "加在命令句可強調催促或不耐煩，如 Komm endlich！可譯為快來",
+      "reason": "補上催促的句型可保留提示中的快點用法"
+    },
+    {
+      "word": "Erlaubnis",
+      "path": "given.sg_only",
+      "type": "given_doubt",
+      "severity": "medium",
+      "fix": false,
+      "reason": "Erlaubnisse 雖較少用，指不同種類或多項行政許可時仍有複數"
+    },
+    {
+      "word": "erreichen",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "趕上（車）",
+        "抵達（地點）",
+        "聯絡到（某人）",
+        "達成（目標）"
+      ],
+      "reason": "erreichen 常以地點為受詞表示抵達，例如 den Bahnhof erreichen"
+    },
+    {
+      "word": "Fan",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "enthusiastic supporters",
+      "reason": "sports fans 只呈現運動迷，Fan 也常指藝人或作品的支持者"
+    },
+    {
+      "word": "fertig sein",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "完成了",
+            "準備好了"
+          ],
+          "forms": {
+            "pres3": "ist fertig",
+            "pret": "war fertig",
+            "perf": "ist fertig gewesen"
+          },
+          "gov": "mit + Dat",
+          "note": "與 mit 連用表示已做完某事，單用時也可表示已準備好"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "筋疲力盡"
+          ],
+          "forms": {
+            "pres3": "ist fertig",
+            "pret": "war fertig",
+            "perf": "ist fertig gewesen"
+          },
+          "note": "口語，用來形容人非常疲累"
+        }
+      ],
+      "reason": "表示筋疲力盡時與完成某事的意思不同，不能一併標為 mit 加與格"
+    },
+    {
+      "word": "fett",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "油膩的",
+            "肥的"
+          ],
+          "comp": "fetter",
+          "sup": "am fettesten"
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "粗體的"
+          ],
+          "comp": "fetter",
+          "sup": "am fettesten"
+        }
+      ],
+      "reason": "形容字體時 fett 指粗體，應與油膩或肥胖義分開"
+    },
+    {
+      "word": "frisch",
+      "path": "senses",
+      "type": "pos_missing",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "新鮮的",
+            "涼爽的"
+          ],
+          "comp": "frischer",
+          "sup": "am frischesten"
+        },
+        {
+          "pos": "adv.",
+          "zh": [
+            "剛剛"
+          ],
+          "note": "用來說明某事不久前完成，如 frisch gebacken"
+        }
+      ],
+      "reason": "frisch gebacken 中的 frisch 表示動作剛完成，與形容詞的新鮮義不同"
+    },
+    {
+      "word": "Fundsachen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "拾得的失物"
+      ],
+      "reason": "Fundsachen 指已被人拾獲的失物，單說失物也包括尚未尋獲的東西"
+    },
+    {
+      "word": "ganz",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "整個的",
+        "完好的"
+      ],
+      "reason": "整個的和全部的在這個形容詞義重複"
+    },
+    {
+      "word": "ganz",
+      "path": "senses[1].note",
+      "type": "note_bad",
+      "severity": "medium",
+      "fix": "修飾形容詞時語氣要看重音和語境，如 ganz gut 常譯為還不錯",
+      "reason": "同一程度副詞可加強也可緩和語氣，例子可避免把 ganz gut 一律譯成非常好"
+    },
+    {
+      "word": "Gegenteil",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "相反的事物"
+      ],
+      "reason": "此名詞指與前述內容相反的事物，反面還容易被理解為物理上的背面"
+    },
+    {
+      "word": "Gehalt",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "薪水"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Gehälter"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "含量",
+            "內容"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Gehalte"
+        }
+      ],
+      "reason": "含量或內容的常用義是陽性且複數為 Gehalte，應和中性的薪水義分開"
+    },
+    {
+      "word": "Gericht",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "prepared dish",
+      "reason": "meal 容易呈現整頓飯，首義指一道製備好的菜餚"
+    },
+    {
+      "word": "Gesundheit",
+      "path": "senses",
+      "type": "pos_missing",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "健康"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "interj.",
+          "zh": [
+            "祝你健康"
+          ],
+          "note": "別人打噴嚏時說 Gesundheit！"
+        }
+      ],
+      "reason": "別人打噴嚏時可獨立使用 Gesundheit 作感嘆用語，應與名詞健康分開"
+    },
+    {
+      "word": "Hamburger",
+      "path": "senses[1].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "德國漢堡市居民"
+      ],
+      "reason": "漢堡人容易讓台灣讀者想到食物，指明城市才能清楚對應居民義"
+    }
+  ]
+}
