@@ -1,0 +1,890 @@
+{
+ "schema_version": 1,
+ "items": [
+  {
+   "round": "W0003",
+   "word": "Frühstück",
+   "sense": 1,
+   "sense_zh": [
+    "早餐"
+   ],
+   "op": "set",
+   "path": "plural",
+   "old": null,
+   "new": "Frühstücke",
+   "basis": "Duden 列複數、沒有限制；日常可數（2026-12-14 查證與審查）",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0029",
+   "word": "Stadtbummel",
+   "sense": 1,
+   "sense_zh": [
+    "市區閒逛"
+   ],
+   "op": "set",
+   "path": "plural",
+   "old": null,
+   "new": "Stadtbummel",
+   "basis": "Duden 列複數、沒有限制；日常可數（2026-12-14 查證與審查）",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0029",
+   "word": "Stadtrand",
+   "sense": 1,
+   "sense_zh": [
+    "市郊"
+   ],
+   "op": "set",
+   "path": "plural",
+   "old": null,
+   "new": "Stadtränder",
+   "basis": "Duden 列複數、沒有限制；日常可數（2026-12-14 查證與審查）",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0045",
+   "word": "Beitritt",
+   "sense": 1,
+   "sense_zh": [
+    "加入（組織）"
+   ],
+   "op": "set",
+   "path": "plural",
+   "old": null,
+   "new": "Beitritte",
+   "basis": "Duden 列複數、沒有限制；日常可數（2026-12-14 查證與審查）",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0050",
+   "word": "Luftbrücke",
+   "sense": 1,
+   "sense_zh": [
+    "空中運補通道"
+   ],
+   "op": "set",
+   "path": "plural",
+   "old": null,
+   "new": "Luftbrücken",
+   "basis": "Duden 列複數、沒有限制；日常可數（2026-12-14 查證與審查）",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0008",
+   "word": "Begrüßung",
+   "sense": 1,
+   "sense_zh": [
+    "問候",
+    "歡迎"
+   ],
+   "op": "set",
+   "path": "plural",
+   "old": null,
+   "new": "Begrüßungen",
+   "basis": "Duden 列複數、沒有限制；日常可數（2026-12-14 查證與審查）",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0023",
+   "word": "Berufskolleg",
+   "sense": 1,
+   "sense_zh": [
+    "職業學院"
+   ],
+   "op": "set",
+   "path": "plural",
+   "old": null,
+   "new": "Berufskollegs",
+   "basis": "Duden 列複數、沒有限制；日常可數（2026-12-14 查證與審查）",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0024",
+   "word": "Einkaufsbummel",
+   "sense": 1,
+   "sense_zh": [
+    "逛街購物"
+   ],
+   "op": "set",
+   "path": "plural",
+   "old": null,
+   "new": "Einkaufsbummel",
+   "basis": "Duden 列複數、沒有限制；日常可數（2026-12-14 查證與審查）",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0026",
+   "word": "Kaiserdom",
+   "sense": 1,
+   "sense_zh": [
+    "皇家大教堂"
+   ],
+   "op": "set",
+   "path": "plural",
+   "old": null,
+   "new": "Kaiserdome",
+   "basis": "Duden 列複數、沒有限制；日常可數（2026-12-14 查證與審查）",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0027",
+   "word": "Motorraum",
+   "sense": 1,
+   "sense_zh": [
+    "引擎室"
+   ],
+   "op": "set",
+   "path": "plural",
+   "old": null,
+   "new": "Motorräume",
+   "basis": "Duden 列複數、沒有限制；日常可數（2026-12-14 查證與審查）",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0030",
+   "word": "Stirn",
+   "sense": 1,
+   "sense_zh": [
+    "額頭"
+   ],
+   "op": "set",
+   "path": "plural",
+   "old": null,
+   "new": "Stirnen",
+   "basis": "Duden 列複數、沒有限制；日常可數（2026-12-14 查證與審查）",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0054",
+   "word": "Umfeld",
+   "sense": 1,
+   "sense_zh": [
+    "周遭環境",
+    "周遭的人"
+   ],
+   "op": "set",
+   "path": "plural",
+   "old": null,
+   "new": "Umfelder",
+   "basis": "Duden 列複數、沒有限制；日常可數（2026-12-14 查證與審查）",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0012",
+   "word": "Körperteil",
+   "sense": 1,
+   "sense_zh": [
+    "身體部位"
+   ],
+   "op": "set",
+   "path": "gender",
+   "old": [
+    "n"
+   ],
+   "new": [
+    "m"
+   ],
+   "basis": "Duden：陽性",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0022",
+   "word": "Alzheimer",
+   "sense": 1,
+   "sense_zh": [
+    "阿茲海默症"
+   ],
+   "op": "set",
+   "path": "gender",
+   "old": [
+    "n"
+   ],
+   "new": [
+    "m"
+   ],
+   "basis": "Duden：陽性",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0043",
+   "word": "Virus",
+   "sense": 1,
+   "sense_zh": [
+    "病毒"
+   ],
+   "op": "set",
+   "path": "gender",
+   "old": [
+    "m"
+   ],
+   "new": [
+    "n",
+    "m"
+   ],
+   "basis": "Duden：中性，專業語域外也用陽性",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0043",
+   "word": "Virus",
+   "sense": 1,
+   "sense_zh": [
+    "病毒"
+   ],
+   "op": "set",
+   "path": "note",
+   "old": "Duden 標準為 das Virus，口語多用 der",
+   "new": "生醫專業用 das Virus；一般語境也可說 der Virus。",
+   "basis": "跟著性別改",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0010",
+   "word": "Fasching",
+   "sense": 1,
+   "sense_zh": [
+    "狂歡節",
+    "嘉年華"
+   ],
+   "op": "set",
+   "path": "plural",
+   "old": "Fasching",
+   "new": "Faschinge",
+   "basis": "Duden：Faschinge、Faschings",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0010",
+   "word": "Fasching",
+   "sense": 1,
+   "sense_zh": [
+    "狂歡節",
+    "嘉年華"
+   ],
+   "op": "set",
+   "path": "note",
+   "old": "德國南部與奧地利用語",
+   "new": "德國南部與奧地利用語；複數也可用 Faschings",
+   "basis": "Duden：Faschinge、Faschings",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0027",
+   "word": "Mobilität",
+   "sense": 1,
+   "sense_zh": [
+    "機動性",
+    "流動性"
+   ],
+   "op": "set",
+   "path": "plural",
+   "old": "Mobilitäten",
+   "new": null,
+   "basis": "Duden：無複數",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0035",
+   "word": "feststehen",
+   "sense": 1,
+   "sense_zh": [
+    "確定",
+    "已定"
+   ],
+   "op": "set",
+   "path": "forms.perf",
+   "old": "ist festgestanden",
+   "new": "hat festgestanden",
+   "basis": "Duden：hat；ist 是南德、奧地利、瑞士的用法",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0035",
+   "word": "feststehen",
+   "sense": 1,
+   "sense_zh": [
+    "確定",
+    "已定"
+   ],
+   "op": "set",
+   "path": "note",
+   "old": "德國北部多用 hat festgestanden",
+   "new": "完成式一般用 hat festgestanden；南德、奧地利和瑞士也用 ist festgestanden。",
+   "basis": "現值寫反",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0036",
+   "word": "gewöhnen",
+   "sense": 1,
+   "sense_zh": [
+    "習慣（某事）"
+   ],
+   "op": "set",
+   "path": "forms.perf",
+   "old": "hat gewöhnt gewöhnt",
+   "new": "hat gewöhnt",
+   "basis": "字表的值有重複的字",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0036",
+   "word": "gewöhnen",
+   "sense": 2,
+   "sense_zh": [
+    "使（某人）習慣"
+   ],
+   "op": "set",
+   "path": "forms.perf",
+   "old": "hat gewöhnt gewöhnt",
+   "new": "hat gewöhnt",
+   "basis": "字表的值有重複的字",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0015",
+   "word": "Rösti",
+   "sense": 1,
+   "sense_zh": [
+    "瑞士薯餅"
+   ],
+   "op": "set",
+   "path": "gender",
+   "old": [],
+   "new": [
+    "f"
+   ],
+   "basis": "Duden：die Rösti，陰性單數",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0015",
+   "word": "Rösti",
+   "sense": 1,
+   "sense_zh": [
+    "瑞士薯餅"
+   ],
+   "op": "remove",
+   "path": "plural_only",
+   "old": true,
+   "basis": "Duden：die Rösti，陰性單數",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0046",
+   "word": "Eigeninitiative",
+   "sense": 1,
+   "sense_zh": [
+    "主動精神"
+   ],
+   "op": "set",
+   "path": "plural",
+   "old": null,
+   "new": "Eigeninitiativen",
+   "basis": "Duden：Plural -n，沒有標無複數",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0044",
+   "word": "zwingen",
+   "op": "add_sense",
+   "at": 2,
+   "count": 1,
+   "sense": {
+    "pos": "v.",
+    "zh": [
+     "勉強自己",
+     "強迫自己"
+    ],
+    "forms": {
+     "pres3": "zwingt",
+     "pret": "zwang",
+     "perf": "hat gezwungen"
+    },
+    "refl": "akk",
+    "gov": "zu + Dat"
+   },
+   "basis": "Duden 有獨立的反身義項（sich zwingen）",
+   "date": "2026-12-14"
+  }
+ ],
+ "given": [
+  {
+   "round": "W0003",
+   "word": "Frühstück",
+   "old": {
+    "gender": [
+     "n"
+    ],
+    "sg_only": true
+   },
+   "new": {
+    "gender": [
+     "n"
+    ],
+    "plural": "Frühstücke"
+   },
+   "basis": "Duden 列複數、沒有限制；日常可數（2026-12-14 查證與審查）",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0029",
+   "word": "Stadtbummel",
+   "old": {
+    "gender": [
+     "m"
+    ],
+    "sg_only": true
+   },
+   "new": {
+    "gender": [
+     "m"
+    ],
+    "plural": "Stadtbummel"
+   },
+   "basis": "Duden 列複數、沒有限制；日常可數（2026-12-14 查證與審查）",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0029",
+   "word": "Stadtrand",
+   "old": {
+    "gender": [
+     "m"
+    ],
+    "sg_only": true
+   },
+   "new": {
+    "gender": [
+     "m"
+    ],
+    "plural": "Stadtränder"
+   },
+   "basis": "Duden 列複數、沒有限制；日常可數（2026-12-14 查證與審查）",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0045",
+   "word": "Beitritt",
+   "old": {
+    "gender": [
+     "m"
+    ],
+    "sg_only": true
+   },
+   "new": {
+    "gender": [
+     "m"
+    ],
+    "plural": "Beitritte"
+   },
+   "basis": "Duden 列複數、沒有限制；日常可數（2026-12-14 查證與審查）",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0050",
+   "word": "Luftbrücke",
+   "old": {
+    "gender": [
+     "f"
+    ],
+    "sg_only": true
+   },
+   "new": {
+    "gender": [
+     "f"
+    ],
+    "plural": "Luftbrücken"
+   },
+   "basis": "Duden 列複數、沒有限制；日常可數（2026-12-14 查證與審查）",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0008",
+   "word": "Begrüßung",
+   "old": {
+    "gender": [
+     "f"
+    ],
+    "sg_only": true
+   },
+   "new": {
+    "gender": [
+     "f"
+    ],
+    "plural": "Begrüßungen"
+   },
+   "basis": "Duden 列複數、沒有限制；日常可數（2026-12-14 查證與審查）",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0023",
+   "word": "Berufskolleg",
+   "old": {
+    "gender": [
+     "n"
+    ],
+    "sg_only": true
+   },
+   "new": {
+    "gender": [
+     "n"
+    ],
+    "plural": "Berufskollegs"
+   },
+   "basis": "Duden 列複數、沒有限制；日常可數（2026-12-14 查證與審查）",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0024",
+   "word": "Einkaufsbummel",
+   "old": {
+    "gender": [
+     "m"
+    ],
+    "sg_only": true
+   },
+   "new": {
+    "gender": [
+     "m"
+    ],
+    "plural": "Einkaufsbummel"
+   },
+   "basis": "Duden 列複數、沒有限制；日常可數（2026-12-14 查證與審查）",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0026",
+   "word": "Kaiserdom",
+   "old": {
+    "gender": [
+     "m"
+    ],
+    "sg_only": true
+   },
+   "new": {
+    "gender": [
+     "m"
+    ],
+    "plural": "Kaiserdome"
+   },
+   "basis": "Duden 列複數、沒有限制；日常可數（2026-12-14 查證與審查）",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0027",
+   "word": "Motorraum",
+   "old": {
+    "gender": [
+     "m"
+    ],
+    "sg_only": true
+   },
+   "new": {
+    "gender": [
+     "m"
+    ],
+    "plural": "Motorräume"
+   },
+   "basis": "Duden 列複數、沒有限制；日常可數（2026-12-14 查證與審查）",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0030",
+   "word": "Stirn",
+   "old": {
+    "gender": [
+     "f"
+    ],
+    "sg_only": true
+   },
+   "new": {
+    "gender": [
+     "f"
+    ],
+    "plural": "Stirnen"
+   },
+   "basis": "Duden 列複數、沒有限制；日常可數（2026-12-14 查證與審查）",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0054",
+   "word": "Umfeld",
+   "old": {
+    "gender": [
+     "n"
+    ],
+    "sg_only": true
+   },
+   "new": {
+    "gender": [
+     "n"
+    ],
+    "plural": "Umfelder"
+   },
+   "basis": "Duden 列複數、沒有限制；日常可數（2026-12-14 查證與審查）",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0012",
+   "word": "Körperteil",
+   "old": {
+    "gender": [
+     "n"
+    ],
+    "plural": "Körperteile"
+   },
+   "new": {
+    "gender": [
+     "m"
+    ],
+    "plural": "Körperteile"
+   },
+   "basis": "Duden：陽性",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0022",
+   "word": "Alzheimer",
+   "old": {
+    "gender": [
+     "n"
+    ]
+   },
+   "new": {
+    "gender": [
+     "m"
+    ]
+   },
+   "basis": "Duden：陽性",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0043",
+   "word": "Virus",
+   "old": {
+    "gender": [
+     "m"
+    ],
+    "plural": "Viren"
+   },
+   "new": {
+    "gender": [
+     "n",
+     "m"
+    ],
+    "plural": "Viren"
+   },
+   "basis": "Duden：中性，專業語域外也用陽性",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0010",
+   "word": "Fasching",
+   "old": {
+    "gender": [
+     "m"
+    ],
+    "plural": "Fasching"
+   },
+   "new": {
+    "gender": [
+     "m"
+    ],
+    "plural": "Faschinge"
+   },
+   "basis": "Duden：Faschinge、Faschings",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0027",
+   "word": "Mobilität",
+   "old": {
+    "gender": [
+     "f"
+    ],
+    "plural": "Mobilitäten"
+   },
+   "new": {
+    "gender": [
+     "f"
+    ],
+    "sg_only": true
+   },
+   "basis": "Duden：無複數",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0035",
+   "word": "feststehen",
+   "old": {
+    "sep": "fest",
+    "forms": {
+     "pres3": "steht fest",
+     "pret": "stand fest",
+     "perf": "ist festgestanden"
+    }
+   },
+   "new": {
+    "sep": "fest",
+    "forms": {
+     "pres3": "steht fest",
+     "pret": "stand fest",
+     "perf": "hat festgestanden"
+    }
+   },
+   "basis": "Duden：hat",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0036",
+   "word": "gewöhnen",
+   "old": {
+    "forms": {
+     "pres3": "gewöhnt",
+     "pret": "gewöhnte",
+     "perf": "hat gewöhnt gewöhnt"
+    },
+    "refl_use": "some"
+   },
+   "new": {
+    "forms": {
+     "pres3": "gewöhnt",
+     "pret": "gewöhnte",
+     "perf": "hat gewöhnt"
+    },
+    "refl_use": "some"
+   },
+   "basis": "字表的值有重複的字",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0015",
+   "word": "Rösti",
+   "old": {
+    "plural_only": true
+   },
+   "new": {
+    "gender": [
+     "f"
+    ]
+   },
+   "basis": "Duden：die Rösti，陰性單數",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0043",
+   "word": "wundern",
+   "old": {
+    "forms": {
+     "pres3": "wundert",
+     "pret": "wunderte",
+     "perf": "hat gewundert"
+    },
+    "refl_use": "only"
+   },
+   "new": {
+    "forms": {
+     "pres3": "wundert",
+     "pret": "wunderte",
+     "perf": "hat gewundert"
+    },
+    "refl_use": "some"
+   },
+   "basis": "Duden 有非反身的義項",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0033",
+   "word": "befinden",
+   "old": {
+    "forms": {
+     "pres3": "befindet",
+     "pret": "befand",
+     "perf": "hat befunden"
+    },
+    "refl_use": "only"
+   },
+   "new": {
+    "forms": {
+     "pres3": "befindet",
+     "pret": "befand",
+     "perf": "hat befunden"
+    },
+    "refl_use": "some"
+   },
+   "basis": "Duden 有非反身的義項",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0045",
+   "word": "Besatzung",
+   "old": {
+    "gender": [
+     "f"
+    ],
+    "sg_only": true
+   },
+   "new": {
+    "gender": [
+     "f"
+    ]
+   },
+   "basis": "定稿已有帶複數的義項；Duden 有複數",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0031",
+   "word": "Wirtschaft",
+   "old": {
+    "gender": [
+     "f"
+    ],
+    "sg_only": true
+   },
+   "new": {
+    "gender": [
+     "f"
+    ]
+   },
+   "basis": "定稿已有帶複數的義項；Duden 有複數",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0033",
+   "word": "Aussprache",
+   "old": {
+    "gender": [
+     "f"
+    ],
+    "sg_only": true
+   },
+   "new": {
+    "gender": [
+     "f"
+    ]
+   },
+   "basis": "定稿已有帶複數的義項；Duden 有複數",
+   "date": "2026-12-14"
+  },
+  {
+   "round": "W0050",
+   "word": "Kondition",
+   "old": {
+    "gender": [
+     "f"
+    ],
+    "sg_only": true
+   },
+   "new": {
+    "gender": [
+     "f"
+    ]
+   },
+   "basis": "定稿已有帶複數的義項；Duden 有複數",
+   "date": "2026-12-14"
+  }
+ ]
+}
