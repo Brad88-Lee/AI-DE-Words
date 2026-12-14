@@ -1,0 +1,356 @@
+{
+  "batch": "W0053",
+  "checked": 100,
+  "reviewed": [
+    "Schultheateraufführung",
+    "Schulweg",
+    "Schwäche",
+    "Schweiß",
+    "schwerfallen",
+    "Seebühne",
+    "Segelverein",
+    "seit Kurzem",
+    "seither",
+    "selbst gebacken",
+    "selbstbewusst",
+    "Selbstversorger",
+    "Selbstversorgung",
+    "Selbstvertrauen",
+    "Seminarhaus",
+    "Seminarinhalt",
+    "Seniorenprogramm",
+    "senken",
+    "Sequenz",
+    "Service-Roboter",
+    "Service-Station",
+    "serviceorientiert",
+    "sicherlich",
+    "Singen",
+    "Sitte",
+    "Sitzhaltung",
+    "Skandal",
+    "skeptisch",
+    "Skiurlaub",
+    "Skizze",
+    "Small-Talk-Thema",
+    "Smartphone",
+    "Smog",
+    "soeben",
+    "Sohle",
+    "Soldat",
+    "Sommerfest",
+    "Sommerkleid",
+    "Sommerkleidung",
+    "Song",
+    "Sonnenfinsternis",
+    "sonstig",
+    "Sorgentelefon",
+    "sorgfältig",
+    "sorglos",
+    "Sound",
+    "Soundcheck",
+    "soweit",
+    "sowjetisch",
+    "Sowjetunion",
+    "Sozialismus",
+    "sozialistisch",
+    "Sozialpädagoge",
+    "Sozialsiedlung",
+    "Sozialverhalten",
+    "Spaghetti",
+    "Speicher",
+    "Speicherkapazität",
+    "spektakulär",
+    "spielerisch",
+    "sprachlich",
+    "Sprechen",
+    "Staat",
+    "Staatsangehörigkeit",
+    "Staatsform",
+    "Staatspräsident",
+    "Staatsvertrag",
+    "Stäbchen",
+    "Stadtbach",
+    "Stadtführung",
+    "Stadtgebiet",
+    "Stadtpark",
+    "Stand",
+    "Stand-by-Gerät",
+    "Standesamt",
+    "Stärke",
+    "stärken",
+    "stecken lassen",
+    "steigern",
+    "Stellenanzeige",
+    "Sternenhimmel",
+    "stets",
+    "Steuerfachangestellte",
+    "steuern",
+    "Stillleben",
+    "Stilrichtung",
+    "Stimmübung",
+    "Stirnlampe",
+    "Stoffbeutel",
+    "Stoffrest",
+    "Straßenrand",
+    "Straßenreinigung",
+    "streicheln",
+    "streichen",
+    "Stresssituation",
+    "Strichzeichnung",
+    "strömend",
+    "Struktur",
+    "strukturieren",
+    "Studiengang"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Schwäche",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "弱點",
+            "缺點"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Schwächen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "（身體的）虛弱"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "偏愛"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null,
+          "note": "常用 eine Schwäche für jemanden oder etwas haben。",
+          "gov": "für + Akk"
+        }
+      ],
+      "reason": "可數的弱點、身體虛弱與對人事物的偏愛，各有不同的用法或搭配。"
+    },
+    {
+      "word": "schwerfallen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "（某件事）讓（某人）感到吃力"
+      ],
+      "reason": "德文主詞是造成困難的事情或動作，感到吃力的人用第三格。"
+    },
+    {
+      "word": "seit Kurzem",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "從不久前開始"
+      ],
+      "reason": "seit Kurzem 指從最近某時開始並延續至今，「最近」也可能指已結束的一次事件。"
+    },
+    {
+      "word": "Singen",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "🎤 同樣常表示演講、採訪或其他使用麥克風的場合。"
+    },
+    {
+      "word": "Smog",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "污染煙霧",
+        "霧霾"
+      ],
+      "reason": "Smog 指高濃度空氣污染形成的煙霧，補上污染來源可和天氣本身的霧區分。"
+    },
+    {
+      "word": "Sound",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "聲音",
+        "（音樂或樂器的）音色",
+        "音效"
+      ],
+      "reason": "Sound 也常泛指設備或錄音的聲音。"
+    },
+    {
+      "word": "soweit",
+      "path": "senses",
+      "type": "pos_wrong",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "conj.",
+          "zh": [
+            "就…而言",
+            "在…範圍內"
+          ],
+          "note": "例：soweit ich weiß（據我所知）"
+        }
+      ],
+      "reason": "soweit 連寫引導從屬子句，獨立使用如 so weit, so gut 時寫成兩個字。"
+    },
+    {
+      "word": "Spaghetti",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "義大利長直圓麵"
+      ],
+      "reason": "Spaghetti 指長而呈圓柱形的麵條，「義大利麵」也泛指筆管麵等其他形狀。"
+    },
+    {
+      "word": "Staatsvertrag",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "國家間條約",
+        "（聯邦各邦之間的）協定"
+      ],
+      "reason": "在德國法政語境，聯邦各邦之間訂立的正式協定也常稱 Staatsvertrag。"
+    },
+    {
+      "word": "Stadtgebiet",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "城市轄區"
+      ],
+      "reason": "Stadtgebiet 可指一座城市的全部行政區域，中文「市區」容易只讓人想到市中心或已開發地段。"
+    },
+    {
+      "word": "Stand",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "狀態",
+        "進度",
+        "（比賽的）比數",
+        "（儀表的）讀數"
+      ],
+      "reason": "Stand 可指某時點的進展或測量讀數，例如 Zählerstand 所指的計量表數值。"
+    },
+    {
+      "word": "Standesamt",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "德國負責出生、結婚、死亡等民事身分登記的機關。",
+      "reason": "補充德國機關的登記範圍，可避免學習者把它理解成辦理所有戶政業務的機關。"
+    },
+    {
+      "word": "Stärke",
+      "path": "senses[1].plural",
+      "type": "plural_wrong",
+      "severity": "medium",
+      "fix": null,
+      "reason": "食物中的澱粉一般是不可數名詞，複數 Stärken 多見於比較不同種類澱粉的專業語境。"
+    },
+    {
+      "word": "stecken lassen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "讓（某物）留在原處",
+        "讓（某物）插著"
+      ],
+      "reason": "把鑰匙留在鎖上或把手留在口袋裡，都可以用 stecken lassen。"
+    },
+    {
+      "word": "steuern",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "steering a car",
+      "reason": "詞條第一義是駕駛動作，steering wheel 只指方向盤這件物品。"
+    },
+    {
+      "word": "streichen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "粉刷",
+            "塗抹"
+          ],
+          "forms": {
+            "pres3": "streicht",
+            "pret": "strich",
+            "perf": "hat gestrichen"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "劃掉",
+            "刪除",
+            "取消"
+          ],
+          "forms": {
+            "pres3": "streicht",
+            "pret": "strich",
+            "perf": "hat gestrichen"
+          }
+        }
+      ],
+      "reason": "把塗料或抹醬抹上去和把文字或計畫劃掉取消，是日常使用時要區分的兩個語義。"
+    },
+    {
+      "word": "strömend",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "湧流的",
+        "（雨）傾盆的"
+      ],
+      "reason": "strömend 也可形容水等大量流動，例如 strömendes Wasser。"
+    },
+    {
+      "word": "Studiengang",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "大學學位課程"
+      ],
+      "reason": "Studiengang 指可修讀並取得學位的課程，中文「科系」也可能指負責開課的行政單位。"
+    }
+  ]
+}
