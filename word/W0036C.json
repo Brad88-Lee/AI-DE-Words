@@ -1,0 +1,338 @@
+{
+ "p_check_id": "e90f9965769c96af",
+ "decisions": [
+  {
+   "word": "Gebäude",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：「大樓」限縮為高層建物，只留建築物"
+  },
+  {
+   "word": "geboren werden",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "skip",
+   "reason": "A 的 note 已正確說明 wurde geboren 與在世者用 bin geboren 的差別，B 的改寫資訊較少"
+  },
+  {
+   "word": "Gefängnis",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：監獄可數，表刑期的「徒刑」無複數，形態不同可拆"
+  },
+  {
+   "word": "gelten",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "第三義項「針對、給予」譯法不自然且超出 B1，改用 extra 只保留前兩個義項"
+  },
+  {
+   "word": "genügen",
+   "path": "senses[0].gov",
+   "type": "gov_wrong",
+   "action": "apply",
+   "reason": "同意：genügen 要求用與格（den Anforderungen genügen）"
+  },
+  {
+   "word": "genügen",
+   "path": "senses[0].zh",
+   "type": "zh_missing",
+   "action": "apply",
+   "reason": "同意：補上「符合（要求）」的用法"
+  },
+  {
+   "word": "Geschmack",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "味道與口味、品味意思相關、形態相同，應留在同一個義項（回應 w002）"
+  },
+  {
+   "word": "Geschwindigkeitsbeschränkung",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "skip",
+   "reason": "速限標誌是這個字最直接的圖像，保留 A 的 image_query"
+  },
+  {
+   "word": "Gesellschaft",
+   "path": "senses[2].plural",
+   "type": "plural_wrong",
+   "action": "apply",
+   "reason": "同意：陪伴義（Gesellschaft leisten）不可數"
+  },
+  {
+   "word": "gespannt",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：期待義接 auf + Akk，緊張、緊繃義沒有 gov，形態不同可拆"
+  },
+  {
+   "word": "Gewalt",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：暴力義不可數，權力與自然力量義有複數 Gewalten"
+  },
+  {
+   "word": "Gewinn",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "獲利與獎品都是「贏得的東西」，意思相關、形態相同，維持 A 的單一義項（回應 w007）"
+  },
+  {
+   "word": "gewöhnlich",
+   "path": "senses",
+   "type": "pos_missing",
+   "action": "apply",
+   "reason": "同意：作副詞「通常」很常用，意思有別於形容詞「普通的」"
+  },
+  {
+   "word": "Girokonto",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "apply",
+   "reason": "同意：補充用途有助區別"
+  },
+  {
+   "word": "Gott",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：一神的上帝無複數，多神的神明有 Götter、Göttin"
+  },
+  {
+   "word": "gratis",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "apply",
+   "reason": "同意：🆓 是文字標誌，不宜當 emoji"
+  },
+  {
+   "word": "greifen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：直接抓、nach + Dat 伸手去拿、措施生效三種用法形態或意思不同"
+  },
+  {
+   "word": "Grundstück",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「地塊」非台灣常用語，改用 extra 寫土地、地皮（收提示的地皮）"
+  },
+  {
+   "word": "handeln",
+   "path": "senses[2].gov",
+   "type": "gov_wrong",
+   "action": "apply",
+   "reason": "同意：um den Preis handeln，討價還價接 um + Akk"
+  },
+  {
+   "word": "Hausmeister",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「建物管理員（負責維護）」不自然，改用 extra 寫管理員、工友"
+  },
+  {
+   "word": "Haut",
+   "path": "senses[0].zh",
+   "type": "zh_missing",
+   "action": "apply",
+   "reason": "同意：獸皮是常見指涉，也對應複數 Häute"
+  },
+  {
+   "word": "Heim",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "單複數拆分同意，但「住宿照護機構」不自然，改用 extra 寫整個義項陣列"
+  },
+  {
+   "word": "Heimweh",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：想家與思鄉是同義詞，合成思鄉之情"
+  },
+  {
+   "word": "Hörer",
+   "path": "senses[1].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：聽筒較無歧義，話筒也可指麥克風"
+  }
+ ],
+ "extra": [
+  {
+   "word": "gelten",
+   "path": "senses",
+   "value": [
+    {
+     "pos": "v.",
+     "zh": [
+      "有效",
+      "適用"
+     ],
+     "forms": {
+      "pres3": "gilt",
+      "pret": "galt",
+      "perf": "hat gegolten"
+     },
+     "gov": "für + Akk"
+    },
+    {
+     "pos": "v.",
+     "zh": [
+      "被視為"
+     ],
+     "forms": {
+      "pres3": "gilt",
+      "pret": "galt",
+      "perf": "hat gegolten"
+     },
+     "note": "als 後接身分或評價，例如 als Expertin gelten。"
+    }
+   ],
+   "reason": "採用 B 前兩個義項（gov 不同），刪去譯法不自然的第三義項"
+  },
+  {
+   "word": "Grundstück",
+   "path": "senses[0].zh",
+   "value": [
+    "土地",
+    "地皮"
+   ],
+   "reason": "台灣常用說法，並收進提示的地皮"
+  },
+  {
+   "word": "Hausmeister",
+   "path": "senses[0].zh",
+   "value": [
+    "管理員",
+    "工友"
+   ],
+   "reason": "Hausmeister 負責建物維護，學校的在台灣叫工友"
+  },
+  {
+   "word": "Heim",
+   "path": "senses",
+   "value": [
+    {
+     "pos": "n.",
+     "zh": [
+      "家",
+      "住處"
+     ],
+     "gender": [
+      "n"
+     ],
+     "plural": null
+    },
+    {
+     "pos": "n.",
+     "zh": [
+      "安養機構",
+      "宿舍"
+     ],
+     "gender": [
+      "n"
+     ],
+     "plural": "Heime"
+    }
+   ],
+   "reason": "照 B 依單複數拆分，第二義項改用台灣常用的安養機構"
+  }
+ ],
+ "doubt_views": [
+  {
+   "id": "d001",
+   "view": "agree",
+   "reason": "分詞重複，應為 hat gewöhnt（反身 hat sich gewöhnt）"
+  }
+ ],
+ "warn_views": [
+  {
+   "id": "w001",
+   "view": "accept",
+   "reason": "監獄可數、徒刑無複數，形態不同可拆；given 由 senses[0] 符合"
+  },
+  {
+   "id": "w002",
+   "view": "fix",
+   "reason": "skip B 的拆分，F 維持 A 的單一義項"
+  },
+  {
+   "id": "w003",
+   "view": "accept",
+   "reason": "社會與公司意思無關，可拆"
+  },
+  {
+   "id": "w004",
+   "view": "accept",
+   "reason": "陪伴義不可數，plural 是 null 正確；given 由 senses[0] 符合"
+  },
+  {
+   "id": "w005",
+   "view": "accept",
+   "reason": "暴力義不可數；given 的 Gewalten 由權力義符合"
+  },
+  {
+   "id": "w006",
+   "view": "accept",
+   "reason": "權力與自然力量意思無關，可拆"
+  },
+  {
+   "id": "w007",
+   "view": "fix",
+   "reason": "skip B 的拆分，F 維持 A 的單一義項"
+  },
+  {
+   "id": "w009",
+   "view": "accept",
+   "reason": "一神的上帝無複數；given 的 Götter 由神明義符合"
+  },
+  {
+   "id": "w010",
+   "view": "accept",
+   "reason": "抓取與措施生效意思無關，可拆"
+  },
+  {
+   "id": "w011",
+   "view": "accept",
+   "reason": "私人的家通常無複數；given 的 Heime 由機構義符合"
+  },
+  {
+   "id": "w012",
+   "view": "accept",
+   "reason": "關機與降低（產量等）意思不同，可拆"
+  },
+  {
+   "id": "w013",
+   "view": "accept",
+   "reason": "開車下去用 ist，完成式助動詞不同必須拆"
+  },
+  {
+   "id": "w014",
+   "view": "accept",
+   "reason": "院子與農場意思不同，可拆"
+  },
+  {
+   "id": "w015",
+   "view": "accept",
+   "reason": "院子與宮廷意思無關，可拆"
+  },
+  {
+   "id": "w016",
+   "view": "accept",
+   "reason": "電話聽筒不是人物，沒有陰性形；given 由聽眾義符合"
+  }
+ ]
+}
