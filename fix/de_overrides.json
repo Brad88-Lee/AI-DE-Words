@@ -408,6 +408,212 @@
    },
    "basis": "Duden 有獨立的反身義項（sich zwingen）",
    "date": "2026-12-14"
+  },
+  {
+   "round": "W0027",
+   "word": "Kuschel-Ecke",
+   "sense": 1,
+   "sense_zh": [
+    "舒適的小角落"
+   ],
+   "op": "set",
+   "path": "plural",
+   "old": null,
+   "new": "Kuschel-Ecken",
+   "basis": "Duden：Kuschelecke 複數 Kuschelecken；保留詞條連字號（抽查、D0187 複核）",
+   "date": "2026-12-15"
+  },
+  {
+   "round": "W0050",
+   "word": "Lieferservice",
+   "sense": 1,
+   "sense_zh": [
+    "配送服務",
+    "餐點外送服務"
+   ],
+   "op": "set",
+   "path": "plural",
+   "old": null,
+   "new": "Lieferservices",
+   "basis": "Duden 列複數 Lieferservices（抽查、D0187 複核）",
+   "date": "2026-12-15"
+  },
+  {
+   "round": "W0024",
+   "word": "Fahrzeugklasse",
+   "sense": 1,
+   "sense_zh": [
+    "車輛等級"
+   ],
+   "op": "set",
+   "path": "plural",
+   "old": null,
+   "new": "Fahrzeugklassen",
+   "basis": "DWDS 列複數 Fahrzeugklassen；末成分 Klasse（抽查、D0187 複核）",
+   "date": "2026-12-15"
+  },
+  {
+   "round": "W0024",
+   "word": "Extra-Service",
+   "sense": 1,
+   "sense_zh": [
+    "額外服務"
+   ],
+   "op": "set",
+   "path": "plural",
+   "old": null,
+   "new": "Extra-Services",
+   "basis": "末成分 Service 複數 Services；保留詞條連字號（抽查、D0187 複核）",
+   "date": "2026-12-15"
+  },
+  {
+   "round": "W0019",
+   "word": "dabei",
+   "sense": 1,
+   "sense_zh": [
+    "在場",
+    "隨身帶著"
+   ],
+   "op": "set",
+   "path": "note",
+   "old": "常用 dabei sein「在場、參加」、dabei haben「隨身帶著」",
+   "new": "常用 dabei sein「在場、參加」、dabeihaben「隨身帶著」",
+   "basis": "Duden：dabeihaben 連寫、dabei sein 分寫（抽查、D0187 複核）",
+   "date": "2026-12-15"
+  },
+  {
+   "round": "W0001",
+   "word": "Balkon",
+   "sense": 1,
+   "sense_zh": [
+    "陽台"
+   ],
+   "op": "set",
+   "path": "plural",
+   "old": "Balkone",
+   "new": "Balkons",
+   "basis": "Duden 先列 Balkons，Balkone 為地域用法（抽查、D0187 複核）",
+   "date": "2026-12-15"
+  },
+  {
+   "round": "W0001",
+   "word": "Balkon",
+   "sense": 1,
+   "sense_zh": [
+    "陽台"
+   ],
+   "op": "set",
+   "path": "note",
+   "old": "複數也作 Balkons",
+   "new": "複數也作 Balkone，尤見於德國南部、奧地利和瑞士。",
+   "basis": "Duden 先列 Balkons，Balkone 為地域用法（抽查、D0187 複核）",
+   "date": "2026-12-15"
+  },
+  {
+   "round": "W0035",
+   "word": "Fleck",
+   "sense": 1,
+   "sense_zh": [
+    "污漬",
+    "斑點"
+   ],
+   "op": "set",
+   "path": "plural",
+   "old": "Flecken",
+   "new": "Flecke",
+   "basis": "Duden：der Fleck 複數 Flecke；DWDS 列 Flecke(n)（抽查、D0187 複核）",
+   "date": "2026-12-15"
+  },
+  {
+   "round": "W0035",
+   "word": "Fleck",
+   "sense": 1,
+   "sense_zh": [
+    "污漬",
+    "斑點"
+   ],
+   "op": "set",
+   "path": "note",
+   "old": "複數亦作 Flecke",
+   "new": "複數也作 Flecken。",
+   "basis": "Duden：der Fleck 複數 Flecke；DWDS 列 Flecke(n)（抽查、D0187 複核）",
+   "date": "2026-12-15"
+  },
+  {
+   "round": "W0050",
+   "word": "Kurzüberblick",
+   "sense": 1,
+   "sense_zh": [
+    "簡要概覽"
+   ],
+   "op": "set",
+   "path": "plural",
+   "old": null,
+   "new": "Kurzüberblicke",
+   "basis": "末成分 Überblick 複數 Überblicke；可數（抽查、D0187 複核）",
+   "date": "2026-12-15"
+  },
+  {
+   "round": "W0054",
+   "word": "Tanztee",
+   "sense": 1,
+   "sense_zh": [
+    "下午茶舞會"
+   ],
+   "op": "set",
+   "path": "plural",
+   "old": null,
+   "new": "Tanztees",
+   "basis": "Duden 列複數 Tanztees（抽查、D0187 複核）",
+   "date": "2026-12-15"
+  },
+  {
+   "round": "W0053",
+   "word": "Sitzhaltung",
+   "sense": 1,
+   "sense_zh": [
+    "坐姿"
+   ],
+   "op": "set",
+   "path": "plural",
+   "old": null,
+   "new": "Sitzhaltungen",
+   "basis": "Duden 列複數 Sitzhaltungen（抽查、D0187 複核）",
+   "date": "2026-12-15"
+  },
+  {
+   "round": "W0048",
+   "word": "Heide",
+   "sense": 1,
+   "sense_zh": [
+    "石楠荒原"
+   ],
+   "op": "set",
+   "path": "plural",
+   "old": null,
+   "new": "Heiden",
+   "basis": "Duden：石楠荒原義可數，複數 Heiden（抽查、D0187 複核）",
+   "date": "2026-12-15"
+  },
+  {
+   "round": "W0004",
+   "word": "laut",
+   "sense": 2,
+   "sense_zh": [
+    "根據"
+   ],
+   "op": "set",
+   "path": "case",
+   "old": [
+    "Gen",
+    "Dat"
+   ],
+   "new": [
+    "Dat",
+    "Gen"
+   ],
+   "basis": "Duden：以 Dativ 為主、Genitiv 少見；case 依 Duden 主次排序（第 4 點規則，使用者 2026-12-15 決定）",
+   "date": "2026-12-15"
   }
  ],
  "given": [
@@ -885,6 +1091,186 @@
    },
    "basis": "定稿已有帶複數的義項；Duden 有複數",
    "date": "2026-12-14"
+  },
+  {
+   "round": "W0027",
+   "word": "Kuschel-Ecke",
+   "old": {
+    "gender": [
+     "f"
+    ],
+    "sg_only": true
+   },
+   "new": {
+    "gender": [
+     "f"
+    ],
+    "plural": "Kuschel-Ecken"
+   },
+   "basis": "Duden：Kuschelecke 複數 Kuschelecken；保留詞條連字號（抽查、D0187 複核）",
+   "date": "2026-12-15"
+  },
+  {
+   "round": "W0050",
+   "word": "Lieferservice",
+   "old": {
+    "gender": [
+     "m"
+    ],
+    "sg_only": true
+   },
+   "new": {
+    "gender": [
+     "m"
+    ],
+    "plural": "Lieferservices"
+   },
+   "basis": "Duden 列複數 Lieferservices（抽查、D0187 複核）",
+   "date": "2026-12-15"
+  },
+  {
+   "round": "W0024",
+   "word": "Fahrzeugklasse",
+   "old": {
+    "gender": [
+     "f"
+    ],
+    "sg_only": true
+   },
+   "new": {
+    "gender": [
+     "f"
+    ],
+    "plural": "Fahrzeugklassen"
+   },
+   "basis": "DWDS 列複數 Fahrzeugklassen；末成分 Klasse（抽查、D0187 複核）",
+   "date": "2026-12-15"
+  },
+  {
+   "round": "W0024",
+   "word": "Extra-Service",
+   "old": {
+    "gender": [
+     "m"
+    ],
+    "sg_only": true
+   },
+   "new": {
+    "gender": [
+     "m"
+    ],
+    "plural": "Extra-Services"
+   },
+   "basis": "末成分 Service 複數 Services；保留詞條連字號（抽查、D0187 複核）",
+   "date": "2026-12-15"
+  },
+  {
+   "round": "W0001",
+   "word": "Balkon",
+   "old": {
+    "gender": [
+     "m"
+    ],
+    "plural": "Balkone"
+   },
+   "new": {
+    "gender": [
+     "m"
+    ],
+    "plural": "Balkons"
+   },
+   "basis": "Duden 先列 Balkons，Balkone 為地域用法（抽查、D0187 複核）",
+   "date": "2026-12-15"
+  },
+  {
+   "round": "W0035",
+   "word": "Fleck",
+   "old": {
+    "gender": [
+     "m"
+    ],
+    "plural": "Flecken"
+   },
+   "new": {
+    "gender": [
+     "m"
+    ],
+    "plural": "Flecke"
+   },
+   "basis": "Duden：der Fleck 複數 Flecke；DWDS 列 Flecke(n)（抽查、D0187 複核）",
+   "date": "2026-12-15"
+  },
+  {
+   "round": "W0050",
+   "word": "Kurzüberblick",
+   "old": {
+    "gender": [
+     "m"
+    ],
+    "sg_only": true
+   },
+   "new": {
+    "gender": [
+     "m"
+    ],
+    "plural": "Kurzüberblicke"
+   },
+   "basis": "末成分 Überblick 複數 Überblicke；可數（抽查、D0187 複核）",
+   "date": "2026-12-15"
+  },
+  {
+   "round": "W0054",
+   "word": "Tanztee",
+   "old": {
+    "gender": [
+     "m"
+    ],
+    "sg_only": true
+   },
+   "new": {
+    "gender": [
+     "m"
+    ],
+    "plural": "Tanztees"
+   },
+   "basis": "Duden 列複數 Tanztees（抽查、D0187 複核）",
+   "date": "2026-12-15"
+  },
+  {
+   "round": "W0053",
+   "word": "Sitzhaltung",
+   "old": {
+    "gender": [
+     "f"
+    ],
+    "sg_only": true
+   },
+   "new": {
+    "gender": [
+     "f"
+    ],
+    "plural": "Sitzhaltungen"
+   },
+   "basis": "Duden 列複數 Sitzhaltungen（抽查、D0187 複核）",
+   "date": "2026-12-15"
+  },
+  {
+   "round": "W0048",
+   "word": "Heide",
+   "old": {
+    "gender": [
+     "f"
+    ],
+    "sg_only": true
+   },
+   "new": {
+    "gender": [
+     "f"
+    ],
+    "plural": "Heiden"
+   },
+   "basis": "Duden：石楠荒原義可數，複數 Heiden（抽查、D0187 複核）",
+   "date": "2026-12-15"
   }
  ]
 }

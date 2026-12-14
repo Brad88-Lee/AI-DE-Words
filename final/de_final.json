@@ -2098,8 +2098,8 @@
     "gender": [
      "m"
     ],
-    "plural": "Balkone",
-    "note": "複數也作 Balkons"
+    "plural": "Balkons",
+    "note": "複數也作 Balkone，尤見於德國南部、奧地利和瑞士。"
    }
   ],
   "topics": [
@@ -9379,8 +9379,8 @@
      "根據"
     ],
     "case": [
-     "Gen",
-     "Dat"
+     "Dat",
+     "Gen"
     ]
    }
   ],
@@ -44335,7 +44335,7 @@
      "在場",
      "隨身帶著"
     ],
-    "note": "常用 dabei sein「在場、參加」、dabei haben「隨身帶著」"
+    "note": "常用 dabei sein「在場、參加」、dabeihaben「隨身帶著」"
    },
    {
     "pos": "adv.",
@@ -57681,7 +57681,7 @@
     "gender": [
      "m"
     ],
-    "plural": null,
+    "plural": "Extra-Services",
     "parts": [
      "Extra",
      "Service"
@@ -57812,7 +57812,7 @@
     "gender": [
      "f"
     ],
-    "plural": null,
+    "plural": "Fahrzeugklassen",
     "parts": [
      "Fahrzeug",
      "Klasse"
@@ -63625,7 +63625,7 @@
     "gender": [
      "f"
     ],
-    "plural": null,
+    "plural": "Kuschel-Ecken",
     "parts": [
      "kuscheln",
      "Ecke"
@@ -85067,8 +85067,8 @@
     "gender": [
      "m"
     ],
-    "plural": "Flecken",
-    "note": "複數亦作 Flecke"
+    "plural": "Flecke",
+    "note": "複數也作 Flecken。"
    }
   ],
   "topics": [
@@ -118456,7 +118456,7 @@
     "gender": [
      "f"
     ],
-    "plural": null
+    "plural": "Heiden"
    }
   ],
   "topics": [
@@ -122433,7 +122433,7 @@
     "gender": [
      "m"
     ],
-    "plural": null,
+    "plural": "Kurzüberblicke",
     "parts": [
      "kurz",
      "Überblick"
@@ -123045,7 +123045,7 @@
     "gender": [
      "m"
     ],
-    "plural": null,
+    "plural": "Lieferservices",
     "parts": [
      "liefern",
      "Service"
@@ -129440,7 +129440,7 @@
     "gender": [
      "f"
     ],
-    "plural": null,
+    "plural": "Sitzhaltungen",
     "parts": [
      "Sitz",
      "Haltung"
@@ -131750,7 +131750,7 @@
     "gender": [
      "m"
     ],
-    "plural": null,
+    "plural": "Tanztees",
     "parts": [
      "Tanz",
      "Tee"
