@@ -2,7 +2,7 @@
 
 德語版「My First Words」單字資料的自動生成流程（A1～B1，5,566 詞條）。
 
-**狀態：B1（單字版型試跑與比較）在 2026-12-11 做完，結果見 `docs/de_pipeline.md`。`main` 已換成正式輪次：`state.json` 是 `W0001`、`stopped`，正式輪次檔 `word/W0001.json`～`word/W0056.json`（56 輪、5,566 詞條）已放齊。還沒開跑：Claude 與 Codex 的排程任務都停用，送出 `continue` 之前不會派工。**
+**狀態：正式輪次 `W0001`～`W0056`（5,566 詞條）在 2026-12-14 全部生成完，`state.json` 是 `W0056`、`done`；排程任務都已暫停。生成之後的修正寫在覆蓋檔 `fix/de_overrides.json`，成品是 `final/de_final.json`（由 `scripts/de_finalize.py` 產生，不手改）。經過與實測結果見 `docs/de_pipeline.md` 第 ⑤ 段。**
 
 | 位置 | 內容 |
 |---|---|
@@ -10,9 +10,12 @@
 | `.github/workflows/` | `de_steward.yml`（總管：PR 事件、手動表單、每小時時鐘）、`de_watchdog.yml`（看門狗）；操作與設定頁步驟見手冊第 ③ 段 |
 | `tests/` | 單元測試與本機實跑（真的 git、假的 `gh`） |
 | `b1/` | B1 測試用的 100 字樣本檔與計畫檔 |
+| `word/`、`word_log/` | 正式輪次的輪次檔、各階段輸出、定稿 `W####F.json` 與回報（AI 與總管的產出，不手改） |
+| `fix/de_overrides.json` | 生成之後的修正（覆蓋檔） |
+| `final/` | 成品 `de_final.json` 與報告 `de_final_report.md` |
 | `de_paradigm.json` | 12 個極不規則動詞的完整變化 |
 | `de_word_index.json` | 全部詞條與級別（給檢查程式查） |
-| `de_used_emoji.txt` | 已用過的 emoji（目前是空的） |
+| `de_used_emoji.txt` | 已用過的 emoji（總管每輪更新） |
 | `docs/de_pipeline.md` | 操作手冊：每支命令、檔案格式、結束碼、已知限制 |
 | `prompts/` | A（生成）、B（審查）、C（決定）的 prompt |
 | `CLAUDE.md`、`AGENTS.md` | 管線排程任務的規則（Claude 做 A、C；Codex 做 B） |
