@@ -1,0 +1,977 @@
+{
+  "batch": "W0045",
+  "checked": 100,
+  "reviewed": [
+    "aufgeregt",
+    "aufklären",
+    "aufkommen",
+    "Aufmerksamkeit",
+    "Aufräumaktion",
+    "aufsteigen",
+    "aufteilen",
+    "Auftrittsmöglichkeit",
+    "aufwärtsgehen",
+    "aufwecken",
+    "Aufzählung",
+    "augenblicklich",
+    "ausatmen",
+    "Ausbau",
+    "ausbauen",
+    "Ausbildungsberuf",
+    "Ausbildungsleiter",
+    "Ausbildungsplatz",
+    "ausbrechen",
+    "Ausgangsrechnung",
+    "Ausgleich",
+    "auskommen",
+    "auslösen",
+    "aussagekräftig",
+    "ausschalten",
+    "außer Haus",
+    "Ausstand",
+    "Ausstellungsverbot",
+    "Auswertung",
+    "Auszubildende",
+    "Autogramm",
+    "Autoverkehr",
+    "Avocado",
+    "Bach",
+    "Backen",
+    "Backkönig",
+    "baldig",
+    "barrierefrei",
+    "Basiskenntnisse",
+    "Beauftragung",
+    "bedenken",
+    "Bedienung",
+    "Bedürfnis",
+    "beeindrucken",
+    "befürworten",
+    "begabt",
+    "Begabung",
+    "Begegnung",
+    "Behälter",
+    "Beherrschen",
+    "beherrschen",
+    "beitragen",
+    "Beitritt",
+    "belegen",
+    "Belohnung",
+    "belügen",
+    "benehmen",
+    "Benzintank",
+    "bereithalten",
+    "Bereitschaft",
+    "bereitstellen",
+    "Bergblick",
+    "Berghütte",
+    "Bergtour",
+    "Bergwandern",
+    "Bergwanderung",
+    "berücksichtigen",
+    "Berufsberatung",
+    "Berufsfindungstest",
+    "Berufsleben",
+    "Berufspraktikum",
+    "Berufsverkehr",
+    "berühren",
+    "berührend",
+    "Besatzung",
+    "Besatzungszone",
+    "Beschwerde",
+    "besiedeln",
+    "Besitz",
+    "Besondere",
+    "bestens",
+    "bestimmen",
+    "betragen",
+    "Betreffzeile",
+    "Betriebschor",
+    "Betriebsfest",
+    "Betriebsvereinbarung",
+    "Betriebsversammlung",
+    "betroffen",
+    "beurteilen",
+    "Beutel",
+    "Bewerbungsgespräch",
+    "Bewerbungsschreiben",
+    "Bewerbungsunterlagen",
+    "bewirtschaften",
+    "bezeichnen",
+    "Beziehungsproblem",
+    "Bezug",
+    "Biene",
+    "Bienenstock"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "aufkommen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "興起",
+            "出現（風、疑問）"
+          ],
+          "forms": {
+            "pres3": "kommt auf",
+            "pret": "kam auf",
+            "perf": "ist aufgekommen"
+          },
+          "sep": "auf"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "負擔（費用）",
+            "賠償"
+          ],
+          "forms": {
+            "pres3": "kommt auf",
+            "pret": "kam auf",
+            "perf": "ist aufgekommen"
+          },
+          "sep": "auf",
+          "gov": "für + Akk"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "落地",
+            "著地"
+          ],
+          "forms": {
+            "pres3": "kommt auf",
+            "pret": "kam auf",
+            "perf": "ist aufgekommen"
+          },
+          "sep": "auf",
+          "note": "如 hart aufkommen（重重落地）。"
+        }
+      ],
+      "reason": "事件興起、替他人負擔費用及落地是不同用法。"
+    },
+    {
+      "word": "Aufmerksamkeit",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "注意力",
+            "關心"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "聊表心意的小禮物"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Aufmerksamkeiten"
+        }
+      ],
+      "reason": "注意力或關心通常不可數，小禮物則是可數的實物。"
+    },
+    {
+      "word": "aufsteigen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "上升",
+            "登上"
+          ],
+          "forms": {
+            "pres3": "steigt auf",
+            "pret": "stieg auf",
+            "perf": "ist aufgestiegen"
+          },
+          "sep": "auf"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "晉升",
+            "升級（比賽層級）"
+          ],
+          "forms": {
+            "pres3": "steigt auf",
+            "pret": "stieg auf",
+            "perf": "ist aufgestiegen"
+          },
+          "sep": "auf"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "騎上（車）",
+            "跨上（馬）"
+          ],
+          "forms": {
+            "pres3": "steigt auf",
+            "pret": "stieg auf",
+            "perf": "ist aufgestiegen"
+          },
+          "sep": "auf",
+          "gov": "auf + Akk"
+        }
+      ],
+      "reason": "向上移動、晉升或升級，以及跨上交通工具或馬匹有不同用法。"
+    },
+    {
+      "word": "aufwecken",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "medium",
+      "fix": "waking someone up",
+      "reason": "wake up 常指自己醒來，aufwecken 第一義是把別人叫醒。"
+    },
+    {
+      "word": "augenblicklich",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "作狀語時可譯「目前」或「立刻」，依語境決定。",
+      "reason": "兩個形容詞意思也常作狀語，分別表示當下狀態或立即採取行動。"
+    },
+    {
+      "word": "Ausbau",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "擴建",
+            "擴充"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "拆卸（零件）"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": null
+        }
+      ],
+      "reason": "增建或擴充設施與將零件拆除取出是不同用法。"
+    },
+    {
+      "word": "ausbauen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "擴建",
+            "擴充"
+          ],
+          "forms": {
+            "pres3": "baut aus",
+            "pret": "baute aus",
+            "perf": "hat ausgebaut"
+          },
+          "sep": "aus"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "拆下（零件）"
+          ],
+          "forms": {
+            "pres3": "baut aus",
+            "pret": "baute aus",
+            "perf": "hat ausgebaut"
+          },
+          "sep": "aus"
+        }
+      ],
+      "reason": "擴充設施是增加其規模，而拆下零件是從設備移除部件。"
+    },
+    {
+      "word": "ausbrechen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "爆發（戰爭、疾病）"
+          ],
+          "forms": {
+            "pres3": "bricht aus",
+            "pret": "brach aus",
+            "perf": "ist ausgebrochen"
+          },
+          "sep": "aus"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "逃脫"
+          ],
+          "forms": {
+            "pres3": "bricht aus",
+            "pret": "brach aus",
+            "perf": "ist ausgebrochen"
+          },
+          "sep": "aus",
+          "gov": "aus + Dat"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "突然（大哭、大笑）"
+          ],
+          "forms": {
+            "pres3": "bricht aus",
+            "pret": "brach aus",
+            "perf": "ist ausgebrochen"
+          },
+          "sep": "aus",
+          "gov": "in + Akk"
+        }
+      ],
+      "reason": "爆發、從某處逃脫與突然哭笑是不同用法，後兩義的介系詞搭配也不同。"
+    },
+    {
+      "word": "Ausgangsrechnung",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "medium",
+      "fix": "字面為「送出去的發票」，指企業對客戶開立的發票。",
+      "reason": "Ausgang 在這裡表示文件由公司向外發出，「出口」容易被誤解為跨國銷售。"
+    },
+    {
+      "word": "Ausgleich",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "平衡",
+            "調和"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "補償"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "追平比分的得分"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": null
+        }
+      ],
+      "reason": "使事物平衡、補償損失與體育比賽中的追平得分是不同的名詞義。"
+    },
+    {
+      "word": "auskommen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "與（某人）相處"
+          ],
+          "forms": {
+            "pres3": "kommt aus",
+            "pret": "kam aus",
+            "perf": "ist ausgekommen"
+          },
+          "sep": "aus",
+          "gov": "mit + Dat"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "靠（某物）過活",
+            "夠用"
+          ],
+          "forms": {
+            "pres3": "kommt aus",
+            "pret": "kam aus",
+            "perf": "ist ausgekommen"
+          },
+          "sep": "aus",
+          "gov": "mit + Dat",
+          "note": "也說 ohne etwas auskommen：沒有某物也能應付。"
+        }
+      ],
+      "reason": "和人相處與靠有限資源生活雖都常接 mit 加與格，意思卻不同。"
+    },
+    {
+      "word": "aussagekräftig",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "資訊充分的",
+        "能說明問題的"
+      ],
+      "reason": "aussagekräftig 著重資料的資訊量與說明力，不一定表示說服他人。"
+    },
+    {
+      "word": "ausschalten",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "關掉（電器）"
+          ],
+          "forms": {
+            "pres3": "schaltet aus",
+            "pret": "schaltete aus",
+            "perf": "hat ausgeschaltet"
+          },
+          "sep": "aus"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "排除",
+            "使失去作用"
+          ],
+          "forms": {
+            "pres3": "schaltet aus",
+            "pret": "schaltete aus",
+            "perf": "hat ausgeschaltet"
+          },
+          "sep": "aus"
+        }
+      ],
+      "reason": "關閉電器和排除干擾或對手是不同義項。"
+    },
+    {
+      "word": "Ausstand",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "罷工"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": null,
+          "note": "in den Ausstand treten：開始罷工。"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "離職送別請客"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": null,
+          "note": "seinen Ausstand geben：離職時請同事吃喝。"
+        }
+      ],
+      "reason": "罷工指集體停止工作，而離職請客是向同事道別的聚會或款待。"
+    },
+    {
+      "word": "Bedienung",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "服務（餐廳）"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "服務人員"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Bedienungen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "操作（設備）"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null
+        }
+      ],
+      "reason": "餐廳的服務、提供服務的人和設備操作是不同義項，服務人員則有常用複數。"
+    },
+    {
+      "word": "Begegnung",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "相遇",
+            "會面"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Begegnungen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "對戰賽事"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Begegnungen"
+        }
+      ],
+      "reason": "體育義指雙方交手的一場比賽，與人際會面的用法不同。"
+    },
+    {
+      "word": "beherrschen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "精通（語言、技能）"
+          ],
+          "forms": {
+            "pres3": "beherrscht",
+            "pret": "beherrschte",
+            "perf": "hat beherrscht"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "統治",
+            "控制"
+          ],
+          "forms": {
+            "pres3": "beherrscht",
+            "pret": "beherrschte",
+            "perf": "hat beherrscht"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "克制自己"
+          ],
+          "forms": {
+            "pres3": "beherrscht",
+            "pret": "beherrschte",
+            "perf": "hat beherrscht"
+          },
+          "refl": "akk"
+        }
+      ],
+      "reason": "精通技能、對外在事物或人群施加控制，以及維持自制力需要分義項。"
+    },
+    {
+      "word": "belegen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "選修（課程）",
+            "佔用（座位）",
+            "取得（名次）"
+          ],
+          "forms": {
+            "pres3": "belegt",
+            "pret": "belegte",
+            "perf": "hat belegt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "證明",
+            "提出證據支持"
+          ],
+          "forms": {
+            "pres3": "belegt",
+            "pret": "belegte",
+            "perf": "hat belegt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "鋪上（配料）"
+          ],
+          "forms": {
+            "pres3": "belegt",
+            "pret": "belegte",
+            "perf": "hat belegt"
+          },
+          "gov": "mit + Dat",
+          "note": "ein belegtes Brötchen：夾餡麵包。"
+        }
+      ],
+      "reason": "選修或佔據名額、用證據支持與在食物表面加配料是不同義項。"
+    },
+    {
+      "word": "Belohnung",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "獎賞",
+        "酬謝金"
+      ],
+      "reason": "Belohnung 指行為或成果受到獎勵，領取日常工作報酬通常用 Lohn 或 Vergütung。"
+    },
+    {
+      "word": "benehmen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "表現出某種舉止"
+      ],
+      "reason": "sich benehmen 本身可由 gut 或 schlecht 修飾，並非一定守規矩。"
+    },
+    {
+      "word": "Bereitschaft",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "意願"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null,
+          "gov": "zu + Dat"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "待命狀態"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null,
+          "note": "in Bereitschaft sein：處於待命狀態。"
+        }
+      ],
+      "reason": "願意做某事與已準備好隨時接手任務的待命狀態是不同用法。"
+    },
+    {
+      "word": "Bergtour",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "mountain hiking trip",
+      "reason": "mountain climbing 容易讓人理解成攀岩或登攀，Bergtour 也包括一般山區健行行程。"
+    },
+    {
+      "word": "Bergwandern",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "hiking in mountains",
+      "reason": "mountain hikers 說的是人，詞條指的是山區健行這項活動。"
+    },
+    {
+      "word": "Bergwanderung",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "mountain hiking trip",
+      "reason": "mountain trail 指山徑，詞條指一次山區健行行程。"
+    },
+    {
+      "word": "Berufsverkehr",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "commuter traffic",
+      "reason": "rush hour 著重尖峰時刻，commuter traffic 能呈現通勤造成的車流。"
+    },
+    {
+      "word": "berühren",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "觸摸"
+          ],
+          "forms": {
+            "pres3": "berührt",
+            "pret": "berührte",
+            "perf": "hat berührt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "使（某人）感動"
+          ],
+          "forms": {
+            "pres3": "berührt",
+            "pret": "berührte",
+            "perf": "hat berührt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "涉及",
+            "略為提到（議題）"
+          ],
+          "forms": {
+            "pres3": "berührt",
+            "pret": "berührte",
+            "perf": "hat berührt"
+          }
+        }
+      ],
+      "reason": "身體接觸、情緒受感動及談到議題是不同用法。"
+    },
+    {
+      "word": "Besatzung",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "機組人員",
+            "船員"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Besatzungen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "軍事佔領"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null
+        }
+      ],
+      "reason": "飛機或船上的工作人員可用複數 Besatzungen，佔領義通常用單數，仍保留鎖定的單數用法。"
+    },
+    {
+      "word": "Beschwerde",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "抱怨",
+            "申訴"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Beschwerden"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "不適症狀"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Beschwerden",
+          "note": "這個意思多用複數。"
+        }
+      ],
+      "reason": "正式或非正式的抱怨與身體不適是不同義項。"
+    },
+    {
+      "word": "besiedeln",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "在（某地）定居",
+        "使（某地）有人定居"
+      ],
+      "reason": "besiedeln 以地方作直接受詞，表示在該地形成居住群體，並不一定涉及殖民。"
+    },
+    {
+      "word": "bestimmen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "決定",
+            "指定",
+            "規定"
+          ],
+          "forms": {
+            "pres3": "bestimmt",
+            "pret": "bestimmte",
+            "perf": "hat bestimmt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "測定（數值）",
+            "鑑定（種類）"
+          ],
+          "forms": {
+            "pres3": "bestimmt",
+            "pret": "bestimmte",
+            "perf": "hat bestimmt"
+          }
+        }
+      ],
+      "reason": "由人決定或規定結果和藉測量、觀察判定既有數值或種類是不同意思。"
+    },
+    {
+      "word": "Bezug",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "關聯"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Bezüge",
+          "gov": "auf + Akk",
+          "note": "in Bezug auf：關於。"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "（枕頭、被子等的）套子"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Bezüge"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "薪給",
+            "給付金"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Bezüge",
+          "note": "薪給義通常用複數。"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "領取",
+            "取得供應"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": null,
+          "note": "如 Bezug einer Rente（領取退休金）。"
+        }
+      ],
+      "reason": "套子是套在物件上的實體，與薪給無關，而領取或取得供應品也是常見義項。"
+    }
+  ]
+}

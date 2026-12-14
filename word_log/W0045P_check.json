@@ -1,0 +1,594 @@
+{
+ "tool": "de_pcheck",
+ "ok": true,
+ "p_check_id": "95df8b37a324dd58",
+ "round": "W0045",
+ "errors": [],
+ "warns": [
+  {
+   "rule": "W6a",
+   "word": "aufkommen",
+   "seq": 4403,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w001"
+  },
+  {
+   "rule": "W1",
+   "word": "Aufmerksamkeit",
+   "seq": 4404,
+   "path": "senses[0]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w002"
+  },
+  {
+   "rule": "W6a",
+   "word": "aufsteigen",
+   "seq": 4406,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w003"
+  },
+  {
+   "rule": "W6a",
+   "word": "Ausbau",
+   "seq": 4414,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w004"
+  },
+  {
+   "rule": "W6a",
+   "word": "ausbauen",
+   "seq": 4415,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w005"
+  },
+  {
+   "rule": "W6a",
+   "word": "Ausgleich",
+   "seq": 4421,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w006"
+  },
+  {
+   "rule": "W6a",
+   "word": "Ausgleich",
+   "seq": 4421,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w007"
+  },
+  {
+   "rule": "W6a",
+   "word": "auskommen",
+   "seq": 4422,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w008"
+  },
+  {
+   "rule": "W6a",
+   "word": "ausschalten",
+   "seq": 4425,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w009"
+  },
+  {
+   "rule": "W6d",
+   "word": "außer Haus",
+   "seq": 4426,
+   "path": "senses",
+   "msg": "hints.pos 的 adv. 沒有出現在任何義項",
+   "respond": true,
+   "id": "w010"
+  },
+  {
+   "rule": "W6a",
+   "word": "Ausstand",
+   "seq": 4427,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w011"
+  },
+  {
+   "rule": "W1",
+   "word": "Bedienung",
+   "seq": 4442,
+   "path": "senses[0]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w012"
+  },
+  {
+   "rule": "W1",
+   "word": "Bedienung",
+   "seq": 4442,
+   "path": "senses[2]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w013"
+  },
+  {
+   "rule": "W6a",
+   "word": "Bedienung",
+   "seq": 4442,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w014"
+  },
+  {
+   "rule": "W6a",
+   "word": "Begegnung",
+   "seq": 4448,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w015"
+  },
+  {
+   "rule": "W6a",
+   "word": "beherrschen",
+   "seq": 4451,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w016"
+  },
+  {
+   "rule": "W6a",
+   "word": "belegen",
+   "seq": 4454,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w017"
+  },
+  {
+   "rule": "W6a",
+   "word": "berühren",
+   "seq": 4473,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w018"
+  },
+  {
+   "rule": "W6a",
+   "word": "berühren",
+   "seq": 4473,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w019"
+  },
+  {
+   "rule": "W1",
+   "word": "Besatzung",
+   "seq": 4475,
+   "path": "senses[0]",
+   "msg": "與 given 不同的欄位：sg_only（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w020"
+  },
+  {
+   "rule": "W6a",
+   "word": "Beschwerde",
+   "seq": 4477,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w021"
+  },
+  {
+   "rule": "W6a",
+   "word": "bestimmen",
+   "seq": 4482,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w022"
+  },
+  {
+   "rule": "W6a",
+   "word": "Bezug",
+   "seq": 4498,
+   "path": "senses[2]",
+   "msg": "與 senses[1] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w023"
+  },
+  {
+   "rule": "W1",
+   "word": "Bezug",
+   "seq": 4498,
+   "path": "senses[3]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w024"
+  },
+  {
+   "rule": "W3b",
+   "word": "Bienenstock",
+   "seq": 4500,
+   "path": "senses[0].plural",
+   "msg": "複合字的複數應以末成分 Stock 的複數「Stock」結尾：Bienenstöcke",
+   "respond": true,
+   "id": "w025"
+  }
+ ],
+ "doubts": [],
+ "issues": {
+  "counts": {
+   "applied": 31
+  },
+  "attention": []
+ },
+ "unsure": [
+  {
+   "word": "Berufsfindungstest",
+   "path": "senses[0].plural",
+   "reason": "Test 的複數 Tests、Teste 都有，取較常見的 Tests"
+  },
+  {
+   "word": "augenblicklich",
+   "path": "senses[0].comp",
+   "reason": "視為不可比較，comp、sup 寫 null"
+  },
+  {
+   "word": "barrierefrei",
+   "path": "senses[0].comp",
+   "reason": "Duden 少見比較級，寫 null"
+  },
+  {
+   "word": "Ausbildungsleiter",
+   "path": "senses[0].fem",
+   "reason": "自己補陰性形 Ausbildungsleiterin"
+  }
+ ],
+ "hints_dropped": [],
+ "p_report": {
+  "tool": "de_check_word",
+  "rules_version": 2,
+  "round": "W0045",
+  "stage": "P",
+  "attempt": 1,
+  "expected": 100,
+  "got": 100,
+  "gate": "REPORT",
+  "counts": {
+   "ERROR": 0,
+   "WARN": 25,
+   "INFO": 6,
+   "respond": 25
+  },
+  "signature": "none",
+  "truncated": false,
+  "missing_ratio": 0.0,
+  "parse": {
+   "whole_ok": true,
+   "cut_tail": false,
+   "syntax_errors": 0
+  },
+  "errors": [],
+  "warns": [
+   {
+    "rule": "W6a",
+    "word": "aufkommen",
+    "seq": 4403,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Aufmerksamkeit",
+    "seq": 4404,
+    "path": "senses[0]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "aufsteigen",
+    "seq": 4406,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Ausbau",
+    "seq": 4414,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "ausbauen",
+    "seq": 4415,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Ausgleich",
+    "seq": 4421,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Ausgleich",
+    "seq": 4421,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "auskommen",
+    "seq": 4422,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "ausschalten",
+    "seq": 4425,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6d",
+    "word": "außer Haus",
+    "seq": 4426,
+    "path": "senses",
+    "msg": "hints.pos 的 adv. 沒有出現在任何義項",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Ausstand",
+    "seq": 4427,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Bedienung",
+    "seq": 4442,
+    "path": "senses[0]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Bedienung",
+    "seq": 4442,
+    "path": "senses[2]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Bedienung",
+    "seq": 4442,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Begegnung",
+    "seq": 4448,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "beherrschen",
+    "seq": 4451,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "belegen",
+    "seq": 4454,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "berühren",
+    "seq": 4473,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "berühren",
+    "seq": 4473,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Besatzung",
+    "seq": 4475,
+    "path": "senses[0]",
+    "msg": "與 given 不同的欄位：sg_only（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Beschwerde",
+    "seq": 4477,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "bestimmen",
+    "seq": 4482,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Bezug",
+    "seq": 4498,
+    "path": "senses[3]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Bezug",
+    "seq": 4498,
+    "path": "senses[2]",
+    "msg": "與 senses[1] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W3b",
+    "word": "Bienenstock",
+    "seq": 4500,
+    "path": "senses[0].plural",
+    "msg": "複合字的複數應以末成分 Stock 的複數「Stock」結尾：Bienenstöcke",
+    "respond": true
+   }
+  ],
+  "info": [
+   {
+    "rule": "I1",
+    "word": "barrierefrei",
+    "seq": 4438,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Barriere」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Basiskenntnisse",
+    "seq": 4439,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Basis」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Benzintank",
+    "seq": 4458,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Tank」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Betriebschor",
+    "seq": 4485,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Chor」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Betriebsvereinbarung",
+    "seq": 4487,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Vereinbarung」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Bewerbungsunterlagen",
+    "seq": 4494,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Unterlage」不在字表"
+   }
+  ],
+  "doubts": [],
+  "pending": [],
+  "skipped": [
+   "S12、I3（回報檔，第 ② 段）"
+  ],
+  "stats": {
+   "entries": 100,
+   "error_entries": 0,
+   "senses_avg": 1.34,
+   "meanings_avg": 2.04,
+   "w3_nodata": 8,
+   "bands": [
+    {
+     "from": 1,
+     "to": 25,
+     "got": 25,
+     "errors": 0,
+     "warns": 9
+    },
+    {
+     "from": 26,
+     "to": 50,
+     "got": 25,
+     "errors": 0,
+     "warns": 6
+    },
+    {
+     "from": 51,
+     "to": 75,
+     "got": 25,
+     "errors": 0,
+     "warns": 5
+    },
+    {
+     "from": 76,
+     "to": 100,
+     "got": 25,
+     "errors": 0,
+     "warns": 5
+    }
+   ],
+   "by_rule": {
+    "I1": 6,
+    "W1": 5,
+    "W3b": 1,
+    "W6a": 18,
+    "W6d": 1
+   }
+  }
+ },
+ "signature": "none",
+ "f_preview": {
+  "counts": {
+   "ERROR": 0,
+   "WARN": 25,
+   "INFO": 6,
+   "respond": 25
+  },
+  "signature": "none"
+ }
+}
