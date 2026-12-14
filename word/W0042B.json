@@ -1,0 +1,789 @@
+{
+  "batch": "W0042",
+  "checked": 100,
+  "reviewed": [
+    "Überstunde",
+    "übertreiben",
+    "Überweisung",
+    "Überzeugung",
+    "üblich",
+    "übrig",
+    "übrigens",
+    "Übung",
+    "um … zu",
+    "umarmen",
+    "umdrehen",
+    "Umgebung",
+    "umgehen",
+    "umgekehrt",
+    "Umleitung",
+    "umso",
+    "umsonst",
+    "Umtausch",
+    "umtauschen",
+    "Umwelt",
+    "Umweltverschmutzung",
+    "un-",
+    "unentschieden",
+    "ungewöhnlich",
+    "Unglück",
+    "unheimlich",
+    "Uniform",
+    "unter-",
+    "unterbrechen",
+    "Unterhaltung",
+    "Unterlagen",
+    "unterlassen",
+    "unterrichten",
+    "untersagt",
+    "unterscheiden",
+    "unterschiedlich",
+    "unterstreichen",
+    "unterstützen",
+    "Unterstützung",
+    "unterwegs",
+    "Urkunde",
+    "Ursache",
+    "ursprünglich",
+    "Urteil",
+    "Vase",
+    "verabredet",
+    "Verabredung",
+    "verändern",
+    "verantwortlich",
+    "Verantwortung",
+    "Verbindung",
+    "Verbot",
+    "Verbrecher",
+    "verbrennen",
+    "verbringen",
+    "Verdacht",
+    "verdächtig",
+    "vergeblich",
+    "Vergnügen",
+    "vergnügen",
+    "vergnügt",
+    "vergrößern",
+    "verhaften",
+    "Verhalten",
+    "verhalten",
+    "Verhältnis",
+    "verhindern",
+    "Verkehrszeichen",
+    "verlangen",
+    "verlassen",
+    "verlaufen",
+    "verliebt",
+    "Verlierer",
+    "Verlust",
+    "vermeiden",
+    "Vermietung",
+    "vermissen",
+    "Vermittlung",
+    "vermutlich",
+    "vernünftig",
+    "veröffentlichen",
+    "verpacken",
+    "verpflegen",
+    "verpflichtet",
+    "verraten",
+    "Versammlung",
+    "versäumen",
+    "verschmutzen",
+    "verschreiben",
+    "verschwinden",
+    "versichern",
+    "Versichertenkarte",
+    "versprechen",
+    "verständlich",
+    "Verständnis",
+    "Versuch",
+    "Vertrauen",
+    "vertreten",
+    "Vertreter",
+    "Vertretung"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Überstunde",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "一小時的加班時間"
+      ],
+      "reason": "單數 Überstunde 是一小時的額外工時，泛指加班時通常用複數 Überstunden。"
+    },
+    {
+      "word": "übertreiben",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "誇大",
+        "做過頭"
+      ],
+      "reason": "「過度」單獨通常表示程度，「做過頭」能表達超過適當程度的動作。"
+    },
+    {
+      "word": "üblich",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "慣常的"
+      ],
+      "reason": "「慣常的」與「通常的」在這裡重複。"
+    },
+    {
+      "word": "Übung",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "練習題",
+            "練習活動"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Übungen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "練習",
+            "熟練度"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null,
+          "note": "Übung haben：有練習經驗、做得熟練。"
+        }
+      ],
+      "reason": "個別練習題或活動可數，泛指練習經驗或累積的熟練度時則通常用單數。"
+    },
+    {
+      "word": "um … zu",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "high",
+      "fix": "um 放在目的不定式子句開頭。可分動詞的 zu 插在前綴和動詞之間。",
+      "reason": "um 可以出現在主句後的不定式子句開頭，而 zu 並非一律放在完整動詞前面。"
+    },
+    {
+      "word": "umgehen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "對待",
+            "應對"
+          ],
+          "forms": {
+            "pres3": "geht um",
+            "pret": "ging um",
+            "perf": "ist umgegangen"
+          },
+          "sep": "um",
+          "gov": "mit + Dat"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "繞過",
+            "規避"
+          ],
+          "forms": {
+            "pres3": "umgeht",
+            "pret": "umging",
+            "perf": "hat umgangen"
+          },
+          "note": "不可分動詞，重音在 -geh-。"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "流傳",
+            "蔓延"
+          ],
+          "forms": {
+            "pres3": "geht um",
+            "pret": "ging um",
+            "perf": "ist umgegangen"
+          },
+          "sep": "um",
+          "note": "如 Ein Gerücht geht um（謠言正在流傳）。"
+        }
+      ],
+      "reason": "謠言流傳也用可分形式，但與對待人事物或繞開障礙的意思不同。"
+    },
+    {
+      "word": "umgekehrt",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "相反的",
+        "顛倒的"
+      ],
+      "reason": "形容詞釋義宜描述相反或倒轉的狀態，「反之」是作狀語或承接前文時的譯法。"
+    },
+    {
+      "word": "umgekehrt",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "作狀語時可譯「反過來」，und umgekehrt 表示「反之亦然」。",
+      "reason": "補充常見用法能涵蓋輪次提示中的「反過來」和「反之」。"
+    },
+    {
+      "word": "Umleitung",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "traffic detour route",
+      "reason": "detour sign 是改道告示牌，第一義指車輛改走的路線。"
+    },
+    {
+      "word": "umsonst",
+      "path": "senses[1].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "徒勞地"
+      ],
+      "reason": "「徒勞」和「白費」意思重複，保留一個副詞譯法即可。"
+    },
+    {
+      "word": "Umwelt",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "nature 指大自然，無法呈現 Umwelt 所涵蓋的生活、人為及自然環境。"
+    },
+    {
+      "word": "unentschieden",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "平手的"
+          ],
+          "comp": null,
+          "sup": null
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "拿不定主意的"
+          ],
+          "comp": "unentschiedener",
+          "sup": "am unentschiedensten"
+        }
+      ],
+      "reason": "比賽平局是確定的結果，拿不定主意則是人的狀態，可以比較程度。"
+    },
+    {
+      "word": "Unglück",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "事故",
+            "災難"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Unglücke"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "不幸"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": null
+        }
+      ],
+      "reason": "一場事故或災難可以計數，泛指不幸或厄運時通常沒有複數。"
+    },
+    {
+      "word": "Unterhaltung",
+      "path": "senses[0].plural",
+      "type": "plural_wrong",
+      "severity": "medium",
+      "fix": null,
+      "reason": "泛指娛樂消遣時通常用單數，Unterhaltungen 多表示一場場交談。"
+    },
+    {
+      "word": "unterrichten",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "教課",
+            "授課"
+          ],
+          "forms": {
+            "pres3": "unterrichtet",
+            "pret": "unterrichtete",
+            "perf": "hat unterrichtet"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "通知",
+            "告知"
+          ],
+          "forms": {
+            "pres3": "unterrichtet",
+            "pret": "unterrichtete",
+            "perf": "hat unterrichtet"
+          },
+          "gov": "über + Akk"
+        }
+      ],
+      "reason": "授課與把事情通知某人是不同義項，告知義常用 über 加受格表示內容。"
+    },
+    {
+      "word": "ursprünglich",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "原本的",
+        "最初的"
+      ],
+      "reason": "「起初」是狀語的譯法，形容詞釋義應描述事物在最初時的狀態。"
+    },
+    {
+      "word": "ursprünglich",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "作狀語時可譯「起初」或「原先」。",
+      "reason": "補上狀語用法才能讓學習者知道輪次提示的「起初」何時適用。"
+    },
+    {
+      "word": "Urteil",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "判決"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Urteile"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "評價",
+            "判斷"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Urteile"
+        }
+      ],
+      "reason": "法院作成的判決與一般人形成的評價或判斷是不同用法。"
+    },
+    {
+      "word": "Verbindung",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "連接",
+            "聯繫"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Verbindungen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "交通接駁",
+            "交通班次"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Verbindungen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "電話連線"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Verbindungen"
+        }
+      ],
+      "reason": "交通義可涵蓋需轉乘的行程，電話義指出通道接通，與交談的內容不同。"
+    },
+    {
+      "word": "Verhältnis",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "關係"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Verhältnisse"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "比例",
+            "比率"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Verhältnisse"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "情況",
+            "環境"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Verhältnisse",
+          "note": "這個意思通常用複數。"
+        }
+      ],
+      "reason": "人際關係、數量間的比例與通常用複數表示的生活情況是不同義項。"
+    },
+    {
+      "word": "verlangen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "要求",
+            "索價"
+          ],
+          "forms": {
+            "pres3": "verlangt",
+            "pret": "verlangte",
+            "perf": "hat verlangt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "要求與（某人）見面或通話"
+          ],
+          "forms": {
+            "pres3": "verlangt",
+            "pret": "verlangte",
+            "perf": "hat verlangt"
+          },
+          "note": "如 jemanden am Telefon verlangen。"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "渴望"
+          ],
+          "forms": {
+            "pres3": "verlangt",
+            "pret": "verlangte",
+            "perf": "hat verlangt"
+          },
+          "gov": "nach + Dat"
+        }
+      ],
+      "reason": "電話上指定要找某人不是尋找人的位置，而渴望某物另用 nach 加與格。"
+    },
+    {
+      "word": "vermissen",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": [
+        "想念",
+        "發覺（某人或物）不在"
+      ],
+      "reason": "vermissen 指感受到某人或物的缺席，「找不到」則可能只表示一次搜尋不成功。"
+    },
+    {
+      "word": "Vermittlung",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "仲介",
+            "媒合"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Vermittlungen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "調解"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Vermittlungen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "電話總機"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Vermittlungen"
+        }
+      ],
+      "reason": "媒合人員或服務、調解糾紛及作為轉接單位的電話總機指涉不同。"
+    },
+    {
+      "word": "verraten",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "洩露",
+            "透露"
+          ],
+          "forms": {
+            "pres3": "verrät",
+            "pret": "verriet",
+            "perf": "hat verraten"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "出賣",
+            "背叛"
+          ],
+          "forms": {
+            "pres3": "verrät",
+            "pret": "verriet",
+            "perf": "hat verraten"
+          }
+        }
+      ],
+      "reason": "透露消息或秘密和背叛一個人、團體或原則是不同用法。"
+    },
+    {
+      "word": "versäumen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "錯過",
+        "未及時做（某事）"
+      ],
+      "reason": "versäumen 指沒有趕上或沒有及時採取行動，「耽誤」也可能被理解為讓他人的事情延後。"
+    },
+    {
+      "word": "verschmutzen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "污染",
+            "弄髒"
+          ],
+          "forms": {
+            "pres3": "verschmutzt",
+            "pret": "verschmutzte",
+            "perf": "hat verschmutzt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "變髒",
+            "受到污染"
+          ],
+          "forms": {
+            "pres3": "verschmutzt",
+            "pret": "verschmutzte",
+            "perf": "ist verschmutzt"
+          }
+        }
+      ],
+      "reason": "使東西變髒的及物用法用 haben，事物本身逐漸變髒的不及物用法用 sein。"
+    },
+    {
+      "word": "verschreiben",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "writing a prescription",
+      "reason": "prescription 指處方這份文件，第一義指開立處方的動作。"
+    },
+    {
+      "word": "verschreiben",
+      "path": "senses[0].gov",
+      "type": "gov_wrong",
+      "severity": "medium",
+      "fix": "+ Dat",
+      "reason": "在 jemandem ein Medikament verschreiben 中，收到處方的人用與格。"
+    },
+    {
+      "word": "Versuch",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "嘗試"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Versuche"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "實驗"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Versuche"
+        }
+      ],
+      "reason": "嘗試指努力做成某事，實驗指為了驗證或觀察而進行的測試。"
+    },
+    {
+      "word": "vertreten",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "代理（某人）",
+            "代表"
+          ],
+          "forms": {
+            "pres3": "vertritt",
+            "pret": "vertrat",
+            "perf": "hat vertreten"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "主張",
+            "維護（立場）"
+          ],
+          "forms": {
+            "pres3": "vertritt",
+            "pret": "vertrat",
+            "perf": "hat vertreten"
+          }
+        }
+      ],
+      "reason": "代表個人或組織與主張某種觀點的受詞和意思不同，例如 eine Meinung vertreten。"
+    },
+    {
+      "word": "Vertretung",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "代理",
+            "代班"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Vertretungen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "代表處",
+            "代理機構"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Vertretungen"
+        }
+      ],
+      "reason": "代理或代班是行為或安排，代表處則是執行代表工作的機構或辦公地點。"
+    }
+  ]
+}
