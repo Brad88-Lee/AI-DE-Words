@@ -1,0 +1,322 @@
+{
+ "p_check_id": "18d6db15a81a628c",
+ "decisions": [
+  {
+   "word": "verurteilen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "判罪與判刑常接 zu + Dat，與道德譴責的 gov 不同，拆義項合理"
+  },
+  {
+   "word": "Verwaltung",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "行政管理（過程，無複數）與行政機關（可數）形態不同，拆分合理"
+  },
+  {
+   "word": "verzeihen",
+   "path": "senses[0].gov",
+   "type": "gov_wrong",
+   "action": "apply",
+   "reason": "原諒的對象用與格，+ Dat 正確"
+  },
+  {
+   "word": "verzichten",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「自願不用」不自然；A 的「不要（某物）」已標出受詞，不會誤解成命令，且收了提示"
+  },
+  {
+   "word": "Virus",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "apply",
+   "reason": "🦠 泛指微生物，也常聯想細菌，有第二種常見聯想應填 null"
+  },
+  {
+   "word": "vorkommen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "新增的 + Dat 義項 gov 不同，拆分合理；附註補上中文翻譯"
+  },
+  {
+   "word": "vorläufig",
+   "path": "senses[0].zh",
+   "type": "zh_missing",
+   "action": "apply",
+   "reason": "補上常見的「暫定的」"
+  },
+  {
+   "word": "Wahl",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "抽象的選擇不用複數，選舉可數，形態不同可拆"
+  },
+  {
+   "word": "Weiterbildung",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "兩個意思高度相關，拆分顯得勉強，且修改會丟掉 A 的 parts／parts_form；維持 A"
+  },
+  {
+   "word": "Werbung",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "個別廣告一般說 Werbespot、Anzeige，「一則廣告」配 Werbungen 不自然，且丟掉了「宣傳」；維持 A"
+  },
+  {
+   "word": "Wert",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "三個意思相關、形態完全相同應合併；改用 extra 在同一義項加上「價值觀」"
+  },
+  {
+   "word": "wirken",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "發揮效力與給人某種印象意思無關，可拆成兩個義項"
+  },
+  {
+   "word": "Wissen",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "「知曉」偏動詞，改成名詞說法較合詞性"
+  },
+  {
+   "word": "wundern",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "Das wundert mich 不帶反身代名詞，refl 不同可拆，第一義仍符合 given"
+  },
+  {
+   "word": "Zeichen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "記號、信號、標誌意思相關、形態相同，應放同一義項；維持 A"
+  },
+  {
+   "word": "Zugang",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "入口、通道、使用權意思相關、形態與 gov 都相同，應放同一義項；維持 A"
+  },
+  {
+   "word": "zugänglich",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "三個義項形態相同且意思相關，不應拆；B1 程度維持 A 的意思即可"
+  },
+  {
+   "word": "zugehen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "「事情發生、進行」與走向、關上意思無關，可另立義項；附註補上中文"
+  },
+  {
+   "word": "Zuhörer",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "單數詞條指一個聽者，audience 容易指整群觀眾"
+  },
+  {
+   "word": "zukünftig",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "修飾名詞宜譯「未來的」，「今後」是狀語譯法"
+  },
+  {
+   "word": "zukünftig",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "apply",
+   "reason": "狀語用法「今後」寫進附註，保留提示的意思"
+  },
+  {
+   "word": "zurechtkommen",
+   "path": "senses[0].zh",
+   "type": "zh_missing",
+   "action": "apply",
+   "reason": "mit jemandem zurechtkommen 常表示相處得來，補上這個意思"
+  },
+  {
+   "word": "zusammenfassen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "總結與合併意思相關、形態相同，應合併；改用 extra 在同一義項加上「合併」"
+  },
+  {
+   "word": "Zuschlag",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "附加費與得標裁定意思無關，可拆"
+  },
+  {
+   "word": "Zweck",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "Zweck 指目的、用途，「意義」易與 Sinn 混淆"
+  }
+ ],
+ "extra": [
+  {
+   "word": "Wert",
+   "path": "senses",
+   "value": [
+    {
+     "pos": "n.",
+     "zh": [
+      "價值",
+      "數值",
+      "價值觀"
+     ],
+     "gender": [
+      "m"
+     ],
+     "plural": "Werte",
+     "note": "「價值觀」的意思多用複數 Werte。"
+    }
+   ],
+   "reason": "價值、數值、價值觀意思相關、形態相同，放同一義項（回應 w005、w006）"
+  },
+  {
+   "word": "zusammenfassen",
+   "path": "senses",
+   "value": [
+    {
+     "pos": "v.",
+     "zh": [
+      "總結",
+      "概述",
+      "合併"
+     ],
+     "forms": {
+      "pres3": "fasst zusammen",
+      "pret": "fasste zusammen",
+      "perf": "hat zusammengefasst"
+     },
+     "sep": "zusammen"
+    }
+   ],
+   "reason": "總結與合併形態相同、意思相關，放同一義項（回應 w016）"
+  }
+ ],
+ "doubt_views": [
+  {
+   "id": "d001",
+   "view": "agree",
+   "reason": "Duden 標準形為 das Virus，非專業語境也用 der，鎖定值應為 n 與 m"
+  },
+  {
+   "id": "d002",
+   "view": "agree",
+   "reason": "Das wundert mich 是常見的非反身用法，refl_use 應為 some"
+  }
+ ],
+ "warn_views": [
+  {
+   "id": "w001",
+   "view": "accept",
+   "reason": "Verwaltung 的行政管理（過程）無複數、行政機關可數，形態不同可拆；第二義符合 given"
+  },
+  {
+   "id": "w002",
+   "view": "accept",
+   "reason": "Wahl 的選擇（抽象）與選舉（可數）複數不同，可拆；第二義符合 given"
+  },
+  {
+   "id": "w003",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項（符合 given）"
+  },
+  {
+   "id": "w004",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項（符合 given）"
+  },
+  {
+   "id": "w005",
+   "view": "fix",
+   "reason": "skip B 的拆分，用 extra 合併成一個義項"
+  },
+  {
+   "id": "w006",
+   "view": "fix",
+   "reason": "skip B 的拆分，用 extra 合併成一個義項"
+  },
+  {
+   "id": "w007",
+   "view": "accept",
+   "reason": "Duden 把 weshalb 當疑問、關係副詞，引導子句也是副詞用法，不另列 conj."
+  },
+  {
+   "id": "w008",
+   "view": "accept",
+   "reason": "wirken 的發揮效力與看起來是無關的意思，依規則可拆"
+  },
+  {
+   "id": "w009",
+   "view": "accept",
+   "reason": "Das wundert mich 不帶 sich，refl 不同依規則拆義項；第一義仍符合 given 的 refl_use"
+  },
+  {
+   "id": "w010",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w011",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w012",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w013",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w014",
+   "view": "accept",
+   "reason": "「事情發生、進行」（無人稱）與門關上意思無關，依規則可拆"
+  },
+  {
+   "id": "w015",
+   "view": "accept",
+   "reason": "zukünftig 的狀語用法是形容詞當副詞用，依規則不另標 adv.，已在 note 說明「今後」"
+  },
+  {
+   "id": "w016",
+   "view": "fix",
+   "reason": "skip B 的拆分，用 extra 合併成一個義項"
+  },
+  {
+   "id": "w017",
+   "view": "accept",
+   "reason": "附加費與得標裁定意思無關，依規則可拆"
+  }
+ ]
+}
