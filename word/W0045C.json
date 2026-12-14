@@ -1,0 +1,431 @@
+{
+ "p_check_id": "95df8b37a324dd58",
+ "decisions": [
+  {
+   "word": "aufkommen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：事件興起、替他人負擔費用及落地是不同用法。"
+  },
+  {
+   "word": "Aufmerksamkeit",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：注意力或關心通常不可數，小禮物則是可數的實物。"
+  },
+  {
+   "word": "aufsteigen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "「上升」與「晉升」意思相關、形態相同，不該拆；改用 extra 合併，只把 gov 不同的「騎上」分開"
+  },
+  {
+   "word": "aufwecken",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意：wake up 常指自己醒來，aufwecken 第一義是把別人叫醒。"
+  },
+  {
+   "word": "augenblicklich",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "apply",
+   "reason": "同意：兩個形容詞意思也常作狀語，分別表示當下狀態或立即採取行動。"
+  },
+  {
+   "word": "Ausbau",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：增建或擴充設施與將零件拆除取出是不同用法。"
+  },
+  {
+   "word": "ausbauen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：擴充設施是增加其規模，而拆下零件是從設備移除部件。"
+  },
+  {
+   "word": "ausbrechen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：爆發、從某處逃脫與突然哭笑是不同用法，後兩義的介系詞搭配也不同。"
+  },
+  {
+   "word": "Ausgangsrechnung",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "skip",
+   "reason": "note 應維持「字面：…＋…」格式；改用 extra 寫成發出＋帳單"
+  },
+  {
+   "word": "Ausgleich",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "平衡、補償、扳平比分都是「使相等」的引申，意思相關、形態相同，維持 A 的單一義項"
+  },
+  {
+   "word": "auskommen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：和人相處與靠有限資源生活雖都常接 mit 加與格，意思卻不同。"
+  },
+  {
+   "word": "aussagekräftig",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "Duden 釋義即 überzeugend、eindeutig，A 的「有說服力的」正確；B 的「資訊充分的」不自然"
+  },
+  {
+   "word": "ausschalten",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "「排除」是「關掉」的引申（使失去作用），意思相關、形態相同，維持 A 的單一義項"
+  },
+  {
+   "word": "Ausstand",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：罷工指集體停止工作，而離職請客是向同事道別的聚會或款待。"
+  },
+  {
+   "word": "Bedienung",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：餐廳的服務、提供服務的人和設備操作是不同義項，服務人員則有常用複數。"
+  },
+  {
+   "word": "Begegnung",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "比賽交手是「相遇」的引申，意思相關、形態相同，維持 A 的單一義項"
+  },
+  {
+   "word": "beherrschen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "精通與統治、控制同為「掌控」，意思相關、形態相同，維持 A 的兩個義項（只依 refl 拆）"
+  },
+  {
+   "word": "belegen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：選修或佔據名額、用證據支持與在食物表面加配料是不同義項。"
+  },
+  {
+   "word": "Belohnung",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「酬謝金」不是台灣常用說法；改用 extra 寫「賞金」"
+  },
+  {
+   "word": "benehmen",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「表現出某種舉止」冗長；改用 extra 寫成動詞說法"
+  },
+  {
+   "word": "Bereitschaft",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：願意做某事與已準備好隨時接手任務的待命狀態是不同用法。"
+  },
+  {
+   "word": "Bergtour",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意：mountain climbing 容易讓人理解成攀岩或登攀，Bergtour 也包括一般山區健行行程。"
+  },
+  {
+   "word": "Bergwandern",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意：mountain hikers 說的是人，詞條指的是山區健行這項活動。"
+  },
+  {
+   "word": "Bergwanderung",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意：mountain trail 指山徑，詞條指一次山區健行行程。"
+  },
+  {
+   "word": "Berufsverkehr",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意：rush hour 著重尖峰時刻，commuter traffic 能呈現通勤造成的車流。"
+  },
+  {
+   "word": "berühren",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "觸摸、感動、涉及都是「碰觸」的引申，意思相關、形態相同，維持 A 的單一義項"
+  },
+  {
+   "word": "Besatzung",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：飛機或船上的工作人員可用複數 Besatzungen，佔領義通常用單數，仍保留鎖定的單數用法。"
+  },
+  {
+   "word": "Beschwerde",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：正式或非正式的抱怨與身體不適是不同義項。"
+  },
+  {
+   "word": "besiedeln",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "同意：besiedeln 以地方作直接受詞，表示在該地形成居住群體，並不一定涉及殖民。"
+  },
+  {
+   "word": "bestimmen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "決定與測定同為「確定」，意思相關、形態相同，不拆；改用 extra 在單一義項加入「鑑定（種類）」"
+  },
+  {
+   "word": "Bezug",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意：套子是套在物件上的實體，與薪給無關，而領取或取得供應品也是常見義項。"
+  }
+ ],
+ "extra": [
+  {
+   "word": "aufsteigen",
+   "path": "senses",
+   "value": [
+    {
+     "pos": "v.",
+     "zh": [
+      "上升",
+      "晉升"
+     ],
+     "forms": {
+      "pres3": "steigt auf",
+      "pret": "stieg auf",
+      "perf": "ist aufgestiegen"
+     },
+     "sep": "auf"
+    },
+    {
+     "pos": "v.",
+     "zh": [
+      "騎上（車）",
+      "跨上（馬）"
+     ],
+     "forms": {
+      "pres3": "steigt auf",
+      "pret": "stieg auf",
+      "perf": "ist aufgestiegen"
+     },
+     "sep": "auf",
+     "gov": "auf + Akk"
+    }
+   ],
+   "reason": "上升與晉升意思相關合併；騎上有 gov auf + Akk，形態不同另立（回應 w003）"
+  },
+  {
+   "word": "Ausgangsrechnung",
+   "path": "senses[0].note",
+   "value": "字面：發出＋帳單",
+   "reason": "Ausgang 指由公司發出，不是「出口」"
+  },
+  {
+   "word": "Belohnung",
+   "path": "senses[0].zh",
+   "value": [
+    "獎賞",
+    "賞金"
+   ],
+   "reason": "「報酬」偏指工資；Belohnung 的金錢義是賞金"
+  },
+  {
+   "word": "benehmen",
+   "path": "senses[0].zh",
+   "value": [
+    "表現（得好或壞）",
+    "守規矩"
+   ],
+   "reason": "A 的「舉止」是名詞，與 v. 不一致；sich gut/schlecht benehmen 表示表現"
+  },
+  {
+   "word": "bestimmen",
+   "path": "senses",
+   "value": [
+    {
+     "pos": "v.",
+     "zh": [
+      "決定",
+      "規定",
+      "測定（數值）",
+      "鑑定（種類）"
+     ],
+     "forms": {
+      "pres3": "bestimmt",
+      "pret": "bestimmte",
+      "perf": "hat bestimmt"
+     }
+    }
+   ],
+   "reason": "保留單一義項，納入 B 指出的鑑定（種類）用法（回應 w022）"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": [
+  {
+   "id": "w001",
+   "view": "accept",
+   "reason": "「落地」與「興起」意思無關（Duden 分列），依意思無關可拆"
+  },
+  {
+   "id": "w002",
+   "view": "accept",
+   "reason": "注意力不可數（plural null），小禮物可數（Aufmerksamkeiten），複數不同屬合理拆分，鎖定值由 senses[1] 符合"
+  },
+  {
+   "id": "w003",
+   "view": "fix",
+   "reason": "skip B，以 extra 合併上升與晉升"
+  },
+  {
+   "id": "w004",
+   "view": "accept",
+   "reason": "擴建與拆卸意思相反、無關，可拆"
+  },
+  {
+   "id": "w005",
+   "view": "accept",
+   "reason": "擴建與拆下零件意思無關，可拆"
+  },
+  {
+   "id": "w006",
+   "view": "fix",
+   "reason": "skip B，維持 A 的單一義項"
+  },
+  {
+   "id": "w007",
+   "view": "fix",
+   "reason": "skip B，維持 A 的單一義項"
+  },
+  {
+   "id": "w008",
+   "view": "accept",
+   "reason": "與人相處和靠某物過活意思無關（Duden 分列），可拆"
+  },
+  {
+   "id": "w009",
+   "view": "fix",
+   "reason": "skip B，維持 A 的單一義項"
+  },
+  {
+   "id": "w010",
+   "view": "accept",
+   "reason": "außer Haus 是不變化的固定介系詞片語，依規則標 phr."
+  },
+  {
+   "id": "w011",
+   "view": "accept",
+   "reason": "罷工與離職請客意思無關，可拆"
+  },
+  {
+   "id": "w012",
+   "view": "accept",
+   "reason": "餐廳的服務不可數（plural null），服務人員可數，複數不同屬合理拆分，鎖定值由 senses[1] 符合"
+  },
+  {
+   "id": "w013",
+   "view": "accept",
+   "reason": "設備操作不可數，與服務人員複數不同，屬合理拆分"
+  },
+  {
+   "id": "w014",
+   "view": "accept",
+   "reason": "餐廳服務與設備操作意思無關，可拆"
+  },
+  {
+   "id": "w015",
+   "view": "fix",
+   "reason": "skip B，維持 A 的單一義項"
+  },
+  {
+   "id": "w016",
+   "view": "fix",
+   "reason": "skip B，維持 A 的義項結構"
+  },
+  {
+   "id": "w017",
+   "view": "accept",
+   "reason": "「證明」與「選修、佔用」意思無關，可拆"
+  },
+  {
+   "id": "w018",
+   "view": "fix",
+   "reason": "skip B，維持 A 的單一義項"
+  },
+  {
+   "id": "w019",
+   "view": "fix",
+   "reason": "skip B，維持 A 的單一義項"
+  },
+  {
+   "id": "w020",
+   "view": "accept",
+   "reason": "機組人員可數（Besatzungen），佔領義只用單數；複數不同屬合理拆分，sg_only 由 senses[1] 符合"
+  },
+  {
+   "id": "w021",
+   "view": "accept",
+   "reason": "抱怨與身體不適意思無關，可拆"
+  },
+  {
+   "id": "w022",
+   "view": "fix",
+   "reason": "skip B，以 extra 寫單一義項"
+  },
+  {
+   "id": "w023",
+   "view": "accept",
+   "reason": "套子與薪給意思無關，可拆"
+  },
+  {
+   "id": "w024",
+   "view": "accept",
+   "reason": "「領取」義不可數（plural null），與其他義項複數不同，屬合理拆分"
+  },
+  {
+   "id": "w025",
+   "view": "accept",
+   "reason": "Stock 的複數是 Stöcke，Bienenstöcke 正確；程式的比對誤判"
+  }
+ ]
+}
