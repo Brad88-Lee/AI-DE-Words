@@ -1,0 +1,311 @@
+{
+ "p_check_id": "b876d6296b549e96",
+ "decisions": [
+  {
+   "word": "Netz",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "實體的網與通訊、交通網路是同一意象的延伸，意思相關、形態相同，照 A 放在同一個義項"
+  },
+  {
+   "word": "Netz",
+   "path": "topics",
+   "type": "topics_bad",
+   "action": "apply",
+   "reason": "第一個意思是實體的網子，日常生活排第一合理；交通網也相關"
+  },
+  {
+   "word": "normalerweise",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "「正常情況下」只是「通常」的換句話說，同一義項不放同義詞"
+  },
+  {
+   "word": "nützen",
+   "path": "senses[0].gov",
+   "type": "gov_wrong",
+   "action": "apply",
+   "reason": "jdm. nützen，受益者用與格（Das nützt mir）"
+  },
+  {
+   "word": "Opfer",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "受害者與犧牲、祭品同源且相關、形態相同，照 A 放在同一個義項"
+  },
+  {
+   "word": "Ordner",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "「秩序維護人員」超出 B1 常用範圍，只保留資料夾的意思"
+  },
+  {
+   "word": "original",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "同意去掉「原創的」，但 B 的寫法丟了「原本的」，改用 extra"
+  },
+  {
+   "word": "pauschal",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "包套計價的用法不可比較，「籠統的」可比較，形態不同可以拆"
+  },
+  {
+   "word": "Pension",
+   "path": "senses[1].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "這個義項是退休金；退休的用法改寫進 note"
+  },
+  {
+   "word": "Pension",
+   "path": "senses[1].note",
+   "type": "note_bad",
+   "action": "apply",
+   "reason": "補上 in Pension gehen／sein 的搭配，涵蓋「退休」"
+  },
+  {
+   "word": "per",
+   "path": "senses[0].case",
+   "type": "case_wrong",
+   "action": "skip",
+   "reason": "Duden 標 per 接受格；接與格是少見用法，列成雙向介系詞會誤導"
+  },
+  {
+   "word": "Personenstand",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「（表單語境）」不是中文意思，A 的寫法已可用"
+  },
+  {
+   "word": "pflegen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "照顧人與保養事物意思相關、形態相同，不拆；pflegen zu 不是 B1 常用"
+  },
+  {
+   "word": "Pille",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "避孕藥是藥丸的特指，意思相關、形態相同，照 A 放在同一個義項"
+  },
+  {
+   "word": "Pilz",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "skip",
+   "reason": "🍄 是通用的菇類 emoji，第一個意思就是菇，沒有其他常見聯想"
+  },
+  {
+   "word": "Politik",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "「政治」沒有複數，「政策」可用複數 Politiken，形態不同可以拆；符合 given 的性別"
+  },
+  {
+   "word": "Profisportler",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "加 professional 才對應職業運動員"
+  },
+  {
+   "word": "Prost",
+   "path": "senses[1].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「一聲「乾杯」」不像詞義，A 的「祝酒、敬酒」可用"
+  },
+  {
+   "word": "quer",
+   "path": "senses",
+   "type": "pos_missing",
+   "action": "skip",
+   "reason": "quer 的形容詞變化用法罕見，不是 B1 常用，照 A 只列副詞"
+  },
+  {
+   "word": "Rat",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "apply",
+   "reason": "說清楚 Ratschläge 是另一個詞的複數"
+  },
+  {
+   "word": "realisieren",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "把計畫付諸實行與察覺到某事意思無關，可以拆成兩個義項"
+  },
+  {
+   "word": "Rechner",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "電腦與計算機都是計算裝置，意思相關、形態相同，照 A 放在同一個義項"
+  },
+  {
+   "word": "Recht",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "同意拆出不可數的「法律」，但 B 的第三個義項與第一個形態相同又只是權利、道理的延伸，改用 extra 合併"
+  },
+  {
+   "word": "rechtlich",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "rechtlich 是「法律上的」，「合法的」是 legal／rechtmäßig"
+  },
+  {
+   "word": "rechtzeitig",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "rechtzeitig 是及時，不是 pünktlich 的準時"
+  },
+  {
+   "word": "reichen",
+   "path": "senses[1].gov",
+   "type": "gov_wrong",
+   "action": "apply",
+   "reason": "jdm. etw. reichen，接收者用與格"
+  },
+  {
+   "word": "Rekord",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "「紀錄」也指一般記錄，改成最高紀錄、最佳成績較明確"
+  },
+  {
+   "word": "Religion",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "宗教可數、宗教課當科目名稱不用複數，形態不同可以拆；第一個義項符合 given"
+  }
+ ],
+ "extra": [
+  {
+   "word": "original",
+   "path": "senses[0].zh",
+   "value": [
+    "原本的",
+    "原版的",
+    "道地的"
+   ],
+   "reason": "original 是原本的、真品的；「原創的」是 originell"
+  },
+  {
+   "word": "Recht",
+   "path": "senses",
+   "value": [
+    {
+     "pos": "n.",
+     "zh": [
+      "法律",
+      "法制"
+     ],
+     "gender": [
+      "n"
+     ],
+     "plural": null
+    },
+    {
+     "pos": "n.",
+     "zh": [
+      "權利",
+      "道理"
+     ],
+     "gender": [
+      "n"
+     ],
+     "plural": "Rechte",
+     "note": "Recht auf + Akk：對…的權利。im Recht sein：有理。"
+    }
+   ],
+   "reason": "法律體系不可數；權利可數，道理（im Recht sein）併入同一義項；第二個義項符合 given 的複數"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": [
+  {
+   "id": "w001",
+   "view": "fix",
+   "reason": "skip B 的拆分，Netz 維持 A 的單一義項"
+  },
+  {
+   "id": "w002",
+   "view": "fix",
+   "reason": "skip B 的拆分，Opfer 維持 A 的單一義項"
+  },
+  {
+   "id": "w003",
+   "view": "accept",
+   "reason": "民宿與退休金意思無關，照規則可以拆成兩個義項"
+  },
+  {
+   "id": "w004",
+   "view": "fix",
+   "reason": "skip B 的拆分，pflegen 維持 A 的單一義項"
+  },
+  {
+   "id": "w005",
+   "view": "fix",
+   "reason": "同上，pflegen 不拆"
+  },
+  {
+   "id": "w006",
+   "view": "fix",
+   "reason": "skip B 的拆分，Pille 維持 A 的單一義項"
+  },
+  {
+   "id": "w008",
+   "view": "accept",
+   "reason": "Rat 的「委員會」意思與建議無關且有複數 Räte，第一個義項符合 sg_only"
+  },
+  {
+   "id": "w009",
+   "view": "accept",
+   "reason": "實現與意識到意思無關，照規則可以拆"
+  },
+  {
+   "id": "w010",
+   "view": "fix",
+   "reason": "skip B 的拆分，Rechner 維持 A 的單一義項"
+  },
+  {
+   "id": "w011",
+   "view": "accept",
+   "reason": "法律體系作為整體不可數，第二個義項的複數 Rechte 符合 given"
+  },
+  {
+   "id": "w012",
+   "view": "fix",
+   "reason": "用 extra 把「正當理由」併入權利義項，F 沒有第三個義項"
+  },
+  {
+   "id": "w013",
+   "view": "fix",
+   "reason": "同上，F 沒有和第一個義項形態相同的第三個義項"
+  },
+  {
+   "id": "w014",
+   "view": "accept",
+   "reason": "宗教課作為科目名稱不用複數，第一個義項符合 given 的 Religionen"
+  }
+ ]
+}
