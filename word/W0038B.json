@@ -1,0 +1,742 @@
+{
+  "batch": "W0038",
+  "checked": 100,
+  "reviewed": [
+    "Kurve",
+    "kürzlich",
+    "Kuss",
+    "küssen",
+    "lächeln",
+    "Lage",
+    "landen",
+    "Landung",
+    "Landwirtschaft",
+    "Länge",
+    "Langeweile",
+    "längst",
+    "langweilen",
+    "Lärm",
+    "Laster",
+    "Laufwerk",
+    "Lautsprecher",
+    "lecker",
+    "Leder",
+    "Lehrling",
+    "Lehrstelle",
+    "leiden",
+    "leisten",
+    "Leistung",
+    "Leiter",
+    "Leitung",
+    "Lerner",
+    "Lexikon",
+    "Lieferung",
+    "Lift",
+    "Linie",
+    "linke",
+    "Lippe",
+    "Literatur",
+    "locker",
+    "los",
+    "löschen",
+    "losfahren",
+    "Magazin",
+    "Mahlzeit",
+    "Mahnung",
+    "Maler",
+    "Mangel",
+    "Mappe",
+    "Margarine",
+    "Marmelade",
+    "Mauer",
+    "maximal",
+    "Mechaniker",
+    "Medizin",
+    "mehrere",
+    "Mehrheit",
+    "Mehrwertsteuer",
+    "meinetwegen",
+    "Meister",
+    "Meldung",
+    "Mensa",
+    "menschlich",
+    "merkwürdig",
+    "messen",
+    "Methode",
+    "Metropole",
+    "Metzger",
+    "Mieter",
+    "Migrant",
+    "Migration",
+    "Minderheit",
+    "minimal",
+    "miss-",
+    "miteinander",
+    "Mitglied",
+    "mitteilen",
+    "mittlerweile",
+    "mobil",
+    "Mobilbox",
+    "Modell",
+    "möglichst",
+    "Möhre",
+    "Mond",
+    "Monitor",
+    "Mühe",
+    "Müllabfuhr",
+    "Mülltonne",
+    "musikalisch",
+    "Mut",
+    "mutig",
+    "nachdem",
+    "nachdenken",
+    "Nachfrage",
+    "nachher",
+    "Nachhilfe",
+    "nachschlagen",
+    "Nachspeise",
+    "Nachteil",
+    "Nachwuchs",
+    "Nadel",
+    "Nagel",
+    "nah",
+    "nähern",
+    "Nahrungsmittel"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Kuss",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "💋 也常表示口紅印或調情訊息，容易把親吻理解成留下的印記。"
+    },
+    {
+      "word": "landen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "降落",
+            "靠岸"
+          ],
+          "forms": {
+            "pres3": "landet",
+            "pret": "landete",
+            "perf": "ist gelandet"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "最後到了（某處）",
+            "落得（某種處境）"
+          ],
+          "forms": {
+            "pres3": "landet",
+            "pret": "landete",
+            "perf": "ist gelandet"
+          }
+        }
+      ],
+      "reason": "im Krankenhaus landen 等常用說法指最後到了某處，和飛機降落或船隻靠岸不同。"
+    },
+    {
+      "word": "Langeweile",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "🥱 也常表示想睡或疲倦，而且無聊是抽象的感受。"
+    },
+    {
+      "word": "Laster",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "卡車"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Laster",
+          "note": "口語，相當於 Lkw。"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "惡習"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Laster"
+        }
+      ],
+      "reason": "der Laster 是卡車，而 das Laster 是惡習，兩者意思與性別皆不同。"
+    },
+    {
+      "word": "Lautsprecher",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "🔊 常用來表示提高音量或音量狀態，圖示不一定會被理解為實體喇叭。"
+    },
+    {
+      "word": "lecker",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "😋 也常表達饞嘴或想吃的心情，不直接表示食物本身好吃。"
+    },
+    {
+      "word": "Leistung",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "表現",
+            "成績"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Leistungen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "效能",
+            "功率"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Leistungen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "服務",
+            "給付"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Leistungen"
+        }
+      ],
+      "reason": "表現與成績、機器的效能和保險等機構提供的服務或給付各有不同指涉。"
+    },
+    {
+      "word": "Lift",
+      "path": "senses[0].zh",
+      "type": "hints_missed",
+      "severity": "medium",
+      "fix": [
+        "電梯",
+        "滑雪纜車",
+        "滑雪拖牽設備"
+      ],
+      "reason": "輪次提示中的拖牽設備不一定有纜車車廂，應涵蓋拖帶滑雪者上坡的 Ski- 或 Schlepplift。"
+    },
+    {
+      "word": "los",
+      "path": "senses",
+      "type": "pos_missing",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "有狀況的",
+            "擺脫（某事）的"
+          ],
+          "comp": null,
+          "sup": null,
+          "note": "作表語，如 Was ist los? 和 etwas los sein。"
+        },
+        {
+          "pos": "adv.",
+          "zh": [
+            "動身",
+            "開始行動"
+          ],
+          "note": "Wir müssen los 表示「我們得出發了」。也見於可分動詞 losfahren。"
+        },
+        {
+          "pos": "interj.",
+          "zh": [
+            "快！",
+            "開始！"
+          ]
+        }
+      ],
+      "reason": "獨立催促或發令時的 Los! 是感嘆詞，應與 müssen los 這類方向或動身用法區分。"
+    },
+    {
+      "word": "löschen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "刪除"
+          ],
+          "forms": {
+            "pres3": "löscht",
+            "pret": "löschte",
+            "perf": "hat gelöscht"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "撲滅",
+            "熄滅"
+          ],
+          "forms": {
+            "pres3": "löscht",
+            "pret": "löschte",
+            "perf": "hat gelöscht"
+          }
+        }
+      ],
+      "reason": "刪除檔案或文字與把火焰熄滅是不同的常用義項。"
+    },
+    {
+      "word": "Maler",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "畫家"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Maler",
+          "fem": "Malerin"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "油漆工"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Maler",
+          "fem": "Malerin"
+        }
+      ],
+      "reason": "繪畫創作者與替建物上漆的工人是不同職業。"
+    },
+    {
+      "word": "Mauer",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "🧱 是磚塊，可以用於多種建物，無法直接表示由磚塊砌成的牆。"
+    },
+    {
+      "word": "maximal",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "最大的",
+        "最高限度的"
+      ],
+      "reason": "「至多」是 maximal zehn 等搭配中的副詞譯法，可在附註說明。"
+    },
+    {
+      "word": "maximal",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "作狀語可譯為「至多」，如 maximal zehn Personen（至多十人）。",
+      "reason": "補上數量搭配可把作形容詞與作狀語的中文區分開。"
+    },
+    {
+      "word": "Medizin",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "醫學"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "藥物"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null
+        }
+      ],
+      "reason": "醫學是一門學科，藥物則是用於治療的物質。"
+    },
+    {
+      "word": "meinetwegen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adv.",
+          "zh": [
+            "我沒意見",
+            "我這邊可以"
+          ]
+        },
+        {
+          "pos": "adv.",
+          "zh": [
+            "因為我",
+            "為了我"
+          ]
+        }
+      ],
+      "reason": "用來表示同意或不反對和用來說明原因或受益對象，語用功能不同。"
+    },
+    {
+      "word": "Meister",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "師傅"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Meister",
+          "fem": "Meisterin",
+          "note": "技藝職業中也指取得師傅資格的人。"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "冠軍"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Meister",
+          "fem": "Meisterin"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "大師"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Meister",
+          "fem": "Meisterin"
+        }
+      ],
+      "reason": "技藝職業的職稱、競賽冠軍與讚譽卓越成就的大師分屬不同用法。"
+    },
+    {
+      "word": "Mensa",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "university dining hall",
+      "reason": "cafeteria 也可指一般公司餐廳，Mensa 通常指學生所用的學校或大學餐廳。"
+    },
+    {
+      "word": "menschlich",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "人類的"
+          ],
+          "comp": null,
+          "sup": null
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "有人情味的",
+            "合乎人性的"
+          ],
+          "comp": "menschlicher",
+          "sup": "am menschlichsten"
+        }
+      ],
+      "reason": "屬於人類通常不可比較，有人情味的程度則可以比較。"
+    },
+    {
+      "word": "messen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "測量",
+            "尺寸為"
+          ],
+          "forms": {
+            "pres3": "misst",
+            "pret": "maß",
+            "perf": "hat gemessen"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "較量",
+            "比較實力"
+          ],
+          "forms": {
+            "pres3": "misst",
+            "pret": "maß",
+            "perf": "hat gemessen"
+          },
+          "refl": "akk",
+          "gov": "mit + Dat"
+        }
+      ],
+      "reason": "sich mit jemandem messen 是與人較量，和測量長度等數值的用法不同。"
+    },
+    {
+      "word": "messen",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "measuring an object",
+      "reason": "measuring tape 指捲尺，第一義指用工具測出數值的動作。"
+    },
+    {
+      "word": "mitteilen",
+      "path": "senses[0].gov",
+      "type": "gov_wrong",
+      "severity": "medium",
+      "fix": "+ Dat",
+      "reason": "告知某人某事的常見句型 jdm. etw. mitteilen 用與格標記接收訊息的人。"
+    },
+    {
+      "word": "mittlerweile",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "如今已經",
+        "到那時已經"
+      ],
+      "reason": "mittlerweile 通常表示一段時間過後已出現的結果，與只描述「這期間」不同。"
+    },
+    {
+      "word": "mobil",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "可移動的",
+        "行動自如的"
+      ],
+      "reason": "mobil 也可形容人能夠自由行動，「行動的」在中文容易被理解為行動裝置的定語。"
+    },
+    {
+      "word": "mobil",
+      "path": "topics",
+      "type": "topics_bad",
+      "severity": "low",
+      "fix": [
+        "日常生活",
+        "科技與網路"
+      ],
+      "reason": "可移動的物品與行動自如的人皆常見於日常生活，科技只是其中一種語境。"
+    },
+    {
+      "word": "Mond",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "🌙 特指新月或殘月的形狀，也常泛指夜晚，容易限縮一般月亮的意思。"
+    },
+    {
+      "word": "Monitor",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "標準複數主格為 Monitore，Monitoren 是與格複數，例如 auf mehreren Monitoren。"
+    },
+    {
+      "word": "Müllabfuhr",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "collecting household waste",
+      "reason": "garbage truck 是垃圾車，第一義是把垃圾收走的清運作業。"
+    },
+    {
+      "word": "musikalisch",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "有音樂天分的"
+          ],
+          "comp": "musikalischer",
+          "sup": "am musikalischsten"
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "與音樂有關的"
+          ],
+          "comp": null,
+          "sup": null
+        }
+      ],
+      "reason": "音樂才能可以比較程度，形容某活動與音樂有關時通常不可比較。"
+    },
+    {
+      "word": "nachdenken",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "🤔 常表示疑惑或懷疑，而 nachdenken 第一義是思考這個抽象過程。"
+    },
+    {
+      "word": "Nachfrage",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "需求"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null,
+          "note": "經濟用語，指商品或服務的需求。"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "詢問",
+            "追問"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Nachfragen"
+        }
+      ],
+      "reason": "市場需求通常不可數，實際提出的詢問或追問則可數。"
+    },
+    {
+      "word": "Nachhilfe",
+      "path": "given.plural",
+      "type": "given_doubt",
+      "severity": "medium",
+      "fix": null,
+      "reason": "Nachhilfe 表示補習或課後輔導時通常只用單數，輪次提示也標示 sg_only。"
+    },
+    {
+      "word": "Nadel",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "針"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Nadeln"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "針葉"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Nadeln"
+        }
+      ],
+      "reason": "縫紉或注射等使用的針與針葉樹的葉子指不同的事物。"
+    },
+    {
+      "word": "Nagel",
+      "path": "senses[1].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "指甲",
+        "趾甲"
+      ],
+      "reason": "身體部位義的 Nagel 也包括腳趾的趾甲。"
+    },
+    {
+      "word": "Nagel",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "metal fastener nail",
+      "reason": "nail 也可指指甲或趾甲，補上金屬固定件的描述可對應第一義。"
+    }
+  ]
+}
