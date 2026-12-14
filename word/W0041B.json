@@ -1,0 +1,716 @@
+{
+  "batch": "W0041",
+  "checked": 100,
+  "reviewed": [
+    "städtisch",
+    "stammen",
+    "ständig",
+    "Standpunkt",
+    "starten",
+    "Station",
+    "Statistik",
+    "statistisch",
+    "statt",
+    "Staub",
+    "stechen",
+    "Steckdose",
+    "stecken",
+    "Stecker",
+    "steil",
+    "Stein",
+    "Stempel",
+    "Stern",
+    "Steuer",
+    "Steward",
+    "Stil",
+    "stilistisch",
+    "still",
+    "Stimme",
+    "Stimmung",
+    "stinken",
+    "stolz",
+    "stoppen",
+    "Störung",
+    "stoßen",
+    "strafbar",
+    "Strafe",
+    "Strafzettel",
+    "Strecke",
+    "Streichholz",
+    "Streik",
+    "streiken",
+    "Streit",
+    "Strom",
+    "Studie",
+    "Studierende",
+    "Studio",
+    "Stufe",
+    "stumm",
+    "stürzen",
+    "Sucht",
+    "süchtig",
+    "Suchtmittel",
+    "Summe",
+    "Symbol",
+    "System",
+    "Tal",
+    "Talent",
+    "Tanz",
+    "Taschentuch",
+    "Tastatur",
+    "Taste",
+    "Tat",
+    "Tatsache",
+    "tatsächlich",
+    "taub",
+    "tauchen",
+    "technisch",
+    "Tee ziehen lassen",
+    "Teilnahme",
+    "Tempo",
+    "testen",
+    "theoretisch",
+    "Theorie",
+    "Therapie",
+    "Tierpark",
+    "tippen",
+    "Tod",
+    "tödlich",
+    "tolerant",
+    "Tor",
+    "Tote",
+    "Tradition",
+    "traditionell",
+    "Tram",
+    "Träne",
+    "Transport",
+    "Traum-",
+    "treiben",
+    "Trennung",
+    "treten",
+    "treu",
+    "trocknen",
+    "Tropfen",
+    "trotz",
+    "Tuch",
+    "Tüte",
+    "über-",
+    "überfahren",
+    "überholen",
+    "Übernachtung",
+    "übernehmen",
+    "überreden",
+    "Überschrift",
+    "Übersetzer"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "ständig",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "持續的",
+        "反覆發生的"
+      ],
+      "reason": "ständig 也可以形容頻繁重複但並不連續發生的事情，例如 ständig Verspätung haben。"
+    },
+    {
+      "word": "Station",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "車站",
+            "停靠站"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Stationen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "病房",
+            "病房單位"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Stationen"
+        }
+      ],
+      "reason": "交通上的停靠站與醫院裡照護病人的單位是不同用法。"
+    },
+    {
+      "word": "Station",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "transit station",
+      "reason": "station 單獨可指各種站點，transit station 對應第一義的交通停靠站。"
+    },
+    {
+      "word": "Statistik",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "統計資料"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Statistiken"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "統計學"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null
+        }
+      ],
+      "reason": "統計資料可以按報告或數據集計數，統計學作為學科通常無複數。"
+    },
+    {
+      "word": "Statistik",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "📊 也常表示一般圖表或簡報，統計資料本身也不一定是長條圖。"
+    },
+    {
+      "word": "Statistik",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "statistical data table",
+      "reason": "bar chart 只指長條圖這一種圖表，statistical data table 可明確呈現一組統計資料。"
+    },
+    {
+      "word": "stecken",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "插入",
+            "放進"
+          ],
+          "forms": {
+            "pres3": "steckt",
+            "pret": "steckte",
+            "perf": "hat gesteckt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "插著",
+            "卡在（某處）"
+          ],
+          "forms": {
+            "pres3": "steckt",
+            "pret": "steckte",
+            "perf": "hat gesteckt"
+          },
+          "note": "此狀態義的過去式也可作 stak。"
+        }
+      ],
+      "reason": "插入某物是及物動作，物品插著或卡住是狀態，而且只有狀態義有 stak 這個過去式變體。"
+    },
+    {
+      "word": "Stempel",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "印章"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Stempel"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "印記",
+            "郵戳"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Stempel"
+        }
+      ],
+      "reason": "蓋章用的工具與蓋在紙上或郵件上的印記是不同指涉。"
+    },
+    {
+      "word": "Stimme",
+      "path": "senses[1].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "一票（投票表決）"
+      ],
+      "reason": "Stimme 指投出的一票或表決權，「選票」容易被理解成用來投票的實體票紙。"
+    },
+    {
+      "word": "stinken",
+      "path": "senses[0].gov",
+      "type": "gov_wrong",
+      "severity": "medium",
+      "fix": "nach + Dat",
+      "reason": "表示聞起來有某種氣味時，stinken nach 的氣味來源用與格。"
+    },
+    {
+      "word": "Störung",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "打擾",
+            "干擾"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Störungen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "故障"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Störungen"
+        }
+      ],
+      "reason": "打擾是對人的活動造成干擾，故障是設備或服務失去正常功能。"
+    },
+    {
+      "word": "stoßen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "推",
+            "推撞（某人）"
+          ],
+          "forms": {
+            "pres3": "stößt",
+            "pret": "stieß",
+            "perf": "hat gestoßen"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "意外碰到",
+            "意外發現"
+          ],
+          "forms": {
+            "pres3": "stößt",
+            "pret": "stieß",
+            "perf": "ist gestoßen"
+          },
+          "gov": "auf + Akk"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "撞到（自己）",
+            "撞傷自己"
+          ],
+          "forms": {
+            "pres3": "stößt",
+            "pret": "stieß",
+            "perf": "hat gestoßen"
+          },
+          "refl": "akk",
+          "gov": "an + Dat"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "撞上（障礙物）"
+          ],
+          "forms": {
+            "pres3": "stößt",
+            "pret": "stieß",
+            "perf": "ist gestoßen"
+          },
+          "gov": "gegen + Akk"
+        }
+      ],
+      "reason": "推撞、撞傷自己與兩種帶方向補語的碰到義使用不同的搭配或完成式助動詞。"
+    },
+    {
+      "word": "Strafzettel",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "traffic violation ticket",
+      "reason": "parking ticket 只限違規停車，Strafzettel 也可指其他交通違規的罰單。"
+    },
+    {
+      "word": "Strom",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "電力",
+            "電"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "電流"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Ströme"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "大河",
+            "水流"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Ströme"
+        }
+      ],
+      "reason": "電力供應通常用不可數的 Strom，物理上的電流及具體水流則可用複數 Ströme。"
+    },
+    {
+      "word": "Studierende",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "大專院校學生"
+      ],
+      "reason": "Studierende 指正在高等教育機構就讀的人，「就讀者」也可能涵蓋一般中小學生。"
+    },
+    {
+      "word": "stumm",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "無法說話的",
+        "沉默不語的",
+        "無聲的",
+        "靜音的"
+      ],
+      "reason": "描述人時可指無法說話或保持沉默，描述聲音與設備時則可指無聲或靜音。"
+    },
+    {
+      "word": "stürzen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "跌倒",
+            "摔落"
+          ],
+          "forms": {
+            "pres3": "stürzt",
+            "pret": "stürzte",
+            "perf": "ist gestürzt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "推翻"
+          ],
+          "forms": {
+            "pres3": "stürzt",
+            "pret": "stürzte",
+            "perf": "hat gestürzt"
+          }
+        }
+      ],
+      "reason": "自行跌落用 sein，推翻政府或領導人是及物用法且完成式用 haben。"
+    },
+    {
+      "word": "Sucht",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "癮",
+        "成癮狀態"
+      ],
+      "reason": "這是狀態名詞，「上癮」也可指開始形成依賴的動作。"
+    },
+    {
+      "word": "Talent",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "才能",
+            "天賦"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Talente"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "有才華的人"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Talente"
+        }
+      ],
+      "reason": "天資是一種能力，有才華的人則是 Talente 在人才培育等語境中的指涉。"
+    },
+    {
+      "word": "tauchen",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "強調在水下活動也可用 hat getaucht。",
+      "reason": "潛入水中的位移常用 sein，強調一段時間從事潛水活動也可用 haben。"
+    },
+    {
+      "word": "tauchen",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "🤿 首先描繪潛水面鏡與呼吸管，容易被讀成裝備或只指浮潛。"
+    },
+    {
+      "word": "Tempo",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "速度",
+            "步調"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Tempos"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "樂曲速度"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Tempi"
+        }
+      ],
+      "reason": "音樂裡的 Tempo 指快慢而不是節奏型態，這個義項也有專用複數 Tempi。"
+    },
+    {
+      "word": "Tor",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "大門"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Tore"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "球門",
+            "進球"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Tore"
+        }
+      ],
+      "reason": "建物或城牆的大門和球場上的球門及進球是不同的常見用法。"
+    },
+    {
+      "word": "treiben",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "從事（活動）"
+          ],
+          "forms": {
+            "pres3": "treibt",
+            "pret": "trieb",
+            "perf": "hat getrieben"
+          },
+          "note": "Sport treiben：做運動。"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "驅動",
+            "驅趕"
+          ],
+          "forms": {
+            "pres3": "treibt",
+            "pret": "trieb",
+            "perf": "hat getrieben"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "漂流"
+          ],
+          "forms": {
+            "pres3": "treibt",
+            "pret": "trieb",
+            "perf": "ist getrieben"
+          }
+        }
+      ],
+      "reason": "從事活動與驅動事物意思不同，漂流義則通常用 sein 表示移動。"
+    },
+    {
+      "word": "treten",
+      "path": "senses[1].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "走進",
+        "踏入",
+        "踩到（某物）"
+      ],
+      "reason": "表示腳踏到地點或物品的方向用法也常用 ist，例如 auf einen Stein getreten sein。"
+    },
+    {
+      "word": "Tropfen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "液體的一滴"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Tropfen",
+          "note": "如 ein Tropfen Wasser（一滴水）。"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "滴劑"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Tropfen",
+          "note": "藥物用法常用複數。"
+        }
+      ],
+      "reason": "一滴液體是計量單位，滴劑則指用滴量給藥的製劑。"
+    },
+    {
+      "word": "Tropfen",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "single liquid droplet",
+      "reason": "water drop 只涵蓋水，Tropfen 也可以是一滴其他液體。"
+    },
+    {
+      "word": "überholen",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "超車",
+        "超越（對手）"
+      ],
+      "reason": "überholen 也常用在成績或排名超過對手的語境，不限於車輛。"
+    },
+    {
+      "word": "Übersetzer",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "筆譯人員"
+      ],
+      "reason": "Übersetzer 主要處理書面翻譯，口頭即時翻譯的職業通常稱 Dolmetscher。"
+    }
+  ]
+}
