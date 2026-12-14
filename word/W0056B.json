@@ -1,0 +1,324 @@
+{
+  "batch": "W0056",
+  "checked": 66,
+  "reviewed": [
+    "Westmächte",
+    "Westteil",
+    "Wetterextrem",
+    "Wettspiel",
+    "WG-Küche",
+    "widmen",
+    "wiederkommen",
+    "Wiedervereinigung",
+    "Windenergie",
+    "Winterspiele",
+    "Wirtschaftspolitik",
+    "Wirtsehepaar",
+    "wissenschaftlich",
+    "Wochenendhaus",
+    "wochenlang",
+    "Wochenstunden",
+    "wochentags",
+    "Wohl",
+    "Wohlbefinden",
+    "wohlfühlen",
+    "Wohnblock",
+    "Wohnfläche",
+    "Wohnungseinweihung",
+    "Wohnungsmangel",
+    "Wohnungsnot",
+    "Wohnungssuche",
+    "Wolldecke",
+    "woran",
+    "Wortbedeutung",
+    "Wortschatz",
+    "Wortspiel",
+    "wovor",
+    "Wundervolle",
+    "Wunschvorstellung",
+    "Würstchen-Kunde",
+    "Wurstsorte",
+    "Zauberei",
+    "Zeche",
+    "Zeitangabe",
+    "Zeitdruck",
+    "Zerstörung",
+    "ziehen lassen",
+    "Zielgruppe",
+    "Zielort",
+    "zielstrebig",
+    "Zirkuswagen",
+    "Zitat",
+    "Zoobesuch",
+    "zornig",
+    "zu guter Letzt",
+    "zufriedenstellen",
+    "Zuhören",
+    "Zukünftige",
+    "Zukunftsszenario",
+    "Zukunftsvision",
+    "zupacken",
+    "zurückdrehen",
+    "zurückkehren",
+    "Zusage",
+    "Zusammenleben",
+    "zusammenschließen",
+    "zusammenzählen",
+    "zuschicken",
+    "zweisprachig",
+    "zweite",
+    "zweiteilig"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Wettspiel",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "競賽",
+        "（體育）比賽"
+      ],
+      "reason": "Wettspiel 常指隊伍或選手之間的比賽，「競賽遊戲」容易讓人只想到遊戲活動。"
+    },
+    {
+      "word": "Windenergie",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": [
+        "風能"
+      ],
+      "reason": "Windenergie 指風所具有或提供的能量，「風力發電」特指利用風能來發電。"
+    },
+    {
+      "word": "Windenergie",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "wind turbine 指擷取風能的設備，詞條的意思是能源。"
+    },
+    {
+      "word": "Winterspiele",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "winter sports competition",
+      "reason": "Winterspiele 也可泛指冬季運動會，winter olympics 只對應其中的冬季奧運義。"
+    },
+    {
+      "word": "Wirtsehepaar",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "共同經營餐館或旅店的夫婦"
+      ],
+      "reason": "Wirt 可指餐館經營者或旅店主人，因此這對夫婦也可能經營住宿場所。"
+    },
+    {
+      "word": "wochenlang",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "持續好幾週的"
+      ],
+      "reason": "現有兩個中文說法都表示持續數週，合成一個就能表達時間長度。"
+    },
+    {
+      "word": "Wohnblock",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "公寓大樓",
+        "連成一體的公寓群"
+      ],
+      "reason": "Wohnblock 指成棟或成組的公寓建築，「公寓街區」容易讓人理解為整個街廓。"
+    },
+    {
+      "word": "woran",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "在什麼上面",
+        "跟什麼有關",
+        "是什麼原因"
+      ],
+      "reason": "woran 隨動詞搭配而有不同譯法，例如 Woran liegt es? 是在問原因。"
+    },
+    {
+      "word": "woran",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "用於 an 的事物問句，如 Woran denkst du?（你在想什麼？）。",
+      "reason": "補上一個常見的 an 搭配，可讓學習者理解 woran 為何不一定譯成位置。"
+    },
+    {
+      "word": "Wortschatz",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "一門語言或個人使用的詞彙"
+      ],
+      "reason": "Wortschatz 指詞彙集合，「字彙量」著重這個集合的大小。"
+    },
+    {
+      "word": "Wunschvorstellung",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "對理想狀況的想像",
+        "一廂情願的構想"
+      ],
+      "reason": "Wunschvorstellung 指按照個人願望想像的情況，語氣有時帶有不切實際的意思。"
+    },
+    {
+      "word": "Zauberei",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "魔法",
+            "巫術"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Zaubereien"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "魔術表演",
+            "戲法"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Zaubereien"
+        }
+      ],
+      "reason": "超自然的法術和舞台上以技巧表演的魔術是兩個常用意思。"
+    },
+    {
+      "word": "Zauberei",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "magic trick 指表演用戲法，詞條第一義所指的超自然魔法較抽象。"
+    },
+    {
+      "word": "Zeche",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "煤礦場"
+      ],
+      "reason": "煤礦場義通常指開採煤炭的場所，包含地面設施與地下礦坑。"
+    },
+    {
+      "word": "Zeche",
+      "path": "senses[1].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "die Zeche zahlen 可指結帳，也可比喻承擔後果或代價。",
+      "reason": "補上常見的搭配，可讓學習者同時認出餐館和比喻用法。"
+    },
+    {
+      "word": "Zeitangabe",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "時間資訊",
+        "（語法）時間狀語"
+      ],
+      "reason": "Zeitangabe 可指日期或時刻等資訊，也可指句中表達時間的成分。"
+    },
+    {
+      "word": "zielstrebig",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "一心朝目標努力的"
+      ],
+      "reason": "zielstrebig 強調行動朝明確的目標推進，「有毅力」沒有交代行動的方向。"
+    },
+    {
+      "word": "zupacken",
+      "path": "senses[0].zh",
+      "type": "mainland_term",
+      "severity": "medium",
+      "fix": [
+        "一把抓住",
+        "動手幫忙"
+      ],
+      "reason": "在台灣日常口語中，表示積極出力可說「動手幫忙」。"
+    },
+    {
+      "word": "Zusage",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "肯定答覆",
+        "承諾",
+        "錄取通知"
+      ],
+      "reason": "Zusage 是對請求、邀請或申請給出的肯定答覆，宜用名詞釋義並保留錄取情境。"
+    },
+    {
+      "word": "zusammenschließen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "聯合",
+            "合併"
+          ],
+          "forms": {
+            "pres3": "schließt zusammen",
+            "pret": "schloss zusammen",
+            "perf": "hat zusammengeschlossen"
+          },
+          "sep": "zusammen",
+          "refl": "akk"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "把（數個組織等）聯合起來",
+            "把（事物）連接起來"
+          ],
+          "forms": {
+            "pres3": "schließt zusammen",
+            "pret": "schloss zusammen",
+            "perf": "hat zusammengeschlossen"
+          },
+          "sep": "zusammen"
+        }
+      ],
+      "reason": "除了自發聯合的反身用法，也可及物使用，例如把幾個單位整合成一個組織。"
+    }
+  ]
+}

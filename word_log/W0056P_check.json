@@ -1,0 +1,301 @@
+{
+ "tool": "de_pcheck",
+ "ok": true,
+ "p_check_id": "1d2857a70fe016b6",
+ "round": "W0056",
+ "errors": [],
+ "warns": [
+  {
+   "rule": "W6a",
+   "word": "Zauberei",
+   "seq": 5537,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w001"
+  },
+  {
+   "rule": "W6a",
+   "word": "Zeche",
+   "seq": 5538,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w002"
+  },
+  {
+   "rule": "W6a",
+   "word": "ziehen lassen",
+   "seq": 5542,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w003"
+  },
+  {
+   "rule": "W8a",
+   "word": "zornig",
+   "seq": 5549,
+   "path": "emoji",
+   "msg": "😠 已被「wütend」用過（de_used_emoji.txt）",
+   "id": "w004",
+   "respond": false
+  },
+  {
+   "rule": "W6d",
+   "word": "zu guter Letzt",
+   "seq": 5550,
+   "path": "senses",
+   "msg": "hints.pos 的 adv. 沒有出現在任何義項",
+   "respond": true,
+   "id": "w005"
+  },
+  {
+   "rule": "W1",
+   "word": "Zukünftige",
+   "seq": 5553,
+   "path": "senses[1]",
+   "msg": "與 given 不同的欄位：gender、sg_only（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w006"
+  }
+ ],
+ "doubts": [
+  {
+   "id": "d001",
+   "word": "Wochenstunden",
+   "seq": 5516,
+   "path": "given.plural_only",
+   "given": true,
+   "suggest": false,
+   "respond": true,
+   "from": [
+    {
+     "by": "A",
+     "reason": "Duden 收有單數 die Wochenstunde（每週一小時課），複數 Wochenstunden，不是僅複數名詞",
+     "suggest": false
+    }
+   ]
+  }
+ ],
+ "issues": {
+  "counts": {
+   "applied": 20
+  },
+  "attention": []
+ },
+ "unsure": [
+  {
+   "word": "Wetterextrem",
+   "path": "senses[0].gender",
+   "reason": "給定為空，自補 n.（das Extrem）"
+  },
+  {
+   "word": "Wirtsehepaar",
+   "path": "senses[0].plural",
+   "reason": "給定為空，自補 n.、複數 Wirtsehepaare"
+  },
+  {
+   "word": "wissenschaftlich",
+   "path": "senses[0].comp",
+   "reason": "偶見比較級，視為不可比較填 null"
+  },
+  {
+   "word": "Würstchen-Kunde",
+   "path": "senses[0].zh",
+   "reason": "罕見的戲稱複合字，依 Kunde（知識）解為香腸知識"
+  }
+ ],
+ "hints_dropped": [],
+ "p_report": {
+  "tool": "de_check_word",
+  "rules_version": 2,
+  "round": "W0056",
+  "stage": "P",
+  "attempt": 1,
+  "expected": 66,
+  "got": 66,
+  "gate": "REPORT",
+  "counts": {
+   "ERROR": 0,
+   "WARN": 6,
+   "INFO": 9,
+   "respond": 5
+  },
+  "signature": "none",
+  "truncated": false,
+  "missing_ratio": 0.0,
+  "parse": {
+   "whole_ok": true,
+   "cut_tail": false,
+   "syntax_errors": 0
+  },
+  "errors": [],
+  "warns": [
+   {
+    "rule": "W6a",
+    "word": "Zauberei",
+    "seq": 5537,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Zeche",
+    "seq": 5538,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "ziehen lassen",
+    "seq": 5542,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W8a",
+    "word": "zornig",
+    "seq": 5549,
+    "path": "emoji",
+    "msg": "😠 已被「wütend」用過（de_used_emoji.txt）"
+   },
+   {
+    "rule": "W6d",
+    "word": "zu guter Letzt",
+    "seq": 5550,
+    "path": "senses",
+    "msg": "hints.pos 的 adv. 沒有出現在任何義項",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Zukünftige",
+    "seq": 5553,
+    "path": "senses[1]",
+    "msg": "與 given 不同的欄位：gender、sg_only（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   }
+  ],
+  "info": [
+   {
+    "rule": "I1",
+    "word": "Westmächte",
+    "seq": 5501,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「West」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Westteil",
+    "seq": 5502,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「West」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Wetterextrem",
+    "seq": 5503,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Extrem」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "WG-Küche",
+    "seq": 5505,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「WG」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Wohnblock",
+    "seq": 5521,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Block」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Wohnungssuche",
+    "seq": 5526,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Suche」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Würstchen-Kunde",
+    "seq": 5535,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Würstchen」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Wurstsorte",
+    "seq": 5536,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Sorte」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Zukunftsszenario",
+    "seq": 5554,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Szenario」不在字表"
+   }
+  ],
+  "doubts": [],
+  "pending": [],
+  "skipped": [
+   "S12、I3（回報檔，第 ② 段）"
+  ],
+  "stats": {
+   "entries": 66,
+   "error_entries": 0,
+   "senses_avg": 1.091,
+   "meanings_avg": 1.758,
+   "w3_nodata": 9,
+   "bands": [
+    {
+     "from": 1,
+     "to": 25,
+     "got": 25,
+     "errors": 0,
+     "warns": 0
+    },
+    {
+     "from": 26,
+     "to": 50,
+     "got": 25,
+     "errors": 0,
+     "warns": 5
+    },
+    {
+     "from": 51,
+     "to": 66,
+     "got": 16,
+     "errors": 0,
+     "warns": 1
+    }
+   ],
+   "by_rule": {
+    "I1": 9,
+    "W1": 1,
+    "W6a": 3,
+    "W6d": 1,
+    "W8a": 1
+   }
+  }
+ },
+ "signature": "none",
+ "f_preview": {
+  "counts": {
+   "ERROR": 0,
+   "WARN": 6,
+   "INFO": 9,
+   "respond": 5
+  },
+  "signature": "none"
+ }
+}
