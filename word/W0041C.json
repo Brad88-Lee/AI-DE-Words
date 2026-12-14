@@ -1,0 +1,403 @@
+{
+ "p_check_id": "3cea1fa452905c2c",
+ "decisions": [
+  {
+   "word": "ständig",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「不斷的」已涵蓋反覆發生，B 的修改反而拿掉了提示裡的「不斷的」"
+  },
+  {
+   "word": "Station",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "同意拆成交通站與病房兩個義項，但「病房單位」只是換個說法，改用 extra 寫精簡版"
+  },
+  {
+   "word": "Station",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "transit station 對應第一義的交通站，較 station 明確"
+  },
+  {
+   "word": "Statistik",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "統計學作為學科無複數，與統計資料的複數形態不同，可拆"
+  },
+  {
+   "word": "Statistik",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "apply",
+   "reason": "📊 也常指一般圖表，有第二種聯想，改為 null"
+  },
+  {
+   "word": "Statistik",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "統計資料不限長條圖，statistical data table 較貼切"
+  },
+  {
+   "word": "stecken",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "插入與插著意思相關、形態相同，依規則放同一義項；stak 已寫在 note"
+  },
+  {
+   "word": "Stempel",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "印章與蓋出的印記意思相關、形態相同，依規則放同一義項"
+  },
+  {
+   "word": "Stimme",
+   "path": "senses[1].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "台灣用語「選票」也指得到的票數（如拿到三萬張選票），B 的寫法較冗"
+  },
+  {
+   "word": "stinken",
+   "path": "senses[0].gov",
+   "type": "gov_wrong",
+   "action": "apply",
+   "reason": "stinken nach + Dat 是常見搭配，補上 gov 正確"
+  },
+  {
+   "word": "Störung",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "打擾與故障都是「干擾正常運作」，意思相關、形態相同，維持一個義項"
+  },
+  {
+   "word": "stoßen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "同意補 gegen + Akk 的義項，但「撞到（自己）」寫法奇怪且漏了提示的「碰撞」，改用 extra"
+  },
+  {
+   "word": "Strafzettel",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "Strafzettel 不限違規停車，traffic violation ticket 較準確"
+  },
+  {
+   "word": "Strom",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "把電與電流拆開、給電流 Ströme 對 B1 過細，A 的兩個義項已正確"
+  },
+  {
+   "word": "Studierende",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "B 的修改拿掉了提示的「大學生」「就讀者」"
+  },
+  {
+   "word": "stumm",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "補上「沉默不語的」較完整，四個意思都正確"
+  },
+  {
+   "word": "stürzen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "及物「推翻」用 hat gestürzt，完成式助動詞不同，依規則拆義項"
+  },
+  {
+   "word": "Sucht",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「上癮」是提示裡的詞，也可作名詞，不需改"
+  },
+  {
+   "word": "Talent",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "才能與有才華的人意思相關、形態相同，維持一個義項"
+  },
+  {
+   "word": "tauchen",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "apply",
+   "reason": "潛水義 hat getaucht 也可用，寫進 note 符合規則"
+  },
+  {
+   "word": "tauchen",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "apply",
+   "reason": "🤿 偏指浮潛裝備，有第二種聯想，改為 null"
+  },
+  {
+   "word": "Tempo",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "音樂速度複數 Tempi 與一般 Tempos 不同，可拆；也修掉「節奏」這個不準確的譯法"
+  },
+  {
+   "word": "Tor",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "大門與球門意思相關（都是門）、形態相同，維持一個義項"
+  },
+  {
+   "word": "treiben",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "從事活動與驅動意思無關，可拆；note 的 Sport treiben 有幫助"
+  },
+  {
+   "word": "treten",
+   "path": "senses[1].zh",
+   "type": "zh_missing",
+   "action": "skip",
+   "reason": "「踩到」和第一義的「踩」重複"
+  },
+  {
+   "word": "Tropfen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "一滴與滴劑意思相關、形態相同，「液體的一滴」也較怪"
+  },
+  {
+   "word": "Tropfen",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "skip",
+   "reason": "water drop 對應第一個意思「水滴」，可直接畫出"
+  },
+  {
+   "word": "überholen",
+   "path": "senses[0].zh",
+   "type": "zh_missing",
+   "action": "apply",
+   "reason": "超越對手是常見用法，補上正確"
+  },
+  {
+   "word": "Übersetzer",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「翻譯者」是提示用詞，B1 程度不需區分筆譯"
+  }
+ ],
+ "extra": [
+  {
+   "word": "Station",
+   "path": "senses",
+   "value": [
+    {
+     "pos": "n.",
+     "zh": [
+      "車站"
+     ],
+     "gender": [
+      "f"
+     ],
+     "plural": "Stationen"
+    },
+    {
+     "pos": "n.",
+     "zh": [
+      "病房"
+     ],
+     "gender": [
+      "f"
+     ],
+     "plural": "Stationen"
+    }
+   ],
+   "reason": "交通站與醫院病房意思無關，拆成兩個義項（取代 B 的版本）"
+  },
+  {
+   "word": "stoßen",
+   "path": "senses",
+   "value": [
+    {
+     "pos": "v.",
+     "zh": [
+      "撞",
+      "推"
+     ],
+     "forms": {
+      "pres3": "stößt",
+      "pret": "stieß",
+      "perf": "hat gestoßen"
+     }
+    },
+    {
+     "pos": "v.",
+     "zh": [
+      "意外碰到",
+      "意外發現"
+     ],
+     "forms": {
+      "pres3": "stößt",
+      "pret": "stieß",
+      "perf": "ist gestoßen"
+     },
+     "gov": "auf + Akk"
+    },
+    {
+     "pos": "v.",
+     "zh": [
+      "碰撞",
+      "撞傷自己"
+     ],
+     "forms": {
+      "pres3": "stößt",
+      "pret": "stieß",
+      "perf": "hat gestoßen"
+     },
+     "refl": "akk",
+     "gov": "an + Dat"
+    },
+    {
+     "pos": "v.",
+     "zh": [
+      "撞上（障礙物）"
+     ],
+     "forms": {
+      "pres3": "stößt",
+      "pret": "stieß",
+      "perf": "ist gestoßen"
+     },
+     "gov": "gegen + Akk"
+    }
+   ],
+   "reason": "保留 A 的義項並採用 B 的 auf 義與 gegen 義"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": [
+  {
+   "id": "w001",
+   "view": "accept",
+   "reason": "「啟動」是及物用法，完成式用 hat，依規則拆義項"
+  },
+  {
+   "id": "w002",
+   "view": "fix",
+   "reason": "已用 extra 改寫 Station 的義項（車站／病房）"
+  },
+  {
+   "id": "w003",
+   "view": "accept",
+   "reason": "統計學作為學科沒有複數，與統計資料形態不同"
+  },
+  {
+   "id": "w004",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w005",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w006",
+   "view": "accept",
+   "reason": "das Steuer（方向盤）複數是 Steuer，與 die Steuer（稅）不同"
+  },
+  {
+   "id": "w007",
+   "view": "accept",
+   "reason": "聲音與選票意思無關，依規則拆義項"
+  },
+  {
+   "id": "w008",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w009",
+   "view": "accept",
+   "reason": "auf + Akk 的「意外碰到」用 ist gestoßen，助動詞不同"
+  },
+  {
+   "id": "w010",
+   "view": "accept",
+   "reason": "gegen + Akk 的「撞上」用 ist gestoßen，助動詞不同"
+  },
+  {
+   "id": "w011",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的兩個義項"
+  },
+  {
+   "id": "w012",
+   "view": "accept",
+   "reason": "及物「推翻」用 hat gestürzt，助動詞不同"
+  },
+  {
+   "id": "w013",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w015",
+   "view": "accept",
+   "reason": "及物「浸入」用 hat getaucht，助動詞不同"
+  },
+  {
+   "id": "w016",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w018",
+   "view": "accept",
+   "reason": "從事活動與驅動意思無關"
+  },
+  {
+   "id": "w019",
+   "view": "accept",
+   "reason": "「漂流」用 ist getrieben，助動詞不同"
+  },
+  {
+   "id": "w020",
+   "view": "accept",
+   "reason": "「走進」是移動，用 ist getreten"
+  },
+  {
+   "id": "w021",
+   "view": "accept",
+   "reason": "不及物「變乾」用 ist getrocknet"
+  },
+  {
+   "id": "w022",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w023",
+   "view": "accept",
+   "reason": "超車與整修意思無關"
+  }
+ ]
+}
