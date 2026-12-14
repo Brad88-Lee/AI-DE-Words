@@ -1,0 +1,786 @@
+{
+  "batch": "W0035",
+  "checked": 100,
+  "reviewed": [
+    "erfordern",
+    "erfüllen",
+    "erhöhen",
+    "Erhöhung",
+    "erholen",
+    "erkälten",
+    "Erkältung",
+    "Erklärung",
+    "erkundigen",
+    "erledigen",
+    "erleichtern",
+    "ernähren",
+    "ernst",
+    "ernsthaft",
+    "Ernte",
+    "Eröffnung",
+    "Ersatz",
+    "erschöpft",
+    "erschrecken",
+    "ersetzen",
+    "erste",
+    "erstellen",
+    "erwachsen",
+    "erwarten",
+    "Erzählung",
+    "erziehen",
+    "Erziehung",
+    "Etage",
+    "etwas gefallen lassen",
+    "eventuell",
+    "ewig",
+    "extra",
+    "Fachleute",
+    "Fachmann",
+    "Fahrbahn",
+    "fair",
+    "Faktor",
+    "fällig",
+    "falls",
+    "fangen",
+    "Fantasie",
+    "fassen",
+    "faulenzen",
+    "Feierabend",
+    "Feiertag",
+    "Ferien-",
+    "festhalten",
+    "festlegen",
+    "festnehmen",
+    "Festplatte",
+    "festsetzen",
+    "feststehen",
+    "feststellen",
+    "finanziell",
+    "finanzieren",
+    "flach",
+    "Fläche",
+    "Fleck",
+    "fliehen",
+    "fließen",
+    "fließend",
+    "Flöte",
+    "Flucht",
+    "Flüssigkeit",
+    "folgen",
+    "folgend",
+    "fordern",
+    "fördern",
+    "Forderung",
+    "Förderung",
+    "Forschung",
+    "Fortbildung",
+    "Fortschritt",
+    "fortsetzen",
+    "Fortsetzung",
+    "Fotograf",
+    "Fotografie",
+    "frech",
+    "Freiheit",
+    "Fremdsprache",
+    "fressen",
+    "Freude",
+    "Freundschaft",
+    "Frieden",
+    "frieren",
+    "Frist",
+    "Frisur",
+    "Frucht",
+    "führen",
+    "Fundbüro",
+    "fürchten",
+    "Fußgängerzone",
+    "füttern",
+    "Galerie",
+    "Gang",
+    "Garantie",
+    "garantieren",
+    "Garderobe",
+    "Gas",
+    "Gebäck"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "erfordern",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "需要",
+        "必須具備"
+      ],
+      "reason": "erfordern 表示情況需要某事或具備某個條件，「要求」也可能被理解為某人向他人提出要求。"
+    },
+    {
+      "word": "Erhöhung",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "提高",
+        "調升"
+      ],
+      "reason": "Erhöhung 可指價格、薪資等多種事物的調升，只有薪資語境下才有加薪的意思。"
+    },
+    {
+      "word": "Erhöhung",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "薪資相關語境可指加薪，如 eine Erhöhung des Gehalts。",
+      "reason": "補上薪資搭配可交代輪次提示裡的「加薪」是在什麼條件下成立。"
+    },
+    {
+      "word": "erkälten",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "sneezing 指打噴嚏，不能呈現感染感冒或著涼的過程。"
+    },
+    {
+      "word": "Erkältung",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "common cold symptoms",
+      "reason": "sneezing 只描述打噴嚏，也可能出現在過敏等其他情況。"
+    },
+    {
+      "word": "Erkältung",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "🤧 也常表示過敏或任何打噴嚏的情況。"
+    },
+    {
+      "word": "Erklärung",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "說明",
+            "解釋"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Erklärungen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "聲明",
+            "申報書"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Erklärungen"
+        }
+      ],
+      "reason": "說明原因或含意與正式對外作出聲明或提交申報是不同的用法。"
+    },
+    {
+      "word": "erleichtern",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "使更容易",
+        "使輕鬆",
+        "減輕"
+      ],
+      "reason": "etwas erleichtern 常指讓某件工作或程序更容易完成。"
+    },
+    {
+      "word": "ernähren",
+      "path": "senses[1].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "以（某物）為食",
+        "攝取養分"
+      ],
+      "reason": "sich von etwas ernähren 常用來說以某種食物維生，「飲食」單獨使用時指涉較不清楚。"
+    },
+    {
+      "word": "erste",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "第一"
+      ],
+      "reason": "「第一」本身就是自然的中文序數形式，不必加上「的」。"
+    },
+    {
+      "word": "ewig",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "永遠的",
+        "漫長的（口語）"
+      ],
+      "reason": "「很久」是狀語或時間長度，形容詞義可用「漫長的」表示口語上的誇飾。"
+    },
+    {
+      "word": "Fahrbahn",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "車行道（供車輛行駛的道路部分）"
+      ],
+      "reason": "Fahrbahn 可包括一條或多條供車輛行駛的車道，單一標線車道更精確的說法是 Fahrstreifen。"
+    },
+    {
+      "word": "Fahrbahn",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "medium",
+      "fix": "road carriageway",
+      "reason": "road lane 指單一車道，carriageway 可以呈現整個車行道路面。"
+    },
+    {
+      "word": "Faktor",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "因素"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Faktoren"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "因數",
+            "係數"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Faktoren"
+        }
+      ],
+      "reason": "造成結果的因素與數學上相乘的因數或係數是不同用法。"
+    },
+    {
+      "word": "Fantasie",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "想像力"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null,
+          "note": "亦作 Phantasie。"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "幻想"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Fantasien",
+          "note": "亦作 Phantasie，複數 Phantasien。"
+        }
+      ],
+      "reason": "想像能力通常作不可數概念，個別幻想則可數。"
+    },
+    {
+      "word": "fassen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "抓住"
+          ],
+          "forms": {
+            "pres3": "fasst",
+            "pret": "fasste",
+            "perf": "hat gefasst"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "下（決心）"
+          ],
+          "forms": {
+            "pres3": "fasst",
+            "pret": "fasste",
+            "perf": "hat gefasst"
+          },
+          "note": "einen Entschluss fassen：下定決心。"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "容納"
+          ],
+          "forms": {
+            "pres3": "fasst",
+            "pret": "fasste",
+            "perf": "hat gefasst"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "鎮定下來"
+          ],
+          "forms": {
+            "pres3": "fasst",
+            "pret": "fasste",
+            "perf": "hat gefasst"
+          },
+          "refl": "akk"
+        }
+      ],
+      "reason": "抓取、下決心、容納及反身的鎮定下來是不同用法。"
+    },
+    {
+      "word": "Feierabend",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "字面：慶祝＋晚上。Feierabend machen：結束當天的工作。",
+      "reason": "原附註只列字面成分，補上常用搭配可澄清這個詞與結束工作有關。"
+    },
+    {
+      "word": "Feiertag",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "節日",
+        "國定假日"
+      ],
+      "reason": "Feiertag 指法定或宗教節日，普通週末或個人的休假日不一定是 Feiertag。"
+    },
+    {
+      "word": "festhalten",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "抓緊",
+            "固定"
+          ],
+          "forms": {
+            "pres3": "hält fest",
+            "pret": "hielt fest",
+            "perf": "hat festgehalten"
+          },
+          "sep": "fest"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "記錄"
+          ],
+          "forms": {
+            "pres3": "hält fest",
+            "pret": "hielt fest",
+            "perf": "hat festgehalten"
+          },
+          "sep": "fest"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "抓牢（使自己不動）"
+          ],
+          "forms": {
+            "pres3": "hält fest",
+            "pret": "hielt fest",
+            "perf": "hat festgehalten"
+          },
+          "sep": "fest",
+          "refl": "akk",
+          "gov": "an + Dat"
+        }
+      ],
+      "reason": "抓緊物品與記錄內容是不同用法，抓牢欄杆等以固定自己常用反身形式。"
+    },
+    {
+      "word": "festsetzen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "訂定",
+            "確定"
+          ],
+          "forms": {
+            "pres3": "setzt fest",
+            "pret": "setzte fest",
+            "perf": "hat festgesetzt"
+          },
+          "sep": "fest"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "拘留"
+          ],
+          "forms": {
+            "pres3": "setzt fest",
+            "pret": "setzte fest",
+            "perf": "hat festgesetzt"
+          },
+          "sep": "fest"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "附著",
+            "積下來"
+          ],
+          "forms": {
+            "pres3": "setzt fest",
+            "pret": "setzte fest",
+            "perf": "hat festgesetzt"
+          },
+          "sep": "fest",
+          "refl": "akk"
+        }
+      ],
+      "reason": "訂定數額或時間、拘留人員和灰塵等自行附著是不同用法。"
+    },
+    {
+      "word": "feststehen",
+      "path": "given.forms.perf",
+      "type": "given_doubt",
+      "severity": "medium",
+      "fix": "hat festgestanden",
+      "reason": "德國多用 hat festgestanden，鎖定的 ist festgestanden 是南德、奧地利及瑞士常見的變體。"
+    },
+    {
+      "word": "Fläche",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "面積",
+        "表面",
+        "場地"
+      ],
+      "reason": "Fläche 也常指供某種用途使用的一片區域，如 freie Fläche 指空地或空出來的區域。"
+    },
+    {
+      "word": "fließend",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "流利的",
+            "流暢的"
+          ],
+          "comp": "fließender",
+          "sup": "am fließendsten"
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "流動的"
+          ],
+          "comp": null,
+          "sup": null
+        }
+      ],
+      "reason": "形容語言是否流利可以比較程度，例如 fließender sprechen，流動的水則是另一種用法。"
+    },
+    {
+      "word": "folgen",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "跟隨",
+        "接著發生",
+        "遵循（建議或指示）"
+      ],
+      "reason": "einem Rat folgen 是很常見的搭配，意思是採納或遵循建議。"
+    },
+    {
+      "word": "Forderung",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "要求",
+            "訴求"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Forderungen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "債權",
+            "應收款項"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Forderungen"
+        }
+      ],
+      "reason": "催收或會計語境的 Forderung 指有權收取的款項，與一般提出要求的用法不同。"
+    },
+    {
+      "word": "Forderung",
+      "path": "topics",
+      "type": "topics_bad",
+      "severity": "low",
+      "fix": [
+        "社會與法律",
+        "金融與會計"
+      ],
+      "reason": "Forderung 也有應收款項或債權的會計義。"
+    },
+    {
+      "word": "Förderung",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "資助",
+            "補助"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Förderungen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "促進",
+            "扶植"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null
+        }
+      ],
+      "reason": "提供金錢補助與透過其他方式促進發展都是 Förderung 的常見意思。"
+    },
+    {
+      "word": "Fotografie",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "攝影"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "照片"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Fotografien"
+        }
+      ],
+      "reason": "攝影作為技術或藝術通常不使用複數，照片則是可數的成品。"
+    },
+    {
+      "word": "fressen",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "用在人身上時通常帶有粗魯或貶義的語氣。",
+      "reason": "補充人作主詞時的語用限制，可避免學習者把 fressen 當成中性的 essen 使用。"
+    },
+    {
+      "word": "Frieden",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "和平是抽象概念，☮️ 表示和平的象徵而非可直接呈現的具體事物。"
+    },
+    {
+      "word": "frieren",
+      "path": "topics",
+      "type": "topics_bad",
+      "severity": "low",
+      "fix": [
+        "健康與身體",
+        "天氣與環境"
+      ],
+      "reason": "第一義是身體感到冷，氣溫與結冰則是相關的次要主題。"
+    },
+    {
+      "word": "führen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "帶領",
+            "管理",
+            "經營"
+          ],
+          "forms": {
+            "pres3": "führt",
+            "pret": "führte",
+            "perf": "hat geführt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "領先"
+          ],
+          "forms": {
+            "pres3": "führt",
+            "pret": "führte",
+            "perf": "hat geführt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "通往",
+            "導致"
+          ],
+          "forms": {
+            "pres3": "führt",
+            "pret": "führte",
+            "perf": "hat geführt"
+          },
+          "gov": "zu + Dat"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "進行（談話或協商）"
+          ],
+          "forms": {
+            "pres3": "führt",
+            "pret": "führte",
+            "perf": "hat geführt"
+          }
+        }
+      ],
+      "reason": "帶領或管理、在競賽中領先、通向地點或結果，以及進行談話是不同用法。"
+    },
+    {
+      "word": "Gang",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "走廊",
+            "通道"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Gänge"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "檔位"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Gänge"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "一道菜"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Gänge"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "走一趟",
+            "步行前往"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Gänge",
+          "note": "der Gang zum Arzt：去看一趟醫生。"
+        }
+      ],
+      "reason": "前三義的拆分合理，但 Gang 也可指為了特定目的步行前往某處的行程。"
+    }
+  ]
+}
