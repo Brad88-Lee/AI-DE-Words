@@ -1,0 +1,28 @@
+{"p_check_id":"fcfd60f979d2632b",
+ "decisions":[
+  {"word":"Heidekraut","path":"senses[0].zh","type":"zh_unclear","action":"apply","reason":"同意：Heidekraut 指帚石楠整株植物，「帚石楠」比「石南花」準確"},
+  {"word":"Heidschnucke","path":"senses[0].note","type":"note_bad","action":"apply","reason":"同意：Heidschnucke 是一類品種，也不限於呂內堡荒原"},
+  {"word":"Heizen","path":"senses[0].zh","type":"zh_missing","action":"skip","reason":"A 的「取暖、開暖氣」已涵蓋房屋供暖的意思，「供暖」在台灣較少用"},
+  {"word":"herausfordern","path":"senses[0].zh","type":"zh_missing","action":"apply","reason":"同意：補上「考驗（某人的能力）」的用法"},
+  {"word":"hinstellen","path":"senses","type":"sense_structure","action":"skip","reason":"「說成」與「放置」形態相同、意思相關，不另拆義項；改用 extra 保留 A 的結構並補 als 的說明"},
+  {"word":"hochfahren","path":"senses","type":"sense_structure","action":"skip","reason":"B 的後三個義項形態完全相同（都是 ist），應合併；改用 extra 寫合併後的義項陣列"},
+  {"word":"Höhenmeter","path":"senses[0].zh","type":"zh_unclear","action":"apply","reason":"同意：Höhenmeter 主要指以公尺計的高差或爬升，「海拔公尺」容易誤解"},
+  {"word":"Hüttenwirt","path":"senses[0].zh","type":"zh_unclear","action":"apply","reason":"同意：Hüttenwirt 是經營山屋的人"},
+  {"word":"igitt","path":"emoji","type":"emoji_bad","action":"apply","reason":"同意：🤢 另有想吐的聯想，依規則填 null"},
+  {"word":"Illustrierte","path":"senses[0].zh","type":"zh_unclear","action":"skip","reason":"「畫報」就是 Illustrierte 的標準譯名，B 的改法刪掉它反而變差"},
+  {"word":"Jahresabschluss","path":"senses[0].zh","type":"zh_wrong","action":"apply","reason":"同意：財會用語指年度決算與年度財務報表，「年終」不準確"},
+  {"word":"juhu","path":"senses[0].zh","type":"zh_wrong","action":"skip","reason":"Duden 的 juhu 也列了向遠處的人呼喚的用法（Zuruf），A 的兩個意思都對"},
+  {"word":"Kenntnis","path":"senses","type":"sense_structure","action":"apply","reason":"同意：「知悉」義只用單數並搭配 von，形態不同可拆義項；第一個義項仍符合 given"},
+  {"word":"Kernenergie","path":"image_query","type":"image_query_bad","action":"apply","reason":"同意：核能是抽象的能源，核電廠是另一個東西，填 null"},
+  {"word":"Klatsch","path":"senses[0].zh","type":"zh_unclear","action":"skip","reason":"Klatsch 也有閒聊的意思（Kaffeeklatsch），B 的「流言蜚語」只是「八卦」的同義詞"},
+  {"word":"Klettertour","path":"image_query","type":"image_query_bad","action":"skip","reason":"mountain climbing 能畫出攀登行程的主體，climbing trip 沒有更好"}],
+ "extra":[
+  {"word":"hinstellen","path":"senses","value":[{"pos":"v.","zh":["放置（到某處）","把（某人或某事）說成"],"forms":{"pres3":"stellt hin","pret":"stellte hin","perf":"hat hingestellt"},"sep":"hin","note":"「說成」常用 als，例：jemanden als Lügner hinstellen。"},{"pos":"v.","zh":["站到（某處）"],"forms":{"pres3":"stellt hin","pret":"stellte hin","perf":"hat hingestellt"},"sep":"hin","refl":"akk"}],"reason":"保留 A 的兩個義項（回應 w001），補上「說成」搭配 als 的說明"},
+  {"word":"hochfahren","path":"senses","value":[{"pos":"v.","zh":["開機（電腦等）","提高（產量等）"],"forms":{"pres3":"fährt hoch","pret":"fuhr hoch","perf":"hat hochgefahren"},"sep":"hoch"},{"pos":"v.","zh":["開車上去","（電腦等）啟動","猛然起身"],"forms":{"pres3":"fährt hoch","pret":"fuhr hoch","perf":"ist hochgefahren"},"sep":"hoch"}],"reason":"採用 B 補的「（電腦等）啟動」，但 ist 的義項形態相同，合併成一個（回應 w002、w003）"}],
+ "doubt_views":[
+  {"id":"d001","view":"agree","reason":"Duden 列的複數是 Industriekaufleute，-kaufmänner 很少用"}],
+ "warn_views":[
+  {"id":"w001","view":"fix","reason":"skip B 的拆分，用 extra 保留 A 的兩個義項"},
+  {"id":"w002","view":"fix","reason":"用 extra 把 ist 的義項合併成一個"},
+  {"id":"w003","view":"fix","reason":"同 w002，已合併"},
+  {"id":"w004","view":"accept","reason":"「知悉」義只用單數，plural 是 null，屬於形態不同可以拆的義項；given 由第一個義項符合"}]}
