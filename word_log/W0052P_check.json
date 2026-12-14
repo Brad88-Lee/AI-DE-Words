@@ -1,0 +1,376 @@
+{
+ "tool": "de_pcheck",
+ "ok": true,
+ "p_check_id": "96cb44c0f2246a31",
+ "round": "W0052",
+ "errors": [],
+ "warns": [
+  {
+   "rule": "W6a",
+   "word": "platt",
+   "seq": 5107,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w001"
+  },
+  {
+   "rule": "W6a",
+   "word": "platt",
+   "seq": 5107,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w002"
+  },
+  {
+   "rule": "W6a",
+   "word": "Praxiszeit",
+   "seq": 5113,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w003"
+  },
+  {
+   "rule": "W6a",
+   "word": "Probe",
+   "seq": 5117,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w004"
+  },
+  {
+   "rule": "W6a",
+   "word": "Probe",
+   "seq": 5117,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w005"
+  },
+  {
+   "rule": "W6a",
+   "word": "Profil",
+   "seq": 5119,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w006"
+  },
+  {
+   "rule": "W6a",
+   "word": "Profil",
+   "seq": 5119,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w007"
+  },
+  {
+   "rule": "W6a",
+   "word": "Radiosender",
+   "seq": 5132,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w008"
+  },
+  {
+   "rule": "W8b",
+   "word": "Russland",
+   "seq": 5177,
+   "path": "emoji",
+   "msg": "國旗 🇷🇺 用在不是國名的字",
+   "id": "w009",
+   "respond": false
+  },
+  {
+   "rule": "W8a",
+   "word": "salzen",
+   "seq": 5178,
+   "path": "emoji",
+   "msg": "🧂 已被「Salz」用過（de_used_emoji.txt）",
+   "id": "w010",
+   "respond": false
+  },
+  {
+   "rule": "W1",
+   "word": "Schöne",
+   "seq": 5195,
+   "path": "senses[1]",
+   "msg": "與 given 不同的欄位：gender（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w011"
+  }
+ ],
+ "doubts": [],
+ "issues": {
+  "counts": {
+   "applied": 15,
+   "uncertain": 1
+  },
+  "attention": []
+ },
+ "unsure": [
+  {
+   "word": "rückfragen",
+   "path": "senses[0].forms.pres3",
+   "reason": "rückfragen 多只用不定式與分詞，變位形式少見"
+  },
+  {
+   "word": "Scherben-Dienst",
+   "path": "senses[0].zh",
+   "reason": "非常見詞，依字面推測為清掃碎片的值勤"
+  },
+  {
+   "word": "Praxiszeit",
+   "path": "senses[0].zh",
+   "reason": "可指實習期間或診所看診時間，依教材語境推測"
+  },
+  {
+   "word": "Radiointerview",
+   "path": "senses[0].gender",
+   "reason": "given 為空，依 das Interview 推定中性"
+  }
+ ],
+ "hints_dropped": [],
+ "p_report": {
+  "tool": "de_check_word",
+  "rules_version": 2,
+  "round": "W0052",
+  "stage": "P",
+  "attempt": 1,
+  "expected": 100,
+  "got": 100,
+  "gate": "REPORT",
+  "counts": {
+   "ERROR": 0,
+   "WARN": 11,
+   "INFO": 9,
+   "respond": 9
+  },
+  "signature": "none",
+  "truncated": false,
+  "missing_ratio": 0.0,
+  "parse": {
+   "whole_ok": true,
+   "cut_tail": false,
+   "syntax_errors": 0
+  },
+  "errors": [],
+  "warns": [
+   {
+    "rule": "W6a",
+    "word": "platt",
+    "seq": 5107,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "platt",
+    "seq": 5107,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Praxiszeit",
+    "seq": 5113,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Probe",
+    "seq": 5117,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Probe",
+    "seq": 5117,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Profil",
+    "seq": 5119,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Profil",
+    "seq": 5119,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Radiosender",
+    "seq": 5132,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W8b",
+    "word": "Russland",
+    "seq": 5177,
+    "path": "emoji",
+    "msg": "國旗 🇷🇺 用在不是國名的字"
+   },
+   {
+    "rule": "W8a",
+    "word": "salzen",
+    "seq": 5178,
+    "path": "emoji",
+    "msg": "🧂 已被「Salz」用過（de_used_emoji.txt）"
+   },
+   {
+    "rule": "W1",
+    "word": "Schöne",
+    "seq": 5195,
+    "path": "senses[1]",
+    "msg": "與 given 不同的欄位：gender（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   }
+  ],
+  "info": [
+   {
+    "rule": "I1",
+    "word": "Planungsphase",
+    "seq": 5106,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Phase」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Politikverdrossenheit",
+    "seq": 5109,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Verdrossenheit」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Regime-Gegner",
+    "seq": 5154,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Regime」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Reisebekanntschaft",
+    "seq": 5160,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Bekanntschaft」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "riesengroß",
+    "seq": 5168,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Riese」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Rollstuhlfahrer",
+    "seq": 5171,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Rollstuhl」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Scherben-Dienst",
+    "seq": 5184,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Scherbe」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Schichtarbeit",
+    "seq": 5185,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Schicht」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Schneiderwerkstatt",
+    "seq": 5193,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Schneider」不在字表"
+   }
+  ],
+  "doubts": [],
+  "pending": [],
+  "skipped": [
+   "S12、I3（回報檔，第 ② 段）"
+  ],
+  "stats": {
+   "entries": 100,
+   "error_entries": 0,
+   "senses_avg": 1.11,
+   "meanings_avg": 1.53,
+   "w3_nodata": 3,
+   "bands": [
+    {
+     "from": 1,
+     "to": 25,
+     "got": 25,
+     "errors": 0,
+     "warns": 7
+    },
+    {
+     "from": 26,
+     "to": 50,
+     "got": 25,
+     "errors": 0,
+     "warns": 1
+    },
+    {
+     "from": 51,
+     "to": 75,
+     "got": 25,
+     "errors": 0,
+     "warns": 0
+    },
+    {
+     "from": 76,
+     "to": 100,
+     "got": 25,
+     "errors": 0,
+     "warns": 3
+    }
+   ],
+   "by_rule": {
+    "I1": 9,
+    "W1": 1,
+    "W6a": 8,
+    "W8a": 1,
+    "W8b": 1
+   }
+  }
+ },
+ "signature": "none",
+ "f_preview": {
+  "counts": {
+   "ERROR": 0,
+   "WARN": 11,
+   "INFO": 9,
+   "respond": 9
+  },
+  "signature": "none"
+ }
+}

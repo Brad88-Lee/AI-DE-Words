@@ -1,0 +1,431 @@
+{
+  "batch": "W0052",
+  "checked": 100,
+  "reviewed": [
+    "Pflegeroboter",
+    "Pfütze",
+    "Physiklehrer",
+    "Pinsel",
+    "Pkw",
+    "Planungsphase",
+    "platt",
+    "Pole",
+    "Politikverdrossenheit",
+    "polnischsprachig",
+    "Praktikumsbericht",
+    "Präsident",
+    "Praxiszeit",
+    "Pressekonferenz",
+    "Pressemeldung",
+    "Privatleben",
+    "Probe",
+    "Problemstellung",
+    "Profil",
+    "profitieren",
+    "Programmieren",
+    "Projektgruppe",
+    "Proviant",
+    "Psychologe",
+    "psychologisch",
+    "Psychotest",
+    "Pünktlichkeit",
+    "Quizfrage",
+    "Radiobeitrag",
+    "Radiodiskussion",
+    "Radiointerview",
+    "Radiosender",
+    "Radstrecke",
+    "Radverkehr",
+    "Radweg",
+    "rasch",
+    "Rast",
+    "Rätselheft",
+    "Rauchen",
+    "Rauchverbot",
+    "Raumschiff",
+    "rausgehen",
+    "rechen",
+    "Rechnungsprüfung",
+    "Rechnungswesen",
+    "Rechtsanwalt",
+    "Redakteur",
+    "Redemittel",
+    "Redemittel-Kärtchen",
+    "Regenjacke",
+    "Regenwasser",
+    "regieren",
+    "Regierung",
+    "Regime-Gegner",
+    "Reich",
+    "Reifendruck",
+    "Reihenhaus",
+    "reihum",
+    "reinkommen",
+    "Reisebekanntschaft",
+    "Reisemagazin",
+    "reißen",
+    "Reklamation",
+    "Repolitisierung",
+    "Republik",
+    "Ressource",
+    "Resultat",
+    "riesengroß",
+    "Rinderbraten",
+    "Roboter",
+    "Rollstuhlfahrer",
+    "Route",
+    "rückfragen",
+    "Ruhm",
+    "ruiniert",
+    "russisch",
+    "Russland",
+    "salzen",
+    "samstags",
+    "Samstagskurs",
+    "Sauerstoff",
+    "saugen",
+    "Schaf",
+    "Scherben-Dienst",
+    "Schichtarbeit",
+    "schieflaufen",
+    "Schlafplatz",
+    "Schlafsack",
+    "schleppen",
+    "Schminke",
+    "Schmuckstück",
+    "Schnarcher",
+    "Schneiderwerkstatt",
+    "schnellstmöglich",
+    "Schöne",
+    "Schoß",
+    "Schreibmaschine",
+    "Schreibtischstuhl",
+    "schüchtern",
+    "schuldlos"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Pfütze",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "地上的一小灘積水"
+      ],
+      "reason": "Pfütze 指地面上的一小灘水，「水坑」有時會讓人以為地面有明顯的坑洞。"
+    },
+    {
+      "word": "platt",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "扁平的",
+            "（輪胎）洩氣的"
+          ],
+          "comp": "platter",
+          "sup": "am plattesten",
+          "note": "例：ein platter Reifen 指洩了氣的輪胎。"
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "累垮的",
+            "驚呆的"
+          ],
+          "comp": "platter",
+          "sup": "am plattesten",
+          "note": "兩個意思都常見於口語的 platt sein。"
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "平淡乏味的",
+            "陳腔濫調的"
+          ],
+          "comp": "platter",
+          "sup": "am plattesten",
+          "note": "例：ein platter Witz 指無聊、老套的笑話。"
+        }
+      ],
+      "reason": "形容形狀、人的疲累或驚訝，以及笑話老套是不同的用法，其中疲累是常見口語義。"
+    },
+    {
+      "word": "polnischsprachig",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "說波蘭語的",
+        "以波蘭語撰寫或呈現的"
+      ],
+      "reason": "形容刊物或節目時，polnischsprachig 說明使用波蘭語，這個形容詞本身沒有「主要」的意思。"
+    },
+    {
+      "word": "Praxiszeit",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "實務訓練期間",
+            "實習期間"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Praxiszeiten",
+          "parts": [
+            "Praxis",
+            "Zeit"
+          ],
+          "parts_form": [
+            "Praxis",
+            "zeit"
+          ]
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "診所的開診時間"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Praxiszeiten",
+          "parts": [
+            "Praxis",
+            "Zeit"
+          ],
+          "parts_form": [
+            "Praxis",
+            "zeit"
+          ]
+        }
+      ],
+      "reason": "Praxis 可指實務訓練或診所，相應的 Praxiszeit 是兩種不同的時間概念。"
+    },
+    {
+      "word": "Probe",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "樣本",
+            "試用品"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Proben"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "測試",
+            "試驗"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Proben"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "排練"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Proben"
+        }
+      ],
+      "reason": "用來檢驗的樣本、進行的測試與演出前的排練各有固定搭配，宜分列。"
+    },
+    {
+      "word": "Profil",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "個人資料",
+            "個人檔案"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Profile"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "側面輪廓",
+            "剖面輪廓"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Profile"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "胎紋",
+            "鞋底紋路"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Profile"
+        }
+      ],
+      "reason": "個人檔案、物體輪廓與輪胎或鞋底紋路是不同的常用義。"
+    },
+    {
+      "word": "Proviant",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "旅途的飲食補給"
+      ],
+      "reason": "Proviant 可包含旅途中攜帶的食物與飲料，「乾糧」容易讓人只想到乾燥耐放的食物。"
+    },
+    {
+      "word": "Radiosender",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "廣播電台"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Radiosender",
+          "parts": [
+            "Radio",
+            "Sender"
+          ],
+          "parts_form": [
+            "Radio",
+            "sender"
+          ]
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "無線電發射機"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Radiosender",
+          "parts": [
+            "Radio",
+            "Sender"
+          ],
+          "parts_form": [
+            "Radio",
+            "sender"
+          ]
+        }
+      ],
+      "reason": "Radiosender 既可指播出節目的廣播電台，也可指發射無線電訊號的設備。"
+    },
+    {
+      "word": "Raumschiff",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "🚀 也常直接指把人或酬載送上太空的火箭，與載人或在太空航行的太空船容易混淆。"
+    },
+    {
+      "word": "rausgehen",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "口語，可對應 hinausgehen 或 herausgehen，方向視說話者的位置而定。",
+      "reason": "raus 可以用於從裡面往外走或從裡面走出來的語境。"
+    },
+    {
+      "word": "Regenjacke",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "防雨外套"
+      ],
+      "reason": "Jacke 指外套款式，Regenjacke 是供下雨時穿著的外套，「雨衣」和「防水外套」各自涵蓋更廣的衣物。"
+    },
+    {
+      "word": "Reklamation",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "（針對商品或服務瑕疵的）申訴"
+      ],
+      "reason": "Reklamation 也可針對服務的瑕疵提出，處理方式包括修補、重做、換貨或退款。"
+    },
+    {
+      "word": "Ruhm",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "盛名",
+        "榮耀"
+      ],
+      "reason": "Ruhm 通常指受人推崇而廣為人知的名聲，中文單寫「名聲」也可能指壞名聲。"
+    },
+    {
+      "word": "Scherben-Dienst",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "uncertain",
+      "fix": null,
+      "reason": "複合詞字面與碎片和勤務有關，現有輸入缺少例句，無法確認是否專指清掃碎片。"
+    },
+    {
+      "word": "Schlafplatz",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "供睡覺的地方"
+      ],
+      "reason": "「睡覺的地方」已涵蓋旅途中的過夜處，可用同一個釋義。"
+    },
+    {
+      "word": "Schminke",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "彩妝品"
+      ],
+      "reason": "Schminke 指用於上妝的用品，「化妝品」也可能泛指保養或清潔產品。"
+    }
+  ]
+}
