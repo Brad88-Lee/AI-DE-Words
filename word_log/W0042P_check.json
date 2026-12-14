@@ -1,0 +1,628 @@
+{
+ "tool": "de_pcheck",
+ "ok": true,
+ "p_check_id": "86e1c93e6bc89b5a",
+ "round": "W0042",
+ "errors": [],
+ "warns": [
+  {
+   "rule": "W6a",
+   "word": "Überweisung",
+   "seq": 4103,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w001"
+  },
+  {
+   "rule": "W1",
+   "word": "Übung",
+   "seq": 4108,
+   "path": "senses[1]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w002"
+  },
+  {
+   "rule": "W1",
+   "word": "umgehen",
+   "seq": 4113,
+   "path": "senses[1]",
+   "msg": "與 given 不同的欄位：sep、forms.pres3、forms.pret、forms.perf（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w003"
+  },
+  {
+   "rule": "W6d",
+   "word": "umso",
+   "seq": 4116,
+   "path": "senses",
+   "msg": "hints.pos 的 adv. 沒有出現在任何義項",
+   "respond": true,
+   "id": "w004"
+  },
+  {
+   "rule": "W6a",
+   "word": "umsonst",
+   "seq": 4117,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w005"
+  },
+  {
+   "rule": "W1",
+   "word": "Unglück",
+   "seq": 4125,
+   "path": "senses[1]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w006"
+  },
+  {
+   "rule": "W1",
+   "word": "Unterhaltung",
+   "seq": 4130,
+   "path": "senses[0]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w007"
+  },
+  {
+   "rule": "W6a",
+   "word": "Urteil",
+   "seq": 4144,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w008"
+  },
+  {
+   "rule": "W6a",
+   "word": "Verbindung",
+   "seq": 4151,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w009"
+  },
+  {
+   "rule": "W6a",
+   "word": "Verbindung",
+   "seq": 4151,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w010"
+  },
+  {
+   "rule": "W1",
+   "word": "verbrennen",
+   "seq": 4154,
+   "path": "senses[2]",
+   "msg": "與 given 不同的欄位：forms.perf（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w011"
+  },
+  {
+   "rule": "W6a",
+   "word": "Verhältnis",
+   "seq": 4166,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w012"
+  },
+  {
+   "rule": "W6a",
+   "word": "Verhältnis",
+   "seq": 4166,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w013"
+  },
+  {
+   "rule": "W6a",
+   "word": "verlangen",
+   "seq": 4169,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w014"
+  },
+  {
+   "rule": "W1",
+   "word": "verlaufen",
+   "seq": 4171,
+   "path": "senses[1]",
+   "msg": "與 given 不同的欄位：forms.perf（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w015"
+  },
+  {
+   "rule": "W6a",
+   "word": "Vermittlung",
+   "seq": 4178,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w016"
+  },
+  {
+   "rule": "W6a",
+   "word": "Vermittlung",
+   "seq": 4178,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w017"
+  },
+  {
+   "rule": "W6a",
+   "word": "verraten",
+   "seq": 4185,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w018"
+  },
+  {
+   "rule": "W1",
+   "word": "verschmutzen",
+   "seq": 4188,
+   "path": "senses[1]",
+   "msg": "與 given 不同的欄位：forms.perf（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w019"
+  },
+  {
+   "rule": "W6a",
+   "word": "versichern",
+   "seq": 4191,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w020"
+  },
+  {
+   "rule": "W6a",
+   "word": "Versuch",
+   "seq": 4196,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w021"
+  },
+  {
+   "rule": "W6a",
+   "word": "vertreten",
+   "seq": 4198,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w022"
+  },
+  {
+   "rule": "W6a",
+   "word": "Vertretung",
+   "seq": 4200,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w023"
+  }
+ ],
+ "doubts": [],
+ "issues": {
+  "counts": {
+   "applied": 31
+  },
+  "attention": []
+ },
+ "unsure": [
+  {
+   "word": "Umtausch",
+   "path": "senses[0].plural",
+   "reason": "Duden 列 Umtausche，但很少用"
+  },
+  {
+   "word": "Umwelt",
+   "path": "senses[0].plural",
+   "reason": "Duden 列複數 Umwelten 但很少用，這裡寫 null"
+  },
+  {
+   "word": "Verdacht",
+   "path": "senses[0].plural",
+   "reason": "複數 Verdachte／Verdächte 都很少用"
+  },
+  {
+   "word": "umgekehrt",
+   "path": "senses[0].comp",
+   "reason": "判斷為不可比較"
+  },
+  {
+   "word": "ursprünglich",
+   "path": "senses[0].comp",
+   "reason": "指「原始、自然」時可比較，這裡以「原本的」為主寫 null"
+  }
+ ],
+ "hints_dropped": [],
+ "p_report": {
+  "tool": "de_check_word",
+  "rules_version": 2,
+  "round": "W0042",
+  "stage": "P",
+  "attempt": 1,
+  "expected": 100,
+  "got": 100,
+  "gate": "REPORT",
+  "counts": {
+   "ERROR": 0,
+   "WARN": 23,
+   "INFO": 15,
+   "respond": 23
+  },
+  "signature": "none",
+  "truncated": false,
+  "missing_ratio": 0.0,
+  "parse": {
+   "whole_ok": true,
+   "cut_tail": false,
+   "syntax_errors": 0
+  },
+  "errors": [],
+  "warns": [
+   {
+    "rule": "W6a",
+    "word": "Überweisung",
+    "seq": 4103,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Übung",
+    "seq": 4108,
+    "path": "senses[1]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "umgehen",
+    "seq": 4113,
+    "path": "senses[1]",
+    "msg": "與 given 不同的欄位：sep、forms.pres3、forms.pret、forms.perf（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6d",
+    "word": "umso",
+    "seq": 4116,
+    "path": "senses",
+    "msg": "hints.pos 的 adv. 沒有出現在任何義項",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "umsonst",
+    "seq": 4117,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Unglück",
+    "seq": 4125,
+    "path": "senses[1]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Unterhaltung",
+    "seq": 4130,
+    "path": "senses[0]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Urteil",
+    "seq": 4144,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Verbindung",
+    "seq": 4151,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Verbindung",
+    "seq": 4151,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "verbrennen",
+    "seq": 4154,
+    "path": "senses[2]",
+    "msg": "與 given 不同的欄位：forms.perf（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Verhältnis",
+    "seq": 4166,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Verhältnis",
+    "seq": 4166,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "verlangen",
+    "seq": 4169,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "verlaufen",
+    "seq": 4171,
+    "path": "senses[1]",
+    "msg": "與 given 不同的欄位：forms.perf（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Vermittlung",
+    "seq": 4178,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Vermittlung",
+    "seq": 4178,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "verraten",
+    "seq": 4185,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "verschmutzen",
+    "seq": 4188,
+    "path": "senses[1]",
+    "msg": "與 given 不同的欄位：forms.perf（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "versichern",
+    "seq": 4191,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Versuch",
+    "seq": 4196,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "vertreten",
+    "seq": 4198,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Vertretung",
+    "seq": 4200,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   }
+  ],
+  "info": [
+   {
+    "rule": "I2",
+    "word": "Überstunde",
+    "seq": 4101,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「加班時數」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "übertreiben",
+    "seq": 4102,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「過度」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "üblich",
+    "seq": 4105,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「通常的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "umgehen",
+    "seq": 4113,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「（不可分）繞過」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "umgekehrt",
+    "seq": 4114,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「反過來」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "umgekehrt",
+    "seq": 4114,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「反之」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Umweltverschmutzung",
+    "seq": 4121,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Verschmutzung」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "unentschieden",
+    "seq": 4123,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「未決定的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "unterlassen",
+    "seq": 4132,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「停止做某事」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "ursprünglich",
+    "seq": 4143,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「起初」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Verbindung",
+    "seq": 4151,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「通話」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "verlangen",
+    "seq": 4169,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「找（某人）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "vermissen",
+    "seq": 4177,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「找不到」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "versäumen",
+    "seq": 4187,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「耽誤」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Versichertenkarte",
+    "seq": 4192,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「健保卡（德國用法）」沒有逐字出現在任何 zh"
+   }
+  ],
+  "doubts": [],
+  "pending": [],
+  "skipped": [
+   "S12、I3（回報檔，第 ② 段）"
+  ],
+  "stats": {
+   "entries": 100,
+   "error_entries": 0,
+   "senses_avg": 1.35,
+   "meanings_avg": 2.24,
+   "w3_nodata": 1,
+   "bands": [
+    {
+     "from": 1,
+     "to": 25,
+     "got": 25,
+     "errors": 0,
+     "warns": 6
+    },
+    {
+     "from": 26,
+     "to": 50,
+     "got": 25,
+     "errors": 0,
+     "warns": 2
+    },
+    {
+     "from": 51,
+     "to": 75,
+     "got": 25,
+     "errors": 0,
+     "warns": 7
+    },
+    {
+     "from": 76,
+     "to": 100,
+     "got": 25,
+     "errors": 0,
+     "warns": 8
+    }
+   ],
+   "by_rule": {
+    "I1": 1,
+    "I2": 14,
+    "W1": 7,
+    "W6a": 15,
+    "W6d": 1
+   }
+  }
+ },
+ "signature": "none",
+ "f_preview": {
+  "counts": {
+   "ERROR": 0,
+   "WARN": 23,
+   "INFO": 15,
+   "respond": 23
+  },
+  "signature": "none"
+ }
+}
