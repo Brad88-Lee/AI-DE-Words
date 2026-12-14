@@ -1,0 +1,584 @@
+{
+  "batch": "W0046",
+  "checked": 100,
+  "reviewed": [
+    "Bilanzbuchhalter",
+    "Bildergeschichte",
+    "Bildqualität",
+    "Bio-Metzgerei",
+    "Biografie",
+    "Bioprodukt",
+    "blicken",
+    "Blickkontakt",
+    "Blog-Beitrag",
+    "Blumenstillleben",
+    "Blumenstrauß",
+    "Blüte",
+    "Bootstour",
+    "boykottieren",
+    "brr",
+    "Brustkorb",
+    "brutto",
+    "Buchhalter",
+    "Buchung",
+    "Bulgarien",
+    "Bundeskanzler",
+    "Bundesrepublik Deutschland",
+    "Bundesstaat",
+    "Burger",
+    "Bürgerbeteiligung",
+    "Bürgerinitiative",
+    "Bürgersteig",
+    "Büro-Tiefenentspannung",
+    "bürsten",
+    "Bushaltestelle",
+    "Callcenteragent",
+    "Campen",
+    "Charaktereigenschaft",
+    "Chip",
+    "Chorsingen",
+    "christlich",
+    "Computerkenntnisse",
+    "Confiserie",
+    "Dachterrasse",
+    "Damenkunstschule",
+    "Dankbarkeit",
+    "Dankeschön",
+    "daran",
+    "daraufhin",
+    "darum",
+    "Datenbank",
+    "Datenbrille",
+    "Datenpflege",
+    "Datenschutz",
+    "Datsche",
+    "Daumen",
+    "DDR-Bürger",
+    "Deckel",
+    "Demonstrant",
+    "Demonstration",
+    "demonstrieren",
+    "Depression",
+    "desto",
+    "Deutsch-Zertifikat",
+    "Deutsche Demokratische Republik",
+    "Deutschkarriere",
+    "Deutschkenntnisse",
+    "Dichter",
+    "Diebstahl",
+    "dies",
+    "Diplomarbeit",
+    "Diskretion",
+    "Diskussionssendung",
+    "diszipliniert",
+    "Doktorarbeit",
+    "Dolmetscher",
+    "Dorfbeschreibung",
+    "Dorfcafé",
+    "dran sein",
+    "Drittel",
+    "Drogenbesitz",
+    "durchfallen",
+    "durchschlafen",
+    "Durchschnittsalter",
+    "durchsetzen",
+    "durchstellen",
+    "Durchwahl",
+    "DVD-ROM-Übung",
+    "E-Mail-Nutzung",
+    "Ehrenamt",
+    "Eigeninitiative",
+    "eigenverantwortlich",
+    "Ein-Parteien-Diktatur",
+    "einatmen",
+    "Einblick",
+    "einbringen",
+    "Einfamilienhaus",
+    "einfließen lassen",
+    "Eingangsrechnung",
+    "eingehen",
+    "einhalten",
+    "einhändig",
+    "Einheit",
+    "einjährig",
+    "Einkaufen"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Bilanzbuchhalter",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "財務報表編製會計人員"
+      ],
+      "reason": "德國的 Bilanzbuchhalter 是負責結帳及編製報表的會計專業人員，職業資格有別於臺灣的會計師。"
+    },
+    {
+      "word": "Bio-Metzgerei",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "organic butcher shop",
+      "reason": "butcher shop 只表示肉舖，organic 才指出店家販售有機肉品。"
+    },
+    {
+      "word": "Bioprodukt",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "organic product",
+      "reason": "Bioprodukt 是有機產品，可涵蓋食品以外的產品，而 organic food 只指食品。"
+    },
+    {
+      "word": "Blüte",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "花朵"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Blüten"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "花期"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "全盛時期"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null,
+          "note": "如 in voller Blüte（正值全盛期）。"
+        }
+      ],
+      "reason": "一朵花、開花時期與事業或文化的全盛期各有不同指涉。"
+    },
+    {
+      "word": "Blüte",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "🌸 常特指櫻花或象徵春季，容易限縮通稱花朵的第一義。"
+    },
+    {
+      "word": "Brustkorb",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "胸廓"
+      ],
+      "reason": "Brustkorb 指由肋骨、胸骨等形成的胸廓，胸腔是胸廓所包圍的空間。"
+    },
+    {
+      "word": "brutto",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "按扣除前的總額",
+        "按含包裝的毛重"
+      ],
+      "reason": "作副詞時是指金額按尚未扣除稅費的總額計算，或重量把包裝也算進去。"
+    },
+    {
+      "word": "Buchung",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "預訂"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Buchungen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "入帳",
+            "帳務分錄"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Buchungen"
+        }
+      ],
+      "reason": "預訂住宿或行程和把交易登載在帳上是不同義項。"
+    },
+    {
+      "word": "Bundesstaat",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "聯邦國家"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Bundesstaaten"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "（聯邦制國家的）州"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Bundesstaaten"
+        }
+      ],
+      "reason": "聯邦國家是整個政治實體，而聯邦制下的州只是其中的一個成員單位。"
+    },
+    {
+      "word": "Chorsingen",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "choir singing",
+      "reason": "choir 指合唱團，要加上 singing 才能呈現合唱的活動。"
+    },
+    {
+      "word": "daran",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "medium",
+      "fix": "da(r)＋an 構成的代副詞，指代事物，如 daran denken（想到這件事）。",
+      "reason": "daran 的構詞是 da(r) 加介系詞 an，而「an 加 das」會與縮約形式 ans 混淆。"
+    },
+    {
+      "word": "darum",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adv.",
+          "zh": [
+            "所以",
+            "為此"
+          ]
+        },
+        {
+          "pos": "adv.",
+          "zh": [
+            "關於這件事",
+            "圍繞著它"
+          ],
+          "note": "es geht darum：重點在於……。"
+        }
+      ],
+      "reason": "darum 可標示前因後果，也可在需要介系詞 um 的搭配中指代事物。"
+    },
+    {
+      "word": "Demonstration",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "示威",
+            "示威遊行"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Demonstrationen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "示範",
+            "展示"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Demonstrationen"
+        }
+      ],
+      "reason": "公開表達政治或社會訴求的示威與展示做法的示範是不同用法。"
+    },
+    {
+      "word": "demonstrieren",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "示威抗議"
+          ],
+          "forms": {
+            "pres3": "demonstriert",
+            "pret": "demonstrierte",
+            "perf": "hat demonstriert"
+          },
+          "gov": "gegen + Akk",
+          "note": "也可用 für 加受格表示支持某項訴求。"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "示範",
+            "展示"
+          ],
+          "forms": {
+            "pres3": "demonstriert",
+            "pret": "demonstrierte",
+            "perf": "hat demonstriert"
+          }
+        }
+      ],
+      "reason": "示威抗議常帶 gegen 或 für，示範操作則可直接帶被展示的內容。"
+    },
+    {
+      "word": "Depression",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "憂鬱症"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Depressionen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "（經濟）蕭條"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Depressionen"
+        }
+      ],
+      "reason": "心理疾病與經濟景氣長期衰退是不同義項。"
+    },
+    {
+      "word": "Dichter",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "詩人",
+        "文學創作者（較廣義）"
+      ],
+      "reason": "Dichter 現今主要指詩人，廣義才指文學創作者，不泛指所有寫作者。"
+    },
+    {
+      "word": "Diplomarbeit",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "文憑學位畢業論文"
+      ],
+      "reason": "Diplomarbeit 特指為取得 Diplom 學位所寫的畢業論文，別的學位有各自的名稱。"
+    },
+    {
+      "word": "Diskretion",
+      "path": "given.plural",
+      "type": "given_doubt",
+      "severity": "medium",
+      "fix": null,
+      "reason": "保密與謹慎的常用義描述不計數的態度，建議鎖定為無複數。"
+    },
+    {
+      "word": "Diskussionssendung",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "議題討論節目"
+      ],
+      "reason": "Diskussionssendung 著重就議題交換意見，有別於以人物訪談為主的談話性節目。"
+    },
+    {
+      "word": "Diskussionssendung",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "panel discussion show",
+      "reason": "talk show 也可能只是訪談，panel discussion show 較貼近討論式節目。"
+    },
+    {
+      "word": "durchschlafen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "睡覺不中斷",
+        "一覺睡到天亮"
+      ],
+      "reason": "durchschlafen 的重點是睡眠過程未醒來，不限定一定睡到天亮。"
+    },
+    {
+      "word": "durchsetzen",
+      "path": "senses[1].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "堅持立場而成功",
+        "獲得採用"
+      ],
+      "reason": "sich durchsetzen 強調克服阻力而成功，對人可指堅持立場，對做法可指最後獲得採用。"
+    },
+    {
+      "word": "Eigeninitiative",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "主動性",
+        "自主採取行動"
+      ],
+      "reason": "「自發主動」像形容人的性格，這個名詞指自行發起行動的主動性。"
+    },
+    {
+      "word": "Einblick",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "對內情的了解",
+        "初步認識"
+      ],
+      "reason": "Einblick 指得以看到某事內部或對它有初步了解，不一定已經深入研究。"
+    },
+    {
+      "word": "einbringen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "帶來（收益）"
+          ],
+          "forms": {
+            "pres3": "bringt ein",
+            "pret": "brachte ein",
+            "perf": "hat eingebracht"
+          },
+          "sep": "ein"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "提出（議案）",
+            "投入（資源）"
+          ],
+          "forms": {
+            "pres3": "bringt ein",
+            "pret": "brachte ein",
+            "perf": "hat eingebracht"
+          },
+          "sep": "ein"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "積極參與"
+          ],
+          "forms": {
+            "pres3": "bringt ein",
+            "pret": "brachte ein",
+            "perf": "hat eingebracht"
+          },
+          "sep": "ein",
+          "refl": "akk",
+          "gov": "in + Akk"
+        }
+      ],
+      "reason": "產生收益和把議案或資源投入某事是不同動作，親身投入則另用反身形式。"
+    },
+    {
+      "word": "Einfamilienhaus",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "單戶住宅"
+      ],
+      "reason": "Einfamilienhaus 以供一戶家庭居住為特徵，也可以是半獨立式住宅或連棟住宅。"
+    },
+    {
+      "word": "Einfamilienhaus",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "medium",
+      "fix": "single family house",
+      "reason": "detached house 限定獨棟，single family house 對應供單戶家庭居住的房屋。"
+    },
+    {
+      "word": "Einfamilienhaus",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "🏡 泛指住宅或家庭，圖示無法辨別是否是只供一戶居住的住宅。"
+    },
+    {
+      "word": "Eingangsrechnung",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "收到的供應商發票",
+        "進項發票"
+      ],
+      "reason": "Eingangsrechnung 以收到的供應商帳單為準，不一定每張都能作為扣抵進項稅額的憑證。"
+    },
+    {
+      "word": "Einheit",
+      "path": "senses[1].plural",
+      "type": "plural_wrong",
+      "severity": "medium",
+      "fix": null,
+      "reason": "表示整體的統一或一致時通常不可數，可數的 Einheiten 對應第一義的單位或單元。"
+    }
+  ]
+}
