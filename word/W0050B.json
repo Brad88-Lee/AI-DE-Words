@@ -1,0 +1,391 @@
+{
+  "batch": "W0050",
+  "checked": 100,
+  "reviewed": [
+    "Kochprofi",
+    "Kochtag",
+    "Koffertragen",
+    "Kommen",
+    "Kommunikationsmittel",
+    "Komplex",
+    "Komponist",
+    "Kondition",
+    "konkret",
+    "Konkurrent",
+    "Konsequenz",
+    "Konstruktion",
+    "kontaktfreudig",
+    "Kontierung",
+    "Konzertsaal",
+    "Konzertveranstalter",
+    "Koordination",
+    "koordinieren",
+    "Korrespondenz",
+    "Kostprobe",
+    "Kostümfest",
+    "Kreislauf",
+    "kreuz und quer",
+    "Kreuzchen",
+    "Kriegsende",
+    "krönen",
+    "Küchenhandtuch",
+    "Küchenschürze",
+    "Kulturfestival",
+    "Kundenberatungsgespräch",
+    "Kundenbestellung",
+    "Kundenbetreuung",
+    "Kundendaten",
+    "Kundendatenbank",
+    "Kundennummer",
+    "Kundenservice",
+    "Kundentermin",
+    "Kundenzufriedenheit",
+    "Kunstakademie",
+    "Kunstführung",
+    "Künstlerbiografie",
+    "Künstlergruppe",
+    "künstlerisch",
+    "Kursabschluss",
+    "Kursangebot",
+    "Kursbeginn",
+    "Kursempfehlung",
+    "Kursprogramm",
+    "kurzhalten",
+    "Kurzüberblick",
+    "Laktose-Intoleranz",
+    "Lampenfieber",
+    "Landeshauptstadt",
+    "Landesliga",
+    "landestypisch",
+    "Landhaus",
+    "ländlich",
+    "landwirtschaftlich",
+    "Laufzeit",
+    "lebendig",
+    "Lebensbereich",
+    "Lebensfreude",
+    "Lebensgefahr",
+    "Lebensgeschichte",
+    "Lebensmittelknappheit",
+    "legal",
+    "Leitsatz",
+    "Leseförderung",
+    "Lesermeinung",
+    "leugnen",
+    "Libanon",
+    "Liebling",
+    "Lieferservice",
+    "Lottoschein",
+    "Loyalität",
+    "Luftbrücke",
+    "Macht",
+    "Mädchenband",
+    "mähen",
+    "Makler",
+    "Malerei",
+    "Malerfreund",
+    "Malkurs",
+    "Malschule",
+    "Marathon",
+    "Marketingleiter",
+    "Matratzenlager",
+    "Mauerbau",
+    "Maueröffnung",
+    "Mediengruppe",
+    "Meerschweinchen",
+    "mehrfach",
+    "Mehrgenerationen-Haus",
+    "Mehrgenerationen-Projekt",
+    "mehrjährig",
+    "mehrmals",
+    "meinerseits",
+    "Meinungsäußerung",
+    "Meinungsfreiheit",
+    "Menschenrechte"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Kondition",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "體能"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "（交易的）條件"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Konditionen",
+          "note": "交易條件義多用複數。"
+        }
+      ],
+      "reason": "體能與交易條件是不同的意思，後者常用複數，應讓學習者在義項及複數欄找到它。"
+    },
+    {
+      "word": "Kondition",
+      "path": "topics",
+      "type": "topics_bad",
+      "severity": "low",
+      "fix": [
+        "健康與身體",
+        "運動與休閒",
+        "工作與商業"
+      ],
+      "reason": "交易條件義用在商務語境，應和既有的體能分類一起收錄。"
+    },
+    {
+      "word": "Konsequenz",
+      "path": "senses[1].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "一貫性",
+        "貫徹原則的態度"
+      ],
+      "reason": "這個不可數義指始終一致或堅持貫徹的態度，宜用名詞詞組呈現。"
+    },
+    {
+      "word": "kontaktfreudig",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "樂於與人交往的"
+      ],
+      "reason": "這個形容詞描述喜歡與人接觸和社交，「外向」涵蓋的人格特質較廣。"
+    },
+    {
+      "word": "Kontierung",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": [
+        "會計科目指定"
+      ],
+      "reason": "Kontierung 是替憑證或交易指定會計科目，實際入帳是另一項工作。"
+    },
+    {
+      "word": "Kostümfest",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "變裝派對"
+      ],
+      "reason": "Kostümfest 的重點是穿上扮裝服參加聚會，舞會只是其中一種形式。"
+    },
+    {
+      "word": "Kundenbetreuung",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "客戶服務與關係維護"
+      ],
+      "reason": "商務上的 Kundenbetreuung 是持續為客戶提供協助與跟進，「客戶照顧」容易理解為生活照料。"
+    },
+    {
+      "word": "Kundentermin",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "與客戶約定的時間",
+        "與客戶的約談"
+      ],
+      "reason": "Termin 強調事先約定的時間，與客戶聯繫也可採電話或線上方式。"
+    },
+    {
+      "word": "kurzhalten",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "uncertain",
+      "fix": null,
+      "reason": "註記中的「說話簡短」通常寫作 sich kurz fassen 或 sich kurz halten，sich kurzhalten 的連寫形式在這個意思下有疑義。"
+    },
+    {
+      "word": "Landesliga",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "地區聯賽"
+      ],
+      "reason": "德語地區的 Landesliga 由各地體育協會設立，聯賽範圍與行政區的邦未必一致。"
+    },
+    {
+      "word": "Laufzeit",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "（合約的）有效期間",
+        "（影片的）片長",
+        "（程式等的）執行時間"
+      ],
+      "reason": "談到影片時 Laufzeit 常問影片本身有多長，「上映期間」容易讓人只想到戲院放映的檔期。"
+    },
+    {
+      "word": "Lebensfreude",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "對生活的喜悅"
+      ],
+      "reason": "Lebensfreude 著重對生活感到開心的心情，「生活樂趣」也可能指讓人開心的活動。"
+    },
+    {
+      "word": "Lieferservice",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "配送服務",
+        "餐點外送服務"
+      ],
+      "reason": "Lieferservice 也用於家具、雜貨等配送，把一般配送列為首義才能涵蓋這些用法。"
+    },
+    {
+      "word": "Lieferservice",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "package delivery",
+      "reason": "一般配送可用送貨情境呈現，food delivery 只涵蓋餐飲配送。"
+    },
+    {
+      "word": "Lottoschein",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "樂透投注單",
+        "樂透彩券"
+      ],
+      "reason": "Lottoschein 也指填選樂透號碼的單子，中文的「彩券」容易只讓人想到完成投注後拿到的票。"
+    },
+    {
+      "word": "Luftbrücke",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "空中運補通道"
+      ],
+      "reason": "Luftbrücke 指為運補或撤離建立的持續空運通道，「空運」本身涵蓋一般的航空運輸。"
+    },
+    {
+      "word": "Luftbrücke",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "柏林空運是 1948 至 1949 年的著名例子。",
+      "reason": "柏林空運是歷史上的例子，其他地區的救援運補和撤離也會用 Luftbrücke。"
+    },
+    {
+      "word": "Macht",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "權力",
+            "支配力"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "強國",
+            "有影響力的勢力"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Mächte"
+        }
+      ],
+      "reason": "抽象的支配力與可數的國家或勢力是不同用法，複數 Mächte 可在後一義保留。"
+    },
+    {
+      "word": "Matratzenlager",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "山屋等處設有多個床墊的共用睡鋪，也可能是固定床位。",
+      "reason": "山屋的通鋪可為長期設置，床墊也不一定直接鋪在地上。"
+    },
+    {
+      "word": "Mauerbau",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "圍牆的興建"
+      ],
+      "reason": "Mauerbau 也能泛指牆的興建，在德國戰後史語境才通常指柏林圍牆。"
+    },
+    {
+      "word": "Mauerbau",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "在德國戰後史語境，常指 1961 年興建柏林圍牆。",
+      "reason": "1961 年興建柏林圍牆是這個複合詞在特定語境中的常見用法。"
+    },
+    {
+      "word": "Mehrgenerationen-Haus",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "多世代共居住宅"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Mehrgenerationen-Häuser"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "跨世代交流中心"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Mehrgenerationen-Häuser",
+          "note": "德國也用這個詞指居民能參加活動、互相支持的社區據點。"
+        }
+      ],
+      "reason": "德國的 Mehrgenerationenhaus 也常指各年齡居民參與活動的社區據點，和共同居住的住宅要分開解釋。"
+    }
+  ]
+}
