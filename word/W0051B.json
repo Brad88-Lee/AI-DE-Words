@@ -1,0 +1,394 @@
+{
+  "batch": "W0051",
+  "checked": 100,
+  "reviewed": [
+    "Messestand",
+    "Miethöhe",
+    "Mimik",
+    "Minister",
+    "Misserfolg",
+    "Missgeschick",
+    "Missverständnis",
+    "missverstehen",
+    "mitbestimmen",
+    "Mitbestimmung",
+    "Miteinander",
+    "Mithilfe",
+    "Mittagsschlaf",
+    "Mitteilung",
+    "Mitternacht",
+    "mitwollen",
+    "modernisieren",
+    "möglicherweise",
+    "momentan",
+    "Monatsabschluss",
+    "Montagsdemonstration",
+    "Moor",
+    "morgig",
+    "mühsam",
+    "Mülleimer",
+    "Multimedia",
+    "munter",
+    "Murmel",
+    "Musikbibliothek",
+    "Musikfestival",
+    "Musikhören",
+    "Musikqualität",
+    "Musikstück",
+    "nachempfinden",
+    "nacherzählen",
+    "nachfragen",
+    "nachgehen",
+    "nachholen",
+    "nachhören",
+    "Nachmittagsgruppe",
+    "Nachrichtenmagazin",
+    "nachschenken",
+    "Nachtisch",
+    "Nachtruhe",
+    "nachwürzen",
+    "Nagetier",
+    "Nähen",
+    "Nähgarn",
+    "Nähnadel",
+    "Napf",
+    "Naseputzen",
+    "Nationalfeiertag",
+    "Nationalhymne",
+    "Nationalsozialismus",
+    "Nationalsozialist",
+    "Natürlichkeit",
+    "Naturschutzverein",
+    "naturwissenschaftlich",
+    "Nebensaison",
+    "netto",
+    "Neue",
+    "niemals",
+    "Not",
+    "Notar",
+    "Noten",
+    "Notwendigkeit",
+    "Nudelwasser",
+    "Nutzer",
+    "Nützliche",
+    "Nutzungsidee",
+    "oh je",
+    "Ohrstöpsel",
+    "olympisch",
+    "Online-Forum",
+    "Online-Supermarkt",
+    "Opposition",
+    "Optimismus",
+    "Ordentliche",
+    "Outdoorjacke",
+    "Ozeanien",
+    "paarmal",
+    "Pädagogik",
+    "pädagogisch",
+    "Papiertaschentuch",
+    "Parkfläche",
+    "Parkhaus",
+    "Parkmöglichkeit",
+    "Parlament",
+    "Partei",
+    "Parteienverdrossenheit",
+    "Parteiprogramm",
+    "Partnertest",
+    "Pate",
+    "Patenschaft",
+    "PC",
+    "PC-Programm",
+    "Personalabteilung",
+    "pfeffern",
+    "Pflege",
+    "Pflegeberuf"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Mimik",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "臉部表情與動作"
+      ],
+      "reason": "Mimik 指臉部肌肉表達情緒或配合說話的一整套表情動作。"
+    },
+    {
+      "word": "Mitteilung",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "通知",
+        "傳達的訊息"
+      ],
+      "reason": "Mitteilung 也可以指一則口頭或書面訊息，「告知」較容易理解成動作。"
+    },
+    {
+      "word": "Moor",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "peat bog",
+      "reason": "英語 moor 常指開闊荒原，peat bog 才明確對應德語 Moor 的泥炭濕地。"
+    },
+    {
+      "word": "Moor",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "泥炭濕地"
+      ],
+      "reason": "Moor 是可累積泥炭的濕地，「沼澤地」沒有呈現這項特徵。"
+    },
+    {
+      "word": "Musikhören",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "🎧 也常用來表示聽廣播、Podcast 或語音通話，單用這個符號無法辨認聽的內容。"
+    },
+    {
+      "word": "Musikqualität",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "音樂品質",
+        "音樂播放的音質"
+      ],
+      "reason": "Musikqualität 可評估音樂本身的品質，也可用於評估播放的聲音品質，「音質」只涵蓋後者。"
+    },
+    {
+      "word": "nachfragen",
+      "path": "senses[0].gov",
+      "type": "gov_wrong",
+      "severity": "medium",
+      "fix": "nach + Dat",
+      "reason": "詢問的事項可用 nach 搭配第三格，例如 nach dem Preis nachfragen。"
+    },
+    {
+      "word": "Napf",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "小而深的碗",
+        "寵物食碗"
+      ],
+      "reason": "Napf 指碗狀的小容器，常用於寵物飲食，也可用來盛放其他東西。"
+    },
+    {
+      "word": "Napf",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "small deep bowl",
+      "reason": "第一個意思改為小而深的碗後，圖片查詢也應涵蓋這類容器。"
+    },
+    {
+      "word": "Natürlichkeit",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "自然不做作的特質"
+      ],
+      "reason": "中文單寫「自然」可能被讀成自然環境，這個詞在此指舉止自然、不做作的特質。"
+    },
+    {
+      "word": "netto",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "以淨額計",
+        "（價格）未含稅",
+        "（重量）扣除包裝後"
+      ],
+      "reason": "淨薪會扣除稅費，淨價通常尚未加計營業稅，淨重則扣除包裝，原釋義只涵蓋薪資用法。"
+    },
+    {
+      "word": "netto",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "medium",
+      "fix": "薪資用法如 2.000 Euro netto，指扣除稅與社會保險費後實領兩千歐元。",
+      "reason": "保留常見的實領薪資用法可幫助區分價格義的未含稅與薪資義的已扣稅。"
+    },
+    {
+      "word": "Not",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "困境",
+        "貧困",
+        "危難"
+      ],
+      "reason": "Not 常指匱乏或危急處境，「急需」容易被理解成迫切需要某件物品。"
+    },
+    {
+      "word": "Noten",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "樂譜",
+            "音符"
+          ],
+          "gender": [],
+          "plural": null,
+          "plural_only": true
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "（學業）成績",
+            "評等"
+          ],
+          "gender": [],
+          "plural": null,
+          "plural_only": true
+        }
+      ],
+      "reason": "Noten 在音樂和學校語境分別指樂譜或音符及學業成績，應分列。"
+    },
+    {
+      "word": "Noten",
+      "path": "topics",
+      "type": "topics_bad",
+      "severity": "low",
+      "fix": [
+        "藝術與文化",
+        "學校與學習"
+      ],
+      "reason": "學業成績義需要對應學校與學習分類。"
+    },
+    {
+      "word": "Opposition",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "在野陣營",
+        "反對立場"
+      ],
+      "reason": "政治上的 Opposition 常統稱反對執政方的政黨與議員，不一定只指一個反對黨。"
+    },
+    {
+      "word": "Parkfläche",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "parking area",
+      "reason": "Parkfläche 也可指供停車的一塊區域，parking lot 的意思較接近整座停車場。"
+    },
+    {
+      "word": "Pate",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "教父",
+            "乾爹"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Paten",
+          "weak": true,
+          "fem": "Patin"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "認養人",
+            "贊助者"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Paten",
+          "weak": true,
+          "fem": "Patin"
+        }
+      ],
+      "reason": "Pate 也指以認養等方式支持兒童、動物或計畫的人，這個角色和受洗時的教父不同。"
+    },
+    {
+      "word": "Patenschaft",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "教父母的身分"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Patenschaften"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "認養",
+            "贊助關係"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Patenschaften"
+        }
+      ],
+      "reason": "Patenschaft 可指宗教上的教父母身分，也可指對兒童或計畫等承擔的贊助關係。"
+    },
+    {
+      "word": "pfeffern",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "撒胡椒（調味）"
+          ],
+          "forms": {
+            "pres3": "pfeffert",
+            "pret": "pfefferte",
+            "perf": "hat gepfeffert"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "用力扔（口語）"
+          ],
+          "forms": {
+            "pres3": "pfeffert",
+            "pret": "pfefferte",
+            "perf": "hat gepfeffert"
+          }
+        }
+      ],
+      "reason": "除了用胡椒調味，pfeffern 在口語中也常指把東西猛力扔出去。"
+    }
+  ]
+}
