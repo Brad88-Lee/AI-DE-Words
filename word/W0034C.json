@@ -1,0 +1,460 @@
+{
+ "p_check_id": "549290ce716538c4",
+ "decisions": [
+  {
+   "word": "dankbar",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意 B：感激某事的 dankbar 常接 für，形容任務時則指付出容易得到回報或成果。"
+  },
+  {
+   "word": "darstellen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意 B：ein Problem darstellen 指構成問題，與描述或呈現一個問題意"
+  },
+  {
+   "word": "Daten",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意 B：詞條 Daten 也常表示多個日期，現有註記已指出來源但缺少可直接查到的義項。"
+  },
+  {
+   "word": "Denkmal",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "紀念碑與古蹟意思相關、形態相同，依規則不拆，維持 A"
+  },
+  {
+   "word": "dicht",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "密封與緊密、密集意思相關、形態相同，不拆，維持 A"
+  },
+  {
+   "word": "dienen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意 B：為人或組織服務時用與格，表示功能或用途時則常接 als 或 zu。"
+  },
+  {
+   "word": "Donner",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "同意 B：雷聲本身是聲音，thunder 的靜態圖片通常會呈現容易混淆的閃電或雷雨。"
+  },
+  {
+   "word": "Droge",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "毒品與藥材同為藥物類物質、形態相同，不拆，維持 A"
+  },
+  {
+   "word": "Drogerie",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "skip",
+   "reason": "toiletries store 不自然，drugstore 已足以呈現店面"
+  },
+  {
+   "word": "eben",
+   "path": "senses[1].zh",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意 B：語氣詞 eben 表示事情確實如此或只好接受現況，並沒有「偏偏」所指的出乎意料或"
+  },
+  {
+   "word": "ebenso",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "同樣與也一樣都收進比較貼近提示，B 只是 low 的措辭調整"
+  },
+  {
+   "word": "Einfahrt",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "入口、車道已直接對應提示，B 的改寫過長"
+  },
+  {
+   "word": "Einfahrt",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "skip",
+   "reason": "driveway 已能畫出主體，vehicle entrance 不自然"
+  },
+  {
+   "word": "einfallen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "坍塌、入侵不是 B1 常用意思，維持 A 的單一義項"
+  },
+  {
+   "word": "einführen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "進口與引進意思相關不該拆；改用 extra 合併並保留入門義"
+  },
+  {
+   "word": "Einführung",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意 B：引進制度或技術與介紹一個領域的基礎知識是不同用法。"
+  },
+  {
+   "word": "einnehmen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意 B：服藥、取得收入與佔據空間或採取立場的受詞和意思不同。"
+  },
+  {
+   "word": "einschalten",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意 B：開啟電器、請他人介入、主動介入事情有不同意義或用法。"
+  },
+  {
+   "word": "einsetzen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "裝入、開始等拆分讓提示的「安排」消失，且投入與裝入相關；維持 A"
+  },
+  {
+   "word": "einstellen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意 B：僱用、設定、停止三義應分列，另有反身形式 sich auf etwas eins"
+  },
+  {
+   "word": "eintreten",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意 B：事情發生、支持某人或某事、踹門和進入或加入是不同用法，踹門義的助動詞用 hat。"
+  },
+  {
+   "word": "Eisenbahn",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "apply",
+   "reason": "同意 B：🚂 直接畫出蒸汽機車，容易讓人先理解成火車車輛而非第一義的鐵路。"
+  },
+  {
+   "word": "Empfang",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "接待與接待櫃檯意思相關應合併；改用 extra 寫兩個義項"
+  },
+  {
+   "word": "empfangen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "接收與接待同為 empfangen 的相關意思、形態相同；改用 extra 保留單一義項並加說明"
+  },
+  {
+   "word": "Energie",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "能量與精力相關、形態相同不拆；改用 extra 合併並加上能量"
+  },
+  {
+   "word": "entfernen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意 B：移除某物和自己離開某處的意思不同，後者常用 sich von etwas ent"
+  },
+  {
+   "word": "Entfernung",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意 B：空間或數量上的距離和把物品移除是不同義項。"
+  },
+  {
+   "word": "enthalten",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意 B：投票時常用反身形式 sich der Stimme enthalten，詞義與包"
+  },
+  {
+   "word": "entscheiden",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意 B：替事情作決定和自己選定一個選項有不同用法，後者常用反身形式。"
+  },
+  {
+   "word": "entwickeln",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意 B：開發事物與事物本身逐漸形成的主受詞關係不同，後者用反身形式。"
+  },
+  {
+   "word": "Erde",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "土、地面、地球意思相關、形態相同，維持 A 的單一義項"
+  },
+  {
+   "word": "erfahren",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "同意 B：接收到消息與親身經歷某事是不同的動詞義，原有形容詞義保留。"
+  }
+ ],
+ "extra": [
+  {
+   "word": "einführen",
+   "path": "senses",
+   "value": [
+    {
+     "pos": "v.",
+     "zh": [
+      "引進",
+      "進口",
+      "推行"
+     ],
+     "forms": {
+      "pres3": "führt ein",
+      "pret": "führte ein",
+      "perf": "hat eingeführt"
+     },
+     "sep": "ein"
+    },
+    {
+     "pos": "v.",
+     "zh": [
+      "引導（某人）入門"
+     ],
+     "forms": {
+      "pres3": "führt ein",
+      "pret": "führte ein",
+      "perf": "hat eingeführt"
+     },
+     "sep": "ein",
+     "gov": "in + Akk"
+    }
+   ],
+   "reason": "進口併回第一義項；入門義用 in + Akk，形態不同另列（回應 w008）"
+  },
+  {
+   "word": "Empfang",
+   "path": "senses",
+   "value": [
+    {
+     "pos": "n.",
+     "zh": [
+      "接待",
+      "招待會",
+      "接待櫃檯"
+     ],
+     "gender": [
+      "m"
+     ],
+     "plural": "Empfänge"
+    },
+    {
+     "pos": "n.",
+     "zh": [
+      "接收（訊號）"
+     ],
+     "gender": [
+      "m"
+     ],
+     "plural": null
+    }
+   ],
+   "reason": "接待相關意思合併為一個義項（複數 Empfänge），收訊義無複數另列（回應 w018～w020）"
+  },
+  {
+   "word": "empfangen",
+   "path": "senses",
+   "value": [
+    {
+     "pos": "v.",
+     "zh": [
+      "接收（訊號、訊息）",
+      "接待（賓客）"
+     ],
+     "forms": {
+      "pres3": "empfängt",
+      "pret": "empfing",
+      "perf": "hat empfangen"
+     }
+    }
+   ],
+   "reason": "保留單一義項，採用 B 較清楚的說明（回應 w021）"
+  },
+  {
+   "word": "Energie",
+   "path": "senses",
+   "value": [
+    {
+     "pos": "n.",
+     "zh": [
+      "能源",
+      "能量",
+      "精力"
+     ],
+     "gender": [
+      "f"
+     ],
+     "plural": "Energien"
+    }
+   ],
+   "reason": "合併為單一義項並補上能量（回應 w022）"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": [
+  {
+   "id": "w001",
+   "view": "accept",
+   "reason": "描述、呈現與「構成、相當於」意思無關，可拆"
+  },
+  {
+   "id": "w002",
+   "view": "accept",
+   "reason": "資料與日期（Datum 的複數）意思無關"
+  },
+  {
+   "id": "w003",
+   "view": "accept",
+   "reason": "毯子與天花板意思無關"
+  },
+  {
+   "id": "w004",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w005",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w006",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w007",
+   "view": "accept",
+   "reason": "匆忙趕去用 ist geeilt，es eilt 用 hat geeilt，助動詞不同依規則拆分"
+  },
+  {
+   "id": "w008",
+   "view": "fix",
+   "reason": "用 extra 把進口併回第一義項"
+  },
+  {
+   "id": "w009",
+   "view": "accept",
+   "reason": "收入與服用意思無關"
+  },
+  {
+   "id": "w010",
+   "view": "accept",
+   "reason": "服用與收取款項意思無關"
+  },
+  {
+   "id": "w011",
+   "view": "accept",
+   "reason": "服用與佔據、採取立場意思無關"
+  },
+  {
+   "id": "w012",
+   "view": "accept",
+   "reason": "打開電器與請人介入意思無關"
+  },
+  {
+   "id": "w013",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A"
+  },
+  {
+   "id": "w014",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A"
+  },
+  {
+   "id": "w015",
+   "view": "accept",
+   "reason": "僱用與調整、設定意思無關"
+  },
+  {
+   "id": "w016",
+   "view": "accept",
+   "reason": "僱用與停止作業意思無關"
+  },
+  {
+   "id": "w017",
+   "view": "accept",
+   "reason": "踹開（門）用 hat eingetreten，助動詞不同依規則拆分"
+  },
+  {
+   "id": "w018",
+   "view": "fix",
+   "reason": "用 extra 改成兩個義項，接待義複數 Empfänge 符合 given"
+  },
+  {
+   "id": "w019",
+   "view": "fix",
+   "reason": "用 extra 改寫，接待櫃檯併入第一義項"
+  },
+  {
+   "id": "w020",
+   "view": "fix",
+   "reason": "用 extra 把接待櫃檯併入接待義"
+  },
+  {
+   "id": "w021",
+   "view": "fix",
+   "reason": "用 extra 保留單一義項"
+  },
+  {
+   "id": "w022",
+   "view": "fix",
+   "reason": "用 extra 合併為單一義項"
+  },
+  {
+   "id": "w023",
+   "view": "accept",
+   "reason": "距離與移除意思無關"
+  },
+  {
+   "id": "w024",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w025",
+   "view": "accept",
+   "reason": "得知消息與親身經歷意思無關，Duden 也分列"
+  }
+ ]
+}
