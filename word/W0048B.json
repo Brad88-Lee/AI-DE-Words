@@ -1,0 +1,369 @@
+{
+  "batch": "W0048",
+  "checked": 100,
+  "reviewed": [
+    "fundiert",
+    "Fünfte",
+    "Fünftel",
+    "füreinander",
+    "Fußballmannschaft",
+    "fußgängerfreundlich",
+    "Futter",
+    "Futternapf",
+    "gängig",
+    "Gartenfest",
+    "Gästebucheintrag",
+    "Gastfreundschaft",
+    "Gastgeber",
+    "Gastgeschenk",
+    "Gastraum",
+    "gebildet",
+    "geblitzt werden",
+    "gebührenfrei",
+    "Geburtstagsgeschenk",
+    "Gedächtnis-Spiel",
+    "geduldig",
+    "Gehaltsvorstellung",
+    "Gehege",
+    "geistig",
+    "Gelingen",
+    "gemeinschaftlich",
+    "Gemeinschafts-Wohnprojekt",
+    "Gemeinschaftsgarten",
+    "Gemüsegratin",
+    "Generalprobe",
+    "Generationenkonflikt",
+    "geraten",
+    "Gerechtigkeit",
+    "Geschäftsessen",
+    "Geschäftsführer",
+    "Geschäftsführung",
+    "Geschäftskleidung",
+    "geschichtlich",
+    "Geschichtsführung",
+    "Geschmacksrichtung",
+    "Gesichtsausdruck",
+    "Gesprächsabschluss",
+    "Gesprächseinstieg",
+    "Gesprächsklima",
+    "Gesprächsphase",
+    "Gesprächspuzzle",
+    "Gesprächsstrategie",
+    "Gesprächsverhalten",
+    "gestalten",
+    "Geste",
+    "Gestik",
+    "gestikulieren",
+    "gestresst",
+    "gestrig",
+    "Gesundheitsförderung",
+    "Gesundheitsmanagement",
+    "gewaltvoll",
+    "Gewirr",
+    "gewissenhaft",
+    "gierig",
+    "Glasscherbe",
+    "Gleichgültigkeit",
+    "Globalisierung",
+    "Glückliche",
+    "Glücksgefühl",
+    "Glücksmoment",
+    "Gondel",
+    "Grafiker",
+    "Grammatikkenntnisse",
+    "Grenzöffnung",
+    "Grillfest",
+    "Großstadtgebiet",
+    "großzügig",
+    "Grundlage",
+    "grundsätzlich",
+    "Grundtechnik",
+    "Gruppenmitglied",
+    "Grußformel",
+    "Gutachter",
+    "Gutshof",
+    "Haftung",
+    "Hahn",
+    "halboffiziell",
+    "Hamster",
+    "Handbuch",
+    "Handlung",
+    "Handwerk",
+    "handwerklich",
+    "Handyrechnung",
+    "Handyverbot",
+    "hängen bleiben",
+    "Hauptaufgabe",
+    "Hauptsaison",
+    "Hauptspeise",
+    "Häuschen",
+    "Hausmeistertätigkeit",
+    "Hausordnung",
+    "Haustür",
+    "Heide",
+    "Heidebauer"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Futter",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "飼料",
+            "（動物的）食物"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "衣物的內裡"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Futter"
+        }
+      ],
+      "reason": "動物飼料與衣物內裡是同形異義，飼料義維持原表的單數限制。"
+    },
+    {
+      "word": "Gastgeschenk",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "拜訪時送給主人的禮物",
+        "主人送給賓客的紀念禮物"
+      ],
+      "reason": "Gastgeschenk 也常指婚禮等場合由主人送給賓客的紀念小禮。"
+    },
+    {
+      "word": "gebildet",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "有學識的",
+        "受過教育的"
+      ],
+      "reason": "gebildet 指因教育而有學識，「有教養」在台灣容易理解成懂禮貌。"
+    },
+    {
+      "word": "geblitzt werden",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "speed camera flash",
+      "reason": "畫面可用測速照相機閃光呈現被拍到的動作。"
+    },
+    {
+      "word": "Gedächtnis-Spiel",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "memory game",
+      "reason": "記憶遊戲可以有多種形式，查詢限定紙牌會漏掉其他形式。"
+    },
+    {
+      "word": "Gehege",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "（動物的）圈養區"
+      ],
+      "reason": "Gehege 指圍起來供動物活動的區域。"
+    },
+    {
+      "word": "Generationenkonflikt",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": [
+        "世代衝突"
+      ],
+      "reason": "代溝可以只是世代間的差異，Konflikt 則明確指有衝突。"
+    },
+    {
+      "word": "geraten",
+      "path": "senses[1].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "做得（好或壞）"
+      ],
+      "reason": "這個用法通常搭配 gut 或 schlecht 等詞來描寫做出來的成果。"
+    },
+    {
+      "word": "Geschäftsessen",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "business meal",
+      "reason": "商務餐敘可以安排在午間或晚間。"
+    },
+    {
+      "word": "Geschäftsführer",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "總經理",
+        "負責經營管理的主管"
+      ],
+      "reason": "Geschäftsführer 指執行經營管理職務的人，中文的「經營者」也可能泛指業主。"
+    },
+    {
+      "word": "gierig",
+      "path": "senses[0].gov",
+      "type": "gov_wrong",
+      "severity": "medium",
+      "fix": "nach + Dat",
+      "reason": "gierig 常用 nach 搭配第三格來指出貪求的事物。"
+    },
+    {
+      "word": "gierig",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "貪婪的",
+        "貪求的"
+      ],
+      "reason": "gierig 表達強烈的貪求，單寫「渴望的」容易漏掉程度與語氣。"
+    },
+    {
+      "word": "Glasscherbe",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "glass shard",
+      "reason": "glass shard 可直接指單塊玻璃碎片。"
+    },
+    {
+      "word": "Gondel",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "纜車車廂"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Gondeln"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "（威尼斯的）貢多拉船"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Gondeln"
+        }
+      ],
+      "reason": "懸吊的纜車車廂和威尼斯的平底船是不同器物，需要各列一義。"
+    },
+    {
+      "word": "grundsätzlich",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": [
+        "原則上的",
+        "根本性的"
+      ],
+      "reason": "grundsätzlich 在 grundsätzliches Problem 等用法指涉及根本原則或性質，「基本的」容易理解成入門或簡單。"
+    },
+    {
+      "word": "Handlung",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "行為",
+            "行動"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Handlungen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "（故事的）情節"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Handlungen"
+        }
+      ],
+      "reason": "人的行動與作品中的情節是兩種用法，分開列能清楚標示語境。"
+    },
+    {
+      "word": "hängen bleiben",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "卡住",
+            "被勾住"
+          ],
+          "forms": {
+            "pres3": "bleibt hängen",
+            "pret": "blieb hängen",
+            "perf": "ist hängen geblieben"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "留在記憶中"
+          ],
+          "forms": {
+            "pres3": "bleibt hängen",
+            "pret": "blieb hängen",
+            "perf": "ist hängen geblieben"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "留級"
+          ],
+          "forms": {
+            "pres3": "bleibt hängen",
+            "pret": "blieb hängen",
+            "perf": "ist hängen geblieben"
+          }
+        }
+      ],
+      "reason": "物體卡住、印象留在記憶中和學業留級分屬不同語境且各有固定用法。"
+    }
+  ]
+}
