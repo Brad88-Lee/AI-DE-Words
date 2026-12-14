@@ -1,0 +1,276 @@
+{
+ "p_check_id": "b3a40f55b01e0271",
+ "decisions": [
+  {
+   "word": "400-Euro-Job",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "B 的寫法更清楚說明是有收入上限的兼職"
+  },
+  {
+   "word": "abbrechen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "中途終止與折斷、拆除意思無關，依拆分條件②分開；ist 的「斷掉」維持獨立義項"
+  },
+  {
+   "word": "abschließend",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "apply",
+   "reason": "補充狀語用法 abschließend möchte ich…，說明正確"
+  },
+  {
+   "word": "abschneiden",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "von etw. abgeschnitten sein（與外界隔絕）是常見用法，gov 不同可另立義項"
+  },
+  {
+   "word": "abschrecken",
+   "path": "senses[0].gov",
+   "type": "gov_wrong",
+   "action": "apply",
+   "reason": "jdn. von etw. abschrecken 是常見句型，gov 正確"
+  },
+  {
+   "word": "abschwächen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "sich abschwächen（自行減弱）是反身用法，形態不同可拆義項"
+  },
+  {
+   "word": "abwechselnd",
+   "path": "senses",
+   "type": "pos_wrong",
+   "action": "apply",
+   "reason": "Duden 把 abwechselnd 標為形容詞，可作定語；狀語用法不另標 adv."
+  },
+  {
+   "word": "Acker",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "田地與耕地是同義詞，同一義項不放換句話說的同義詞"
+  },
+  {
+   "word": "Adventszeit",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "將臨期長度不固定，括號中的「四週」不精確，說明移到 note"
+  },
+  {
+   "word": "Adventszeit",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "apply",
+   "reason": "note 用第四個星期日交代起點較精確"
+  },
+  {
+   "word": "Aerobic",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "Aerobic 指配合音樂的有氧健身操，不是所有有氧運動"
+  },
+  {
+   "word": "Akzent",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "口音、重音（符號）、重點三者意思不同，依拆分條件②分開"
+  },
+  {
+   "word": "allmählich",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「逐漸的」本身就是自然的定語譯法，改成「漸進的」沒有更好"
+  },
+  {
+   "word": "allmählich",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "apply",
+   "reason": "補上常見的狀語譯法，對學習者有幫助"
+  },
+  {
+   "word": "anfällig",
+   "path": "senses[0].zh",
+   "type": "zh_missing",
+   "action": "apply",
+   "reason": "anfällig für Störungen（容易故障）是常見非醫療用法"
+  },
+  {
+   "word": "anfällig",
+   "path": "topics",
+   "type": "topics_bad",
+   "action": "skip",
+   "reason": "容易故障不限於科技與網路，主題維持健康與身體即可"
+  },
+  {
+   "word": "angeblich",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "apply",
+   "reason": "補充轉述未確認消息的語氣，說明正確"
+  },
+  {
+   "word": "Anhang",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "Anhang 指支持者（總稱）時沒有複數，形態不同可另立義項"
+  },
+  {
+   "word": "anlächeln",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "anlächeln 是對著某人微笑，新的描述更貼切"
+  },
+  {
+   "word": "Anlass",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "起因與特定場合意思不同，依拆分條件②分開，並以常用度排序"
+  },
+  {
+   "word": "annähern",
+   "path": "senses[1].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "B 的兩個意思幾乎同義，A 的「使（某事）趨於一致」已足夠"
+  },
+  {
+   "word": "Ansicht",
+   "path": "senses[1].zh",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "風景是 Aussicht；Ansicht 第二義是外觀、視圖"
+  },
+  {
+   "word": "anspannen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "sich anspannen 是反身用法，形態不同可拆義項"
+  },
+  {
+   "word": "Anweisung",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「說明」涵蓋 Gebrauchsanweisung 的用法，「操作指令」與「指示」意思重疊，維持 A"
+  },
+  {
+   "word": "Arbeitsweg",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "skip",
+   "reason": "commute 已能表達上班路程，改動沒有明顯改善"
+  },
+  {
+   "word": "atmungsaktiv",
+   "path": "senses[0].comp",
+   "type": "comp_wrong",
+   "action": "apply",
+   "reason": "布料透氣程度可比較，atmungsaktiver 正確"
+  },
+  {
+   "word": "atmungsaktiv",
+   "path": "senses[0].sup",
+   "type": "comp_wrong",
+   "action": "apply",
+   "reason": "同上，am atmungsaktivsten 正確"
+  },
+  {
+   "word": "Audioguide",
+   "path": "senses[0].zh",
+   "type": "zh_missing",
+   "action": "apply",
+   "reason": "Audioguide 常指實體語音導覽裝置"
+  },
+  {
+   "word": "Audioguide",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "加 device 明確呈現第一義的實體導覽器"
+  },
+  {
+   "word": "aufessen",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "第一義是吃完的動作，finishing a meal 更貼切"
+  },
+  {
+   "word": "auffrischen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "溫習知識與使煥然一新都是「使恢復新鮮」，意思相關、形態相同，應留在同一義項"
+  }
+ ],
+ "extra": [],
+ "doubt_views": [],
+ "warn_views": [
+  {
+   "id": "w001",
+   "view": "accept",
+   "reason": "提前終止與折斷、拆除意思無關，依拆分條件②分開"
+  },
+  {
+   "id": "w002",
+   "view": "accept",
+   "reason": "切下與考試表現意思無關，依拆分條件②分開"
+  },
+  {
+   "id": "w003",
+   "view": "accept",
+   "reason": "Duden 標為形容詞，狀語用法不另標 adv.，提示的 adv. 不採用"
+  },
+  {
+   "id": "w004",
+   "view": "accept",
+   "reason": "股份有限公司與學校社團是不同字的縮寫，意思無關"
+  },
+  {
+   "id": "w005",
+   "view": "accept",
+   "reason": "口音與重音（符號）意思不同，依拆分條件②分開"
+  },
+  {
+   "id": "w006",
+   "view": "accept",
+   "reason": "抽象的重點與口音意思無關，依拆分條件②分開"
+  },
+  {
+   "id": "w007",
+   "view": "accept",
+   "reason": "指支持者（總稱）時 Anhang 沒有複數，是該拆的義項；附件義項符合 given"
+  },
+  {
+   "id": "w008",
+   "view": "accept",
+   "reason": "起因與特定場合意思不同，依拆分條件②分開"
+  },
+  {
+   "id": "w009",
+   "view": "accept",
+   "reason": "看法與外觀意思無關，依拆分條件②分開"
+  },
+  {
+   "id": "w010",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項（兩個意思相關）"
+  }
+ ]
+}
