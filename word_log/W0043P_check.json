@@ -1,0 +1,559 @@
+{
+ "tool": "de_pcheck",
+ "ok": true,
+ "p_check_id": "18d6db15a81a628c",
+ "round": "W0043",
+ "errors": [],
+ "warns": [
+  {
+   "rule": "W1",
+   "word": "Verwaltung",
+   "seq": 4203,
+   "path": "senses[0]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w001"
+  },
+  {
+   "rule": "W1",
+   "word": "Wahl",
+   "seq": 4227,
+   "path": "senses[0]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w002"
+  },
+  {
+   "rule": "W1",
+   "word": "Weiterbildung",
+   "seq": 4235,
+   "path": "senses[0]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w003"
+  },
+  {
+   "rule": "W1",
+   "word": "Werbung",
+   "seq": 4237,
+   "path": "senses[0]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w004"
+  },
+  {
+   "rule": "W6a",
+   "word": "Wert",
+   "seq": 4239,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w005"
+  },
+  {
+   "rule": "W6a",
+   "word": "Wert",
+   "seq": 4239,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w006"
+  },
+  {
+   "rule": "W6d",
+   "word": "weshalb",
+   "seq": 4243,
+   "path": "senses",
+   "msg": "hints.pos 的 conj. 沒有出現在任何義項",
+   "respond": true,
+   "id": "w007"
+  },
+  {
+   "rule": "W6a",
+   "word": "wirken",
+   "seq": 4249,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w008"
+  },
+  {
+   "rule": "W1",
+   "word": "wundern",
+   "seq": 4262,
+   "path": "senses[1]",
+   "msg": "與 given 不同的欄位：refl_use（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w009"
+  },
+  {
+   "rule": "W6a",
+   "word": "Zeichen",
+   "seq": 4270,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w010"
+  },
+  {
+   "rule": "W6a",
+   "word": "Zugang",
+   "seq": 4280,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w011"
+  },
+  {
+   "rule": "W6a",
+   "word": "zugänglich",
+   "seq": 4281,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w012"
+  },
+  {
+   "rule": "W6a",
+   "word": "zugänglich",
+   "seq": 4281,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w013"
+  },
+  {
+   "rule": "W6a",
+   "word": "zugehen",
+   "seq": 4282,
+   "path": "senses[2]",
+   "msg": "與 senses[1] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w014"
+  },
+  {
+   "rule": "W6d",
+   "word": "zukünftig",
+   "seq": 4285,
+   "path": "senses",
+   "msg": "hints.pos 的 adv. 沒有出現在任何義項",
+   "respond": true,
+   "id": "w015"
+  },
+  {
+   "rule": "W6a",
+   "word": "zusammenfassen",
+   "seq": 4290,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w016"
+  },
+  {
+   "rule": "W6a",
+   "word": "Zuschlag",
+   "seq": 4294,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w017"
+  }
+ ],
+ "doubts": [
+  {
+   "id": "d001",
+   "word": "Virus",
+   "seq": 4210,
+   "path": "given.gender",
+   "given": [
+    "m"
+   ],
+   "suggest": [
+    "n",
+    "m"
+   ],
+   "respond": true,
+   "from": [
+    {
+     "by": "A",
+     "reason": "Duden 標準為 das Virus，der Virus 為口語用法；已照 given 寫 m，並在 note 說明",
+     "suggest": [
+      "n",
+      "m"
+     ]
+    },
+    {
+     "by": "B",
+     "reason": "生物與醫療語境通常用中性 das Virus，鎖定值只有陽性而漏了最常用的性別。",
+     "suggest": [
+      "n",
+      "m"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d002",
+   "word": "wundern",
+   "seq": 4262,
+   "path": "given.refl_use",
+   "given": "only",
+   "suggest": "some",
+   "respond": true,
+   "from": [
+    {
+     "by": "B",
+     "reason": "sich wundern 表示感到意外，但 Das wundert mich 表示某事使人意外，這是不帶反身代名詞的常見用法。",
+     "suggest": "some"
+    }
+   ]
+  }
+ ],
+ "issues": {
+  "counts": {
+   "applied": 25,
+   "given": 2
+  },
+  "attention": []
+ },
+ "unsure": [
+  {
+   "word": "verwandt",
+   "path": "senses[0].comp",
+   "reason": "Duden 未給比較級，按不可比較寫 null"
+  },
+  {
+   "word": "vordere",
+   "path": "senses[0].comp",
+   "reason": "本身含比較意味，寫 null，最高級 vorderste 寫在 note"
+  },
+  {
+   "word": "Wirklichkeit",
+   "path": "senses[0].plural",
+   "reason": "Duden 有複數 Wirklichkeiten，但很少用"
+  }
+ ],
+ "hints_dropped": [],
+ "p_report": {
+  "tool": "de_check_word",
+  "rules_version": 2,
+  "round": "W0043",
+  "stage": "P",
+  "attempt": 1,
+  "expected": 100,
+  "got": 100,
+  "gate": "REPORT",
+  "counts": {
+   "ERROR": 0,
+   "WARN": 17,
+   "INFO": 14,
+   "respond": 17
+  },
+  "signature": "none",
+  "truncated": false,
+  "missing_ratio": 0.0,
+  "parse": {
+   "whole_ok": true,
+   "cut_tail": false,
+   "syntax_errors": 0
+  },
+  "errors": [],
+  "warns": [
+   {
+    "rule": "W1",
+    "word": "Verwaltung",
+    "seq": 4203,
+    "path": "senses[0]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Wahl",
+    "seq": 4227,
+    "path": "senses[0]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Weiterbildung",
+    "seq": 4235,
+    "path": "senses[0]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Werbung",
+    "seq": 4237,
+    "path": "senses[0]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Wert",
+    "seq": 4239,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Wert",
+    "seq": 4239,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6d",
+    "word": "weshalb",
+    "seq": 4243,
+    "path": "senses",
+    "msg": "hints.pos 的 conj. 沒有出現在任何義項",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "wirken",
+    "seq": 4249,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "wundern",
+    "seq": 4262,
+    "path": "senses[1]",
+    "msg": "與 given 不同的欄位：refl_use（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Zeichen",
+    "seq": 4270,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Zugang",
+    "seq": 4280,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "zugänglich",
+    "seq": 4281,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "zugänglich",
+    "seq": 4281,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "zugehen",
+    "seq": 4282,
+    "path": "senses[2]",
+    "msg": "與 senses[1] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6d",
+    "word": "zukünftig",
+    "seq": 4285,
+    "path": "senses",
+    "msg": "hints.pos 的 adv. 沒有出現在任何義項",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "zusammenfassen",
+    "seq": 4290,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Zuschlag",
+    "seq": 4294,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   }
+  ],
+  "info": [
+   {
+    "rule": "I2",
+    "word": "verurteilen",
+    "seq": 4202,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「判決」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "verurteilen",
+    "seq": 4202,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「定罪」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "verwandt",
+    "seq": 4204,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「（事物、語言）相近的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Verzeihung",
+    "seq": 4207,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「抱歉」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "verzichten",
+    "seq": 4208,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「不要」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "voraus",
+    "seq": 4214,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「走在前面」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "wirken",
+    "seq": 4249,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「產生作用」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Wirt",
+    "seq": 4252,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「旅店或餐館老闆」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Wissen",
+    "seq": 4253,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「知曉」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Wunder",
+    "seq": 4261,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「難怪」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "zukünftig",
+    "seq": 4285,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「今後」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Zündholz",
+    "seq": 4288,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「zünden」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "zurechtkommen",
+    "seq": 4289,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「處理好」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Zweck",
+    "seq": 4300,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「意義」沒有逐字出現在任何 zh"
+   }
+  ],
+  "doubts": [],
+  "pending": [],
+  "skipped": [
+   "S12、I3（回報檔，第 ② 段）"
+  ],
+  "stats": {
+   "entries": 100,
+   "error_entries": 0,
+   "senses_avg": 1.22,
+   "meanings_avg": 1.88,
+   "w3_nodata": 0,
+   "bands": [
+    {
+     "from": 1,
+     "to": 25,
+     "got": 25,
+     "errors": 0,
+     "warns": 1
+    },
+    {
+     "from": 26,
+     "to": 50,
+     "got": 25,
+     "errors": 0,
+     "warns": 7
+    },
+    {
+     "from": 51,
+     "to": 75,
+     "got": 25,
+     "errors": 0,
+     "warns": 2
+    },
+    {
+     "from": 76,
+     "to": 100,
+     "got": 25,
+     "errors": 0,
+     "warns": 7
+    }
+   ],
+   "by_rule": {
+    "I1": 1,
+    "I2": 13,
+    "W1": 5,
+    "W6a": 10,
+    "W6d": 2
+   }
+  }
+ },
+ "signature": "none",
+ "f_preview": {
+  "counts": {
+   "ERROR": 0,
+   "WARN": 17,
+   "INFO": 14,
+   "respond": 17
+  },
+  "signature": "none"
+ }
+}
