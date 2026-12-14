@@ -1,0 +1,385 @@
+{
+  "batch": "W0049",
+  "checked": 100,
+  "reviewed": [
+    "Heideblütenfest",
+    "Heidekönig",
+    "Heidekraut",
+    "Heidschnucke",
+    "Heimatmuseum",
+    "Heiratsantrag",
+    "heiter",
+    "Heizen",
+    "Hemdkragen",
+    "herausfordern",
+    "Herde",
+    "herrschen",
+    "herum",
+    "herumreichen",
+    "herumstehen",
+    "Heu",
+    "hilfsbereit",
+    "Hilfsmittel",
+    "Hindernis",
+    "hineinstopfen",
+    "hingegen",
+    "hinlegen",
+    "hinsetzen",
+    "hinstellen",
+    "hinzufügen",
+    "hochfahren",
+    "hochlegen",
+    "Höchstgeschwindigkeit",
+    "hochziehen",
+    "Hockeymannschaft",
+    "Höhenmeter",
+    "Holzhaus",
+    "Homeoffice",
+    "Hübsche",
+    "humorvoll",
+    "Hundebaby",
+    "Hundesteuer",
+    "hurra",
+    "Hüttenbuch",
+    "Hüttenbucheintrag",
+    "Hüttenregel",
+    "Hüttenschlafsack",
+    "Hüttenwirt",
+    "igitt",
+    "Ignorant",
+    "iih",
+    "Illustrierte",
+    "im Voraus",
+    "Industriebetrieb",
+    "Industriekaufmann",
+    "Informations-Callcenter",
+    "Informationsbroschüre",
+    "infrage kommen",
+    "Infrastruktur",
+    "Inhaltspunkt",
+    "Inlandsflug",
+    "Innenhof",
+    "Innenstadt",
+    "Intelligenztest",
+    "Intranet",
+    "Irak",
+    "irgendetwas",
+    "irgendjemand",
+    "irgendwie",
+    "irreal",
+    "jahrelang",
+    "Jahresabschluss",
+    "Jahresende",
+    "Jahrestag",
+    "jährlich",
+    "Japan",
+    "jeweilig",
+    "jubeln",
+    "Jugenderlebnis",
+    "Jugendzeitschrift",
+    "Jugendzentrum",
+    "juhu",
+    "Käfig",
+    "Kaiserschmarrn",
+    "Kaninchen",
+    "Kanzlei",
+    "Kanzler",
+    "Kategorie",
+    "Katzenhaar",
+    "kaufmännisch",
+    "kausal",
+    "Kenntnis",
+    "Kernenergie",
+    "kikeriki",
+    "Kindergärtner",
+    "Kinderhaus",
+    "Klatsch",
+    "Kletterkurs",
+    "Klettern",
+    "Klettertour",
+    "Klimaerwärmung",
+    "Klimaschutz",
+    "Klobürste",
+    "Kluge",
+    "knüpfen"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Heidekraut",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "帚石楠"
+      ],
+      "reason": "詞條指石楠荒原常見的帚石楠整株植物，「石南花」容易讓人只想到花朵。"
+    },
+    {
+      "word": "Heidschnucke",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "medium",
+      "fix": "德國北部的傳統綿羊類群，包含數個品種，常見於呂內堡荒原。",
+      "reason": "Heidschnucke 涵蓋數個綿羊品種，這些綿羊並不限於呂內堡荒原。"
+    },
+    {
+      "word": "Heizen",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "供暖",
+        "取暖"
+      ],
+      "reason": "除了個人取暖，Heizen 也指為房屋供暖，例如計算暖氣用電量時。"
+    },
+    {
+      "word": "herausfordern",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "挑戰（某人）",
+        "挑釁（某人）",
+        "考驗（某人的能力）"
+      ],
+      "reason": "Die Aufgabe fordert mich heraus 等用法是說任務考驗能力。"
+    },
+    {
+      "word": "hinstellen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "放置（到某處）"
+          ],
+          "forms": {
+            "pres3": "stellt hin",
+            "pret": "stellte hin",
+            "perf": "hat hingestellt"
+          },
+          "sep": "hin"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "站到（某處）"
+          ],
+          "forms": {
+            "pres3": "stellt hin",
+            "pret": "stellte hin",
+            "perf": "hat hingestellt"
+          },
+          "sep": "hin",
+          "refl": "akk"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "把（某人或某事）說成"
+          ],
+          "forms": {
+            "pres3": "stellt hin",
+            "pret": "stellte hin",
+            "perf": "hat hingestellt"
+          },
+          "sep": "hin",
+          "note": "常用 als，例：jemanden als Lügner hinstellen。"
+        }
+      ],
+      "reason": "把人或事描繪成某種樣子和放置物體是不同的用法，前者常搭配 als。"
+    },
+    {
+      "word": "hochfahren",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "開機（電腦等）",
+            "提高（產量等）"
+          ],
+          "forms": {
+            "pres3": "fährt hoch",
+            "pret": "fuhr hoch",
+            "perf": "hat hochgefahren"
+          },
+          "sep": "hoch"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "向上開（車）"
+          ],
+          "forms": {
+            "pres3": "fährt hoch",
+            "pret": "fuhr hoch",
+            "perf": "ist hochgefahren"
+          },
+          "sep": "hoch"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "（電腦等）啟動"
+          ],
+          "forms": {
+            "pres3": "fährt hoch",
+            "pret": "fuhr hoch",
+            "perf": "ist hochgefahren"
+          },
+          "sep": "hoch"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "猛然起身"
+          ],
+          "forms": {
+            "pres3": "fährt hoch",
+            "pret": "fuhr hoch",
+            "perf": "ist hochgefahren"
+          },
+          "sep": "hoch"
+        }
+      ],
+      "reason": "電腦自己啟動用 ist hochgefahren，與替設備開機的 hat hochgefahren 需要分開呈現。"
+    },
+    {
+      "word": "Höhenmeter",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "高差（以公尺計）",
+        "累積爬升（以公尺計）"
+      ],
+      "reason": "健行路線的 Höhenmeter 通常以公尺表示上升或下降的高差，「海拔公尺」容易混淆路程高差和所在位置的海拔。"
+    },
+    {
+      "word": "Hüttenwirt",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "山屋經營者"
+      ],
+      "reason": "Hüttenwirt 指經營山屋並接待旅客的人，「管理員」容易讓人只想到巡查或維護。"
+    },
+    {
+      "word": "igitt",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "🤢 常用來表示生理上的噁心反胃，也可能讓人聯想到快吐了。"
+    },
+    {
+      "word": "Illustrierte",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "以圖片為主的大眾雜誌"
+      ],
+      "reason": "Illustrierte 以照片和插圖為特色，「大眾雜誌」的範圍太廣。"
+    },
+    {
+      "word": "Industriekaufmann",
+      "path": "given.plural",
+      "type": "given_doubt",
+      "severity": "medium",
+      "fix": "Industriekaufleute",
+      "reason": "這個德國職稱的常用複數是 Industriekaufleute，建議採用這個形式。"
+    },
+    {
+      "word": "Jahresabschluss",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "年度決算",
+        "年度財務報表"
+      ],
+      "reason": "財會用語 Jahresabschluss 指年度結算或結算後的整套財務報表，「年終」只表示時間。"
+    },
+    {
+      "word": "juhu",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "耶（表示高興）"
+      ],
+      "reason": "Juhu 是表示欣喜的感嘆詞，遠距離呼喚通常用 huhu。"
+    },
+    {
+      "word": "Kenntnis",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "知識"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Kenntnisse",
+          "note": "專業知識或技能常用複數 Kenntnisse。"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "（對某事的）了解"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null,
+          "note": "例：von einer Sache Kenntnis haben，表示知悉某事。",
+          "gov": "von + Dat"
+        }
+      ],
+      "reason": "知悉某件事通常用單數並可搭配 von，專業知識或技能則常用複數。"
+    },
+    {
+      "word": "Kernenergie",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "核能是一種能源，「nuclear power plant」指的是核能發電廠。"
+    },
+    {
+      "word": "Klatsch",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "八卦",
+        "流言蜚語"
+      ],
+      "reason": "Klatsch 指關於他人私事的傳聞或議論，「閒聊」含義太廣。"
+    },
+    {
+      "word": "Klettertour",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "climbing trip",
+      "reason": "Klettertour 指一次攀登行程，mountain climbing 指攀登這項活動。"
+    }
+  ]
+}
