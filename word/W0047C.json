@@ -1,0 +1,319 @@
+{
+ "p_check_id": "74a4a666bcefc95b",
+ "decisions": [
+  {
+   "word": "Einleitung",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "「引言」與「開始」意思相關、形態相同，依規則放同一義項；B 的「開始（程序）」也有大陸用語疑慮（回應 w001）"
+  },
+  {
+   "word": "einprägen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "使（某人）牢記帶與格受詞（gov 不同），與壓印分開合理"
+  },
+  {
+   "word": "einschließen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "「鎖起來／包圍」與「包括」是無關的兩個意思，拆開合理（回應 w004）"
+  },
+  {
+   "word": "Einstand",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "名詞指到職請客的聚會，說法較清楚"
+  },
+  {
+   "word": "einstecken",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "實體的放進／插上與「忍受批評」意思無關，拆開合理（回應 w005）"
+  },
+  {
+   "word": "Einstellung",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "補上常見的「停止（生產、調查等）」義，四個意思彼此無關"
+  },
+  {
+   "word": "Elektroauto",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "「電動汽車」明確指汽車，避免與電動機車混淆"
+  },
+  {
+   "word": "Elternhaus",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "父母家與家庭出身意思相關、形態相同，依規則放同一義項（回應 w009）"
+  },
+  {
+   "word": "emotional",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "關係義不可比較、程度義可比較，comp/sup 不同，拆開合理"
+  },
+  {
+   "word": "Entdeckungsreise",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "探索之旅較貼近原意"
+  },
+  {
+   "word": "erarbeiten",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "靠努力取得常用與格反身（refl 不同），拆開合理"
+  },
+  {
+   "word": "Erfüllung",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "實現／履行與滿足感意思相關、形態相同，A 放同一義項即可（回應 w011）"
+  },
+  {
+   "word": "Erkenntnis",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "「認知、領悟、研究發現」比「認識、見解」準確，避免「認識某人」的誤解"
+  },
+  {
+   "word": "Erledigung",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "辦理與差事意思相關，A 的單一義項已符合鎖定複數 Erledigungen，不必拆出無複數義項（回應 w012）"
+  },
+  {
+   "word": "Ersatzteil",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "單數主體較貼近詞條"
+  },
+  {
+   "word": "Erststudium",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「首次修讀的大學學程」冗長，A 的「第一學位課程」已足夠清楚"
+  },
+  {
+   "word": "Erzieher",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「兒少照顧教育人員」不是台灣慣用說法；A 的「幼教老師、教育者」可接受"
+  },
+  {
+   "word": "Erzieher",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "skip",
+   "reason": "第一個意思維持幼教老師，kindergarten teacher 與之對應"
+  },
+  {
+   "word": "Essigsoße",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "apply",
+   "reason": "vinegar-based sauce 範圍較符合醋汁"
+  },
+  {
+   "word": "Experiment",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "apply",
+   "reason": "🧪 有化學、檢驗等其他聯想，依規則填 null"
+  },
+  {
+   "word": "Expo",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "skip",
+   "reason": "Expo 一般就指世界博覽會，world expo 較能畫成具體圖片"
+  },
+  {
+   "word": "Fachschule",
+   "path": "senses[0].zh",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "德國 Fachschule 是職業進修學校，與台灣專科學校不同，原譯會誤導"
+  },
+  {
+   "word": "Fachtext",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "專業文本涵蓋範圍較正確"
+  },
+  {
+   "word": "Fahrradstraße",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "apply",
+   "reason": "補充通行規定的說明，正確且在 60 字內"
+  },
+  {
+   "word": "fallen lassen",
+   "path": "senses[1].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「放開拘束」不自然；改用 extra，只採用「讓自己倒下」並保留「放鬆自己」"
+  },
+  {
+   "word": "familiär",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "家庭方面的不可比較、親近隨和的可比較，comp/sup 不同，拆開合理"
+  },
+  {
+   "word": "Ferientag",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "Ferientag 是假期中的一天，不等於國定假日"
+  },
+  {
+   "word": "Fischstäbchen",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「炸魚條」是台灣通行名稱，B 的說法冗長"
+  },
+  {
+   "word": "Folie",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "apply",
+   "reason": "實體薄膜與簡報投影片在現代用法是無關的意思，拆開合理（回應 w015）"
+  },
+  {
+   "word": "Fremdsprachenkorrespondent",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "交代商務文書性質，較準確"
+  }
+ ],
+ "extra": [
+  {
+   "word": "Einsatz",
+   "path": "senses",
+   "value": [
+    {
+     "pos": "n.",
+     "zh": [
+      "投入",
+      "使用",
+      "出動",
+      "賭注"
+     ],
+     "gender": [
+      "m"
+     ],
+     "plural": "Einsätze"
+    }
+   ],
+   "reason": "賭注就是投入的金額，與投入意思相關、形態相同，合併成一個義項（回應 w003）"
+  },
+  {
+   "word": "fallen lassen",
+   "path": "senses[1].zh",
+   "value": [
+    "讓自己倒下",
+    "放鬆自己"
+   ],
+   "reason": "sich fallen lassen 是讓自己倒下或放鬆，比「倒下」準確"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": [
+  {
+   "id": "w001",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w003",
+   "view": "fix",
+   "reason": "已用 extra 把賭注併入第一義項"
+  },
+  {
+   "id": "w004",
+   "view": "accept",
+   "reason": "「把…鎖起來／包圍」與「包括」在現代用法是無關的意思，可拆"
+  },
+  {
+   "id": "w005",
+   "view": "accept",
+   "reason": "放進口袋／插上與忍受批評意思無關，可拆"
+  },
+  {
+   "id": "w006",
+   "view": "accept",
+   "reason": "態度與設定是 einstellen 不同、無關的意思"
+  },
+  {
+   "id": "w007",
+   "view": "accept",
+   "reason": "僱用與態度是無關的意思"
+  },
+  {
+   "id": "w008",
+   "view": "accept",
+   "reason": "停止（生產、調查）與態度是無關的意思"
+  },
+  {
+   "id": "w009",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w010",
+   "view": "accept",
+   "reason": "das Erbe（遺產）與 der Erbe（繼承人）性別不同、是不同的字，必須拆；遺產義符合鎖定值"
+  },
+  {
+   "id": "w011",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的單一義項"
+  },
+  {
+   "id": "w012",
+   "view": "fix",
+   "reason": "skip B 的拆分，A 的單一義項符合鎖定複數"
+  },
+  {
+   "id": "w014",
+   "view": "accept",
+   "reason": "砍伐樹木與做出判決是無關的兩個意思"
+  },
+  {
+   "id": "w015",
+   "view": "accept",
+   "reason": "薄膜與簡報投影片在現代用法是無關的意思"
+  },
+  {
+   "id": "w016",
+   "view": "accept",
+   "reason": "der/die Fremde（陌生人）與 die Fremde（異鄉）形態、意思都不同，必須拆；陌生人義符合鎖定值"
+  }
+ ]
+}
