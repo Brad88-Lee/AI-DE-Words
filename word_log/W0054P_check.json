@@ -1,0 +1,355 @@
+{
+ "tool": "de_pcheck",
+ "ok": true,
+ "p_check_id": "2318ae3f33b283dd",
+ "round": "W0054",
+ "errors": [],
+ "warns": [
+  {
+   "rule": "W6a",
+   "word": "Surfen",
+   "seq": 5306,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w001"
+  },
+  {
+   "rule": "W6a",
+   "word": "Teekesselchen",
+   "seq": 5325,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w002"
+  },
+  {
+   "rule": "W6a",
+   "word": "Überführung",
+   "seq": 5366,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w003"
+  },
+  {
+   "rule": "W6a",
+   "word": "Übergang",
+   "seq": 5367,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w004"
+  },
+  {
+   "rule": "W6a",
+   "word": "übertragen",
+   "seq": 5377,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w005"
+  },
+  {
+   "rule": "W6a",
+   "word": "übertragen",
+   "seq": 5377,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w006"
+  },
+  {
+   "rule": "W6a",
+   "word": "übertragen",
+   "seq": 5377,
+   "path": "senses[3]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w007"
+  },
+  {
+   "rule": "W6a",
+   "word": "umfassen",
+   "seq": 5385,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w008"
+  }
+ ],
+ "doubts": [],
+ "issues": {
+  "counts": {
+   "applied": 20,
+   "uncertain": 1
+  },
+  "attention": []
+ },
+ "unsure": [
+  {
+   "word": "Teekesselchen",
+   "path": "senses[0].zh",
+   "reason": "「一詞多義猜謎遊戲」的中文說法不確定"
+  },
+  {
+   "word": "Tour-Auto",
+   "path": "senses[0].zh",
+   "reason": "詞義少見，推測為巡迴用車"
+  },
+  {
+   "word": "unerwartet",
+   "path": "senses[0].comp",
+   "reason": "是否常比較不確定"
+  },
+  {
+   "word": "überrascht",
+   "path": "senses[0].comp",
+   "reason": "分詞形容詞的比較級少用"
+  },
+  {
+   "word": "Tourismusbranche",
+   "path": "senses[0].plural",
+   "reason": "複數少用"
+  },
+  {
+   "word": "Teamarbeitsplatz",
+   "path": "senses[0].parts",
+   "reason": "也可拆成 Teamarbeit＋Platz"
+  }
+ ],
+ "hints_dropped": [],
+ "p_report": {
+  "tool": "de_check_word",
+  "rules_version": 2,
+  "round": "W0054",
+  "stage": "P",
+  "attempt": 1,
+  "expected": 100,
+  "got": 100,
+  "gate": "REPORT",
+  "counts": {
+   "ERROR": 0,
+   "WARN": 8,
+   "INFO": 12,
+   "respond": 8
+  },
+  "signature": "none",
+  "truncated": false,
+  "missing_ratio": 0.0,
+  "parse": {
+   "whole_ok": true,
+   "cut_tail": false,
+   "syntax_errors": 0
+  },
+  "errors": [],
+  "warns": [
+   {
+    "rule": "W6a",
+    "word": "Surfen",
+    "seq": 5306,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Teekesselchen",
+    "seq": 5325,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Überführung",
+    "seq": 5366,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Übergang",
+    "seq": 5367,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "übertragen",
+    "seq": 5377,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "übertragen",
+    "seq": 5377,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "übertragen",
+    "seq": 5377,
+    "path": "senses[3]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "umfassen",
+    "seq": 5385,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   }
+  ],
+  "info": [
+   {
+    "rule": "I1",
+    "word": "teamfähig",
+    "seq": 5322,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「fähig」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Teamgeist",
+    "seq": 5323,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Geist」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Textaufbau",
+    "seq": 5330,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Aufbau」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Tierarztbesuch",
+    "seq": 5336,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Tierarzt」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Tischmanieren",
+    "seq": 5341,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Manier」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Tourismusbranche",
+    "seq": 5345,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Branche」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Trommelkurs",
+    "seq": 5358,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Trommel」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Turnschuh",
+    "seq": 5363,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「turnen」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Übersetzungsanfrage",
+    "seq": 5373,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Anfrage」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Umbauarbeit",
+    "seq": 5383,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Umbau」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Umbauplan",
+    "seq": 5384,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Umbau」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "umweltbewusst",
+    "seq": 5393,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「bewusst」不在字表"
+   }
+  ],
+  "doubts": [],
+  "pending": [],
+  "skipped": [
+   "S12、I3（回報檔，第 ② 段）"
+  ],
+  "stats": {
+   "entries": 100,
+   "error_entries": 0,
+   "senses_avg": 1.11,
+   "meanings_avg": 1.71,
+   "w3_nodata": 7,
+   "bands": [
+    {
+     "from": 1,
+     "to": 25,
+     "got": 25,
+     "errors": 0,
+     "warns": 2
+    },
+    {
+     "from": 26,
+     "to": 50,
+     "got": 25,
+     "errors": 0,
+     "warns": 0
+    },
+    {
+     "from": 51,
+     "to": 75,
+     "got": 25,
+     "errors": 0,
+     "warns": 2
+    },
+    {
+     "from": 76,
+     "to": 100,
+     "got": 25,
+     "errors": 0,
+     "warns": 4
+    }
+   ],
+   "by_rule": {
+    "I1": 12,
+    "W6a": 8
+   }
+  }
+ },
+ "signature": "none",
+ "f_preview": {
+  "counts": {
+   "ERROR": 0,
+   "WARN": 8,
+   "INFO": 12,
+   "respond": 8
+  },
+  "signature": "none"
+ }
+}

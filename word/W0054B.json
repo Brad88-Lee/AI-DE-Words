@@ -1,0 +1,446 @@
+{
+  "batch": "W0054",
+  "checked": 100,
+  "reviewed": [
+    "Studiengebühren",
+    "Studienwahl",
+    "stundenlang",
+    "Suchtverhalten",
+    "Südafrika",
+    "Surfen",
+    "süßen",
+    "Synagoge",
+    "Syrien",
+    "Tablet-PC",
+    "Tabu",
+    "Tages-Kurs",
+    "Tageslicht",
+    "Tagesordnung",
+    "tagsüber",
+    "Tanztee",
+    "Tätigkeitsbericht",
+    "tatkräftig",
+    "Teamarbeit",
+    "Teamarbeitsplatz",
+    "Teambesprechung",
+    "teamfähig",
+    "Teamgeist",
+    "technologisch",
+    "Teekesselchen",
+    "Teilung",
+    "Teilzeitstelle",
+    "telefonisch",
+    "Telefonstimme",
+    "Textaufbau",
+    "Textilindustrie",
+    "Theaterproduktion",
+    "Themenbereich",
+    "Theoriezeit",
+    "These",
+    "Tierarztbesuch",
+    "Tierhandlung",
+    "Tierheim",
+    "Tierschutz",
+    "Tischlerei",
+    "Tischmanieren",
+    "todmüde",
+    "Toilettengang",
+    "Tour-Auto",
+    "Tourismusbranche",
+    "Tourismusbroschüre",
+    "Tourismusmesse",
+    "Tournee",
+    "Tournee-Bus",
+    "Traditionsbetrieb",
+    "Tratsch",
+    "Traumjob",
+    "Traummann",
+    "Traumreise",
+    "Trauzeuge",
+    "Treffen",
+    "Trinkwasser",
+    "Trommelkurs",
+    "Truppe",
+    "Tschechoslowakei",
+    "türkisch",
+    "Turnier",
+    "Turnschuh",
+    "übereinstimmen",
+    "überfordern",
+    "Überführung",
+    "Übergang",
+    "überglücklich",
+    "Übernachtungsmöglichkeit",
+    "überraschend",
+    "überrascht",
+    "Übersetzen",
+    "Übersetzungsanfrage",
+    "Übersetzungsfehler",
+    "Übersetzungsprobe",
+    "überspringen",
+    "übertragen",
+    "Überwachung",
+    "überzeugt",
+    "übrig bleiben",
+    "Uhrwerk",
+    "ui",
+    "Umbauarbeit",
+    "Umbauplan",
+    "umfassen",
+    "Umfeld",
+    "umschreiben",
+    "umsehen",
+    "Umsetzung",
+    "Umstand",
+    "Umsteigen",
+    "umwandeln",
+    "umweltbewusst",
+    "Umweltprojekt",
+    "Umweltverschmutzer",
+    "undenkbar",
+    "undeutlich",
+    "unerwartet",
+    "unfair",
+    "ungeduldig"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Surfen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "衝浪"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "瀏覽網路"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": null
+        }
+      ],
+      "reason": "水上運動和瀏覽網頁是兩個常用意思，可分列來區分使用情境。"
+    },
+    {
+      "word": "süßen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "使變甜",
+        "加糖或甜味劑"
+      ],
+      "reason": "süßen 可用糖、蜂蜜或其他甜味劑調整甜度。"
+    },
+    {
+      "word": "Teekesselchen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "小茶壺"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Teekesselchen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "猜同形詞的遊戲"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Teekesselchen",
+          "note": "用兩種意思當線索，猜寫法相同的詞，如 Bank 可指銀行或長椅。"
+        }
+      ],
+      "reason": "小茶壺和猜同形詞的遊戲是不同概念，遊戲名稱也可用例子說明。"
+    },
+    {
+      "word": "Textilindustrie",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "紡織業指整個產業，textile factory 只指個別工廠。"
+    },
+    {
+      "word": "These",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "論點",
+        "有待論證的主張"
+      ],
+      "reason": "These 指提出來支持或論證的主張，「論題」通常只是討論的題目。"
+    },
+    {
+      "word": "todmüde",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "累極了的",
+        "睏得要命的"
+      ],
+      "reason": "todmüde 也常形容睏得快睡著，兩個釋義可分別涵蓋疲累和睏倦。"
+    },
+    {
+      "word": "Tour-Auto",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "uncertain",
+      "fix": null,
+      "reason": "現有輸入缺少例句，無法確定 Tour 指演出巡迴或一般行程。"
+    },
+    {
+      "word": "Tour-Auto",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "英語 touring car 常指房車或某類賽車，德文詞條的具體用車語境尚待確認。"
+    },
+    {
+      "word": "Tournee",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "medium",
+      "fix": "複數也可寫 Tournees。",
+      "reason": "Tourneen 的另一個複數形式是 Tournees，原註記 Tourneens 多了一個 n。"
+    },
+    {
+      "word": "Trauzeuge",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "結婚見證人"
+      ],
+      "reason": "Trauzeuge 指在婚禮上見證婚姻的人，「證婚人」在台灣也常指負責主持證婚儀式的人。"
+    },
+    {
+      "word": "Übergang",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "過渡",
+            "轉變"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Übergänge"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "通道",
+            "穿越處"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Übergänge"
+        }
+      ],
+      "reason": "狀態的過渡與可跨越道路或邊界的地點在日常語境中意思不同。"
+    },
+    {
+      "word": "überspringen",
+      "path": "senses[1].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "跳到另一邊",
+        "（火花或火勢）竄到另一處"
+      ],
+      "reason": "可分用法強調火花或火勢跳到另一個位置，單寫「蔓延」容易被理解為逐步擴散。"
+    },
+    {
+      "word": "übertragen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "轉播",
+            "傳輸"
+          ],
+          "forms": {
+            "pres3": "überträgt",
+            "pret": "übertrug",
+            "perf": "hat übertragen"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "移交（權利）",
+            "交付（任務）"
+          ],
+          "forms": {
+            "pres3": "überträgt",
+            "pret": "übertrug",
+            "perf": "hat übertragen"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "傳染",
+            "傳播（病原）"
+          ],
+          "forms": {
+            "pres3": "überträgt",
+            "pret": "übertrug",
+            "perf": "hat übertragen"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "譯成另一種語言"
+          ],
+          "forms": {
+            "pres3": "überträgt",
+            "pret": "übertrug",
+            "perf": "hat übertragen"
+          }
+        }
+      ],
+      "reason": "媒體傳輸、交付任務或權利、傳染和翻譯各有不同的對象與搭配，建議分列。"
+    },
+    {
+      "word": "Überwachung",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": null,
+      "reason": "Überwachung 指監視行為或制度，surveillance camera 只代表可能使用的器材。"
+    },
+    {
+      "word": "überzeugt",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "深信的",
+        "信奉（某理念）的"
+      ],
+      "reason": "überzeugt 強調相信某事或抱持某種信念，「堅定」也可能只指態度不退讓。"
+    },
+    {
+      "word": "umfassen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "包含",
+            "涵蓋"
+          ],
+          "forms": {
+            "pres3": "umfasst",
+            "pret": "umfasste",
+            "perf": "hat umfasst"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "用手握住",
+            "用手臂環抱"
+          ],
+          "forms": {
+            "pres3": "umfasst",
+            "pret": "umfasste",
+            "perf": "hat umfasst"
+          }
+        }
+      ],
+      "reason": "umfassen 另有具體的環握或環抱用法，例如用手握住把手。"
+    },
+    {
+      "word": "umschreiben",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "改寫",
+        "變更（登記資料）"
+      ],
+      "reason": "可分的 umschreiben 也常用於車輛過戶或更改登記名稱。"
+    },
+    {
+      "word": "umschreiben",
+      "path": "senses[1].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "用別的說法描述",
+        "換句話說"
+      ],
+      "reason": "不可分的 umschreiben 常指用其他詞句繞著說或重新描述某個概念。"
+    },
+    {
+      "word": "Umsteigen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "轉乘"
+      ],
+      "reason": "Umsteigen 可用於轉搭公車、火車、飛機等不同交通工具，「換車」涵蓋的情境較窄。"
+    },
+    {
+      "word": "Umsteigen",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "transit transfer",
+      "reason": "changing trains 只呈現鐵路轉乘，用較通用的查詢可涵蓋不同公共運輸情境。"
+    },
+    {
+      "word": "unerwartet",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "出乎意料的"
+      ],
+      "reason": "unerwartet 強調原先沒有料到，事情發生得快慢並非這個詞的重點。"
+    }
+  ]
+}
