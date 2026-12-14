@@ -1,0 +1,479 @@
+{
+ "tool": "de_pcheck",
+ "ok": true,
+ "p_check_id": "255cdf93ce20b40b",
+ "round": "W0035",
+ "errors": [],
+ "warns": [
+  {
+   "rule": "W6a",
+   "word": "Erklärung",
+   "seq": 3408,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w001"
+  },
+  {
+   "rule": "W6a",
+   "word": "Faktor",
+   "seq": 3437,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w002"
+  },
+  {
+   "rule": "W1",
+   "word": "Fantasie",
+   "seq": 3441,
+   "path": "senses[0]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w003"
+  },
+  {
+   "rule": "W6a",
+   "word": "fassen",
+   "seq": 3442,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w004"
+  },
+  {
+   "rule": "W6a",
+   "word": "fassen",
+   "seq": 3442,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w005"
+  },
+  {
+   "rule": "W6a",
+   "word": "festhalten",
+   "seq": 3447,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w006"
+  },
+  {
+   "rule": "W6a",
+   "word": "festsetzen",
+   "seq": 3451,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w007"
+  },
+  {
+   "rule": "W6a",
+   "word": "Forderung",
+   "seq": 3469,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w008"
+  },
+  {
+   "rule": "W1",
+   "word": "Förderung",
+   "seq": 3470,
+   "path": "senses[1]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w009"
+  },
+  {
+   "rule": "W1",
+   "word": "frieren",
+   "seq": 3485,
+   "path": "senses[1]",
+   "msg": "與 given 不同的欄位：forms.perf（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w010"
+  },
+  {
+   "rule": "W6a",
+   "word": "führen",
+   "seq": 3489,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w011"
+  },
+  {
+   "rule": "W6a",
+   "word": "führen",
+   "seq": 3489,
+   "path": "senses[3]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w012"
+  },
+  {
+   "rule": "W6a",
+   "word": "Gang",
+   "seq": 3495,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w013"
+  },
+  {
+   "rule": "W6a",
+   "word": "Gang",
+   "seq": 3495,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w014"
+  },
+  {
+   "rule": "W6a",
+   "word": "Gang",
+   "seq": 3495,
+   "path": "senses[3]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w015"
+  }
+ ],
+ "doubts": [
+  {
+   "id": "d001",
+   "word": "feststehen",
+   "seq": 3452,
+   "path": "given.forms.perf",
+   "given": "ist festgestanden",
+   "suggest": "hat festgestanden",
+   "respond": true,
+   "from": [
+    {
+     "by": "A",
+     "reason": "Duden 標準德語用 hat festgestanden，ist 屬德國南部、奧地利、瑞士用法",
+     "suggest": "hat festgestanden"
+    },
+    {
+     "by": "B",
+     "reason": "德國多用 hat festgestanden，鎖定的 ist festgestanden 是南德、奧地利及瑞士常見的變體。",
+     "suggest": "hat festgestanden"
+    }
+   ]
+  }
+ ],
+ "issues": {
+  "counts": {
+   "applied": 32,
+   "given": 1
+  },
+  "attention": []
+ },
+ "unsure": [
+  {
+   "word": "Ersatz",
+   "path": "senses[0].plural",
+   "reason": "Duden 未列複數，填 null"
+  },
+  {
+   "word": "erschöpft",
+   "path": "senses[0].comp",
+   "reason": "是否常比較不確定，依一般用法填 erschöpfter／am erschöpftesten"
+  },
+  {
+   "word": "fließend",
+   "path": "senses[0].comp",
+   "reason": "分詞形容詞，視為不可比較填 null"
+  },
+  {
+   "word": "erschrecken",
+   "path": "senses[2].forms.perf",
+   "reason": "反身用法強弱變化皆可，取 hat erschrocken"
+  },
+  {
+   "word": "Feierabend",
+   "path": "senses[0].parts",
+   "reason": "Feier＋Abend 的拆法依字源，字義非相加"
+  }
+ ],
+ "hints_dropped": [],
+ "p_report": {
+  "tool": "de_check_word",
+  "rules_version": 2,
+  "round": "W0035",
+  "stage": "P",
+  "attempt": 1,
+  "expected": 100,
+  "got": 100,
+  "gate": "REPORT",
+  "counts": {
+   "ERROR": 0,
+   "WARN": 15,
+   "INFO": 10,
+   "respond": 15
+  },
+  "signature": "none",
+  "truncated": false,
+  "missing_ratio": 0.0,
+  "parse": {
+   "whole_ok": true,
+   "cut_tail": false,
+   "syntax_errors": 0
+  },
+  "errors": [],
+  "warns": [
+   {
+    "rule": "W6a",
+    "word": "Erklärung",
+    "seq": 3408,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Faktor",
+    "seq": 3437,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Fantasie",
+    "seq": 3441,
+    "path": "senses[0]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "fassen",
+    "seq": 3442,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "fassen",
+    "seq": 3442,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "festhalten",
+    "seq": 3447,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "festsetzen",
+    "seq": 3451,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Forderung",
+    "seq": 3469,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Förderung",
+    "seq": 3470,
+    "path": "senses[1]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "frieren",
+    "seq": 3485,
+    "path": "senses[1]",
+    "msg": "與 given 不同的欄位：forms.perf（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "führen",
+    "seq": 3489,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "führen",
+    "seq": 3489,
+    "path": "senses[3]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Gang",
+    "seq": 3495,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Gang",
+    "seq": 3495,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Gang",
+    "seq": 3495,
+    "path": "senses[3]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   }
+  ],
+  "info": [
+   {
+    "rule": "I2",
+    "word": "erfordern",
+    "seq": 3401,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「要求」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Erhöhung",
+    "seq": 3404,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「加薪」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "ernähren",
+    "seq": 3412,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「飲食」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "erste",
+    "seq": 3421,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「第一的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "ewig",
+    "seq": 3431,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「很久」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Fahrbahn",
+    "seq": 3435,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「車道」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "festhalten",
+    "seq": 3447,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「記下」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Festplatte",
+    "seq": 3450,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Platte」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "Fläche",
+    "seq": 3457,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「平面」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Fundbüro",
+    "seq": 3490,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Fund」不在字表"
+   }
+  ],
+  "doubts": [],
+  "pending": [],
+  "skipped": [
+   "S12、I3（回報檔，第 ② 段）"
+  ],
+  "stats": {
+   "entries": 100,
+   "error_entries": 0,
+   "senses_avg": 1.3,
+   "meanings_avg": 2.05,
+   "w3_nodata": 1,
+   "bands": [
+    {
+     "from": 1,
+     "to": 25,
+     "got": 25,
+     "errors": 0,
+     "warns": 1
+    },
+    {
+     "from": 26,
+     "to": 50,
+     "got": 25,
+     "errors": 0,
+     "warns": 5
+    },
+    {
+     "from": 51,
+     "to": 75,
+     "got": 25,
+     "errors": 0,
+     "warns": 3
+    },
+    {
+     "from": 76,
+     "to": 100,
+     "got": 25,
+     "errors": 0,
+     "warns": 6
+    }
+   ],
+   "by_rule": {
+    "I1": 2,
+    "I2": 8,
+    "W1": 3,
+    "W6a": 12
+   }
+  }
+ },
+ "signature": "none",
+ "f_preview": {
+  "counts": {
+   "ERROR": 0,
+   "WARN": 15,
+   "INFO": 10,
+   "respond": 15
+  },
+  "signature": "none"
+ }
+}
