@@ -1,9 +1,10 @@
 # de_finalize 報告
 
 - 輪次 W0001～W0056（56 輪），詞條 5566 個
-- 覆蓋檔 sha256 `d23f7bfefc1d7d37d05905474ed5944ce7a1cc4b87dc9ab07f3ab37bbf067f8e`：items 27 筆、given 26 筆
+- 覆蓋檔 sha256 `3c8f747a2f89bcb4950b4785dfd439a6bb5cc23c730d31198dd717a4ad1f360c`：items 27 筆、given 26 筆
 - 成品 de_final.json sha256 `23155aadaddec7cf5d992b81341aaa5f261cfe3ecc7fc73841a46d309b4126f3`
-- 檢查：22 輪改之前、改之後各跑一次 F 階段檢查，沒有新增的 ERROR（原有的 ERROR 合計 0 個）
+- 輸入 121 個檔的總雜湊 `eab92636cc3180568401877f95785cf138493a514f84d659ffe2f6a1f8333160`（每個檔一行「sha256、兩個空格、路徑」，依路徑排序後串接再算；包含全部輪次檔、定稿、覆蓋檔，以及最後一節列的檔）
+- 檢查：56 輪每一輪改之前、改之後各跑一次 F 階段檢查，沒有不能接受的 ERROR（原有的 ERROR 合計 0 個）
 
 ## 定稿的修改
 
@@ -67,3 +68,15 @@
 ## 套用之後新增的 WARN（不擋，要人看）
 
 - 無
+
+## 輪次檔、定稿以外的輸入
+
+- `de_paradigm.json` `cf0b7ed9b8f5768e6b0461cce5b3b503291ce6bdef2b06a32a40f92d6272a166`
+- `de_used_emoji.txt` `e0a935dd0115d161eee5b9fb77f1e50048a0e90417cc0fda3cd961b71b733810`
+- `de_word_index.json` `804c6b5ac2330351e7dd2fa6a8f017102f116ccc2d98cfeca456a722f9884a96`
+- `scripts/de_check_rules.json` `ad95f9043c15a29bd62fddf29a034a5864d78dff20b563ce1dddba8880b7b149`
+- `scripts/de_check_word.py` `b04b847335eb497c86e6fda7fb38b8f9473d8fb3e48db06dd963fab2df455d45`
+- `scripts/de_finalize.py` `ced5fabd5c5849f156425473e94490113f6a50c58cbef238ddc37228a314f543`
+- `scripts/de_schema.py` `934b6eb4e99b6e39ddd19eca719c24e19136c3dae5f6c974ebfc501cf7ab73b8`
+- `scripts/de_taiwan_terms.py` `4b4699fbb0729f8d5b55a840005c276590f92a147452bee1181d66740bcd5c80`
+- `（覆蓋檔）` `3c8f747a2f89bcb4950b4785dfd439a6bb5cc23c730d31198dd717a4ad1f360c`

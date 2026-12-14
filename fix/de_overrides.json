@@ -5,6 +5,9 @@
    "round": "W0003",
    "word": "Frühstück",
    "sense": 1,
+   "sense_zh": [
+    "早餐"
+   ],
    "op": "set",
    "path": "plural",
    "old": null,
@@ -16,6 +19,9 @@
    "round": "W0029",
    "word": "Stadtbummel",
    "sense": 1,
+   "sense_zh": [
+    "市區閒逛"
+   ],
    "op": "set",
    "path": "plural",
    "old": null,
@@ -27,6 +33,9 @@
    "round": "W0029",
    "word": "Stadtrand",
    "sense": 1,
+   "sense_zh": [
+    "市郊"
+   ],
    "op": "set",
    "path": "plural",
    "old": null,
@@ -38,6 +47,9 @@
    "round": "W0045",
    "word": "Beitritt",
    "sense": 1,
+   "sense_zh": [
+    "加入（組織）"
+   ],
    "op": "set",
    "path": "plural",
    "old": null,
@@ -49,6 +61,9 @@
    "round": "W0050",
    "word": "Luftbrücke",
    "sense": 1,
+   "sense_zh": [
+    "空中運補通道"
+   ],
    "op": "set",
    "path": "plural",
    "old": null,
@@ -60,6 +75,10 @@
    "round": "W0008",
    "word": "Begrüßung",
    "sense": 1,
+   "sense_zh": [
+    "問候",
+    "歡迎"
+   ],
    "op": "set",
    "path": "plural",
    "old": null,
@@ -71,6 +90,9 @@
    "round": "W0023",
    "word": "Berufskolleg",
    "sense": 1,
+   "sense_zh": [
+    "職業學院"
+   ],
    "op": "set",
    "path": "plural",
    "old": null,
@@ -82,6 +104,9 @@
    "round": "W0024",
    "word": "Einkaufsbummel",
    "sense": 1,
+   "sense_zh": [
+    "逛街購物"
+   ],
    "op": "set",
    "path": "plural",
    "old": null,
@@ -93,6 +118,9 @@
    "round": "W0026",
    "word": "Kaiserdom",
    "sense": 1,
+   "sense_zh": [
+    "皇家大教堂"
+   ],
    "op": "set",
    "path": "plural",
    "old": null,
@@ -104,6 +132,9 @@
    "round": "W0027",
    "word": "Motorraum",
    "sense": 1,
+   "sense_zh": [
+    "引擎室"
+   ],
    "op": "set",
    "path": "plural",
    "old": null,
@@ -115,6 +146,9 @@
    "round": "W0030",
    "word": "Stirn",
    "sense": 1,
+   "sense_zh": [
+    "額頭"
+   ],
    "op": "set",
    "path": "plural",
    "old": null,
@@ -126,6 +160,10 @@
    "round": "W0054",
    "word": "Umfeld",
    "sense": 1,
+   "sense_zh": [
+    "周遭環境",
+    "周遭的人"
+   ],
    "op": "set",
    "path": "plural",
    "old": null,
@@ -137,6 +175,9 @@
    "round": "W0012",
    "word": "Körperteil",
    "sense": 1,
+   "sense_zh": [
+    "身體部位"
+   ],
    "op": "set",
    "path": "gender",
    "old": [
@@ -152,6 +193,9 @@
    "round": "W0022",
    "word": "Alzheimer",
    "sense": 1,
+   "sense_zh": [
+    "阿茲海默症"
+   ],
    "op": "set",
    "path": "gender",
    "old": [
@@ -167,6 +211,9 @@
    "round": "W0043",
    "word": "Virus",
    "sense": 1,
+   "sense_zh": [
+    "病毒"
+   ],
    "op": "set",
    "path": "gender",
    "old": [
@@ -183,6 +230,9 @@
    "round": "W0043",
    "word": "Virus",
    "sense": 1,
+   "sense_zh": [
+    "病毒"
+   ],
    "op": "set",
    "path": "note",
    "old": "Duden 標準為 das Virus，口語多用 der",
@@ -194,6 +244,10 @@
    "round": "W0010",
    "word": "Fasching",
    "sense": 1,
+   "sense_zh": [
+    "狂歡節",
+    "嘉年華"
+   ],
    "op": "set",
    "path": "plural",
    "old": "Fasching",
@@ -205,6 +259,10 @@
    "round": "W0010",
    "word": "Fasching",
    "sense": 1,
+   "sense_zh": [
+    "狂歡節",
+    "嘉年華"
+   ],
    "op": "set",
    "path": "note",
    "old": "德國南部與奧地利用語",
@@ -216,6 +274,10 @@
    "round": "W0027",
    "word": "Mobilität",
    "sense": 1,
+   "sense_zh": [
+    "機動性",
+    "流動性"
+   ],
    "op": "set",
    "path": "plural",
    "old": "Mobilitäten",
@@ -227,6 +289,10 @@
    "round": "W0035",
    "word": "feststehen",
    "sense": 1,
+   "sense_zh": [
+    "確定",
+    "已定"
+   ],
    "op": "set",
    "path": "forms.perf",
    "old": "ist festgestanden",
@@ -238,6 +304,10 @@
    "round": "W0035",
    "word": "feststehen",
    "sense": 1,
+   "sense_zh": [
+    "確定",
+    "已定"
+   ],
    "op": "set",
    "path": "note",
    "old": "德國北部多用 hat festgestanden",
@@ -249,6 +319,9 @@
    "round": "W0036",
    "word": "gewöhnen",
    "sense": 1,
+   "sense_zh": [
+    "習慣（某事）"
+   ],
    "op": "set",
    "path": "forms.perf",
    "old": "hat gewöhnt gewöhnt",
@@ -260,6 +333,9 @@
    "round": "W0036",
    "word": "gewöhnen",
    "sense": 2,
+   "sense_zh": [
+    "使（某人）習慣"
+   ],
    "op": "set",
    "path": "forms.perf",
    "old": "hat gewöhnt gewöhnt",
@@ -271,6 +347,9 @@
    "round": "W0015",
    "word": "Rösti",
    "sense": 1,
+   "sense_zh": [
+    "瑞士薯餅"
+   ],
    "op": "set",
    "path": "gender",
    "old": [],
@@ -284,6 +363,9 @@
    "round": "W0015",
    "word": "Rösti",
    "sense": 1,
+   "sense_zh": [
+    "瑞士薯餅"
+   ],
    "op": "remove",
    "path": "plural_only",
    "old": true,
@@ -294,6 +376,9 @@
    "round": "W0046",
    "word": "Eigeninitiative",
    "sense": 1,
+   "sense_zh": [
+    "主動精神"
+   ],
    "op": "set",
    "path": "plural",
    "old": null,
