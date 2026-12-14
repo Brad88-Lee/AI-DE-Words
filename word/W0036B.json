@@ -1,0 +1,589 @@
+{
+  "batch": "W0036",
+  "checked": 100,
+  "reviewed": [
+    "Gebäude",
+    "geboren werden",
+    "Gebühr",
+    "Gedanke",
+    "Geduld",
+    "geeignet",
+    "Gefahr",
+    "Gefängnis",
+    "Gefühl",
+    "Gegensatz",
+    "Gegner",
+    "geheim",
+    "Geheimnis",
+    "Gehsteig",
+    "Geldautomat",
+    "Gelegenheit",
+    "gelingen",
+    "gelten",
+    "genauso",
+    "genehmigen",
+    "Generation",
+    "genießen",
+    "genügen",
+    "gerecht",
+    "gering",
+    "gesamt-",
+    "geschehen",
+    "Geschmack",
+    "Geschwindigkeitsbeschränkung",
+    "Gesellschaft",
+    "Gesetz",
+    "gespannt",
+    "getrennt leben",
+    "Gewalt",
+    "Gewerkschaft",
+    "Gewinn",
+    "Gewissen",
+    "gewöhnen",
+    "gewöhnlich",
+    "gewohnt",
+    "Gewürz",
+    "gießen",
+    "Gift",
+    "giftig",
+    "Girokonto",
+    "gleichberechtigt",
+    "gleichzeitig",
+    "Gold",
+    "Golfspiel",
+    "Gott",
+    "Gras",
+    "gratis",
+    "Gratulation",
+    "greifen",
+    "Grill",
+    "Groß-",
+    "gründen",
+    "Grundstück",
+    "grüßen",
+    "gucken",
+    "Hackfleisch",
+    "hageln",
+    "halbtags",
+    "Hallenbad",
+    "halt",
+    "haltbar",
+    "Handel",
+    "handeln",
+    "Händler",
+    "Handwerker",
+    "Haupt-",
+    "Hausmeister",
+    "Haustier",
+    "Haut",
+    "heben",
+    "Heim",
+    "heim",
+    "Heimweh",
+    "heizen",
+    "Held",
+    "heraus-",
+    "Herausforderung",
+    "herein-",
+    "Hersteller",
+    "herunter-",
+    "herunterfahren",
+    "heutig",
+    "hierher",
+    "hinterher",
+    "hinterlassen",
+    "hinunterwerfen",
+    "Hinweis",
+    "hinweisen",
+    "Hitze",
+    "hochladen",
+    "Hof",
+    "Höhe",
+    "Honig",
+    "Hörer",
+    "Humor"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Gebäude",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "建築物"
+      ],
+      "reason": "「大樓」會把 Gebäude 限縮為大型或高層建物，這個詞也適用於低矮的建築物。"
+    },
+    {
+      "word": "geboren werden",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "medium",
+      "fix": "出生年份可說 Ich wurde 1990 geboren. 或 Ich bin 1990 geboren.",
+      "reason": "sein 加 geboren 的說法不限於仍在世的人，而是出生日期或地點的另一種表達。"
+    },
+    {
+      "word": "Gefängnis",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "監獄"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Gefängnisse"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "徒刑"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": null,
+          "note": "如 drei Jahre Gefängnis：三年徒刑。"
+        }
+      ],
+      "reason": "監禁場所可數，但三年徒刑等表示刑期的用法通常用單數。"
+    },
+    {
+      "word": "gelten",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "有效",
+            "適用"
+          ],
+          "forms": {
+            "pres3": "gilt",
+            "pret": "galt",
+            "perf": "hat gegolten"
+          },
+          "gov": "für + Akk"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "被視為"
+          ],
+          "forms": {
+            "pres3": "gilt",
+            "pret": "galt",
+            "perf": "hat gegolten"
+          },
+          "note": "als 後接身分或評價，例如 als Expertin gelten。"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "針對",
+            "給予"
+          ],
+          "forms": {
+            "pres3": "gilt",
+            "pret": "galt",
+            "perf": "hat gegolten"
+          },
+          "gov": "+ Dat",
+          "note": "Mein Dank gilt euch.：我要感謝你們。"
+        }
+      ],
+      "reason": "規則適用、被認作具有某身分和感謝或注意力針對的對象有不同的搭配。"
+    },
+    {
+      "word": "genügen",
+      "path": "senses[0].gov",
+      "type": "gov_wrong",
+      "severity": "medium",
+      "fix": "+ Dat",
+      "reason": "表示符合要求時常說 den Anforderungen genügen，要求用與格。"
+    },
+    {
+      "word": "genügen",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "足夠",
+        "符合（要求）"
+      ],
+      "reason": "genügen 也常用於符合一定要求，與單純描述數量足夠的用法有別。"
+    },
+    {
+      "word": "Geschmack",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "味道"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Geschmäcke",
+          "note": "也有 Geschmäcker。"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "口味",
+            "品味"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Geschmäcke",
+          "note": "諺語 Geschmäcker sind verschieden.：各有所好。"
+        }
+      ],
+      "reason": "事物本身的味道與人對飲食、美感的偏好需要分義項。"
+    },
+    {
+      "word": "Geschwindigkeitsbeschränkung",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "speed limit sign 是告示牌，Geschwindigkeitsbeschränkung 指所規定的速限。"
+    },
+    {
+      "word": "Gesellschaft",
+      "path": "senses[2].plural",
+      "type": "plural_wrong",
+      "severity": "medium",
+      "fix": null,
+      "reason": "jemandem Gesellschaft leisten 裡的陪伴為不可數用法，Gesellschaften 用於社會、公司等可數義。"
+    },
+    {
+      "word": "gespannt",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "期待的",
+            "好奇的"
+          ],
+          "comp": "gespannter",
+          "sup": "am gespanntesten",
+          "gov": "auf + Akk"
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "緊張的",
+            "緊繃的"
+          ],
+          "comp": "gespannter",
+          "sup": "am gespanntesten"
+        }
+      ],
+      "reason": "對某事好奇期待時接 auf，關係緊張或物品緊繃時用法不同。"
+    },
+    {
+      "word": "Gewalt",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "暴力",
+            "強制力量"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "權力",
+            "權能"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Gewalten"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "強大的自然力量"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Gewalten"
+        }
+      ],
+      "reason": "暴力通常不可數，公權力及自然界的強大力量則可數，如 die drei Gewalten。"
+    },
+    {
+      "word": "Gewinn",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "利潤",
+            "獲利"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Gewinne"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "獎金",
+            "獎品"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Gewinne"
+        }
+      ],
+      "reason": "商業獲利與遊戲或抽獎所獲得的獎項是不同義項。"
+    },
+    {
+      "word": "gewöhnen",
+      "path": "given.forms.perf",
+      "type": "given_doubt",
+      "severity": "high",
+      "fix": "hat gewöhnt",
+      "reason": "完成式只需要一次分詞 gewöhnt，當前鎖定值把分詞重複了。"
+    },
+    {
+      "word": "gewöhnlich",
+      "path": "senses",
+      "type": "pos_missing",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adv.",
+          "zh": [
+            "通常"
+          ]
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "普通的",
+            "平常的"
+          ],
+          "comp": "gewöhnlicher",
+          "sup": "am gewöhnlichsten"
+        }
+      ],
+      "reason": "gewöhnlich 作時間或頻率副詞表示通常，意思有別於形容事物普通。"
+    },
+    {
+      "word": "Girokonto",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "供薪資入帳、轉帳及日常扣款使用的帳戶。複數也作 Girokontos。",
+      "reason": "補充日常收付款用途可將 Girokonto 與其他同為活期的存款帳戶區別開來。"
+    },
+    {
+      "word": "Gott",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "上帝"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "神明"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Götter",
+          "fem": "Göttin"
+        }
+      ],
+      "reason": "一神信仰中的上帝通常沒有複數，多神信仰中的神明則可用 Götter 並有對應的陰性形。"
+    },
+    {
+      "word": "gratis",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "🆓 是帶有文字的免費標誌，gratis 本身是抽象的價格條件。"
+    },
+    {
+      "word": "greifen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "抓住",
+            "拿取"
+          ],
+          "forms": {
+            "pres3": "greift",
+            "pret": "griff",
+            "perf": "hat gegriffen"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "伸手去拿"
+          ],
+          "forms": {
+            "pres3": "greift",
+            "pret": "griff",
+            "perf": "hat gegriffen"
+          },
+          "gov": "nach + Dat"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "生效",
+            "起作用"
+          ],
+          "forms": {
+            "pres3": "greift",
+            "pret": "griff",
+            "perf": "hat gegriffen"
+          }
+        }
+      ],
+      "reason": "伸手去拿用 nach 加與格，直接抓住用受詞，規則或措施生效則是另一種意思。"
+    },
+    {
+      "word": "Grundstück",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "地塊",
+        "地皮"
+      ],
+      "reason": "Grundstück 指一筆有界線的土地，「土地」也可能泛指不特定的土地資源。"
+    },
+    {
+      "word": "handeln",
+      "path": "senses[2].gov",
+      "type": "gov_wrong",
+      "severity": "medium",
+      "fix": "um + Akk",
+      "reason": "討價還價時可說 um den Preis handeln，um 後接要商議的受格項目。"
+    },
+    {
+      "word": "Hausmeister",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "建物管理員（負責維護）"
+      ],
+      "reason": "Hausmeister 也受僱於學校等設施，主要負責建物設備與日常維護。"
+    },
+    {
+      "word": "Haut",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "皮膚",
+        "獸皮"
+      ],
+      "reason": "複數 Häute 常見於處理或交易動物皮張的語境，僅列皮膚容易漏掉這一常用指涉。"
+    },
+    {
+      "word": "Heim",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "家",
+            "住處"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "住宿照護機構",
+            "宿舍"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Heime"
+        }
+      ],
+      "reason": "私人住家通常用單數，以制度方式提供住宿或照護的設施則有常用複數 Heime。"
+    },
+    {
+      "word": "Heimweh",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "思鄉之情"
+      ],
+      "reason": "Heimweh 是思念家鄉時的感受，「想家」與「思鄉」重複，也較像描述動作或狀態。"
+    },
+    {
+      "word": "Hörer",
+      "path": "senses[1].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "（電話）聽筒"
+      ],
+      "reason": "Telefonhörer 指拿起來放到耳邊的電話聽筒，而「話筒」也常指麥克風或送話端。"
+    }
+  ]
+}
