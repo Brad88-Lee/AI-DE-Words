@@ -1,0 +1,692 @@
+{
+  "batch": "W0047",
+  "checked": 100,
+  "reviewed": [
+    "einleiten",
+    "Einleitung",
+    "Einmarsch",
+    "einmarschieren",
+    "Einpersonenhaushalt",
+    "einprägen",
+    "Einsatz",
+    "einschließen",
+    "Einstand",
+    "einstecken",
+    "Einsteiger",
+    "Einstellung",
+    "Einstiegsgehalt",
+    "Eintrag",
+    "Eintrittszeitpunkt",
+    "Einzelperson",
+    "Elektroauto",
+    "Elternhaus",
+    "emotional",
+    "Endlos-Satz",
+    "energiesparend",
+    "engagieren",
+    "Englischkenntnisse",
+    "Entdeckungsreise",
+    "entgegen",
+    "entgegennehmen",
+    "Entscheidungshilfe",
+    "Entspannungsübung",
+    "entsprechen",
+    "Entstehung",
+    "enttäuschend",
+    "enttäuscht",
+    "Entwicklungsabteilung",
+    "erarbeiten",
+    "Erbe",
+    "erben",
+    "Erfassung",
+    "erfreut",
+    "Erfüllung",
+    "Erhaltung",
+    "Erkenntnis",
+    "erläutern",
+    "erlebnisreich",
+    "Erledigung",
+    "Ersatzteil",
+    "erst mal",
+    "Erstellung",
+    "Erststudium",
+    "Erwachsenenbildung",
+    "Erzieher",
+    "Essigsoße",
+    "etabliert",
+    "Europäer",
+    "Experiment",
+    "Expertenteam",
+    "Expo",
+    "extern",
+    "exzellent",
+    "Fachschule",
+    "Fachtext",
+    "Fahrgemeinschaft",
+    "Fahrradfahren",
+    "fahrradfreundlich",
+    "Fahrradschuppen",
+    "Fahrradstraße",
+    "fällen",
+    "fallen lassen",
+    "falten",
+    "familiär",
+    "Familienalltag",
+    "familienfreundlich",
+    "Fantasiewort",
+    "feindlich",
+    "Fell",
+    "Ferienquartier",
+    "Ferientag",
+    "fern",
+    "Fernsehzeitschrift",
+    "Fertigkeit",
+    "Festspiel",
+    "Feuerwehrmann",
+    "Finanzpolitik",
+    "Firmenparkplatz",
+    "Fischstäbchen",
+    "Fitnessangebot",
+    "Flirten",
+    "Floß",
+    "Floßfahrt",
+    "Folgende",
+    "Folie",
+    "Forscher",
+    "Fragetechnik",
+    "Frauenwahlrecht",
+    "Fremde",
+    "Fremdsprachenkorrespondent",
+    "Fremdsprachensekretär",
+    "friedlich",
+    "Fröhlichkeit",
+    "Frühjahrsprogramm",
+    "frühzeitig"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Einleitung",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "引言",
+            "導言"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Einleitungen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "啟動",
+            "開始（程序）"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Einleitungen"
+        }
+      ],
+      "reason": "文章的導言和開始調查或啟動程序是不同用法。"
+    },
+    {
+      "word": "einprägen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "記住（某事）"
+          ],
+          "forms": {
+            "pres3": "prägt ein",
+            "pret": "prägte ein",
+            "perf": "hat eingeprägt"
+          },
+          "sep": "ein",
+          "refl": "dat"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "使（某人）牢記（某事）"
+          ],
+          "forms": {
+            "pres3": "prägt ein",
+            "pret": "prägte ein",
+            "perf": "hat eingeprägt"
+          },
+          "sep": "ein",
+          "gov": "+ Dat"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "壓印"
+          ],
+          "forms": {
+            "pres3": "prägt ein",
+            "pret": "prägte ein",
+            "perf": "hat eingeprägt"
+          },
+          "sep": "ein"
+        }
+      ],
+      "reason": "記在自己心裡、使別人牢記及在物體上壓出印記是不同用法。"
+    },
+    {
+      "word": "einschließen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "把（某人或某物）鎖起來",
+            "包圍"
+          ],
+          "forms": {
+            "pres3": "schließt ein",
+            "pret": "schloss ein",
+            "perf": "hat eingeschlossen"
+          },
+          "sep": "ein"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "包括",
+            "包含"
+          ],
+          "forms": {
+            "pres3": "schließt ein",
+            "pret": "schloss ein",
+            "perf": "hat eingeschlossen"
+          },
+          "sep": "ein"
+        }
+      ],
+      "reason": "把人或物封閉在某個地方，與把費用或項目納入範圍是不同意思。"
+    },
+    {
+      "word": "Einstand",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "到職請客的聚會",
+        "初次登場"
+      ],
+      "reason": "seinen Einstand geben 指新到職時請客，名詞義指這次款待或聚會。"
+    },
+    {
+      "word": "einstecken",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "放進口袋",
+            "插上（插頭）"
+          ],
+          "forms": {
+            "pres3": "steckt ein",
+            "pret": "steckte ein",
+            "perf": "hat eingesteckt"
+          },
+          "sep": "ein"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "忍受（批評等）"
+          ],
+          "forms": {
+            "pres3": "steckt ein",
+            "pret": "steckte ein",
+            "perf": "hat eingesteckt"
+          },
+          "sep": "ein"
+        }
+      ],
+      "reason": "把物品塞入或接上是實體動作，忍受批評或打擊則是另一個常見用法。"
+    },
+    {
+      "word": "Einstellung",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "態度",
+            "看法"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Einstellungen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "設定",
+            "調整"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Einstellungen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "僱用"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Einstellungen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "停止（生產、調查等）"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Einstellungen"
+        }
+      ],
+      "reason": "Einstellung 也常指中止營運或停止調查，須補上與僱用不同的第四義。"
+    },
+    {
+      "word": "Elektroauto",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "電動汽車"
+      ],
+      "reason": "「電動車」在臺灣也可能指電動機車或自行車，Elektroauto 明確指汽車。"
+    },
+    {
+      "word": "Elternhaus",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "父母家"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Elternhäuser"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "原生家庭",
+            "家庭背景"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Elternhäuser"
+        }
+      ],
+      "reason": "父母的住處是一個地點，原生家庭用法談的是成長背景。"
+    },
+    {
+      "word": "emotional",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "情緒上的",
+            "情感方面的"
+          ],
+          "comp": null,
+          "sup": null
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "感情強烈的",
+            "情緒化的"
+          ],
+          "comp": "emotionaler",
+          "sup": "am emotionalsten"
+        }
+      ],
+      "reason": "與情感有關的關係義通常不可比較，感情反應的強弱才可比較。"
+    },
+    {
+      "word": "Entdeckungsreise",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "探索之旅"
+      ],
+      "reason": "Entdeckungsreise 著重探索和發現，可指博物館等活動，不一定帶有冒險或風險。"
+    },
+    {
+      "word": "erarbeiten",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "擬定",
+            "研擬"
+          ],
+          "forms": {
+            "pres3": "erarbeitet",
+            "pret": "erarbeitete",
+            "perf": "hat erarbeitet"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "靠努力取得"
+          ],
+          "forms": {
+            "pres3": "erarbeitet",
+            "pret": "erarbeitete",
+            "perf": "hat erarbeitet"
+          },
+          "refl": "dat",
+          "refl_optional": true
+        }
+      ],
+      "reason": "研擬計畫與靠努力獲得成果是不同用法，後者常見與格反身形式。"
+    },
+    {
+      "word": "Erfüllung",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "實現",
+            "履行"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "充實感",
+            "滿足感"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null
+        }
+      ],
+      "reason": "願望實現或責任履行描述事情的完成，內心感到充實則是另一義。"
+    },
+    {
+      "word": "Erkenntnis",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "認知",
+        "領悟",
+        "研究發現"
+      ],
+      "reason": "Erkenntnis 指透過觀察或思考獲得的認識，與不一定有依據的個人見解有別。"
+    },
+    {
+      "word": "Erledigung",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "辦理",
+            "完成"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "待辦事項",
+            "差事"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Erledigungen"
+        }
+      ],
+      "reason": "辦完事情的過程通常用單數，個別要辦的差事可以計數。"
+    },
+    {
+      "word": "Ersatzteil",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "spare part",
+      "reason": "詞條為單數，圖像查詢可對應單一替換零件。"
+    },
+    {
+      "word": "Erststudium",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "首次修讀的大學學程"
+      ],
+      "reason": "Erststudium 主要區別第一次上大學修讀的學程與後續學程，不限於特定名稱的學位。"
+    },
+    {
+      "word": "Erzieher",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "幼兒教保人員",
+        "兒少照顧教育人員"
+      ],
+      "reason": "德國這項職業也涵蓋課後照顧或青少年照護，不能一概等同幼教老師。"
+    },
+    {
+      "word": "Erzieher",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "childcare educator",
+      "reason": "kindergarten teacher 指幼稚園老師，childcare educator 較能涵蓋原詞的教育與照顧職務。"
+    },
+    {
+      "word": "Essigsoße",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "vinegar-based sauce",
+      "reason": "vinaigrette 是以油和醋為主的沙拉淋醬，比一般的醋汁範圍更窄。"
+    },
+    {
+      "word": "Experiment",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "🧪 是試管，也常表示化學或檢驗用品，無法泛指各種實驗。"
+    },
+    {
+      "word": "Expo",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "large public exhibition",
+      "reason": "world expo 特指世界博覽會，Expo 也可用於一般大型博覽會。"
+    },
+    {
+      "word": "Fachschule",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "職業進修學校（德國學制）"
+      ],
+      "reason": "德國 Fachschule 通常提供已有職訓或工作經驗者的進階職業教育，與臺灣的專科學校學制不同。"
+    },
+    {
+      "word": "Fachtext",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "專業文本"
+      ],
+      "reason": "Fachtext 可指教材、手冊及其他專業文本，不限於單篇文章。"
+    },
+    {
+      "word": "Fahrradstraße",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "原則供騎自行車通行，其他車種須依附加標誌才可進入。",
+      "reason": "這類道路的准入條件不同於一般道路單純設有自行車優先措施。"
+    },
+    {
+      "word": "fallen lassen",
+      "path": "senses[1].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "讓自己倒下",
+        "放開拘束"
+      ],
+      "reason": "sich fallen lassen 指自己主動放鬆或任身體倒下，不能泛指無意倒地。"
+    },
+    {
+      "word": "familiär",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "家庭方面的"
+          ],
+          "comp": null,
+          "sup": null
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "親近隨和的",
+            "有家庭般氣氛的"
+          ],
+          "comp": "familiärer",
+          "sup": "am familiärsten"
+        }
+      ],
+      "reason": "屬於家庭的關係義通常不可比較，氣氛讓人感到親近的程度則可以比較。"
+    },
+    {
+      "word": "Ferientag",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "假期中的一天"
+      ],
+      "reason": "Ferientag 指學校假期或休假期間的一天，未必是國定假日或一般休息日。"
+    },
+    {
+      "word": "Fischstäbchen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "裹麵包粉的魚條"
+      ],
+      "reason": "Fischstäbchen 的特徵是條狀與外部麵包粉，成品也可以用烤的方式加熱。"
+    },
+    {
+      "word": "Folie",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "薄膜",
+            "保鮮膜"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Folien"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "投影片"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Folien"
+        }
+      ],
+      "reason": "薄膜是實體材料，投影片則指用來投影或簡報的單頁內容。"
+    },
+    {
+      "word": "Fremdsprachenkorrespondent",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "外語商務文書專員"
+      ],
+      "reason": "這個職稱著重使用外語處理企業對外書信及文書工作，「外語文書人員」未交代商務性質。"
+    }
+  ]
+}
