@@ -1,0 +1,562 @@
+{
+ "tool": "de_pcheck",
+ "ok": true,
+ "p_check_id": "e90f9965769c96af",
+ "round": "W0036",
+ "errors": [],
+ "warns": [
+  {
+   "rule": "W1",
+   "word": "Gefängnis",
+   "seq": 3508,
+   "path": "senses[1]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w001"
+  },
+  {
+   "rule": "W6a",
+   "word": "Geschmack",
+   "seq": 3528,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w002"
+  },
+  {
+   "rule": "W6a",
+   "word": "Gesellschaft",
+   "seq": 3530,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w003"
+  },
+  {
+   "rule": "W1",
+   "word": "Gesellschaft",
+   "seq": 3530,
+   "path": "senses[2]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w004"
+  },
+  {
+   "rule": "W1",
+   "word": "Gewalt",
+   "seq": 3534,
+   "path": "senses[0]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w005"
+  },
+  {
+   "rule": "W6a",
+   "word": "Gewalt",
+   "seq": 3534,
+   "path": "senses[2]",
+   "msg": "與 senses[1] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w006"
+  },
+  {
+   "rule": "W6a",
+   "word": "Gewinn",
+   "seq": 3536,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w007"
+  },
+  {
+   "rule": "W8a",
+   "word": "Golfspiel",
+   "seq": 3549,
+   "path": "emoji",
+   "msg": "⛳ 已被「Golf」用過（de_used_emoji.txt）",
+   "id": "w008",
+   "respond": false
+  },
+  {
+   "rule": "W1",
+   "word": "Gott",
+   "seq": 3550,
+   "path": "senses[0]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w009"
+  },
+  {
+   "rule": "W6a",
+   "word": "greifen",
+   "seq": 3554,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w010"
+  },
+  {
+   "rule": "W1",
+   "word": "Heim",
+   "seq": 3576,
+   "path": "senses[0]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w011"
+  },
+  {
+   "rule": "W6a",
+   "word": "herunterfahren",
+   "seq": 3586,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w012"
+  },
+  {
+   "rule": "W1",
+   "word": "herunterfahren",
+   "seq": 3586,
+   "path": "senses[2]",
+   "msg": "與 given 不同的欄位：forms.perf（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w013"
+  },
+  {
+   "rule": "W6a",
+   "word": "Hof",
+   "seq": 3596,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w014"
+  },
+  {
+   "rule": "W6a",
+   "word": "Hof",
+   "seq": 3596,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w015"
+  },
+  {
+   "rule": "W1",
+   "word": "Hörer",
+   "seq": 3599,
+   "path": "senses[1]",
+   "msg": "與 given 不同的欄位：fem（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w016"
+  }
+ ],
+ "doubts": [
+  {
+   "id": "d001",
+   "word": "gewöhnen",
+   "seq": 3538,
+   "path": "given.forms.perf",
+   "given": "hat gewöhnt gewöhnt",
+   "suggest": "hat gewöhnt",
+   "respond": true,
+   "from": [
+    {
+     "by": "A",
+     "reason": "分詞重複出現，應是資料合併錯誤；Duden 完成式為 hat gewöhnt（反身 hat sich gewöhnt）",
+     "suggest": "hat gewöhnt"
+    },
+    {
+     "by": "B",
+     "reason": "完成式只需要一次分詞 gewöhnt，當前鎖定值把分詞重複了。",
+     "suggest": "hat gewöhnt"
+    }
+   ]
+  }
+ ],
+ "issues": {
+  "counts": {
+   "applied": 24,
+   "given": 1
+  },
+  "attention": []
+ },
+ "unsure": [
+  {
+   "word": "Gehsteig",
+   "path": "senses[0].plural",
+   "reason": "自補 Gehsteige"
+  },
+  {
+   "word": "Geschmack",
+   "path": "senses[0].plural",
+   "reason": "Duden 複數 Geschmäcke，口語 Geschmäcker"
+  },
+  {
+   "word": "Gewissen",
+   "path": "senses[0].plural",
+   "reason": "Duden 列複數 Gewissen 但極少用，填 null"
+  },
+  {
+   "word": "gewohnt",
+   "path": "senses[0].comp",
+   "reason": "視為不可比較，填 null"
+  },
+  {
+   "word": "Honig",
+   "path": "senses[0].plural",
+   "reason": "Duden 複數 Honige，少用"
+  },
+  {
+   "word": "Haut",
+   "path": "senses[0].plural",
+   "reason": "自補 Häute"
+  },
+  {
+   "word": "Grill",
+   "path": "senses[0].plural",
+   "reason": "自補 Grills"
+  }
+ ],
+ "hints_dropped": [],
+ "p_report": {
+  "tool": "de_check_word",
+  "rules_version": 2,
+  "round": "W0036",
+  "stage": "P",
+  "attempt": 1,
+  "expected": 100,
+  "got": 100,
+  "gate": "REPORT",
+  "counts": {
+   "ERROR": 0,
+   "WARN": 16,
+   "INFO": 18,
+   "respond": 15
+  },
+  "signature": "none",
+  "truncated": false,
+  "missing_ratio": 0.0,
+  "parse": {
+   "whole_ok": true,
+   "cut_tail": false,
+   "syntax_errors": 0
+  },
+  "errors": [],
+  "warns": [
+   {
+    "rule": "W1",
+    "word": "Gefängnis",
+    "seq": 3508,
+    "path": "senses[1]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Geschmack",
+    "seq": 3528,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Gesellschaft",
+    "seq": 3530,
+    "path": "senses[2]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Gesellschaft",
+    "seq": 3530,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Gewalt",
+    "seq": 3534,
+    "path": "senses[0]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Gewalt",
+    "seq": 3534,
+    "path": "senses[2]",
+    "msg": "與 senses[1] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Gewinn",
+    "seq": 3536,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W8a",
+    "word": "Golfspiel",
+    "seq": 3549,
+    "path": "emoji",
+    "msg": "⛳ 已被「Golf」用過（de_used_emoji.txt）"
+   },
+   {
+    "rule": "W1",
+    "word": "Gott",
+    "seq": 3550,
+    "path": "senses[0]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "greifen",
+    "seq": 3554,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Heim",
+    "seq": 3576,
+    "path": "senses[0]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "herunterfahren",
+    "seq": 3586,
+    "path": "senses[2]",
+    "msg": "與 given 不同的欄位：forms.perf（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "herunterfahren",
+    "seq": 3586,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Hof",
+    "seq": 3596,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Hof",
+    "seq": 3596,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Hörer",
+    "seq": 3599,
+    "path": "senses[1]",
+    "msg": "與 given 不同的欄位：fem（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   }
+  ],
+  "info": [
+   {
+    "rule": "I2",
+    "word": "geheim",
+    "seq": 3512,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「祕密的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Geheimnis",
+    "seq": 3513,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「祕密」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "genehmigen",
+    "seq": 3520,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「核准」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "genießen",
+    "seq": 3522,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「受到信任」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Geschwindigkeitsbeschränkung",
+    "seq": 3529,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Beschränkung」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "gespannt",
+    "seq": 3532,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「好奇期待的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Gewissen",
+    "seq": 3537,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「感到內疚」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "gewöhnlich",
+    "seq": 3539,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「通常的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "gratis",
+    "seq": 3552,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「免費的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Grundstück",
+    "seq": 3558,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「土地」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "gucken",
+    "seq": 3560,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「看（口語）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "halt",
+    "seq": 3565,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「也就是」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Haupt-",
+    "seq": 3571,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「首要的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "heben",
+    "seq": 3575,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「抬起」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Heimweh",
+    "seq": 3578,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「想家」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "hinterher",
+    "seq": 3589,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「跟在後頭」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Hof",
+    "seq": 3596,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「庭院」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Hörer",
+    "seq": 3599,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「（電話）話筒」沒有逐字出現在任何 zh"
+   }
+  ],
+  "doubts": [],
+  "pending": [],
+  "skipped": [
+   "S12、I3（回報檔，第 ② 段）"
+  ],
+  "stats": {
+   "entries": 100,
+   "error_entries": 0,
+   "senses_avg": 1.25,
+   "meanings_avg": 1.84,
+   "w3_nodata": 1,
+   "bands": [
+    {
+     "from": 1,
+     "to": 25,
+     "got": 25,
+     "errors": 0,
+     "warns": 1
+    },
+    {
+     "from": 26,
+     "to": 50,
+     "got": 25,
+     "errors": 0,
+     "warns": 8
+    },
+    {
+     "from": 51,
+     "to": 75,
+     "got": 25,
+     "errors": 0,
+     "warns": 1
+    },
+    {
+     "from": 76,
+     "to": 100,
+     "got": 25,
+     "errors": 0,
+     "warns": 6
+    }
+   ],
+   "by_rule": {
+    "I1": 1,
+    "I2": 17,
+    "W1": 7,
+    "W6a": 8,
+    "W8a": 1
+   }
+  }
+ },
+ "signature": "none",
+ "f_preview": {
+  "counts": {
+   "ERROR": 0,
+   "WARN": 16,
+   "INFO": 18,
+   "respond": 15
+  },
+  "signature": "none"
+ }
+}
