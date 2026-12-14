@@ -1,0 +1,529 @@
+{
+ "tool": "de_pcheck",
+ "ok": true,
+ "p_check_id": "c813853a118950c4",
+ "round": "W0046",
+ "errors": [],
+ "warns": [
+  {
+   "rule": "W1",
+   "word": "Blüte",
+   "seq": 4512,
+   "path": "senses[1]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w001"
+  },
+  {
+   "rule": "W1",
+   "word": "Blüte",
+   "seq": 4512,
+   "path": "senses[2]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w002"
+  },
+  {
+   "rule": "W6a",
+   "word": "Blüte",
+   "seq": 4512,
+   "path": "senses[2]",
+   "msg": "與 senses[1] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w003"
+  },
+  {
+   "rule": "W6a",
+   "word": "Buchung",
+   "seq": 4519,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w004"
+  },
+  {
+   "rule": "W8a",
+   "word": "Bundesrepublik Deutschland",
+   "seq": 4522,
+   "path": "emoji",
+   "msg": "🇩🇪 已被「Deutschland」用過（de_used_emoji.txt）",
+   "id": "w005",
+   "respond": false
+  },
+  {
+   "rule": "W8b",
+   "word": "Bundesrepublik Deutschland",
+   "seq": 4522,
+   "path": "emoji",
+   "msg": "國旗 🇩🇪 用在不是國名的字",
+   "id": "w006",
+   "respond": false
+  },
+  {
+   "rule": "W6a",
+   "word": "Bundesstaat",
+   "seq": 4523,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w007"
+  },
+  {
+   "rule": "W8a",
+   "word": "Burger",
+   "seq": 4524,
+   "path": "emoji",
+   "msg": "🍔 已被「Hamburger」用過（de_used_emoji.txt）",
+   "id": "w008",
+   "respond": false
+  },
+  {
+   "rule": "W8a",
+   "word": "Bushaltestelle",
+   "seq": 4530,
+   "path": "emoji",
+   "msg": "🚏 已被「Haltestelle」用過（de_used_emoji.txt）",
+   "id": "w009",
+   "respond": false
+  },
+  {
+   "rule": "W6a",
+   "word": "Chip",
+   "seq": 4534,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w010"
+  },
+  {
+   "rule": "W6a",
+   "word": "darum",
+   "seq": 4545,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w011"
+  },
+  {
+   "rule": "W6a",
+   "word": "Demonstration",
+   "seq": 4555,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w012"
+  },
+  {
+   "rule": "W6a",
+   "word": "Depression",
+   "seq": 4557,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w013"
+  },
+  {
+   "rule": "W6a",
+   "word": "einbringen",
+   "seq": 4591,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w014"
+  },
+  {
+   "rule": "W6a",
+   "word": "eingehen",
+   "seq": 4595,
+   "path": "senses[2]",
+   "msg": "與 senses[1] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w015"
+  },
+  {
+   "rule": "W6a",
+   "word": "eingehen",
+   "seq": 4595,
+   "path": "senses[3]",
+   "msg": "與 senses[1] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w016"
+  },
+  {
+   "rule": "W1",
+   "word": "Einheit",
+   "seq": 4598,
+   "path": "senses[1]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w017"
+  }
+ ],
+ "doubts": [
+  {
+   "id": "d001",
+   "word": "Diskretion",
+   "seq": 4567,
+   "path": "given.plural",
+   "given": "Diskretionen",
+   "suggest": null,
+   "respond": true,
+   "from": [
+    {
+     "by": "B",
+     "reason": "保密與謹慎的常用義描述不計數的態度，建議鎖定為無複數。",
+     "suggest": null,
+     "suggest_given": true
+    }
+   ]
+  }
+ ],
+ "issues": {
+  "counts": {
+   "applied": 29,
+   "given": 1
+  },
+  "attention": []
+ },
+ "unsure": [
+  {
+   "word": "Callcenteragent",
+   "path": "senses[0].weak",
+   "reason": "依 Agent 的 n-變化推定，複數 Callcenteragenten"
+  },
+  {
+   "word": "Eigeninitiative",
+   "path": "senses[0].plural",
+   "reason": "Duden 列複數但極少用，暫填 null"
+  },
+  {
+   "word": "eigenverantwortlich",
+   "path": "senses[0].comp",
+   "reason": "一般不比較，填 null"
+  },
+  {
+   "word": "brutto",
+   "path": "senses[0].zh",
+   "reason": "中文對應依語境而定（稅前、毛重）"
+  }
+ ],
+ "hints_dropped": [],
+ "p_report": {
+  "tool": "de_check_word",
+  "rules_version": 2,
+  "round": "W0046",
+  "stage": "P",
+  "attempt": 1,
+  "expected": 100,
+  "got": 100,
+  "gate": "REPORT",
+  "counts": {
+   "ERROR": 0,
+   "WARN": 17,
+   "INFO": 14,
+   "respond": 13
+  },
+  "signature": "none",
+  "truncated": false,
+  "missing_ratio": 0.0,
+  "parse": {
+   "whole_ok": true,
+   "cut_tail": false,
+   "syntax_errors": 0
+  },
+  "errors": [],
+  "warns": [
+   {
+    "rule": "W1",
+    "word": "Blüte",
+    "seq": 4512,
+    "path": "senses[1]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Blüte",
+    "seq": 4512,
+    "path": "senses[2]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Blüte",
+    "seq": 4512,
+    "path": "senses[2]",
+    "msg": "與 senses[1] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Buchung",
+    "seq": 4519,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W8a",
+    "word": "Bundesrepublik Deutschland",
+    "seq": 4522,
+    "path": "emoji",
+    "msg": "🇩🇪 已被「Deutschland」用過（de_used_emoji.txt）"
+   },
+   {
+    "rule": "W8b",
+    "word": "Bundesrepublik Deutschland",
+    "seq": 4522,
+    "path": "emoji",
+    "msg": "國旗 🇩🇪 用在不是國名的字"
+   },
+   {
+    "rule": "W6a",
+    "word": "Bundesstaat",
+    "seq": 4523,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W8a",
+    "word": "Burger",
+    "seq": 4524,
+    "path": "emoji",
+    "msg": "🍔 已被「Hamburger」用過（de_used_emoji.txt）"
+   },
+   {
+    "rule": "W8a",
+    "word": "Bushaltestelle",
+    "seq": 4530,
+    "path": "emoji",
+    "msg": "🚏 已被「Haltestelle」用過（de_used_emoji.txt）"
+   },
+   {
+    "rule": "W6a",
+    "word": "Chip",
+    "seq": 4534,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "darum",
+    "seq": 4545,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Demonstration",
+    "seq": 4555,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Depression",
+    "seq": 4557,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "einbringen",
+    "seq": 4591,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "eingehen",
+    "seq": 4595,
+    "path": "senses[2]",
+    "msg": "與 senses[1] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "eingehen",
+    "seq": 4595,
+    "path": "senses[3]",
+    "msg": "與 senses[1] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Einheit",
+    "seq": 4598,
+    "path": "senses[1]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   }
+  ],
+  "info": [
+   {
+    "rule": "I1",
+    "word": "Bilanzbuchhalter",
+    "seq": 4501,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Bilanz」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Blumenstrauß",
+    "seq": 4511,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Strauß」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Brustkorb",
+    "seq": 4516,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Korb」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Bundeskanzler",
+    "seq": 4521,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Bund」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Bürgerbeteiligung",
+    "seq": 4525,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Beteiligung」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Bürgerinitiative",
+    "seq": 4526,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Initiative」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Chorsingen",
+    "seq": 4535,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Chor」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "DDR-Bürger",
+    "seq": 4552,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「DDR」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Deutsch-Zertifikat",
+    "seq": 4559,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Deutsch」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Deutschkarriere",
+    "seq": 4561,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Deutsch」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Deutschkenntnisse",
+    "seq": 4562,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Deutsch」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "E-Mail-Nutzung",
+    "seq": 4584,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Nutzung」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Ehrenamt",
+    "seq": 4585,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Ehre」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Eigeninitiative",
+    "seq": 4586,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Initiative」不在字表"
+   }
+  ],
+  "doubts": [],
+  "pending": [],
+  "skipped": [
+   "S12、I3（回報檔，第 ② 段）"
+  ],
+  "stats": {
+   "entries": 100,
+   "error_entries": 0,
+   "senses_avg": 1.16,
+   "meanings_avg": 1.5,
+   "w3_nodata": 10,
+   "bands": [
+    {
+     "from": 1,
+     "to": 25,
+     "got": 25,
+     "errors": 0,
+     "warns": 8
+    },
+    {
+     "from": 26,
+     "to": 50,
+     "got": 25,
+     "errors": 0,
+     "warns": 3
+    },
+    {
+     "from": 51,
+     "to": 75,
+     "got": 25,
+     "errors": 0,
+     "warns": 2
+    },
+    {
+     "from": 76,
+     "to": 100,
+     "got": 25,
+     "errors": 0,
+     "warns": 4
+    }
+   ],
+   "by_rule": {
+    "I1": 14,
+    "W1": 3,
+    "W6a": 10,
+    "W8a": 3,
+    "W8b": 1
+   }
+  }
+ },
+ "signature": "none",
+ "f_preview": {
+  "counts": {
+   "ERROR": 0,
+   "WARN": 17,
+   "INFO": 14,
+   "respond": 13
+  },
+  "signature": "none"
+ }
+}
