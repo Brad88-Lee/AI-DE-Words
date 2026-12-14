@@ -1,0 +1,752 @@
+{
+  "batch": "W0043",
+  "checked": 100,
+  "reviewed": [
+    "verursachen",
+    "verurteilen",
+    "Verwaltung",
+    "verwandt",
+    "verwechseln",
+    "verzeihen",
+    "Verzeihung",
+    "verzichten",
+    "virtuell",
+    "Virus",
+    "Vitamin",
+    "Vollzeit",
+    "vor allem",
+    "voraus",
+    "Voraussetzung",
+    "voraussichtlich",
+    "vordere",
+    "Vorfahrt",
+    "vorhin",
+    "vorkommen",
+    "vorläufig",
+    "Vorort",
+    "Vorschrift",
+    "Vorstellungsgespräch",
+    "Vorteil",
+    "Vorwurf",
+    "Wahl",
+    "während",
+    "Ware",
+    "warnen",
+    "Waschmittel",
+    "weder … noch",
+    "weigern",
+    "-weise",
+    "Weiterbildung",
+    "weltweit",
+    "Werbung",
+    "werfen",
+    "Wert",
+    "wert",
+    "wertlos",
+    "wertvoll",
+    "weshalb",
+    "wetten",
+    "Wetterbericht",
+    "Wettervorhersage",
+    "wieso",
+    "wild",
+    "wirken",
+    "Wirklichkeit",
+    "Wirkung",
+    "Wirt",
+    "Wissen",
+    "Wissenschaft",
+    "Wissenschaftler",
+    "Wohnsitz",
+    "Wolle",
+    "worüber",
+    "worum",
+    "Wunde",
+    "Wunder",
+    "wundern",
+    "wunderschön",
+    "wütend",
+    "zahlreich",
+    "Zahlung",
+    "Zahnbürste",
+    "Zahncreme",
+    "Zange",
+    "Zeichen",
+    "zentral",
+    "zerstören",
+    "Zertifikat",
+    "Zeug",
+    "Zinsen",
+    "Zone",
+    "zubereiten",
+    "Zufall",
+    "zufällig",
+    "Zugang",
+    "zugänglich",
+    "zugehen",
+    "Zuhause",
+    "Zuhörer",
+    "zukünftig",
+    "zumindest",
+    "zunächst",
+    "Zündholz",
+    "zurechtkommen",
+    "zusammenfassen",
+    "Zusammenhang",
+    "zusätzlich",
+    "zuschauen",
+    "Zuschlag",
+    "zuständig",
+    "Zustimmung",
+    "Zutaten",
+    "zuverlässig",
+    "zwar",
+    "Zweck"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "verurteilen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "判有罪",
+            "判處刑罰"
+          ],
+          "forms": {
+            "pres3": "verurteilt",
+            "pret": "verurteilte",
+            "perf": "hat verurteilt"
+          },
+          "gov": "zu + Dat"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "譴責"
+          ],
+          "forms": {
+            "pres3": "verurteilt",
+            "pret": "verurteilte",
+            "perf": "hat verurteilt"
+          }
+        }
+      ],
+      "reason": "法院判罪或判刑和對行為作出道德譴責是不同用法，判處刑罰時也常接 zu 加與格。"
+    },
+    {
+      "word": "Verwaltung",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "行政管理"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "行政機關",
+            "管理處"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Verwaltungen"
+        }
+      ],
+      "reason": "行政管理指運作過程，行政機關或管理處則是可以計數的單位。"
+    },
+    {
+      "word": "verzeihen",
+      "path": "senses[0].gov",
+      "type": "gov_wrong",
+      "severity": "medium",
+      "fix": "+ Dat",
+      "reason": "原諒的對象用與格，例如 jemandem einen Fehler verzeihen。"
+    },
+    {
+      "word": "verzichten",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "放棄",
+        "自願不用"
+      ],
+      "reason": "verzichten 表示不再追求或選擇不用某物，單寫「不要」容易被理解成禁止命令。"
+    },
+    {
+      "word": "Virus",
+      "path": "given.gender",
+      "type": "given_doubt",
+      "severity": "high",
+      "fix": [
+        "n",
+        "m"
+      ],
+      "reason": "生物與醫療語境通常用中性 das Virus，鎖定值只有陽性而漏了最常用的性別。"
+    },
+    {
+      "word": "Virus",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "🦠 是泛指微生物的圖示，也常表示細菌或病菌，不能辨別病毒。"
+    },
+    {
+      "word": "vorkommen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "發生",
+            "出現"
+          ],
+          "forms": {
+            "pres3": "kommt vor",
+            "pret": "kam vor",
+            "perf": "ist vorgekommen"
+          },
+          "sep": "vor"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "覺得自己（像……）"
+          ],
+          "forms": {
+            "pres3": "kommt vor",
+            "pret": "kam vor",
+            "perf": "ist vorgekommen"
+          },
+          "sep": "vor",
+          "refl": "dat",
+          "note": "Ich komme mir dumm vor.：我覺得自己很笨。"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "讓（某人）覺得……"
+          ],
+          "forms": {
+            "pres3": "kommt vor",
+            "pret": "kam vor",
+            "perf": "ist vorgekommen"
+          },
+          "sep": "vor",
+          "gov": "+ Dat",
+          "note": "Das kommt mir bekannt vor.：這讓我覺得似曾相識。"
+        }
+      ],
+      "reason": "表示事情給人某種印象時可帶與格感受者，與反身的自我感受或單純發生不同。"
+    },
+    {
+      "word": "vorläufig",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "暫時的",
+        "暫定的"
+      ],
+      "reason": "vorläufig 修飾結果、名單或決定時也常表示尚未確定的暫定版本。"
+    },
+    {
+      "word": "Wahl",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "選擇"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null,
+          "note": "die Qual der Wahl：選項太多而難以抉擇。"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "選舉"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Wahlen"
+        }
+      ],
+      "reason": "一般作選擇的抽象用法通常用單數，個別選舉則可用複數 Wahlen。"
+    },
+    {
+      "word": "Weiterbildung",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "進修"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "進修課程"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Weiterbildungen"
+        }
+      ],
+      "reason": "進修作為活動通常用單數，具體課程則可數。"
+    },
+    {
+      "word": "Werbung",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "廣告宣傳"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "一則廣告"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Werbungen"
+        }
+      ],
+      "reason": "泛指商業宣傳通常無須複數，個別廣告內容才是可數義。"
+    },
+    {
+      "word": "Wert",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "價值"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Werte"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "數值"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Werte"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "價值觀",
+            "價值準則"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Werte",
+          "note": "這個意思通常用複數。"
+        }
+      ],
+      "reason": "個人或社會秉持的 Werte 指價值觀，與物品價值及測量數值不同。"
+    },
+    {
+      "word": "wirken",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "有效",
+            "發揮作用"
+          ],
+          "forms": {
+            "pres3": "wirkt",
+            "pret": "wirkte",
+            "perf": "hat gewirkt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "看起來",
+            "給人某種印象"
+          ],
+          "forms": {
+            "pres3": "wirkt",
+            "pret": "wirkte",
+            "perf": "hat gewirkt"
+          },
+          "note": "可接形容詞，如 Er wirkt müde.（他看來很累）。"
+        }
+      ],
+      "reason": "發揮效力與給人某種印象是不同用法，後者常以形容詞描述印象。"
+    },
+    {
+      "word": "Wissen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "知識",
+        "所知的事情"
+      ],
+      "reason": "Wissen 是名詞，「知曉」在一般中文裡較像動詞。"
+    },
+    {
+      "word": "wundern",
+      "path": "given.refl_use",
+      "type": "given_doubt",
+      "severity": "high",
+      "fix": "some",
+      "reason": "sich wundern 表示感到意外，但 Das wundert mich 表示某事使人意外，這是不帶反身代名詞的常見用法。"
+    },
+    {
+      "word": "wundern",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "感到驚訝",
+            "覺得奇怪"
+          ],
+          "forms": {
+            "pres3": "wundert",
+            "pret": "wunderte",
+            "perf": "hat gewundert"
+          },
+          "refl": "akk",
+          "gov": "über + Akk"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "使（某人）驚訝"
+          ],
+          "forms": {
+            "pres3": "wundert",
+            "pret": "wunderte",
+            "perf": "hat gewundert"
+          }
+        }
+      ],
+      "reason": "感到意外與某事令人意外的主受詞關係不同，第二義可不使用反身代名詞。"
+    },
+    {
+      "word": "Zeichen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "記號",
+            "標誌"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Zeichen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "信號",
+            "示意"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Zeichen"
+        }
+      ],
+      "reason": "文字或圖形記號與為了傳遞訊息而發出的信號是不同用法。"
+    },
+    {
+      "word": "Zugang",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "入口",
+            "通道"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Zugänge",
+          "gov": "zu + Dat"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "使用權",
+            "取用途徑"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Zugänge",
+          "gov": "zu + Dat"
+        }
+      ],
+      "reason": "通往房間的物理入口與允許使用資料或服務的管道是不同用法。"
+    },
+    {
+      "word": "zugänglich",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "可進入的",
+            "開放的"
+          ],
+          "comp": "zugänglicher",
+          "sup": "am zugänglichsten"
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "容易理解的"
+          ],
+          "comp": "zugänglicher",
+          "sup": "am zugänglichsten"
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "平易近人的"
+          ],
+          "comp": "zugänglicher",
+          "sup": "am zugänglichsten"
+        }
+      ],
+      "reason": "場所可進入、內容容易理解與人容易親近是不同常見用法。"
+    },
+    {
+      "word": "zugehen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "走向",
+            "接近"
+          ],
+          "forms": {
+            "pres3": "geht zu",
+            "pret": "ging zu",
+            "perf": "ist zugegangen"
+          },
+          "sep": "zu",
+          "gov": "auf + Akk"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "關上（關得起來）"
+          ],
+          "forms": {
+            "pres3": "geht zu",
+            "pret": "ging zu",
+            "perf": "ist zugegangen"
+          },
+          "sep": "zu",
+          "note": "Die Tür geht nicht zu.：門關不起來。"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "事情發生",
+            "事情以某種方式進行"
+          ],
+          "forms": {
+            "pres3": "geht zu",
+            "pret": "ging zu",
+            "perf": "ist zugegangen"
+          },
+          "sep": "zu",
+          "note": "Wie ist das zugegangen?：這件事是怎麼發生的？"
+        }
+      ],
+      "reason": "描述事情如何發生的無人稱用法與走向某人或門關上有不同意思。"
+    },
+    {
+      "word": "Zuhörer",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "person listening attentively",
+      "reason": "audience 容易指整群觀眾，詞條單數指一個聽別人說話或演出的人。"
+    },
+    {
+      "word": "zukünftig",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "未來的"
+      ],
+      "reason": "「今後」是作狀語的譯法，修飾名詞時宜譯「未來的」。"
+    },
+    {
+      "word": "zukünftig",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "亦可作狀語，譯為「今後」。",
+      "reason": "把「今後」放在附註可說明常見狀語用法並保留來源提示。"
+    },
+    {
+      "word": "zurechtkommen",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "應付得來",
+        "和（某人）相處得來"
+      ],
+      "reason": "mit einer Person zurechtkommen 常表示彼此能相處，而不是把對方當作一件工作來處理。"
+    },
+    {
+      "word": "zusammenfassen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "總結",
+            "概述"
+          ],
+          "forms": {
+            "pres3": "fasst zusammen",
+            "pret": "fasste zusammen",
+            "perf": "hat zusammengefasst"
+          },
+          "sep": "zusammen"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "合併",
+            "彙整"
+          ],
+          "forms": {
+            "pres3": "fasst zusammen",
+            "pret": "fasste zusammen",
+            "perf": "hat zusammengefasst"
+          },
+          "sep": "zusammen"
+        }
+      ],
+      "reason": "摘要內容重在縮短並抓重點，合併類別或團體則重在把分開的項目集合起來。"
+    },
+    {
+      "word": "Zuschlag",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "附加費"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Zuschläge"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "得標",
+            "拍賣成交的裁定"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Zuschläge",
+          "note": "den Zuschlag bekommen：得標。"
+        }
+      ],
+      "reason": "價格上的加收費用和標案或拍賣中決定由誰得標的裁定是不同義項。"
+    },
+    {
+      "word": "Zweck",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": [
+        "目的",
+        "用途"
+      ],
+      "reason": "Zweck 指目的或功能用途，「意義」容易和 Sinn 或 Bedeutung 的涵義混淆。"
+    }
+  ]
+}
