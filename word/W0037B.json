@@ -1,0 +1,660 @@
+{
+  "batch": "W0037",
+  "checked": 100,
+  "reviewed": [
+    "Hütte",
+    "illegal",
+    "im Freien",
+    "Imbiss",
+    "in Pension gehen",
+    "in Rente gehen",
+    "indem",
+    "individuell",
+    "Industrie",
+    "Infektion",
+    "Inhalt",
+    "innen",
+    "innerhalb",
+    "Inserat",
+    "insgesamt",
+    "installieren",
+    "Institut",
+    "Integration",
+    "integrieren",
+    "Intelligenz",
+    "intensiv",
+    "Intensivkurs",
+    "interessiert",
+    "interkulturell",
+    "inzwischen",
+    "irgend-",
+    "irgendein",
+    "irgendwann",
+    "irren",
+    "je … desto …",
+    "jederzeit",
+    "jedes Mal",
+    "jedoch",
+    "jemals",
+    "Jugend",
+    "Kabine",
+    "Kakao",
+    "Kampf",
+    "kämpfen",
+    "Kanal",
+    "Kandidat",
+    "Kantine",
+    "Kapitel",
+    "kaputtgehen",
+    "kaputtmachen",
+    "Karotte",
+    "Karriere",
+    "Katastrophe",
+    "Kauf",
+    "Käufer",
+    "Kennzeichen",
+    "Kerze",
+    "Kiste",
+    "klagen",
+    "klären",
+    "klasse",
+    "Klassenarbeit",
+    "Klick",
+    "klicken",
+    "Klima",
+    "Klingel",
+    "klingeln",
+    "Klinik",
+    "klopfen",
+    "Kloß",
+    "Knochen",
+    "Knopf",
+    "Koch",
+    "komplett",
+    "Kompromiss",
+    "Konflikt",
+    "König",
+    "Konsum",
+    "konsumieren",
+    "konzentrieren",
+    "Kopie",
+    "kopieren",
+    "Kopierer",
+    "körperlich",
+    "korrekt",
+    "Korridor",
+    "korrigieren",
+    "Kosten",
+    "Kraft",
+    "Kraftfahrzeug",
+    "kräftig",
+    "Kraftwerk",
+    "Kranke",
+    "Krankenpfleger",
+    "Kreis",
+    "Kreuz",
+    "Krieg",
+    "Kriminal-",
+    "Kriminalpolizei",
+    "Krise",
+    "Kritik",
+    "kritisch",
+    "kritisieren",
+    "Kuli",
+    "künstlich"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Imbiss",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "小吃",
+            "點心"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Imbisse"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "小吃店",
+            "小吃攤"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Imbisse"
+        }
+      ],
+      "reason": "Imbiss 可指一份簡餐或點心，也可指販售簡餐的地方，兩者指涉不同。"
+    },
+    {
+      "word": "Imbiss",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "medium",
+      "fix": "small snack meal",
+      "reason": "snack bar 是商店或攤位，第一義指用來果腹的簡餐或小吃。"
+    },
+    {
+      "word": "innerhalb",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "high",
+      "fix": "亦可用 innerhalb von 加與格，例如 innerhalb von zwei Tagen。",
+      "reason": "innerhalb von 加與格仍帶有介系詞補語，無法用來說明 innerhalb 單獨作副詞的用法。"
+    },
+    {
+      "word": "integrieren",
+      "path": "senses[1].gov",
+      "type": "gov_wrong",
+      "severity": "medium",
+      "fix": "in + Akk",
+      "reason": "sich in die Gesellschaft integrieren 中要融入的群體用 in 加受格。"
+    },
+    {
+      "word": "Intelligenz",
+      "path": "topics",
+      "type": "topics_bad",
+      "severity": "low",
+      "fix": [
+        "抽象概念與其他"
+      ],
+      "reason": "智力指理解和思考的能力，原本的情緒與性格分類容易將它誤作情緒或人格特質。"
+    },
+    {
+      "word": "inzwischen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "在這段期間",
+        "到現在已經"
+      ],
+      "reason": "inzwischen 指經過某段時間或表示其間的變化，「同時」容易被理解成兩件事在同一時刻發生。"
+    },
+    {
+      "word": "irren",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "弄錯"
+          ],
+          "forms": {
+            "pres3": "irrt",
+            "pret": "irrte",
+            "perf": "hat geirrt"
+          },
+          "refl": "akk",
+          "refl_optional": true,
+          "note": "犯錯義也可不帶反身代名詞，如 Irren ist menschlich（人都會犯錯）。"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "迷路徘徊"
+          ],
+          "forms": {
+            "pres3": "irrt",
+            "pret": "irrte",
+            "perf": "ist geirrt"
+          },
+          "note": "如 durch die Straßen irren。"
+        }
+      ],
+      "reason": "弄錯時可有可無反身代名詞，徘徊或迷路而走動的完成式則用 sein。"
+    },
+    {
+      "word": "jedoch",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "表轉折，常放句中，也可置於句首並讓限定動詞緊接其後。",
+      "reason": "原附註只說句中位置，jedoch 也可放句首，例如 Jedoch kam er nicht.。"
+    },
+    {
+      "word": "jemals",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "曾經",
+        "從來（與否定搭配）"
+      ],
+      "reason": "jemals 本身問或指是否曾經發生，「從來」的否定讀法需有否定詞配合。"
+    },
+    {
+      "word": "Jugend",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "青少年時期"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "青年（總稱）"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null
+        }
+      ],
+      "reason": "表示一段人生時期與總稱一群年輕人是不同指涉。"
+    },
+    {
+      "word": "Kabine",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "small enclosed booth",
+      "reason": "changing room 只呈現更衣室用途，第一義是一般的小隔間。"
+    },
+    {
+      "word": "Karriere",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "職涯",
+        "職業上的發展"
+      ],
+      "reason": "Karriere 指職業歷程及其發展，「事業」也可能指經營的公司或一項工作。"
+    },
+    {
+      "word": "Kennzeichen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "車牌"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Kennzeichen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "標誌",
+            "特徵"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Kennzeichen"
+        }
+      ],
+      "reason": "車牌是車輛識別用的實物，特徵或標誌則是用來辨別人事物的一般標記。"
+    },
+    {
+      "word": "klären",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "釐清",
+            "解決"
+          ],
+          "forms": {
+            "pres3": "klärt",
+            "pret": "klärte",
+            "perf": "hat geklärt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "變得明朗",
+            "獲得解決"
+          ],
+          "forms": {
+            "pres3": "klärt",
+            "pret": "klärte",
+            "perf": "hat geklärt"
+          },
+          "refl": "akk"
+        }
+      ],
+      "reason": "一般用法指某人釐清事情，反身形式 sich klären 表示事情本身變得清楚或獲得解決。"
+    },
+    {
+      "word": "Klick",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "點擊"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Klicks"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "喀噠聲"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Klicks"
+        }
+      ],
+      "reason": "滑鼠點擊是操作動作，機械或按鍵等發出的喀噠聲是另一個常見義項。"
+    },
+    {
+      "word": "klicken",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "點擊"
+          ],
+          "forms": {
+            "pres3": "klickt",
+            "pret": "klickte",
+            "perf": "hat geklickt"
+          },
+          "gov": "auf + Akk"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "喀噠一聲"
+          ],
+          "forms": {
+            "pres3": "klickt",
+            "pret": "klickte",
+            "perf": "hat geklickt"
+          }
+        }
+      ],
+      "reason": "auf etwas klicken 表示點擊某個目標，物件發出喀噠聲時不帶這個介系詞補語。"
+    },
+    {
+      "word": "Klima",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "氣候"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Klimas",
+          "note": "氣候類型的複數也可用 Klimate。"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "氣氛",
+            "風氣"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": null
+        }
+      ],
+      "reason": "politisches Klima 等常見用法表示特定環境的氣氛或風氣，與氣象上的氣候不同。"
+    },
+    {
+      "word": "Klingel",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "🔔 也常表示一般的鈴鐺、提醒或通知，無法專指首義的門鈴。"
+    },
+    {
+      "word": "Klinik",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "medium",
+      "fix": "hospital building",
+      "reason": "clinic 常指門診診所，第一義 Klinik 是醫院。"
+    },
+    {
+      "word": "Kloß",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "糰子（如馬鈴薯糰子）"
+      ],
+      "reason": "馬鈴薯糰子是 Kloß 的一種，可在同一釋義中說明原料，避免把它誤當成另一個意思。"
+    },
+    {
+      "word": "Knopf",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "鈕扣"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Knöpfe"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "按鈕",
+            "旋鈕"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Knöpfe"
+        }
+      ],
+      "reason": "扣合衣物的鈕扣與操作設備的按鈕或旋鈕有不同功能。"
+    },
+    {
+      "word": "komplett",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "完整的",
+        "齊全的"
+      ],
+      "reason": "「完全」單獨是程度副詞，可用形容詞語氣表達完整或齊全。"
+    },
+    {
+      "word": "konzentrieren",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "專心"
+      ],
+      "reason": "「專心」已包含集中精神的意思，兩個中文表達不必列成兩項。"
+    },
+    {
+      "word": "Kreis",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "圓圈"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Kreise"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "圈子",
+            "群體"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Kreise"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "縣"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Kreise",
+          "note": "指德國的行政區劃。"
+        }
+      ],
+      "reason": "幾何形狀、特定人群和行政區劃的指涉不同。"
+    },
+    {
+      "word": "Kreis",
+      "path": "topics",
+      "type": "topics_bad",
+      "severity": "medium",
+      "fix": [
+        "科學",
+        "社會與法律",
+        "歷史與地理"
+      ],
+      "reason": "首義是幾何圖形，其他常見義項分別關於社交群體和德國行政區劃。"
+    },
+    {
+      "word": "Kritik",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "批評"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null,
+          "gov": "an + Dat"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "評論（書評、影評等）"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Kritiken"
+        }
+      ],
+      "reason": "批評作為一般意見通常不可數，個別書評或影評則有常用複數 Kritiken。"
+    },
+    {
+      "word": "kritisch",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "批判的",
+            "持懷疑態度的"
+          ],
+          "comp": "kritischer",
+          "sup": "am kritischsten"
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "危急的",
+            "關鍵的"
+          ],
+          "comp": "kritischer",
+          "sup": "am kritischsten"
+        }
+      ],
+      "reason": "以批判態度評估事物和情況到達關鍵或危急程度是不同用法。"
+    },
+    {
+      "word": "künstlich",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "人工的",
+            "人造的"
+          ],
+          "comp": null,
+          "sup": null
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "做作的",
+            "不自然的"
+          ],
+          "comp": "künstlicher",
+          "sup": "am künstlichsten"
+        }
+      ],
+      "reason": "人造與天然的來源區分通常不可比較，但行為或表情給人的做作感可以比較。"
+    }
+  ]
+}
