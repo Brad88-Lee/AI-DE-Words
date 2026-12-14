@@ -1,0 +1,1142 @@
+{
+  "batch": "W0034",
+  "checked": 100,
+  "reviewed": [
+    "Bürger",
+    "Bürste",
+    "dahin",
+    "damit",
+    "danach",
+    "dankbar",
+    "darstellen",
+    "Darstellung",
+    "Daten",
+    "Dauer",
+    "Decke",
+    "dekorieren",
+    "Denkmal",
+    "deswegen",
+    "Detail",
+    "Dialekt",
+    "dicht",
+    "Dieb",
+    "dienen",
+    "Dienst",
+    "diesmal",
+    "Diplom",
+    "Direktor",
+    "Diskussion",
+    "Distanz",
+    "Donner",
+    "Doppel-",
+    "drin",
+    "Droge",
+    "Drogerie",
+    "Druck",
+    "durcheinander",
+    "Durchschnitt",
+    "durstig",
+    "duzen",
+    "eben",
+    "ebenso",
+    "Ehe",
+    "Ehepaar",
+    "eher",
+    "eignen",
+    "Eile",
+    "eilen",
+    "Einbahnstraße",
+    "eindeutig",
+    "Eindruck",
+    "einerseits",
+    "Einfahrt",
+    "Einfall",
+    "einfallen",
+    "Einfluss",
+    "einfügen",
+    "einführen",
+    "Einführung",
+    "einheitlich",
+    "Einnahme",
+    "einnehmen",
+    "einschalten",
+    "einschließlich",
+    "Einschreiben",
+    "einsetzen",
+    "einstellen",
+    "eintreten",
+    "Einwohner",
+    "einzahlen",
+    "Einzahlung",
+    "Einzel-",
+    "Einzelheit",
+    "einzig",
+    "Eisenbahn",
+    "Elektro-",
+    "elektronisch",
+    "Empfang",
+    "empfangen",
+    "endgültig",
+    "Energie",
+    "entdecken",
+    "entfernen",
+    "Entfernung",
+    "entgegenkommen",
+    "enthalten",
+    "entlassen",
+    "Entlassung",
+    "entscheiden",
+    "Entscheidung",
+    "entschließen",
+    "entschlossen",
+    "entsorgen",
+    "entspannend",
+    "entstehen",
+    "enttäuschen",
+    "entweder … oder",
+    "entwickeln",
+    "Entwicklung",
+    "Erde",
+    "ereignen",
+    "erfahren",
+    "Erfindung",
+    "Erfolg",
+    "erforderlich"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "dankbar",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "感激的"
+          ],
+          "comp": "dankbarer",
+          "sup": "am dankbarsten",
+          "gov": "für + Akk"
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "容易做出成果的"
+          ],
+          "comp": "dankbarer",
+          "sup": "am dankbarsten",
+          "note": "eine dankbare Aufgabe：容易做出成果的任務。"
+        }
+      ],
+      "reason": "感激某事的 dankbar 常接 für，形容任務時則指付出容易得到回報或成果。"
+    },
+    {
+      "word": "darstellen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "描述",
+            "呈現",
+            "扮演（角色）"
+          ],
+          "forms": {
+            "pres3": "stellt dar",
+            "pret": "stellte dar",
+            "perf": "hat dargestellt"
+          },
+          "sep": "dar"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "構成",
+            "相當於"
+          ],
+          "forms": {
+            "pres3": "stellt dar",
+            "pret": "stellte dar",
+            "perf": "hat dargestellt"
+          },
+          "sep": "dar"
+        }
+      ],
+      "reason": "ein Problem darstellen 指構成問題，與描述或呈現一個問題意思不同。"
+    },
+    {
+      "word": "Daten",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "資料"
+          ],
+          "gender": [],
+          "plural": null,
+          "plural_only": true
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "日期"
+          ],
+          "gender": [],
+          "plural": null,
+          "plural_only": true,
+          "note": "Datum 的複數形式。"
+        }
+      ],
+      "reason": "詞條 Daten 也常表示多個日期，現有註記已指出來源但缺少可直接查到的義項。"
+    },
+    {
+      "word": "Denkmal",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "紀念碑",
+            "紀念性建築"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Denkmäler"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "古蹟",
+            "文化遺產"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Denkmäler"
+        }
+      ],
+      "reason": "特地興建以紀念人物事件的建築與後來被列為保護對象的古蹟是不同概念。"
+    },
+    {
+      "word": "dicht",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "密封的",
+            "不漏的"
+          ],
+          "comp": "dichter",
+          "sup": "am dichtesten"
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "緊密的",
+            "濃密的",
+            "密集的"
+          ],
+          "comp": "dichter",
+          "sup": "am dichtesten"
+        }
+      ],
+      "reason": "門窗或容器的密封性與樹木、霧氣、人群的密集程度需要分列。"
+    },
+    {
+      "word": "dienen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "服務",
+            "效力"
+          ],
+          "forms": {
+            "pres3": "dient",
+            "pret": "diente",
+            "perf": "hat gedient"
+          },
+          "gov": "+ Dat"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "用於",
+            "有助於",
+            "充當"
+          ],
+          "forms": {
+            "pres3": "dient",
+            "pret": "diente",
+            "perf": "hat gedient"
+          },
+          "note": "dienen als：充當。dienen zu：用於。"
+        }
+      ],
+      "reason": "為人或組織服務時用與格，表示功能或用途時則常接 als 或 zu。"
+    },
+    {
+      "word": "Donner",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "雷聲本身是聲音，thunder 的靜態圖片通常會呈現容易混淆的閃電或雷雨。"
+    },
+    {
+      "word": "Droge",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "毒品",
+            "成癮物質"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Drogen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "藥材"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Drogen",
+          "note": "藥學用語。"
+        }
+      ],
+      "reason": "一般用語的毒品與藥學上指稱的原料藥材須分開，以免誤認藥材有成癮性。"
+    },
+    {
+      "word": "Drogerie",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "medium",
+      "fix": "toiletries store",
+      "reason": "美式 drugstore 往往兼作藥局，toiletries store 較能呈現德語 Drogerie 販售盥洗清潔用品的店面。"
+    },
+    {
+      "word": "eben",
+      "path": "senses[1].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "就是",
+        "那就（接受現況）"
+      ],
+      "reason": "語氣詞 eben 表示事情確實如此或只好接受現況，並沒有「偏偏」所指的出乎意料或故意堅持。"
+    },
+    {
+      "word": "ebenso",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "同樣地"
+      ],
+      "reason": "「同樣」和「也一樣」是同一副詞義，可合成一條簡潔的釋義。"
+    },
+    {
+      "word": "Einfahrt",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "車輛入口",
+        "通往車庫或建物的車道"
+      ],
+      "reason": "Einfahrt 在入口義特指供車輛進入之處，在車道義則是通往建物的進入車道。"
+    },
+    {
+      "word": "Einfahrt",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "vehicle entrance",
+      "reason": "driveway 主要呈現車道，而第一個意思是車輛進入的入口。"
+    },
+    {
+      "word": "einfallen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "想到",
+            "想起"
+          ],
+          "forms": {
+            "pres3": "fällt ein",
+            "pret": "fiel ein",
+            "perf": "ist eingefallen"
+          },
+          "sep": "ein",
+          "gov": "+ Dat",
+          "note": "mir fällt … ein：我想到……。"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "坍塌"
+          ],
+          "forms": {
+            "pres3": "fällt ein",
+            "pret": "fiel ein",
+            "perf": "ist eingefallen"
+          },
+          "sep": "ein"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "入侵"
+          ],
+          "forms": {
+            "pres3": "fällt ein",
+            "pret": "fiel ein",
+            "perf": "ist eingefallen"
+          },
+          "sep": "ein",
+          "gov": "in + Akk"
+        }
+      ],
+      "reason": "想到、建物坍塌和軍隊入侵是不同意思，且想法浮現與入侵的搭配不同。"
+    },
+    {
+      "word": "einführen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "引進",
+            "推行"
+          ],
+          "forms": {
+            "pres3": "führt ein",
+            "pret": "führte ein",
+            "perf": "hat eingeführt"
+          },
+          "sep": "ein"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "進口"
+          ],
+          "forms": {
+            "pres3": "führt ein",
+            "pret": "führte ein",
+            "perf": "hat eingeführt"
+          },
+          "sep": "ein"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "引導（某人）入門"
+          ],
+          "forms": {
+            "pres3": "führt ein",
+            "pret": "führte ein",
+            "perf": "hat eingeführt"
+          },
+          "sep": "ein",
+          "gov": "in + Akk"
+        }
+      ],
+      "reason": "推行制度、進口商品和引導某人熟悉領域是不同用法，入門義常用 in 加受格。"
+    },
+    {
+      "word": "Einführung",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "引進",
+            "推行"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Einführungen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "入門介紹",
+            "導論"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Einführungen",
+          "gov": "in + Akk"
+        }
+      ],
+      "reason": "引進制度或技術與介紹一個領域的基礎知識是不同用法。"
+    },
+    {
+      "word": "einnehmen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "服用"
+          ],
+          "forms": {
+            "pres3": "nimmt ein",
+            "pret": "nahm ein",
+            "perf": "hat eingenommen"
+          },
+          "sep": "ein"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "收取（款項）"
+          ],
+          "forms": {
+            "pres3": "nimmt ein",
+            "pret": "nahm ein",
+            "perf": "hat eingenommen"
+          },
+          "sep": "ein"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "佔據",
+            "採取（立場）"
+          ],
+          "forms": {
+            "pres3": "nimmt ein",
+            "pret": "nahm ein",
+            "perf": "hat eingenommen"
+          },
+          "sep": "ein"
+        }
+      ],
+      "reason": "服藥、取得收入與佔據空間或採取立場的受詞和意思不同。"
+    },
+    {
+      "word": "einschalten",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "打開（電器）"
+          ],
+          "forms": {
+            "pres3": "schaltet ein",
+            "pret": "schaltete ein",
+            "perf": "hat eingeschaltet"
+          },
+          "sep": "ein"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "請（某人或機構）介入"
+          ],
+          "forms": {
+            "pres3": "schaltet ein",
+            "pret": "schaltete ein",
+            "perf": "hat eingeschaltet"
+          },
+          "sep": "ein"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "介入（談話或事務）"
+          ],
+          "forms": {
+            "pres3": "schaltet ein",
+            "pret": "schaltete ein",
+            "perf": "hat eingeschaltet"
+          },
+          "sep": "ein",
+          "refl": "akk",
+          "gov": "in + Akk"
+        }
+      ],
+      "reason": "開啟電器、請他人介入、主動介入事情有不同意義或用法。"
+    },
+    {
+      "word": "einsetzen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "投入使用",
+            "派用（人員）"
+          ],
+          "forms": {
+            "pres3": "setzt ein",
+            "pret": "setzte ein",
+            "perf": "hat eingesetzt"
+          },
+          "sep": "ein"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "裝入",
+            "嵌入"
+          ],
+          "forms": {
+            "pres3": "setzt ein",
+            "pret": "setzte ein",
+            "perf": "hat eingesetzt"
+          },
+          "sep": "ein"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "開始（降雨、音樂等）"
+          ],
+          "forms": {
+            "pres3": "setzt ein",
+            "pret": "setzte ein",
+            "perf": "hat eingesetzt"
+          },
+          "sep": "ein"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "為（某事）努力",
+            "爭取"
+          ],
+          "forms": {
+            "pres3": "setzt ein",
+            "pret": "setzte ein",
+            "perf": "hat eingesetzt"
+          },
+          "sep": "ein",
+          "refl": "akk",
+          "gov": "für + Akk"
+        }
+      ],
+      "reason": "投入人力、裝入物品、自然現象或音樂開始以及為某事努力需要分義項。"
+    },
+    {
+      "word": "einstellen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "僱用"
+          ],
+          "forms": {
+            "pres3": "stellt ein",
+            "pret": "stellte ein",
+            "perf": "hat eingestellt"
+          },
+          "sep": "ein"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "調整",
+            "設定"
+          ],
+          "forms": {
+            "pres3": "stellt ein",
+            "pret": "stellte ein",
+            "perf": "hat eingestellt"
+          },
+          "sep": "ein"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "停止（業務、作業）"
+          ],
+          "forms": {
+            "pres3": "stellt ein",
+            "pret": "stellte ein",
+            "perf": "hat eingestellt"
+          },
+          "sep": "ein"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "做好心理準備",
+            "適應"
+          ],
+          "forms": {
+            "pres3": "stellt ein",
+            "pret": "stellte ein",
+            "perf": "hat eingestellt"
+          },
+          "sep": "ein",
+          "refl": "akk",
+          "gov": "auf + Akk"
+        }
+      ],
+      "reason": "僱用、設定、停止三義應分列，另有反身形式 sich auf etwas einstellen 表示準備或適應。"
+    },
+    {
+      "word": "eintreten",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "進入",
+            "加入"
+          ],
+          "forms": {
+            "pres3": "tritt ein",
+            "pret": "trat ein",
+            "perf": "ist eingetreten"
+          },
+          "sep": "ein",
+          "gov": "in + Akk"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "發生",
+            "成真"
+          ],
+          "forms": {
+            "pres3": "tritt ein",
+            "pret": "trat ein",
+            "perf": "ist eingetreten"
+          },
+          "sep": "ein"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "支持",
+            "挺身維護"
+          ],
+          "forms": {
+            "pres3": "tritt ein",
+            "pret": "trat ein",
+            "perf": "ist eingetreten"
+          },
+          "sep": "ein",
+          "gov": "für + Akk"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "踹開（門）"
+          ],
+          "forms": {
+            "pres3": "tritt ein",
+            "pret": "trat ein",
+            "perf": "hat eingetreten"
+          },
+          "sep": "ein"
+        }
+      ],
+      "reason": "事情發生、支持某人或某事、踹門和進入或加入是不同用法，踹門義的助動詞用 hat。"
+    },
+    {
+      "word": "Eisenbahn",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "🚂 直接畫出蒸汽機車，容易讓人先理解成火車車輛而非第一義的鐵路。"
+    },
+    {
+      "word": "Empfang",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "接收（訊號）"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "接待",
+            "招待會"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Empfänge"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "接待櫃檯"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": null
+        }
+      ],
+      "reason": "接收訊號、人際接待與作為處所的接待櫃檯指涉不同，後兩者也不能一概套用招待會的複數。"
+    },
+    {
+      "word": "empfangen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "接收（訊號、訊息）"
+          ],
+          "forms": {
+            "pres3": "empfängt",
+            "pret": "empfing",
+            "perf": "hat empfangen"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "接待（賓客）"
+          ],
+          "forms": {
+            "pres3": "empfängt",
+            "pret": "empfing",
+            "perf": "hat empfangen"
+          }
+        }
+      ],
+      "reason": "接收訊號或訊息與迎接賓客是不同動作。"
+    },
+    {
+      "word": "Energie",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "能量",
+            "能源"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Energien"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "精力",
+            "活力"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Energien"
+        }
+      ],
+      "reason": "物理與資源用語的 Energie 涵蓋能量，和表示一個人精力的意思應分開。"
+    },
+    {
+      "word": "entfernen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "移除",
+            "移開"
+          ],
+          "forms": {
+            "pres3": "entfernt",
+            "pret": "entfernte",
+            "perf": "hat entfernt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "離開",
+            "走遠"
+          ],
+          "forms": {
+            "pres3": "entfernt",
+            "pret": "entfernte",
+            "perf": "hat entfernt"
+          },
+          "refl": "akk",
+          "gov": "von + Dat"
+        }
+      ],
+      "reason": "移除某物和自己離開某處的意思不同，後者常用 sich von etwas entfernen。"
+    },
+    {
+      "word": "Entfernung",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "距離"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Entfernungen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "移除"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Entfernungen"
+        }
+      ],
+      "reason": "空間或數量上的距離和把物品移除是不同義項。"
+    },
+    {
+      "word": "enthalten",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "包含"
+          ],
+          "forms": {
+            "pres3": "enthält",
+            "pret": "enthielt",
+            "perf": "hat enthalten"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "棄權",
+            "避免做（某事）"
+          ],
+          "forms": {
+            "pres3": "enthält",
+            "pret": "enthielt",
+            "perf": "hat enthalten"
+          },
+          "refl": "akk",
+          "gov": "+ Gen",
+          "note": "sich der Stimme enthalten：投票時棄權。"
+        }
+      ],
+      "reason": "投票時常用反身形式 sich der Stimme enthalten，詞義與包含完全不同。"
+    },
+    {
+      "word": "entscheiden",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "決定",
+            "裁決"
+          ],
+          "forms": {
+            "pres3": "entscheidet",
+            "pret": "entschied",
+            "perf": "hat entschieden"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "選定",
+            "作出選擇"
+          ],
+          "forms": {
+            "pres3": "entscheidet",
+            "pret": "entschied",
+            "perf": "hat entschieden"
+          },
+          "refl": "akk",
+          "gov": "für + Akk",
+          "note": "也可用 gegen + Akk 表示決定不選某一項。"
+        }
+      ],
+      "reason": "替事情作決定和自己選定一個選項有不同用法，後者常用反身形式。"
+    },
+    {
+      "word": "entwickeln",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "發展（某物）",
+            "開發"
+          ],
+          "forms": {
+            "pres3": "entwickelt",
+            "pret": "entwickelte",
+            "perf": "hat entwickelt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "發展",
+            "逐漸形成"
+          ],
+          "forms": {
+            "pres3": "entwickelt",
+            "pret": "entwickelte",
+            "perf": "hat entwickelt"
+          },
+          "refl": "akk"
+        }
+      ],
+      "reason": "開發事物與事物本身逐漸形成的主受詞關係不同，後者用反身形式。"
+    },
+    {
+      "word": "Erde",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "土",
+            "地面"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null,
+          "note": "區分不同類型的土壤時可用複數 Erden。"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "地球"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null
+        }
+      ],
+      "reason": "土或地面是物質與地表用法，地球則是指特定的行星。"
+    },
+    {
+      "word": "erfahren",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "得知",
+            "獲悉"
+          ],
+          "forms": {
+            "pres3": "erfährt",
+            "pret": "erfuhr",
+            "perf": "hat erfahren"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "經歷",
+            "受到（對待）"
+          ],
+          "forms": {
+            "pres3": "erfährt",
+            "pret": "erfuhr",
+            "perf": "hat erfahren"
+          }
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "有經驗的"
+          ],
+          "comp": "erfahrener",
+          "sup": "am erfahrensten"
+        }
+      ],
+      "reason": "接收到消息與親身經歷某事是不同的動詞義，原有形容詞義保留。"
+    }
+  ]
+}
