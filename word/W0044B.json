@@ -1,0 +1,640 @@
+{
+  "batch": "W0044",
+  "checked": 100,
+  "reviewed": [
+    "Zweifel",
+    "zweifeln",
+    "Zweitsprache",
+    "zwingen",
+    "1980er-Jahre",
+    "1990er-Jahre",
+    "400-Euro-Job",
+    "abbrechen",
+    "Abenteuerlust",
+    "Abgas",
+    "abgrenzen",
+    "Ablehnung",
+    "Abonnent",
+    "Abschiedsfeier",
+    "abschließend",
+    "abschneiden",
+    "abschnittsweise",
+    "abschrecken",
+    "abschwächen",
+    "abseits",
+    "Abspielen",
+    "abtransportieren",
+    "abwechselnd",
+    "Abwehrkräfte",
+    "achtgeben",
+    "Acker",
+    "Adventszeit",
+    "Advokat",
+    "Aerobic",
+    "Afghanistan",
+    "AG",
+    "Ähnliche",
+    "Aktivismus",
+    "Akzent",
+    "alleinerziehend",
+    "Allergiker",
+    "allergisch",
+    "Alliierte",
+    "allmählich",
+    "Alltagskultur",
+    "Alt und Jung",
+    "altern",
+    "Alterung",
+    "Amerika",
+    "anfällig",
+    "Anfangsjahr",
+    "Anforderung",
+    "angeblich",
+    "Anhang",
+    "anlächeln",
+    "Anlass",
+    "annähern",
+    "anpreisen",
+    "anprobieren",
+    "anreisen",
+    "Anschaffung",
+    "anscheinend",
+    "Anschlussflug",
+    "Ansicht",
+    "anspannen",
+    "Anspannung",
+    "Ansprache",
+    "Ansprechpartner",
+    "anspruchsvoll",
+    "antransportieren",
+    "Anwaltskanzlei",
+    "Anweisung",
+    "anzünden",
+    "Aperitif",
+    "Aprikosentorte",
+    "Arbeitgeberwechsel",
+    "Arbeitnehmer",
+    "Arbeitsablauf",
+    "Arbeitsaufgabe",
+    "Arbeitserleichterung",
+    "Arbeitsgenehmigung",
+    "Arbeitsklima",
+    "Arbeitsplatzgarantie",
+    "Arbeitsstil",
+    "Arbeitstag",
+    "Arbeitsweg",
+    "Arbeitsweise",
+    "Arbeitswelt",
+    "Archäologe",
+    "Argument",
+    "Argumentationstechnik",
+    "Arme",
+    "arrogant",
+    "asiatisch",
+    "Assistent",
+    "Astronaut",
+    "Atemübung",
+    "atmungsaktiv",
+    "Atomkraftwerk",
+    "aua",
+    "Audioguide",
+    "Audioguide-Sequenz",
+    "aufessen",
+    "auffrischen",
+    "Aufgabengebiet"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "400-Euro-Job",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "月薪最高 400 歐元的低收入兼職"
+      ],
+      "reason": "「迷你工作」直譯 Minijob 而未清楚表達這是有收入上限的兼職就業類別。"
+    },
+    {
+      "word": "abbrechen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "提前終止（某事）"
+          ],
+          "forms": {
+            "pres3": "bricht ab",
+            "pret": "brach ab",
+            "perf": "hat abgebrochen"
+          },
+          "sep": "ab"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "折斷（某物）",
+            "拆除（建物）"
+          ],
+          "forms": {
+            "pres3": "bricht ab",
+            "pret": "brach ab",
+            "perf": "hat abgebrochen"
+          },
+          "sep": "ab"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "斷掉"
+          ],
+          "forms": {
+            "pres3": "bricht ab",
+            "pret": "brach ab",
+            "perf": "ist abgebrochen"
+          },
+          "sep": "ab"
+        }
+      ],
+      "reason": "提前終止活動、折斷物品或拆除建物，以及物品自行斷裂的意思或完成式助動詞各有不同。"
+    },
+    {
+      "word": "abschließend",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "也可作狀語，譯為「最後」或「總結來說」。",
+      "reason": "abschließend möchte ich … 等常見說法中，它作狀語表示進入結尾。"
+    },
+    {
+      "word": "abschneiden",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "切下",
+            "剪掉"
+          ],
+          "forms": {
+            "pres3": "schneidet ab",
+            "pret": "schnitt ab",
+            "perf": "hat abgeschnitten"
+          },
+          "sep": "ab"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "（考試、比賽中）表現"
+          ],
+          "forms": {
+            "pres3": "schneidet ab",
+            "pret": "schnitt ab",
+            "perf": "hat abgeschnitten"
+          },
+          "sep": "ab",
+          "note": "常說 gut oder schlecht abschneiden。"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "切斷聯繫",
+            "隔絕"
+          ],
+          "forms": {
+            "pres3": "schneidet ab",
+            "pret": "schnitt ab",
+            "perf": "hat abgeschnitten"
+          },
+          "sep": "ab",
+          "gov": "von + Dat"
+        }
+      ],
+      "reason": "切除某物、考試或比賽表現，以及切斷某人與外界的聯繫是不同義項。"
+    },
+    {
+      "word": "abschrecken",
+      "path": "senses[0].gov",
+      "type": "gov_wrong",
+      "severity": "medium",
+      "fix": "von + Dat",
+      "reason": "表示使某人打退堂鼓時，可用 von 加與格帶出被阻止的行動。"
+    },
+    {
+      "word": "abschwächen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "減弱（某事物）",
+            "緩和"
+          ],
+          "forms": {
+            "pres3": "schwächt ab",
+            "pret": "schwächte ab",
+            "perf": "hat abgeschwächt"
+          },
+          "sep": "ab"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "逐漸減弱"
+          ],
+          "forms": {
+            "pres3": "schwächt ab",
+            "pret": "schwächte ab",
+            "perf": "hat abgeschwächt"
+          },
+          "sep": "ab",
+          "refl": "akk"
+        }
+      ],
+      "reason": "sich abschwächen 常指經濟活動、風力等自行減弱，是與及物用法不同的句型。"
+    },
+    {
+      "word": "abwechselnd",
+      "path": "senses",
+      "type": "pos_wrong",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "輪流的",
+            "交替的"
+          ],
+          "comp": null,
+          "sup": null,
+          "note": "可作定語，如 in abwechselnder Reihenfolge，也可作狀語。"
+        }
+      ],
+      "reason": "abwechselnd 可變化為 abwechselnder 等定語形式；「輪流地」是同一形容詞作狀語的用法。"
+    },
+    {
+      "word": "Acker",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "耕地"
+      ],
+      "reason": "「耕地」已表達可供耕種的田地，另列「田地」只是重複。"
+    },
+    {
+      "word": "Adventszeit",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "將臨期"
+      ],
+      "reason": "將臨期從聖誕節前第四個星期日開始，實際長度會隨當年日期變動。"
+    },
+    {
+      "word": "Adventszeit",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "從聖誕節前第四個星期日起，至聖誕節前夕。",
+      "reason": "用第四個星期日交代起點比寫成固定四週精確。"
+    },
+    {
+      "word": "Aerobic",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "有氧健身操"
+      ],
+      "reason": "Aerobic 通常指配合音樂與有規律動作的健身操，並不涵蓋所有有氧運動。"
+    },
+    {
+      "word": "Akzent",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "口音"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Akzente"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "重音",
+            "重音符號"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Akzente"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "著重之處",
+            "重點"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Akzente",
+          "note": "Akzente setzen：凸顯重點。"
+        }
+      ],
+      "reason": "口音指說話發音的整體特色，重音指個別音節的強調，抽象的重點另有一義。"
+    },
+    {
+      "word": "allmählich",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "漸進的"
+      ],
+      "reason": "「逐漸」通常放在動詞前使用，定語可以用「漸進的」。"
+    },
+    {
+      "word": "allmählich",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "作狀語時可譯「逐漸」或「慢慢地」。",
+      "reason": "補上常見的狀語譯法可區分定語與修飾動作的用法。"
+    },
+    {
+      "word": "anfällig",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "容易感染的",
+        "容易出故障的",
+        "容易受影響的"
+      ],
+      "reason": "anfällig für Störungen 常形容設備容易故障，這是常見的非醫療用法。"
+    },
+    {
+      "word": "anfällig",
+      "path": "topics",
+      "type": "topics_bad",
+      "severity": "low",
+      "fix": [
+        "健康與身體",
+        "科技與網路"
+      ],
+      "reason": "除了談感染風險，也常用來描述設備或系統容易故障。"
+    },
+    {
+      "word": "angeblich",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "作狀語可譯「據說」，表示消息未經說話者確認。",
+      "reason": "angeblich 常用來轉述未確認的消息，這個語氣是學習者判斷用法的重要線索。"
+    },
+    {
+      "word": "Anhang",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "附件",
+            "附錄"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Anhänge"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "支持者",
+            "追隨者（總稱）"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": null
+        }
+      ],
+      "reason": "附上的文件與追隨某人或某團體的人群是不同指涉。"
+    },
+    {
+      "word": "anlächeln",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "smiling at someone",
+      "reason": "smiling person 只顯示有人微笑，anlächeln 還指對著特定對象微笑。"
+    },
+    {
+      "word": "Anlass",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "契機",
+            "緣由"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Anlässe",
+          "note": "如 Anlass zur Sorge（令人擔憂的原因）。"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "特定場合"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Anlässe",
+          "note": "如 zu diesem besonderen Anlass（值此特別場合）。"
+        }
+      ],
+      "reason": "促使事情發生的緣由與適合舉辦某活動的特定場合是不同義項。"
+    },
+    {
+      "word": "annähern",
+      "path": "senses[1].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "使接近某個目標",
+        "使（看法等）更接近"
+      ],
+      "reason": "annähern 表示縮短距離或差異，並未達到完全一致。"
+    },
+    {
+      "word": "Ansicht",
+      "path": "senses[1].zh",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": [
+        "外觀",
+        "視圖"
+      ],
+      "reason": "Ansicht 指從某個方向所見的外觀或視圖，表示風景的常用詞是 Aussicht。"
+    },
+    {
+      "word": "anspannen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "繃緊"
+          ],
+          "forms": {
+            "pres3": "spannt an",
+            "pret": "spannte an",
+            "perf": "hat angespannt"
+          },
+          "sep": "an",
+          "note": "如 die Muskeln anspannen（繃緊肌肉）。"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "使身體緊繃"
+          ],
+          "forms": {
+            "pres3": "spannt an",
+            "pret": "spannte an",
+            "perf": "hat angespannt"
+          },
+          "sep": "an",
+          "refl": "akk"
+        }
+      ],
+      "reason": "繃緊某個物件或肌群與自己將身體繃緊的受詞用法不同。"
+    },
+    {
+      "word": "Anweisung",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "指示",
+        "操作指令"
+      ],
+      "reason": "Anweisung 說明應該怎麼做，「說明」單獨也可指純粹解釋。"
+    },
+    {
+      "word": "Arbeitsweg",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "route to work",
+      "reason": "commute 常指整個通勤過程，Arbeitsweg 具體指通往工作地點的路程。"
+    },
+    {
+      "word": "atmungsaktiv",
+      "path": "senses[0].comp",
+      "type": "comp_wrong",
+      "severity": "medium",
+      "fix": "atmungsaktiver",
+      "reason": "服裝或布料的透氣程度可比較，例如 ein atmungsaktiverer Stoff。"
+    },
+    {
+      "word": "atmungsaktiv",
+      "path": "senses[0].sup",
+      "type": "comp_wrong",
+      "severity": "medium",
+      "fix": "am atmungsaktivsten",
+      "reason": "比較布料的透氣程度最高時可用 am atmungsaktivsten。"
+    },
+    {
+      "word": "Audioguide",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "語音導覽器",
+        "語音導覽"
+      ],
+      "reason": "Audioguide 也常指博物館租借或發放的實體語音導覽裝置。"
+    },
+    {
+      "word": "Audioguide",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "audio guide device",
+      "reason": "加上 device 可明確呈現第一義的實體導覽器。"
+    },
+    {
+      "word": "aufessen",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "finishing a meal",
+      "reason": "empty plate 只呈現吃完後的餐盤，第一義是把食物吃完的動作。"
+    },
+    {
+      "word": "auffrischen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "溫習（知識）"
+          ],
+          "forms": {
+            "pres3": "frischt auf",
+            "pret": "frischte auf",
+            "perf": "hat aufgefrischt"
+          },
+          "sep": "auf"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "使恢復新鮮",
+            "翻新"
+          ],
+          "forms": {
+            "pres3": "frischt auf",
+            "pret": "frischte auf",
+            "perf": "hat aufgefrischt"
+          },
+          "sep": "auf"
+        }
+      ],
+      "reason": "溫習知識和使物品恢復新鮮或煥然一新，在學習上需要區分受詞與意思。"
+    }
+  ]
+}
