@@ -1,0 +1,344 @@
+{
+  "batch": "W0055",
+  "checked": 100,
+  "reviewed": [
+    "unmöglich",
+    "unordentlich",
+    "unorganisiert",
+    "unpünktlich",
+    "Unpünktlichkeit",
+    "unscharf",
+    "Unsinn",
+    "untereinander",
+    "Unterführung",
+    "Unternehmensleitung",
+    "untersagen",
+    "Urlaubsaktivität",
+    "Urlaubsmöglichkeiten",
+    "Urlaubsregion",
+    "Veggie-Burger",
+    "Veränderung",
+    "Veranstaltungsort",
+    "Verantwortlichkeit",
+    "verantwortungsbewusst",
+    "Verbesserung",
+    "verdanken",
+    "Vereinbarkeit",
+    "Vereinigung",
+    "verfahren",
+    "Verhaftung",
+    "Verkehrsunfall",
+    "Verlängerung",
+    "verleihen",
+    "Verpflegung",
+    "verschlechtern",
+    "Version",
+    "Versprechen",
+    "Verteilung",
+    "vertraut",
+    "verunglücken",
+    "Verwalten",
+    "verwirklichen",
+    "Vieh",
+    "vieles",
+    "Vielfalt",
+    "Viertelstunde",
+    "Vision",
+    "Vokabel",
+    "Volk",
+    "Volksabstimmung",
+    "Volksfest",
+    "volksnah",
+    "Volksvertreter",
+    "volljährig",
+    "Volljährigkeit",
+    "vollständig",
+    "volltanken",
+    "vorarbeiten",
+    "Vorbild",
+    "vorbildlich",
+    "vorgehen",
+    "Vorgesetzte",
+    "Vorhaben",
+    "Vorhersage",
+    "vorig",
+    "Vorkenntnis",
+    "Vorlesung",
+    "vormachen",
+    "Vormittagsgruppe",
+    "Vorsatz",
+    "vorstellbar",
+    "Vorurteil",
+    "vorzeitig",
+    "vorziehen",
+    "Wähler",
+    "Wahlversprechen",
+    "wahr werden",
+    "Wanderschuh",
+    "Wanderstiefel",
+    "Wandzeitung",
+    "Warnung",
+    "Waschprogramm",
+    "Wasserball",
+    "Wasserball spielen",
+    "wasserdicht",
+    "Wasserhahn",
+    "Wassernapf",
+    "Wasserwaage",
+    "weder",
+    "wegbleiben",
+    "weglassen",
+    "weihnachtlich",
+    "Weihnachtsfest",
+    "Weingut",
+    "Weiterbildungsangebot",
+    "weiterentwickeln",
+    "weitermachen",
+    "weiterverbinden",
+    "Weizen",
+    "weltbekannt",
+    "Weltkrieg",
+    "Weltstar",
+    "werben",
+    "wesentlich",
+    "westlich"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "unmöglich",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "不可能的"
+          ],
+          "comp": null,
+          "sup": null
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "不像話的"
+          ],
+          "comp": "unmöglicher",
+          "sup": "am unmöglichsten",
+          "note": "口語中用於批評言行，可以比較程度。"
+        }
+      ],
+      "reason": "表示客觀上不可能時通常不可比較，口語批評言行時可用比較級，如 noch unmöglicher。"
+    },
+    {
+      "word": "Unsinn",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "荒唐話",
+        "荒唐事"
+      ],
+      "reason": "Unsinn 指說出的謬論或所做的荒唐事，宜用名詞對應。"
+    },
+    {
+      "word": "untereinander",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "彼此之間",
+        "由上往下依序排列"
+      ],
+      "reason": "untereinander 也可指姓名或文字分列在下方，「疊放」容易讓人以為必須把物件堆在一起。"
+    },
+    {
+      "word": "Unternehmensleitung",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "企業管理階層",
+        "企業經營管理"
+      ],
+      "reason": "Unternehmensleitung 可指經營管理的職能或負責管理的人，「公司領導」沒有清楚區分兩者。"
+    },
+    {
+      "word": "verleihen",
+      "path": "senses[1].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "頒發（獎項）",
+        "授予（頭銜）",
+        "賦予（特質）"
+      ],
+      "reason": "verleihen 也常表示使人或物帶有某種特質，例如賦予作品獨特的風格。"
+    },
+    {
+      "word": "vertraut",
+      "path": "senses[1].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "親密的",
+        "熟稔的"
+      ],
+      "reason": "用於人際關係的 vertraut 表示彼此熟稔或親密，「信任的」在中文容易被讀成值得信任。"
+    },
+    {
+      "word": "verunglücken",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "遭遇事故"
+      ],
+      "reason": "verunglücken 可指因事故受傷，中文「遇難」常讓人理解成已經死亡。"
+    },
+    {
+      "word": "verunglücken",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "如 tödlich verunglücken，表示因事故喪生。",
+      "reason": "例句可標示在事故致死時常見的搭配。"
+    },
+    {
+      "word": "verwirklichen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "實現"
+          ],
+          "forms": {
+            "pres3": "verwirklicht",
+            "pret": "verwirklichte",
+            "perf": "hat verwirklicht"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "實現自我",
+            "發揮自己的潛能"
+          ],
+          "forms": {
+            "pres3": "verwirklicht",
+            "pret": "verwirklichte",
+            "perf": "hat verwirklicht"
+          },
+          "refl": "akk"
+        }
+      ],
+      "reason": "sich verwirklichen 常指實現自我，反身用法宜另外標示。"
+    },
+    {
+      "word": "Vision",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "願景"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Visionen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "幻象",
+            "異象"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Visionen"
+        }
+      ],
+      "reason": "規劃未來的願景和看見的幻象是兩個不同意思。"
+    },
+    {
+      "word": "vorarbeiten",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "預先做完後續工作",
+        "先做足之後要補的工時"
+      ],
+      "reason": "vorarbeiten 可以指在未來要請假或休息以前先完成應做的工作。"
+    },
+    {
+      "word": "vorgehen",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "先走",
+        "優先"
+      ],
+      "reason": "Sicherheit geht vor 等常見說法用先行的概念表示某件事優先。"
+    },
+    {
+      "word": "Vorsatz",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "決心",
+        "意圖",
+        "（法律上的）故意"
+      ],
+      "reason": "法律上 Vorsatz 指知道並有意做出某項行為，常與 Fahrlässigkeit 對照。"
+    },
+    {
+      "word": "vorziehen",
+      "path": "senses[0].gov",
+      "type": "gov_wrong",
+      "severity": "medium",
+      "fix": "+ Dat",
+      "reason": "在 etwas einer anderen Sache vorziehen 這種取捨用法中，被比下去的對象用第三格。"
+    },
+    {
+      "word": "Wasserball spielen",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "playing water polo",
+      "reason": "動詞詞條宜用照片主體清楚描述打水球的動作。"
+    },
+    {
+      "word": "weglassen",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "省略",
+        "略去（不加入）"
+      ],
+      "reason": "weglassen 指略去內容或不加入某人或某物，放某人離開通常用 gehen lassen。"
+    },
+    {
+      "word": "Weingut",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "wine estate",
+      "reason": "Weingut 是葡萄酒莊，vineyard 只指種植葡萄的園地。"
+    }
+  ]
+}
