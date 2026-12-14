@@ -1,0 +1,797 @@
+{
+  "batch": "W0033",
+  "checked": 100,
+  "reviewed": [
+    "ausschließlich",
+    "außen",
+    "äußerlich",
+    "Aussicht",
+    "Aussprache",
+    "ausstellen",
+    "Auswahl",
+    "auswählen",
+    "Autor",
+    "Backofen",
+    "Bankleitzahl",
+    "Batterie",
+    "Bau",
+    "Bauer",
+    "beachten",
+    "Bedarf",
+    "Bedeutung",
+    "Bedienungsanleitung",
+    "Bedingung",
+    "beeinflussen",
+    "befinden",
+    "befreit",
+    "befriedigend",
+    "begeistert",
+    "begleiten",
+    "begrenzt",
+    "Begründung",
+    "behandeln",
+    "behaupten",
+    "behindern",
+    "behindert",
+    "Behörde",
+    "beinahe",
+    "beißen",
+    "bekannt geben",
+    "Beleg",
+    "beleidigen",
+    "bemerken",
+    "bemühen",
+    "benötigen",
+    "Benzin",
+    "beobachten",
+    "berechnen",
+    "Bereich",
+    "bereit",
+    "bereits",
+    "berufstätig",
+    "beruhigen",
+    "beschädigen",
+    "beschäftigen",
+    "Beschäftigung",
+    "Bescheid geben",
+    "beschließen",
+    "beschränken",
+    "besetzen",
+    "besitzen",
+    "besorgen",
+    "besprechen",
+    "Besprechung",
+    "Besserung",
+    "Bestätigung",
+    "bestimmt",
+    "bestrafen",
+    "beteiligen",
+    "Betrag",
+    "betreuen",
+    "Betreuer",
+    "Betreuung",
+    "Betriebsrat",
+    "betrügen",
+    "betrunken",
+    "Bevölkerung",
+    "bevor",
+    "Beweis",
+    "beweisen",
+    "Bewohner",
+    "Beziehung",
+    "Bio-",
+    "Biologie",
+    "biologisch",
+    "bisher",
+    "blass",
+    "blind",
+    "Blitz",
+    "bloß",
+    "blühen",
+    "Boot",
+    "Botschaft",
+    "brechen",
+    "Breite",
+    "Bremse",
+    "bremsen",
+    "brennen",
+    "Brieftasche",
+    "Briefträger",
+    "Broschüre",
+    "Buchhandlung",
+    "Büchse",
+    "Buffet",
+    "Burg"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "ausschließlich",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "只限於"
+      ],
+      "reason": "副詞義帶有排除其他對象的限制，「完全」單獨使用時也可只表示程度。"
+    },
+    {
+      "word": "ausschließlich",
+      "path": "senses[1].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "唯一的",
+        "專用的"
+      ],
+      "reason": "形容詞義帶有限定或排他性，「專門的」也可指具專業性而不限對象。"
+    },
+    {
+      "word": "Aussicht",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "景色",
+            "視野"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Aussichten"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "前景",
+            "希望"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Aussichten",
+          "gov": "auf + Akk"
+        }
+      ],
+      "reason": "從某處看到的景色和對將來可能性的預期意思不同，後者常用 Aussicht auf。"
+    },
+    {
+      "word": "Aussprache",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "發音"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "深入談話",
+            "開誠布公的討論"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Aussprachen"
+        }
+      ],
+      "reason": "發音義保留單數，表示為了釐清事情而深入談話時則有複數 Aussprachen。"
+    },
+    {
+      "word": "ausstellen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "展示（作品、商品）"
+          ],
+          "forms": {
+            "pres3": "stellt aus",
+            "pret": "stellte aus",
+            "perf": "hat ausgestellt"
+          },
+          "sep": "aus"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "開立（證明、文件）"
+          ],
+          "forms": {
+            "pres3": "stellt aus",
+            "pret": "stellte aus",
+            "perf": "hat ausgestellt"
+          },
+          "sep": "aus"
+        }
+      ],
+      "reason": "展出作品和簽發正式文件各指不同的動作。"
+    },
+    {
+      "word": "ausstellen",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "displaying artwork",
+      "reason": "exhibition 容易指展覽本身，displaying artwork 能呈現第一義的動作。"
+    },
+    {
+      "word": "Bedarf",
+      "path": "senses[0].plural",
+      "type": "plural_wrong",
+      "severity": "medium",
+      "fix": "Bedarfe",
+      "reason": "在規劃或統計不同種類的需求時使用複數 Bedarfe，單數則更常見。"
+    },
+    {
+      "word": "befinden",
+      "path": "given.refl_use",
+      "type": "given_doubt",
+      "severity": "medium",
+      "fix": "some",
+      "reason": "位於或處於時用反身形式，但 für schuldig befinden 等常見固定搭配不需要反身代名詞。"
+    },
+    {
+      "word": "befreit",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "獲豁免的"
+          ],
+          "comp": null,
+          "sup": null,
+          "gov": "von + Dat"
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "如釋重負的"
+          ],
+          "comp": "befreiter",
+          "sup": "am befreitesten"
+        }
+      ],
+      "reason": "獲豁免常用 von 帶出義務，精神上如釋重負則可以比較程度。"
+    },
+    {
+      "word": "begrenzt",
+      "path": "senses[0].comp",
+      "type": "comp_wrong",
+      "severity": "medium",
+      "fix": "begrenzter",
+      "reason": "可用 noch begrenzter 比較資源、範圍等受限制的程度。"
+    },
+    {
+      "word": "begrenzt",
+      "path": "senses[0].sup",
+      "type": "comp_wrong",
+      "severity": "medium",
+      "fix": "am begrenztesten",
+      "reason": "比較範圍、時間或資源的限制程度時也可用最高級 am begrenztesten。"
+    },
+    {
+      "word": "behandeln",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "治療"
+          ],
+          "forms": {
+            "pres3": "behandelt",
+            "pret": "behandelte",
+            "perf": "hat behandelt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "對待"
+          ],
+          "forms": {
+            "pres3": "behandelt",
+            "pret": "behandelte",
+            "perf": "hat behandelt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "探討（主題）",
+            "處理（問題）"
+          ],
+          "forms": {
+            "pres3": "behandelt",
+            "pret": "behandelte",
+            "perf": "hat behandelt"
+          }
+        }
+      ],
+      "reason": "醫療處置、對人的態度和討論或處理問題需要分義項，才能看出各自的受詞與意思。"
+    },
+    {
+      "word": "behaupten",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "聲稱",
+            "主張"
+          ],
+          "forms": {
+            "pres3": "behauptet",
+            "pret": "behauptete",
+            "perf": "hat behauptet"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "站穩腳跟"
+          ],
+          "forms": {
+            "pres3": "behauptet",
+            "pret": "behauptete",
+            "perf": "hat behauptet"
+          },
+          "refl": "akk"
+        }
+      ],
+      "reason": "反身用法 sich behaupten 指在困難或競爭中站穩腳跟，與聲稱某事不同。"
+    },
+    {
+      "word": "Beleg",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "收據",
+            "單據"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Belege"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "佐證",
+            "證據"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Belege",
+          "gov": "für + Akk"
+        }
+      ],
+      "reason": "帳務收據只是 Beleg 的一種，Beleg für eine Behauptung 指支持主張的證據。"
+    },
+    {
+      "word": "bemerken",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "注意到"
+          ],
+          "forms": {
+            "pres3": "bemerkt",
+            "pret": "bemerkte",
+            "perf": "hat bemerkt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "提到",
+            "評論"
+          ],
+          "forms": {
+            "pres3": "bemerkt",
+            "pret": "bemerkte",
+            "perf": "hat bemerkt"
+          }
+        }
+      ],
+      "reason": "察覺到事情和用言語提到事情是不同用法。"
+    },
+    {
+      "word": "bemühen",
+      "path": "given.refl_use",
+      "type": "given_doubt",
+      "severity": "medium",
+      "fix": "some",
+      "reason": "努力時用 sich bemühen，請別人費心的 jemanden bemühen 等用法可不帶反身代名詞。"
+    },
+    {
+      "word": "berechnen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "計算"
+          ],
+          "forms": {
+            "pres3": "berechnet",
+            "pret": "berechnete",
+            "perf": "hat berechnet"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "收取（費用）"
+          ],
+          "forms": {
+            "pres3": "berechnet",
+            "pret": "berechnete",
+            "perf": "hat berechnet"
+          }
+        }
+      ],
+      "reason": "算出數值和向別人收取特定費用是不同的常見用法。"
+    },
+    {
+      "word": "beschäftigen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "忙於",
+            "鑽研（某事）"
+          ],
+          "forms": {
+            "pres3": "beschäftigt",
+            "pret": "beschäftigte",
+            "perf": "hat beschäftigt"
+          },
+          "refl": "akk",
+          "gov": "mit + Dat"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "僱用"
+          ],
+          "forms": {
+            "pres3": "beschäftigt",
+            "pret": "beschäftigte",
+            "perf": "hat beschäftigt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "使（某人）有事做"
+          ],
+          "forms": {
+            "pres3": "beschäftigt",
+            "pret": "beschäftigte",
+            "perf": "hat beschäftigt"
+          },
+          "gov": "mit + Dat"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "使（某人）掛心"
+          ],
+          "forms": {
+            "pres3": "beschäftigt",
+            "pret": "beschäftigte",
+            "perf": "hat beschäftigt"
+          }
+        }
+      ],
+      "reason": "僱用人員、給人事情做與令某人掛心的意思不同，反身用法也另有明確搭配。"
+    },
+    {
+      "word": "Beschäftigung",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "工作",
+            "就業"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "活動",
+            "消遣"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Beschäftigungen"
+        }
+      ],
+      "reason": "作為就業狀態通常無複數，而可數的活動或消遣可用 Beschäftigungen。"
+    },
+    {
+      "word": "beschränken",
+      "path": "senses[0].gov",
+      "type": "gov_wrong",
+      "severity": "medium",
+      "fix": "auf + Akk",
+      "reason": "限制某物到某範圍的非反身用法也常接 auf 加受格，例如 Ausgaben auf einen Betrag beschränken。"
+    },
+    {
+      "word": "Besprechung",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "會議",
+            "商談"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Besprechungen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "評論（書評、影評）"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Besprechungen"
+        }
+      ],
+      "reason": "開會商談和發表書評或影評是不同用法。"
+    },
+    {
+      "word": "betrügen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "欺騙",
+            "詐騙"
+          ],
+          "forms": {
+            "pres3": "betrügt",
+            "pret": "betrog",
+            "perf": "hat betrogen"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "對（伴侶）不忠"
+          ],
+          "forms": {
+            "pres3": "betrügt",
+            "pret": "betrog",
+            "perf": "hat betrogen"
+          }
+        }
+      ],
+      "reason": "伴侶語境下特指感情上的不忠，單寫「背叛」也可能指違背信任或政治立場。"
+    },
+    {
+      "word": "biologisch",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "medium",
+      "fix": "食品語境可簡稱 bio，指有機栽種或生產。",
+      "reason": "bio 只可作有機食品等語境的簡稱，不能普遍代替表示生物學上的 biologisch。"
+    },
+    {
+      "word": "blass",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "比較級也作 blässer，最高級也作 am blässesten。",
+      "reason": "原附註把替代的最高級 am blässesten 也列作比較級。"
+    },
+    {
+      "word": "Blitz",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "閃電"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Blitze"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "閃光（攝影）",
+            "閃光燈"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Blitze"
+        }
+      ],
+      "reason": "天空的閃電與攝影用的短暫閃光或發光裝置應分列。"
+    },
+    {
+      "word": "Blitz",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "🌩️ 除了閃電，也通常表示雷雨或雷暴天氣。"
+    },
+    {
+      "word": "bloß",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "只是"
+      ],
+      "reason": "「只是」和「僅僅」在此義項重複。"
+    },
+    {
+      "word": "bloß",
+      "path": "senses[1].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "千萬（加強提醒）",
+        "到底（加強疑問）"
+      ],
+      "reason": "作語氣詞也可加強疑問，例如 Was soll ich bloß tun? 裡的「到底」。"
+    },
+    {
+      "word": "Boot",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "小船",
+        "艇"
+      ],
+      "reason": "一般 Boot 指較小的船艇，「船」會把大型 Schiff 也涵蓋在內。"
+    },
+    {
+      "word": "brechen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "折斷",
+        "摔斷（自己的骨頭）",
+        "違背（承諾、規定）"
+      ],
+      "reason": "hat gebrochen 的骨折用法會帶骨頭或身體部位作受詞，骨頭自行斷裂才用 ist gebrochen。"
+    },
+    {
+      "word": "brennen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "燃燒",
+            "著火"
+          ],
+          "forms": {
+            "pres3": "brennt",
+            "pret": "brannte",
+            "perf": "hat gebrannt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "有灼熱感",
+            "刺痛"
+          ],
+          "forms": {
+            "pres3": "brennt",
+            "pret": "brannte",
+            "perf": "hat gebrannt"
+          }
+        }
+      ],
+      "reason": "物體燃燒和身體部位感到灼熱或刺痛是不同用法。"
+    },
+    {
+      "word": "Brieftasche",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "👛 通常指零錢包或小手袋，不能清楚表示主要收放紙鈔和證件的皮夾。"
+    },
+    {
+      "word": "Büchse",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "🥫 通常表示食品罐頭，而第一義的金屬罐不一定裝食物。"
+    },
+    {
+      "word": "Buffet",
+      "path": "senses[0].zh",
+      "type": "zh_missing",
+      "severity": "medium",
+      "fix": [
+        "自助餐",
+        "自助餐檯"
+      ],
+      "reason": "Buffet 也可指陳列食物並讓客人自行取用的餐檯。"
+    },
+    {
+      "word": "Burg",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "🏰 同樣可解讀成宮殿或 Schloss，不能辨別 Burg 所指的防禦性城堡。"
+    }
+  ]
+}

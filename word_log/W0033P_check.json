@@ -1,0 +1,589 @@
+{
+ "tool": "de_pcheck",
+ "ok": true,
+ "p_check_id": "9e98f88b25a2b7b9",
+ "round": "W0033",
+ "errors": [],
+ "warns": [
+  {
+   "rule": "W1",
+   "word": "Aussprache",
+   "seq": 3205,
+   "path": "senses[1]",
+   "msg": "與 given 不同的欄位：sg_only（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w001"
+  },
+  {
+   "rule": "W6a",
+   "word": "ausstellen",
+   "seq": 3206,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w002"
+  },
+  {
+   "rule": "W8a",
+   "word": "Bau",
+   "seq": 3213,
+   "path": "emoji",
+   "msg": "🏗️ 已被「bauen」用過（de_used_emoji.txt）",
+   "id": "w003",
+   "respond": false
+  },
+  {
+   "rule": "W1",
+   "word": "Bau",
+   "seq": 3213,
+   "path": "senses[0]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w004"
+  },
+  {
+   "rule": "W6a",
+   "word": "behandeln",
+   "seq": 3228,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w005"
+  },
+  {
+   "rule": "W6a",
+   "word": "behandeln",
+   "seq": 3228,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w006"
+  },
+  {
+   "rule": "W6a",
+   "word": "bemerken",
+   "seq": 3238,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w007"
+  },
+  {
+   "rule": "W6a",
+   "word": "berechnen",
+   "seq": 3243,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w008"
+  },
+  {
+   "rule": "W6a",
+   "word": "beschäftigen",
+   "seq": 3250,
+   "path": "senses[3]",
+   "msg": "與 senses[1] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w009"
+  },
+  {
+   "rule": "W6a",
+   "word": "Besprechung",
+   "seq": 3259,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w010"
+  },
+  {
+   "rule": "W6a",
+   "word": "betrügen",
+   "seq": 3270,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w011"
+  },
+  {
+   "rule": "W6a",
+   "word": "Blitz",
+   "seq": 3284,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w012"
+  },
+  {
+   "rule": "W6a",
+   "word": "Botschaft",
+   "seq": 3288,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w013"
+  },
+  {
+   "rule": "W1",
+   "word": "brechen",
+   "seq": 3289,
+   "path": "senses[1]",
+   "msg": "與 given 不同的欄位：forms.perf（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w014"
+  },
+  {
+   "rule": "W6a",
+   "word": "brennen",
+   "seq": 3293,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w015"
+  }
+ ],
+ "doubts": [
+  {
+   "id": "d001",
+   "word": "Bau",
+   "seq": 3213,
+   "path": "given.plural",
+   "given": "Bauten",
+   "suggest": "Bauten",
+   "respond": true,
+   "from": [
+    {
+     "by": "A",
+     "reason": "hints 標了 sg_only；表示「建造」時沒有複數，Bauten 只用於「建築物」，所以兩個義項拆開",
+     "suggest": "Bauten"
+    }
+   ]
+  },
+  {
+   "id": "d002",
+   "word": "befinden",
+   "seq": 3221,
+   "path": "given.refl_use",
+   "given": "only",
+   "suggest": "some",
+   "respond": true,
+   "from": [
+    {
+     "by": "B",
+     "reason": "位於或處於時用反身形式，但 für schuldig befinden 等常見固定搭配不需要反身代名詞。",
+     "suggest": "some"
+    }
+   ]
+  },
+  {
+   "id": "d003",
+   "word": "bemühen",
+   "seq": 3239,
+   "path": "given.refl_use",
+   "given": "only",
+   "suggest": "some",
+   "respond": true,
+   "from": [
+    {
+     "by": "B",
+     "reason": "努力時用 sich bemühen，請別人費心的 jemanden bemühen 等用法可不帶反身代名詞。",
+     "suggest": "some"
+    }
+   ]
+  }
+ ],
+ "issues": {
+  "counts": {
+   "applied": 33,
+   "given": 2
+  },
+  "attention": []
+ },
+ "unsure": [
+  {
+   "word": "Bedarf",
+   "path": "senses[0].plural",
+   "reason": "Duden 列有少用的複數 Bedarfe，這裡寫 null"
+  },
+  {
+   "word": "Betreuung",
+   "path": "senses[0].plural",
+   "reason": "複數 Betreuungen 少用，寫 null"
+  },
+  {
+   "word": "befriedigend",
+   "path": "senses[0].comp",
+   "reason": "不確定是否常見比較級"
+  },
+  {
+   "word": "blind",
+   "path": "senses[0].comp",
+   "reason": "填 null，不確定 Duden 是否列為可比較"
+  },
+  {
+   "word": "begrenzt",
+   "path": "senses[0].comp",
+   "reason": "填 null，不確定是否可比較"
+  }
+ ],
+ "hints_dropped": [
+  {
+   "word": "besetzen",
+   "hint": "zh_hints:0",
+   "reason": "「佔線」是形容詞 besetzt 的用法（Die Leitung ist besetzt），不是動詞 besetzen 的意思"
+  }
+ ],
+ "p_report": {
+  "tool": "de_check_word",
+  "rules_version": 2,
+  "round": "W0033",
+  "stage": "P",
+  "attempt": 1,
+  "expected": 100,
+  "got": 100,
+  "gate": "REPORT",
+  "counts": {
+   "ERROR": 0,
+   "WARN": 15,
+   "INFO": 21,
+   "respond": 14
+  },
+  "signature": "none",
+  "truncated": false,
+  "missing_ratio": 0.0,
+  "parse": {
+   "whole_ok": true,
+   "cut_tail": false,
+   "syntax_errors": 0
+  },
+  "errors": [],
+  "warns": [
+   {
+    "rule": "W1",
+    "word": "Aussprache",
+    "seq": 3205,
+    "path": "senses[1]",
+    "msg": "與 given 不同的欄位：sg_only（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "ausstellen",
+    "seq": 3206,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Bau",
+    "seq": 3213,
+    "path": "senses[0]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W8a",
+    "word": "Bau",
+    "seq": 3213,
+    "path": "emoji",
+    "msg": "🏗️ 已被「bauen」用過（de_used_emoji.txt）"
+   },
+   {
+    "rule": "W6a",
+    "word": "behandeln",
+    "seq": 3228,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "behandeln",
+    "seq": 3228,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "bemerken",
+    "seq": 3238,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "berechnen",
+    "seq": 3243,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "beschäftigen",
+    "seq": 3250,
+    "path": "senses[3]",
+    "msg": "與 senses[1] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Besprechung",
+    "seq": 3259,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "betrügen",
+    "seq": 3270,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Blitz",
+    "seq": 3284,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Botschaft",
+    "seq": 3288,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "brechen",
+    "seq": 3289,
+    "path": "senses[1]",
+    "msg": "與 given 不同的欄位：forms.perf（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "brennen",
+    "seq": 3293,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   }
+  ],
+  "info": [
+   {
+    "rule": "I2",
+    "word": "ausschließlich",
+    "seq": 3201,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「僅僅」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "ausschließlich",
+    "seq": 3201,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「完全」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "auswählen",
+    "seq": 3208,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「選出」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "beachten",
+    "seq": 3215,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「留意」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "befreit",
+    "seq": 3222,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「免除的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "befriedigend",
+    "seq": 3223,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「（德國學校成績等級）3 級，尚可」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Beleg",
+    "seq": 3236,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「憑證」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "bemerken",
+    "seq": 3238,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「察覺」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "berufstätig",
+    "seq": 3247,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「有工作的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "beschäftigen",
+    "seq": 3250,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「使忙碌」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Bescheid geben",
+    "seq": 3252,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「告知」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "besetzen",
+    "seq": 3255,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「佔線」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "besprechen",
+    "seq": 3258,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「商討」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "betrügen",
+    "seq": 3270,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「背叛（外遇）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "blind",
+    "seq": 3283,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「盲的」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "bloß",
+    "seq": 3285,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「千萬（強調）」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "bloß",
+    "seq": 3285,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「徒手」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "brechen",
+    "seq": 3289,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「骨折」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "brennen",
+    "seq": 3293,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「（身體部位）灼熱」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Briefträger",
+    "seq": 3295,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Träger」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "Büchse",
+    "seq": 3298,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「（食品）罐頭」沒有逐字出現在任何 zh"
+   }
+  ],
+  "doubts": [],
+  "pending": [],
+  "skipped": [
+   "S12、I3（回報檔，第 ② 段）"
+  ],
+  "stats": {
+   "entries": 100,
+   "error_entries": 0,
+   "senses_avg": 1.3,
+   "meanings_avg": 1.99,
+   "w3_nodata": 1,
+   "bands": [
+    {
+     "from": 1,
+     "to": 25,
+     "got": 25,
+     "errors": 0,
+     "warns": 4
+    },
+    {
+     "from": 26,
+     "to": 50,
+     "got": 25,
+     "errors": 0,
+     "warns": 5
+    },
+    {
+     "from": 51,
+     "to": 75,
+     "got": 25,
+     "errors": 0,
+     "warns": 2
+    },
+    {
+     "from": 76,
+     "to": 100,
+     "got": 25,
+     "errors": 0,
+     "warns": 4
+    }
+   ],
+   "by_rule": {
+    "I1": 1,
+    "I2": 20,
+    "W1": 3,
+    "W6a": 11,
+    "W8a": 1
+   }
+  }
+ },
+ "signature": "none",
+ "f_preview": {
+  "counts": {
+   "ERROR": 0,
+   "WARN": 15,
+   "INFO": 21,
+   "respond": 14
+  },
+  "signature": "none"
+ }
+}
