@@ -1,9 +1,9 @@
 # de_finalize 報告
 
 - 輪次 W0001～W0056（56 輪），詞條 5566 個
-- 覆蓋檔 sha256 `3c8f747a2f89bcb4950b4785dfd439a6bb5cc23c730d31198dd717a4ad1f360c`：items 27 筆、given 26 筆
-- 成品 de_final.json sha256 `23155aadaddec7cf5d992b81341aaa5f261cfe3ecc7fc73841a46d309b4126f3`
-- 輸入 121 個檔的總雜湊 `eab92636cc3180568401877f95785cf138493a514f84d659ffe2f6a1f8333160`（每個檔一行「sha256、兩個空格、路徑」，依路徑排序後串接再算；包含全部輪次檔、定稿、覆蓋檔，以及最後一節列的檔）
+- 覆蓋檔 sha256 `8da1be907dd1ebd07550dfa363adfb5f4ea26b8da26d042307562bf352c36fe6`：items 41 筆、given 36 筆
+- 成品 de_final.json sha256 `a41fcae88b441e6661c368c7f230187f68a636854d2ebb62b06ea990ccdcc11d`
+- 輸入 121 個檔的總雜湊 `2cdd0c5cbbf8943be5833cbdd8c779a6724fe0ecc23990b82d047c5c5aab3736`（每個檔一行「sha256、兩個空格、路徑」，依路徑排序後串接再算；包含全部輪次檔、定稿、覆蓋檔，以及最後一節列的檔）
 - 檢查：56 輪每一輪改之前、改之後各跑一次 F 階段檢查，沒有不能接受的 ERROR（原有的 ERROR 合計 0 個）
 
 ## 定稿的修改
@@ -35,6 +35,20 @@
 - W0015 Rösti：義項 1 拿掉 plural_only（原 true）
 - W0046 Eigeninitiative：義項 1 plural：null → "Eigeninitiativen"
 - W0044 zwingen：加第 2 個義項
+- W0027 Kuschel-Ecke：義項 1 plural：null → "Kuschel-Ecken"
+- W0050 Lieferservice：義項 1 plural：null → "Lieferservices"
+- W0024 Fahrzeugklasse：義項 1 plural：null → "Fahrzeugklassen"
+- W0024 Extra-Service：義項 1 plural：null → "Extra-Services"
+- W0019 dabei：義項 1 note："常用 dabei sein「在場、參加」、dabei haben「隨身帶著」" → "常用 dabei sein「在場、參加」、dabeihaben「隨身帶著」"
+- W0001 Balkon：義項 1 plural："Balkone" → "Balkons"
+- W0001 Balkon：義項 1 note："複數也作 Balkons" → "複數也作 Balkone，尤見於德國南部、奧地利和瑞士。"
+- W0035 Fleck：義項 1 plural："Flecken" → "Flecke"
+- W0035 Fleck：義項 1 note："複數亦作 Flecke" → "複數也作 Flecken。"
+- W0050 Kurzüberblick：義項 1 plural：null → "Kurzüberblicke"
+- W0054 Tanztee：義項 1 plural：null → "Tanztees"
+- W0053 Sitzhaltung：義項 1 plural：null → "Sitzhaltungen"
+- W0048 Heide：義項 1 plural：null → "Heiden"
+- W0004 laut：義項 2 case：["Gen", "Dat"] → ["Dat", "Gen"]
 
 ## 鎖定值的更正（只用在檢查，輪次檔不動）
 
@@ -64,6 +78,16 @@
 - W0031 Wirtschaft：given：{"gender": ["f"], "sg_only": true} → {"gender": ["f"]}
 - W0033 Aussprache：given：{"gender": ["f"], "sg_only": true} → {"gender": ["f"]}
 - W0050 Kondition：given：{"gender": ["f"], "sg_only": true} → {"gender": ["f"]}
+- W0027 Kuschel-Ecke：given：{"gender": ["f"], "sg_only": true} → {"gender": ["f"], "plural": "Kuschel-Ecken"}
+- W0050 Lieferservice：given：{"gender": ["m"], "sg_only": true} → {"gender": ["m"], "plural": "Lieferservices"}
+- W0024 Fahrzeugklasse：given：{"gender": ["f"], "sg_only": true} → {"gender": ["f"], "plural": "Fahrzeugklassen"}
+- W0024 Extra-Service：given：{"gender": ["m"], "sg_only": true} → {"gender": ["m"], "plural": "Extra-Services"}
+- W0001 Balkon：given：{"gender": ["m"], "plural": "Balkone"} → {"gender": ["m"], "plural": "Balkons"}
+- W0035 Fleck：given：{"gender": ["m"], "plural": "Flecken"} → {"gender": ["m"], "plural": "Flecke"}
+- W0050 Kurzüberblick：given：{"gender": ["m"], "sg_only": true} → {"gender": ["m"], "plural": "Kurzüberblicke"}
+- W0054 Tanztee：given：{"gender": ["m"], "sg_only": true} → {"gender": ["m"], "plural": "Tanztees"}
+- W0053 Sitzhaltung：given：{"gender": ["f"], "sg_only": true} → {"gender": ["f"], "plural": "Sitzhaltungen"}
+- W0048 Heide：given：{"gender": ["f"], "sg_only": true} → {"gender": ["f"], "plural": "Heiden"}
 
 ## 套用之後新增的 WARN（不擋，要人看）
 
@@ -79,4 +103,4 @@
 - `scripts/de_finalize.py` `ced5fabd5c5849f156425473e94490113f6a50c58cbef238ddc37228a314f543`
 - `scripts/de_schema.py` `934b6eb4e99b6e39ddd19eca719c24e19136c3dae5f6c974ebfc501cf7ab73b8`
 - `scripts/de_taiwan_terms.py` `4b4699fbb0729f8d5b55a840005c276590f92a147452bee1181d66740bcd5c80`
-- `（覆蓋檔）` `3c8f747a2f89bcb4950b4785dfd439a6bb5cc23c730d31198dd717a4ad1f360c`
+- `（覆蓋檔）` `8da1be907dd1ebd07550dfa363adfb5f4ea26b8da26d042307562bf352c36fe6`
