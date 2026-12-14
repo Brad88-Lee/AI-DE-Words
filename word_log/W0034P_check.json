@@ -1,0 +1,600 @@
+{
+ "tool": "de_pcheck",
+ "ok": true,
+ "p_check_id": "549290ce716538c4",
+ "round": "W0034",
+ "errors": [],
+ "warns": [
+  {
+   "rule": "W6a",
+   "word": "darstellen",
+   "seq": 3307,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w001"
+  },
+  {
+   "rule": "W6a",
+   "word": "Daten",
+   "seq": 3309,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w002"
+  },
+  {
+   "rule": "W6a",
+   "word": "Decke",
+   "seq": 3311,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w003"
+  },
+  {
+   "rule": "W6a",
+   "word": "Denkmal",
+   "seq": 3313,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w004"
+  },
+  {
+   "rule": "W6a",
+   "word": "dicht",
+   "seq": 3317,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w005"
+  },
+  {
+   "rule": "W6a",
+   "word": "Droge",
+   "seq": 3329,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w006"
+  },
+  {
+   "rule": "W1",
+   "word": "eilen",
+   "seq": 3343,
+   "path": "senses[0]",
+   "msg": "與 given 不同的欄位：forms.perf（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w007"
+  },
+  {
+   "rule": "W6a",
+   "word": "einführen",
+   "seq": 3353,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w008"
+  },
+  {
+   "rule": "W6a",
+   "word": "Einnahme",
+   "seq": 3356,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w009"
+  },
+  {
+   "rule": "W6a",
+   "word": "einnehmen",
+   "seq": 3357,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w010"
+  },
+  {
+   "rule": "W6a",
+   "word": "einnehmen",
+   "seq": 3357,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w011"
+  },
+  {
+   "rule": "W6a",
+   "word": "einschalten",
+   "seq": 3358,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w012"
+  },
+  {
+   "rule": "W6a",
+   "word": "einsetzen",
+   "seq": 3361,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w013"
+  },
+  {
+   "rule": "W6a",
+   "word": "einsetzen",
+   "seq": 3361,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w014"
+  },
+  {
+   "rule": "W6a",
+   "word": "einstellen",
+   "seq": 3362,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w015"
+  },
+  {
+   "rule": "W6a",
+   "word": "einstellen",
+   "seq": 3362,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w016"
+  },
+  {
+   "rule": "W1",
+   "word": "eintreten",
+   "seq": 3363,
+   "path": "senses[3]",
+   "msg": "與 given 不同的欄位：forms.perf（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w017"
+  },
+  {
+   "rule": "W1",
+   "word": "Empfang",
+   "seq": 3373,
+   "path": "senses[0]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w018"
+  },
+  {
+   "rule": "W1",
+   "word": "Empfang",
+   "seq": 3373,
+   "path": "senses[2]",
+   "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w019"
+  },
+  {
+   "rule": "W6a",
+   "word": "Empfang",
+   "seq": 3373,
+   "path": "senses[2]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w020"
+  },
+  {
+   "rule": "W6a",
+   "word": "empfangen",
+   "seq": 3374,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w021"
+  },
+  {
+   "rule": "W6a",
+   "word": "Energie",
+   "seq": 3376,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w022"
+  },
+  {
+   "rule": "W6a",
+   "word": "Entfernung",
+   "seq": 3379,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w023"
+  },
+  {
+   "rule": "W6a",
+   "word": "Erde",
+   "seq": 3395,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w024"
+  },
+  {
+   "rule": "W6a",
+   "word": "erfahren",
+   "seq": 3397,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w025"
+  }
+ ],
+ "doubts": [],
+ "issues": {
+  "counts": {
+   "applied": 32
+  },
+  "attention": []
+ },
+ "unsure": [
+  {
+   "word": "Druck",
+   "path": "senses[0].plural",
+   "reason": "壓力義複數 Drücke 少用，依 Duden 填寫"
+  },
+  {
+   "word": "Dauer",
+   "path": "senses[0].plural",
+   "reason": "複數極少用，填 null"
+  },
+  {
+   "word": "Erde",
+   "path": "senses[0].plural",
+   "reason": "複數 Erden 少用，填 null"
+  },
+  {
+   "word": "einfallen",
+   "path": "senses[0].gov",
+   "reason": "人用與格表示，非介系詞"
+  }
+ ],
+ "hints_dropped": [],
+ "p_report": {
+  "tool": "de_check_word",
+  "rules_version": 2,
+  "round": "W0034",
+  "stage": "P",
+  "attempt": 1,
+  "expected": 100,
+  "got": 100,
+  "gate": "REPORT",
+  "counts": {
+   "ERROR": 0,
+   "WARN": 25,
+   "INFO": 7,
+   "respond": 25
+  },
+  "signature": "none",
+  "truncated": false,
+  "missing_ratio": 0.0,
+  "parse": {
+   "whole_ok": true,
+   "cut_tail": false,
+   "syntax_errors": 0
+  },
+  "errors": [],
+  "warns": [
+   {
+    "rule": "W6a",
+    "word": "darstellen",
+    "seq": 3307,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Daten",
+    "seq": 3309,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Decke",
+    "seq": 3311,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Denkmal",
+    "seq": 3313,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "dicht",
+    "seq": 3317,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Droge",
+    "seq": 3329,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "eilen",
+    "seq": 3343,
+    "path": "senses[0]",
+    "msg": "與 given 不同的欄位：forms.perf（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "einführen",
+    "seq": 3353,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Einnahme",
+    "seq": 3356,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "einnehmen",
+    "seq": 3357,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "einnehmen",
+    "seq": 3357,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "einschalten",
+    "seq": 3358,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "einsetzen",
+    "seq": 3361,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "einsetzen",
+    "seq": 3361,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "einstellen",
+    "seq": 3362,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "einstellen",
+    "seq": 3362,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "eintreten",
+    "seq": 3363,
+    "path": "senses[3]",
+    "msg": "與 given 不同的欄位：forms.perf（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Empfang",
+    "seq": 3373,
+    "path": "senses[0]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W1",
+    "word": "Empfang",
+    "seq": 3373,
+    "path": "senses[2]",
+    "msg": "與 given 不同的欄位：plural（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Empfang",
+    "seq": 3373,
+    "path": "senses[2]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "empfangen",
+    "seq": 3374,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Energie",
+    "seq": 3376,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Entfernung",
+    "seq": 3379,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Erde",
+    "seq": 3395,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "erfahren",
+    "seq": 3397,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   }
+  ],
+  "info": [
+   {
+    "rule": "I2",
+    "word": "Droge",
+    "seq": 3329,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「（藥學用語）藥材」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Drogerie",
+    "seq": 3330,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「販售清潔與個人保養用品的店」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "ebenso",
+    "seq": 3337,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「也一樣」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "Einnahme",
+    "seq": 3356,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「（藥物）服用」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I2",
+    "word": "einsetzen",
+    "seq": 3361,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「安排」沒有逐字出現在任何 zh"
+   },
+   {
+    "rule": "I1",
+    "word": "Eisenbahn",
+    "seq": 3370,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Eisen」不在字表"
+   },
+   {
+    "rule": "I2",
+    "word": "entfernen",
+    "seq": 3378,
+    "path": "senses",
+    "msg": "zh_hints[0] 的「使遠離」沒有逐字出現在任何 zh"
+   }
+  ],
+  "doubts": [],
+  "pending": [],
+  "skipped": [
+   "S12、I3（回報檔，第 ② 段）"
+  ],
+  "stats": {
+   "entries": 100,
+   "error_entries": 0,
+   "senses_avg": 1.44,
+   "meanings_avg": 2.28,
+   "w3_nodata": 0,
+   "bands": [
+    {
+     "from": 1,
+     "to": 25,
+     "got": 25,
+     "errors": 0,
+     "warns": 5
+    },
+    {
+     "from": 26,
+     "to": 50,
+     "got": 25,
+     "errors": 0,
+     "warns": 2
+    },
+    {
+     "from": 51,
+     "to": 75,
+     "got": 25,
+     "errors": 0,
+     "warns": 14
+    },
+    {
+     "from": 76,
+     "to": 100,
+     "got": 25,
+     "errors": 0,
+     "warns": 4
+    }
+   ],
+   "by_rule": {
+    "I1": 1,
+    "I2": 6,
+    "W1": 4,
+    "W6a": 21
+   }
+  }
+ },
+ "signature": "none",
+ "f_preview": {
+  "counts": {
+   "ERROR": 0,
+   "WARN": 25,
+   "INFO": 7,
+   "respond": 25
+  },
+  "signature": "none"
+ }
+}
