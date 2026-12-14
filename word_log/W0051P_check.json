@@ -1,0 +1,304 @@
+{
+ "tool": "de_pcheck",
+ "ok": true,
+ "p_check_id": "fe55eba2cb123c42",
+ "round": "W0051",
+ "errors": [],
+ "warns": [
+  {
+   "rule": "W8a",
+   "word": "Mülleimer",
+   "seq": 5025,
+   "path": "emoji",
+   "msg": "🗑️ 已被「Abfalleimer」用過（de_used_emoji.txt）",
+   "id": "w001",
+   "respond": false
+  },
+  {
+   "rule": "W1",
+   "word": "Neue",
+   "seq": 5061,
+   "path": "senses[1]",
+   "msg": "與 given 不同的欄位：gender（別的義項符合；確認是不是該拆的義項）",
+   "respond": true,
+   "id": "w002"
+  },
+  {
+   "rule": "W6a",
+   "word": "Noten",
+   "seq": 5065,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w003"
+  },
+  {
+   "rule": "W6a",
+   "word": "Pate",
+   "seq": 5093,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w004"
+  },
+  {
+   "rule": "W6a",
+   "word": "Patenschaft",
+   "seq": 5094,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w005"
+  },
+  {
+   "rule": "W8a",
+   "word": "PC",
+   "seq": 5095,
+   "path": "emoji",
+   "msg": "🖥️ 已被「Computer」用過（de_used_emoji.txt）",
+   "id": "w006",
+   "respond": false
+  },
+  {
+   "rule": "W6a",
+   "word": "pfeffern",
+   "seq": 5098,
+   "path": "senses[1]",
+   "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+   "respond": true,
+   "id": "w007"
+  }
+ ],
+ "doubts": [],
+ "issues": {
+  "counts": {
+   "applied": 20
+  },
+  "attention": []
+ },
+ "unsure": [
+  {
+   "word": "Ordentliche",
+   "path": "senses[0].zh",
+   "reason": "名詞化用法的具體字義（愛整潔／有條理的人）沒有十足把握"
+  },
+  {
+   "word": "nachhören",
+   "path": "senses[0].zh",
+   "reason": "取「事後收聽節目」義，另有地區性「打聽」義未列"
+  },
+  {
+   "word": "Partnertest",
+   "path": "senses[0].zh",
+   "reason": "依教材常見用法譯為伴侶契合度測驗，也可能指與夥伴互考"
+  },
+  {
+   "word": "Nebensaison",
+   "path": "senses[0].plural",
+   "reason": "Nebensaisons 與 Nebensaisonen 兩種複數都有，取前者"
+  },
+  {
+   "word": "Nachmittagsgruppe",
+   "path": "senses[0].zh",
+   "reason": "依學校／托育語境譯為下午班"
+  }
+ ],
+ "hints_dropped": [],
+ "p_report": {
+  "tool": "de_check_word",
+  "rules_version": 2,
+  "round": "W0051",
+  "stage": "P",
+  "attempt": 1,
+  "expected": 100,
+  "got": 100,
+  "gate": "REPORT",
+  "counts": {
+   "ERROR": 0,
+   "WARN": 7,
+   "INFO": 8,
+   "respond": 5
+  },
+  "signature": "none",
+  "truncated": false,
+  "missing_ratio": 0.0,
+  "parse": {
+   "whole_ok": true,
+   "cut_tail": false,
+   "syntax_errors": 0
+  },
+  "errors": [],
+  "warns": [
+   {
+    "rule": "W8a",
+    "word": "Mülleimer",
+    "seq": 5025,
+    "path": "emoji",
+    "msg": "🗑️ 已被「Abfalleimer」用過（de_used_emoji.txt）"
+   },
+   {
+    "rule": "W1",
+    "word": "Neue",
+    "seq": 5061,
+    "path": "senses[1]",
+    "msg": "與 given 不同的欄位：gender（別的義項符合；確認是不是該拆的義項）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Noten",
+    "seq": 5065,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Pate",
+    "seq": 5093,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W6a",
+    "word": "Patenschaft",
+    "seq": 5094,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   },
+   {
+    "rule": "W8a",
+    "word": "PC",
+    "seq": 5095,
+    "path": "emoji",
+    "msg": "🖥️ 已被「Computer」用過（de_used_emoji.txt）"
+   },
+   {
+    "rule": "W6a",
+    "word": "pfeffern",
+    "seq": 5098,
+    "path": "senses[1]",
+    "msg": "與 senses[0] 的詞性、形態完全相同（意思相關就該合併）",
+    "respond": true
+   }
+  ],
+  "info": [
+   {
+    "rule": "I1",
+    "word": "Mülleimer",
+    "seq": 5025,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Eimer」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Nagetier",
+    "seq": 5046,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「nagen」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Nähgarn",
+    "seq": 5048,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Garn」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Nationalhymne",
+    "seq": 5053,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Hymne」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Naturschutzverein",
+    "seq": 5057,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Naturschutz」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Nutzungsidee",
+    "seq": 5070,
+    "path": "senses[0].parts[0]",
+    "msg": "組成字「Nutzung」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Ohrstöpsel",
+    "seq": 5072,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Stöpsel」不在字表"
+   },
+   {
+    "rule": "I1",
+    "word": "Parteienverdrossenheit",
+    "seq": 5090,
+    "path": "senses[0].parts[1]",
+    "msg": "組成字「Verdrossenheit」不在字表"
+   }
+  ],
+  "doubts": [],
+  "pending": [],
+  "skipped": [
+   "S12、I3（回報檔，第 ② 段）"
+  ],
+  "stats": {
+   "entries": 100,
+   "error_entries": 0,
+   "senses_avg": 1.06,
+   "meanings_avg": 1.48,
+   "w3_nodata": 10,
+   "bands": [
+    {
+     "from": 1,
+     "to": 25,
+     "got": 25,
+     "errors": 0,
+     "warns": 1
+    },
+    {
+     "from": 26,
+     "to": 50,
+     "got": 25,
+     "errors": 0,
+     "warns": 0
+    },
+    {
+     "from": 51,
+     "to": 75,
+     "got": 25,
+     "errors": 0,
+     "warns": 2
+    },
+    {
+     "from": 76,
+     "to": 100,
+     "got": 25,
+     "errors": 0,
+     "warns": 4
+    }
+   ],
+   "by_rule": {
+    "I1": 8,
+    "W1": 1,
+    "W6a": 4,
+    "W8a": 2
+   }
+  }
+ },
+ "signature": "none",
+ "f_preview": {
+  "counts": {
+   "ERROR": 0,
+   "WARN": 7,
+   "INFO": 8,
+   "respond": 5
+  },
+  "signature": "none"
+ }
+}
