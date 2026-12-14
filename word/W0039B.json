@@ -1,0 +1,655 @@
+{
+  "batch": "W0039",
+  "checked": 100,
+  "reviewed": [
+    "nebenbei",
+    "Netz",
+    "Neuigkeit",
+    "Nichtraucher",
+    "nirgendwo",
+    "noch mal",
+    "nochmals",
+    "normalerweise",
+    "Not-",
+    "Notausgang",
+    "nötig",
+    "Notruf",
+    "nutzen",
+    "nützen",
+    "Ober",
+    "obere",
+    "obwohl",
+    "Ofen",
+    "offenbar",
+    "öffentlich",
+    "Öffentlichkeit",
+    "offiziell",
+    "Öko-",
+    "Opfer",
+    "optimistisch",
+    "Orchester",
+    "Ordner",
+    "Original",
+    "original",
+    "Ozean",
+    "Panne",
+    "parallel",
+    "Passagier",
+    "passiv",
+    "Patient",
+    "pauschal",
+    "Pension",
+    "pensioniert werden",
+    "per",
+    "perfekt",
+    "Personal",
+    "Personalien",
+    "Personenstand",
+    "pflanzen",
+    "Pflaume",
+    "pflegen",
+    "Pfleger",
+    "Pflicht",
+    "Pille",
+    "Pilz",
+    "Politik",
+    "politisch",
+    "populär",
+    "Präsentation",
+    "präsentieren",
+    "prima",
+    "Professor",
+    "Profisportler",
+    "Prost",
+    "Protest",
+    "protestieren",
+    "Qualifikation",
+    "quer",
+    "Quittung",
+    "Rabatt",
+    "Radfahrer",
+    "Rand",
+    "Rasen",
+    "rasieren",
+    "Rat",
+    "Raucher",
+    "rauf",
+    "raus",
+    "realisieren",
+    "realistisch",
+    "Realität",
+    "Recherche",
+    "Rechner",
+    "Recht",
+    "rechte",
+    "rechtlich",
+    "rechtzeitig",
+    "Rede",
+    "reduzieren",
+    "Referat",
+    "Reform",
+    "reichen",
+    "reif",
+    "Reihenfolge",
+    "rein",
+    "reinigen",
+    "Reklame",
+    "Rekord",
+    "relativ",
+    "Religion",
+    "rennen",
+    "Reportage",
+    "Reporter",
+    "Reservierung",
+    "Respekt"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Netz",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "網子"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Netze"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "網路",
+            "路網",
+            "電網"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Netze"
+        }
+      ],
+      "reason": "用來捕捉或阻攔東西的實體網，與電力或通訊等互相連接形成的網路是不同用法。"
+    },
+    {
+      "word": "Netz",
+      "path": "topics",
+      "type": "topics_bad",
+      "severity": "low",
+      "fix": [
+        "日常生活",
+        "科技與網路",
+        "交通與旅行"
+      ],
+      "reason": "第一義是日常可見的實體網，通訊網路與交通路網則是後面的用法。"
+    },
+    {
+      "word": "normalerweise",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "通常"
+      ],
+      "reason": "「正常情況下」是對「通常」的同義解釋，單列「通常」即可。"
+    },
+    {
+      "word": "nützen",
+      "path": "senses[0].gov",
+      "type": "gov_wrong",
+      "severity": "medium",
+      "fix": "+ Dat",
+      "reason": "「對某人有用」時，受益對象用與格，例如 Das nützt mir。"
+    },
+    {
+      "word": "Opfer",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "受害者"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Opfer"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "犧牲",
+            "祭品"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Opfer"
+        }
+      ],
+      "reason": "受害者指遭受傷害的人，另有奉獻祭品或自願犧牲之意。"
+    },
+    {
+      "word": "Ordner",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "檔案夾",
+            "資料夾"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Ordner"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "秩序維護人員"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Ordner",
+          "fem": "Ordnerin",
+          "note": "如活動或集會現場協助維持秩序的人。"
+        }
+      ],
+      "reason": "文件夾是整理資料的物件，Ordner 也常指活動中維持秩序的人。"
+    },
+    {
+      "word": "original",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "原版的",
+        "原裝的"
+      ],
+      "reason": "original 修飾物件時多指原來的版本或真正的原品，形容點子新穎有創意通常用 originell。"
+    },
+    {
+      "word": "pauschal",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adj.",
+          "zh": [
+            "包套的",
+            "整批計算的"
+          ],
+          "comp": null,
+          "sup": null
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "籠統的",
+            "一概而論的"
+          ],
+          "comp": "pauschaler",
+          "sup": "am pauschalsten"
+        }
+      ],
+      "reason": "包套計費描述一種計價方式，批評說法籠統時則可以比較程度。"
+    },
+    {
+      "word": "Pension",
+      "path": "senses[1].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "退休金"
+      ],
+      "reason": "Pension 在這個義項表示退休後領取的款項，「退休」主要出現在 in Pension 等搭配。"
+    },
+    {
+      "word": "Pension",
+      "path": "senses[1].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "in Pension gehen：退休。in Pension sein：已退休。",
+      "reason": "把退休相關的固定搭配註明，可區分退休狀態與退休金。"
+    },
+    {
+      "word": "per",
+      "path": "senses[0].case",
+      "type": "case_wrong",
+      "severity": "medium",
+      "fix": [
+        "Akk",
+        "Dat"
+      ],
+      "reason": "per 可接受格，也可接與格，例如 per eingeschriebenen Brief 或 per eingeschriebenem Brief。"
+    },
+    {
+      "word": "Personenstand",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "民事身分狀況",
+        "婚姻狀況（表單語境）"
+      ],
+      "reason": "德國的 Personenstand 涉及出生、婚姻、死亡等登記事項，表單上有時用於詢問婚姻狀況。"
+    },
+    {
+      "word": "pflegen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "照顧",
+            "護理"
+          ],
+          "forms": {
+            "pres3": "pflegt",
+            "pret": "pflegte",
+            "perf": "hat gepflegt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "保養",
+            "維護",
+            "維繫（關係）"
+          ],
+          "forms": {
+            "pres3": "pflegt",
+            "pret": "pflegte",
+            "perf": "hat gepflegt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "習慣做（某事）"
+          ],
+          "forms": {
+            "pres3": "pflegt",
+            "pret": "pflegte",
+            "perf": "hat gepflegt"
+          },
+          "note": "較正式，pflegen zu 加不定詞表示通常會做某事。"
+        }
+      ],
+      "reason": "照護人、保養事物及 pflegen zu 表示常做某事的用法應分開。"
+    },
+    {
+      "word": "Pille",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "藥丸",
+            "藥片"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Pillen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "口服避孕藥"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Pillen",
+          "note": "特指避孕藥時常說 die Pille。"
+        }
+      ],
+      "reason": "一般藥丸涵蓋各類藥物，die Pille 在特定語境中慣指口服避孕藥。"
+    },
+    {
+      "word": "Pilz",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "🍄 常畫成紅底白點的毒蠅傘，容易讓人把一般的菇誤認為特定品種。"
+    },
+    {
+      "word": "Politik",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "政治"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "政策",
+            "施政方針"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Politiken"
+        }
+      ],
+      "reason": "政治作為活動通常用單數，不同政策或施政方針則可用複數 Politiken。"
+    },
+    {
+      "word": "Profisportler",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "professional athlete",
+      "reason": "athlete 也可以是業餘運動員，加上 professional 才對應職業運動員。"
+    },
+    {
+      "word": "Prost",
+      "path": "senses[1].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "一聲「乾杯」"
+      ],
+      "reason": "名詞用法通常把喊出的乾杯祝詞當成一件事，並不泛指敬酒本身。"
+    },
+    {
+      "word": "quer",
+      "path": "senses",
+      "type": "pos_missing",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "adv.",
+          "zh": [
+            "橫向地",
+            "橫越",
+            "斜著"
+          ]
+        },
+        {
+          "pos": "adj.",
+          "zh": [
+            "橫向的"
+          ],
+          "comp": null,
+          "sup": null,
+          "note": "如 in querer Richtung（朝橫向）。"
+        }
+      ],
+      "reason": "quer 可作方向副詞，也可作帶變化的形容詞，例如 in querer Richtung。"
+    },
+    {
+      "word": "Rat",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "要表達多項建議時，常改用另一個詞的複數 Ratschläge。",
+      "reason": "Ratschläge 是 Ratschlag 的複數，並非 Rat 的屈折變化。"
+    },
+    {
+      "word": "realisieren",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "實現",
+            "落實"
+          ],
+          "forms": {
+            "pres3": "realisiert",
+            "pret": "realisierte",
+            "perf": "hat realisiert"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "意識到"
+          ],
+          "forms": {
+            "pres3": "realisiert",
+            "pret": "realisierte",
+            "perf": "hat realisiert"
+          }
+        }
+      ],
+      "reason": "把計畫付諸實行與察覺到一個事實是不同的動詞義項。"
+    },
+    {
+      "word": "Rechner",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "電腦"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Rechner"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "計算機"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Rechner",
+          "note": "指用來執行算術運算的裝置，例如 Taschenrechner。"
+        }
+      ],
+      "reason": "在臺灣「計算機」多指計算器，和可執行其他用途的電腦可分義項呈現。"
+    },
+    {
+      "word": "Recht",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "法律",
+            "法制"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "權利"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Rechte",
+          "gov": "auf + Akk"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "正當理由"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": null,
+          "note": "im Recht sein：有理。"
+        }
+      ],
+      "reason": "法律體系通常不可數，個別權利可數，而 im Recht sein 表示有正當理由。"
+    },
+    {
+      "word": "rechtlich",
+      "path": "senses[0].zh",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": [
+        "法律上的",
+        "法規方面的"
+      ],
+      "reason": "rechtlich 表示與法律有關，「合法的」通常是 rechtmäßig 或 legal。"
+    },
+    {
+      "word": "rechtzeitig",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "及時的",
+        "來得及的"
+      ],
+      "reason": "rechtzeitig 強調未錯過期限或時機，可以比約定時間更早；pünktlich 才指依約定時間準時。"
+    },
+    {
+      "word": "reichen",
+      "path": "senses[1].gov",
+      "type": "gov_wrong",
+      "severity": "medium",
+      "fix": "+ Dat",
+      "reason": "表示把東西遞給某人時，jdm. etw. reichen 的接收者用與格。"
+    },
+    {
+      "word": "Rekord",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "最高紀錄",
+        "最佳成績"
+      ],
+      "reason": "Rekord 指打破或達到的極值成績，「紀錄」也可指一般的文字記錄或登載資料。"
+    },
+    {
+      "word": "Religion",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "宗教"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Religionen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "宗教課"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null,
+          "note": "用於學校課表或科目名稱。"
+        }
+      ],
+      "reason": "一種一種的宗教可數，作為學校科目名稱的宗教課則通常用單數。"
+    }
+  ]
+}
