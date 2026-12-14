@@ -1,0 +1,740 @@
+{
+  "batch": "W0040",
+  "checked": 100,
+  "reviewed": [
+    "retten",
+    "Richter",
+    "Richtung",
+    "riesig",
+    "Risiko",
+    "Rolle",
+    "rück-",
+    "Rückfahrt",
+    "Rückkehr",
+    "Rücksicht",
+    "Rufnummer",
+    "Runde",
+    "Rundfahrt",
+    "Saal",
+    "Sack",
+    "Saison",
+    "Salon",
+    "salzig",
+    "sämtliche",
+    "Sand",
+    "Sänger",
+    "Schachtel",
+    "Schaden",
+    "schaden",
+    "schalten",
+    "Schatten",
+    "schätzen",
+    "Schaufenster",
+    "scheiden lassen",
+    "Scheidung",
+    "schief",
+    "schießen",
+    "schlagen",
+    "Schlagsahne",
+    "Schlange",
+    "Schmerzmittel",
+    "schminken",
+    "Schmutz",
+    "Schnitzel",
+    "Schreck",
+    "Schreiben",
+    "schreien",
+    "Schrift",
+    "Schriftsteller",
+    "Schritt",
+    "Schuld",
+    "schuld",
+    "Schulden",
+    "schuldig",
+    "Schulter",
+    "Schüssel",
+    "schütteln",
+    "Schutz",
+    "schützen",
+    "Schwangerschaft",
+    "Schwieger-",
+    "Schwierigkeit",
+    "schwitzen",
+    "selber",
+    "selbstverständlich",
+    "selten",
+    "Seminar",
+    "senden",
+    "Senioren",
+    "Sicherheit",
+    "sichtbar",
+    "Sieg",
+    "siegen",
+    "Sieger",
+    "siezen",
+    "Sinn",
+    "sinnlos",
+    "Sitz",
+    "so viel",
+    "sobald",
+    "sogenannt",
+    "solange",
+    "solcher",
+    "Sonder-",
+    "sondern",
+    "Sorge",
+    "sorgen",
+    "Soße",
+    "Souvenir",
+    "soviel",
+    "sowieso",
+    "Sozialarbeiter",
+    "sparsam",
+    "spätestens",
+    "Speisewagen",
+    "Spezial-",
+    "Spezialist",
+    "speziell",
+    "Spielzeug",
+    "spitz",
+    "Sportler",
+    "Spritze",
+    "Spur",
+    "spüren",
+    "Stadion"
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Rolle",
+      "path": "senses[1].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "捲狀物",
+        "滾輪"
+      ],
+      "reason": "單字「捲」也可表示動作或量詞，「捲狀物」能表明這裡是指物品本身。"
+    },
+    {
+      "word": "Runde",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "一圈",
+            "一輪",
+            "回合"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Runden"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "一群圍坐的人"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Runden"
+        }
+      ],
+      "reason": "跑一圈或進行一個回合是循環單位，而一群圍坐的人是另一個可數義項。"
+    },
+    {
+      "word": "Saison",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "活動季",
+        "旺季"
+      ],
+      "reason": "Saison 通常指特定行業或活動的一段時期，四季之一通常用 Jahreszeit。"
+    },
+    {
+      "word": "Salon",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "沙龍（藝文聚會）"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Salons"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "美髮廳"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Salons"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "接待室",
+            "客廳"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Salons"
+        }
+      ],
+      "reason": "藝文聚會、美髮的店面和供接待或休息的房間是不同指涉。"
+    },
+    {
+      "word": "schalten",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "切換",
+            "操作開關"
+          ],
+          "forms": {
+            "pres3": "schaltet",
+            "pret": "schaltete",
+            "perf": "hat geschaltet"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "換檔"
+          ],
+          "forms": {
+            "pres3": "schaltet",
+            "pret": "schaltete",
+            "perf": "hat geschaltet"
+          }
+        }
+      ],
+      "reason": "操作電器或切換電路和切換車輛的檔位是不同的常見用法。"
+    },
+    {
+      "word": "schätzen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "估計",
+            "估算"
+          ],
+          "forms": {
+            "pres3": "schätzt",
+            "pret": "schätzte",
+            "perf": "hat geschätzt"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "重視",
+            "欣賞"
+          ],
+          "forms": {
+            "pres3": "schätzt",
+            "pret": "schätzte",
+            "perf": "hat geschätzt"
+          }
+        }
+      ],
+      "reason": "估算數量或價值與重視、欣賞人或事物是不同意思。"
+    },
+    {
+      "word": "schlagen",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "打",
+            "敲"
+          ],
+          "forms": {
+            "pres3": "schlägt",
+            "pret": "schlug",
+            "perf": "hat geschlagen"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "擊敗"
+          ],
+          "forms": {
+            "pres3": "schlägt",
+            "pret": "schlug",
+            "perf": "hat geschlagen"
+          }
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "跳動（心臟）"
+          ],
+          "forms": {
+            "pres3": "schlägt",
+            "pret": "schlug",
+            "perf": "hat geschlagen"
+          }
+        }
+      ],
+      "reason": "施以打擊、在比賽中擊敗對手和心臟跳動應分列。"
+    },
+    {
+      "word": "Schlagsahne",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "打發用鮮奶油",
+        "打發的鮮奶油"
+      ],
+      "reason": "Schlagsahne 可指適合打發的鮮奶油，也可指已打發的成品。"
+    },
+    {
+      "word": "Schlagsahne",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "whipping cream",
+      "reason": "whipped cream 是已打發的鮮奶油，第一義是可供打發的鮮奶油。"
+    },
+    {
+      "word": "schminken",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "💄 具體表示口紅或塗口紅，而化妝並不限於嘴唇。"
+    },
+    {
+      "word": "Schnitzel",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "薄肉排",
+        "裹粉炸肉排"
+      ],
+      "reason": "Schnitzel 可以是未裹粉或以其他方式烹調的薄肉排，裹粉油炸是其中一種做法。"
+    },
+    {
+      "word": "Schnitzel",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "thin meat cutlet",
+      "reason": "英語 schnitzel 常指裹粉炸肉排，需用較一般的描述對應第一義的薄肉排。"
+    },
+    {
+      "word": "Schreiben",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "寫作",
+            "書寫"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "信函",
+            "公文"
+          ],
+          "gender": [
+            "n"
+          ],
+          "plural": "Schreiben"
+        }
+      ],
+      "reason": "名詞化的 Schreiben 也常表示寫作或書寫的活動，這個義項通常無複數。"
+    },
+    {
+      "word": "Schrift",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "字跡",
+            "文字",
+            "字體"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Schriften"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "著作",
+            "文獻"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Schriften"
+        }
+      ],
+      "reason": "字跡、文字與字體涉及書寫形式，著作或文獻則是寫成的作品。"
+    },
+    {
+      "word": "Schuld",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "過錯",
+            "責任"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "債務"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Schulden",
+          "note": "債務義多用複數。"
+        }
+      ],
+      "reason": "過錯義不可數，但 Schuld 也能指一筆債務，這個義項有複數 Schulden。"
+    },
+    {
+      "word": "Schüssel",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "🥣 是裝有食物的碗和湯匙，也常被用來表示早餐或湯品。"
+    },
+    {
+      "word": "schützen",
+      "path": "senses[0].refl",
+      "type": "refl_wrong",
+      "severity": "medium",
+      "fix": "akk",
+      "reason": "同一保護義也常用於 sich vor etwas schützen，反身代名詞為受格。"
+    },
+    {
+      "word": "schützen",
+      "path": "senses[0].refl_optional",
+      "type": "refl_wrong",
+      "severity": "medium",
+      "fix": true,
+      "reason": "保護別人或事物時無須反身代名詞，保護自己時可用 sich。"
+    },
+    {
+      "word": "selten",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "罕見的",
+        "少有的"
+      ],
+      "reason": "原表的「很少」可放在狀語搭配中說明，形容詞釋義宜用「少有的」。"
+    },
+    {
+      "word": "selten",
+      "path": "senses[0].note",
+      "type": "note_bad",
+      "severity": "low",
+      "fix": "作狀語可譯「很少」，如 Er kommt selten.（他很少來）。",
+      "reason": "這個常見例句可交代提示中的「很少」在句子中如何使用。"
+    },
+    {
+      "word": "senden",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "v.",
+          "zh": [
+            "寄送",
+            "傳送"
+          ],
+          "forms": {
+            "pres3": "sendet",
+            "pret": "sandte",
+            "perf": "hat gesandt"
+          },
+          "note": "寄送也可用 sendete 和 hat gesendet。"
+        },
+        {
+          "pos": "v.",
+          "zh": [
+            "播送"
+          ],
+          "forms": {
+            "pres3": "sendet",
+            "pret": "sendete",
+            "perf": "hat gesendet"
+          }
+        }
+      ],
+      "reason": "寄送有 sandte 和 gesandt 等變體，廣播電視播送則用 sendete 和 gesendet。"
+    },
+    {
+      "word": "Sicherheit",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "安全"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "把握",
+            "確定性"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "擔保品",
+            "抵押品"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Sicherheiten"
+        }
+      ],
+      "reason": "安全與確定性通常用單數，而金融上的擔保品可數，常見複數是 Sicherheiten。"
+    },
+    {
+      "word": "Sinn",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "high",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "意義",
+            "用意"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": null
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "感官",
+            "感覺能力"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Sinne"
+        }
+      ],
+      "reason": "Sinne 在常用語主要指感官，表示事情的意義或用意時通常用單數。"
+    },
+    {
+      "word": "Sitz",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "座位"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Sitze"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "所在地",
+            "總部"
+          ],
+          "gender": [
+            "m"
+          ],
+          "plural": "Sitze"
+        }
+      ],
+      "reason": "人的座位與機構登記或營運的所在地是不同義項。"
+    },
+    {
+      "word": "sparsam",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "low",
+      "fix": [
+        "節儉的",
+        "省用量的"
+      ],
+      "reason": "「省的」未指出用量，sparsam 也可形容機器省油、省電或操作時節省資源。"
+    },
+    {
+      "word": "Speisewagen",
+      "path": "senses[0].zh",
+      "type": "zh_unclear",
+      "severity": "medium",
+      "fix": [
+        "列車餐車"
+      ],
+      "reason": "Speisewagen 是火車上的用餐車廂，單寫「餐車」也可能讓人想到經營餐飲的貨車。"
+    },
+    {
+      "word": "Spritze",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "一針（注射）"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Spritzen"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "注射器",
+            "針筒"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Spritzen"
+        }
+      ],
+      "reason": "一針藥物指一次注射，注射器則是用於施打的器具。"
+    },
+    {
+      "word": "Spritze",
+      "path": "image_query",
+      "type": "image_query_bad",
+      "severity": "low",
+      "fix": "getting an injection",
+      "reason": "syringe 只呈現器具，第一義指接受一次注射。"
+    },
+    {
+      "word": "Spritze",
+      "path": "emoji",
+      "type": "emoji_bad",
+      "severity": "medium",
+      "fix": null,
+      "reason": "💉 主要畫出注射器，容易使人把第一義的注射事件理解為器具本身。"
+    },
+    {
+      "word": "Spur",
+      "path": "senses",
+      "type": "sense_structure",
+      "severity": "medium",
+      "fix": [
+        {
+          "pos": "n.",
+          "zh": [
+            "車道"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Spuren"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "痕跡",
+            "線索"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Spuren"
+        },
+        {
+          "pos": "n.",
+          "zh": [
+            "一絲",
+            "微量"
+          ],
+          "gender": [
+            "f"
+          ],
+          "plural": "Spuren",
+          "note": "eine Spur zu süß：有一點太甜。"
+        }
+      ],
+      "reason": "車道與痕跡可保留分列，Spur 也常出現在表示極少程度或量的一絲、些許用法。"
+    }
+  ]
+}
