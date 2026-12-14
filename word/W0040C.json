@@ -1,0 +1,426 @@
+{
+ "p_check_id": "060b9ec6241d1a33",
+ "decisions": [
+  {
+   "word": "Rolle",
+   "path": "senses[1].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "「捲狀物」比單字「捲」清楚，指物品本身"
+  },
+  {
+   "word": "Runde",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "一圈、一輪、圍坐的一群人都由「圓、圈」而來，意思相關、形態相同，照規則放同一個義項；A 的一輪已涵蓋回合"
+  },
+  {
+   "word": "Saison",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「活動季」不自然；中文「季節」可指球季、產季這類時期，且是提示的意思，維持 A"
+  },
+  {
+   "word": "Salon",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "沙龍、美髮廳、接待室都是「廳、店」的引申，意思相關、形態相同，不拆義項"
+  },
+  {
+   "word": "schalten",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "切換、操作開關、換檔都是「切換」的用法，意思相關、形態相同，維持一個義項"
+  },
+  {
+   "word": "schätzen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "估計與重視都源自「評估價值」，意思相關、形態相同，維持 A 的一個義項"
+  },
+  {
+   "word": "schlagen",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "打、敲、擊敗、跳動都是「打擊」的引申，形態相同，不拆成三個義項"
+  },
+  {
+   "word": "Schlagsahne",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「打發用鮮奶油」等說法不自然；台灣一般稱鮮奶油，維持 A"
+  },
+  {
+   "word": "Schlagsahne",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "skip",
+   "reason": "whipped cream 最能畫出這個字，維持 A"
+  },
+  {
+   "word": "schminken",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "apply",
+   "reason": "💄 是口紅，化妝不限於嘴唇，容易誤解，改 null 較保守"
+  },
+  {
+   "word": "Schnitzel",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「裹粉炸肉排」與 A 的「炸肉排」差不多，A 已收提示的兩個意思，維持 A"
+  },
+  {
+   "word": "Schnitzel",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "skip",
+   "reason": "schnitzel 是最直接的圖片主體，維持 A"
+  },
+  {
+   "word": "Schreiben",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "同意加上無複數的「寫作」義項，但提示與鎖定值指信函，改用 extra 把信函義項排第一"
+  },
+  {
+   "word": "Schrift",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "著作、文獻是「寫成的東西」，與字跡、文字相關，形態相同，不拆；改用 extra 只補「字體」"
+  },
+  {
+   "word": "Schuld",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "債務義另有詞條 Schulden（本輪），單數 Schuld 作債務在 B1 不常用，A 已在 note 說明，維持 A"
+  },
+  {
+   "word": "Schüssel",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "apply",
+   "reason": "🥣 是附湯匙的碗，常聯想到早餐麥片或湯，改 null"
+  },
+  {
+   "word": "schützen",
+   "path": "senses[0].refl",
+   "type": "refl_wrong",
+   "action": "skip",
+   "reason": "sich schützen 只是以自己為受詞的一般用法，不是反身動詞義項，不標 refl"
+  },
+  {
+   "word": "schützen",
+   "path": "senses[0].refl_optional",
+   "type": "refl_wrong",
+   "action": "skip",
+   "reason": "同上一筆，不標 refl 也就不寫 refl_optional"
+  },
+  {
+   "word": "selten",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「很少」是提示的意思，作副詞用很常見，保留在 zh；維持 A"
+  },
+  {
+   "word": "selten",
+   "path": "senses[0].note",
+   "type": "note_bad",
+   "action": "skip",
+   "reason": "zh 已保留「很少」，不需要另寫 note"
+  },
+  {
+   "word": "senden",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "寄送義 sendete／gesendet 同樣標準（也是鎖定值），用 note 交代 sandte／gesandt 即可，不必依變體拆義項，維持 A"
+  },
+  {
+   "word": "Sicherheit",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "安全與把握意思相關不該拆開；擔保品義不到 B1 程度，維持 A 一個義項（複數照鎖定值 Sicherheiten）"
+  },
+  {
+   "word": "Sinn",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "同意依複數拆成意義與感官兩個義項，但 B 把提示的「意思」換成「用意」，改用 extra 保留「意思」"
+  },
+  {
+   "word": "Sitz",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "所在地是「座位、位置」的引申，意思相關、形態相同，且第一個意思已足夠，維持 A"
+  },
+  {
+   "word": "sparsam",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "skip",
+   "reason": "「省用量的」不自然，維持 A"
+  },
+  {
+   "word": "Speisewagen",
+   "path": "senses[0].zh",
+   "type": "zh_unclear",
+   "action": "apply",
+   "reason": "台灣「餐車」也指賣餐的車，「列車餐車」較明確"
+  },
+  {
+   "word": "Spritze",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "一次注射與注射器意思相關、形態相同，A 已放在同一個義項，不拆"
+  },
+  {
+   "word": "Spritze",
+   "path": "image_query",
+   "type": "image_query_bad",
+   "action": "skip",
+   "reason": "syringe 是最容易畫的主體，也對應注射，維持 A"
+  },
+  {
+   "word": "Spritze",
+   "path": "emoji",
+   "type": "emoji_bad",
+   "action": "skip",
+   "reason": "💉 本身就是注射的通用符號，意思明確，維持 A"
+  },
+  {
+   "word": "Spur",
+   "path": "senses",
+   "type": "sense_structure",
+   "action": "skip",
+   "reason": "一絲、微量是「痕跡」的引申，不該另立義項；改用 extra 把它併進痕跡義項"
+  }
+ ],
+ "extra": [
+  {
+   "word": "Schreiben",
+   "path": "senses",
+   "value": [
+    {
+     "pos": "n.",
+     "zh": [
+      "信函",
+      "公文"
+     ],
+     "gender": [
+      "n"
+     ],
+     "plural": "Schreiben"
+    },
+    {
+     "pos": "n.",
+     "zh": [
+      "寫作",
+      "書寫"
+     ],
+     "gender": [
+      "n"
+     ],
+     "plural": null
+    }
+   ],
+   "reason": "信函義（符合鎖定值）排第一，另立無複數的寫作義項"
+  },
+  {
+   "word": "Schrift",
+   "path": "senses",
+   "value": [
+    {
+     "pos": "n.",
+     "zh": [
+      "字跡",
+      "文字",
+      "字體"
+     ],
+     "gender": [
+      "f"
+     ],
+     "plural": "Schriften"
+    }
+   ],
+   "reason": "維持一個義項，補上常用的「字體」"
+  },
+  {
+   "word": "Sinn",
+   "path": "senses",
+   "value": [
+    {
+     "pos": "n.",
+     "zh": [
+      "意義",
+      "意思"
+     ],
+     "gender": [
+      "m"
+     ],
+     "plural": null
+    },
+    {
+     "pos": "n.",
+     "zh": [
+      "感官"
+     ],
+     "gender": [
+      "m"
+     ],
+     "plural": "Sinne"
+    }
+   ],
+   "reason": "意義義通常無複數、感官義複數 Sinne，依複數拆成兩個義項，保留提示的「意思」"
+  },
+  {
+   "word": "Spur",
+   "path": "senses",
+   "value": [
+    {
+     "pos": "n.",
+     "zh": [
+      "車道"
+     ],
+     "gender": [
+      "f"
+     ],
+     "plural": "Spuren"
+    },
+    {
+     "pos": "n.",
+     "zh": [
+      "痕跡",
+      "線索",
+      "一絲"
+     ],
+     "gender": [
+      "f"
+     ],
+     "plural": "Spuren",
+     "note": "eine Spur zu süß：有一點太甜"
+    }
+   ],
+   "reason": "車道與痕跡意思無關分開；線索、一絲是痕跡的引申，併進同一個義項"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": [
+  {
+   "id": "w001",
+   "view": "accept",
+   "reason": "角色與捲狀物意思無關，照規則拆成兩個義項"
+  },
+  {
+   "id": "w002",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的一個義項"
+  },
+  {
+   "id": "w003",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的一個義項"
+  },
+  {
+   "id": "w004",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的一個義項"
+  },
+  {
+   "id": "w005",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的一個義項"
+  },
+  {
+   "id": "w006",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的一個義項"
+  },
+  {
+   "id": "w007",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的一個義項"
+  },
+  {
+   "id": "w008",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的一個義項"
+  },
+  {
+   "id": "w009",
+   "view": "accept",
+   "reason": "蛇與隊伍意思無關，照規則拆成兩個義項"
+  },
+  {
+   "id": "w010",
+   "view": "fix",
+   "reason": "用 extra 把符合鎖定值的信函義項排第一，寫作義項無複數是形態不同的合理拆分"
+  },
+  {
+   "id": "w011",
+   "view": "fix",
+   "reason": "skip B 的拆分，用 extra 維持一個義項"
+  },
+  {
+   "id": "w012",
+   "view": "accept",
+   "reason": "Duden 把 selber 標為指示代名詞，沒有獨立副詞義，照 Duden 標 pron."
+  },
+  {
+   "id": "w013",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的一個義項（形態符合鎖定值）"
+  },
+  {
+   "id": "w014",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的一個義項，複數照鎖定值"
+  },
+  {
+   "id": "w015",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的一個義項，複數照鎖定值"
+  },
+  {
+   "id": "w016",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的一個義項"
+  },
+  {
+   "id": "w017",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的一個義項"
+  },
+  {
+   "id": "w018",
+   "view": "fix",
+   "reason": "skip B 的拆分，維持 A 的一個義項"
+  },
+  {
+   "id": "w019",
+   "view": "fix",
+   "reason": "用 extra 改寫：車道與痕跡意思無關仍分開，痕跡義項併入線索、一絲"
+  },
+  {
+   "id": "w020",
+   "view": "fix",
+   "reason": "一絲義項併進痕跡義項，不再另立"
+  }
+ ]
+}
