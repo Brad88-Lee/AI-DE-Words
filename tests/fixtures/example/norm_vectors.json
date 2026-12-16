@@ -1,0 +1,81 @@
+{
+ "about": "正規化第 1 版的合成向量（D0208 R09）。由私有端比對程式的 normalize 產生；公開端 de_check_example.normalize 與私有端用同一組核對。全部是自寫的句子。",
+ "norm_version": 1,
+ "vectors": [
+  {
+   "text": "Wir fahren mit dem Bus.",
+   "norm": "wir fahren mit dem bus",
+   "sha256": "2676d69c3e0c0ccefc5fde8646b6969102d505a4b8eaeded9b88c6f91de211e2"
+  },
+  {
+   "text": "wir FAHREN mit dem bus!",
+   "norm": "wir fahren mit dem bus",
+   "sha256": "2676d69c3e0c0ccefc5fde8646b6969102d505a4b8eaeded9b88c6f91de211e2"
+  },
+  {
+   "text": "Straße, ÄRGER!",
+   "norm": "straße ärger",
+   "sha256": "942d746e18b8e68593dce7595c8eb4aa90b08650d675828ecac46e0289d9341e"
+  },
+  {
+   "text": "STRASSE",
+   "norm": "strasse",
+   "sha256": "16d96952087774fee069b7585d3991b24d90c181c09b2129b4908c35baa7f0c0"
+  },
+  {
+   "text": "Fährst du?",
+   "norm": "fährst du",
+   "sha256": "5df2ac0506577053b288b90242e88f4527a3c79d1fa6fb635bf851a30dca7549"
+  },
+  {
+   "text": "Das kostet 3,50 €.",
+   "norm": "das kostet 3 50",
+   "sha256": "7125d2d5a7d75df7cc06dec9ce3d296c8fde3dbd0338be04109d8c60199c29f9"
+  },
+  {
+   "text": "Um 12:30 Uhr – bitte!",
+   "norm": "um 12 30 uhr bitte",
+   "sha256": "bdaa16ac587d6643ef05066ed472d0bb8b5fffc3baf253ae4e9783aef3650e8d"
+  },
+  {
+   "text": "„Hallo“, sagt sie.",
+   "norm": "hallo sagt sie",
+   "sha256": "99884d1341169a90bb8390b6fe8eafa1ce87c40a0e4969454692b35166cf768e"
+  },
+  {
+   "text": "Wie geht's?",
+   "norm": "wie geht s",
+   "sha256": "a0fb30fcc33d35913944a30cc1193a55007dff433b9727cc31ea78b50bbac522"
+  },
+  {
+   "text": "E-Mail-Adresse",
+   "norm": "e mail adresse",
+   "sha256": "2d6802ecee8ea4e7c3c884c6addeea932526df993123c110b86329b71a783c6f"
+  },
+  {
+   "text": "  viele   Leerzeichen\t hier  ",
+   "norm": "viele leerzeichen hier",
+   "sha256": "c3ae0314cf5b11a61d043518f21811561e55e8a36b0a9bfef5ee5fc7943fca7b"
+  },
+  {
+   "text": "!!! ?",
+   "norm": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "text": "…",
+   "norm": "",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "text": "Ich bin's (wirklich)!",
+   "norm": "ich bin s wirklich",
+   "sha256": "443f1787baef22c8c6145389429912ab946c7049497ca16e84020c2a200b11ea"
+  },
+  {
+   "text": "Œuvre ﬁx İstanbul",
+   "norm": "œuvre ﬁx i̇stanbul",
+   "sha256": "2d7518ddfaf976a465931e8d9c8d489ae3488a90ab5c8c7e44184f56bab62743"
+  }
+ ]
+}
