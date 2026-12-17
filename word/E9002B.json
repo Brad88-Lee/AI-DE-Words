@@ -1,0 +1,2404 @@
+{
+  "round": "E9002",
+  "a_sha256": "be09d28aed7c431de8592ce440819d79ede141cbfa6e373db072b4b16dc9dc06",
+  "checked": 212,
+  "reviewed": [
+    [
+      "bei",
+      0,
+      0
+    ],
+    [
+      "bei",
+      0,
+      1
+    ],
+    [
+      "bei",
+      0,
+      2
+    ],
+    [
+      "bei",
+      0,
+      3
+    ],
+    [
+      "Essen",
+      0,
+      0
+    ],
+    [
+      "Essen",
+      0,
+      1
+    ],
+    [
+      "Essen",
+      0,
+      2
+    ],
+    [
+      "Essen",
+      0,
+      3
+    ],
+    [
+      "Essen",
+      1,
+      0
+    ],
+    [
+      "Essen",
+      1,
+      1
+    ],
+    [
+      "Essen",
+      1,
+      2
+    ],
+    [
+      "Essen",
+      1,
+      3
+    ],
+    [
+      "essen",
+      0,
+      0
+    ],
+    [
+      "essen",
+      0,
+      1
+    ],
+    [
+      "essen",
+      0,
+      2
+    ],
+    [
+      "essen",
+      0,
+      3
+    ],
+    [
+      "Fax",
+      0,
+      0
+    ],
+    [
+      "Fax",
+      0,
+      1
+    ],
+    [
+      "Fax",
+      0,
+      2
+    ],
+    [
+      "Fax",
+      0,
+      3
+    ],
+    [
+      "krank",
+      0,
+      0
+    ],
+    [
+      "krank",
+      0,
+      1
+    ],
+    [
+      "krank",
+      0,
+      2
+    ],
+    [
+      "krank",
+      0,
+      3
+    ],
+    [
+      "Schinken",
+      0,
+      0
+    ],
+    [
+      "Schinken",
+      0,
+      1
+    ],
+    [
+      "Schinken",
+      0,
+      2
+    ],
+    [
+      "Schinken",
+      0,
+      3
+    ],
+    [
+      "Urlaub",
+      0,
+      0
+    ],
+    [
+      "Urlaub",
+      0,
+      1
+    ],
+    [
+      "Urlaub",
+      0,
+      2
+    ],
+    [
+      "Urlaub",
+      0,
+      3
+    ],
+    [
+      "wehtun",
+      0,
+      0
+    ],
+    [
+      "wehtun",
+      0,
+      1
+    ],
+    [
+      "wehtun",
+      0,
+      2
+    ],
+    [
+      "wehtun",
+      0,
+      3
+    ],
+    [
+      "Wiedersehen",
+      0,
+      0
+    ],
+    [
+      "Wiedersehen",
+      0,
+      1
+    ],
+    [
+      "Wiedersehen",
+      0,
+      2
+    ],
+    [
+      "Wiedersehen",
+      0,
+      3
+    ],
+    [
+      "fit",
+      0,
+      0
+    ],
+    [
+      "fit",
+      0,
+      1
+    ],
+    [
+      "fit",
+      0,
+      2
+    ],
+    [
+      "fit",
+      0,
+      3
+    ],
+    [
+      "fit",
+      1,
+      0
+    ],
+    [
+      "fit",
+      1,
+      1
+    ],
+    [
+      "fit",
+      1,
+      2
+    ],
+    [
+      "fit",
+      1,
+      3
+    ],
+    [
+      "Kursraum",
+      0,
+      0
+    ],
+    [
+      "Kursraum",
+      0,
+      1
+    ],
+    [
+      "Kursraum",
+      0,
+      2
+    ],
+    [
+      "Kursraum",
+      0,
+      3
+    ],
+    [
+      "-mal",
+      0,
+      0
+    ],
+    [
+      "-mal",
+      0,
+      1
+    ],
+    [
+      "-mal",
+      0,
+      2
+    ],
+    [
+      "-mal",
+      0,
+      3
+    ],
+    [
+      "minus",
+      0,
+      0
+    ],
+    [
+      "minus",
+      0,
+      1
+    ],
+    [
+      "minus",
+      0,
+      2
+    ],
+    [
+      "minus",
+      0,
+      3
+    ],
+    [
+      "minus",
+      1,
+      0
+    ],
+    [
+      "minus",
+      1,
+      1
+    ],
+    [
+      "minus",
+      1,
+      2
+    ],
+    [
+      "minus",
+      1,
+      3
+    ],
+    [
+      "Nachbar",
+      0,
+      0
+    ],
+    [
+      "Nachbar",
+      0,
+      1
+    ],
+    [
+      "Nachbar",
+      0,
+      2
+    ],
+    [
+      "Nachbar",
+      0,
+      3
+    ],
+    [
+      "Rathaus",
+      0,
+      0
+    ],
+    [
+      "Rathaus",
+      0,
+      1
+    ],
+    [
+      "Rathaus",
+      0,
+      2
+    ],
+    [
+      "Rathaus",
+      0,
+      3
+    ],
+    [
+      "Ski fahren",
+      0,
+      0
+    ],
+    [
+      "Ski fahren",
+      0,
+      1
+    ],
+    [
+      "Ski fahren",
+      0,
+      2
+    ],
+    [
+      "Ski fahren",
+      0,
+      3
+    ],
+    [
+      "Zürcher Geschnetzeltes",
+      0,
+      0
+    ],
+    [
+      "Zürcher Geschnetzeltes",
+      0,
+      1
+    ],
+    [
+      "Zürcher Geschnetzeltes",
+      0,
+      2
+    ],
+    [
+      "Zürcher Geschnetzeltes",
+      0,
+      3
+    ],
+    [
+      "Mailbox",
+      0,
+      0
+    ],
+    [
+      "Mailbox",
+      0,
+      1
+    ],
+    [
+      "Mailbox",
+      0,
+      2
+    ],
+    [
+      "Mailbox",
+      0,
+      3
+    ],
+    [
+      "Mineralwasser",
+      0,
+      0
+    ],
+    [
+      "Mineralwasser",
+      0,
+      1
+    ],
+    [
+      "Mineralwasser",
+      0,
+      2
+    ],
+    [
+      "Mineralwasser",
+      0,
+      3
+    ],
+    [
+      "Mittel",
+      0,
+      0
+    ],
+    [
+      "Mittel",
+      0,
+      1
+    ],
+    [
+      "Mittel",
+      0,
+      2
+    ],
+    [
+      "Mittel",
+      0,
+      3
+    ],
+    [
+      "preiswert",
+      0,
+      0
+    ],
+    [
+      "preiswert",
+      0,
+      1
+    ],
+    [
+      "preiswert",
+      0,
+      2
+    ],
+    [
+      "preiswert",
+      0,
+      3
+    ],
+    [
+      "Ski",
+      0,
+      0
+    ],
+    [
+      "Ski",
+      0,
+      1
+    ],
+    [
+      "Ski",
+      0,
+      2
+    ],
+    [
+      "Ski",
+      0,
+      3
+    ],
+    [
+      "stören",
+      0,
+      0
+    ],
+    [
+      "stören",
+      0,
+      1
+    ],
+    [
+      "stören",
+      0,
+      2
+    ],
+    [
+      "stören",
+      0,
+      3
+    ],
+    [
+      "Asien",
+      0,
+      0
+    ],
+    [
+      "Asien",
+      0,
+      1
+    ],
+    [
+      "Asien",
+      0,
+      2
+    ],
+    [
+      "Asien",
+      0,
+      3
+    ],
+    [
+      "einen Brief zum Briefkasten bringen",
+      0,
+      0
+    ],
+    [
+      "einen Brief zum Briefkasten bringen",
+      0,
+      1
+    ],
+    [
+      "einen Brief zum Briefkasten bringen",
+      0,
+      2
+    ],
+    [
+      "einen Brief zum Briefkasten bringen",
+      0,
+      3
+    ],
+    [
+      "einigen",
+      0,
+      0
+    ],
+    [
+      "einigen",
+      0,
+      1
+    ],
+    [
+      "einigen",
+      0,
+      2
+    ],
+    [
+      "einigen",
+      0,
+      3
+    ],
+    [
+      "Essig",
+      0,
+      0
+    ],
+    [
+      "Essig",
+      0,
+      1
+    ],
+    [
+      "Essig",
+      0,
+      2
+    ],
+    [
+      "Essig",
+      0,
+      3
+    ],
+    [
+      "Filiale",
+      0,
+      0
+    ],
+    [
+      "Filiale",
+      0,
+      1
+    ],
+    [
+      "Filiale",
+      0,
+      2
+    ],
+    [
+      "Filiale",
+      0,
+      3
+    ],
+    [
+      "Hotelangestellte",
+      0,
+      0
+    ],
+    [
+      "Hotelangestellte",
+      0,
+      1
+    ],
+    [
+      "Hotelangestellte",
+      0,
+      2
+    ],
+    [
+      "Hotelangestellte",
+      0,
+      3
+    ],
+    [
+      "mild",
+      0,
+      0
+    ],
+    [
+      "mild",
+      0,
+      1
+    ],
+    [
+      "mild",
+      0,
+      2
+    ],
+    [
+      "mild",
+      0,
+      3
+    ],
+    [
+      "Pfeffersalami",
+      0,
+      0
+    ],
+    [
+      "Pfeffersalami",
+      0,
+      1
+    ],
+    [
+      "Pfeffersalami",
+      0,
+      2
+    ],
+    [
+      "Pfeffersalami",
+      0,
+      3
+    ],
+    [
+      "Skateboard",
+      0,
+      0
+    ],
+    [
+      "Skateboard",
+      0,
+      1
+    ],
+    [
+      "Skateboard",
+      0,
+      2
+    ],
+    [
+      "Skateboard",
+      0,
+      3
+    ],
+    [
+      "Süßigkeiten essen",
+      0,
+      0
+    ],
+    [
+      "Süßigkeiten essen",
+      0,
+      1
+    ],
+    [
+      "Süßigkeiten essen",
+      0,
+      2
+    ],
+    [
+      "Süßigkeiten essen",
+      0,
+      3
+    ],
+    [
+      "Thunfisch",
+      0,
+      0
+    ],
+    [
+      "Thunfisch",
+      0,
+      1
+    ],
+    [
+      "Thunfisch",
+      0,
+      2
+    ],
+    [
+      "Thunfisch",
+      0,
+      3
+    ],
+    [
+      "Eile",
+      0,
+      0
+    ],
+    [
+      "Eile",
+      0,
+      1
+    ],
+    [
+      "Eile",
+      0,
+      2
+    ],
+    [
+      "Eile",
+      0,
+      3
+    ],
+    [
+      "ereignen",
+      0,
+      0
+    ],
+    [
+      "ereignen",
+      0,
+      1
+    ],
+    [
+      "ereignen",
+      0,
+      2
+    ],
+    [
+      "ereignen",
+      0,
+      3
+    ],
+    [
+      "Garderobe",
+      0,
+      0
+    ],
+    [
+      "Garderobe",
+      0,
+      1
+    ],
+    [
+      "Garderobe",
+      0,
+      2
+    ],
+    [
+      "Garderobe",
+      0,
+      3
+    ],
+    [
+      "gesamt-",
+      0,
+      0
+    ],
+    [
+      "gesamt-",
+      0,
+      1
+    ],
+    [
+      "gesamt-",
+      0,
+      2
+    ],
+    [
+      "gesamt-",
+      0,
+      3
+    ],
+    [
+      "Kerze",
+      0,
+      0
+    ],
+    [
+      "Kerze",
+      0,
+      1
+    ],
+    [
+      "Kerze",
+      0,
+      2
+    ],
+    [
+      "Kerze",
+      0,
+      3
+    ],
+    [
+      "landen",
+      0,
+      0
+    ],
+    [
+      "landen",
+      0,
+      1
+    ],
+    [
+      "landen",
+      0,
+      2
+    ],
+    [
+      "landen",
+      0,
+      3
+    ],
+    [
+      "Ausgangsrechnung",
+      0,
+      0
+    ],
+    [
+      "Ausgangsrechnung",
+      0,
+      1
+    ],
+    [
+      "Ausgangsrechnung",
+      0,
+      2
+    ],
+    [
+      "Ausgangsrechnung",
+      0,
+      3
+    ],
+    [
+      "beitragen",
+      0,
+      0
+    ],
+    [
+      "beitragen",
+      0,
+      1
+    ],
+    [
+      "beitragen",
+      0,
+      2
+    ],
+    [
+      "beitragen",
+      0,
+      3
+    ],
+    [
+      "berühren",
+      0,
+      0
+    ],
+    [
+      "berühren",
+      0,
+      1
+    ],
+    [
+      "berühren",
+      0,
+      2
+    ],
+    [
+      "berühren",
+      0,
+      3
+    ],
+    [
+      "bewirtschaften",
+      0,
+      0
+    ],
+    [
+      "bewirtschaften",
+      0,
+      1
+    ],
+    [
+      "bewirtschaften",
+      0,
+      2
+    ],
+    [
+      "bewirtschaften",
+      0,
+      3
+    ],
+    [
+      "fern",
+      0,
+      0
+    ],
+    [
+      "fern",
+      0,
+      1
+    ],
+    [
+      "fern",
+      0,
+      2
+    ],
+    [
+      "fern",
+      0,
+      3
+    ],
+    [
+      "Glückliche",
+      0,
+      0
+    ],
+    [
+      "Glückliche",
+      0,
+      1
+    ],
+    [
+      "Glückliche",
+      0,
+      2
+    ],
+    [
+      "Glückliche",
+      0,
+      3
+    ],
+    [
+      "Heidekraut",
+      0,
+      0
+    ],
+    [
+      "Heidekraut",
+      0,
+      1
+    ],
+    [
+      "Heidekraut",
+      0,
+      2
+    ],
+    [
+      "Heidekraut",
+      0,
+      3
+    ],
+    [
+      "herausfordern",
+      0,
+      0
+    ],
+    [
+      "herausfordern",
+      0,
+      1
+    ],
+    [
+      "herausfordern",
+      0,
+      2
+    ],
+    [
+      "herausfordern",
+      0,
+      3
+    ],
+    [
+      "juhu",
+      0,
+      0
+    ],
+    [
+      "juhu",
+      0,
+      1
+    ],
+    [
+      "juhu",
+      0,
+      2
+    ],
+    [
+      "juhu",
+      0,
+      3
+    ],
+    [
+      "Kontierung",
+      0,
+      0
+    ],
+    [
+      "Kontierung",
+      0,
+      1
+    ],
+    [
+      "Kontierung",
+      0,
+      2
+    ],
+    [
+      "Kontierung",
+      0,
+      3
+    ]
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Essen",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Das Essen in der Kantine ist heute leider kalt.",
+        "zh": "可惜員工餐廳今天供應的餐點是冷的。",
+        "m": 2,
+        "form": [
+          "Essen"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Kantine",
+            "f": [
+              "Kantine"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "heute",
+            "f": [
+              "heute"
+            ]
+          },
+          {
+            "w": "leider",
+            "f": [
+              "leider"
+            ]
+          },
+          {
+            "w": "kalt",
+            "f": [
+              "kalt"
+            ]
+          }
+        ]
+      },
+      "reason": "leider 的語氣自然放在句首或主語前，「餐點可惜是冷的」語序生硬。"
+    },
+    {
+      "word": "essen",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Mein kleiner Sohn isst leider keine Tomaten.",
+        "zh": "可惜我年幼的兒子不吃番茄。",
+        "m": 1,
+        "form": [
+          "isst"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "klein",
+            "f": [
+              "kleiner"
+            ]
+          },
+          {
+            "w": "Sohn",
+            "f": [
+              "Sohn"
+            ]
+          },
+          {
+            "w": "leider",
+            "f": [
+              "leider"
+            ]
+          },
+          {
+            "w": "Tomate",
+            "f": [
+              "Tomaten"
+            ]
+          }
+        ]
+      },
+      "reason": "原譯把「可惜」放在主語後，語序不自然。"
+    },
+    {
+      "word": "Fax",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Bitte schicken Sie mir das Fax bis morgen.",
+        "zh": "請您最晚明天把那份傳真發給我。",
+        "m": 1,
+        "form": [
+          "Fax"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "schicken",
+            "f": [
+              "schicken"
+            ]
+          },
+          {
+            "w": "morgen",
+            "f": [
+              "morgen"
+            ]
+          }
+        ]
+      },
+      "reason": "bis morgen 通常包含明天，原譯「明天之前」可能被理解為今天截止。"
+    },
+    {
+      "word": "fit",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Nach einer langen Nacht bin ich heute nicht fit.",
+        "zh": "經過漫長的一夜，我今天精神不太好。",
+        "m": 2,
+        "form": [
+          "fit"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "lang",
+            "f": [
+              "langen"
+            ]
+          },
+          {
+            "w": "Nacht",
+            "f": [
+              "Nacht"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "bin"
+            ]
+          },
+          {
+            "w": "heute",
+            "f": [
+              "heute"
+            ]
+          }
+        ]
+      },
+      "reason": "nach einer langen Nacht 只表示前一晚很漫長，原譯「熬了一整夜」加上了徹夜未眠的意思。"
+    },
+    {
+      "word": "fit",
+      "path": "senses[1].examples[0]",
+      "type": "sense_mismatch",
+      "severity": "medium",
+      "fix": {
+        "de": "In Mathe bin ich fit.",
+        "zh": "我的數學很拿手。",
+        "m": 1,
+        "form": [
+          "fit"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Mathe",
+            "f": [
+              "Mathe"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "bin"
+            ]
+          }
+        ]
+      },
+      "reason": "這個義項指定 in 加與格，改用日常情境示範熟練某一領域的搭配。"
+    },
+    {
+      "word": "Kursraum",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Im Kursraum gibt es leider keine Tafel.",
+        "zh": "可惜教室裡沒有黑板。",
+        "m": 1,
+        "form": [
+          "Kursraum"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "geben",
+            "f": [
+              "gibt"
+            ]
+          },
+          {
+            "w": "leider",
+            "f": [
+              "leider"
+            ]
+          },
+          {
+            "w": "Tafel",
+            "f": [
+              "Tafel"
+            ]
+          }
+        ]
+      },
+      "reason": "「教室裡可惜沒有」語序生硬。"
+    },
+    {
+      "word": "minus",
+      "path": "senses[1].examples[2]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Mein Konto steht leider schon bei minus hundert Euro.",
+        "zh": "可惜我的帳戶餘額已經是負一百歐元了。",
+        "m": 2,
+        "form": [
+          "minus"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Konto",
+            "f": [
+              "Konto"
+            ]
+          },
+          {
+            "w": "stehen",
+            "f": [
+              "steht"
+            ]
+          },
+          {
+            "w": "leider",
+            "f": [
+              "leider"
+            ]
+          },
+          {
+            "w": "schon",
+            "f": [
+              "schon"
+            ]
+          },
+          {
+            "w": "Euro",
+            "f": [
+              "Euro"
+            ]
+          }
+        ]
+      },
+      "reason": "「我的帳戶可惜已經是」語序不自然，而且負值指的是帳戶餘額。"
+    },
+    {
+      "word": "Mittel",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Für das Bad brauchen wir ein neues Mittel zum Putzen.",
+        "zh": "我們需要一種新的浴室清潔用品。",
+        "m": 3,
+        "form": [
+          "Mittel"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Bad",
+            "f": [
+              "Bad"
+            ]
+          },
+          {
+            "w": "brauchen",
+            "f": [
+              "brauchen"
+            ]
+          },
+          {
+            "w": "neu",
+            "f": [
+              "neues"
+            ]
+          },
+          {
+            "w": "Putzen",
+            "f": [
+              "Putzen"
+            ]
+          }
+        ]
+      },
+      "reason": "wir brauchen 的主語是「我們」，原譯卻把浴室當成主語。"
+    },
+    {
+      "word": "Ski",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Mein Vater trägt die schweren Ski zum Auto.",
+        "zh": "我爸爸把沉重的滑雪板搬到車子旁。",
+        "m": 1,
+        "form": [
+          "Ski"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Vater",
+            "f": [
+              "Vater"
+            ]
+          },
+          {
+            "w": "tragen",
+            "f": [
+              "trägt"
+            ]
+          },
+          {
+            "w": "schwer",
+            "f": [
+              "schweren"
+            ]
+          },
+          {
+            "w": "Auto",
+            "f": [
+              "Auto"
+            ]
+          }
+        ]
+      },
+      "reason": "zum Auto 表示搬到車子那裡，原譯多了把滑雪板放上車的動作。"
+    },
+    {
+      "word": "einigen",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Die Kollegen einigen sich auf einen neuen Termin.",
+        "zh": "同事們談妥了新的約定時間。",
+        "m": 1,
+        "form": [
+          "einigen"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Kollege",
+            "f": [
+              "Kollegen"
+            ]
+          },
+          {
+            "w": "neu",
+            "f": [
+              "neuen"
+            ]
+          },
+          {
+            "w": "Termin",
+            "f": [
+              "Termin"
+            ]
+          }
+        ]
+      },
+      "reason": "auf einen neuen Termin 表示就改約的時間談妥，原譯「對新的時間達成共識」生硬。"
+    },
+    {
+      "word": "einigen",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Könnt ihr euch bitte schnell auf ein Restaurant einigen?",
+        "zh": "你們可以快點商量好要去哪家餐廳嗎？",
+        "m": 1,
+        "form": [
+          "einigen"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "können",
+            "f": [
+              "Könnt"
+            ]
+          },
+          {
+            "w": "schnell",
+            "f": [
+              "schnell"
+            ]
+          },
+          {
+            "w": "Restaurant",
+            "f": [
+              "Restaurant"
+            ]
+          }
+        ]
+      },
+      "reason": "sich auf ein Restaurant einigen 指一起決定哪家餐廳，原譯套用「達成共識」後語序生硬。"
+    },
+    {
+      "word": "Filiale",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Meine Schwester leitet seit Januar eine kleine Filiale einer Bank in Hamburg.",
+        "zh": "我姊姊從一月起就在管理某家銀行位於漢堡的一間小分行。",
+        "m": 2,
+        "form": [
+          "Filiale"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Schwester",
+            "f": [
+              "Schwester"
+            ]
+          },
+          {
+            "w": "leiten",
+            "f": [
+              "leitet"
+            ]
+          },
+          {
+            "w": "Januar",
+            "f": [
+              "Januar"
+            ]
+          },
+          {
+            "w": "klein",
+            "f": [
+              "kleine"
+            ]
+          },
+          {
+            "w": "Bank",
+            "f": [
+              "Bank"
+            ]
+          }
+        ]
+      },
+      "reason": "原譯「一家銀行在漢堡的小分行」語序不自然。"
+    },
+    {
+      "word": "Hotelangestellte",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Die Hotelangestellten tragen bei der Arbeit eine dunkelblaue Uniform mit Namensschild.",
+        "zh": "飯店員工上班時穿深藍色制服，制服上別著名牌。",
+        "m": 1,
+        "form": [
+          "Hotelangestellten"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "tragen",
+            "f": [
+              "tragen"
+            ]
+          },
+          {
+            "w": "Arbeit",
+            "f": [
+              "Arbeit"
+            ]
+          },
+          {
+            "w": "dunkelblau",
+            "f": [
+              "dunkelblaue"
+            ]
+          },
+          {
+            "w": "Uniform",
+            "f": [
+              "Uniform"
+            ]
+          },
+          {
+            "w": "Namensschild",
+            "f": [
+              "Namensschild"
+            ]
+          }
+        ]
+      },
+      "reason": "「別有名牌」容易被讀成「另外有」，原意是制服上別著名牌。"
+    },
+    {
+      "word": "Pfeffersalami",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Auf meiner Pizza möchte ich Pfeffersalami und Paprika.",
+        "zh": "我想在我的披薩上加胡椒薩拉米香腸和甜椒。",
+        "m": 1,
+        "form": [
+          "Pfeffersalami"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Pizza",
+            "f": [
+              "Pizza"
+            ]
+          },
+          {
+            "w": "möchten",
+            "f": [
+              "möchte"
+            ]
+          },
+          {
+            "w": "Paprika",
+            "f": [
+              "Paprika"
+            ]
+          }
+        ]
+      },
+      "reason": "möchte 的主語是 ich，原譯卻成了「我的披薩想加」。"
+    },
+    {
+      "word": "ereignen",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Der Vorfall ereignete sich kurz nach Mitternacht am Hauptbahnhof.",
+        "zh": "這起事件發生在中央車站，當時午夜剛過。",
+        "m": 1,
+        "form": [
+          "ereignete"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Vorfall",
+            "f": [
+              "Vorfall"
+            ]
+          },
+          {
+            "w": "kurz",
+            "f": [
+              "kurz"
+            ]
+          },
+          {
+            "w": "Mitternacht",
+            "f": [
+              "Mitternacht"
+            ]
+          },
+          {
+            "w": "Hauptbahnhof",
+            "f": [
+              "Hauptbahnhof"
+            ]
+          }
+        ]
+      },
+      "reason": "中文語序「在午夜剛過時發生於」生硬。"
+    },
+    {
+      "word": "ereignen",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Laut Zeitung ereignen sich die meisten Unfälle im Haushalt und nicht im Straßenverkehr.",
+        "zh": "報紙指出，大多數意外都發生在家裡，而非道路上。",
+        "m": 1,
+        "form": [
+          "ereignen"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Zeitung",
+            "f": [
+              "Zeitung"
+            ]
+          },
+          {
+            "w": "viel",
+            "f": [
+              "meisten"
+            ]
+          },
+          {
+            "w": "Unfall",
+            "f": [
+              "Unfälle"
+            ]
+          },
+          {
+            "w": "Haushalt",
+            "f": [
+              "Haushalt"
+            ]
+          },
+          {
+            "w": "Straßenverkehr",
+            "f": [
+              "Straßenverkehr"
+            ]
+          }
+        ]
+      },
+      "reason": "im Straßenverkehr 指道路交通事故的情境，「在道路交通上」是生硬的直譯。"
+    },
+    {
+      "word": "Garderobe",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Schauspielerin hat vom Theater für ihre Rolle eine elegante Garderobe aus den Zwanzigerjahren bekommen.",
+        "zh": "為了配合這位女演員的角色，劇院給了她一套優雅的二〇年代服裝。",
+        "m": 2,
+        "form": [
+          "Garderobe"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Schauspielerin",
+            "f": [
+              "Schauspielerin"
+            ]
+          },
+          {
+            "w": "Theater",
+            "f": [
+              "Theater"
+            ]
+          },
+          {
+            "w": "Rolle",
+            "f": [
+              "Rolle"
+            ]
+          },
+          {
+            "w": "elegant",
+            "f": [
+              "elegante"
+            ]
+          },
+          {
+            "w": "Zwanzigerjahre",
+            "f": [
+              "Zwanzigerjahren"
+            ]
+          },
+          {
+            "w": "bekommen",
+            "f": [
+              "bekommen"
+            ]
+          }
+        ]
+      },
+      "reason": "für ihre Rolle 指劇院按角色需要提供戲服，原譯把它生硬地放在「為這位女演員的角色給了她」。"
+    },
+    {
+      "word": "Kerze",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Auf dem Geburtstagskuchen stehen zehn bunte Kerzen für Mia.",
+        "zh": "為了幫米亞慶生，蛋糕上插著十根彩色蠟燭。",
+        "m": 1,
+        "form": [
+          "Kerzen"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Geburtstagskuchen",
+            "f": [
+              "Geburtstagskuchen"
+            ]
+          },
+          {
+            "w": "stehen",
+            "f": [
+              "stehen"
+            ]
+          },
+          {
+            "w": "bunt",
+            "f": [
+              "bunte"
+            ]
+          }
+        ]
+      },
+      "reason": "für Mia 在這個生日場景宜交代是為米亞慶生，原譯「給米亞的彩色蠟燭」不自然。"
+    },
+    {
+      "word": "landen",
+      "path": "senses[0].examples[1]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Mit dem Kanu landen wir gegenüber der alten Mühle am Ufer.",
+        "zh": "我們划獨木舟到老磨坊對面的岸邊上岸。",
+        "m": 2,
+        "form": [
+          "landen"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Kanu",
+            "f": [
+              "Kanu"
+            ]
+          },
+          {
+            "w": "alt",
+            "f": [
+              "alten"
+            ]
+          },
+          {
+            "w": "Mühle",
+            "f": [
+              "Mühle"
+            ]
+          },
+          {
+            "w": "Ufer",
+            "f": [
+              "Ufer"
+            ]
+          }
+        ]
+      },
+      "reason": "landen 表示水上交通靠岸時，用小艇上岸的情境比一般船舶在港口靠泊更自然。"
+    },
+    {
+      "word": "Ausgangsrechnung",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Jede Ausgangsrechnung muss bei uns eine eigene, fortlaufende Rechnungsnummer haben.",
+        "zh": "在我們公司，每張銷項發票都必須有自己的號碼，發票號碼依序編列。",
+        "m": 1,
+        "form": [
+          "Ausgangsrechnung"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "müssen",
+            "f": [
+              "muss"
+            ]
+          },
+          {
+            "w": "eigen",
+            "f": [
+              "eigene"
+            ]
+          },
+          {
+            "w": "fortlaufend",
+            "f": [
+              "fortlaufende"
+            ]
+          },
+          {
+            "w": "Rechnungsnummer",
+            "f": [
+              "Rechnungsnummer"
+            ]
+          },
+          {
+            "w": "haben",
+            "f": [
+              "haben"
+            ]
+          }
+        ]
+      },
+      "reason": "eigene, fortlaufende Rechnungsnummer 指每張發票有自己的號碼，所有號碼依序編列。"
+    },
+    {
+      "word": "beitragen",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Regelmäßiger Sport trägt viel zu einem gesunden Leben bei.",
+        "zh": "規律運動對維持健康生活很有幫助。",
+        "m": 2,
+        "form": [
+          "trägt",
+          "bei"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "regelmäßig",
+            "f": [
+              "Regelmäßiger"
+            ]
+          },
+          {
+            "w": "Sport",
+            "f": [
+              "Sport"
+            ]
+          },
+          {
+            "w": "viel",
+            "f": [
+              "viel"
+            ]
+          },
+          {
+            "w": "gesund",
+            "f": [
+              "gesunden"
+            ]
+          },
+          {
+            "w": "Leben",
+            "f": [
+              "Leben"
+            ]
+          }
+        ]
+      },
+      "reason": "「有助於健康的生活」生硬，原句指規律運動有助於維持健康的生活。"
+    },
+    {
+      "word": "bewirtschaften",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Die Bauern bewirtschaften ihre Felder heute ohne chemische Mittel.",
+        "zh": "農民現在不用化學藥劑來耕種田地。",
+        "m": 2,
+        "form": [
+          "bewirtschaften"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Bauer",
+            "f": [
+              "Bauern"
+            ]
+          },
+          {
+            "w": "Feld",
+            "f": [
+              "Felder"
+            ]
+          },
+          {
+            "w": "heute",
+            "f": [
+              "heute"
+            ]
+          },
+          {
+            "w": "chemisch",
+            "f": [
+              "chemische"
+            ]
+          },
+          {
+            "w": "Mittel",
+            "f": [
+              "Mittel"
+            ]
+          }
+        ]
+      },
+      "reason": "原譯逐字保留「他們的」，又把整個耕作方式拆得生硬。"
+    },
+    {
+      "word": "fern",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "In ferner Zukunft fahren vielleicht alle Autos ohne Fahrer.",
+        "zh": "在遙遠的未來，也許所有汽車都不用人駕駛。",
+        "m": 1,
+        "form": [
+          "ferner"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Zukunft",
+            "f": [
+              "Zukunft"
+            ]
+          },
+          {
+            "w": "fahren",
+            "f": [
+              "fahren"
+            ]
+          },
+          {
+            "w": "vielleicht",
+            "f": [
+              "vielleicht"
+            ]
+          },
+          {
+            "w": "Auto",
+            "f": [
+              "Autos"
+            ]
+          },
+          {
+            "w": "Fahrer",
+            "f": [
+              "Fahrer"
+            ]
+          }
+        ]
+      },
+      "reason": "ohne Fahrer 指沒有駕駛人，原譯「不需要駕駛」容易被讀成不必開車。"
+    },
+    {
+      "word": "Glückliche",
+      "path": "senses[0].examples[1]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Nur wenige Glückliche haben noch Karten für das Konzert bekommen.",
+        "zh": "只有少數幸運兒還拿到了音樂會的票。",
+        "m": 1,
+        "form": [
+          "Glückliche"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "wenig",
+            "f": [
+              "wenige"
+            ]
+          },
+          {
+            "w": "noch",
+            "f": [
+              "noch"
+            ]
+          },
+          {
+            "w": "Karte",
+            "f": [
+              "Karten"
+            ]
+          },
+          {
+            "w": "Konzert",
+            "f": [
+              "Konzert"
+            ]
+          },
+          {
+            "w": "bekommen",
+            "f": [
+              "bekommen"
+            ]
+          }
+        ]
+      },
+      "reason": "Nur 在這裡是限定少數人數的焦點小品詞，依規則不列入 lemmas。"
+    },
+    {
+      "word": "Glückliche",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Der Glückliche, der den Hauptpreis gewonnen hat, darf eine Woche nach Mallorca fliegen.",
+        "zh": "贏得頭獎的幸運兒可以搭飛機去馬約卡島玩一週。",
+        "m": 1,
+        "form": [
+          "Glückliche"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Hauptpreis",
+            "f": [
+              "Hauptpreis"
+            ]
+          },
+          {
+            "w": "gewinnen",
+            "f": [
+              "gewonnen"
+            ]
+          },
+          {
+            "w": "dürfen",
+            "f": [
+              "darf"
+            ]
+          },
+          {
+            "w": "Woche",
+            "f": [
+              "Woche"
+            ]
+          },
+          {
+            "w": "fliegen",
+            "f": [
+              "fliegen"
+            ]
+          }
+        ]
+      },
+      "reason": "gewonnen 表示贏得頭獎，原句沒有指明是抽獎。"
+    },
+    {
+      "word": "herausfordern",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Mein Bruder fordert mich zum Schach heraus.",
+        "zh": "我哥哥向我下戰帖，要跟我比一場西洋棋。",
+        "m": 1,
+        "form": [
+          "fordert",
+          "heraus"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Bruder",
+            "f": [
+              "Bruder"
+            ]
+          },
+          {
+            "w": "Schach",
+            "f": [
+              "Schach"
+            ]
+          }
+        ]
+      },
+      "reason": "「向我挑戰下西洋棋」的搭配不自然。"
+    },
+    {
+      "word": "herausfordern",
+      "path": "senses[0].examples[1]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Mit seinen frechen Bemerkungen will Tim den Lehrer nur herausfordern.",
+        "zh": "提姆說那些無禮的話，只是想挑釁老師。",
+        "m": 2,
+        "form": [
+          "herausfordern"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "frech",
+            "f": [
+              "frechen"
+            ]
+          },
+          {
+            "w": "Bemerkung",
+            "f": [
+              "Bemerkungen"
+            ]
+          },
+          {
+            "w": "wollen",
+            "f": [
+              "will"
+            ]
+          },
+          {
+            "w": "Lehrer",
+            "f": [
+              "Lehrer"
+            ]
+          }
+        ]
+      },
+      "reason": "nur 在此是限定動機的焦點小品詞，依規則不列入 lemmas。"
+    },
+    {
+      "word": "herausfordern",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Die neue Stelle fordert mich jeden Tag stark heraus.",
+        "zh": "這份新工作每天都讓我的能力受到很大的考驗。",
+        "m": 3,
+        "form": [
+          "fordert",
+          "heraus"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "neu",
+            "f": [
+              "neue"
+            ]
+          },
+          {
+            "w": "Stelle",
+            "f": [
+              "Stelle"
+            ]
+          },
+          {
+            "w": "Tag",
+            "f": [
+              "Tag"
+            ]
+          },
+          {
+            "w": "stark",
+            "f": [
+              "stark"
+            ]
+          }
+        ]
+      },
+      "reason": "「每天都大大考驗我的能力」語序生硬。"
+    },
+    {
+      "word": "juhu",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Juhu, Lisa, hier oben sind wir, komm doch herauf!",
+        "zh": "喂，莉莎，我們在這上面，快上來吧！",
+        "m": 2,
+        "form": [
+          "Juhu"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "hier",
+            "f": [
+              "hier"
+            ]
+          },
+          {
+            "w": "oben",
+            "f": [
+              "oben"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "sind"
+            ]
+          },
+          {
+            "w": "heraufkommen",
+            "f": [
+              "komm",
+              "herauf"
+            ]
+          }
+        ]
+      },
+      "reason": "「在上面這裡」語序不自然。"
+    },
+    {
+      "word": "juhu",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Schon von Weitem rief meine Tante juhu und winkte uns fröhlich vom Gartentor zu.",
+        "zh": "我阿姨老遠就喊了一聲「喂」，還在花園門口開心地朝我們揮手。",
+        "m": 2,
+        "form": [
+          "juhu"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "schon",
+            "f": [
+              "Schon"
+            ]
+          },
+          {
+            "w": "weit",
+            "f": [
+              "Weitem"
+            ]
+          },
+          {
+            "w": "rufen",
+            "f": [
+              "rief"
+            ]
+          },
+          {
+            "w": "Tante",
+            "f": [
+              "Tante"
+            ]
+          },
+          {
+            "w": "zuwinken",
+            "f": [
+              "winkte",
+              "zu"
+            ]
+          },
+          {
+            "w": "fröhlich",
+            "f": [
+              "fröhlich"
+            ]
+          },
+          {
+            "w": "Gartentor",
+            "f": [
+              "Gartentor"
+            ]
+          }
+        ]
+      },
+      "reason": "「喊喂」沒有引號，讀起來難以分辨「喂」是呼喊聲。"
+    },
+    {
+      "word": "Kontierung",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Kontierung der Rechnung fehlt noch.",
+        "zh": "這張發票還沒指定歸入哪個會計科目。",
+        "m": 1,
+        "form": [
+          "Kontierung"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Rechnung",
+            "f": [
+              "Rechnung"
+            ]
+          },
+          {
+            "w": "fehlen",
+            "f": [
+              "fehlt"
+            ]
+          },
+          {
+            "w": "noch",
+            "f": [
+              "noch"
+            ]
+          }
+        ]
+      },
+      "reason": "Kontierung fehlt 指尚未指定會計科目，原譯「還缺會計科目歸屬」不自然。"
+    }
+  ]
+}
