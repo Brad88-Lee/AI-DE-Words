@@ -137,10 +137,41 @@ class Env(W.Env):
     def round_json(self, rid=None):
         return W.jread(self.path(f"word/{rid or self.state()['round']}.json"))
 
-    def good(self, stage, rid=None, attempt=None):
+    def good(self, stage, rid=None, attempt=None, issues=None, decisions=None, extra=None, views=None):
+        """正確的交付。B：沒有 issue（或給定的 issues）、逐句列出 reviewed；C：照 main 上的 P_check 抄 p_check_id，
+        decisions 預設全部 skip、要回應的 WARN 預設全部 accept。"""
         st = self.state()
         rid = rid or st["round"]
         attempt = st["attempt"] if attempt is None else attempt
-        if stage != "A":
-            return "[]\n", report(rid, stage, attempt, st["batch"]["batch_id"])
-        return a_text(synth_a(self.round_json(rid))), report(rid, stage, attempt, st["batch"]["batch_id"])
+        rep = report(rid, stage, attempt, st["batch"]["batch_id"])
+        if stage == "A":
+            return a_text(synth_a(self.round_json(rid))), rep
+        if stage == "B":
+            if not self.exists(f"word/{rid}A.json"):                      # 上游不在（測試故意拿掉）：交一個空物件
+                return "{}", rep
+            return json.dumps(self.b_obj(rid, issues or []), ensure_ascii=False), rep
+        if not self.exists(f"word_log/{rid}P_check.json"):
+            return "{}", rep
+        pc = W.jread(self.path(f"word_log/{rid}P_check.json"))
+        if decisions is None:
+            decisions = [{"word": r["word"], "path": r["path"], "type": r["type"], "action": "skip", "reason": "測試"}
+                         for r in pc["issues"]]
+        if views is None:
+            views = [{"id": w["id"], "view": "accept", "reason": "測試"} for w in pc["warns"] if w["respond"]]
+        c = {"p_check_id": pc["p_check_id"], "decisions": decisions, "extra": extra or [], "doubt_views": [],
+             "warn_views": views}
+        return json.dumps(c, ensure_ascii=False), rep
+
+    def a_main(self, rid=None):
+        return W.jread(self.path(f"word/{rid or self.state()['round']}A.json"))
+
+    def b_obj(self, rid, issues):
+        a = self.a_main(rid)
+        reviewed = [[e["word"], k, j] for e in a for k, s in enumerate(e["senses"]) for j in range(len(s["examples"]))]
+        a_sha = S.sha256_file(self.path(f"word/{rid}A.json"))           # B 審的那一份 A（D0221 BC02）
+        return {"round": rid, "a_sha256": a_sha, "checked": len(reviewed), "reviewed": reviewed,
+                "gate": {"pass": True, "reason": ""}, "issues": issues}
+
+    def run_round_ok(self):
+        """A、B、C 都交正確的。回傳三個結果。"""
+        return [self.deliver(s) for s in "ABC"]

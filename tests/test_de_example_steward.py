@@ -163,7 +163,10 @@ class StageA(Base):
         self.check(stage="B", status="waiting")
         self.assertEqual(e.act["wake"], {"actor": "codex", "issue": None})
         st = self.st()
-        self.assertEqual(st["round_ctx"]["A"], {"a_attempt": 1, "a_tries": 1})
+        ctx = st["round_ctx"]["A"]
+        self.assertEqual({k: ctx[k] for k in ("a_attempt", "a_tries")}, {"a_attempt": 1, "a_tries": 1})
+        self.assertEqual(sorted(ctx["files"]), ["word/E9001A.json", "word_log/E9001A_check.md", "word_log/E9001A_done.md"])
+        self.assertEqual(ctx["files"]["word/E9001A.json"], S.sha256_file(e.path("word/E9001A.json")))   # D0221 BC02
         self.assertEqual(st["round_stats"]["words"], 100)
         names = [c["name"] for c in res["commands"]]
         self.assertEqual(names, ["a_identity", "a_check", "a_report"])
@@ -216,7 +219,7 @@ class StageA(Base):
         self.assertEqual((st["round"], st["stage"], st["status"], st["attempt"]), ("E9002", "A", "waiting", 1))
         r = st["batch"]["results"]["E9001"]
         self.assertEqual((r["outcome"], r["stage"], r["reason"], r["last_attempt"], r["tries"], r["deliveries"]),
-                         ("failed", "A", "a_file_error", 3, 3, 3))
+                         ("failed", "A", "a_file_error", 3, 3, {"A": 3, "B": 0, "C": 0}))
         log = st["batch"]["log"]["E9001"]["A"]
         self.assertEqual([x["verdict"] for x in log], ["fail"] * 3)
         self.assertEqual([x["checked_sentences"] for x in log], [424] * 3)
@@ -303,12 +306,14 @@ class Halts(Base):
         self.assertEqual((res["verdict"], res["halt"]), ("halt", "inconsistent"))   # 上游核對（round 回 1）
         self.assertEqual(self.st()["attempt"], 1)
 
-    def test_b_and_c_not_yet(self):
+    def test_b_without_a_on_main_halts(self):
+        # 第 3b 步之後 B、C 照常收件（tests/test_de_example_bc.py）；上游的 A 不在 main 上 → 停止、不扣次數
         e = self.e
         self.assertEqual(e.deliver("A")["verdict"], "pass")
-        res = e.deliver("B")
-        self.assertEqual((res["verdict"], res["halt"]), ("halt", "tool_error"))
-        self.assertIn("第 3b 步", res["reasons"][0])
+        os.remove(e.path("word/E9001A.json"))
+        res = e.deliver("B", out="{}", rep=X.report("E9001", "B", 1, "trial1"))
+        self.assertEqual(res["verdict"], "halt")
+        self.assertEqual(self.st()["attempt"], 1)
 
     def test_rules_version_changed_halts(self):
         e = self.e
@@ -432,14 +437,19 @@ class D0218(Base):
         e.human("redo", stage="A")
         self.assertEqual(e.state()["attempt"], 2)
 
-    def test_s03_next_round_follows_batch_order(self):
-        e = self.e
-        b = self.st()["batch"]
-        b["rounds"] = ["E9001", "E9003"]
-        e.set_state(batch=b)
-        self.fail_round()
-        self.check(round="E9003", stage="A", status="waiting")
-        S.load_state(e.repo)
+    def test_s03_state_cannot_skip_or_shorten_manifest(self):
+        """D0221 BC04：state 的輪次要和清冊逐輪相同；單方面跳號或縮批（終點一起改）都停下、不扣次數。"""
+        for rounds in (["E9001", "E9003"], ["E9001"]):
+            e = X.Env()
+            self.addCleanup(e.close)
+            b = e.state()["batch"]
+            b["rounds"] = rounds
+            e.set_state(batch=b, last_round=rounds[-1])
+            res = e.deliver("A")
+            self.assertEqual((res["verdict"], res["halt"]), ("halt", "inconsistent"), rounds)
+            self.assertIn("清冊", res["reasons"][0])
+            st = e.state()
+            self.assertEqual((st["status"], st["attempt"], st["batch"]["results"]), ("stopped", 1, {}))
 
     # --- S04 句數取最外層；每次 A 都有紀錄；截斷與重試分開記 ---
     def test_s04_pass_records_sentences(self):
@@ -458,7 +468,7 @@ class D0218(Base):
             res = e.deliver("A", out=good.rstrip()[:-1])                  # 只缺結尾的 ]
             self.assertEqual(res["verdict"], "fail")
         r = self.st()["batch"]["results"]["E9001"]
-        self.assertEqual((r["last_attempt"], r["tries"], r["deliveries"], r["truncated_any"]), (4, 3, 3, True))
+        self.assertEqual((r["last_attempt"], r["tries"], r["deliveries"], r["truncated_any"]), (4, 3, {"A": 3, "B": 0, "C": 0}, True))
         log = self.st()["batch"]["log"]["E9001"]["A"]
         self.assertTrue(all(x["diagnosis"]["cut_tail"] for x in log))
         self.assertEqual([x["attempt"] for x in log], [2, 3, 4])
