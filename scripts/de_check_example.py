@@ -15,7 +15,7 @@
 
 check：照 de_check_rules_example.json 的等級檢查。--accepted-dir 給了才做跨輪重複（E6c）：讀資料夾裡
        全部 E####F.json，略過目前這一輪；--lexicon 給了才統計 lemmas 的 w 不在字表的筆數（只統計，不報）。
-結束碼：check — 0＝通過（P 階段一律 0）、1＝有 ERROR、2＝輪次檔的身分或來源對不上（不是 A 的錯：停批，不算 A 的次數）；
+結束碼：check — 0＝通過（P 階段檢查成功完成就是 0、gate 是 REPORT；P 的讀檔、輪次檔、環境錯誤仍是 2）、1＝有 ERROR、2＝輪次檔的身分或來源對不上（不是 A 的錯：停批，不算 A 的次數）；
         round — 0＝格式對（給了來源、清冊時也都對得上）、1＝身分、來源或清冊對不上（逐處列出）；
         三個指令都是 2＝用法或環境錯誤（缺檔、空字串路徑、輪次檔或清冊格式錯、輪次檔記的規則版本或切輪程式版本
         讀不懂、已收的 F 讀不了或是空陣列）。
@@ -54,6 +54,9 @@ REFL = {"mich", "dich", "sich", "uns", "euch", "mir", "dir"}
 OPTIONAL = {"der", "die", "das", "den", "dem", "des", "ein", "eine", "einen", "einem", "einer", "eines"}
 AUX = {"hat", "ist", "wird", "haben", "sein", "werden"}
 AFFIX_REST = 3
+# 前綴寫在動詞前面、分開寫也合法的可分動詞（前綴的小寫）。只收查得到出處的：kennen lernen（Duden 允許分寫，D0210 R02）。
+# 不從「-en 結尾」推論（zusammen、entgegen、zufrieden 都會被誤收；D0215 N06）。
+SPLIT_FRONT_OK = {"kennen"}
 ELLIPSIS = ("…", "...")
 QUOTE_BRACKET = set('"„“”‚‘«»‹›()[]{}（）「」『』〈〉《》')
 APOSTROPHES = {"'", "’"}
@@ -258,10 +261,10 @@ def target_spec(word, sense, form):
                     stem_tok = toks[0]
                 elif toks[0].casefold() == sf and len(form) == 1 or (len(form) == 2 and form[0].casefold() == sf):
                     stem_tok = toks[1]
-                    # 前綴在前的分寫只限 kennen lernen 這類（前綴本身是 -en 結尾的字、緊接著動詞）；
-                    # auf … stehen 這種多半是介系詞＋別的動詞（D0213 R07）。是否相鄰在 analyze 裡看。
-                    if not (fold(sep).endswith("en") and len(sep) >= 5):
-                        warns.append(("E9f", f"前綴「{sep}」寫在動詞前面、分開寫（{' '.join(toks)}）：這個前綴不分寫，可能是介系詞＋別的動詞"))
+                    # 前綴在前的分寫只限明列的詞（SPLIT_FRONT_OK，Duden 允許分寫的 kennen lernen）；
+                    # auf … stehen、entgegen nehmen 不在清單裡就報（D0213 R07、D0215 N06）。是否相鄰在 analyze 裡看。
+                    if sf not in SPLIT_FRONT_OK:
+                        warns.append(("E9f", f"前綴「{sep}」寫在動詞前面、分開寫（{' '.join(toks)}）：這個詞不在可分寫的清單裡，可能是介系詞＋別的動詞或寫錯"))
                 else:
                     errs.append(("E9c", f"可分動詞寫兩段時，第二段要是前綴「{sep}」（或分寫時第一段是前綴），寫的是 {form}"))
                     stem_tok = None
@@ -279,7 +282,8 @@ def target_spec(word, sense, form):
                     # am … 要像這個義項的 sup（am liebsten），不是 am Montag、am guten（D0213 R07）
                     sv = sense.get("sup")
                     want = sv.split()[-1] if isinstance(sv, str) and sv.split() else None
-                    if want is None or not _share(toks[1], want):
+                    # am … 最高級的寫法固定，整個字比（am schönen 不是 am schönsten；D0215 N06）
+                    if want is None or toks[1].casefold() != want.casefold():
                         warns.append(("E9f", f"「{form[0]}」的 am … 和這個義項的最高級（{sv or '沒有'}）不像，可能是 am＋名詞或別的字"))
                 elif pos in ("n.", "adj."):
                     t = toks[-1]
@@ -295,29 +299,83 @@ def target_spec(word, sense, form):
     got = [t for s in form for t in s.split(" ")]
     if len(got) < len(need):
         errs.append(("E9c", f"多字詞條至少要有 {len(need)} 個字（{' '.join(need)}），form 只有 {len(got)} 個字"))
-    known = _known_forms(sense, strip_aux=False)
-    # 動詞片語（Ski fahren、Geld verdienen）的動詞成分：最後一個小寫、-n 結尾的必要字；只有它可以用 forms 的變化去對（fuhr）。
-    # 其他固定成分（Ski、Geld）各自要對到一個相像的字，一對一，不能被別的字的變化頂替（D0213 R07）。
+        return [(s, "word", True) for s in form], errs, warns
+    # 動詞片語（Ski fahren、Geld verdienen）的動詞成分：最後一個小寫、-n 結尾的必要字。
+    # 固定成分（Ski、Geld）各自要對到一個相像的字；動詞成分只能用「這個動詞自己的」變體去對（D0215 N01）：
+    # 原形，以及 forms 三格去掉固定成分、冠詞、完成式助動詞之後剩下的字（trocknet … ab 是兩個必要片段的變體）。
     verb = next((n for n in reversed(need) if pos == "v." and n[:1].islower() and n.endswith("n")), None)
-    aux_ok = verb is not None and fold(verb) in ("haben", "sein", "werden")
-    general = [k for k in known if not any(_share(k, n) for n in need) and (aux_ok or k not in AUX)]
-    if len(got) >= len(need):
-        def fits(g, n):
-            return _share(g, n) or (n is verb and any(_share(r, k) for r in _strip_ge_zu(g) for k in general))
-        lost = _unmatched(need, got, fits)
+    fixed = [n for n in need if n is not verb]
+    if verb is None:
+        lost = _unmatched(need, got, lambda g, n: _share(g, n))
         if lost:
-            warns.append(("E9m", f"詞條的「{'、'.join(lost)}」在 form 裡找不到一對一相像的字（可能缺了固定部件，例如 so … wie 少了 genauso，"
-                                  f"或用了別的字：Ski fahren 標成 fuhr … Rad）"))
+            warns.append(("E9m", f"詞條的「{'、'.join(lost)}」在 form 裡找不到一對一相像的字（可能缺了固定部件，例如 so … wie 少了 genauso）"))
+        return [(s, "word", True) for s in form], errs, warns
+    variants = _verb_variants(word, sense, verb)
+    particles = {p.casefold() for v in variants for p in v[1:]}
+
+    def stem_fits(g, p):
+        gf = g.casefold()
+        if gf in particles or gf in OPTIONAL or len(gf) < 3:
+            # 前綴、冠詞不能頂替動詞主幹；很短的字（aß）要和變體的主幹完全相同（ab 不能靠前兩個字母像 abtrocknen）
+            return gf not in particles and gf not in OPTIONAL and gf == p.casefold()
+        rs = _strip_ge_zu(g)
+        rs += [g[:len(q)] + g[len(q) + 2:] for q in particles if gf.startswith(q + "zu") and len(g) > len(q) + 4]
+        return any(_share(r, p) for r in rs)
+
+    for v in variants:
+        items = [(n, lambda g, n=n: _share(g, n)) for n in fixed]
+        items += [(v[0], lambda g, p=v[0]: stem_fits(g, p))]
+        items += [(p, lambda g, p=p: g.casefold() == p.casefold()) for p in v[1:]]
+        if not _unmatched([x for x, _ in items], got, None, [f for _, f in items]):
+            return [(s, "word", True) for s in form], errs, warns
+    # 沒有一個變體配得起來：分「確定缺」（ERROR）與「可能是不規則形態」（WARN）
+    lost_fixed = _unmatched(fixed, got, lambda g, n: _share(g, n))
+    rest = [g for g in got if not any(_share(g, n) for n in fixed)]
+    if not lost_fixed and all(g.casefold() in OPTIONAL or g in AUX or g.casefold() in particles for g in rest):
+        errs.append(("E9c", f"多字詞條缺了動詞「{verb}」：form {form} 除了固定成分只剩冠詞、助動詞或前綴（D0215 N01）"))
+    elif not lost_fixed and any(stem_fits(g, v[0]) for g in rest for v in variants if len(v) > 1) \
+            and not any(g.casefold() in particles for g in rest):
+        errs.append(("E9c", f"多字詞條的動詞「{verb}」是可分的（{' … '.join(next(v for v in variants if len(v) > 1))}），"
+                            f"form 有動詞卻缺了前綴（D0215 N01）"))
+    else:
+        lost = lost_fixed + [verb]
+        warns.append(("E9m", f"詞條的「{'、'.join(lost)}」在 form 裡找不到一對一相像的字（可能缺了固定部件，例如 so … wie 少了 genauso，"
+                              f"或用了別的字：Ski fahren 標成 fuhr … Rad；不規則的變化如 bin 對 sein 也會報，交 B）"))
     return [(s, "word", True) for s in form], errs, warns
 
 
-def _unmatched(need, got, fits):
-    """need 的每個字配 got 裡一個不同的字（二分配對）；回傳配不到的 need。"""
+def _verb_variants(word, sense, verb):
+    """多字動詞片語的動詞變體：[[主幹, 前綴…], …]。第一個是原形；之後是 forms 三格去掉詞條的其他字、冠詞、
+    完成式的助動詞（perf 的第一個字）之後剩下的字（wiegt ein Paket → [wiegt]；trocknet Geschirr ab → [trocknet, ab]；
+    ist Chef geworden → [geworden]）。haben／sein／werden 只收自己的變化，完成式助動詞 ist 不算 werden 的形態。"""
+    others = {t.casefold() for t in entry_tokens(word)} - {verb.casefold()}
+    out = [[verb]]
+    forms = sense.get("forms")
+    if isinstance(forms, dict):
+        for key in ("pres3", "pret", "perf"):
+            v = forms.get(key)
+            if not isinstance(v, str):
+                continue
+            toks = v.split()
+            if key == "perf" and toks and toks[0] in AUX:
+                toks = toks[1:]
+            toks = [t for t in toks if t.casefold() not in others and t.casefold() not in OPTIONAL and t != "…"]
+            if toks and toks not in out:
+                out.append(toks)
+    return out
+
+
+def _unmatched(need, got, fits, each=None):
+    """need 的每個字配 got 裡一個不同的字（二分配對）；回傳配不到的 need。
+    each 給了就是每個 need 各自的判斷函式 f(g)（取代 fits）。"""
     match = {}
+
+    def ok(g, i):
+        return each[i](g) if each is not None else fits(g, need[i])
 
     def aug(i, seen):
         for j, g in enumerate(got):
-            if j in seen or not fits(g, need[i]):
+            if j in seen or not ok(g, i):
                 continue
             seen.add(j)
             if j not in match or aug(match[j], seen):
@@ -341,16 +399,16 @@ def analyze(de, word, sense, form, lemmas=(), pos_set=None, limit=20000):
     found = res["findings"]
     found += errs + warns
     if errs:
-        return res
+        return _merged(res)
     kind = entry_kind(word)
     for s, mode, _ in segs:
         if not edges_ok(s):
             found.append(("E9a", f"form 片段「{s}」的頭尾不是字母或數字"))
-            return res
+            return _merged(res)
         if not candidates(de, s, mode, strict=False):
             what = {"word": "句中的完整字", "prefix": "句中某個字的開頭", "suffix": "句中某個字的結尾"}[mode]
             found.append(("E9a", f"form 片段「{s}」不是{what}"))
-            return res
+            return _merged(res)
     sols = solve(de, [segs], limit=limit, want=2)
     if sols == [] and kind in ("prefix", "suffix"):
         segs = [(s, m, False) for s, m, _ in segs]
@@ -359,15 +417,11 @@ def analyze(de, word, sense, form, lemmas=(), pos_set=None, limit=20000):
             found.append(("E9s", f"「{form[0]}」所在的字單獨成字，或去掉詞綴剩不到 {AFFIX_REST} 個字母，可能不是詞綴用法（例：und、mal）"))
     if sols == "limit":
         found.append(("E9b", "form 的位置組合太多，程式無法判定（超過步數上限）"))
-        return res
+        return _merged(res)
     if not sols:
         found.append(("E9b", "form 的各段在句中找不到依序、不重疊的位置"))
-        return res
+        return _merged(res)
     primary = sols[0][0]
-    sep = sense.get("sep")
-    if kind == "single" and isinstance(sep, str) and len(primary) == 2 and form[0].casefold() == sep.casefold() \
-            and de[primary[0][1]:primary[1][0]].strip():
-        found.append(("E9f", f"前綴「{form[0]}」在動詞前面卻沒有緊接著「{form[1]}」：分寫只限相鄰的兩個字（kennen lernen）"))
     again = solve(de, [segs], fixed=primary, limit=limit)
     if again not in ([], "limit"):
         found.append(("E9w", "整個 form 在句中還能再對到一次不重疊的位置：可能用了兩次，或另一處是同形的別的字（地名、介系詞、別的構式），交 B 判斷"))
@@ -376,37 +430,57 @@ def analyze(de, word, sense, form, lemmas=(), pos_set=None, limit=20000):
         alt = " ".join(de[a:b] for a, b in sols[1][0])
         found.append(("E9p", f"目標字的位置有兩種以上的對法（另一種：{alt}）；程式選第一種，填空前要確認"))
         res["ambiguous"] = True
+    res["target"] = primary
+    if lemmas:
+        for k, it in enumerate(lemmas):
+            if it["w"] == word:
+                found.append(("E10a", f"lemmas[{k}] 的 w 等於目標字"))
+                return _merged(res)
+            for s in it["f"]:
+                if not edges_ok(s) or not candidates(de, s, "word"):
+                    found.append(("E10b", f"lemmas[{k}] 的「{s}」不是句中的完整字"))
+                    return _merged(res)
+        groups = [segs] + [[(s, "word", True) for s in it["f"]] for it in lemmas]
+        joint = solve(de, groups, order_from=1, limit=limit)
+        if joint == "limit":
+            found.append(("E10c", "lemmas 的位置組合太多，程式無法判定（超過步數上限）"))
+        elif not joint:
+            if solve(de, groups, order_from=None, limit=limit) not in ([], "limit"):
+                found.append(("E10d", "lemmas 沒有照各筆第一段在句中的位置排序"))
+            else:
+                found.append(("E10c", "lemmas 和目標字或彼此重疊，或同一筆的各段找不到依序的位置"))
+        else:
+            res["target"] = joint[0][0]
+            res["lemmas"] = joint[0][1:]
+    else:
+        res["lemmas"] = []
+    # 相鄰與大小寫看「最後選定的位置」（和 lemmas 一起解出來的那一組；D0215 N02）
+    tgt = res["target"]
+    sep = sense.get("sep")
+    if kind == "single" and isinstance(sep, str) and len(tgt) == 2 and form[0].casefold() == sep.casefold():
+        gap = de[tgt[0][1]:tgt[1][0]].split()
+        if gap and gap != ["zu"]:
+            found.append(("E9f", f"前綴「{form[0]}」在動詞前面卻沒有緊接著「{form[1]}」：分寫只限相鄰的兩個字（kennen lernen、kennen zu lernen）"))
     first = next((i for i, ch in enumerate(de) if is_wc(ch)), 0)
     if kind == "single" and sense.get("pos") == "n.":
         cl = W.case_letter(form[0])
         if cl and cl.islower():
             found.append(("E9k", f"名詞的 form「{form[0]}」是小寫開頭"))
-    if kind == "single" and sense.get("pos") == "v." and word[:1].islower() and primary[0][0] != first and form[0][:1].isupper():
+    if kind == "single" and sense.get("pos") == "v." and word[:1].islower() and tgt[0][0] != first and form[0][:1].isupper():
         found.append(("E9k", f"動詞的 form「{form[0]}」不在句首卻是大寫開頭"))
-    res["target"] = primary
-    if not lemmas:
-        res["lemmas"] = []
-        return res
-    for k, it in enumerate(lemmas):
-        if it["w"] == word:
-            found.append(("E10a", f"lemmas[{k}] 的 w 等於目標字"))
-            return res
-        for s in it["f"]:
-            if not edges_ok(s) or not candidates(de, s, "word"):
-                found.append(("E10b", f"lemmas[{k}] 的「{s}」不是句中的完整字"))
-                return res
-    groups = [segs] + [[(s, "word", True) for s in it["f"]] for it in lemmas]
-    joint = solve(de, groups, order_from=1, limit=limit)
-    if joint == "limit":
-        found.append(("E10c", "lemmas 的位置組合太多，程式無法判定（超過步數上限）"))
-    elif not joint:
-        if solve(de, groups, order_from=None, limit=limit) not in ([], "limit"):
-            found.append(("E10d", "lemmas 沒有照各筆第一段在句中的位置排序"))
-        else:
-            found.append(("E10c", "lemmas 和目標字或彼此重疊，或同一筆的各段找不到依序的位置"))
-    else:
-        res["target"] = joint[0][0]
-        res["lemmas"] = joint[0][1:]
+    return _merged(res)
+
+
+def _merged(res):
+    """同一句、同一條規則的多個理由併成一筆（C 回應與每百句統計才不會重複算；D0215 N02）。順序照第一次出現。"""
+    by, order = {}, []
+    for rid, msg in res["findings"]:
+        if rid not in by:
+            by[rid] = []
+            order.append(rid)
+        if msg not in by[rid]:
+            by[rid].append(msg)
+    res["findings"] = [(rid, "；".join(by[rid])) for rid in order]
     return res
 
 
@@ -485,6 +559,7 @@ def validate_round(rnd, rules_version=None):
     try:
         if not isinstance(rnd, dict):
             bad("最外層不是物件")
+        S.check_encodable(rnd, "輪次檔")
         for k in ROUND_KEYS:
             if k not in rnd:
                 bad(f"缺 {k}")
@@ -1108,19 +1183,22 @@ def main(argv=None):
             print(f"{rnd['round']}（批次 {rnd['batch_id']}）：{len(rnd['words'])} 字、{len(ss)} 義項、{sum(s['n'] for s in ss)} 句；級別 {lv}"
                   + (f"；已核對：{'、'.join(done)}" if done else "；只驗了格式（沒給 --final／--manifest，檔名也不是 E####.json）"))
             return 0
+        for k, flag in (("lexicon", "--lexicon"), ("jsonout", "--json"), ("out", "--out"), ("output", "輸出檔的路徑")):
+            if getattr(args, k) == "":
+                raise Fatal(f"{flag} 是空字串（不要的話就不要給這個參數；D0215 N07）")
         raw_data, raw_error = read_strict_array(args.output, "輸出檔")
         entries, bad, meta = W.load_output(args.output)
         accepted, acc_info = load_accepted(args.accepted_dir, rnd["round"]) if args.accepted_dir is not None else (None, None)
-        lexicon = load_lexicon(args.lexicon) if args.lexicon else None
+        lexicon = load_lexicon(args.lexicon) if args.lexicon is not None else None
         size = os.path.getsize(args.output)
         res = check_file(entries, bad, rnd, rules, args.stage, args.attempt, meta, accepted, lexicon, size,
                          raw_error=raw_error, accepted_info=acc_info)
         res["round_verified"] = done
         text = render_check(res, os.path.basename(args.output))
         code = 1 if res["gate"] == "FAIL" else 0
-        if args.jsonout:
+        if args.jsonout is not None:
             W._write(args.jsonout, W.dump_report(res))
-        if args.out:
+        if args.out is not None:
             W._write(args.out, text)
     except Fatal as e:
         print(f"[de_check_example] {e}", file=sys.stderr)

@@ -8,7 +8,8 @@
 trial：照 D0206 第七節＋D0208 R12 挑試跑的字、切三輪，寫出三個輪次檔（<輪次>.json）與一份槽位清冊
        （manifest_<批次>.json）。--out-dir 要是**還不存在**的資料夾（D0213 R08）：先寫進同一層的暫存資料夾、
        從磁碟讀回來用 de_check_example.py 的格式檢查與 de_example_src.verify_round 核對，過了才把整個資料夾改名成 --out-dir
-       （一次發布：不會只留下前幾個檔；--out-dir 已經存在就停下、不覆蓋）。輪號只收 E9xxx（試跑；正式輪號另外切）。
+       （一次發布：不會只留下前幾個檔；--out-dir 已經存在就停下、不覆蓋，空資料夾也一樣；不收含 .. 的路徑）。
+       輪號只收 E9xxx（試跑；正式輪號另外切）。
   --verify：不寫檔。重切一次，和 --out-dir 裡現有的檔逐位元比，資料夾裡多出的輪次檔或清冊也算不同；不同就結束碼 1
        （給第 3 步搬進 word/ 前、或審查時重現）。
   --source-commit：成品所在的提交（40 碼）。給了就用 git 確認它是 commit 物件（不是 tree 或 blob），且這個提交裡的
@@ -187,8 +188,8 @@ def select(src, rounds, sizes, seed):
                          for c, label, scope in CLASSES]
     record["pool"] = {"words": {lv: sum(1 for w in words if src.level[w] == lv) for lv in S.CEFR},
                       "classes": {c: sum(1 for w in words if c in cls[w]) for c, _, _ in CLASSES}}
-    record["order"] = "級別 A1→A2→B1，同級別照成品的順序"
-    record["quota_rule"] = "字數的三分之一，餘數照 A1、A2、B1 的順序補"
+    record["order"] = S.ORDER_RULE
+    record["quota_rule"] = S.QUOTA_RULE
     return plan, record
 
 
@@ -260,12 +261,54 @@ def read_back(folder, files):
     return out
 
 
+def resolve_out(out_dir):
+    """--out-dir 的實際位置（publish 與 verify 共用，D0215 N05）：不收含 .. 的路徑（經過符號連結時 normpath 與
+    檔案系統的解讀不同）；上一層照檔案系統解析（realpath），再接上最後一段名稱。"""
+    if not out_dir:
+        raise Fatal("--out-dir 是空字串")
+    parts = out_dir.replace(os.sep, "/").split("/")
+    if ".." in parts:
+        raise Fatal(f"--out-dir 不能含 ..：{out_dir}（經過符號連結時，寫的位置和驗的位置可能不同；D0215 N05）")
+    base = os.path.basename(os.path.normpath(out_dir))
+    if base in ("", ".", "/"):
+        raise Fatal(f"--out-dir 要指到一個資料夾名稱：{out_dir}")
+    return os.path.join(os.path.realpath(os.path.dirname(os.path.abspath(out_dir))), base)
+
+
+def _rename_noreplace(src_dir, dst):
+    """把 src_dir 改名成 dst，dst 已經存在（就算是空資料夾）就失敗、不替換。
+    Linux 用 renameat2(RENAME_NOREPLACE)；其他系統或核心不支援時，退回「再查一次＋os.rename」，
+    這時只靠單一寫入者（總管在自己的暫存父資料夾裡呼叫）保證（D0215 N05）。"""
+    if sys.platform.startswith("linux"):
+        try:
+            import ctypes
+            import errno
+            libc = ctypes.CDLL(None, use_errno=True)
+            fn = libc.renameat2
+            fn.argtypes = (ctypes.c_int, ctypes.c_char_p, ctypes.c_int, ctypes.c_char_p, ctypes.c_uint)
+            fn.restype = ctypes.c_int
+        except (OSError, AttributeError, ImportError):
+            fn = None
+        if fn is not None:
+            at_fdcwd, noreplace = -100, 1
+            if fn(at_fdcwd, os.fsencode(src_dir), at_fdcwd, os.fsencode(dst), noreplace) == 0:
+                return
+            err = ctypes.get_errno()
+            if err == errno.EEXIST:
+                raise Fatal(f"--out-dir 在檢查之後被建立了，不覆蓋：{dst}")
+            if err not in (errno.ENOSYS, errno.EINVAL, getattr(errno, "ENOTSUP", errno.EINVAL)):
+                raise OSError(err, os.strerror(err), dst)
+    if os.path.lexists(dst):
+        raise Fatal(f"--out-dir 在檢查之後被建立了，不覆蓋：{dst}")
+    os.rename(src_dir, dst)
+
+
 def publish(out_dir, files, src, rules_version):
-    """一次發布（D0213 R08）：out_dir 要還不存在；先寫進同一層的暫存資料夾，讀回來和記憶體的位元組比、再照讀檔的人
-    會做的核對一次（self_check），都過了才把暫存資料夾改名成 out_dir。失敗就刪掉暫存資料夾，out_dir 不會出現。
-    改名用 os.rename：out_dir 在檢查之後被別人建成非空資料夾時改名會失敗（不覆蓋）。"""
-    out_dir = os.path.normpath(out_dir)
-    parent = os.path.dirname(out_dir) or "."
+    """一次發布（D0213 R08、D0215 N05）：out_dir 要還不存在；先寫進同一層的暫存資料夾，讀回來和記憶體的位元組比、
+    再照讀檔的人會做的核對一次（self_check），都過了才把暫存資料夾改名成 out_dir（不替換已存在的資料夾，空的也不行）。
+    失敗就刪掉暫存資料夾，out_dir 不會出現。回傳實際的位置。"""
+    out_dir = resolve_out(out_dir)
+    parent = os.path.dirname(out_dir)
     if os.path.lexists(out_dir):
         raise Fatal(f"--out-dir 已經存在，不覆蓋：{out_dir}（要給一個還不存在的資料夾）")
     if not os.path.isdir(parent):
@@ -281,14 +324,17 @@ def publish(out_dir, files, src, rules_version):
             raise Fatal("寫出去的檔讀回來和要寫的不同（磁碟或檔案系統的問題）")
         self_check(back, src, rules_version)
         os.chmod(tmp, 0o755)
-        os.rename(tmp, out_dir)
+        _rename_noreplace(tmp, out_dir)
     except BaseException:
         shutil.rmtree(tmp, ignore_errors=True)
         raise
+    return out_dir
 
 
 def verify(out_dir, files):
-    """和 out_dir 現有的檔逐位元比；out_dir 裡多出的輪次檔（E####.json）或清冊（manifest_*.json）也算不同。"""
+    """和 out_dir 現有的檔逐位元比；out_dir 裡多出的輪次檔（E####.json）或清冊（manifest_*.json）也算不同。
+    位置和 publish 用同一個解析（resolve_out）。"""
+    out_dir = resolve_out(out_dir)
     diff = []
     try:
         names = os.listdir(out_dir)
@@ -352,7 +398,7 @@ def main(argv=None):
                 return 1
             print(f"[de_example_chunk] {args.out_dir} 的 {len(files)} 個檔和重切的結果逐位元相同")
             return 0
-        publish(args.out_dir, files, src, rules.version)
+        where = publish(args.out_dir, files, src, rules.version)
     except Fatal as e:
         print(f"[de_example_chunk] {e}", file=sys.stderr)
         return 2
@@ -365,7 +411,7 @@ def main(argv=None):
     man = next(n for n in files if n.startswith("manifest_"))
     for n in files:
         print(f"{n}  sha256 {S.sha256(files[n])}  {len(files[n])} 位元組")
-    print(f"清冊：{man}；來源成品 sha256 {src.info['final']['sha256']}")
+    print(f"寫到 {where}；清冊：{man}；來源成品 sha256 {src.info['final']['sha256']}")
     return 0
 
 

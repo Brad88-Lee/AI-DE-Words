@@ -49,6 +49,10 @@ ROUND_NAME = re.compile(r"E[0-9]{4}")
 TRIAL_ROUND = re.compile(r"E9[0-9]{3}")     # 試跑的輪號（E9001～）；正式輪從 E0001 起，試跑不能用（D0213 R04）
 ROUND_FILE = re.compile(r"(E[0-9]{4})\.json")
 SELECTION_KEYS = ("sizes", "quotas", "coverage", "classes", "pool", "order", "quota_rule")
+ORDER_RULE = "級別 A1→A2→B1，同級別照成品的順序"                 # selection.order（切輪程式寫的固定說明）
+QUOTA_RULE = "字數的三分之一，餘數照 A1、A2、B1 的順序補"         # selection.quota_rule
+CLASS_SCOPES = ("round", "total")
+GENDERS = ("m", "f", "n")
 MODES = ("full",)                  # 輪次檔的模式：目前只有完整輪（每個字的全部義項）；補句輪之後另加（D0211 第二節）
 BATCH_MODES = ("trial",)           # 清冊的模式：目前只有試跑；正式批（formal）等試跑後再加
 
@@ -90,6 +94,24 @@ def slots_sha(slots):
     return sha256(canon(slots))
 
 
+def check_encodable(obj, where):
+    """所有字串（含鍵）都要能編成 UTF-8：JSON 的 \\ud800 這種孤立代理碼讀得進來、卻算不了雜湊（D0215 N04）。
+    不合就 Fatal（結束碼 2），不要等到算 sha256 才丟 UnicodeEncodeError（結束碼 1，會被當成 A 的錯）。"""
+    stack = [(obj, where)]
+    while stack:
+        o, at = stack.pop()
+        if isinstance(o, str):
+            if W._unencodable(o):
+                raise Fatal(f"{at} 有無法編成 UTF-8 的字元（孤立的代理碼）")
+        elif isinstance(o, dict):
+            for k, v in o.items():
+                if W._unencodable(k):
+                    raise Fatal(f"{at} 的鍵有無法編成 UTF-8 的字元")
+                stack.append((v, f"{at}.{k}"))
+        elif isinstance(o, list):
+            stack.extend((v, f"{at}[{n}]") for n, v in enumerate(o))
+
+
 # ---------- 來源 ----------
 
 class Source:
@@ -105,6 +127,8 @@ class Source:
                 X.check_final_report(final_bytes, report_bytes)
         except (X.Fatal, X.Mismatch) as e:
             raise Fatal(str(e))
+        check_encodable(final, "成品")
+        check_encodable(index, "索引檔")
         if seen != set(levels):
             raise Fatal(f"成品和索引檔的詞條不同（只在成品 {len(seen - set(levels))} 個、只在索引 {len(set(levels) - seen)} 個）")
         for e in final:
@@ -115,6 +139,13 @@ class Source:
                 for key in ("i", "n", "fp"):
                     if key in s:
                         raise Fatal(f"成品 {e['word']} 義項 {k} 有保留給輪次檔的鍵 {key}")
+                g = s.get("gender")
+                if "gender" in s and not (isinstance(g, list) and all(isinstance(x, str) and x in GENDERS for x in g)
+                                          and len(set(g)) == len(g)):
+                    raise Fatal(f"成品 {e['word']} 義項 {k} 的 gender 要是 m、f、n 組成、不重複的陣列（D0215 N04）")
+                for key in ("sep", "refl"):
+                    if key in s and not (isinstance(s[key], str) and s[key].strip()):
+                        raise Fatal(f"成品 {e['word']} 義項 {k} 的 {key} 要是非空字串")
                 fm = s.get("forms")
                 if "forms" in s and not (isinstance(fm, dict) and set(fm) == {"pres3", "pret", "perf"}
                                          and all(v is None or (isinstance(v, str) and v.strip()) for v in fm.values())):
@@ -228,6 +259,7 @@ def check_manifest(m, norm_version, rules_version=None, require_commit=False):
         raise Fatal(f"清冊格式不對：{msg}")
     if not isinstance(m, dict):
         bad("最外層不是物件")
+    check_encodable(m, "清冊")
     keys = ("schema_version", "kind", "batch_id", "mode", "chunker", "rules_version", "norm_version", "fp_version",
             "source", "seed", "selection", "rounds", "slots_sha256", "slots")
     if set(m) != set(keys):
@@ -292,6 +324,7 @@ def check_manifest(m, norm_version, rules_version=None, require_commit=False):
     if not isinstance(sel["sizes"], dict) or list(sel["sizes"]) != names or not isinstance(sel["quotas"], dict) \
             or list(sel["quotas"]) != names or not isinstance(sel["coverage"], dict) or list(sel["coverage"]) != names:
         bad("selection 的 sizes、quotas、coverage 要剛好照 rounds 的順序列每一輪")
+    _check_selection(sel, names, bad)
     for r in rounds:
         rid = r["round"]
         if sel["sizes"][rid] != r["words"]:
@@ -302,6 +335,43 @@ def check_manifest(m, norm_version, rules_version=None, require_commit=False):
         if sel["quotas"][rid] != lv:
             bad(f"selection.quotas.{rid} 是 {sel['quotas'][rid]!r}，slots 算出 {lv}")
     return m
+
+
+def _check_selection(sel, names, bad):
+    """selection 的結構與型別（D0215 N03）：數字一律嚴格整數；類別表、母體、說明照切輪程式寫的樣子。
+    實際挑到哪些字、涵蓋數對不對，要有成品與挑字程式才算得出來，由 trial --verify 重切核對（D0214 第二節 R04）。"""
+    for rid in names:
+        if not _int(sel["sizes"][rid]) or sel["sizes"][rid] < 1:
+            bad(f"selection.sizes.{rid} 要是正整數")
+        q = sel["quotas"][rid]
+        if not isinstance(q, dict) or list(q) != list(CEFR) or not all(_int(v) and v >= 0 for v in q.values()):
+            bad(f"selection.quotas.{rid} 要剛好依序有 A1、A2、B1，值是非負整數")
+    cl = sel["classes"]
+    if not isinstance(cl, list) or not cl:
+        bad("selection.classes 要是非空陣列")
+    ids = []
+    for c in cl:
+        if not isinstance(c, dict) or not isinstance(c.get("id"), str) or not c["id"] or not isinstance(c.get("label"), str) \
+                or not c["label"].strip() or c.get("scope") not in CLASS_SCOPES:
+            bad("selection.classes 的每筆要有非空的 id、label 字串，scope 是 round 或 total")
+        want = {"id", "label", "scope", "home"} if c["scope"] == "total" else {"id", "label", "scope"}
+        if set(c) != want or (c["scope"] == "total" and c["home"] not in names):
+            bad(f"selection.classes 的 {c['id']}：scope 是 total 才有 home，而且 home 要是這一批的輪次")
+        ids.append(c["id"])
+    if len(set(ids)) != len(ids) or "casepair_words" in ids:
+        bad("selection.classes 的 id 重複或用了保留字 casepair_words")
+    for rid in names:
+        cov = sel["coverage"][rid]
+        if not isinstance(cov, dict) or list(cov) != ids + ["casepair_words"] or not all(_int(v) and v >= 0 for v in cov.values()):
+            bad(f"selection.coverage.{rid} 的鍵要照 classes 的順序再加 casepair_words，值是非負整數")
+    pool = sel["pool"]
+    if not isinstance(pool, dict) or set(pool) != {"words", "classes"} or not isinstance(pool["words"], dict) \
+            or list(pool["words"]) != list(CEFR) or not all(_int(v) and v >= 1 for v in pool["words"].values()) \
+            or not isinstance(pool["classes"], dict) or list(pool["classes"]) != ids \
+            or not all(_int(v) and v >= 1 for v in pool["classes"].values()):
+        bad("selection.pool 要是 {words: {A1, A2, B1: 正整數}, classes: {各類（照 classes 的順序）: 正整數}}")
+    if sel["order"] != ORDER_RULE or sel["quota_rule"] != QUOTA_RULE:
+        bad("selection.order、quota_rule 要是切輪程式寫的固定說明")
 
 
 # ---------- 核對（有來源、有清冊時） ----------

@@ -351,6 +351,20 @@ class ManifestFormatTest(unittest.TestCase):
         self.bad(lambda m: m["selection"]["quotas"]["E9001"].update(A1=99))
         self.bad(lambda m: m["selection"]["sizes"].update(E9001=99))
         self.bad(lambda m: (m["slots"].reverse(), resign(m)))
+        # D0215 N03：selection 的結構與型別
+        self.bad(lambda m: m["selection"]["coverage"].update(E9001=None))
+        self.bad(lambda m: m["selection"]["sizes"].update(E9001=100.0))
+        self.bad(lambda m: m["selection"]["quotas"]["E9001"].update(A1=34.0))
+        self.bad(lambda m: m["selection"].update(classes=None))
+        self.bad(lambda m: m["selection"].update(pool=0))
+        self.bad(lambda m: m["selection"].update(order=[]))
+        self.bad(lambda m: m["selection"].update(quota_rule=False))
+        self.bad(lambda m: m["selection"]["classes"][0].pop("home"))
+        self.bad(lambda m: m["selection"]["coverage"]["E9001"].pop("casepair_words"))
+        self.bad(lambda m: m["selection"]["coverage"]["E9001"].update(prep=1.0))
+        self.bad(lambda m: m["selection"]["pool"]["classes"].update(prep=True))
+        # D0215 N04：孤立代理碼（讀得進來、算不了雜湊）
+        self.bad(lambda m: m["slots"][0].update(word="\ud800"))
         with self.assertRaises(S.Fatal):
             S.check_manifest(copy.deepcopy(MAN), E.NORM_VERSION, RULES_V, require_commit=True)   # 預覽（commit null）不能進批
 
@@ -422,6 +436,14 @@ class SourceTest(unittest.TestCase):
             S.Source(FINAL_B, INDEX_B, commit="HEAD")
         with self.assertRaises(S.Fatal):                                      # D0213 R09：perf 是空字串
             source_with(lambda d: d["fahren"]["senses"][0]["forms"].update(perf=""))
+        with self.assertRaises(S.Fatal):                                      # D0215 N04：gender 的型別
+            source_with(lambda d: d["Abfahrt"]["senses"][0].update(gender=1))
+        with self.assertRaises(S.Fatal):
+            source_with(lambda d: d["Abfahrt"]["senses"][0].update(gender=["x"]))
+        final = json.loads(FINAL_B)
+        next(e for e in final if e["word"] == "Abfahrt")["senses"][0]["note"] = "\ud800"     # JSON 的 \ud800 跳脫
+        with self.assertRaises(S.Fatal):
+            S.Source(json.dumps(final).encode("ascii"), INDEX_B)
 
 
 class CliTest(unittest.TestCase):
@@ -494,6 +516,39 @@ class CliTest(unittest.TestCase):
             code, _, err = self.cli(CHECK, "round", p, "--final", FINAL)
             self.assertEqual(code, 2)
 
+    def test_bad_inputs_exit_2(self):
+        # D0215 N04：清冊有孤立代理碼、成品的 gender 型別錯 → 2，不是 traceback 的 1；N07：選用路徑給空字串 → 2
+        fx = os.path.join(REPO, "tests", "fixtures", "example")
+        with tempfile.TemporaryDirectory() as top:
+            d = os.path.join(top, "out")
+            self.assertEqual(self.cli(TOOL, "trial", "--repo", REPO, "--out-dir", d)[0], 0)
+            man = os.path.join(d, MAN_NAME)
+            m = json.loads(rb(man))
+            m["slots"][0]["word"] = "\ud800"
+            with open(man, "w", encoding="utf-8") as f:
+                json.dump(m, f)
+            for args in (("round", os.path.join(d, "E9001.json"), "--manifest", man),
+                         ("check", os.path.join(fx, "E9901A.json"), os.path.join(d, "E9001.json"), "--stage", "A", "--manifest", man)):
+                code, _, err = self.cli(CHECK, *args)
+                self.assertEqual(code, 2, args)
+                self.assertNotIn("Traceback", err)
+            bad = os.path.join(top, "bad")
+            os.makedirs(os.path.join(bad, "final"))
+            shutil.copy(INDEX, bad)
+            data = json.loads(FINAL_B)
+            next(s for e in data for s in e["senses"] if s["pos"] == "n.")["gender"] = 1
+            raw = json.dumps(data, ensure_ascii=False).encode("utf-8")
+            with open(os.path.join(bad, S.FINAL_REL), "wb") as f:
+                f.write(raw)
+            with open(os.path.join(bad, S.REPORT_REL), "w", encoding="utf-8") as f:
+                f.write("成品 de_final.json sha256 `" + S.sha256(raw) + "`")
+            code, _, err = self.cli(TOOL, "trial", "--repo", bad, "--out-dir", os.path.join(top, "g"))
+            self.assertEqual(code, 2)
+            self.assertNotIn("Traceback", err)
+        for opt in ("--lexicon", "--json", "--out"):
+            code, _, err = self.cli(CHECK, "check", os.path.join(fx, "E9901A.json"), os.path.join(fx, "E9901.json"), "--stage", "F", opt, "")
+            self.assertEqual(code, 2, opt)
+
     def test_env_errors(self):
         with tempfile.TemporaryDirectory() as d:
             new = os.path.join(d, "o")
@@ -526,18 +581,38 @@ class CliTest(unittest.TestCase):
                 with self.assertRaises(OSError):
                     C.publish(out, FILES, SRC, RULES_V)
             self.assertEqual(os.listdir(d), [])
-            real_rename = os.rename
+            real = C._rename_noreplace
+            # D0215 N05：檢查之後、改名之前被別人建出來——非空、空的資料夾都不替換
+            for content in (b"other", None):
+                out = os.path.join(d, "o" if content else "e")
 
-            def race(a, b):
-                os.mkdir(b)
-                with real_open(os.path.join(b, "E9001.json"), "wb") as f:
-                    f.write(b"other")
-                return real_rename(a, b)
-            with mock.patch.object(C.os, "rename", race):
-                with self.assertRaises(OSError):
-                    C.publish(out, FILES, SRC, RULES_V)
-            self.assertEqual(rb(os.path.join(out, "E9001.json")), b"other")
-            self.assertEqual(sorted(os.listdir(d)), ["o"])
+                def race(a, b):
+                    os.mkdir(b)
+                    if content:
+                        with real_open(os.path.join(b, "E9001.json"), "wb") as f:
+                            f.write(content)
+                    race.ino = os.stat(b).st_ino
+                    return real(a, b)
+                with mock.patch.object(C, "_rename_noreplace", race):
+                    with self.assertRaises((S.Fatal, OSError)):
+                        C.publish(out, FILES, SRC, RULES_V)
+                self.assertEqual(os.stat(out).st_ino, race.ino)
+                self.assertEqual(os.listdir(out), ["E9001.json"] if content else [])
+            self.assertEqual(sorted(os.listdir(d)), ["e", "o"])
+
+    def test_publish_paths(self):
+        # D0215 N05：不收含 .. 的路徑；publish 與 verify 用同一個解析，經過符號連結也寫在驗的位置
+        with tempfile.TemporaryDirectory() as d:
+            os.makedirs(os.path.join(d, "real", "child"))
+            os.symlink(os.path.join(d, "real", "child"), os.path.join(d, "link"))
+            with self.assertRaises(S.Fatal):
+                C.publish(os.path.join(d, "link", "..", "x"), FILES, SRC, RULES_V)
+            with self.assertRaises(S.Fatal):
+                C.verify(os.path.join(d, "link", "..", "x"), FILES)
+            where = C.publish(os.path.join(d, "link", "x"), FILES, SRC, RULES_V)
+            self.assertEqual(where, os.path.join(os.path.realpath(os.path.join(d, "real", "child")), "x"))
+            self.assertEqual(C.verify(os.path.join(d, "link", "x"), FILES), [])
+            self.assertEqual(sorted(os.listdir(d)), ["link", "real"])
 
     def test_source_commit(self):
         p = subprocess.run(["git", "-C", REPO, "rev-parse", "HEAD"], capture_output=True, text=True)
