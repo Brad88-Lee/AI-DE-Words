@@ -177,7 +177,9 @@ class TestSteward(unittest.TestCase):
                 text = f.read()
             with open(env.path("word/T9001.json"), "w", encoding="utf-8") as f:       # 還原
                 f.write(re.sub(r'"stages":[^,]*,', "", text, count=1))
-        for letter in "WE":
+        clone_round(env, "T9001", "E9001")                                # E 是例句管線：單字的輪次檔沒有 kind:example（D0218 S01）
+        self.assertIn("kind", S.round_problem(env.repo, "E9001"))
+        for letter in "W":
             clone_round(env, "T9001", f"{letter}9001")
             self.assertIsNone(S.round_problem(env.repo, f"{letter}9001"))
             add_stages(env, f"{letter}9001")
@@ -286,7 +288,8 @@ class TestSteward(unittest.TestCase):
         return {o: out, r: rep}
 
     def test_late_t_delivery_is_class1_while_formal_round_waits(self):
-        for letter in "WE":
+        # E 開頭現在是例句管線（要有批次，晚到的 T 交付在 test_de_example_steward 的 Identity 驗），這裡只驗 W
+        for letter in "W":
             env = self.w_env(letter)
             before_state = env.state()
             res = env.validate(self.t_files(env), listed=None)

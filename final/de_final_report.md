@@ -3,7 +3,7 @@
 - 輪次 W0001～W0056（56 輪），詞條 5566 個
 - 覆蓋檔 sha256 `8da1be907dd1ebd07550dfa363adfb5f4ea26b8da26d042307562bf352c36fe6`：items 41 筆、given 36 筆
 - 成品 de_final.json sha256 `a41fcae88b441e6661c368c7f230187f68a636854d2ebb62b06ea990ccdcc11d`
-- 輸入 121 個檔的總雜湊 `2cdd0c5cbbf8943be5833cbdd8c779a6724fe0ecc23990b82d047c5c5aab3736`（每個檔一行「sha256、兩個空格、路徑」，依路徑排序後串接再算；包含全部輪次檔、定稿、覆蓋檔，以及最後一節列的檔）
+- 輸入 121 個檔的總雜湊 `44dd0c2fa99ea6f070abcc10503f401e4a0c255fee9d2daaa5f72bdf35445053`（每個檔一行「sha256、兩個空格、路徑」，依路徑排序後串接再算；包含全部輪次檔、定稿、覆蓋檔，以及最後一節列的檔）
 - 檢查：56 輪每一輪改之前、改之後各跑一次 F 階段檢查，沒有不能接受的 ERROR（原有的 ERROR 合計 0 個）
 
 ## 定稿的修改
@@ -99,7 +99,7 @@
 - `de_used_emoji.txt` `e0a935dd0115d161eee5b9fb77f1e50048a0e90417cc0fda3cd961b71b733810`
 - `de_word_index.json` `804c6b5ac2330351e7dd2fa6a8f017102f116ccc2d98cfeca456a722f9884a96`
 - `scripts/de_check_rules.json` `ad95f9043c15a29bd62fddf29a034a5864d78dff20b563ce1dddba8880b7b149`
-- `scripts/de_check_word.py` `b04b847335eb497c86e6fda7fb38b8f9473d8fb3e48db06dd963fab2df455d45`
+- `scripts/de_check_word.py` `7741515276f09beeadae8f747b281a0bfa9a683e395a61f562134503a9f13e14`
 - `scripts/de_finalize.py` `ced5fabd5c5849f156425473e94490113f6a50c58cbef238ddc37228a314f543`
 - `scripts/de_schema.py` `934b6eb4e99b6e39ddd19eca719c24e19136c3dae5f6c974ebfc501cf7ab73b8`
 - `scripts/de_taiwan_terms.py` `4b4699fbb0729f8d5b55a840005c276590f92a147452bee1181d66740bcd5c80`

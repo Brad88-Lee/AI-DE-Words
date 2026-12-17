@@ -13,6 +13,8 @@ yml 只做：檢出 main（完整歷史）、裝套件、呼叫這支。一個 j
                    → 抓 PR 固定的那一版 → pr-json → process-pr → de_finish（--pr-sha 固定這一版，--hop）
   process-pr-auto  同上，pr-gate 帶 --auto（一定要有完整 40 碼 --sha）
   continue、redo   human-action → de_finish
+  switch-batch     de_gh delivery-prs（還有開著的交付 PR 或查不到就停）→ human-action --action switch-batch（--batch 必填；
+                   --source-commit 是換批前檢出的 main 的 HEAD、--work 在 --tmp 底下）→ de_finish（例句管線換批，D0208 R01、D0218 S02）
   tick             de_clock tick → de_finish
   b1-start         de_b1_next start → did 是 true 才 de_finish
   b1-advance       de_b1_next advance（可帶 --finalists、--resume）→ did 是 true 才 de_finish
@@ -47,7 +49,8 @@ sys.path.insert(0, SCRIPTS)
 import de_gh as G  # noqa: E402
 
 TPE = timezone(timedelta(hours=8))
-ACTIONS = ("continue", "redo", "process-pr", "process-pr-auto", "tick", "b1-start", "b1-advance")   # 順序同 yml 的表單
+ACTIONS = ("continue", "redo", "process-pr", "process-pr-auto", "tick", "b1-start", "b1-advance",
+           "switch-batch")                                                                         # 順序同 yml 的表單
 SOURCES = ("pr", "schedule", "manual")
 MAX_ADVANCE = 3                         # 一個事件最多連叫幾次 advance（含 b1-advance 那一次）
 SHA_RE_LEN = 40
@@ -189,6 +192,20 @@ class Event:
         for flag, v in (("--stage", a.stage), ("--last-round", a.last_round), ("--note", a.note)):
             if v:
                 args.append(f"{flag}={v}")                      # --旗標=值：值以 -- 開頭也不會被當成選項（R06）
+        if action == "switch-batch":                            # 來源提交＝這一次檢出的 main（切輪程式會用 git 核對成品與索引在這個提交裡）
+            if not a.batch:
+                raise Stop("switch-batch 要填 batch（批次名）")
+            rc, head, err = self.git("rev-parse", "HEAD")
+            if rc != 0:
+                raise Stop(f"讀不到 main 的提交（git rev-parse）：{err}")
+            out = self.path("delivery_prs.json")                # 換批前交付 PR 要結清（D0208 R01、D0218 S02）；查不到也不換
+            self.need(self.run("de_gh.py", "delivery-prs", "--out", out), "查開著的交付 PR（de_gh delivery-prs）")
+            prs = self.jload(out).get("prs")
+            if not isinstance(prs, list):
+                raise Stop("de_gh delivery-prs 的結果格式不對")
+            if prs:
+                raise Stop("還有開著的交付 PR，先結清再換批：" + "、".join(f"#{p.get('number')}" for p in prs))
+            args += [f"--batch-id={a.batch}", f"--source-commit={head}", f"--work={self.path('work')}"]
         self.need(self.run("de_steward.py", *args), f"human-action {action}")
         self.finish(actions)
         return True
@@ -250,7 +267,7 @@ class Event:
         used = 0
         if a.action in ("process-pr", "process-pr-auto"):
             ran = self.pr_event(a.action == "process-pr-auto")
-        elif a.action in ("continue", "redo"):
+        elif a.action in ("continue", "redo", "switch-batch"):
             ran = self.human(a.action)
         elif a.action == "tick":
             ran = self.tick()
@@ -279,6 +296,7 @@ def build_parser():
     ap.add_argument("--note")
     ap.add_argument("--finalists")
     ap.add_argument("--resume", action="store_true")
+    ap.add_argument("--batch")
     ap.add_argument("--now")
     ap.add_argument("--gh-repo")
     return ap

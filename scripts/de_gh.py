@@ -45,6 +45,7 @@ WAKE_FAIL_PREFIX = "[喚醒失敗]"
 NOTICE_2H_PREFIX = "[一輪超過 2 小時]"
 QUOTA_MARK = "de-auto"              # 自動入口的名額紀錄（留言的第一行）
 SHA_RE = re.compile(r"^[0-9a-f]{40}$")
+DELIVERY_RE = re.compile(r"^(?:word/[A-Z][0-9]{4}[ABC]\.json|word_log/[A-Z][0-9]{4}[ABC]_done\.md)$")   # 同 de_steward 的 OUT_RE、REP_RE
 MAX_PAGES = 30                      # 清單最多讀幾頁（每頁 100 筆）；超過就當成失敗，不默默截斷
 
 
@@ -321,6 +322,17 @@ def pr_gate(gh, pr, sha=None, auto=False):
     return out
 
 
+def delivery_prs(gh):
+    """開著、目標分支是 main、改到交付檔的 PR（草稿也算：換批之前要結清，D0218 S02）。回傳 {"prs": [...]}；查詢失敗丟 GhError。"""
+    out = []
+    for p in gh.retry(gh.open_prs):
+        files = gh.retry(lambda n=p["number"]: gh.pr_files(n))
+        hit = sorted(f for f in files if isinstance(f, str) and DELIVERY_RE.match(f))
+        if hit:
+            out.append({"number": p["number"], "draft": p["draft"], "head_sha": p["head_sha"], "files": hit[:10]})
+    return {"prs": out}
+
+
 def _leave_quota(gh, pr, sha):
     """留下名額紀錄。重試之前先看紀錄是不是其實已經留下了（留言成功但回報失敗）。"""
     body = (f"{quota_marker(pr, sha)}\n\n總管：看門狗提出重新處理 PR #{int(pr)} 的這一版（`{sha}`），自動入口已受理。"
@@ -390,6 +402,9 @@ def _main(argv):
     p.add_argument("--auto", action="store_true")
     p.add_argument("--out", required=True)
     p.add_argument("--gh-repo")
+    p = sub.add_parser("delivery-prs")
+    p.add_argument("--out", required=True)
+    p.add_argument("--gh-repo")
     p = sub.add_parser("pr-json")
     p.add_argument("--repo", default=".")
     p.add_argument("--pr", type=int, required=True)
@@ -400,6 +415,10 @@ def _main(argv):
         out = pr_gate(Gh(gh_repo(a.gh_repo)), a.pr, a.sha or None, a.auto)
         write_json(a.out, out)
         print(f"go={'true' if out['go'] else 'false'} {out['why']}")
+    elif a.cmd == "delivery-prs":
+        out = delivery_prs(Gh(gh_repo(a.gh_repo)))
+        write_json(a.out, out)
+        print(f"delivery_prs={[p['number'] for p in out['prs']]}")
     else:
         out = pr_json(a.repo, a.pr, a.head_sha, a.head_repo, a.base_repo, a.pr_dir)
         write_json(a.out, out)

@@ -1,4 +1,4 @@
-# 德語版看門狗（A5 第 ③ 段，規格 AI-TALK D0097 2-5）：只由 de_finish.py 用 workflow_dispatch 啟動，每個「階段＋輪次＋attempt」一個。
+# 德語版看門狗（A5 第 ③ 段，規格 D0097 2-5）：只由 de_finish.py 用 workflow_dispatch 啟動，每個「階段＋輪次＋attempt」一個。
 # 讀 main 的 state.json，補喚醒、提出沒被處理的 PR、開 [總管卡住]；不寫 state.json、不提交、不關 PR。
 # A6 第 ① 段（2026-12-04）在真的 GitHub 上跑過：啟動、補喚醒、[喚醒失敗]、狀態推進後自己結束。
 name: de-watchdog

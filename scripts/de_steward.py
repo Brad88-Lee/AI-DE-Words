@@ -8,10 +8,31 @@ GitHub Actions 只負責 git／gh；所有判斷與狀態轉移都在這裡，�
                 緊接著套用（驗過的交付檔、產物、state.json、jobs.md、統計檔一次寫完，3-11），輸出 result.json 與 actions.json。
                 通過的交付不合併 PR：由這裡把檔案抄進 main 的工作目錄，外面提交並推送成功之後才關 PR。
                 驗證與套用是同一支命令的兩步，中間沒有空檔；沒有「拿舊的驗證結果來套用」的入口（D0048 B05）。
-  human-action  人工動作：continue［--last-round W####］、redo --stage A｜B｜C（2-5）。
+  human-action  人工動作：continue［--last-round W####］、redo --stage A｜B｜C（2-5）、switch-batch（換到例句管線的批次）。
   record-issue  把開好的通知 Issue 編號寫回 state.open_issue。
   init          產生初始的 state.json（停止狀態；補好輪次檔後用 continue 啟動）。
 給第 ③b 段呼叫的函式（3-10，不做成命令列）：on_timeout、on_resume_due、pause_for。
+
+例句管線（輪次前綴 E；例句管線第 3 步，規格 D0206＋D0208 第三節 R01～R03、R08＋D0211、D0213、D0215、D0218）：
+  同一個總管、同一份 state.json，照輪次的種類分流（kind：W／T 是 word，E 是 example，D0208 R02）；輪次檔的 kind 和前綴
+    雙向一致才派工、收件（E 一定是 example；W／T 的舊輪次檔沒有 kind）。
+  switch-batch：只在單字管線做完（W／done）時可用（R01；試跑批之後的正式批還沒做），外面（de_event）先確認沒有開著的交付 PR；
+    產生這一批的輪次檔與槽位清冊（de_example_chunk.py trial --source-commit <換批前檢出的 main>，再 --verify），寫進 word/，
+    state.json 換成這一批的第一輪、A、stopped，並記批次（state.batch：batch_id、輪次、清冊的 sha256、來源提交、Python 版本、
+    切輪與規則版本、換批前的狀態、已結束的批次名、各輪結果、每次交付的紀錄）；之後用 continue 開跑（還沒派工前只能 continue）。
+    三份例句的 prompt 不在 main 上就拒絕（第 4 步之前不能開跑）。批次的輪次照清冊的順序，終點固定是最後一輪（不能改）。
+  上游核對（example_upstream）：派工前、收件時任何會扣次數的判斷（缺檔、回報檔、D 檢查）之前都先做——清冊的原始位元組、
+    這一批應有與不應有的檔、de_check_example.py round（來源、清冊、提交、預期輪次與批次、規則版本、已收的 F）。
+    對不上停批（inconsistent／tool_error）、PR 留著、不扣次數（D0218 S01）。
+  E 的 A：回報檔身分（de_example_report.py，含 BATCH）→ de_check_example.py check（一律帶來源、清冊、提交、預期輪次與批次、
+    已收的 F）→ 回報檔內容。不做正規化、不收前段、沒有佔位（R03）。D 檢查的結果只收「0／PASS／沒有 ERROR」與
+    「1／FAIL／有效的 ERROR」，報告的工具、輪次、階段、嘗試編號要相同；其他停批、不扣次數（D0215 N04、D0218 S05）。
+    每一次扣了次數的交付（通過、失敗）都記進 batch.log[輪次][階段]（句數、截斷、診斷、位元組數；S04）。
+  試跑批裡一輪 A 到上限：記進 state.batch.results、接下一輪（一輪失敗不擋下一輪，R01）；暫停中到上限照樣記、換輪，
+    但到期才派（S06）。三輪都有終態才 done，並開一個等人決定的通知（舊的喚醒與暫停通知一起關）。
+  E 的 B、C 收件是第 3b 步：現在收到 E 的 B、C 交付一律停止（tool_error）。
+  晚到的交付：每個交付檔各自是「別的管線或別批」或「已經過去的輪次或階段」，全部都是 → 第 1 類（只關、不計數）；
+    回報檔的 BATCH 是已知的舊批（batch.past_batches）→ 第 1 類，先於其他身分錯；不認得的批次名 → 第 2 類（S07）。
 _validate_pr、_apply_result 是 process_pr 的兩個內部步驟（測試會分開呼叫來看中間結果），不是對外的入口。
 
 交付分四類（3-2），result.json 的 verdict：
@@ -67,6 +88,14 @@ ROUND_DISPATCH_LIMIT = 12                     # 一輪最多派工幾次
 PLACEHOLDER_PERCENT = 10                      # 佔位（A）或救援（C）的字數上限：這一輪字數的百分之幾
 ROUND_GAP_MINUTES = 0                         # 輪與輪之間的間隔；0＝不間隔（4-9，A6 測完再定）
 
+EXAMPLE_PROMPTS = ("prompts/de_prompt_A_example.md", "prompts/de_prompt_B_example.md", "prompts/de_prompt_C_example.md")
+BATCH_KEYS = ("batch_id", "kind", "mode", "rounds", "manifest", "manifest_sha256", "source_commit", "python",
+              "chunker_version", "rules_version", "switched_at", "prev", "past_batches", "results", "log")
+BATCH_ID_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,39}")
+HEX40, HEX64 = re.compile(r"[0-9a-f]{40}"), re.compile(r"[0-9a-f]{64}")
+EXAMPLE_FINAL, EXAMPLE_INDEX = "final/de_final.json", "de_word_index.json"
+TRIAL_A_LIMITS = ("a_file_error", "a_report_error")      # 試跑批：A 到這些上限就記結果、接下一輪（R01）
+OUTCOMES = ("ok", "failed")                              # batch.results 的終態（ok 由第 3b 步在 F 收下時寫）
 NEXT = {"A": "B", "B": "C"}
 ACTOR = {"A": "claude", "B": "codex", "C": "claude"}
 ORDER = "ABC"
@@ -89,6 +118,7 @@ STATE_KEYS = ("schema_version", "round", "last_round", "stage", "status", "attem
               "timeouts", "last_failure_report", "last_error_signature", "last_fail_class", "stage_started_at",
               "deadline_at", "pause_level", "pause_reason", "paused_until", "held_pr", "daily_dispatch", "daily_date",
               "round_ctx", "round_stats", "open_issue", "last_ok_round", "updated_at")
+OPTIONAL_STATE_KEYS = ("batch",)                                   # 例句管線才寫進 state.json；load_state 一律補成 None
 KNOWN_FAIL = {"report": ("noncompliant", "stale", "content"), "norm": ("refused",), "b": ("file",), "p": ("file",),
               "pcheck": (), "c": ("stale", "structure", "f_only", "rescue_refused")}
 NEXT_STEP = {
@@ -274,6 +304,8 @@ def load_state(repo):
     if not ok:
         raise Fatal("state.json 的欄位值不合法（round、stage、status、計數或 pause_level）")
     st["round_ctx"].setdefault("max_attempt", {})
+    st.setdefault("batch", None)                                   # 例句管線才有；單字管線的 state.json 沒有這個鍵
+    _check_batch(st)
     rs, base = st["round_stats"], new_round_stats(st.get("updated_at") or "")
     for k, v in base.items():                                      # 欄位齊全（少的補預設值）
         if k not in rs or (isinstance(v, dict) and not isinstance(rs[k], dict)):
@@ -284,6 +316,67 @@ def load_state(repo):
     return st
 
 
+def state_out(st):
+    """寫回 state.json 的樣子：batch 是 None 時不寫這個鍵（單字管線的 state.json 和以前逐位元相同）。"""
+    if st.get("batch") is None:
+        return {k: v for k, v in st.items() if k != "batch"}
+    return st
+
+
+def kind_of(rid):
+    """輪次的種類：E 開頭是例句（example），其他（W、T）是單字（word）。D0208 R02。"""
+    return "example" if rid[0] == "E" else "word"
+
+
+def _check_batch(st):
+    """state.batch 的形狀，以及和目前輪次的關係（D0218 S03）：E 的輪次一定要有批次；W／T 不能有批次。
+    批次的輪次照清冊的順序（不重複、號碼遞增），終點固定是最後一輪；目前輪次之前的每一輪都有終態結果、之後的都沒有，
+    目前這一輪只有在 done 時才有結果（所以 done 表示每一輪都有終態）。"""
+    b = st["batch"]
+    e = kind_of(st["round"]) == "example"
+    if b is None:
+        if e:
+            raise Fatal("state.json 的輪次是例句（E），卻沒有 batch：要用 switch-batch 換批")
+        return
+    try:
+        ok = (isinstance(b, dict) and set(b) == set(BATCH_KEYS) and b["kind"] == "example" and b["mode"] in ("trial",)
+              and isinstance(b["batch_id"], str) and BATCH_ID_RE.fullmatch(b["batch_id"])
+              and isinstance(b["rounds"], list) and b["rounds"]
+              and all(isinstance(r, str) and re.fullmatch(r"E\d{4}", r) for r in b["rounds"])
+              and len(set(b["rounds"])) == len(b["rounds"])
+              and all(round_no(x) < round_no(y) for x, y in zip(b["rounds"], b["rounds"][1:]))
+              and b["manifest"] == f"word/manifest_{b['batch_id']}.json"
+              and isinstance(b["manifest_sha256"], str) and HEX64.fullmatch(b["manifest_sha256"])
+              and isinstance(b["source_commit"], str) and HEX40.fullmatch(b["source_commit"])
+              and isinstance(b["results"], dict) and isinstance(b["prev"], dict) and isinstance(b["log"], dict)
+              and isinstance(b["past_batches"], list) and all(isinstance(x, str) for x in b["past_batches"])
+              and b["batch_id"] not in b["past_batches"]
+              and set(b["results"]) <= set(b["rounds"]) and set(b["log"]) <= set(b["rounds"])
+              and all(isinstance(v, dict) and v.get("outcome") in OUTCOMES for v in b["results"].values())
+              and all(isinstance(v, dict) and all(k in ORDER and isinstance(x, list) for k, x in v.items())
+                      for v in b["log"].values()))
+    except (TypeError, KeyError, AttributeError, ValueError):
+        ok = False
+    if not ok:
+        raise Fatal("state.json 的 batch 格式不對")
+    if not e or st["round"] not in b["rounds"] or st["last_round"] != b["rounds"][-1]:
+        raise Fatal(f"state.json 的輪次 {st['round']}～{st['last_round']} 和批次 {b['batch_id']} 的輪次 "
+                    f"{b['rounds'][0]}～{b['rounds'][-1]} 對不上（終點固定是批次的最後一輪）")
+    k = b["rounds"].index(st["round"])
+    done = st["status"] == "done"
+    want = set(b["rounds"][:k + (1 if done else 0)])
+    if set(b["results"]) != want:
+        raise Fatal(f"state.json 的 batch.results 是 {sorted(b['results'])}，照目前輪次 {st['round']}（{st['status']}）"
+                    f"應該剛好是 {sorted(want)}")
+
+
+def batch_next(st, rid):
+    """批次裡 rid 的下一輪（照清冊的順序）；rid 是最後一輪回傳 None。"""
+    rounds = st["batch"]["rounds"]
+    k = rounds.index(rid)
+    return rounds[k + 1] if k + 1 < len(rounds) else None
+
+
 def read_round(repo, rid):
     """輪次檔的 words（[{seq, word, …}]）。"""
     rnd = jload(os.path.join(repo, round_file(rid)), "輪次檔")
@@ -292,6 +385,10 @@ def read_round(repo, rid):
         raise Fatal(f"輪次檔格式不對：{round_file(rid)}")
     if rnd.get("round") != rid:                                    # D0046 B03：檢查程式拿檔裡的 round 驗回報檔的身分
         raise Fatal(f"輪次檔 {round_file(rid)} 裡的 round 是 {rnd.get('round')!r}，應該是 {rid!r}")
+    if kind_of(rid) == "example" and rnd.get("kind") != "example" \
+            or kind_of(rid) == "word" and "kind" in rnd and rnd["kind"] != "word":
+        # 前綴與 kind 雙向一致才派工、收件（D0208 R02、D0218 S01）：E 一定要是 example；W／T 的舊輪次檔沒有 kind
+        raise Fatal(f"輪次檔 {round_file(rid)} 的 kind 是 {rnd.get('kind')!r}，和輪次前綴 {rid[0]} 不一致")
     if "stages" in rnd and (rnd["stages"] != "A" or rid[0] != "T"):    # D0067 3-1：只認 "A"，而且只有 T 開頭的輪次能有
         raise Fatal(f"輪次檔 {round_file(rid)} 的 stages 只能是 \"A\"，而且只有 T 開頭的輪次能用：{rnd['stages']!r}")
     if not rnd["words"]:
@@ -311,13 +408,74 @@ def a_only(repo, rid):
 
 
 def round_problem(repo, rid):
-    """輪次檔能不能用。不存在、讀不懂、檔裡的 round 和檔名不同，回傳原因；可以用回傳 None。"""
+    """輪次檔能不能用。不存在、讀不懂、檔裡的 round 和檔名不同、kind 和前綴不一致，回傳原因；可以用回傳 None。"""
     if not os.path.isfile(os.path.join(repo, round_file(rid))):
         return f"{round_file(rid)} 不存在"
     try:
         read_round(repo, rid)
     except Fatal as e:
         return str(e)
+    return None
+
+
+def example_upstream(repo, st, rid):
+    """例句輪次的上游核對（D0218 S01）：派工之前、收件時任何會扣 A 次數的判斷之前都先做。
+    清冊是換批時固定的那一份（原始位元組的 sha256）；de_check_example.py round 帶齊來源、清冊、提交、預期輪次與批次，
+    並照 check 的規則讀已收的 F。回傳 None（都對），或 (停止原因, 說明)：對不上是 inconsistent、工具或環境出錯是 tool_error。"""
+    b = st["batch"]
+    mp = os.path.join(repo, b["manifest"])
+    if not os.path.isfile(mp) or sha256_file(mp) != b["manifest_sha256"]:
+        return "inconsistent", f"{b['manifest']} 和換批時固定的 sha256 不同（被改過或不見了）"
+    bad = _batch_files_problem(repo, st, rid)
+    if bad:
+        return "inconsistent", bad
+    code, err = run_tool("de_check_example.py", ["round", os.path.join(repo, round_file(rid))]
+                         + _example_round_args(repo, st, rid) + ["--accepted-dir", os.path.join(repo, "word")])
+    if code == 0:
+        return None
+    if code == 1:
+        return "inconsistent", f"輪次檔 {round_file(rid)} 的身分、來源或清冊對不上：{err}"
+    return "tool_error", f"上游核對（de_check_example.py round）結束碼 {code}：{err}"
+
+
+def _batch_files_problem(repo, st, rid):
+    """這一批應有、不應有的檔（D0213 R03、D0218 第二節第 1 題）：前面的輪次有 F 若且唯若結果是 ok（ok 記了 f_sha256 就要相同）；
+    目前這一輪只有目前階段之前的產物；後面的輪次什麼都沒有。回傳問題或 None。"""
+    b = st["batch"]
+    k = b["rounds"].index(rid)
+    cur = ORDER.index(st["stage"]) if st["stage"] in ORDER else len(ORDER)
+    for j, r in enumerate(b["rounds"]):
+        fp = os.path.join(repo, f"word/{r}F.json")
+        res = b["results"].get(r)
+        if j < k or (j == k and res is not None):
+            ok = res is not None and res["outcome"] == "ok"
+            if os.path.lexists(fp) != ok:
+                return f"word/{r}F.json {'不見了' if ok else '不應該存在'}（{r} 的結果是 {res and res['outcome']}）"
+            if ok and res.get("f_sha256") and sha256_file(fp) != res["f_sha256"]:
+                return f"word/{r}F.json 和收下時的 sha256 不同"
+            continue
+        later = [s for s in ORDER if j > k or ORDER.index(s) >= cur]
+        extra = [rel for s in later for rel in stage_files(r, s) if os.path.lexists(os.path.join(repo, rel))]
+        if extra:
+            return f"{r} 不應該已經有 {extra[:3]}（目前 {rid}-{st['stage']}）"
+    return None
+
+
+def _example_round_args(repo, st, rid):
+    """de_check_example.py 核對輪次檔的參數：總管收件與派工前一律給齊（D0213 第四節第 5 點、D0215 N04）。"""
+    b = st["batch"]
+    return ["--final", os.path.join(repo, EXAMPLE_FINAL), "--index", os.path.join(repo, EXAMPLE_INDEX),
+            "--manifest", os.path.join(repo, b["manifest"]), "--source-commit", b["source_commit"],
+            f"--expect-round={rid}", f"--expect-batch={b['batch_id']}"]
+
+
+def dispatch_problem(repo, st, rid):
+    """派工前的檢查：輪次檔能用；例句的輪次再加上游核對。回傳 None 或 (停止原因, 說明)。"""
+    bad = round_problem(repo, rid)
+    if bad:
+        return "no_round_file", bad
+    if kind_of(rid) == "example":
+        return example_upstream(repo, st, rid)
     return None
 
 
@@ -457,7 +615,7 @@ class Tx:
             R.append_lines(os.path.join(self.repo, "jobs.md"), self.jobs)
             if self.save_state:
                 self.st["updated_at"] = self.now
-                jsave(os.path.join(self.repo, "state.json"), self.st)
+                jsave(os.path.join(self.repo, "state.json"), state_out(self.st))
             emit(self.act, actions_path)
             os.remove(os.path.join(d, "journal.json"))             # 提交點：這一行之後才算做完
         except BaseException:
@@ -579,13 +737,18 @@ def dispatch(tx, text, skip_round=False, skip_daily=False):
     return True
 
 
-def enter_round(tx, rid):
-    """一輪定稿之後進下一輪（2-2、4-9）：先換輪，再看輪次檔。"""
+def enter_round(tx, rid, hold=False):
+    """一輪定稿之後進下一輪（2-2、4-9）：先換輪，再看輪次檔（例句另做上游核對）。
+    hold：暫停中結束的上一輪（試跑批的 A 到上限時剛好是 paused，D0218 S06）——換輪但不派工，
+    暫停的原因與到期時間照舊，到期由時鐘恢復並派這一輪。"""
     st = tx.st
     start_stage(st, "A", tx.now, new_round=rid)
-    bad = round_problem(tx.repo, rid)
+    bad = dispatch_problem(tx.repo, st, rid)
     if bad:
-        return stop(tx, "no_round_file", bad)
+        return stop(tx, *bad)
+    if hold:
+        tx.job("總管", "暫停中換輪", f"{st['pause_reason']} 到 {st['paused_until']} 才派 {rid}-A")
+        return None
     if ROUND_GAP_MINUTES > 0:
         until = (_dt(tx.now) + timedelta(minutes=ROUND_GAP_MINUTES)).isoformat(timespec="seconds")
         st.update({"status": "paused", "pause_reason": "round_gap", "paused_until": until})
@@ -664,17 +827,21 @@ class Tools:
         self.work = work
         self.round_file = os.path.join(repo, round_file(rid))
         self.data = []
-        for flag, rel in DATA_FILES:
-            self.data += [flag, os.path.join(repo, rel)]
-        if rules:
-            self.data += ["--rules", rules]
+        if kind_of(rid) == "word":                                   # 例句的檢查程式各自帶自己的參數，不收單字的資料檔
+            for flag, rel in DATA_FILES:
+                self.data += [flag, os.path.join(repo, rel)]
+            if rules:
+                self.data += ["--rules", rules]
         self.log = []
 
     def path(self, name, ext):
         return os.path.join(self.work, "reports", f"{name}.{ext}")
 
-    def call(self, name, script, kind, argv):
-        """kind：check（de_check_word check）、report、norm、b、p、pcheck、c。回傳 (通過與否, 報告)。"""
+    def call(self, name, script, kind, argv, expect=None):
+        """kind：check（de_check_word check）、report、norm、b、p、pcheck、c；例句的 echeck（de_check_example check）。
+        回傳 (通過與否, 報告)。expect：報告裡一定要相同的欄位（工具、輪次、階段、嘗試編號），不同是 inconsistent。"""
+        if kind == "echeck":
+            return self._echeck(name, script, argv, expect or {})
         jp, mp = self.path(name, "json"), self.path(name, "md")
         for p in (jp, mp):
             if os.path.lexists(p):
@@ -703,7 +870,46 @@ class Tools:
                 raise Halt("inconsistent", f"{name}：檢查沒過卻沒有任何 ERROR")
         elif not ok and fc not in KNOWN_FAIL[kind]:
             raise Halt("tool_error", f"{name}（{script}）回了不認得的 fail_class：{fc!r}")
+        self._expect(name, rep, expect)
         return ok, rep
+
+    @staticmethod
+    def _expect(name, rep, expect):
+        for k, v in (expect or {}).items():
+            if rep.get(k) != v:
+                raise Halt("inconsistent", f"{name} 的報告 {k}＝{str(rep.get(k))[:40]!r}，應該是 {v!r}")
+
+    def _echeck(self, name, script, argv, expect):
+        """例句 D 檢查的結果契約（D0218 S05、D0215 N04）：只收兩種——結束碼 0、gate PASS、沒有 ERROR；
+        結束碼 1、gate FAIL、ERROR 是非空的物件陣列（每筆有字串 rule）。counts.ERROR 要等於 ERROR 的筆數，
+        報告的工具、輪次、階段、嘗試編號要和這一次呼叫相同。其他一律停止（2 是 tool_error，其餘 inconsistent）、不扣次數。"""
+        jp, mp = self.path(name, "json"), self.path(name, "md")
+        for p in (jp, mp):
+            if os.path.lexists(p):
+                os.remove(p)
+        code, err = run_tool(script, list(argv) + ["--json", jp, "--out", mp])
+        rec = {"name": name, "script": script, "code": code, "fail_class": None, "signature": None}
+        self.log.append(rec)
+        if code not in (0, 1):
+            raise Halt("tool_error", f"{name}（{script}）結束碼 {code}：{err}")
+        try:
+            rep = R.load_json(jp)
+        except (OSError, ValueError, UnicodeDecodeError):
+            raise Halt("inconsistent", f"{name}（{script}）結束碼 {code}，卻沒有產生可讀的報告")
+        if not isinstance(rep, dict):
+            raise Halt("inconsistent", f"{name}（{script}）的報告不是物件")
+        errs, counts, gate = rep.get("errors"), rep.get("counts"), rep.get("gate")
+        shape = (isinstance(errs, list) and all(isinstance(e, dict) and isinstance(e.get("rule"), str) and e["rule"]
+                                                for e in errs)
+                 and isinstance(rep.get("warns"), list) and all(isinstance(w, dict) for w in rep["warns"])
+                 and isinstance(counts, dict) and type(counts.get("ERROR")) is int and counts["ERROR"] == len(errs))
+        if not shape:
+            raise Halt("inconsistent", f"{name}（{script}）的報告形狀不對（errors、warns、counts.ERROR）")
+        if not ((code == 0 and gate == "PASS" and not errs) or (code == 1 and gate == "FAIL" and errs)):
+            raise Halt("inconsistent", f"{name}（{script}）結束碼 {code}、gate {gate!r}、ERROR {len(errs)} 筆互相矛盾")
+        rec["signature"] = rep.get("signature")
+        self._expect(name, rep, expect)
+        return code == 0, rep
 
 
 def _errs(src, items):
@@ -729,7 +935,13 @@ def _fail(res, st, fail_class, errors, warns=(), limit=None, notes=()):
     res["errors"], res["warns"] = list(errors), list(warns)
     res["signature"] = D.signature(res["errors"])
     res["fail_class"], res["limit"] = fail_class, limit
-    notes = list(notes) + ([f"已到上限，這個階段先短暫停（{limit}）。"] if limit else [])
+    if limit and _trial_limit(st, st["stage"], limit):              # D0218 S06：照實際的轉移寫
+        last = batch_next(st, st["round"]) is None
+        notes = list(notes) + [f"已到上限（{limit}）：試跑批記下這一輪的結果，"
+                               + ("這是批次的最後一輪，批次結束、等人決定。" if last else
+                                  "接下一輪（暫停中就等暫停到期再派）。")]
+    else:
+        notes = list(notes) + ([f"已到上限，這個階段先短暫停（{limit}）。"] if limit else [])
     res["check_md"] = R.check_report_md(st["round"], st["stage"], st["attempt"], st["tries"], res["errors"], res["warns"], notes)
     return _done(res, "fail", f"{len(res['errors'])} 個必修項目")
 
@@ -796,8 +1008,11 @@ def _validate_pr(repo, pr, pr_dir, work, now, rules=None):
     seen = judged(repo)                                                  # D0046 B04、D0048 B07：同一版只判定一次
     if (str(pr["number"]), pr["head_sha"]) in seen or (str(pr["number"]), "*") in seen:
         return _done(res, "drop", "這個 PR 的這一版已經判定過（重播的事件，或被拒絕後沒有推新的 commit）：只補關 PR")
-    if rid[0] != "T" and all(_is_t_delivery(f) for f in files):           # D0067 3-3：整張 PR 都是測試輪次的交付檔
-        return _done(res, "drop", "晚到的測試（T）交付：只補關 PR，不計數、不重新喚醒")
+    # D0067 3-3、D0208 R01、D0218 S07：每個檔各自是「別的管線或別批」或「已經過去的輪次或階段」，全部都是才只關、不計數。
+    # 夾了這一次的檔、還沒到的輪次或階段、白名單以外的路徑，照下面的規則判。
+    if all(_stale_delivery(st, f) for f in files):
+        return _done(res, "drop", f"晚到的交付（別的管線、別批，或已經過去的輪次或階段）：只補關 PR，不計數、不重新喚醒："
+                                  f"{sorted(files)[:3]}")
     if status in ("stopped", "done") or stage not in ORDER:
         return _done(res, "drop", f"目前 stage={stage} status={status}，不接受交付")
     out_rel, rep_rel = paths(rid, stage)
@@ -806,13 +1021,6 @@ def _validate_pr(repo, pr, pr_dir, work, now, rules=None):
         foreign = sorted(f for f in others if not (OUT_RE.match(f) or REP_RE.match(f)))
         if foreign:
             return _done(res, "noncount", f"改到允許路徑以外的檔案：{foreign[:3]}")
-
-        def past(f):
-            m = OUT_RE.match(f) or REP_RE.match(f)
-            r, s = m.group(1), m.group(2)
-            return r[0] == rid[0] and (round_no(r), ORDER.index(s)) < (round_no(rid), ORDER.index(stage))
-        if all(past(f) for f in others) and not files & {out_rel, rep_rel}:
-            return _done(res, "drop", f"檔案屬於已經過去的輪次或階段：{sorted(others)[:3]}")
         return _done(res, "noncount", f"檔案屬於其他輪次或階段，或夾了別的檔：{sorted(others)[:3]}")
     for rel in (out_rel, rep_rel):
         ok, why = safe_file(pr_dir, rel)
@@ -825,8 +1033,17 @@ def _validate_pr(repo, pr, pr_dir, work, now, rules=None):
         if os.path.isfile(os.path.join(pr_dir, rel)):
             res["deliver"][rel] = sha256_file(os.path.join(pr_dir, rel))
     t = Tools(repo, work, rid, rules)
+    example = kind_of(rid) == "example"
     try:
-        up = [round_file(rid)]
+        if example and stage in "BC":
+            raise Halt("tool_error", f"例句管線的 {stage} 收件還沒做（第 3b 步）：這個 PR 先留著")
+        if example:
+            # 上游核對在任何會扣 A 次數的判斷（缺檔 G1／G2、回報檔、D 檢查）之前（D0218 S01）：清冊的原始位元組、
+            # 輪次檔的 kind 與身分、來源、規則版本、已收的 F；對不上就停批、PR 留著、不扣次數
+            bad = example_upstream(repo, st, rid)
+            if bad:
+                raise Halt(*bad)
+        up = [round_file(rid)] + ([st["batch"]["manifest"]] if example else [])
         if stage in "BC":
             up += [paths(rid, "A")[0], paths(rid, "A")[1]]
         if stage == "C":
@@ -844,11 +1061,16 @@ def _validate_pr(repo, pr, pr_dir, work, now, rules=None):
             if out_rel not in res["deliver"]:
                 errs.insert(0, _own("G1", f"缺輸出檔 {out_rel}"))
             sig = D.signature(errs)
+            if example:
+                _a_record(res, st, missing="report" if out_rel in res["deliver"] else "both")
             limit = {"A": "a_report_error" if st["tries"] >= MAX_TRIES else None,
                      "B": "b_fail_limit" if _at_limit(st, sig) else None,
                      "C": "c_structure_limit" if _at_limit(st, sig) else None}[stage]
             return _fail(res, st, "missing", errs, limit=limit)
-        {"A": _stage_a, "B": _stage_b, "C": _stage_c}[stage](t, res, st, repo, pr_dir, work, recs)
+        if example:
+            _stage_a_example(t, res, st, repo, pr_dir, work, recs)
+        else:
+            {"A": _stage_a, "B": _stage_b, "C": _stage_c}[stage](t, res, st, repo, pr_dir, work, recs)
     except Halt as h:
         res["halt"] = h.reason
         _done(res, "halt", h.msg)
@@ -863,6 +1085,32 @@ def _is_t_delivery(rel):
     """T 開頭輪次的交付檔或回報檔（word/T####[ABC].json、word_log/T####[ABC]_done.md）。"""
     m = OUT_RE.match(rel) or REP_RE.match(rel)
     return bool(m and m.group(1)[0] == "T")
+
+
+def _foreign_delivery(st, rel):
+    """交付檔屬於「別的管線或別批」：輪次的字母和目前不同（W 時的 T、E 時的 W／T），或目前是 E、輪次卻不在這一批裡
+    （試跑批結束換到正式批之後，晚到的 E9001；D0208 R01）。這種交付只關、不計數、不重新喚醒。"""
+    m = OUT_RE.match(rel) or REP_RE.match(rel)
+    if not m:
+        return False
+    r, rid = m.group(1), st["round"]
+    if r[0] != rid[0]:
+        return True
+    return kind_of(rid) == "example" and st.get("batch") is not None and r not in st["batch"]["rounds"]
+
+
+def _stale_delivery(st, rel):
+    """交付檔是別的管線或別批（_foreign_delivery），或屬於已經過去的輪次或階段（同一個管線；E 照批次的輪次順序）。
+    done 時目前這一輪的三個階段都算過去。不是交付檔的路徑一律 False。"""
+    m = OUT_RE.match(rel) or REP_RE.match(rel)
+    if not m:
+        return False
+    if _foreign_delivery(st, rel):
+        return True
+    r, s, rid = m.group(1), m.group(2), st["round"]
+    pos = (lambda x: st["batch"]["rounds"].index(x)) if st.get("batch") is not None else round_no
+    cur = ORDER.index(st["stage"]) if st["stage"] in ORDER else len(ORDER)
+    return (pos(r), ORDER.index(s)) < (pos(rid), cur)
 
 
 def _missing_output(res, st, out_rel, limit):
@@ -937,6 +1185,94 @@ def _stage_a(t, res, st, repo, pr_dir, work, recs):
                   "a_placeholders": {w: R.word_signature(chk["errors"], w) for w in swap}}
     res["stats"].update({"words": len(words), "warns": len(fin.get("warns") or [])})
     res["warns"] = _errs("A 檢查", fin.get("warns")) + _errs("回報檔", rpt.get("warns"))
+    return _done(res, "pass")
+
+
+def _identity_example(rep, st):
+    """例句的回報檔身分沒過時歸哪一類（D0218 S07）：身分欄位重複 → 第 2 類（不猜）；BATCH 是已知的舊批（past_batches）
+    → 第 1 類，先於 AGENT 等其他身分錯；同一個派工的舊 ATTEMPT → 第 1 類；其餘（含不認得的批次名、打錯字）第 2 類。"""
+    fc = rep.get("fail_class")
+    msg = "; ".join(str(e.get("msg", "")) for e in rep.get("errors") or [] if isinstance(e, dict))[:300]
+    f = rep.get("fields") if isinstance(rep.get("fields"), dict) else {}
+    if rep.get("identity_dups"):
+        return "noncount", msg
+    batch = str(f.get("BATCH", "")).strip()
+    if fc in ("noncompliant", "stale") and batch in st["batch"]["past_batches"]:
+        return "drop", f"已經結束的批次的交付（BATCH {batch[:40]}，現在是 {st['batch']['batch_id']}）"
+    if fc == "noncompliant":
+        return "noncount", msg
+    if fc == "stale":
+        at = str(f.get("ATTEMPT", "")).strip()
+        same = (str(f.get("ROUND", "")).strip().upper() == st["round"].upper()
+                and str(f.get("STAGE", "")).strip().upper() == st["stage"])
+        if same and re.fullmatch(r"[0-9]{1,6}", at) and int(at) < st["attempt"]:
+            return "drop", f"舊的交付（ATTEMPT {at}，現在是 {st['attempt']}）"
+        return "noncount", msg
+    return None
+
+
+def _a_record(res, st, chk=None, missing=None, report_fail=False):
+    """例句 A 這一次交付的紀錄（D0218 S04）：通過、失敗都記，總管套用時寫進 batch.log[輪次]["A"]，
+    試跑的統計（R01、R03、R12）從這裡彙總，不用換輪之後重跑舊檔推算。"""
+    c = chk or {}
+    counts = c.get("counts") or {}
+    s = c.get("stats") or {}
+    res["stats"]["a_rec"] = {
+        "attempt": st["attempt"], "try": st["tries"], "missing": missing, "report_fail": report_fail,
+        "gate": c.get("gate"), "errors": counts.get("ERROR"), "warns": counts.get("WARN"),
+        "respond": counts.get("respond"), "truncated": c.get("truncated"), "diagnosis": c.get("diagnosis"),
+        "expected_sentences": c.get("expected_sentences"), "received_sentences": c.get("received_sentences"),
+        "checked_sentences": c.get("checked_sentences"), "output_bytes": s.get("output_bytes"),
+        "lemmas_bytes": s.get("lemmas_bytes"), "by_rule": s.get("by_rule"), "model": res["stats"].get("model")}
+
+
+def _stage_a_example(t, res, st, repo, pr_dir, work, recs):
+    """例句的 A：回報檔身分 → D 檢查（de_check_example check --stage A）→ 回報檔內容。沒有正規化、前段、佔位（R03）。
+    上游核對已經在 _validate_pr 做過（D0218 S01）；這裡每一個結果都留一筆紀錄（S04）。"""
+    rid, attempt, tries = st["round"], st["attempt"], st["tries"]
+    batch = st["batch"]["batch_id"]
+    out_rel, rep_rel = paths(rid, "A")
+    out_p, rep_p = os.path.join(pr_dir, out_rel), os.path.join(pr_dir, rep_rel)
+    last = tries >= MAX_TRIES
+    rep_args = ["report", rep_p, t.round_file, "--stage", "A", "--attempt", str(attempt), f"--batch={batch}"]
+    who = {"tool": "de_example_report", "round": rid, "stage": "A", "attempt": attempt, "batch": batch}
+    ok, rep = t.call("a_identity", "de_example_report.py", "report", rep_args + ["--identity-only"], expect=who)
+    if not ok:
+        idc = _identity_example(rep, st)
+        if idc:
+            return _done(res, *idc)
+        _a_record(res, st, report_fail=True)
+        return _fail(res, st, "content", _errs("回報檔", rep.get("errors")), limit="a_report_error" if last else None)
+    res["stats"]["model"] = (rep.get("fields") or {}).get("MODEL")
+    if out_rel not in res["deliver"]:
+        _a_record(res, st, missing="output")
+        return _missing_output(res, st, out_rel, "a_file_error" if last else None)
+    ok, chk = t.call("a_check", "de_check_example.py", "echeck",
+                     ["check", out_p, t.round_file, "--stage", "A", "--attempt", str(tries),
+                      "--accepted-dir", os.path.join(repo, "word")] + _example_round_args(repo, st, rid),
+                     expect={"tool": "de_check_example", "round": rid, "stage": "A", "attempt": tries})
+    counts = chk["counts"]
+    res["stats"]["a_try"] = f"{counts['ERROR']}/{counts.get('WARN', '-')}"
+    errs, warns = _errs("A 檢查", chk.get("errors")), _errs("A 檢查", chk.get("warns"))
+    _a_record(res, st, chk)
+    if not ok:
+        return _fail(res, st, "check", errs, warns, limit="a_file_error" if last else None,
+                     notes=["例句管線不收前段、沒有佔位：A 要整份重交（D0208 R03）。"])
+    ok, rpt = t.call("a_report", "de_example_report.py", "report", rep_args, expect=who)
+    if not ok:
+        if rpt.get("fail_class") != "content":
+            raise Halt("inconsistent", f"回報檔的身分先過後不過（{rpt.get('fail_class')}）")
+        _a_record(res, st, chk, report_fail=True)
+        return _fail(res, st, "content", _errs("回報檔", rpt.get("errors")), warns + _errs("回報檔", rpt.get("warns")),
+                     limit="a_report_error" if last else None)
+    _artifact(res, pr_dir, out_rel, "pr", out_rel)                 # 例句的 A 不正規化：main 上的 A 就是交付的原檔（R04）
+    _artifact(res, pr_dir, rep_rel, "pr", rep_rel)
+    _artifact(res, work, f"word_log/{rid}A_check.md", "work", "reports/a_check.md")
+    res["ctx"] = {"a_attempt": attempt, "a_tries": tries}
+    res["stats"].update({"words": len(recs), "warns": len(chk.get("warns") or []),
+                         "sentences": chk.get("checked_sentences"),                  # 最外層（D0218 S04）
+                         "output_bytes": (chk.get("stats") or {}).get("output_bytes")})
+    res["warns"] = warns + _errs("回報檔", rpt.get("warns"))
     return _done(res, "pass")
 
 
@@ -1175,12 +1511,50 @@ def _apply_fail(tx, res, pr_dir):
     tx.job("總管", "驗證失敗", f"PR #{pr}：{n} 個必修項目，{res.get('fail_class')}，簽章 {res.get('signature')}")
     tx.act.update({"close_pr": True, "delete_branch": True,           # A5 1-b：第 2、3 類關 PR 時也刪分支
                    "comment": f"總管：驗證失敗，必修 {n} 項，詳見 {d}/check_report.md。"})
+    _log_try(tx, res, "fail")
     st["attempt"] += 1                                              # 到上限時照樣加 1：state 永遠寫「下一次要交第幾次」（2-4）
     st["tries"] += 1
-    if res.get("limit"):
+    if _trial_limit(st, stage, res.get("limit")):
+        _trial_round_failed(tx, rid, "A", res["limit"], f"{d}/check_report.md")
+    elif res.get("limit"):
         short_pause(tx, res["limit"], f"見 {d}/check_report.md")
     elif st["status"] == "waiting":
         dispatch(tx, "重作")                                        # paused 時照樣計數，但不派工（2-6）
+
+
+def _trial_limit(st, stage, limit):
+    """這個上限在試跑批裡是「記結果、接下一輪」（R01），不是短暫停。"""
+    b = st.get("batch")
+    return limit in TRIAL_A_LIMITS and stage == "A" and b is not None and b["mode"] == "trial"
+
+
+def _log_try(tx, res, verdict):
+    """例句的一次交付（扣了次數的：fail、pass）記進 batch.log[輪次][階段]（D0218 S04）。"""
+    st = tx.st
+    rec = (res.get("stats") or {}).get(f"{st['stage'].lower()}_rec")
+    if st.get("batch") is None or rec is None:
+        return
+    rec = dict(rec, verdict=verdict, fail_class=res.get("fail_class"), limit=res.get("limit"),
+               pr=res.get("pr"), head_sha=res.get("head_sha"), at=tx.now)
+    st["batch"]["log"].setdefault(st["round"], {}).setdefault(st["stage"], []).append(rec)
+
+
+def _trial_round_failed(tx, rid, stage, reason, report):
+    """試跑批的一輪到上限：記進 batch.results，不短暫停，接下一輪（一輪失敗不擋下一輪；三輪跑完停在 done，R01）。
+    暫停中收到的（D0218 S06）：照樣記結果、換輪，但暫停的原因與到期時間照舊，到期才派下一輪。
+    attempts 拆開記（S04）：last_attempt＝最後一次派工的身分（redo 之後會比交付次數大），tries＝這一次到上限用掉幾次，
+    deliveries＝這一輪 A 實際扣了次數的交付（batch.log）。"""
+    st = tx.st
+    log = st["batch"]["log"].get(rid, {}).get(stage, [])
+    st["batch"]["results"][rid] = {"outcome": "failed", "stage": stage, "reason": reason, "report": report,
+                                   "last_attempt": st["attempt"] - 1, "tries": st["tries"] - 1,
+                                   "deliveries": len(log), "truncated_any": any(x.get("truncated") for x in log),
+                                   "at": tx.now}
+    hold = st["status"] == "paused"
+    nxt = batch_next(st, rid)
+    tail = "批次的最後一輪：批次結束" if nxt is None else (f"暫停中，到期才派 {nxt}" if hold else f"接 {nxt}")
+    tx.job("總管", f"{rid} 試跑失敗", f"{stage} {reason}，見 {report}；{tail}", stage="整輪")
+    _next_or_done(tx, rid, hold=hold)
 
 
 def _a_try(rs, res):
@@ -1205,6 +1579,7 @@ def _apply_pass(tx, res, pr_dir, work):
         if a["dest"] == f"word/{rid}F.json":
             f_path = os.path.join(work, a["path"])
     tx.append("metrics/de_files.csv", R.csv_lines(rows), R.FILES_HEADER)
+    _log_try(tx, res, "pass")
     rs["attempts"][stage] = st["attempt"]
     if rs["began"].get(stage):
         rs["sec"][stage] = seconds_between(rs["began"][stage], now)
@@ -1244,16 +1619,26 @@ def _apply_pass(tx, res, pr_dir, work):
     _next_or_done(tx, rid)
 
 
-def _next_or_done(tx, rid):
-    """一輪結束之後：是 last_round 就進 done，否則換輪（先換輪、再看輪次檔、再派工）。"""
+def _next_or_done(tx, rid, hold=False):
+    """一輪結束之後：是 last_round 就進 done，否則換輪（先換輪、再看輪次檔、再派工）。
+    例句的批次照清冊的輪次順序換輪（D0218 S03）；批次做完時關掉舊的喚醒與暫停通知，開一個等人決定的通知（S06）。"""
     st = tx.st
-    if round_no(rid) >= round_no(st["last_round"]):
+    b = st.get("batch")
+    nxt = batch_next(st, rid) if b is not None else (None if round_no(rid) >= round_no(st["last_round"]) else next_round(rid))
+    if nxt is None:
         st.update({"stage": "done", "status": "done", "stage_started_at": None, "deadline_at": None,
                    "pause_reason": None, "paused_until": None, "held_pr": None, "last_failure_report": None,
                    "last_error_signature": None, "last_fail_class": None})
         tx.job("總管", "全部完成", f"做到 {st['last_round']}", stage="整輪", rid=rid)
+        if b is not None:
+            tx.act["close_wake_issues"] = True
+            summary = "、".join(f"{r} {b['results'][r]['outcome']}" for r in b["rounds"])
+            notify(tx, f"[批次結束] {b['batch_id']}：等人決定",
+                   f"## 批次 {b['batch_id']}（{b['mode']}）做完\n- 各輪結果：{summary}\n- 細節在 state.json 的 batch.results、batch.log\n\n"
+                   "## 下一步\n看各輪的結果決定要不要採用、要不要調整（D0208 R01：三輪跑完停在決策點等人）。"
+                   "這一批不能再 continue；下一批用 switch-batch。\n")
     else:
-        enter_round(tx, next_round(rid))
+        enter_round(tx, nxt, hold=hold)
 
 
 def _finish_a_only(tx, rid, now):
@@ -1291,9 +1676,12 @@ def b1_running(repo):
     return not isinstance(prog, dict) or prog.get("phase") != "finished"
 
 
-def human_action(repo, now, action, stage=None, last_round=None, note="", actions_path=None, b1=False):
-    """continue［last_round］、redo stage（2-5）。回傳 actions。
+def human_action(repo, now, action, stage=None, last_round=None, note="", actions_path=None, b1=False,
+                 batch_id=None, source_commit=None, work=None):
+    """continue［last_round］、redo stage（2-5）、switch-batch（例句管線換批，D0208 R01）。回傳 actions。
     b1：B1 測試指揮程式自己呼叫（命令列不會設）。B1 測試進行中，--last-round 只有它能指定：切批由它負責（D0075 B02）。"""
+    if action == "switch-batch":
+        return switch_batch(repo, now, batch_id, source_commit, work, note, actions_path)
     tx = Tx(repo, now)
     st = tx.st
     if action == "continue" and last_round is not None and not b1 and b1_running(repo):
@@ -1307,14 +1695,20 @@ def human_action(repo, now, action, stage=None, last_round=None, note="", action
                 raise Fatal(f"--last-round 格式不對，或字母和目前的輪次不同：{last_round!r}")
             if round_no(last_round) < round_no(st["round"]):
                 raise Fatal(f"--last-round 不能小於目前的輪次 {st['round']}")
+            if st.get("batch") is not None and last_round != st["batch"]["rounds"][-1]:
+                raise Fatal(f"例句的批次 {st['batch']['batch_id']} 終點固定是 {st['batch']['rounds'][-1]}，不能改成 {last_round}"
+                            "（D0218 S03：試跑三輪都要有結果才結批；要提早停就讓它停在 stopped）")
             bad = round_problem(repo, last_round)
             if bad:
                 raise Fatal(f"--last-round 的輪次檔不能用：{bad}")
             st["last_round"] = last_round
         was = st["status"]
         if was == "done":
+            if st.get("batch") is not None:
+                raise Fatal(f"例句的批次 {st['batch']['batch_id']} 已經做完：下一批用 switch-batch")
             if round_no(st["last_round"]) <= round_no(st["round"]):
-                raise Fatal("已全部完成；要往下做請帶比目前大的 --last-round")
+                raise Fatal("已全部完成；要往下做請帶比目前大的 --last-round"
+                            + ("（例句的批次做完了：下一批用 switch-batch）" if st.get("batch") is not None else ""))
             start_stage(st, "A", now, new_round=next_round(st["round"]))
         rid = st["round"]
         st["pause_level"] = 0
@@ -1323,9 +1717,9 @@ def human_action(repo, now, action, stage=None, last_round=None, note="", action
             st["round_stats"]["started_at"] = now
         tx.job("人工", "人工動作", f"continue（原狀態 {was}）{note}".strip())
         tx.summary = f"{rid}-{st['stage']} continue"
-        bad = round_problem(repo, rid)
+        bad = dispatch_problem(repo, st, rid)
         if bad:
-            stop(tx, "no_round_file", bad)                              # 補上（或修好）輪次檔再 continue（2-2）
+            stop(tx, *bad)                                              # 補上（或修好）輪次檔再 continue（2-2）
             return tx.commit(actions_path)
         held, st["held_pr"] = st.get("held_pr"), None
         if held is not None:                                            # 留著的 PR 重新驗證；PR 已關就照 wake 恢復（3-6）
@@ -1339,6 +1733,8 @@ def human_action(repo, now, action, stage=None, last_round=None, note="", action
             raise Fatal("已全部完成，不能 redo")
         if ORDER.index(stage) > ORDER.index(st["stage"]):
             raise Fatal(f"redo 只能指目前或更前面的階段（現在是 {st['stage']}）")
+        if st.get("batch") is not None and not st["round_ctx"].get("max_attempt"):
+            raise Fatal(f"例句的 {st['round']} 還沒派過工（換批之後）：用 continue 開跑（D0218 S03）")
         rid, rs = st["round"], st["round_stats"]
         rb, n = f"attempts/{rid}-rollback-{stamp(now)}", 1
         while os.path.lexists(os.path.join(repo, rb)):                 # 同一個時間 redo 兩次：不蓋掉上一次搬走的檔
@@ -1368,9 +1764,9 @@ def human_action(repo, now, action, stage=None, last_round=None, note="", action
             tx.append(PRS_FILE, R.csv_lines([[rid, stage, held, "*", "void", now]]), PRS_HEADER)
         tx.job("人工", "人工動作", f"redo {stage}；清出 {moved} 個檔案到 {rb} {note}".strip())
         tx.summary = f"{rid}-{stage} redo"
-        bad = round_problem(repo, rid)
+        bad = dispatch_problem(repo, st, rid)
         if bad:
-            stop(tx, "no_round_file", bad)
+            stop(tx, *bad)
         else:
             dispatch(tx, "重作")                                       # 每日上限照常檢查；一輪的次數已歸零
         return tx.commit(actions_path)
@@ -1390,6 +1786,76 @@ def human_action(repo, now, action, stage=None, last_round=None, note="", action
     raise Fatal(f"不認得的人工動作：{action!r}")
 
 
+def switch_batch(repo, now, batch_id, source_commit, work, note="", actions_path=None):
+    """換到例句管線的一批（D0208 R01）。目前只做試跑批（trial：E9001～E9003）。
+    條件：state.json 是 done（單字管線做完，或上一批試跑做完——後者要等正式批的切法，現在拒絕）、B1 不在進行中、
+    三份例句的 prompt 都在、這一批要寫的檔都還不存在。
+    做法：在 work 裡跑 de_example_chunk.py trial --source-commit（產生並自我核對），再 --verify 重切比一次；
+    把四個檔寫進 word/（和 state.json 同一次提交），state 換成這一批的第一輪、A、stopped，記批次。之後用 continue 開跑。"""
+    tx = Tx(repo, now)
+    st = tx.st
+    if b1_running(repo):
+        raise Fatal("B1 測試進行中，不能換批")
+    if st["status"] != "done":
+        raise Fatal(f"switch-batch 只能在 done 時用（現在是 {st['round']} {st['stage']} {st['status']}）")
+    if st.get("batch") is not None:
+        raise Fatal(f"批次 {st['batch']['batch_id']} 已經做完；下一批（正式批）的切法還沒做（試跑之後再加）")
+    if st["round"][0] != "W":                                          # R01：第一批只能從單字管線做完（W/done）開（D0218 S02）
+        raise Fatal(f"第一批只能從單字管線做完的 W/done 換（現在是 {st['round']} {st['status']}）")
+    if not isinstance(batch_id, str) or not BATCH_ID_RE.fullmatch(batch_id):
+        raise Fatal(f"--batch-id 格式不對：{batch_id!r}")
+    if not isinstance(source_commit, str) or not HEX40.fullmatch(source_commit):
+        raise Fatal(f"--source-commit 要是 40 碼小寫十六進位（main 的提交）：{source_commit!r}")
+    if not work:
+        raise Fatal("switch-batch 要給 --work（暫存資料夾）")
+    miss = [p for p in EXAMPLE_PROMPTS if not os.path.isfile(os.path.join(repo, p))]
+    if miss:
+        raise Fatal(f"例句的 prompt 還不在 main 上（第 4 步之前不能開跑）：{miss}")
+    out = os.path.join(work, f"batch-{batch_id}")
+    if os.path.lexists(out):
+        raise Fatal(f"暫存資料夾已經有這一批的產物：{out}")
+    os.makedirs(work, exist_ok=True)
+    base = ["trial", "--repo", repo, "--out-dir", out, f"--batch-id={batch_id}", f"--source-commit={source_commit}"]
+    code, err = run_tool("de_example_chunk.py", base)
+    if code != 0:
+        raise Fatal(f"切輪失敗（de_example_chunk.py 結束碼 {code}）：{err}")
+    code, err = run_tool("de_example_chunk.py", base + ["--verify"])
+    if code != 0:
+        raise Fatal(f"重切核對失敗（de_example_chunk.py --verify 結束碼 {code}）：{err}")
+    names = sorted(os.listdir(out))
+    man_name = f"manifest_{batch_id}.json"
+    if man_name not in names:
+        raise Fatal(f"切輪程式沒有產生清冊 {man_name}")
+    man_raw = read_bytes(os.path.join(out, man_name))
+    man = R.load_json(os.path.join(out, man_name))
+    rounds = [r["round"] for r in man["rounds"]]
+    want = sorted([f"{r}.json" for r in rounds] + [man_name])
+    if names != want:
+        raise Fatal(f"切輪程式的產物和清冊不一致：{names}")
+    for n in names:
+        if os.path.lexists(os.path.join(repo, "word", n)):
+            raise Fatal(f"word/{n} 已經存在，不覆蓋")
+    for n in names:
+        data = read_bytes(os.path.join(out, n))
+        tx.write(f"word/{n}", data, sha256_bytes(data))
+    prev = {k: st[k] for k in ("round", "last_round", "stage", "status", "last_ok_round")}
+    st.update({"round": rounds[0], "last_round": rounds[-1], "stage": "A", "status": "stopped", "attempt": 1, "tries": 1,
+               "noncount_streak": 0, "timeouts": 0, "last_failure_report": None, "last_error_signature": None,
+               "last_fail_class": None, "stage_started_at": None, "deadline_at": None, "pause_level": 2,
+               "pause_reason": None, "paused_until": None, "held_pr": None, "round_ctx": {"max_attempt": {}},
+               "round_stats": new_round_stats(now), "last_ok_round": None})
+    st["batch"] = {"batch_id": batch_id, "kind": "example", "mode": man["mode"], "rounds": rounds,
+                   "manifest": f"word/{man_name}", "manifest_sha256": sha256_bytes(man_raw), "source_commit": source_commit,
+                   "python": ".".join(map(str, sys.version_info[:3])), "chunker_version": man["chunker"]["version"],
+                   "rules_version": man["rules_version"], "switched_at": now, "prev": prev, "past_batches": [],
+                   "results": {}, "log": {}}
+    note = re.sub(r"\s+", " ", note or "").strip()
+    tx.job("人工", "換批", f"{batch_id}（{man['mode']}）：{rounds[0]}～{rounds[-1]}，清冊 sha256 {st['batch']['manifest_sha256'][:12]}，"
+                         f"來源 {source_commit[:12]}；用 continue 開跑 {note}".strip())
+    tx.summary = f"換批 {batch_id}：{rounds[0]}～{rounds[-1]}"
+    return tx.commit(actions_path)
+
+
 def record_issue(repo, now, number):
     tx = Tx(repo, now)
     tx.st["open_issue"] = number
@@ -1404,6 +1870,8 @@ def init_state(repo, now, rid, last_round):
     for x in (rid, last_round):
         if not ROUND_RE.match(x or ""):
             raise Fatal(f"輪次格式不對：{x!r}")
+    if kind_of(rid) == "example":                                      # 例句的輪次只能由 switch-batch 進（D0218 S03）
+        raise Fatal("init 只給單字管線（W／T）用；例句的批次用 switch-batch")
     if rid[0] != last_round[0] or round_no(last_round) < round_no(rid):
         raise Fatal("--last-round 要和 --round 同字母，而且不能比較小")
     _dt(now)
@@ -1426,10 +1894,13 @@ def _main(argv):
     p.add_argument("--rules")
     p = sub.add_parser("human-action")
     common(p)
-    p.add_argument("--action", required=True, choices=["continue", "redo", "skip"])
+    p.add_argument("--action", required=True, choices=["continue", "redo", "skip", "switch-batch"])
     p.add_argument("--stage")
     p.add_argument("--last-round")
     p.add_argument("--note")
+    p.add_argument("--batch-id")
+    p.add_argument("--source-commit")
+    p.add_argument("--work")
     p.add_argument("--actions", required=True)
     p = sub.add_parser("record-issue")
     common(p)
@@ -1444,7 +1915,8 @@ def _main(argv):
         print(f"verdict={res['verdict']}", *res["reasons"][:3])
         print("actions:", {k: bool(v) for k, v in act.items() if v})
     elif a.cmd == "human-action":
-        act = human_action(a.repo, a.now, a.action, a.stage, a.last_round, a.note, a.actions)
+        act = human_action(a.repo, a.now, a.action, a.stage, a.last_round, a.note, a.actions,
+                           batch_id=a.batch_id, source_commit=a.source_commit, work=a.work)
         print("ok", a.action)
     elif a.cmd == "record-issue":
         record_issue(a.repo, a.now, a.number)

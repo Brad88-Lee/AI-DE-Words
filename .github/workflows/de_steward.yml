@@ -1,4 +1,4 @@
-# 德語版總管（A5 第 ③ 段，規格 AI-TALK D0097）：PR 事件、手動表單、每小時時鐘，全部走 scripts/de_event.py。
+# 德語版總管（A5 第 ③ 段，規格 D0097）：PR 事件、手動表單、每小時時鐘，全部走 scripts/de_event.py。
 # 判斷都在 scripts/ 裡；這個 workflow 只做：檢出 main（用完整名稱 refs/heads/main：同名標籤不會取代分支）、裝套件、呼叫 de_event.py、
 # 失敗時開 Issue。手動觸發只接受 main（Run workflow 的分支選 main）。
 # A6 第 ① 段（2026-12-04）在真的 GitHub 上跑過 PR 事件、手動表單、時鐘（AI 的交付由人開 PR 模擬）；第 ② 段（2026-12-06～09）用 AI 的真交付跑過三輪（誰怎麼被叫起來見 docs/de_pipeline.md「A6 第 ② 段的實測結果」）。
@@ -20,11 +20,12 @@ on:
       action:
         description: >-
           動作。continue＝同階段重派／解除暫停；redo＝重作（要填 stage）；process-pr、process-pr-auto＝重新處理一個 PR
-          （要填 pr；auto 還要填完整 40 碼 sha）；tick＝跑一次時鐘；b1-start、b1-advance＝B1 測試。
+          （要填 pr；auto 還要填完整 40 碼 sha）；tick＝跑一次時鐘；b1-start、b1-advance＝B1 測試；
+          switch-batch＝換到例句管線的一批（要填 batch，只在 done 時可用；換完用 continue 開跑）。
           B1 測試期間不要用 redo，continue 不要填 last_round。
         type: choice
         required: true
-        options: [continue, redo, process-pr, process-pr-auto, tick, b1-start, b1-advance]
+        options: [continue, redo, process-pr, process-pr-auto, tick, b1-start, b1-advance, switch-batch]
       stage:
         description: redo 用：從哪個階段重來（A、B、C）
         type: string
@@ -65,6 +66,11 @@ on:
         type: boolean
         required: false
         default: false
+      batch:
+        description: switch-batch 用：批次名（例如 trial1）
+        type: string
+        required: false
+        default: ''
 
 permissions:
   contents: write
@@ -113,6 +119,7 @@ jobs:
           IN_SHA: ${{ inputs.sha }}
           IN_FINALISTS: ${{ inputs.finalists }}
           IN_RESUME: ${{ inputs.resume }}
+          IN_BATCH: ${{ inputs.batch }}
         run: |
           set -euo pipefail
           TMP="$RUNNER_TEMP/de-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
@@ -128,6 +135,7 @@ jobs:
               if [ -n "$IN_PR" ]; then args+=("--pr=$IN_PR"); fi
               if [ -n "$IN_HOP" ]; then args+=("--hop=$IN_HOP"); fi
               if [ -n "$IN_SHA" ]; then args+=("--sha=$IN_SHA"); fi
+              if [ -n "$IN_BATCH" ]; then args+=("--batch=$IN_BATCH"); fi
               if [ "$IN_ACTION" = b1-advance ]; then
                 if [ -n "$IN_FINALISTS" ]; then args+=("--finalists=$IN_FINALISTS"); fi
                 if [ "$IN_RESUME" = true ]; then args+=(--resume); fi

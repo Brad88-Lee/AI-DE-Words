@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""A5 第 ③ 段的測試（AI-TALK D0097）：scripts/de_event.py（各種事件的串接）、兩個 workflow 與腳本對得上、
+"""A5 第 ③ 段的測試（D0097）：scripts/de_event.py（各種事件的串接）、兩個 workflow 與腳本對得上、
 這一段順手改的三支（第 2、3 類刪分支、pr-gate 與看門狗只看目標分支是 main 的 PR、帶預期版本刪分支）。
 真的 git（本機空遠端）＋假的 gh；沒有在 GitHub 上跑（A6）。執行：python3 -I -m unittest discover -s tests"""
 import json
@@ -213,6 +213,56 @@ class OtherEvents(Base):
         rc, _, err = self.ev("redo")                             # redo 要 stage
         self.assertEqual(rc, 2)
         self.assertNotIn("Traceback", err)
+
+    def test_switch_batch_end_to_end(self):
+        """例句管線的換批（D0208 R01）：de_event 帶 main 的 HEAD 當來源提交、--work 在 --tmp 底下；de_finish 推上 main。"""
+        env = self.env
+        rc, _, err = self.ev("switch-batch")                     # 沒填 batch
+        self.assertEqual(rc, 2)
+        self.assertNotIn("Traceback", err)
+        rc, _, err = self.ev("switch-batch", "--batch=trial1")   # 不是 done
+        self.assertEqual(rc, 2)
+        self.assertNotIn("Traceback", err)
+        for rel in ("final/de_final.json", "final/de_final_report.md", "de_word_index.json"):
+            os.makedirs(os.path.dirname(os.path.join(env.repo, rel)) or env.repo, exist_ok=True)
+            shutil.copy(os.path.join(ROOT, rel), os.path.join(env.repo, rel))
+        for rel in S.EXAMPLE_PROMPTS:
+            os.makedirs(os.path.dirname(os.path.join(env.repo, rel)), exist_ok=True)
+            with open(os.path.join(env.repo, rel), "w", encoding="utf-8") as f:
+                f.write("# 佔位\n")
+        st = env.state()
+        st.update(stage="done", status="done")
+        S.jsave(os.path.join(env.repo, "state.json"), st)
+        env.g(env.repo, "add", "-A")
+        env.g(env.repo, "commit", "-q", "-m", "成品與 prompt")
+        env.g(env.repo, "push", "-q", "origin", "HEAD:refs/heads/main")
+        rc, _, err = self.ev("switch-batch", "--batch=trial1")   # T/done：第一批只從 W/done 換（D0218 S02）
+        self.assertEqual(rc, 2)
+        st.update(round="W0056", last_round="W0056")
+        S.jsave(os.path.join(env.repo, "state.json"), st)
+        env.g(env.repo, "commit", "-q", "-am", "單字管線做完")
+        env.g(env.repo, "push", "-q", "origin", "HEAD:refs/heads/main")
+        head = env.g(env.repo, "rev-parse", "HEAD").strip()
+        n = env.open_plain_pr({"word/W0056C.json": "{}\n"}, branch="claude/W0056-C")   # 還開著的交付 PR：先結清
+        plain = env.open_plain_pr({"docs/y.md": "y\n"}, branch="dev/y")                # 普通的維護 PR 不擋
+        rc, out, err = self.ev("switch-batch", "--batch=trial1")
+        self.assertEqual(rc, 2)
+        self.assertIn(f"#{n}", out + err)
+        self.assertNotIn(f"#{plain}", out + err)
+        self.assertEqual(env.state()["round"], "W0056")
+        self.fake.edit(lambda gh: gh["prs"][str(n)].update(state="closed"))
+        self.fake.fail("pulls", times=10)                                # 查不到：也不換
+        rc, out, err = self.ev("switch-batch", "--batch=trial1")
+        self.assertEqual(rc, 2)
+        self.fake.set(fail=[])
+        rc, out, err = self.ev("switch-batch", "--batch=trial1")
+        self.assertEqual(rc, 0, out + err)
+        env.fresh()
+        st = env.state()
+        self.assertEqual((st["round"], st["stage"], st["status"]), ("E9001", "A", "stopped"))
+        self.assertEqual(st["batch"]["source_commit"], head)
+        for r in ("E9001", "E9002", "E9003"):
+            self.assertTrue(os.path.isfile(os.path.join(env.repo, "word", f"{r}.json")), r)
 
     def test_no_state_json_pr_and_schedule_end_quietly_manual_does_not(self):
         env = self.env
@@ -639,7 +689,8 @@ class Workflows(unittest.TestCase):
 
     def test_steward_form_matches_what_the_scripts_send_and_de_event_accepts(self):
         inputs = self.st["on"]["workflow_dispatch"]["inputs"]
-        self.assertEqual(set(inputs), {"action", "stage", "last_round", "note", "pr", "hop", "sha", "finalists", "resume"})
+        self.assertEqual(set(inputs), {"action", "stage", "last_round", "note", "pr", "hop", "sha", "finalists", "resume",
+                                       "batch"})                   # batch：例句管線的 switch-batch（D0208 R01）
         self.assertLessEqual(len(inputs), 25)
         self.assertTrue(inputs["action"]["required"])
         self.assertEqual([k for k, v in inputs.items() if v.get("required")], ["action"])
@@ -659,7 +710,7 @@ class Workflows(unittest.TestCase):
         lines = [ln for ln in self.st_text.splitlines() if "args=" in ln or "args+=" in ln]
         used = set(re.findall(r"--[a-z][a-z-]+", " ".join(lines)))
         self.assertTrue({"--action", "--source", "--pr", "--sha", "--hop", "--stage", "--last-round", "--note",
-                         "--finalists", "--resume", "--tmp"} <= used | {"--tmp"})
+                         "--finalists", "--resume", "--batch", "--tmp"} <= used | {"--tmp"})
         self.assertTrue(used <= known, used - known)
         self.assertIn("--tmp", self.st_text)
         wd_known = {"--stage", "--round", "--attempt", "--report", "--repo", "--gh-repo"}

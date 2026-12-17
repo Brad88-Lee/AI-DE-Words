@@ -2000,7 +2000,8 @@ class RandomEvents(unittest.TestCase):
 
     def check_step(self, e, ev, act, before, seen, tag):
         st = S.load_state(e.repo)                                       # 讀得回來、欄位齊全、值合法（load_state 會驗）
-        self.assertEqual(sorted(st), sorted(S.STATE_KEYS), tag)
+        self.assertEqual(sorted(st), sorted(S.STATE_KEYS + S.OPTIONAL_STATE_KEYS), tag)
+        self.assertNotIn("batch", S.R.load_json(os.path.join(e.repo, "state.json")), tag)   # 單字管線不寫 batch
         self.assertIn(st["pause_level"], (0, 1, 2), tag)
         self.assertIn(st["status"], ("waiting", "paused", "stopped", "done"), tag)
         if act is not None:
