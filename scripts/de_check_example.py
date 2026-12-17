@@ -5,13 +5,15 @@
   python3 -I de_check_example.py check <輸出.json> <輪次檔.json> --stage A|P|F [--attempt N]
           [--rules de_check_rules_example.json] [--accepted-dir word/] [--lexicon final/de_final.json]
           [--json 結果.json] [--out 報告.md]
-  python3 -I de_check_example.py round <輪次檔.json>        只驗輪次檔的格式，印摘要
+  python3 -I de_check_example.py round <輪次檔.json> [--final final/de_final.json --index de_word_index.json] [--manifest 清冊.json]
+          驗輪次檔的格式；給了來源與清冊再重算核對（順序、zh、指紋、涵蓋、輪次身分），印摘要
   python3 -I de_check_example.py norm <句子> [更多句子…]      印正規化結果與 sha256（和私有端的比對程式核對向量用）
 
 check：照 de_check_rules_example.json 的等級檢查。--accepted-dir 給了才做跨輪重複（E6c）：讀資料夾裡
        全部 E####F.json，略過目前這一輪；--lexicon 給了才統計 lemmas 的 w 不在字表的筆數（只統計，不報）。
-結束碼：check — 0＝通過（P 階段一律 0）、1＝有 ERROR；round — 0＝格式對；三個指令都是 2＝用法或環境錯誤
-        （缺檔、輪次檔格式錯、已收的 F 讀不了）。
+結束碼：check — 0＝通過（P 階段一律 0）、1＝有 ERROR；round — 0＝格式對（給了來源、清冊時也都對得上）、
+        1＝和來源或清冊對不上（逐處列出）；三個指令都是 2＝用法或環境錯誤（缺檔、輪次檔或清冊格式錯、
+        輪次檔記的規則版本和規則檔不同、已收的 F 讀不了）。
 
 規格：D0206（草稿）＋ D0208 第三節（衝突以 D0208 為準）：
   R03 交不出、截斷＝這一次 A 失敗（不收前段、沒有佔位）；R04 目標字定位；R07 不重複；
@@ -29,6 +31,7 @@ import unicodedata
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import de_check_word as W      # noqa: E402  通用工具
+import de_example_src as S     # noqa: E402  輪次檔的外層欄位、來源與清冊的核對（第 2 步）
 import de_taiwan_terms         # noqa: E402
 from de_schema import POS      # noqa: E402
 
@@ -419,21 +422,37 @@ def _clean(s):
     return isinstance(s, str) and s != "" and s == s.strip() and unicodedata.is_normalized("NFC", s)
 
 
-def validate_round(rnd):
-    """輪次檔是程式產生的；格式不對就是環境錯誤（Fatal，結束碼 2）。只驗這個檢查程式會用到的欄位；
-    版本、來源雜湊、指紋、槽位清冊由第 2 步加（D0210 R05）。目前只收完整輪：義項 i 從 0 連續到最後一個。"""
+ROUND_KEYS = ("schema_version", "round", "kind", "mode", "batch_id", "chunker", "rules_version", "norm_version", "fp_version",
+              "source", "slots_sha256", "count", "lengths", "words")
+WORD_KEYS = {"seq", "word", "level", "senses"}
+
+
+def validate_round(rnd, rules_version=None):
+    """輪次檔是程式產生的（de_example_chunk.py）；格式不對就是環境錯誤（Fatal，結束碼 2）。
+    第 2 步加的外層欄位（D0211 第二節）：schema_version、mode（目前只收 full＝完整輪）、batch_id、chunker、rules_version、
+    norm_version、fp_version、source（成品與索引的 sha256、git blob、提交）、slots_sha256；每個字的 seq；每個義項的 fp。
+    這裡只驗格式；和來源、清冊的核對在 de_example_src.verify_round（round 指令給 --final／--manifest 時做）。
+    rules_version 給了（check 指令）就要等於輪次檔記的版本（規則改過要重切，D0208 R05）。"""
     def bad(msg):
         raise Fatal(f"輪次檔格式不對：{msg}")
     try:
         if not isinstance(rnd, dict):
             bad("最外層不是物件")
-        for k in ("round", "kind", "count", "lengths", "words"):
+        for k in ROUND_KEYS:
             if k not in rnd:
                 bad(f"缺 {k}")
+        extra = sorted(set(rnd) - set(ROUND_KEYS))
+        if extra:
+            bad(f"多了不認得的鍵：{'、'.join(extra)}")
         if not isinstance(rnd["round"], str) or not ROUND_NAME.fullmatch(rnd["round"]):
             bad(f"round 不是 E 加 4 個 ASCII 數字：{rnd['round']!r}")
         if rnd["kind"] != "example":
             bad(f"kind 不是 example：{rnd['kind']!r}（前綴 E 與 kind 不一致就停下，D0208 R02）")
+        if rnd["mode"] not in S.MODES:
+            bad(f"mode 要是 {'、'.join(S.MODES)} 之一（補句輪還沒做）：{rnd['mode']!r}")
+        S.check_versions(rnd, "輪次檔", NORM_VERSION, rules_version)
+        if not isinstance(rnd["slots_sha256"], str) or not S.HEX64.fullmatch(rnd["slots_sha256"]):
+            bad("slots_sha256 要是 64 個小寫十六進位字元")
         lengths = rnd["lengths"]
         if not isinstance(lengths, dict) or set(lengths) != set(CEFR):
             bad("lengths 要剛好有 A1、A2、B1 三個級別")
@@ -455,19 +474,25 @@ def validate_round(rnd):
             if not isinstance(r, dict) or not _clean(r.get("word")):
                 bad(f"words[{j}] 不是物件，或 word 不是乾淨的字串（非空、NFC、頭尾無空白）")
             w = r["word"]
+            if set(r) != WORD_KEYS:
+                bad(f"{w} 的鍵要剛好是 seq、word、level、senses")
             if w in seen:
                 bad(f"word 重複：{w}")
             seen.add(w)
             if not isinstance(r.get("level"), str) or r["level"] not in CEFR:
                 bad(f"{w} 的 level 要是 A1、A2、B1 之一：{r.get('level')!r}")
-            if "seq" in r and not _is_int(r["seq"]):
-                bad(f"{w} 的 seq 要是整數")
+            if not _is_int(r["seq"]) or r["seq"] < 1:
+                bad(f"{w} 的 seq 要是正整數（成品裡的位置）")
             ss = r.get("senses")
             if not isinstance(ss, list) or not ss:
                 bad(f"{w} 的 senses 不是非空陣列")
             for k, s in enumerate(ss):
                 if not isinstance(s, dict) or not _is_int(s.get("i")) or not _is_int(s.get("n")):
                     bad(f"{w} 的義項要有整數 i、n")
+                if not isinstance(s.get("fp"), str) or not S.HEX64.fullmatch(s["fp"]):
+                    bad(f"{w} 義項 {k} 的 fp 要是 64 個小寫十六進位字元")
+                if any(key in s for key in S.SKIP_SENSE_KEYS):
+                    bad(f"{w} 義項 {k} 不帶 parts、parts_form（D0206 2-1）")
                 if s["i"] != k:
                     bad(f"{w} 的義項 i 要從 0 連續編號（完整輪），第 {k} 個是 {s['i']}")
                 zh = s.get("zh")
@@ -482,8 +507,9 @@ def validate_round(rnd):
                         bad(f"{w} 義項 {k} 的 sep 要是這個字開頭的一個字：{s['sep']!r}")
                 if "refl" in s and s["refl"] not in ("akk", "dat"):
                     bad(f"{w} 義項 {k} 的 refl 要是 akk 或 dat：{s['refl']!r}")
-                if "forms" in s and not (isinstance(s["forms"], dict) and all(isinstance(v, str) for v in s["forms"].values())):
-                    bad(f"{w} 義項 {k} 的 forms 要是字串值的物件")
+                if "forms" in s and not (isinstance(s["forms"], dict) and set(s["forms"]) == {"pres3", "pret", "perf"}
+                                         and all(v is None or isinstance(v, str) for v in s["forms"].values())):
+                    bad(f"{w} 義項 {k} 的 forms 要剛好有 pres3、pret、perf，值是字串或 null（möchten 的 pret、perf 是 null）")
                 for key in ("plural", "comp", "sup", "gen", "fem", "fem_plural"):
                     if key in s and s[key] is not None and not isinstance(s[key], str):
                         bad(f"{w} 義項 {k} 的 {key} 要是字串")
@@ -957,8 +983,12 @@ def main(argv=None):
     c.add_argument("--lexicon")
     c.add_argument("--json", dest="jsonout")
     c.add_argument("--out")
-    r = sub.add_parser("round", help="只驗輪次檔的格式")
+    r = sub.add_parser("round", help="驗輪次檔的格式；給了 --final／--manifest 再和來源、清冊核對")
     r.add_argument("round")
+    r.add_argument("--final", help="成品 final/de_final.json（要和 --index 一起給）")
+    r.add_argument("--index", help="索引檔 de_word_index.json")
+    r.add_argument("--manifest", help="這一批的槽位清冊")
+    r.add_argument("--rules", default=os.path.join(HERE, "de_check_rules_example.json"))
     n = sub.add_parser("norm", help="印正規化結果與 sha256")
     n.add_argument("text", nargs="+")
     args = ap.parse_args(argv)
@@ -970,15 +1000,29 @@ def main(argv=None):
             for t in args.text:
                 print(json.dumps({"text": t, "norm": normalize(t), "sha256": norm_sha(t), "words": count_words(t)}, ensure_ascii=False))
             return 0
-        rnd = validate_round(W.read_json(args.round, "輪次檔"))
+        rules = Rules(args.rules)
+        rnd = validate_round(W.read_json(args.round, "輪次檔"), rules.version)
         if args.cmd == "round":
+            if (args.final is None) != (args.index is None):
+                raise Fatal("--final 與 --index 要一起給")
+            src = S.Source.from_paths(args.final, args.index) if args.final else None
+            man = S.check_manifest(W.read_json(args.manifest, "清冊"), NORM_VERSION, rules.version) if args.manifest else None
+            with open(args.round, "rb") as f:
+                raw = f.read()
+            try:
+                done = S.verify_round(rnd, raw, src, man)
+            except S.Mismatch as e:
+                print(f"[de_check_example] {rnd['round']} 和來源或清冊對不上（{len(e.msgs)} 處）：", file=sys.stderr)
+                for m in e.msgs:
+                    print(f"- {m}", file=sys.stderr)
+                return 1
             ss = [s for w in rnd["words"] for s in w["senses"]]
             lv = {}
             for w in rnd["words"]:
                 lv[w["level"]] = lv.get(w["level"], 0) + 1
-            print(f"{rnd['round']}：{len(rnd['words'])} 字、{len(ss)} 義項、{sum(s['n'] for s in ss)} 句；級別 {lv}")
+            print(f"{rnd['round']}（批次 {rnd['batch_id']}）：{len(rnd['words'])} 字、{len(ss)} 義項、{sum(s['n'] for s in ss)} 句；級別 {lv}"
+                  + (f"；已核對：{'、'.join(done)}" if done else "；只驗了格式（沒給 --final／--manifest）"))
             return 0
-        rules = Rules(args.rules)
         raw_data, raw_error = read_strict_array(args.output, "輸出檔")
         entries, bad, meta = W.load_output(args.output)
         accepted, acc_info = load_accepted(args.accepted_dir, rnd["round"]) if args.accepted_dir else (None, None)
