@@ -236,7 +236,25 @@ class OtherEvents(Base):
         env.g(env.repo, "add", "-A")
         env.g(env.repo, "commit", "-q", "-m", "成品與 prompt")
         env.g(env.repo, "push", "-q", "origin", "HEAD:refs/heads/main")
+        rc, _, err = self.ev("switch-batch", "--batch=trial1")   # T/done：第一批只從 W/done 換（D0218 S02）
+        self.assertEqual(rc, 2)
+        st.update(round="W0056", last_round="W0056")
+        S.jsave(os.path.join(env.repo, "state.json"), st)
+        env.g(env.repo, "commit", "-q", "-am", "單字管線做完")
+        env.g(env.repo, "push", "-q", "origin", "HEAD:refs/heads/main")
         head = env.g(env.repo, "rev-parse", "HEAD").strip()
+        n = env.open_plain_pr({"word/W0056C.json": "{}\n"}, branch="claude/W0056-C")   # 還開著的交付 PR：先結清
+        plain = env.open_plain_pr({"docs/y.md": "y\n"}, branch="dev/y")                # 普通的維護 PR 不擋
+        rc, out, err = self.ev("switch-batch", "--batch=trial1")
+        self.assertEqual(rc, 2)
+        self.assertIn(f"#{n}", out + err)
+        self.assertNotIn(f"#{plain}", out + err)
+        self.assertEqual(env.state()["round"], "W0056")
+        self.fake.edit(lambda gh: gh["prs"][str(n)].update(state="closed"))
+        self.fake.fail("pulls", times=10)                                # 查不到：也不換
+        rc, out, err = self.ev("switch-batch", "--batch=trial1")
+        self.assertEqual(rc, 2)
+        self.fake.set(fail=[])
         rc, out, err = self.ev("switch-batch", "--batch=trial1")
         self.assertEqual(rc, 0, out + err)
         env.fresh()

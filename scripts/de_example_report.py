@@ -6,11 +6,14 @@
           [--identity-only] [--json 結果.json] [--out 報告.md]
 
 回報檔的格式（和單字管線同一個檔頭寫法，見 de_validate.parse_report）：檔頭到第一條 --- 為止，每行 KEY: 值。
-  必有：AGENT（A、C 是 claude，B 是 codex）、ROUND、STAGE、ATTEMPT、BATCH（這一批的 batch_id）、GATE-<階段>（PASS 或 FAIL）、
-        OUTPUT（word/<輪次><階段>.json；GATE 是 FAIL 時可以不寫）。
+  必有：AGENT（A、C 是 claude，B 是 codex；去掉頭尾空白後完整相同，模型寫在 MODEL）、ROUND、STAGE、ATTEMPT、
+        BATCH（這一批的 batch_id）、GATE-<階段>（PASS 或 FAIL）、OUTPUT（word/<輪次><階段>.json；GATE 是 FAIL 時可以不寫）、
+        檔頭之後一行 ---（分隔線，必有；D0218 S08）。
   建議：MODEL、REPORTED_AT（缺了只 WARN）。
-  分隔線之後是給人看的文字，不檢查（例句管線沒有單字管線 A 的結構化區塊：疑義、待補、hints 都不適用）。
-身分（D0208 R01：晚到的交付依批次與派工身分判定）：AGENT 不對 → noncompliant；ROUND、STAGE、ATTEMPT、BATCH 任一個和派工不同 → stale。
+  分隔線之後是給人看的文字，可以空白、不檢查（例句管線沒有單字管線 A 的結構化區塊：疑義、待補、hints 都不適用）。
+身分（D0208 R01：晚到的交付依批次與派工身分判定）：身分欄位（AGENT、ROUND、STAGE、ATTEMPT、BATCH）有重複，或 AGENT 不對
+  → noncompliant；ROUND、STAGE、ATTEMPT、BATCH 任一個和派工不同 → stale。結果的 fields 一律帶回讀到的檔頭（總管用 BATCH
+  認出已知的舊批，D0218 S07）。
   --identity-only：身分相符就回報通過，不看內容（總管在 A 檢查之前先擋掉晚到的舊交付）。
 內容：檔頭的 KEY 重複、GATE 不是 PASS／FAIL、AI 自報 FAIL、OUTPUT 不對 → content。
 結束碼：0＝通過；1＝失敗（fail_class 是 noncompliant、stale 或 content）；2＝用法或環境錯誤（讀不到檔、輪次檔格式不對）。
@@ -27,7 +30,13 @@ import de_example_src as S     # noqa: E402
 from de_validate import parse_report   # noqa: E402  單字管線的檔頭解析（同一套寫法）
 
 AGENTS = {"A": "claude", "B": "codex", "C": "claude"}
+IDENTITY = ("AGENT", "ROUND", "STAGE", "ATTEMPT", "BATCH")
 Fatal = W.Fatal
+
+
+def has_separator(text):
+    """檔頭有沒有用一行 --- 結束（parse_report 讀到第一條 --- 為止；沒有就整份都當檔頭）。"""
+    return any(re.match(r"^\s*---+\s*$", ln) for ln in text.splitlines())
 
 
 def _e(lst, rule, msg):
@@ -47,8 +56,13 @@ def validate(text, stage, round_id, batch_id, attempt, identity_only=False):
         return res
     fields, dups, _tail = parse_report(text)
     res["fields"] = {k: W.safe(v) for k, v in fields.items()}
-    m = re.match(r"(?i)\s*(claude|codex)", fields.get("AGENT", ""))
-    if not m or m.group(1).lower() != AGENTS[stage]:
+    res["identity_dups"] = sorted({k for k in dups if k in IDENTITY})
+    if res["identity_dups"]:                                    # 身分欄位寫了兩次：不猜哪一個算數（D0218 S07）
+        _e(errors, "R1", f"檔頭的身分欄位重複：{'、'.join(res['identity_dups'])}")
+        res["fail_class"] = "noncompliant"
+        res["signature"] = W.signature(errors)
+        return res
+    if fields.get("AGENT", "").strip() != AGENTS[stage]:        # 完整比對（D0218 S08）；模型寫在 MODEL
         _e(errors, "R1", f"AGENT 應為 {AGENTS[stage]}，收到 {fields.get('AGENT') or '（缺）'}")
         res["fail_class"] = "noncompliant"
         res["signature"] = W.signature(errors)
@@ -72,6 +86,8 @@ def validate(text, stage, round_id, batch_id, attempt, identity_only=False):
         return res
     for k in dups:
         _e(errors, "S12a", f"檔頭的 {k} 重複")
+    if not has_separator(text):
+        _e(errors, "S12a", "檔頭之後要有一行 ---（分隔線）；分隔線之後是給人看的文字，可以空白")
     gate = fields.get(f"GATE-{stage}")
     if gate is None:
         _e(errors, "S12a", f"缺 GATE-{stage}")

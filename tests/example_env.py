@@ -93,7 +93,7 @@ def git(repo, *args):
 
 
 class Env(W.Env):
-    """單字管線做完（W0001／done）的 repo；switch=True 時直接換到試跑批 trial1。"""
+    """單字管線做完（W0056／done）的 repo；switch=True 時直接換到試跑批 trial1。"""
 
     def __init__(self, switch=True, start=True, prompts=True):
         self.tmp = tempfile.TemporaryDirectory()
@@ -116,8 +116,8 @@ class Env(W.Env):
         self.pr_no = 500
         self.rules = None
         self.res = self.act = None
-        S.init_state(self.repo, self.now, "T9001", "T9001")
-        self.set_state(stage="done", status="done", last_ok_round="T9001")
+        S.init_state(self.repo, self.now, "W0056", "W0056")                # 單字管線做完（R01：第一批只從 W/done 換）
+        self.set_state(stage="done", status="done", last_ok_round="W0056")
         git(self.repo, "init", "-q")
         git(self.repo, "-c", "user.name=t", "-c", "user.email=t@t", "add", "-A")
         git(self.repo, "-c", "user.name=t", "-c", "user.email=t@t", "commit", "-q", "-m", "base")

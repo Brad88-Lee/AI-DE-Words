@@ -5,8 +5,9 @@
   python3 -I de_check_example.py check <輸出.json> <輪次檔.json> --stage A|P|F [--attempt N]
           [--rules de_check_rules_example.json] [--accepted-dir word/] [--lexicon final/de_final.json]
           [--json 結果.json] [--out 報告.md] [輪次核對參數]
-  python3 -I de_check_example.py round <輪次檔.json> [輪次核對參數]
-          驗輪次檔的格式與身分；給了來源與清冊再重算核對（順序、zh、指紋、涵蓋、輪次身分），印摘要
+  python3 -I de_check_example.py round <輪次檔.json> [輪次核對參數] [--accepted-dir word/]
+          驗輪次檔的格式與身分；給了來源與清冊再重算核對（順序、zh、指紋、涵蓋、輪次身分），印摘要；
+          給了 --accepted-dir 再照 check 的規則讀已收的 F（總管扣次數之前的上游核對，D0218 S01）
   輪次核對參數（check、round 共用；D0213 R01、R02）：[--final final/de_final.json --index de_word_index.json]
           [--manifest 清冊.json] [--source-commit 40碼] [--expect-round E####] [--expect-batch 批次]
           輪次檔的位元組只讀一次；檔名是 E####.json 時要和檔內的 round 相同。參數給了空字串是結束碼 2。
@@ -331,7 +332,7 @@ def target_spec(word, sense, form):
     # 沒有一個變體配得起來：分「確定缺」（ERROR）與「可能是不規則形態」（WARN）
     lost_fixed = _unmatched(fixed, got, lambda g, n: _share(g, n))
     rest = [g for g in got if not any(_share(g, n) for n in fixed)]
-    if not lost_fixed and all(g.casefold() in OPTIONAL or g in AUX or g.casefold() in particles for g in rest):
+    if not lost_fixed and all(g.casefold() in OPTIONAL or g.casefold() in AUX or g.casefold() in particles for g in rest):
         errs.append(("E9c", f"多字詞條缺了動詞「{verb}」：form {form} 除了固定成分只剩冠詞、助動詞或前綴（D0215 N01）"))
     elif not lost_fixed and any(stem_fits(g, v[0]) for g in rest for v in variants if len(v) > 1) \
             and not any(g.casefold() in particles for g in rest):
@@ -1154,6 +1155,7 @@ def main(argv=None):
     r = sub.add_parser("round", help="驗輪次檔的格式與身分；給了 --final／--manifest 再和來源、清冊核對")
     r.add_argument("round")
     _add_round_args(r)
+    r.add_argument("--accepted-dir", help="給了就照 check 的規則讀已收的 F（略過這一輪；讀不了是 2）：總管扣 A 的次數之前的上游核對（D0218 S01）")
     r.add_argument("--rules", default=os.path.join(HERE, "de_check_rules_example.json"))
     n = sub.add_parser("norm", help="印正規化結果與 sha256")
     n.add_argument("text", nargs="+")
@@ -1176,12 +1178,17 @@ def main(argv=None):
                 print(f"- {m}", file=sys.stderr)
             return 1 if args.cmd == "round" else 2
         if args.cmd == "round":
+            acc_note = ""
+            if args.accepted_dir is not None:
+                _acc, info = load_accepted(args.accepted_dir, rnd["round"])
+                acc_note = f"；已收的 F {len(info['rounds'])} 輪、{info['sentences']} 句"
             ss = [s for w in rnd["words"] for s in w["senses"]]
             lv = {}
             for w in rnd["words"]:
                 lv[w["level"]] = lv.get(w["level"], 0) + 1
             print(f"{rnd['round']}（批次 {rnd['batch_id']}）：{len(rnd['words'])} 字、{len(ss)} 義項、{sum(s['n'] for s in ss)} 句；級別 {lv}"
-                  + (f"；已核對：{'、'.join(done)}" if done else "；只驗了格式（沒給 --final／--manifest，檔名也不是 E####.json）"))
+                  + (f"；已核對：{'、'.join(done)}" if done else "；只驗了格式（沒給 --final／--manifest，檔名也不是 E####.json）")
+                  + acc_note)
             return 0
         for k, flag in (("lexicon", "--lexicon"), ("jsonout", "--json"), ("out", "--out"), ("output", "輸出檔的路徑")):
             if getattr(args, k) == "":

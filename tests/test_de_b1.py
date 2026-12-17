@@ -177,7 +177,9 @@ class TestSteward(unittest.TestCase):
                 text = f.read()
             with open(env.path("word/T9001.json"), "w", encoding="utf-8") as f:       # 還原
                 f.write(re.sub(r'"stages":[^,]*,', "", text, count=1))
-        for letter in "WE":
+        clone_round(env, "T9001", "E9001")                                # E 是例句管線：單字的輪次檔沒有 kind:example（D0218 S01）
+        self.assertIn("kind", S.round_problem(env.repo, "E9001"))
+        for letter in "W":
             clone_round(env, "T9001", f"{letter}9001")
             self.assertIsNone(S.round_problem(env.repo, f"{letter}9001"))
             add_stages(env, f"{letter}9001")
