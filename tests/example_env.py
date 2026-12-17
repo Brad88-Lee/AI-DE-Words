@@ -168,8 +168,9 @@ class Env(W.Env):
     def b_obj(self, rid, issues):
         a = self.a_main(rid)
         reviewed = [[e["word"], k, j] for e in a for k, s in enumerate(e["senses"]) for j in range(len(s["examples"]))]
-        return {"round": rid, "checked": len(reviewed), "reviewed": reviewed, "gate": {"pass": True, "reason": ""},
-                "issues": issues}
+        a_sha = S.sha256_file(self.path(f"word/{rid}A.json"))           # B 審的那一份 A（D0221 BC02）
+        return {"round": rid, "a_sha256": a_sha, "checked": len(reviewed), "reviewed": reviewed,
+                "gate": {"pass": True, "reason": ""}, "issues": issues}
 
     def run_round_ok(self):
         """A、B、C 都交正確的。回傳三個結果。"""

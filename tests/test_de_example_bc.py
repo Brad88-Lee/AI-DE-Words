@@ -174,6 +174,7 @@ class PAndC(Base):
         w0, w1 = a[0]["word"], a[1]["word"]
         x01 = a[0]["senses"][0]["examples"][1]
         arr = copy.deepcopy(a[1]["senses"][0]["examples"])
+        arr[1] = new_de(arr[1], "arr")                                   # 整陣列要改兩句以上（D0221 BC09）
         arr[2] = new_de(arr[2], "arr")
         return [
             {"word": w0, "path": "senses[0].examples[1]", "type": "de_unnatural", "severity": "high", "fix": new_de(x01, "hi"),
@@ -313,12 +314,23 @@ class PAndC(Base):
         x = copy.deepcopy(a[0]["senses"][0]["examples"][0])
         x["zh"] = x["zh"][:-1] + "."                                        # E7c（中文旁半形標點）是 ERROR；改用 E7w：結尾不是 。？！
         x["zh"] = x["zh"][:-1] + "啊"
-        out, rep = e.good("C", extra=[{"word": a[0]["word"], "path": "senses[0].examples[0]", "value": x, "reason": "測試"}])
+        ex = [{"word": a[0]["word"], "path": "senses[0].examples[0]", "value": x, "reason": "測試"}]
+        out, rep = e.good("C", extra=ex)                                 # F 新出現要回應的 E7w 沒有回應：C 失敗（D0221 BC03）
+        res = e.deliver("C", out=out, rep=rep, apply=False)
+        self.assertEqual((res["verdict"], res["fail_class"]), ("fail", "structure"))
+        self.assertIn("E7w", res["errors"][0]["msg"])
+        new = {"rule": "E7w", "word": a[0]["word"], "path": "senses[0].examples[0]", "view": "accept", "reason": "測試保留"}
+        for bad in (dict(new, view="fix"), dict(new, path="senses[0].examples[1]")):
+            out, rep = e.good("C", extra=ex, views=[bad])
+            res = e.deliver("C", out=out, rep=rep, apply=False)
+            self.assertEqual((res["verdict"], res["fail_class"]), ("fail", "structure"), bad)
+        out, rep = e.good("C", extra=ex, views=[new])
         res = e.deliver("C", out=out, rep=rep)
         self.assertEqual(res["verdict"], "pass", res["errors"][:2])
         md = e.text("word_log/E9001F_check.md")
-        self.assertIn("C 新增 E7w", md)
-        self.assertEqual(self.st()["batch"]["log"]["E9001"]["C"][-1]["f_introduced"], 1)
+        self.assertIn("F 新出現 E7w", md)
+        log = self.st()["batch"]["log"]["E9001"]["C"]
+        self.assertEqual((log[-1]["f_introduced"], log[-1]["f_respond_new"]), (1, 1))
 
 
 class Upstream(Base):
@@ -331,7 +343,7 @@ class Upstream(Base):
         S.jsave(p, pc)
         out, rep = e.good("C")
         res = e.deliver("C", out=out, rep=rep)
-        self.assertEqual((res["verdict"], res["halt"]), ("halt", "p_mismatch"))
+        self.assertEqual((res["verdict"], res["halt"]), ("halt", "inconsistent"))   # 收件紀錄的 sha256 先擋（D0221 BC02）
         self.check(status="stopped", attempt=1)
 
     def test_b_on_main_changed_is_halt(self):
@@ -366,3 +378,242 @@ class Upstream(Base):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class D0221(Base):
+    """D0221 的反例（BC01～BC11）：上游被改過一律停批、不扣次數；B、C 的處理結果照實際的檢查驗。"""
+
+    def resign(self, stage, rel):
+        """模擬「連收件紀錄一起改」：把 round_ctx 裡記的 sha256 換成檔案現在的值（只為了測第二道防線）。"""
+        ctx = self.st()["round_ctx"]
+        ctx[stage]["files"][rel] = S.sha256_file(self.e.path(rel))
+        self.e.set_state(round_ctx=ctx)
+
+    def halted(self, res, why="inconsistent", applied=True):
+        self.assertEqual((res["verdict"], res["halt"]), ("halt", why), res["reasons"][:1])
+        if applied:
+            self.check(status="stopped", attempt=1, tries=1)
+
+    # BC01：P_check 的回應清單、P、B 被改 → 停批，連「缺 C、缺回報」也不扣次數
+    def test_bc01_pcheck_and_p_tampered(self):
+        e = self.e
+        a = X.synth_a(e.round_json())
+        a[0]["senses"][0]["examples"][0]["de"] = a[0]["senses"][0]["examples"][0]["de"].replace(" ", "\u00a0", 1)
+        self.assertEqual(e.deliver("A", out=X.a_text(a))["verdict"], "pass")
+        self.assertEqual(e.deliver("B")["verdict"], "pass")
+        rel = "word_log/E9001P_check.json"
+        orig = W.read(e.path(rel))
+        pc = json.loads(orig)
+        pc["warns"] = [w for w in pc["warns"] if not w["respond"]]          # 刪掉必答的 E5n、保留原 ID
+        S.jsave(e.path(rel), pc)
+        for kw in ({}, {"out": None}, {"rep": None}):
+            self.halted(e.deliver("C", apply=False, **kw), applied=False)
+        self.resign("B", rel)                                              # 收件紀錄也改：重算比對（pverify）擋
+        res = e.deliver("C", apply=False)
+        self.assertEqual((res["verdict"], res["halt"]), ("halt", "p_mismatch"), res["reasons"][:1])
+        with open(e.path(rel), "w", encoding="utf-8", newline="") as f:
+            f.write(orig)
+        self.resign("B", rel)
+        with open(e.path("word/E9001P.json"), "w", encoding="utf-8") as f:
+            f.write("[]")
+        self.resign("B", "word/E9001P.json")
+        res = e.deliver("C", out=None)
+        self.halted(res, "p_mismatch")
+
+    # BC02：A 收件之後被改、B 審的不是這一版 A、a_attempt 和 A 回報檔不同
+    def test_bc02_a_changed_after_acceptance(self):
+        e = self.e
+        self.to_b()
+        b_out, b_rep = e.good("B")                                         # B 照收件時的 A 產生
+        a = e.a_main()
+        a[0]["senses"][0]["examples"][0]["zh"] = "收下之後才改過。"
+        with open(e.path("word/E9001A.json"), "w", encoding="utf-8") as f:
+            f.write(X.a_text(a))
+        self.halted(e.deliver("B", out=b_out, rep=b_rep))
+
+    def test_bc02_b_reviewed_other_a_and_attempt_mismatch(self):
+        e = self.e
+        self.to_b()
+        obj = e.b_obj("E9001", [])
+        obj["a_sha256"] = "0" * 64
+        res = e.deliver("B", out=json.dumps(obj), apply=False)
+        self.assertEqual((res["verdict"], res["fail_class"]), ("fail", "file"))
+        self.assertIn("a_sha256", {x["path"] for x in res["errors"]})
+        ctx = self.st()["round_ctx"]
+        ctx["A"]["a_attempt"] = 999
+        e.set_state(round_ctx=ctx)
+        res = e.deliver("B")
+        self.assertEqual((res["verdict"], res["halt"]), ("halt", "tool_error"))
+        self.assertIn("ATTEMPT", res["reasons"][0])
+
+    def test_bc02_a_changed_before_c(self):
+        e = self.e
+        self.to_c()
+        a = e.a_main()
+        a[0]["senses"][0]["examples"][0]["m"] = 999
+        with open(e.path("word/E9001A.json"), "w", encoding="utf-8") as f:
+            f.write(X.a_text(a))
+        self.halted(e.deliver("C"))
+
+    # BC03：fix 要真的消掉問題；accept 要問題還在
+    def test_bc03_views_follow_f_check(self):
+        e = self.e
+        a = X.synth_a(e.round_json())
+        x = a[0]["senses"][0]["examples"][0]
+        x["de"] = x["de"].replace(" ", "\u00a0", 1)
+        self.assertEqual(e.deliver("A", out=X.a_text(a))["verdict"], "pass")
+        self.assertEqual(e.deliver("B")["verdict"], "pass")
+        wid = next(w["id"] for w in W.jread(e.path("word_log/E9001P_check.json"))["warns"] if w["respond"])
+        w0 = a[0]["word"]
+        zh_only = dict(copy.deepcopy(x), zh="只改中文。")
+        fixed = dict(copy.deepcopy(x), de=x["de"].replace("\u00a0", " "))
+        for view, value in (("fix", zh_only), ("accept", fixed)):
+            out, rep = e.good("C", views=[{"id": wid, "view": view, "reason": "測試"}],
+                              extra=[{"word": w0, "path": "senses[0].examples[0]", "value": value, "reason": "測試"}])
+            res = e.deliver("C", out=out, rep=rep, apply=False)
+            self.assertEqual((res["verdict"], res["fail_class"]), ("fail", "structure"), view)
+            self.assertIn(f"{wid}#{view}", {x["path"] for x in res["errors"]})
+        out, rep = e.good("C", views=[{"id": wid, "view": "accept", "reason": "保留"}],          # 句子改了中文、問題還在：accept 可以
+                          extra=[{"word": w0, "path": "senses[0].examples[0]", "value": zh_only, "reason": "測試"}])
+        self.assertEqual(e.deliver("C", out=out, rep=rep)["verdict"], "pass")
+
+    def test_bc03_skip_brings_back_a_warning(self):
+        """P 套了 B 的修正、消掉 A 的 E5n；C skip 那一筆 → F 又有 E5n（F 有、P 沒有）→ 要回應。"""
+        e = self.e
+        a = X.synth_a(e.round_json())
+        x = a[0]["senses"][0]["examples"][0]
+        x["de"] = x["de"].replace(" ", "\u00a0", 1)
+        self.assertEqual(e.deliver("A", out=X.a_text(a))["verdict"], "pass")
+        fixed = dict(copy.deepcopy(x), de=x["de"].replace("\u00a0", " "))
+        iss = [{"word": a[0]["word"], "path": "senses[0].examples[0]", "type": "other", "severity": "low", "fix": fixed,
+                "reason": "不換行空白"}]
+        out, rep = e.good("B", issues=iss)
+        self.assertEqual(e.deliver("B", out=out, rep=rep)["verdict"], "pass")
+        pc = W.jread(e.path("word_log/E9001P_check.json"))
+        self.assertFalse([w for w in pc["warns"] if w["respond"]])
+        out, rep = e.good("C")                                             # 全部 skip
+        res = e.deliver("C", out=out, rep=rep, apply=False)
+        self.assertEqual((res["verdict"], res["fail_class"]), ("fail", "structure"))
+        self.assertIn("E5n", res["errors"][0]["msg"])
+        view = {"rule": "E5n", "word": a[0]["word"], "path": "senses[0].examples[0]", "view": "accept", "reason": "保留原句"}
+        out, rep = e.good("C", views=[view])
+        self.assertEqual(e.deliver("C", out=out, rep=rep)["verdict"], "pass")
+
+    # BC04：ok 的結果一定有 f_sha256
+    def test_bc04_ok_result_needs_f_sha(self):
+        e = self.e
+        e.run_round_ok()
+        b = self.st()["batch"]
+        del b["results"]["E9001"]["f_sha256"]
+        e.set_state(batch=b)
+        with self.assertRaises(S.Fatal):
+            S.load_state(e.repo)
+
+    # BC05：錯型的 id 是 C 的結構錯，不是工具錯
+    def test_bc05_bad_view_id_types(self):
+        e = self.e
+        a = X.synth_a(e.round_json())
+        a[0]["senses"][0]["examples"][0]["de"] = a[0]["senses"][0]["examples"][0]["de"].replace(" ", "\u00a0", 1)
+        self.assertEqual(e.deliver("A", out=X.a_text(a))["verdict"], "pass")
+        self.assertEqual(e.deliver("B")["verdict"], "pass")
+        for vid in ([], {}, None, 3):
+            out, rep = e.good("C", views=[{"id": vid, "view": "accept", "reason": "x"}])
+            res = e.deliver("C", out=out, rep=rep, apply=False)
+            self.assertEqual((res["verdict"], res["fail_class"]), ("fail", "structure"), vid)
+
+    # BC06：暫停中換輪、還沒派工的下一輪不收；恢復與逾時重派先做上游核對
+    def test_bc06_undispatched_round_and_resume_check(self):
+        e = self.e
+        self.to_b()
+        self.assertEqual(e.deliver("B", out=None)["verdict"], "fail")
+        S.pause_for(e.repo, e.now, "round_4h")
+        self.assertEqual(e.deliver("B", out=None)["verdict"], "fail")     # 同簽章：到上限，暫停中換輪
+        st = self.st()
+        self.assertEqual((st["round"], st["stage"], st["status"], st["round_ctx"]["max_attempt"]), ("E9002", "A", "paused", {}))
+        before = e.snapshot()
+        res = e.deliver("A")                                               # 沒派過工的 E9002-A
+        self.assertEqual(res["verdict"], "drop")
+        self.assertIn("還沒派工", res["reasons"][0])
+        self.assertEqual(self.st()["stage"], "A")
+        self.assertNotIn("E9002A", "".join(before))
+        mp = e.path(self.st()["batch"]["manifest"])
+        with open(mp, "ab") as f:
+            f.write(b" ")
+        act = S.on_resume_due(e.repo, self.st()["paused_until"])
+        self.assertIsNone(act["wake"])
+        self.check(status="stopped", pause_reason="inconsistent")
+
+    def test_bc06_timeout_checks_upstream(self):
+        e = self.e
+        self.to_b()
+        os.remove(e.path("word/E9001A.json"))
+        act = S.on_timeout(e.repo, S.add_hours(self.st()["deadline_at"], 1))
+        self.assertIsNone(act["wake"])
+        self.check(status="stopped", pause_reason="inconsistent")
+
+    # BC07：上游還沒修好就 continue，留著的 PR 不丟
+    def test_bc07_continue_keeps_held_pr(self):
+        e = self.e
+        self.to_c()
+        mp = e.path(self.st()["batch"]["manifest"])
+        with open(mp, "rb") as f:
+            raw = f.read()
+        with open(mp, "ab") as f:
+            f.write(b" ")
+        res = e.deliver("C")
+        self.assertEqual(res["verdict"], "halt")
+        held = self.st()["held_pr"]
+        self.assertEqual(held, res["pr"])
+        e.human("continue")
+        self.assertEqual((self.st()["status"], self.st()["held_pr"]), ("stopped", held))
+        with open(mp, "wb") as f:
+            f.write(raw)
+        act = e.human("continue")
+        self.assertEqual((self.st()["status"], act["revalidate_pr"]), ("waiting", held))
+
+    # BC08：不同的錯不會提早用完 B 的機會；同一個錯第二次才到上限
+    def test_bc08_different_errors_have_different_signatures(self):
+        e = self.e
+        self.to_b()
+        obj = e.b_obj("E9001", [])
+        res = e.deliver("B", out=json.dumps(dict(obj, checked=1)))
+        self.assertIsNone(res["limit"])
+        res = e.deliver("B", out=json.dumps(dict(obj, reviewed=obj["reviewed"][:-1])))
+        self.assertIsNone(res["limit"], res["signature"])
+        self.check(round="E9001", stage="B", status="waiting", tries=3)
+        res = e.deliver("B", out=json.dumps(dict(obj, reviewed=obj["reviewed"][:-1])))
+        self.assertEqual(res["limit"], "b_fail_limit")
+
+    # BC09：整陣列只改一句 → invalid；句數分「提案涵蓋」「P 實改」
+    def test_bc09_array_single_change_invalid(self):
+        e = self.e
+        self.to_b()
+        a = e.a_main()
+        arr = copy.deepcopy(a[0]["senses"][0]["examples"])
+        arr[1] = dict(arr[1], zh="只改第二句。")
+        arr2 = copy.deepcopy(arr)
+        arr2[2] = dict(arr2[2], zh="也改第三句。")
+        iss = [{"word": a[0]["word"], "path": "senses[0].examples", "type": "zh_wrong", "severity": "medium", "fix": arr,
+                "reason": "x"},
+               {"word": a[1]["word"], "path": "senses[0].examples", "type": "content", "severity": "medium",
+                "fix": [dict(x, zh=f"新{j}。") for j, x in enumerate(a[1]["senses"][0]["examples"])], "reason": "y"}]
+        out, rep = e.good("B", issues=iss)
+        res = e.deliver("B", out=out, rep=rep)
+        self.assertEqual(res["verdict"], "pass")
+        pc = W.jread(e.path("word_log/E9001P_check.json"))
+        self.assertEqual([r["status"] for r in pc["issues"]], ["invalid", "applied"])
+        n1 = len(a[1]["senses"][0]["examples"])
+        self.assertEqual((pc["sentences_proposed"], pc["sentences_changed_p"]), (n1, n1))
+        self.assertEqual(res["stats"]["b"]["sentences_changed_p"], n1)
+
+    # BC10：reviewed 的座標要是整數
+    def test_bc10_reviewed_types(self):
+        e = self.e
+        self.to_b()
+        for mut in (lambda r: r[0].__setitem__(1, False), lambda r: r[0].__setitem__(2, 0.0),
+                    lambda r: r[1].__setitem__(2, True)):
+            obj = e.b_obj("E9001", [])
+            mut(obj["reviewed"])
+            res = e.deliver("B", out=json.dumps(obj), apply=False)
+            self.assertEqual((res["verdict"], res["fail_class"]), ("fail", "file"))
+            self.assertEqual(res["errors"][0]["path"], "reviewed(型別)")
