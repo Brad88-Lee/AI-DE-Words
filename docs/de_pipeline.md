@@ -784,6 +784,27 @@ python3 -I -m unittest tests.test_de_finalize
 2. `gov` 不標直接受詞（不寫單獨的「`+ Akk`」）；`als` 的用法寫進 `note`。已生成的資料不回頭改。
 3. 形態相同、只有意思不同而拆開的義項：資料不改，進 App 時在顯示層合併成一張卡、意思分行列出。
 
+## 第 ⑥ 段：例句管線（輪次前綴 E；建置中，還不能開跑）
+
+規格：D0206＋D0208 第三節（衝突以 D0208 為準）＋D0211、D0213、D0215 的處理。和單字管線共用同一個總管、同一份 `state.json`、同一套 PR 收件、時鐘、看門狗，照輪次的字母分流（W、T 是單字；E 是例句）。
+
+| 檔 | 內容 | 狀態 |
+|---|---|---|
+| `scripts/de_check_example.py`、`scripts/de_check_rules_example.json` | 例句的 D 檢查（A／P／F）、輪次檔的核對 | 第 1 步（#466） |
+| `scripts/de_example_src.py`、`scripts/de_example_chunk.py` | 來源版本、義項指紋、槽位清冊；切試跑三輪（`E9001`～`E9003`） | 第 2 步（#467） |
+| `scripts/de_example_report.py` | 例句的回報檔檢查（多一個 `BATCH`；沒有單字管線 A 的結構化區塊） | 第 3a 段 |
+| `scripts/de_steward.py` 的 `switch-batch`、E 的 A 收件 | 換批、E 的 A | 第 3a 段 |
+| E 的 B、C 收件（P、F）、統計 | | 第 3b 段（還沒做：現在收到 E 的 B、C 交付一律停止） |
+| `prompts/de_prompt_{A,B,C}_example.md`、`CLAUDE.md`、`AGENTS.md` 的分流 | | 第 4 步（還沒做） |
+
+**換批（`switch-batch`）**：手動表單選 `switch-batch`、`batch` 填批次名（例如 `trial1`）。條件：`state.json` 是 `done`、B1 不在進行中、三份例句的 prompt 都在 `main`、這一批要寫的檔都還不存在（任何一項不成立就結束碼 2、什麼都不寫）。總管用這一次檢出的 `main` 的 HEAD 當來源提交，跑 `de_example_chunk.py trial --source-commit`，再 `--verify` 重切比一次，把三個輪次檔與清冊（`word/manifest_<批次>.json`）寫進 `word/`；`state.json` 換成這一批的第一輪、`A`、`stopped`，並記 `batch`（批次名、輪次、清冊的 sha256、來源提交、Python 版本、切輪與規則版本、換批前的狀態、各輪結果）。之後用 `continue` 開跑。合併與換批前照「開 PR 與合併的時機」查：沒有開著的交付 PR、沒有執行中或排隊的總管。目前只做試跑批；試跑做完要切正式批（`E0001` 起）時，程式會拒絕，等正式批的切法寫好。
+
+**E 的 A 收件**：回報檔身分（`AGENT`、`ROUND`、`STAGE`、`ATTEMPT`、`BATCH`）→ `de_check_example.py check --stage A`（一律帶成品、索引、清冊、來源提交、預期輪次與批次、`--accepted-dir word/`）→ 回報檔內容。main 上的 A 就是交付的原檔（不正規化）；不收前段、沒有佔位：交不出的字、截斷、程式碼圍欄都是這一次 A 失敗。清冊和換批時固定的 sha256 不同 → 停止（`inconsistent`）；檢查程式結束碼 2（輪次檔的身分、來源、清冊對不上，或規則版本和輪次檔記的不同）→ 停止（`tool_error`），不算 A 的次數。試跑批裡一輪 A 到上限（`a_file_error`、`a_report_error`）不短暫停：記進 `state.json` 的 `batch.results`、接下一輪；三輪跑完停在 `done` 等人。
+
+**晚到的交付**：檔名的輪次字母和目前不同（例句批進行中收到 W、T 的交付），或是 E 但不在目前這一批的輪次裡 → 只關 PR、不計數、不重新喚醒。
+
+**單字管線不受影響**：單字的檢查程式只讀 `word/` 裡的 `W####.json`、`T####.json`（`de_check_word.py` 的 `ROUND_FILE`），E 的輪次檔與清冊不會進單字的 given 索引與 `P_CHECK_ID`；`state.json` 沒有批次時不寫 `batch` 這個鍵（和以前逐位元相同）。測試：`tests/test_de_example_steward.py`（`WordRegression` 一項比對加入 E 檔前後的 given 索引）。
+
 ## 這一版沒有的（A5）
 
 - workflow 在真的 GitHub 上跑：A5 沒有；GitHub 這一側 A6 第 ① 段（2026-12-04）實測過，排程任務一側 A6 第 ② 段（2026-12-06～09）實測過（見第 ③ 段「A6 第 ① 段的實測結果」「A6 第 ② 段的實測結果」）。

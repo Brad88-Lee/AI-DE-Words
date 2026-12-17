@@ -286,7 +286,8 @@ class TestSteward(unittest.TestCase):
         return {o: out, r: rep}
 
     def test_late_t_delivery_is_class1_while_formal_round_waits(self):
-        for letter in "WE":
+        # E 開頭現在是例句管線（要有批次，晚到的 T 交付在 test_de_example_steward 的 Identity 驗），這裡只驗 W
+        for letter in "W":
             env = self.w_env(letter)
             before_state = env.state()
             res = env.validate(self.t_files(env), listed=None)

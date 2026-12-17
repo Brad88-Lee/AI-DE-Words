@@ -46,7 +46,9 @@ ABBR = re.compile(r"(?<![A-Za-zÄÖÜäöüß])[A-Z]{1,4}(?![A-Za-zÄÖÜäöü�
 CJK = "一-鿿"
 HALF_PUNCT = re.compile(rf"[{CJK}][,;:?!().]|[,;:?!()][{CJK}]")
 HINT_DE = re.compile(r"（[^（）]*[A-Za-zÄÖÜäöüß][^（）]*）")
-ROUND_FILE = re.compile(r"^[A-Z]\d{4}\.json$")
+# 單字管線的輪次檔只認 W（正式）與 T（測試）：例句管線的 E####.json 也放在 word/，不能混進單字的 given 索引與 P_CHECK_ID
+# （避免 E 獨有的字混入、壞的 E 檔擋住 W；D0208 R02、D0214 第七節）
+ROUND_FILE = re.compile(r"^[WT]\d{4}\.json$")
 EXTRA_SIMP = "晒怀"   # 在 Big5 內但屬簡體寫法的字（沿用英文版）
 EXTRA_TRAD = "祢"      # 不在 Big5、但台灣實際在用的正體字（遇到誤判再補）
 VOWELS = "aeiouäöüy"
@@ -252,7 +254,7 @@ def load_index(path):
 
 
 def load_given_index(folder):
-    """讀資料夾裡全部輪次檔（W####.json，不含 A／B／C／P／F）的 given：{詞條: given}。只讀不寫。"""
+    """讀資料夾裡全部單字輪次檔（W####.json、T####.json，不含 A／B／C／P／F 與例句的 E####.json）的 given：{詞條: given}。只讀不寫。"""
     files = sorted(f for f in glob.glob(os.path.join(folder, "*.json")) if ROUND_FILE.match(os.path.basename(f)))
     if not files:
         raise Fatal(f"--rounds-dir 裡沒有輪次檔：{folder}")
