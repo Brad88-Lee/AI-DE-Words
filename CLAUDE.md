@@ -12,6 +12,8 @@
    - `stage` 是 `A` → 照 `prompts/de_prompt_A_word.md` 做；`round` 的前綴是 `E`（例句）時，改照 `prompts/de_prompt_A_example.md` 做。
    - `stage` 是 `C` → 照 `prompts/de_prompt_C_word.md` 做；`round` 的前綴是 `E`（例句）時，改照 `prompts/de_prompt_C_example.md` 做。
    - 兩條管線的流程、分支、交付（第二～四節）都相同，只有 prompt 不同。
+   - 選 prompt 之前，先**重讀切換之後這一版的這份檔案**（舊的檢出可能已經先載入舊版），再依 `stage`、`status`、`round` 選**唯一一份** prompt。
+   - 前綴是 `E` 時再核對：`state.json` 的 `batch.kind` 是 `example`，輪次檔 `word/<輪次>.json` 的 `kind` 是 `example`、`round` 等於 `<輪次>`、`batch_id` 等於 `batch.batch_id`。有任何一項不符：回報不符的地方後結束，不產生任何檔案、不開 PR，也不要改用單字的 prompt。
    - 其他情況（`stage` 是 `B` 或 `done`，`status` 是 `paused`、`stopped`、`done`）→ 回報「無待辦」並結束：不產生任何檔案、不開 PR。
 3. `last_failure_report` 有值：先讀它指的那份失敗報告，再照 prompt 做。
 4. `<輪次>` 是 `state.json` 的 `round`，照抄（正式輪次 `W####`，B1 測試 `T####`，例句 `E####`）。

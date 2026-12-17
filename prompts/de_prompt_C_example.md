@@ -11,26 +11,36 @@
    - `word/<輪次>A.json`：A 的輸出。下文說的「A」就是這個檔。
    - `word/<輪次>B.json`：B 的審查；`issues` 是對 A 的修改**建議**。
    - `word/<輪次>P.json`：預套用檔＝A 加上 B 全部有效、非 uncertain 的建議（同一句有好幾筆時只套最嚴重、最先出現的一筆；同一個義項的整陣列與單句只套一種）。
-   - `word_log/<輪次>P_check.md`：總管對 P 的檢查。第一行是 `P_CHECK_ID`；裡面有 B 的 issue 各狀態（`applied`、`conflict`、`invalid`、`uncertain`、`noop`）、F 會擋的錯（`e###`）、WARN（`w###`，標「要回應」的要你回應）。
+   - `word_log/<輪次>P_check.md`：總管對 P 的檢查。第一行是 `P_CHECK_ID: …`；裡面有 B 的 issue 各狀態的筆數（`applied` 只有合計，其他逐筆列）、F 會擋的錯（`e###`）、WARN（`w###`，標「要回應」的要你回應）。
+   - `word_log/<輪次>P_check.json`：同一份檢查的機器格式（同一版）。逐筆的狀態看 `issues[].status`，WARN 看 `warns`（`respond` 是 true 的要回應），`p_check_id` 也在這裡。
    - `word/<輪次>.json`：輪次檔。
    - `prompts/de_prompt_A_example.md` 第三～五節：A 要遵守的規則，最後的 F 要符合它。
 3. 要交的檔只有兩個：`word/<輪次>C.json`（決定檔，格式見第四節）、`word_log/<輪次>C_done.md`（見第六節）。**不要輸出整份例句**：F 由總管照你的決定從 A 重新套出來。
 4. 一次做完；一樣要先推空提交、約每 15 分鐘推一次進度（`CLAUDE.md` 第三節），自檢之後才開 PR。
-5. **交付前自檢**（環境有 Python 3 才做；沒有 `emoji` 套件先 `python3 -m pip install emoji`，裝不起來就略過）。兩個命令都要跑：第一個驗決定檔、產生 F，並照 F 的實際檢查驗 `warn_views`；第二個是 F 的 D 檢查（F 有 ERROR，這一次 C 就失敗）。
+5. **交付前自檢**：直接用 `python3 -I` 跑（不需要另裝套件）。**每一次自檢都開新的暫存資料夾**，F 的檢查只在 `c` 成功、這一次真的產生 F 之後才跑（用 `&&` 串起來）；不要拿上一次留下的 F 來驗：
 
    ```
+   d="$(mktemp -d)"
    python3 -I scripts/de_example_issue.py c word/<輪次>A.json word/<輪次>B.json word/<輪次>C.json word/<輪次>.json \
        --report-a word_log/<輪次>A_done.md --a-attempt <A 的 attempt> --p word/<輪次>P.json \
-       --p-check word_log/<輪次>P_check.json --accepted-dir word/ --out-f /tmp/de_F.json \
+       --p-check word_log/<輪次>P_check.json --accepted-dir word/ --out-f "$d/F.json" \
        --final final/de_final.json --index de_word_index.json --manifest <清冊> --source-commit <來源提交> \
-       --expect-round=<輪次> --expect-batch=<批次> --json /tmp/de_c.json
-   python3 -I scripts/de_check_example.py check /tmp/de_F.json word/<輪次>.json --stage F --attempt <tries> \
+       --expect-round=<輪次> --expect-batch=<批次> --json "$d/c.json" --out "$d/c.md" \
+   && test -f "$d/F.json" \
+   && python3 -I scripts/de_check_example.py check "$d/F.json" word/<輪次>.json --stage F --attempt <tries> \
        --accepted-dir word/ --final final/de_final.json --index de_word_index.json \
-       --manifest <清冊> --source-commit <來源提交> --expect-round=<輪次> --expect-batch=<批次>
+       --manifest <清冊> --source-commit <來源提交> --expect-round=<輪次> --expect-batch=<批次> \
+       --json "$d/f_check.json" --out "$d/f_check.md"
+   python3 -I scripts/de_example_report.py report word_log/<輪次>C_done.md word/<輪次>.json --stage C \
+       --attempt <attempt> --batch=<批次> --json "$d/c_report.json"
    ```
 
-   `<tries>` 是 `state.json` 的 `tries`。輸出都寫在 repo 外面（`/tmp`），不要存進 repo，也不要交 `/tmp/de_F.json`。第一個的結果不是「通過」就先修決定檔；第二個有 ERROR，就改決定（skip 造成問題的那一筆，或用 `extra` 修好）。
-6. 做不完：照樣交回報檔，`GATE-C: FAIL`，原因寫在自由文字。
+   `<tries>`、`<attempt>` 是 `state.json` 的 `tries`、`attempt`。不要存進 repo，也不要交 `$d/F.json`。
+   - `c` 失敗：看 `$d/c.json` 的 `errors`。`C7` 是決定檔的錯誤碼，訊息裡的規則（例如 `E5n`）才是要回應的 WARN；錯誤的 `path` 欄位是診斷用的（像 `senses[0].examples[0]#E5n#缺`），寫 `warn_views` 時 `path` 只寫 `#` 前面的座標（第 3-3 節）。改完決定檔，**整段重跑**。
+   - `c` 回 `C0`（`p_mismatch`）：main 上的 P、P_check 和重算的不同，是上游的問題，不是你的決定錯。確認讀的是同一版 main，回報檔寫明，不要反覆改決定。
+   - F 的檢查有 ERROR：改決定（skip 造成問題的那一筆，或用 `extra` 修好），整段重跑。F 有 ERROR 時程式暫不追 F 新出現的 WARN，修完 ERROR 重跑才會列出來。
+   - 命令真的跑不起來（不是有錯），回報檔寫明哪一條、結束碼、缺什麼。
+6. **PASS 與 FAIL**：`GATE-C: PASS` 只能在 B 的每一筆都有決定、自檢兩段都結束碼 0（F 的 ERROR 0）、回報檔驗過。做不完：決定檔有寫好的就附上（不要造假補齊），回報檔寫 `GATE-C: FAIL`、原因與進度，照樣開 PR（預留時間）。這一次 C 算失敗，總管會重派；同樣的錯第二次就到上限（試跑批記這一輪失敗、接下一輪）。
 
 ## 二、F 是怎麼來的（先弄懂這一節）
 
@@ -58,13 +68,16 @@ B 的 `issues` 每一筆都要**恰好一筆**決定，用 `word`＋`path`＋`ty
 
 ### 3-3 `warn_views`：要回應的 WARN
 
-程式會對 F 跑一次檢查，照**F 的實際結果**驗你的回應（同一個問題＝規則、字、位置、訊息都相同）：
+程式會對 F 跑一次檢查，照**F 的實際結果**驗你的回應（同一個問題＝規則、字、位置、訊息四項都相同；句子改了、訊息跟著變，就算新的問題）：
 
 - P_check 每一筆標「要回應」的 `w###` 恰好一筆 `{"id":"w###","view":"fix|accept","reason":"…"}`：
   - `fix`：F 已經沒有這個問題（你 skip、改選、用 `extra` 修，都算）。F 仍有同一個問題卻回 `fix`，會被判失敗。
   - `accept`：F 仍有這個問題、你接受（例如程式誤判），`reason` 寫明為什麼是例外。F 已經沒有這個問題卻回 `accept`，也會被判失敗。
 - **F 有、P 沒有**的要回應的 WARN（你的 apply、skip、`extra` 帶進來的；包括你 skip 了 B 的修正，讓 A 原本的問題又回來）：每一組（規則＋字＋位置）恰好一筆 `{"rule":"E5n","word":"…","path":"senses[0].examples[0]","view":"accept","reason":"…"}`，只能 `accept`。不想接受就改決定，讓 F 沒有它。自檢的第一個命令會列出漏回的。
 - 不必回應的 WARN（例如 `E10w`、`E12a`）不要回。
+- 範例：自檢回 `C7`「F 新出現要回應的 WARN 沒有 warn_views：E5n senses[0].examples[0]」，診斷 `path` 是 `senses[0].examples[0]#E5n#缺`，表示 ankommen 第 1 句有 F 新出現的 `E5n`（不換行空白）。最好是把句子改回一般空格；真的要保留才寫 `{"rule":"E5n","word":"ankommen","path":"senses[0].examples[0]","view":"accept","reason":"…"}`。
+- 長度的 `E4w` 也一樣：句子從 7 字變 8 字，訊息變了，舊的 `w###` 回 `fix`、新的要另回一筆。生成時應把長度修回區間，而不是用 accept 帶過。
+- skip 的是整陣列：那個義項會回到 A；整陣列裡你仍想保留的修改，要放回 `extra`。
 
 ### 3-4 `doubt_views`
 
@@ -82,7 +95,7 @@ B 的 `issues` 每一筆都要**恰好一筆**決定，用 `word`＋`path`＋`ty
  "warn_views":[…]}
 ```
 
-- `p_check_id` 一定要照抄；抄錯或用舊的，總管會判這份決定檔過期。
+- `p_check_id` 一定要照抄：只抄 `P_check.md` 第一行 `P_CHECK_ID: ` 後面的值（或 `P_check.json` 的 `p_check_id`），不含前綴與空白。抄錯或用舊的，總管會判這份決定檔過期。
 - 陣列沒有內容就寫空陣列；每一筆的 `reason` 都要是非空字串。
 - `extra` 的 `path` 寫法和 B 相同；`value` 是完整的新例句物件（`senses[k].examples[j]`）或完整的新陣列（`senses[k].examples`）。
 

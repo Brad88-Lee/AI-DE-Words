@@ -617,3 +617,42 @@ class D0221(Base):
             res = e.deliver("B", out=json.dumps(obj), apply=False)
             self.assertEqual((res["verdict"], res["fail_class"]), ("fail", "file"))
             self.assertEqual(res["errors"][0]["path"], "reviewed(型別)")
+
+
+class D0224(Base):
+    """D0224 第三節：R01 收件紀錄缺鍵、R02 第 2 類之後重新喚醒前沒驗上游。"""
+
+    def test_r01_missing_key_in_files(self):
+        e = self.e
+        self.to_b()
+        ctx = self.st()["round_ctx"]
+        del ctx["A"]["files"]["word/E9001A.json"]
+        e.set_state(round_ctx=ctx)
+        a = e.a_main()
+        a[0]["senses"][0]["examples"][0]["zh"] = "文字遭改。"
+        with open(e.path("word/E9001A.json"), "w", encoding="utf-8") as f:
+            f.write(X.a_text(a))
+        res = e.deliver("B")
+        self.assertEqual((res["verdict"], res["halt"]), ("halt", "inconsistent"))
+        self.assertIn("收件紀錄", res["reasons"][0])
+        self.check(status="stopped", attempt=1, tries=1)
+
+    def test_r01_bad_sha_format(self):
+        e = self.e
+        self.to_b()
+        ctx = self.st()["round_ctx"]
+        ctx["A"]["files"]["word/E9001A.json"] = "x"
+        e.set_state(round_ctx=ctx)
+        res = e.deliver("B", apply=False)
+        self.assertEqual((res["verdict"], res["halt"]), ("halt", "inconsistent"))
+
+    def test_r02_noncount_rewake_checks_upstream(self):
+        e = self.e
+        self.to_c()
+        p = e.path("word_log/E9001P_check.md")
+        with open(p, "a", encoding="utf-8") as f:
+            f.write("changed")
+        res = e.deliver("C", extra_files=["notes.txt"])
+        self.assertEqual(res["verdict"], "noncount")
+        self.assertIsNone(e.act["wake"])
+        self.check(status="stopped", pause_reason="inconsistent", tries=1)
