@@ -1,0 +1,198 @@
+{
+ "round": "E9901",
+ "kind": "example",
+ "batch_id": "fixture",
+ "count": 7,
+ "lengths": {
+  "A1": {
+   "短": [
+    3,
+    6
+   ],
+   "中": [
+    7,
+    9
+   ],
+   "長": [
+    10,
+    12
+   ]
+  },
+  "A2": {
+   "短": [
+    3,
+    7
+   ],
+   "中": [
+    8,
+    10
+   ],
+   "長": [
+    11,
+    14
+   ]
+  },
+  "B1": {
+   "短": [
+    3,
+    8
+   ],
+   "中": [
+    9,
+    12
+   ],
+   "長": [
+    13,
+    16
+   ]
+  }
+ },
+ "words": [
+  {
+   "seq": 1,
+   "word": "fahren",
+   "level": "A1",
+   "senses": [
+    {
+     "i": 0,
+     "n": 4,
+     "pos": "v.",
+     "zh": [
+      "乘（車）",
+      "行駛",
+      "去（搭交通工具）"
+     ],
+     "forms": {
+      "pres3": "fährt",
+      "pret": "fuhr",
+      "perf": "ist gefahren"
+     }
+    },
+    {
+     "i": 1,
+     "n": 4,
+     "pos": "v.",
+     "zh": [
+      "開（車）",
+      "載送（某人）"
+     ],
+     "forms": {
+      "pres3": "fährt",
+      "pret": "fuhr",
+      "perf": "hat gefahren"
+     },
+     "note": "及物用法：ein Auto fahren"
+    }
+   ]
+  },
+  {
+   "seq": 2,
+   "word": "aufstehen",
+   "level": "A1",
+   "senses": [
+    {
+     "i": 0,
+     "n": 4,
+     "pos": "v.",
+     "zh": [
+      "起床",
+      "站起來"
+     ],
+     "forms": {
+      "pres3": "steht auf",
+      "pret": "stand auf",
+      "perf": "ist aufgestanden"
+     },
+     "sep": "auf"
+    }
+   ]
+  },
+  {
+   "seq": 3,
+   "word": "Lieblings-",
+   "level": "A1",
+   "senses": [
+    {
+     "i": 0,
+     "n": 4,
+     "pos": "affix",
+     "zh": [
+      "最喜愛的"
+     ],
+     "note": "構成複合名詞的前綴，如 Lieblingsfarbe"
+    }
+   ]
+  },
+  {
+   "seq": 4,
+   "word": "-mal",
+   "level": "A1",
+   "senses": [
+    {
+     "i": 0,
+     "n": 4,
+     "pos": "affix",
+     "zh": [
+      "……次",
+      "……倍"
+     ],
+     "note": "構成次數副詞：einmal、zweimal、dreimal"
+    }
+   ]
+  },
+  {
+   "seq": 5,
+   "word": "E-Mail",
+   "level": "A2",
+   "senses": [
+    {
+     "i": 0,
+     "n": 4,
+     "pos": "n.",
+     "zh": [
+      "電子郵件"
+     ],
+     "gender": [
+      "f"
+     ],
+     "plural": "E-Mails"
+    }
+   ]
+  },
+  {
+   "seq": 6,
+   "word": "Fahrrad fahren",
+   "level": "A1",
+   "senses": [
+    {
+     "i": 0,
+     "n": 4,
+     "pos": "v.",
+     "zh": [
+      "騎腳踏車"
+     ],
+     "forms": {
+      "pres3": "fährt Fahrrad",
+      "pret": "fuhr Fahrrad",
+      "perf": "ist Fahrrad gefahren"
+     }
+    }
+   ]
+  },
+  {
+   "seq": 7,
+   "word": "genauso … wie",
+   "level": "A1",
+   "senses": [
+    {
+     "i": 0,
+     "n": 4,
+     "pos": "phr.",
+     "zh": [
+      "和…一樣"
+     ]
+    }
+   ]
+  }
+ ]
+}
