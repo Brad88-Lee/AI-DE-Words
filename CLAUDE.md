@@ -1,6 +1,6 @@
 # CLAUDE.md：管線排程任務的規則（Claude，A 與 C）
 
-這份是給**管線排程任務**的：Claude 被排程或喚醒 Issue 叫起來做德語單字管線的 A（生成）或 C（決定）。
+這份是給**管線排程任務**的：Claude 被排程或喚醒 Issue 叫起來做德語單字管線、或例句管線（輪次前綴 `E`）的 A（生成）或 C（決定）。
 使用者在對話裡另外指定工作（開發、審查、查資料）時，照使用者的指示做，不要動 `state.json`、`jobs.md` 與輪次的檔。
 
 ## 一、要不要做、做哪一份
@@ -9,16 +9,19 @@
    - **「最新的 `main`」一律這樣拿**：`git fetch --no-tags origin refs/heads/main`，再 `git checkout --detach FETCH_HEAD`。第二個命令把工作目錄換成剛抓到的那一版；不做的話，根目錄的 `state.json`、prompt 都還是環境原本檢出的舊版。之後讀的檔、建的分支，都是這一版。
    - 分支名要寫完整（`refs/heads/main`），不要只寫 `main`：repo 裡有同名的標籤時，短名稱會抓到標籤，讀到舊的 `state.json`。這份文件每一處「最新的 `main`」都是這個做法。
 2. 只有 `status` 是 `waiting` 時才動作：
-   - `stage` 是 `A` → 照 `prompts/de_prompt_A_word.md` 做。
-   - `stage` 是 `C` → 照 `prompts/de_prompt_C_word.md` 做。
+   - `stage` 是 `A` → 照 `prompts/de_prompt_A_word.md` 做；`round` 的前綴是 `E`（例句）時，改照 `prompts/de_prompt_A_example.md` 做。
+   - `stage` 是 `C` → 照 `prompts/de_prompt_C_word.md` 做；`round` 的前綴是 `E`（例句）時，改照 `prompts/de_prompt_C_example.md` 做。
+   - 兩條管線的流程、分支、交付（第二～四節）都相同，只有 prompt 不同。
+   - 選 prompt 之前，先**重讀切換之後這一版的這份檔案**（舊的檢出可能已經先載入舊版），再依 `stage`、`status`、`round` 選**唯一一份** prompt。
+   - 前綴是 `E` 時再核對：`state.json` 的 `batch.kind` 是 `example`，輪次檔 `word/<輪次>.json` 的 `kind` 是 `example`、`round` 等於 `<輪次>`、`batch_id` 等於 `batch.batch_id`。有任何一項不符：回報不符的地方後結束，不產生任何檔案、不開 PR，也不要改用單字的 prompt。
    - 其他情況（`stage` 是 `B` 或 `done`，`status` 是 `paused`、`stopped`、`done`）→ 回報「無待辦」並結束：不產生任何檔案、不開 PR。
 3. `last_failure_report` 有值：先讀它指的那份失敗報告，再照 prompt 做。
-4. `<輪次>` 是 `state.json` 的 `round`，照抄（正式輪次 `W####`，B1 測試 `T####`）。
+4. `<輪次>` 是 `state.json` 的 `round`，照抄（正式輪次 `W####`，B1 測試 `T####`，例句 `E####`）。
 
 ## 二、只讀指定的檔
 
 - 只讀 prompt 列出的檔，加上 `state.json`、這一份、`scripts/`（只在自檢時執行，不用讀內容）。
-- 自檢命令裡列的資料檔（`de_paradigm.json`、`--rounds-dir word/` 等）由程式讀，你不用讀。
+- 自檢命令裡列的資料檔（`de_paradigm.json`、`--rounds-dir word/`、`--accepted-dir word/`、`final/de_final.json`、清冊等）由程式讀，你不用讀。
 - 不看別的 PR（包含已關閉的）、別的分支（第三節第 1 點除外：只看同名分支有沒有開著的 PR，以及它最後一個提交的 sha 與時間）、git 的歷史紀錄、`attempts/`（失敗報告除外）、`metrics/` 底下的檔、別的輪次的輸出。
 
 ## 三、交付
@@ -42,7 +45,7 @@
 
 ## 四、不要做的事
 
-- 不改 `state.json`、`jobs.md`、`de_used_emoji.txt`、`word_log/de_doubts.jsonl`、`word_log/de_pending.jsonl`、`metrics/`、`attempts/`、`scripts/`、`prompts/`、輪次檔，以及任何其他檔。這些由總管（GitHub Actions）寫。
+- 不改 `state.json`、`jobs.md`、`de_used_emoji.txt`、`word_log/de_doubts.jsonl`、`word_log/de_pending.jsonl`、`metrics/`、`attempts/`、`scripts/`、`prompts/`、輪次檔、清冊（`word/manifest_*.json`）、P、P_check、F，以及任何其他檔。這些由總管（GitHub Actions）寫。
 - 不合併、不關閉 PR；不在喚醒 Issue 留言，也不關它。這些都由總管做。
 - prompt 裡不寫 `/model`；模型由排程任務的設定決定。
 - Python 一律用 `python3 -I` 執行。

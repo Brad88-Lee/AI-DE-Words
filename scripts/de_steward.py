@@ -245,6 +245,15 @@ def round_file(rid):
     return f"word/{rid}.json"
 
 
+def example_stage_files(rid, stage):
+    """例句的這個階段收下時寫進 main 的檔（round_ctx.<階段>.files 的應有鍵；D0224 R01）。沒有單字的 A_raw。"""
+    out, rep = paths(rid, stage)
+    extra = {"A": [f"word_log/{rid}A_check.md"],
+             "B": [f"word/{rid}P.json", f"word_log/{rid}P_check.json", f"word_log/{rid}P_check.md"],
+             "C": [f"word/{rid}F.json", f"word_log/{rid}F_check.md"]}[stage]
+    return [out, rep] + extra
+
+
 def stage_files(rid, stage):
     """這個階段通過後 main 上會有的檔（redo 時搬走）。"""
     out, rep = paths(rid, stage)
@@ -464,7 +473,9 @@ def example_upstream(repo, st, rid, pending=None):
     if code != 0:
         return "tool_error", f"上游核對（de_check_example.py round）結束碼 {code}：{err}"
     if rid == st["round"] and st["stage"] == "C" and not pending:
-        # D0221 BC01：C 的派工前與收件時，先用同一套程式重算 P、P_check（JSON 與 Markdown），和 main 上的逐位元組比對
+        # D0221 BC01：C 的重新派工（continue、時鐘恢復、逾時、第 2 類之後）與收件時，先用同一套程式重算 P、P_check
+        # （JSON 與 Markdown），和 main 上的逐位元組比對。B 通過、同一次事件直接派 C 時不跑這一段：P 是這一次剛由 p
+        # 產生、寫入時逐檔核對 sha256 的（Tx.commit），沒有落盤前被改的機會（D0224 R02）
         a, a_rep = (os.path.join(repo, x) for x in paths(rid, "A"))
         code, err = run_tool(EXAMPLE_TOOL, ["pverify", a, os.path.join(repo, paths(rid, "B")[0]), os.path.join(repo, round_file(rid)),
                                             "--report-a", a_rep, "--a-attempt", str(_a_attempt_or_0(st)),
@@ -510,8 +521,12 @@ def _batch_files_problem(repo, st, rid, pending=None):
         if j == k:                                                  # D0221 BC02：目前這一輪已收的階段，產物要和收件時一字不差
             for s in ORDER[:cur]:
                 files = (st["round_ctx"].get(s) or {}).get("files")
-                if not isinstance(files, dict) or not files:
-                    return f"{r} 的 {s} 沒有收件紀錄（round_ctx.{s}.files）：不能確定 main 上的是收下的那一版"
+                want = set(example_stage_files(r, s))
+                if not isinstance(files, dict) or set(files) != want \
+                        or not all(isinstance(h, str) and HEX64.fullmatch(h) for h in files.values()):
+                    # D0224 R01：應有的路徑集合要剛好相同、指紋格式要對（少一個鍵，那個檔就會完全漏驗）
+                    return (f"{r} 的 {s} 收件紀錄（round_ctx.{s}.files）不完整或格式不對：應剛好有 {sorted(want)}"
+                            "，不能確定 main 上的是收下的那一版")
                 for rel, h in sorted(files.items()):
                     if not exists(rel):
                         return f"{rel} 不見了（{r} 的 {s} 收件時有）"
@@ -1701,7 +1716,10 @@ def _apply_result(repo, res, pr_dir, work, now, actions_path=None):
         tx.job("總管", "拒絕", f"PR #{pr}：{reason}（不計 attempt，連續 {st['noncount_streak']} 次）")
         tx.act.update({"close_pr": True, "delete_branch": True,           # A5 1-b：第 2、3 類關 PR 時也刪分支
                        "comment": f"總管：不合規的交付（不計 attempt）。{reason}"})
-        if st["noncount_streak"] >= MAX_NONCOUNT:
+        bad = dispatch_problem(tx.repo, st, rid) if kind_of(rid) == "example" and st["status"] == "waiting" else None
+        if bad:                                                     # D0224 R02：例句重新喚醒前也先驗已落盤的上游
+            stop(tx, *bad)
+        elif st["noncount_streak"] >= MAX_NONCOUNT:
             short_pause(tx, "noncount_limit", f"連續 {st['noncount_streak']} 次不計 attempt 的交付")
         elif st["status"] == "waiting":
             dispatch(tx, "重新喚醒（不計 attempt）")
