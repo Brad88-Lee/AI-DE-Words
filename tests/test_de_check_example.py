@@ -20,6 +20,7 @@ SCRIPTS = os.path.join(HERE, "..", "scripts")
 sys.path.insert(0, SCRIPTS)
 import de_check_example as E   # noqa: E402
 
+ROOT = os.path.join(HERE, "..")
 FIX = os.path.join(HERE, "fixtures", "example")
 ROUND = os.path.join(FIX, "E9901.json")
 OUT_A = os.path.join(FIX, "E9901A.json")
@@ -288,6 +289,10 @@ class GermanFormatTest(unittest.TestCase):
         r = self.one("Wir fahren mit\u00a0dem Bus.")
         self.assertIn("E5n", r)
         self.assertNotIn("E5c", r)
+        for sp in (" \u00a0", "\u00a0\u00a0", "\u00a0 "):                      # D0213 R10：連續空白含不換行空白也擋
+            r = self.one(f"Wir fahren mit{sp}dem Bus.")
+            self.assertIn("E5c", r, repr(sp))
+            self.assertIn("E5n", r, repr(sp))
 
     def test_cjk_and_two_sentences(self):
         self.assertIn("E5d", self.one("Wir fahren mit dem 公車."))
@@ -347,6 +352,11 @@ class DuplicateTest(unittest.TestCase):
                 f.write("[")
             with self.assertRaises(E.Fatal):
                 E.load_accepted(d, "E9901")
+            dump(os.path.join(d, "E9902F.json"), [])                    # D0213 R03：已收的 F 是空陣列＝查重來源壞了
+            with self.assertRaises(E.Fatal):
+                E.load_accepted(d, "E9901")
+        with self.assertRaises(E.Fatal):
+            E.load_accepted("", "E9901")                                 # 空字串不是「省略」
 
 
 class ChineseTest(unittest.TestCase):
@@ -418,7 +428,8 @@ class TargetTest(unittest.TestCase):
         fahr = {"pos": "v.", "zh": ["騎腳踏車"], "forms": {"pres3": "fährt Fahrrad", "pret": "fuhr Fahrrad", "perf": "ist Fahrrad gefahren"}}
         self.assertEqual(tf("Ich fahre gern Fahrrad.", "Fahrrad fahren", ["Fahrrad"], fahr)[1], {"E9c"})
         self.assertEqual(tf("Er fuhr gestern Fahrrad.", "Fahrrad fahren", ["fuhr", "Fahrrad"], fahr)[1], set())
-        self.assertEqual(tf("Ich wasche heute das Geschirr ab.", "Geschirr abwaschen", ["wasche", "Geschirr", "ab"], V)[1], set())
+        wasch = {"pos": "v.", "zh": ["洗碗"], "forms": {"pres3": "wäscht Geschirr ab", "pret": "wusch Geschirr ab", "perf": "hat Geschirr abgewaschen"}}
+        self.assertEqual(tf("Ich wasche heute das Geschirr ab.", "Geschirr abwaschen", ["wasche", "Geschirr", "ab"], wasch)[1], set())
         self.assertEqual(tf("Er geht schnell zum Bus.", "Fahrrad fahren", ["geht", "Bus"], fahr)[1], {"E9m"})
         phr = {"pos": "phr.", "zh": ["x"]}
         self.assertEqual(tf("Er ist so alt wie ich.", "genauso … wie", ["so", "wie"], phr)[1], {"E9m"})   # D0210 R02
@@ -437,8 +448,78 @@ class TargetTest(unittest.TestCase):
         self.assertEqual(tf("Er kommt, um zu helfen.", "um … zu", ["um", "zu"], conj)[1], set())
 
     def test_order_and_overlap(self):
-        self.assertEqual(tf("Ich stehe früh auf.", "aufstehen", ["auf", "stehe"], AUF_STEHEN)[1], {"E9b"})   # 當分寫讀，順序和句子相反
+        # 當分寫讀，順序和句子相反（E9b）；auf 不是能寫在前面分寫的前綴，另報 E9f（D0213 R07）
+        self.assertEqual(tf("Ich stehe früh auf.", "aufstehen", ["auf", "stehe"], AUF_STEHEN)[1], {"E9f", "E9b"})
         self.assertEqual(tf("Wir fahren gern Fahrrad.", "Fahrrad fahren", ["Fahrrad", "fahren"], V)[1], {"E9b"})
+
+    def test_wrong_word_in_phrase_or_sup(self):
+        # D0213 R07：多字詞條一對一配對、固定成分不能被別的字的變化頂替；am … 要像 sup；前綴在前的分寫要相鄰
+        src = {e["word"]: e["senses"][0] for e in load(os.path.join(ROOT, "final", "de_final.json"))}
+        for word, de, form, rule in [("Ski fahren", "Ich fuhr gestern Rad.", ["fuhr", "Rad"], "E9m"),
+                                     ("Geld verdienen", "Er hat Zeit.", ["hat", "Zeit"], "E9m"),
+                                     ("gern", "Ich spiele am Montag.", ["am Montag"], "E9f"),
+                                     ("gut", "Ich erkenne ihn am guten Geschmack.", ["am guten"], "E9f"),
+                                     ("aufstehen", "Auf dem Tisch stehen zwei Tassen.", ["Auf", "stehen"], "E9f")]:
+            self.assertIn(rule, tf(de, word, form, src[word])[1], word)
+        for word, de, form in [("Ski fahren", "Ich fuhr gestern Ski.", ["fuhr", "Ski"]),
+                               ("Geld verdienen", "Er hat viel Geld verdient.", ["Geld", "verdient"]),
+                               ("zu sein", "Die Tür ist zu.", ["ist", "zu"]),
+                               ("Chef werden", "Er wird bald Chef.", ["wird", "Chef"]),
+                               ("gern", "Ich trinke am liebsten Tee.", ["am liebsten"]),
+                               ("gut", "Sie singt am besten.", ["am besten"]),
+                               ("kennenlernen", "Wir wollen uns kennen lernen.", ["kennen lernen"]),
+                               ("kennenlernen", "Wir wollen uns kennen lernen.", ["kennen", "lernen"])]:
+            self.assertEqual(tf(de, word, form, src[word])[1] & {"E9m", "E9f"}, set(), (word, de))
+
+    def test_multi_word_verb_roles(self):
+        # D0215 N01：動詞成分只能用這個動詞自己的變體去對；冠詞、前綴、完成式助動詞不能頂替。確定缺件 ERROR（E9c），
+        # 可能是不規則形態才 WARN（E9m）。正確、完整的 form 不報。
+        src = {e["word"]: e["senses"][0] for e in load(os.path.join(ROOT, "final", "de_final.json"))}
+        for word, de, form, rule in [("ein Paket wiegen", "Ich hole ein Paket.", ["ein Paket"], "E9c"),
+                                     ("Geschirr abtrocknen", "Ich hole das Geschirr ab.", ["Geschirr", "ab"], "E9c"),
+                                     ("Geschirr abtrocknen", "Ich trockne das Geschirr ab.", ["trockne", "Geschirr"], "E9c"),
+                                     ("Chef werden", "Er ist Chef.", ["ist", "Chef"], "E9c"),
+                                     ("Müll rausbringen", "Ich bringe den Müll.", ["bringe", "Müll"], "E9c"),
+                                     ("krank sein", "Ich bin krank.", ["bin", "krank"], "E9m")]:
+            self.assertEqual(tf(de, word, form, src[word])[1], {rule}, (word, form))
+        for word, de, form in [("ein Paket wiegen", "Ich wiege ein Paket.", ["wiege", "ein Paket"]),
+                               ("Geschirr abtrocknen", "Ich trockne das Geschirr ab.", ["trockne", "Geschirr", "ab"]),
+                               ("Geschirr abtrocknen", "Es hilft, das Geschirr abzutrocknen.", ["Geschirr", "abzutrocknen"]),
+                               ("Chef werden", "Er ist Chef geworden.", ["Chef geworden"]),
+                               ("Süßigkeiten essen", "Er aß Süßigkeiten.", ["aß", "Süßigkeiten"]),
+                               ("Tee ziehen lassen", "Ich lasse den Tee ziehen.", ["lasse", "Tee ziehen"]),
+                               ("geboren werden", "Ich wurde in Wien geboren.", ["wurde", "geboren"])]:
+            self.assertEqual(tf(de, word, form, src[word])[1], set(), (word, form))
+        # 整個母體：每個多字動詞義項拿掉動詞都要被報；三格（完成式去掉助動詞）與原形都不報
+        data = load(os.path.join(ROOT, "final", "de_final.json"))
+        verbs = [(e["word"], s) for e in data for s in e["senses"] if " " in e["word"] and s["pos"] == "v."]
+        self.assertGreater(len(verbs), 100)
+
+        def quiet(w, s, x):
+            _, err, warn = E.target_spec(w, s, [x])
+            return not (err or warn)
+        self.assertEqual([w for w, s in verbs if quiet(w, s, w.rsplit(" ", 1)[0])], [])
+        self.assertEqual([(w, k) for w, s in verbs for k, f in s["forms"].items()
+                          if not quiet(w, s, f.split(" ", 1)[1] if k == "perf" else f)], [])
+        self.assertEqual([w for w, s in verbs if not quiet(w, s, w)], [])
+
+    def test_final_position_and_split_list(self):
+        # D0215 N02：相鄰看和 lemmas 一起解出來的位置；同規則的多個理由併成一筆
+        src = {e["word"]: e["senses"][0] for e in load(os.path.join(ROOT, "final", "de_final.json"))}
+        de = "Wir kennen sie und wollen ihn kennen lernen."
+        lem = [{"w": "kennen", "f": ["kennen"]}, {"w": "wollen", "f": ["wollen"]}]
+        a = E.analyze(de, "kennenlernen", src["kennenlernen"], ["kennen", "lernen"], lem)
+        self.assertEqual(a["target"], [(30, 36), (37, 43)])
+        self.assertEqual([r for r, _ in a["findings"]], ["E9p"])
+        a = E.analyze("Auf dem Tisch stehen zwei Tassen.", "aufstehen", src["aufstehen"], ["Auf", "stehen"])
+        self.assertEqual([r for r, _ in a["findings"]], ["E9f"])
+        # D0215 N06：kennen zu lernen 可以；不在清單裡的前綴在前分寫要報；am … 整個字比 sup
+        for word, de, form, want in [("kennenlernen", "Es freut mich, dich kennen zu lernen.", ["kennen", "lernen"], set()),
+                                     ("entgegennehmen", "Ich kann das Paket entgegen nehmen.", ["entgegen", "nehmen"], {"E9f"}),
+                                     ("kaputtmachen", "Du kannst das Glas kaputt machen.", ["kaputt", "machen"], {"E9f"}),
+                                     ("schön", "Er sitzt am schönen See.", ["am schönen"], {"E9f"}),
+                                     ("schön", "Sie singt am schönsten.", ["am schönsten"], set())]:
+            self.assertEqual(tf(de, word, form, src[word])[1], want, (word, de))
 
     def test_second_use_is_warn_only(self):
         # D0210 R01：同拼法再出現一次，可能是地名、別的構式；一律交 B

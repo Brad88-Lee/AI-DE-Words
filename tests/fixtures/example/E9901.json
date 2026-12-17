@@ -1,7 +1,32 @@
 {
+ "schema_version": 1,
  "round": "E9901",
  "kind": "example",
+ "mode": "full",
  "batch_id": "fixture",
+ "chunker": {
+  "name": "de_example_chunk",
+  "version": 2
+ },
+ "rules_version": 1,
+ "norm_version": 1,
+ "fp_version": 1,
+ "source": {
+  "final": {
+   "path": "final/de_final.json",
+   "bytes": 1000,
+   "sha256": "20324ad4a9bfdd05997ab925053f06ddd7c42188334acbed72eb18077bcc7db5",
+   "git_blob": "7788a49ba6b8647c43c78c7875474c4344bc8e68"
+  },
+  "index": {
+   "path": "de_word_index.json",
+   "bytes": 100,
+   "sha256": "5d8b307d2e9ecb18015a1f9937599f0a3a1cd1eca447f75fb4dba5a00a7c9038",
+   "git_blob": "0aa2afb82f250a8be49cfc0639f8f4480a3b24e8"
+  },
+  "commit": null
+ },
+ "slots_sha256": "95eac9b7e609afaf07edd6e23321e7984f605dd45e0f5673d9ff71e7865775e0",
  "count": 7,
  "lengths": {
   "A1": {
@@ -56,6 +81,7 @@
     {
      "i": 0,
      "n": 4,
+     "fp": "ef24618ee6321cbfc6ea8d66a55000a858dd6b7eb4f2068cf129bc241b587507",
      "pos": "v.",
      "zh": [
       "乘（車）",
@@ -71,6 +97,7 @@
     {
      "i": 1,
      "n": 4,
+     "fp": "cbfb6e45d9becf00635fb0b6dc18bd860152a540bb9f197612fc5c3a34a43b4b",
      "pos": "v.",
      "zh": [
       "開（車）",
@@ -93,6 +120,7 @@
     {
      "i": 0,
      "n": 4,
+     "fp": "63b2a6ede22ac36c54ad4e42031786422b1629d809b3f1481d01b024279efe27",
      "pos": "v.",
      "zh": [
       "起床",
@@ -115,6 +143,7 @@
     {
      "i": 0,
      "n": 4,
+     "fp": "f44bc592c8141ec4d97f16321ee9e0ea46186f1a12a87a7de84d9745a639e937",
      "pos": "affix",
      "zh": [
       "最喜愛的"
@@ -131,6 +160,7 @@
     {
      "i": 0,
      "n": 4,
+     "fp": "3dd796860165cc702e381dfd34d7d16542514247dca486070a8b67adc5af33e1",
      "pos": "affix",
      "zh": [
       "……次",
@@ -148,6 +178,7 @@
     {
      "i": 0,
      "n": 4,
+     "fp": "8f070ac851055287952bdbc4295d8968c07af482b7c23d037970c01d65cd570b",
      "pos": "n.",
      "zh": [
       "電子郵件"
@@ -167,6 +198,7 @@
     {
      "i": 0,
      "n": 4,
+     "fp": "254ba61e79a0cddb99885e94913f00e7920a505356f28d298c964b556f3ff676",
      "pos": "v.",
      "zh": [
       "騎腳踏車"
@@ -187,6 +219,7 @@
     {
      "i": 0,
      "n": 4,
+     "fp": "c2da03a0f96507ccfde30d38cf003d7f88fb473c1f259d5bfb2e3d2461533e85",
      "pos": "phr.",
      "zh": [
       "和…一樣"
