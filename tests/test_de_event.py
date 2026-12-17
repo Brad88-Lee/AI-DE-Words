@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""A5 第 ③ 段的測試（AI-TALK D0097）：scripts/de_event.py（各種事件的串接）、兩個 workflow 與腳本對得上、
+"""A5 第 ③ 段的測試（D0097）：scripts/de_event.py（各種事件的串接）、兩個 workflow 與腳本對得上、
 這一段順手改的三支（第 2、3 類刪分支、pr-gate 與看門狗只看目標分支是 main 的 PR、帶預期版本刪分支）。
 真的 git（本機空遠端）＋假的 gh；沒有在 GitHub 上跑（A6）。執行：python3 -I -m unittest discover -s tests"""
 import json

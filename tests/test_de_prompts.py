@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""A5 第 ② 段：三份 prompt 的範例要能通過檢查程式，而且前後一致。規格：AI-TALK D0087 第 6 點。
+"""A5 第 ② 段：三份 prompt 的範例要能通過檢查程式，而且前後一致。規格：D0087 第 6 點。
 
 執行（在 repo 根目錄）：python3 -I -m unittest discover -s tests -p "test_de_prompts.py" -v
 
