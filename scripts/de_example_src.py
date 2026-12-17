@@ -7,6 +7,9 @@
 
 - 來源：final/de_final.json（成品）＋ de_word_index.json（級別）；記兩個檔的 sha256 與 git blob id
   （和 `git hash-object` 相同，不靠 git 就算得出來，淺層 clone 也一樣），提交 id 有給才記。
+  只有本機預覽可以不給提交（null）；進批（第 3 步的切批入口）一律要給，核對時給了預期的提交就不收 null（D0213 R02）。
+- 輪次身分（D0213 R01）：標準檔名 E####.json 要和檔內的 round 相同；總管另外明傳預期的批次與輪次（expect_*），
+  檔名、檔內、清冊、派工四者要一致。
 - 義項指紋 fp（第 1 版）：sha256(canon({"fp_version":1, "word", "level", "sense"}))，sense 是成品裡的整個義項物件
   （含 note、parts 等所有欄位；zh 保留順序；缺欄位和 null 不同）。canon＝鍵排序、不轉義非 ASCII、無空白的 JSON。
   義項用 (word, i) 對應（i＝在成品 senses 裡的位置，0 起算），再比指紋；程式不猜位置（R05）。
@@ -27,7 +30,8 @@ import de_check_word as W      # noqa: E402
 
 SCHEMA_VERSION = 1
 FP_VERSION = 1
-CHUNKER = {"name": "de_example_chunk", "version": 1}
+CHUNKER = {"name": "de_example_chunk", "version": 2}     # 2：先替每一輪挑風險類、再補滿；大小寫組照同輪成組算（D0213 R06）
+SUPPORTED_CHUNKER = (2,)          # 讀得懂的切輪程式版本；其他版本（含舊的 1）一律結束碼 2，要重切或明示遷移（D0213 R05）
 CEFR = ("A1", "A2", "B1")
 LEN_NAMES = ("短", "中", "長")
 # 長度表（D0205 第三節第 5 點）：字數＝依空白切開、不含字母或數字的塊不算（D0208 R09）。改了要升 CHUNKER 的 version。
@@ -42,6 +46,9 @@ HEX64 = re.compile(r"[0-9a-f]{64}")
 HEX40 = re.compile(r"[0-9a-f]{40}")
 BATCH_ID = re.compile(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,39}")
 ROUND_NAME = re.compile(r"E[0-9]{4}")
+TRIAL_ROUND = re.compile(r"E9[0-9]{3}")     # 試跑的輪號（E9001～）；正式輪從 E0001 起，試跑不能用（D0213 R04）
+ROUND_FILE = re.compile(r"(E[0-9]{4})\.json")
+SELECTION_KEYS = ("sizes", "quotas", "coverage", "classes", "pool", "order", "quota_rule")
 MODES = ("full",)                  # 輪次檔的模式：目前只有完整輪（每個字的全部義項）；補句輪之後另加（D0211 第二節）
 BATCH_MODES = ("trial",)           # 清冊的模式：目前只有試跑；正式批（formal）等試跑後再加
 
@@ -108,6 +115,10 @@ class Source:
                 for key in ("i", "n", "fp"):
                     if key in s:
                         raise Fatal(f"成品 {e['word']} 義項 {k} 有保留給輪次檔的鍵 {key}")
+                fm = s.get("forms")
+                if "forms" in s and not (isinstance(fm, dict) and set(fm) == {"pres3", "pret", "perf"}
+                                         and all(v is None or (isinstance(v, str) and v.strip()) for v in fm.values())):
+                    raise Fatal(f"成品 {e['word']} 義項 {k} 的 forms 要剛好有 pres3、pret、perf，值是非空字串或 null（D0213 R09）")
         if commit is not None and not HEX40.fullmatch(commit):
             raise Fatal(f"提交 id 要是 40 個小寫十六進位字元：{commit!r}")
         self.entries = final
@@ -177,22 +188,28 @@ def check_source_info(info, where):
         bad("commit 要是 40 個小寫十六進位字元或 null")
 
 
+def _int(v):
+    """嚴格的整數：type 是 int（bool、1.0 都不算；D0213 R05）。"""
+    return type(v) is int
+
+
 def check_versions(obj, where, norm_version, rules_version=None):
     def bad(msg):
         raise Fatal(f"{where}格式不對：{msg}")
-    if obj.get("schema_version") != SCHEMA_VERSION or isinstance(obj.get("schema_version"), bool):
-        bad(f"schema_version 要是 {SCHEMA_VERSION}")
+    if not _int(obj.get("schema_version")) or obj["schema_version"] != SCHEMA_VERSION:
+        bad(f"schema_version 要是整數 {SCHEMA_VERSION}")
     if not isinstance(obj.get("batch_id"), str) or not BATCH_ID.fullmatch(obj["batch_id"]):
         bad(f"batch_id 要是 1～40 個英數字、底線、點、連字號（英數字開頭）：{obj.get('batch_id')!r}")
     ch = obj.get("chunker")
-    if not isinstance(ch, dict) or set(ch) != {"name", "version"} or ch["name"] != CHUNKER["name"] \
-            or not isinstance(ch["version"], int) or isinstance(ch["version"], bool) or ch["version"] < 1:
-        bad("chunker 要是 {name: de_example_chunk, version: 正整數}")
+    if not isinstance(ch, dict) or set(ch) != {"name", "version"} or ch["name"] != CHUNKER["name"] or not _int(ch["version"]):
+        bad("chunker 要是 {name: de_example_chunk, version: 整數}")
+    if ch["version"] not in SUPPORTED_CHUNKER:
+        bad(f"chunker.version 是 {ch['version']}，這支程式只讀得懂 {'、'.join(map(str, SUPPORTED_CHUNKER))}：要重切或明示遷移（D0213 R05）")
     for k, want in (("norm_version", norm_version), ("fp_version", FP_VERSION)):
-        if obj.get(k) != want or isinstance(obj.get(k), bool):
-            bad(f"{k} 要是 {want}（程式的版本），寫的是 {obj.get(k)!r}")
+        if not _int(obj.get(k)) or obj[k] != want:
+            bad(f"{k} 要是整數 {want}（程式的版本），寫的是 {obj.get(k)!r}")
     rv = obj.get("rules_version")
-    if not isinstance(rv, int) or isinstance(rv, bool) or rv < 1:
+    if not _int(rv) or rv < 1:
         bad("rules_version 要是正整數")
     if rules_version is not None and rv != rules_version:
         bad(f"rules_version 是 {rv}，現在的規則檔是 {rules_version}：規則改過，這一批要重切或明示遷移（D0208 R05）")
@@ -202,8 +219,11 @@ def check_versions(obj, where, norm_version, rules_version=None):
 SLOT_KEYS = ("word", "i", "level", "seq", "round", "n", "fp", "adopted")
 
 
-def check_manifest(m, norm_version, rules_version=None):
-    """清冊的格式（不比來源）。回傳 m。"""
+def check_manifest(m, norm_version, rules_version=None, require_commit=False):
+    """清冊的格式（不比來源）。回傳 m。
+    試跑批（mode trial）的輪號要是 E9xxx；selection 的 sizes、quotas 要和 slots 重算的一致；slots 要照 rounds 的順序、
+    同一輪裡照「級別 A1→A2→B1、同級別照 seq」排（D0213 R04）。風險類的涵蓋要有成品才算得出來，由 trial --verify 重切核對，
+    切批時再固定整份清冊的 sha256（第 3 步）。require_commit：進批用，source.commit 不能是 null（D0213 R02）。"""
     def bad(msg):
         raise Fatal(f"清冊格式不對：{msg}")
     if not isinstance(m, dict):
@@ -217,10 +237,13 @@ def check_manifest(m, norm_version, rules_version=None):
     if m["mode"] not in BATCH_MODES:
         bad(f"mode 要是 {'、'.join(BATCH_MODES)} 之一")
     check_versions(m, "清冊", norm_version, rules_version)
-    if not isinstance(m["seed"], int) or isinstance(m["seed"], bool):
+    if require_commit and m["source"]["commit"] is None:
+        bad("source.commit 是 null：這份是本機預覽，不能進批（切批時要給 --source-commit，D0213 R02）")
+    if not _int(m["seed"]):
         bad("seed 要是整數")
-    if not isinstance(m["selection"], dict):
-        bad("selection 要是物件")
+    sel = m["selection"]
+    if not isinstance(sel, dict) or set(sel) != set(SELECTION_KEYS):
+        bad("selection 的鍵要剛好是 " + "、".join(SELECTION_KEYS))
     rounds = m["rounds"]
     if not isinstance(rounds, list) or not rounds:
         bad("rounds 要是非空陣列")
@@ -230,7 +253,9 @@ def check_manifest(m, norm_version, rules_version=None):
             bad("rounds 的每筆要剛好有 round、file_sha256、words、senses、sentences")
         if not isinstance(r["round"], str) or not ROUND_NAME.fullmatch(r["round"]) or not _hex(r["file_sha256"], HEX64):
             bad(f"rounds 的 round 或 file_sha256 不對：{r.get('round')!r}")
-        if not all(isinstance(r[k], int) and not isinstance(r[k], bool) and r[k] >= 1 for k in ("words", "senses", "sentences")):
+        if m["mode"] == "trial" and not TRIAL_ROUND.fullmatch(r["round"]):
+            bad(f"試跑批的輪號要是 E9 開頭（E9001～）：{r['round']}（正式輪號不能掛在試跑批，D0213 R04）")
+        if not all(_int(r[k]) and r[k] >= 1 for k in ("words", "senses", "sentences")):
             bad(f"{r['round']} 的 words、senses、sentences 要是正整數")
         names.append(r["round"])
     if len(set(names)) != len(names):
@@ -244,7 +269,7 @@ def check_manifest(m, norm_version, rules_version=None):
             bad("slots 的每筆鍵要依序是 " + "、".join(SLOT_KEYS))
         if not isinstance(s["word"], str) or not s["word"] or not unicodedata.is_normalized("NFC", s["word"]):
             bad("slots 的 word 要是非空 NFC 字串")
-        if not all(isinstance(s[k], int) and not isinstance(s[k], bool) for k in ("i", "seq", "n")) or s["i"] < 0 or s["n"] < 4:
+        if not all(_int(s[k]) for k in ("i", "seq", "n")) or s["i"] < 0 or s["n"] < 4:
             bad(f"slots 的 i、seq、n 要是整數（i ≥ 0、n ≥ 4）：{s['word']}")
         if s["level"] not in CEFR or s["round"] not in names or not _hex(s["fp"], HEX64):
             bad(f"slots 的 level、round 或 fp 不對：{s['word']}")
@@ -259,23 +284,65 @@ def check_manifest(m, norm_version, rules_version=None):
         mine = [s for s in slots if s["round"] == r["round"]]
         if len({s["word"] for s in mine}) != r["words"] or len(mine) != r["senses"] or sum(s["n"] for s in mine) != r["sentences"]:
             bad(f"{r['round']} 的 words、senses、sentences 和 slots 算的不同")
+    # slots 的順序：照 rounds 的順序分段；同一輪裡照 (級別, seq, i)；同一個字的義項連在一起
+    want = sorted(slots, key=lambda s: (names.index(s["round"]), CEFR.index(s["level"]), s["seq"], s["i"]))
+    if want != slots:
+        bad("slots 的順序要照 rounds 的順序、同一輪照「級別 A1→A2→B1、同級別照 seq、同字照 i」")
+    # selection 的 sizes、quotas 和 slots 重算的要一致（seed、coverage 靠重切核對）
+    if not isinstance(sel["sizes"], dict) or list(sel["sizes"]) != names or not isinstance(sel["quotas"], dict) \
+            or list(sel["quotas"]) != names or not isinstance(sel["coverage"], dict) or list(sel["coverage"]) != names:
+        bad("selection 的 sizes、quotas、coverage 要剛好照 rounds 的順序列每一輪")
+    for r in rounds:
+        rid = r["round"]
+        if sel["sizes"][rid] != r["words"]:
+            bad(f"selection.sizes.{rid} 是 {sel['sizes'][rid]!r}，slots 算出 {r['words']} 字")
+        lv = {x: 0 for x in CEFR}
+        for w, level in {(s["word"], s["level"]) for s in slots if s["round"] == rid}:
+            lv[level] += 1
+        if sel["quotas"][rid] != lv:
+            bad(f"selection.quotas.{rid} 是 {sel['quotas'][rid]!r}，slots 算出 {lv}")
     return m
 
 
 # ---------- 核對（有來源、有清冊時） ----------
 
+def check_identity(rnd, path=None, expect_round=None, expect_batch=None):
+    """輪次身分（D0213 R01）：標準檔名 E####.json 要和檔內的 round 相同；給了預期的輪次、批次就要相同。
+    回傳核對過的項目；對不上丟 Mismatch。"""
+    errs, done = [], []
+    if path is not None:
+        m = ROUND_FILE.fullmatch(os.path.basename(path))
+        if m:
+            done.append("檔名")
+            if m.group(1) != rnd["round"]:
+                errs.append(f"檔名是 {os.path.basename(path)}，檔內的 round 是 {rnd['round']}（別輪的檔放錯路徑）")
+    if expect_round is not None:
+        done.append("預期輪次")
+        if rnd["round"] != expect_round:
+            errs.append(f"預期的輪次是 {expect_round}，檔內的 round 是 {rnd['round']}")
+    if expect_batch is not None:
+        done.append("預期批次")
+        if rnd["batch_id"] != expect_batch:
+            errs.append(f"預期的批次是 {expect_batch}，檔內的 batch_id 是 {rnd['batch_id']}")
+    if errs:
+        raise Mismatch(errs)
+    return done
+
+
 def verify_round(rnd, raw=None, source=None, manifest=None):
-    """rnd 是 de_check_example.validate_round 驗過格式的輪次檔，raw 是它的原始位元組。
+    """rnd 是 de_check_example.validate_round 驗過格式的輪次檔，raw 是它的原始位元組（給了 manifest 就一定要給）。
     給了 source：重算每個字的 level、seq、義項（含 zh 的順序、全部欄位、指紋）並比對；給了 manifest：比對批次、版本、
     來源、slots_sha256、這一輪的槽位（字、義項、順序、句數、指紋）與檔案的 sha256。
     回傳核對過的項目清單；對不上就丟 Mismatch（列出全部位置，不猜）。"""
     errs, done = [], []
+    if manifest is not None and raw is None:
+        raise Fatal("核對清冊時要給輪次檔的原始位元組（才驗得了檔案的 sha256，D0213 R01）")
     if source is not None:
         done.append("來源")
         if rnd["source"]["final"] != source.info["final"] or rnd["source"]["index"] != source.info["index"]:
             errs.append("輪次檔記的來源版本（sha256／git blob）和現在的成品或索引檔不同")
-        if source.info["commit"] is not None and rnd["source"]["commit"] not in (None, source.info["commit"]):
-            errs.append(f"輪次檔記的提交是 {rnd['source']['commit']}，給的是 {source.info['commit']}")
+        if source.info["commit"] is not None and rnd["source"]["commit"] != source.info["commit"]:
+            errs.append(f"輪次檔記的提交是 {rnd['source']['commit']}，預期的是 {source.info['commit']}（給了預期的提交就不收 null，D0213 R02）")
         if rnd["lengths"] != LENGTHS:
             errs.append("lengths 和程式的長度表不同")
         for r in rnd["words"]:
@@ -309,7 +376,7 @@ def verify_round(rnd, raw=None, source=None, manifest=None):
         if entry is None:
             errs.append(f"清冊裡沒有 {rnd['round']}")
         else:
-            if raw is not None and sha256(raw) != entry["file_sha256"]:
+            if sha256(raw) != entry["file_sha256"]:
                 errs.append(f"{rnd['round']} 的檔案 sha256 和清冊記的不同（檔被改過或重切過）")
             mine = [(s["word"], s["i"], s["level"], s["seq"], s["n"], s["fp"]) for s in manifest["slots"] if s["round"] == rnd["round"]]
             have = [(r["word"], s["i"], r["level"], r.get("seq"), s["n"], s["fp"]) for r in rnd["words"] for s in r["senses"]]

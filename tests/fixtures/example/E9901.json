@@ -6,7 +6,7 @@
  "batch_id": "fixture",
  "chunker": {
   "name": "de_example_chunk",
-  "version": 1
+  "version": 2
  },
  "rules_version": 1,
  "norm_version": 1,

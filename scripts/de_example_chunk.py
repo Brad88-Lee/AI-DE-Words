@@ -6,26 +6,32 @@
           [--rounds E9001,E9002,E9003] [--sizes 100,50,25] [--source-commit <40 碼>] [--verify]
 
 trial：照 D0206 第七節＋D0208 R12 挑試跑的字、切三輪，寫出三個輪次檔（<輪次>.json）與一份槽位清冊
-       （manifest_<批次>.json）到 --out-dir。資料夾裡已經有同名的檔就停下（不覆蓋）。寫完自己再讀回來，
-       用 de_check_example.py 的格式檢查與 de_example_src.verify_round 核對一次。
-  --verify：不寫檔。重切一次，和 --out-dir 裡現有的檔逐位元比；不同就結束碼 1（給第 3 步搬進 word/ 前、或審查時重現）。
-  --source-commit：成品所在的提交。給了就用 git 核對這個提交裡的 final/de_final.json、de_word_index.json 和讀到的檔相同，
-       再記進輪次檔與清冊；不給就記 null（sha256 與 git blob 照記，內容一樣就認得出來）。
+       （manifest_<批次>.json）。--out-dir 要是**還不存在**的資料夾（D0213 R08）：先寫進同一層的暫存資料夾、
+       從磁碟讀回來用 de_check_example.py 的格式檢查與 de_example_src.verify_round 核對，過了才把整個資料夾改名成 --out-dir
+       （一次發布：不會只留下前幾個檔；--out-dir 已經存在就停下、不覆蓋）。輪號只收 E9xxx（試跑；正式輪號另外切）。
+  --verify：不寫檔。重切一次，和 --out-dir 裡現有的檔逐位元比，資料夾裡多出的輪次檔或清冊也算不同；不同就結束碼 1
+       （給第 3 步搬進 word/ 前、或審查時重現）。
+  --source-commit：成品所在的提交（40 碼）。給了就用 git 確認它是 commit 物件（不是 tree 或 blob），且這個提交裡的
+       final/de_final.json、de_word_index.json 和讀到的檔相同，再記進輪次檔與清冊。不給就記 null：只能當本機預覽，
+       進批（第 3 步的切批入口）一定要給（D0213 R02）。
 
 挑字（試跑）：
   1. 每輪的級別配額＝字數的三分之一，餘數照 A1、A2、B1 的順序補（100 → 34／33／33、50 → 17／17／16、25 → 9／8／8）。
   2. 風險類（CLASSES）分兩種：「每輪必有」每一輪都至少一個字；「三輪合計必有」排到固定的一輪（home）。
-     先照 CLASSES 的順序替還沒涵蓋的類挑一個字（固定亂數種子、候選照成品順序），再照級別配額隨機補滿。
-     「只差大小寫」一次挑一組（兩個字放同一輪）。三輪的字不重複。
+     第一階段：照輪次、再照 CLASSES 的順序，替每一輪還沒涵蓋的類挑一個字（固定亂數種子、候選照成品順序）；
+     第二階段：全部輪次的風險類都挑完之後，才照級別配額隨機補滿（先補滿前一輪不會吃掉後一輪的候選，D0213 R06）。
+     「只差大小寫」一次挑一組（兩個字放同一輪），涵蓋照「同一輪裡兩個字都在」的完整組數算。三輪的字不重複。
+     前綴 affix 只有 29 字、卻是「每輪必有」：明列的例外（D0213 第二節第 4 點）。
   3. 一輪裡的字照「級別 A1→A2→B1、同級別照成品的順序」排；seq＝成品裡的位置（1 起算）。
   4. 每個字帶全部義項（完整輪）；義項帶 i、n＝max(4, 意思數)、fp（指紋）與成品的欄位（不帶 parts、parts_form）。
 
-結束碼：0＝成功；1＝--verify 發現不同；2＝用法、環境或輸入檔錯誤（含挑不出某個風險類、out-dir 已有同名的檔）。
+結束碼：0＝成功；1＝--verify 發現不同；2＝用法、環境或輸入檔錯誤（含挑不出某個風險類、--out-dir 已經存在、空的清單）。
 規格：D0206 第二、七節＋D0208 第三節 R05、R07、R12＋D0211 第二節。正式批（E0001 起）的切法等試跑之後再加。
 """
 import argparse
 import os
 import random
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -95,13 +101,20 @@ def quotas(size):
     return {lv: base + (1 if k < rest else 0) for k, lv in enumerate(S.CEFR)}
 
 
+def complete_pairs(picked, mates):
+    """picked 裡「只差大小寫」的完整組數（同一組的字都在 picked 裡）。"""
+    have = set(picked)
+    groups = {w.casefold() for w in picked if len(mates[w.casefold()]) > 1 and all(x in have for x in mates[w.casefold()])}
+    return len(groups)
+
+
 def select(src, rounds, sizes, seed):
     """回傳 ({輪次: [詞條,…]（已排序）}, selection 紀錄)。"""
-    if len(rounds) != len(sizes) or len(set(rounds)) != len(rounds):
-        raise Fatal("--rounds 與 --sizes 的個數要一樣、輪次不能重複")
+    if not rounds or len(rounds) != len(sizes) or len(set(rounds)) != len(rounds):
+        raise Fatal("--rounds 與 --sizes 要非空、個數一樣、輪次不能重複")
     for r in rounds:
-        if not S.ROUND_NAME.fullmatch(r):
-            raise Fatal(f"輪次要是 E 加 4 個 ASCII 數字：{r!r}")
+        if not S.TRIAL_ROUND.fullmatch(r):
+            raise Fatal(f"試跑的輪次要是 E9 加 3 個 ASCII 數字（E9001～）：{r!r}（正式輪號不能用在試跑，D0213 R04）")
     if any(s < 2 * len(CLASSES) for s in sizes):
         raise Fatal(f"每輪至少 {2 * len(CLASSES)} 字（風險類要放得下）")
     rng = random.Random(seed)
@@ -116,21 +129,26 @@ def select(src, rounds, sizes, seed):
     totals = [c for c, _, sc in CLASSES if sc == "total"]
     home = {c: rounds[k % len(rounds)] for k, c in enumerate(totals)}
     used, plan, record = set(), {}, {"sizes": dict(zip(rounds, sizes)), "quotas": {}, "coverage": {}}
-    for rid, size in zip(rounds, sizes):
-        q = quotas(size)
-        left = dict(q)
-        picked = []
+    left = {rid: quotas(size) for rid, size in zip(rounds, sizes)}
+    picked = {rid: [] for rid in rounds}
 
-        def take(unit):
-            for w in unit:
-                picked.append(w)
-                used.add(w)
-                left[src.level[w]] -= 1
+    def take(rid, unit):
+        for w in unit:
+            picked[rid].append(w)
+            used.add(w)
+            left[rid][src.level[w]] -= 1
 
+    def covered(c, rid):
+        if c == "casepair":
+            return complete_pairs(picked[rid], mates) > 0
+        return any(c in cls[w] for w in picked[rid])
+
+    # 第一階段：每一輪的風險類
+    for rid in rounds:
         for c, label, scope in CLASSES:
             if scope == "total" and home[c] != rid:
                 continue
-            if any(c in cls[w] for w in picked):
+            if covered(c, rid):
                 continue
             units = []
             for w in words:
@@ -142,20 +160,25 @@ def select(src, rounds, sizes, seed):
                 need = {}
                 for x in unit:
                     need[src.level[x]] = need.get(src.level[x], 0) + 1
-                if all(left[lv] >= n for lv, n in need.items()):
+                if all(left[rid][lv] >= n for lv, n in need.items()):
                     units.append(unit)
             if not units:
                 raise Fatal(f"{rid} 挑不出「{label}」的字（級別配額或已用過的字擋住了）")
-            take(rng.choice(units))
+            take(rid, rng.choice(units))
+    # 第二階段：各輪照級別配額補滿
+    for rid, size in zip(rounds, sizes):
         for lv in S.CEFR:
             pool = [w for w in words if src.level[w] == lv and w not in used]
-            if left[lv] < 0 or len(pool) < left[lv]:
+            if left[rid][lv] < 0 or len(pool) < left[rid][lv]:
                 raise Fatal(f"{rid} 的 {lv} 配額補不滿")
-            take(rng.sample(pool, left[lv]))
-        picked.sort(key=lambda w: (S.CEFR.index(src.level[w]), src.pos[w]))
-        plan[rid] = picked
-        record["quotas"][rid] = q
-        record["coverage"][rid] = {c: sum(1 for w in picked if c in cls[w]) for c, _, _ in CLASSES}
+            take(rid, rng.sample(pool, left[rid][lv]))
+        got = sorted(picked[rid], key=lambda w: (S.CEFR.index(src.level[w]), src.pos[w]))
+        plan[rid] = got
+        record["quotas"][rid] = quotas(size)
+        cov = {c: sum(1 for w in got if c in cls[w]) for c, _, _ in CLASSES}
+        cov["casepair"] = complete_pairs(got, mates)                     # 完整組數（D0213 R06）
+        cov["casepair_words"] = sum(1 for w in got if "casepair" in cls[w])   # 成品裡有搭檔的字數（含搭檔不在這一輪的）
+        record["coverage"][rid] = cov
     for c, label, scope in CLASSES:
         got = [record["coverage"][r][c] for r in rounds]
         if (scope == "round" and min(got) < 1) or (scope == "total" and sum(got) < 1):
@@ -203,45 +226,77 @@ def self_check(files, src, rules_version):
         if n == name:
             continue
         rnd = E.validate_round(E.W.loads(data.decode("utf-8")), rules_version)
+        S.check_identity(rnd, n, expect_batch=man["batch_id"])
         S.verify_round(rnd, data, src, man)
 
 
+def _git(repo, *args):
+    try:
+        p = subprocess.run(["git", "-C", repo, *args], capture_output=True, text=True, timeout=60)
+    except (OSError, subprocess.SubprocessError) as e:
+        raise Fatal(f"--source-commit 要用 git 核對，git 跑不起來：{e}")
+    return p.returncode, p.stdout.strip(), p.stderr.strip()
+
+
 def check_commit(repo, commit, src):
+    """commit 要是 commit 物件（tree、blob 都不收，D0213 R02），而且裡面的成品與索引檔和讀到的相同。"""
+    rc, out, err = _git(repo, "cat-file", "-t", commit)
+    if rc != 0 or out != "commit":
+        raise Fatal(f"--source-commit：{commit} 不是 commit 物件（git cat-file -t：{out or err[:120]}）")
     for rel, key in ((S.FINAL_REL, "final"), (S.INDEX_REL, "index")):
-        try:
-            p = subprocess.run(["git", "-C", repo, "rev-parse", f"{commit}:{rel}"], capture_output=True, text=True, timeout=60)
-        except (OSError, subprocess.SubprocessError) as e:
-            raise Fatal(f"--source-commit 要用 git 核對，git 跑不起來：{e}")
-        if p.returncode != 0:
-            raise Fatal(f"--source-commit：在 {commit} 找不到 {rel}（{p.stderr.strip()[:120]}）")
-        if p.stdout.strip() != src.info[key]["git_blob"]:
+        rc, out, err = _git(repo, "rev-parse", f"{commit}:{rel}")
+        if rc != 0:
+            raise Fatal(f"--source-commit：在 {commit} 找不到 {rel}（{err[:120]}）")
+        if out != src.info[key]["git_blob"]:
             raise Fatal(f"--source-commit：{commit} 裡的 {rel} 和讀到的檔不同")
 
 
-def publish(out_dir, files):
-    if not os.path.isdir(out_dir):
-        raise Fatal(f"--out-dir 不是資料夾：{out_dir}")
-    clash = [n for n in files if os.path.exists(os.path.join(out_dir, n))]
-    if clash:
-        raise Fatal(f"--out-dir 已經有同名的檔，不覆蓋：{'、'.join(sorted(clash))}")
-    tmps = []
+def read_back(folder, files):
+    """從磁碟讀回 files 裡的每個檔；回傳 {檔名: 位元組}。"""
+    out = {}
+    for n in files:
+        with open(os.path.join(folder, n), "rb") as f:
+            out[n] = f.read()
+    return out
+
+
+def publish(out_dir, files, src, rules_version):
+    """一次發布（D0213 R08）：out_dir 要還不存在；先寫進同一層的暫存資料夾，讀回來和記憶體的位元組比、再照讀檔的人
+    會做的核對一次（self_check），都過了才把暫存資料夾改名成 out_dir。失敗就刪掉暫存資料夾，out_dir 不會出現。
+    改名用 os.rename：out_dir 在檢查之後被別人建成非空資料夾時改名會失敗（不覆蓋）。"""
+    out_dir = os.path.normpath(out_dir)
+    parent = os.path.dirname(out_dir) or "."
+    if os.path.lexists(out_dir):
+        raise Fatal(f"--out-dir 已經存在，不覆蓋：{out_dir}（要給一個還不存在的資料夾）")
+    if not os.path.isdir(parent):
+        raise Fatal(f"--out-dir 的上一層不是資料夾：{parent}")
+    tmp = tempfile.mkdtemp(prefix=f".{os.path.basename(out_dir)}.", dir=parent)
     try:
         for n, data in files.items():
-            fd, tmp = tempfile.mkstemp(prefix=f".{n}.", dir=out_dir)
-            with os.fdopen(fd, "wb") as f:
+            with open(os.path.join(tmp, n), "xb") as f:
                 f.write(data)
-            os.chmod(tmp, 0o644)
-            tmps.append((tmp, os.path.join(out_dir, n)))
-        for tmp, dst in tmps:
-            os.replace(tmp, dst)
-    finally:
-        for tmp, _ in tmps:
-            if os.path.exists(tmp):
-                os.remove(tmp)
+            os.chmod(os.path.join(tmp, n), 0o644)
+        back = read_back(tmp, files)
+        if back != files:
+            raise Fatal("寫出去的檔讀回來和要寫的不同（磁碟或檔案系統的問題）")
+        self_check(back, src, rules_version)
+        os.chmod(tmp, 0o755)
+        os.rename(tmp, out_dir)
+    except BaseException:
+        shutil.rmtree(tmp, ignore_errors=True)
+        raise
 
 
 def verify(out_dir, files):
+    """和 out_dir 現有的檔逐位元比；out_dir 裡多出的輪次檔（E####.json）或清冊（manifest_*.json）也算不同。"""
     diff = []
+    try:
+        names = os.listdir(out_dir)
+    except OSError as e:
+        raise Fatal(f"--out-dir 讀不到：{out_dir}（{e.strerror}）")
+    for n in sorted(names):
+        if n not in files and (S.ROUND_FILE.fullmatch(n) or (n.startswith("manifest_") and n.endswith(".json"))):
+            diff.append(f"{n}（多出來的）")
     for n, data in files.items():
         p = os.path.join(out_dir, n)
         try:
@@ -256,8 +311,11 @@ def verify(out_dir, files):
 
 
 def _csv(v, conv=str):
+    parts = [x.strip() for x in v.split(",")]
+    if not parts or any(not x for x in parts):
+        raise argparse.ArgumentTypeError("要是逗號分開、沒有空項的清單（D0213 R09）")
     try:
-        return tuple(conv(x.strip()) for x in v.split(",") if x.strip())
+        return tuple(conv(x) for x in parts)
     except ValueError:
         raise argparse.ArgumentTypeError("格式不對")
 
@@ -294,7 +352,7 @@ def main(argv=None):
                 return 1
             print(f"[de_example_chunk] {args.out_dir} 的 {len(files)} 個檔和重切的結果逐位元相同")
             return 0
-        publish(args.out_dir, files)
+        publish(args.out_dir, files, src, rules.version)
     except Fatal as e:
         print(f"[de_example_chunk] {e}", file=sys.stderr)
         return 2

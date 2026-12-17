@@ -20,6 +20,7 @@ SCRIPTS = os.path.join(HERE, "..", "scripts")
 sys.path.insert(0, SCRIPTS)
 import de_check_example as E   # noqa: E402
 
+ROOT = os.path.join(HERE, "..")
 FIX = os.path.join(HERE, "fixtures", "example")
 ROUND = os.path.join(FIX, "E9901.json")
 OUT_A = os.path.join(FIX, "E9901A.json")
@@ -288,6 +289,10 @@ class GermanFormatTest(unittest.TestCase):
         r = self.one("Wir fahren mit\u00a0dem Bus.")
         self.assertIn("E5n", r)
         self.assertNotIn("E5c", r)
+        for sp in (" \u00a0", "\u00a0\u00a0", "\u00a0 "):                      # D0213 R10：連續空白含不換行空白也擋
+            r = self.one(f"Wir fahren mit{sp}dem Bus.")
+            self.assertIn("E5c", r, repr(sp))
+            self.assertIn("E5n", r, repr(sp))
 
     def test_cjk_and_two_sentences(self):
         self.assertIn("E5d", self.one("Wir fahren mit dem 公車."))
@@ -347,6 +352,11 @@ class DuplicateTest(unittest.TestCase):
                 f.write("[")
             with self.assertRaises(E.Fatal):
                 E.load_accepted(d, "E9901")
+            dump(os.path.join(d, "E9902F.json"), [])                    # D0213 R03：已收的 F 是空陣列＝查重來源壞了
+            with self.assertRaises(E.Fatal):
+                E.load_accepted(d, "E9901")
+        with self.assertRaises(E.Fatal):
+            E.load_accepted("", "E9901")                                 # 空字串不是「省略」
 
 
 class ChineseTest(unittest.TestCase):
@@ -437,8 +447,28 @@ class TargetTest(unittest.TestCase):
         self.assertEqual(tf("Er kommt, um zu helfen.", "um … zu", ["um", "zu"], conj)[1], set())
 
     def test_order_and_overlap(self):
-        self.assertEqual(tf("Ich stehe früh auf.", "aufstehen", ["auf", "stehe"], AUF_STEHEN)[1], {"E9b"})   # 當分寫讀，順序和句子相反
+        # 當分寫讀，順序和句子相反（E9b）；auf 不是能寫在前面分寫的前綴，另報 E9f（D0213 R07）
+        self.assertEqual(tf("Ich stehe früh auf.", "aufstehen", ["auf", "stehe"], AUF_STEHEN)[1], {"E9f", "E9b"})
         self.assertEqual(tf("Wir fahren gern Fahrrad.", "Fahrrad fahren", ["Fahrrad", "fahren"], V)[1], {"E9b"})
+
+    def test_wrong_word_in_phrase_or_sup(self):
+        # D0213 R07：多字詞條一對一配對、固定成分不能被別的字的變化頂替；am … 要像 sup；前綴在前的分寫要相鄰
+        src = {e["word"]: e["senses"][0] for e in load(os.path.join(ROOT, "final", "de_final.json"))}
+        for word, de, form, rule in [("Ski fahren", "Ich fuhr gestern Rad.", ["fuhr", "Rad"], "E9m"),
+                                     ("Geld verdienen", "Er hat Zeit.", ["hat", "Zeit"], "E9m"),
+                                     ("gern", "Ich spiele am Montag.", ["am Montag"], "E9f"),
+                                     ("gut", "Ich erkenne ihn am guten Geschmack.", ["am guten"], "E9f"),
+                                     ("aufstehen", "Auf dem Tisch stehen zwei Tassen.", ["Auf", "stehen"], "E9f")]:
+            self.assertIn(rule, tf(de, word, form, src[word])[1], word)
+        for word, de, form in [("Ski fahren", "Ich fuhr gestern Ski.", ["fuhr", "Ski"]),
+                               ("Geld verdienen", "Er hat viel Geld verdient.", ["Geld", "verdient"]),
+                               ("zu sein", "Die Tür ist zu.", ["ist", "zu"]),
+                               ("Chef werden", "Er wird bald Chef.", ["wird", "Chef"]),
+                               ("gern", "Ich trinke am liebsten Tee.", ["am liebsten"]),
+                               ("gut", "Sie singt am besten.", ["am besten"]),
+                               ("kennenlernen", "Wir wollen uns kennen lernen.", ["kennen lernen"]),
+                               ("kennenlernen", "Wir wollen uns kennen lernen.", ["kennen", "lernen"])]:
+            self.assertEqual(tf(de, word, form, src[word])[1] & {"E9m", "E9f"}, set(), (word, de))
 
     def test_second_use_is_warn_only(self):
         # D0210 R01：同拼法再出現一次，可能是地名、別的構式；一律交 B

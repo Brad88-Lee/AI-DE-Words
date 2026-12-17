@@ -4,16 +4,21 @@
 用法：
   python3 -I de_check_example.py check <輸出.json> <輪次檔.json> --stage A|P|F [--attempt N]
           [--rules de_check_rules_example.json] [--accepted-dir word/] [--lexicon final/de_final.json]
-          [--json 結果.json] [--out 報告.md]
-  python3 -I de_check_example.py round <輪次檔.json> [--final final/de_final.json --index de_word_index.json] [--manifest 清冊.json]
-          驗輪次檔的格式；給了來源與清冊再重算核對（順序、zh、指紋、涵蓋、輪次身分），印摘要
+          [--json 結果.json] [--out 報告.md] [輪次核對參數]
+  python3 -I de_check_example.py round <輪次檔.json> [輪次核對參數]
+          驗輪次檔的格式與身分；給了來源與清冊再重算核對（順序、zh、指紋、涵蓋、輪次身分），印摘要
+  輪次核對參數（check、round 共用；D0213 R01、R02）：[--final final/de_final.json --index de_word_index.json]
+          [--manifest 清冊.json] [--source-commit 40碼] [--expect-round E####] [--expect-batch 批次]
+          輪次檔的位元組只讀一次；檔名是 E####.json 時要和檔內的 round 相同。參數給了空字串是結束碼 2。
+          總管收件時一律給全部參數（單機診斷可以省略）。
   python3 -I de_check_example.py norm <句子> [更多句子…]      印正規化結果與 sha256（和私有端的比對程式核對向量用）
 
 check：照 de_check_rules_example.json 的等級檢查。--accepted-dir 給了才做跨輪重複（E6c）：讀資料夾裡
        全部 E####F.json，略過目前這一輪；--lexicon 給了才統計 lemmas 的 w 不在字表的筆數（只統計，不報）。
-結束碼：check — 0＝通過（P 階段一律 0）、1＝有 ERROR；round — 0＝格式對（給了來源、清冊時也都對得上）、
-        1＝和來源或清冊對不上（逐處列出）；三個指令都是 2＝用法或環境錯誤（缺檔、輪次檔或清冊格式錯、
-        輪次檔記的規則版本和規則檔不同、已收的 F 讀不了）。
+結束碼：check — 0＝通過（P 階段一律 0）、1＝有 ERROR、2＝輪次檔的身分或來源對不上（不是 A 的錯：停批，不算 A 的次數）；
+        round — 0＝格式對（給了來源、清冊時也都對得上）、1＝身分、來源或清冊對不上（逐處列出）；
+        三個指令都是 2＝用法或環境錯誤（缺檔、空字串路徑、輪次檔或清冊格式錯、輪次檔記的規則版本或切輪程式版本
+        讀不懂、已收的 F 讀不了或是空陣列）。
 
 規格：D0206（草稿）＋ D0208 第三節（衝突以 D0208 為準）：
   R03 交不出、截斷＝這一次 A 失敗（不收前段、沒有佔位）；R04 目標字定位；R07 不重複；
@@ -253,6 +258,10 @@ def target_spec(word, sense, form):
                     stem_tok = toks[0]
                 elif toks[0].casefold() == sf and len(form) == 1 or (len(form) == 2 and form[0].casefold() == sf):
                     stem_tok = toks[1]
+                    # 前綴在前的分寫只限 kennen lernen 這類（前綴本身是 -en 結尾的字、緊接著動詞）；
+                    # auf … stehen 這種多半是介系詞＋別的動詞（D0213 R07）。是否相鄰在 analyze 裡看。
+                    if not (fold(sep).endswith("en") and len(sep) >= 5):
+                        warns.append(("E9f", f"前綴「{sep}」寫在動詞前面、分開寫（{' '.join(toks)}）：這個前綴不分寫，可能是介系詞＋別的動詞"))
                 else:
                     errs.append(("E9c", f"可分動詞寫兩段時，第二段要是前綴「{sep}」（或分寫時第一段是前綴），寫的是 {form}"))
                     stem_tok = None
@@ -266,6 +275,12 @@ def target_spec(word, sense, form):
                 sup = pos in ("adj.", "adv.") and len(toks) == 2 and toks[0] in ("am", "Am")
                 if len(toks) > 1 and not sup:
                     errs.append(("E9e", f"一般字的 form 只能是一個字（形容詞、副詞的 am … 最高級除外），寫的是「{form[0]}」"))
+                elif sup:
+                    # am … 要像這個義項的 sup（am liebsten），不是 am Montag、am guten（D0213 R07）
+                    sv = sense.get("sup")
+                    want = sv.split()[-1] if isinstance(sv, str) and sv.split() else None
+                    if want is None or not _share(toks[1], want):
+                        warns.append(("E9f", f"「{form[0]}」的 am … 和這個義項的最高級（{sv or '沒有'}）不像，可能是 am＋名詞或別的字"))
                 elif pos in ("n.", "adj."):
                     t = toks[-1]
                     if not any(_share(t, a) for a in [word] + known):
@@ -281,11 +296,39 @@ def target_spec(word, sense, form):
     if len(got) < len(need):
         errs.append(("E9c", f"多字詞條至少要有 {len(need)} 個字（{' '.join(need)}），form 只有 {len(got)} 個字"))
     known = _known_forms(sense, strip_aux=False)
-    general = [k for k in known if not any(_share(k, n) for n in need)]   # 和詞條哪個字都不像的形態字（多半是動詞的變化，如 nimmt）
-    lost = [n for n in need if not any(_share(g, n) or any(_share(g, k) for k in general) for g in got)]
-    if lost and len(got) >= len(need):
-        warns.append(("E9m", f"詞條的「{'、'.join(lost)}」在 form 裡找不到相像的字（可能缺了固定部件，例如 so … wie 少了 genauso）"))
+    # 動詞片語（Ski fahren、Geld verdienen）的動詞成分：最後一個小寫、-n 結尾的必要字；只有它可以用 forms 的變化去對（fuhr）。
+    # 其他固定成分（Ski、Geld）各自要對到一個相像的字，一對一，不能被別的字的變化頂替（D0213 R07）。
+    verb = next((n for n in reversed(need) if pos == "v." and n[:1].islower() and n.endswith("n")), None)
+    aux_ok = verb is not None and fold(verb) in ("haben", "sein", "werden")
+    general = [k for k in known if not any(_share(k, n) for n in need) and (aux_ok or k not in AUX)]
+    if len(got) >= len(need):
+        def fits(g, n):
+            return _share(g, n) or (n is verb and any(_share(r, k) for r in _strip_ge_zu(g) for k in general))
+        lost = _unmatched(need, got, fits)
+        if lost:
+            warns.append(("E9m", f"詞條的「{'、'.join(lost)}」在 form 裡找不到一對一相像的字（可能缺了固定部件，例如 so … wie 少了 genauso，"
+                                  f"或用了別的字：Ski fahren 標成 fuhr … Rad）"))
     return [(s, "word", True) for s in form], errs, warns
+
+
+def _unmatched(need, got, fits):
+    """need 的每個字配 got 裡一個不同的字（二分配對）；回傳配不到的 need。"""
+    match = {}
+
+    def aug(i, seen):
+        for j, g in enumerate(got):
+            if j in seen or not fits(g, need[i]):
+                continue
+            seen.add(j)
+            if j not in match or aug(match[j], seen):
+                match[j] = i
+                return True
+        return False
+
+    for i in range(len(need)):
+        aug(i, set())
+    ok = set(match.values())
+    return [n for i, n in enumerate(need) if i not in ok]
 
 
 def analyze(de, word, sense, form, lemmas=(), pos_set=None, limit=20000):
@@ -321,6 +364,10 @@ def analyze(de, word, sense, form, lemmas=(), pos_set=None, limit=20000):
         found.append(("E9b", "form 的各段在句中找不到依序、不重疊的位置"))
         return res
     primary = sols[0][0]
+    sep = sense.get("sep")
+    if kind == "single" and isinstance(sep, str) and len(primary) == 2 and form[0].casefold() == sep.casefold() \
+            and de[primary[0][1]:primary[1][0]].strip():
+        found.append(("E9f", f"前綴「{form[0]}」在動詞前面卻沒有緊接著「{form[1]}」：分寫只限相鄰的兩個字（kennen lernen）"))
     again = solve(de, [segs], fixed=primary, limit=limit)
     if again not in ([], "limit"):
         found.append(("E9w", "整個 form 在句中還能再對到一次不重疊的位置：可能用了兩次，或另一處是同形的別的字（地名、介系詞、別的構式），交 B 判斷"))
@@ -547,8 +594,8 @@ def load_accepted(folder, current):
     """其他輪已收的 E####F.json（D0208 R07、D0210 R03）。有給參數就要是讀得到的資料夾；
     每份 F 都照 F 的契約嚴格讀（最外層陣列、每字有非空的 senses、每義項有非空的 examples、每句有字串 de），
     不合就 Fatal。回傳 ({正規化句: "輪次 字 path"}, {"rounds": [...], "sentences": n})。空資料夾是合法的首輪狀態。"""
-    if not os.path.isdir(folder):
-        raise Fatal(f"--accepted-dir 不是資料夾：{folder}")
+    if not folder or not os.path.isdir(folder):
+        raise Fatal(f"--accepted-dir 不是資料夾：{folder!r}（空字串也不行，D0213 R03）")
     out, rounds, n = {}, [], 0
     for f in sorted(os.listdir(folder)):
         m = ACCEPTED_F.fullmatch(f)
@@ -575,6 +622,8 @@ def load_accepted(folder, current):
                         break
             if not ok:
                 raise Fatal(f"已收的 F 格式不對：{f}（詞條 {W.safe(str(e.get('word') if isinstance(e, dict) else e))[:40]} 不是 {{word, senses:[{{examples:[{{de}}]}}]}}）")
+        if not data:
+            raise Fatal(f"已收的 F 是空陣列：{f}（已收的 F 不會是零句；查重的來源壞了，D0213 R03）")
         rounds.append(m.group(1))
     return out, {"rounds": rounds, "sentences": n}
 
@@ -667,7 +716,7 @@ def check_de_format(rep, idx, word, path, de):
         if ch in APOSTROPHES and not (i > 0 and de[i - 1].isalpha()):
             rep.add("E5b", idx, word, path, f"有引號：{ch}（撇號要緊接在字母後面，例 geht's、Max’）")
             break
-    if any(ch.isspace() and ch != " " and ch not in SOFT_SPACES for ch in de) or "  " in de:
+    if any(ch.isspace() and ch != " " and ch not in SOFT_SPACES for ch in de) or re.search(r"\s{2,}", de):
         rep.add("E5c", idx, word, path, "有換行、tab 等一般空格以外的空白，或連續空白")
     if any(ch in SOFT_SPACES for ch in de):
         rep.add("E5n", idx, word, path, "有不換行空白（U+00A0、U+202F、U+2007）：請改成一般空格")
@@ -939,6 +988,8 @@ def render_check(res, name):
            f"- 結果：**{res['gate']}**；ERROR {c['ERROR']}、WARN {c['WARN']}（其中 C 要回應 {c['respond']}）",
            f"- 錯誤簽章：{res['signature']}；規則檔版本 {res['rules_version']}；正規化第 {res['norm_version']} 版",
            f"- 每 100 句（分母是做了內容檢查的句數）：ERROR {st['errors_per_100']}、WARN {st['warns_per_100']}；整份的錯 {st['filewide_errors']}；lemmas {st['lemmas_bytes']} 位元組；輸出檔 {st['output_bytes']} 位元組"]
+    if res.get("round_verified") is not None:
+        out.append(f"- 輪次檔核對：{'、'.join(res['round_verified']) or '只驗了格式'}")
     if res["accepted"] is not None:
         out.append(f"- 跨輪重複：查了 {len(res['accepted']['rounds'])} 輪已收的 F、{res['accepted']['sentences']} 句")
     dg = res["diagnosis"]
@@ -963,6 +1014,47 @@ def render_check(res, name):
     return "\n".join(out) + "\n"
 
 
+def load_round(args, rules):
+    """讀輪次檔（位元組只讀一次，解析與 sha256 用同一份）、驗格式與身分；給了來源、清冊就核對（D0213 R01、R02）。
+    回傳 (輪次檔, 核對過的項目)。身分或來源對不上丟 S.Mismatch；路徑是空字串、只給 --final 或 --index 是 Fatal。"""
+    for k in ("final", "index", "manifest", "source_commit", "expect_round", "expect_batch"):
+        if getattr(args, k, None) == "":
+            raise Fatal(f"--{k.replace('_', '-')} 是空字串（沒有要核對就不要給這個參數，D0213 R01）")
+    if not args.round:
+        raise Fatal("輪次檔的路徑是空字串")
+    if (args.final is None) != (args.index is None):
+        raise Fatal("--final 與 --index 要一起給")
+    if args.source_commit is not None and args.final is None:
+        raise Fatal("--source-commit 要和 --final、--index 一起給")
+    try:
+        with open(args.round, "rb") as f:
+            raw = f.read()
+    except OSError as ex:
+        raise Fatal(f"輪次檔讀不到：{args.round}（{ex.strerror}）")
+    try:
+        data = W.loads(raw.decode("utf-8"))
+    except (ValueError, UnicodeDecodeError) as ex:
+        raise Fatal(f"輪次檔不是合法的 JSON：{args.round}（{W.safe(str(ex))[:80]}）")
+    rnd = validate_round(data, rules.version)
+    src = S.Source.from_paths(args.final, args.index, commit=args.source_commit) if args.final is not None else None
+    man = None
+    if args.manifest is not None:
+        man = S.check_manifest(W.read_json(args.manifest, "清冊"), NORM_VERSION, rules.version,
+                               require_commit=args.source_commit is not None)
+    done = S.check_identity(rnd, args.round, args.expect_round, args.expect_batch)
+    done += S.verify_round(rnd, raw, src, man)
+    return rnd, done
+
+
+def _add_round_args(p):
+    p.add_argument("--final", help="成品 final/de_final.json（要和 --index 一起給）")
+    p.add_argument("--index", help="索引檔 de_word_index.json")
+    p.add_argument("--manifest", help="這一批的槽位清冊")
+    p.add_argument("--source-commit", help="預期的來源提交（40 碼）；給了就不收輪次檔記 null（D0213 R02）")
+    p.add_argument("--expect-round", help="預期的輪次（總管派工的那一輪）")
+    p.add_argument("--expect-batch", help="預期的批次（state.json 記的那一批）")
+
+
 def _positive(v):
     n = int(v)
     if n < 1:
@@ -983,11 +1075,10 @@ def main(argv=None):
     c.add_argument("--lexicon")
     c.add_argument("--json", dest="jsonout")
     c.add_argument("--out")
-    r = sub.add_parser("round", help="驗輪次檔的格式；給了 --final／--manifest 再和來源、清冊核對")
+    _add_round_args(c)
+    r = sub.add_parser("round", help="驗輪次檔的格式與身分；給了 --final／--manifest 再和來源、清冊核對")
     r.add_argument("round")
-    r.add_argument("--final", help="成品 final/de_final.json（要和 --index 一起給）")
-    r.add_argument("--index", help="索引檔 de_word_index.json")
-    r.add_argument("--manifest", help="這一批的槽位清冊")
+    _add_round_args(r)
     r.add_argument("--rules", default=os.path.join(HERE, "de_check_rules_example.json"))
     n = sub.add_parser("norm", help="印正規化結果與 sha256")
     n.add_argument("text", nargs="+")
@@ -1001,35 +1092,30 @@ def main(argv=None):
                 print(json.dumps({"text": t, "norm": normalize(t), "sha256": norm_sha(t), "words": count_words(t)}, ensure_ascii=False))
             return 0
         rules = Rules(args.rules)
-        rnd = validate_round(W.read_json(args.round, "輪次檔"), rules.version)
+        try:
+            rnd, done = load_round(args, rules)
+        except S.Mismatch as e:
+            # round：1＝對不上。check：輪次檔的身分或來源對不上不是 A 的錯，結束碼 2，總管停下這一批、不算 A 的次數（D0213 第二節第 10 點）
+            print(f"[de_check_example] 輪次檔 {args.round} 的身分、來源或清冊對不上（{len(e.msgs)} 處）：", file=sys.stderr)
+            for m in e.msgs:
+                print(f"- {m}", file=sys.stderr)
+            return 1 if args.cmd == "round" else 2
         if args.cmd == "round":
-            if (args.final is None) != (args.index is None):
-                raise Fatal("--final 與 --index 要一起給")
-            src = S.Source.from_paths(args.final, args.index) if args.final else None
-            man = S.check_manifest(W.read_json(args.manifest, "清冊"), NORM_VERSION, rules.version) if args.manifest else None
-            with open(args.round, "rb") as f:
-                raw = f.read()
-            try:
-                done = S.verify_round(rnd, raw, src, man)
-            except S.Mismatch as e:
-                print(f"[de_check_example] {rnd['round']} 和來源或清冊對不上（{len(e.msgs)} 處）：", file=sys.stderr)
-                for m in e.msgs:
-                    print(f"- {m}", file=sys.stderr)
-                return 1
             ss = [s for w in rnd["words"] for s in w["senses"]]
             lv = {}
             for w in rnd["words"]:
                 lv[w["level"]] = lv.get(w["level"], 0) + 1
             print(f"{rnd['round']}（批次 {rnd['batch_id']}）：{len(rnd['words'])} 字、{len(ss)} 義項、{sum(s['n'] for s in ss)} 句；級別 {lv}"
-                  + (f"；已核對：{'、'.join(done)}" if done else "；只驗了格式（沒給 --final／--manifest）"))
+                  + (f"；已核對：{'、'.join(done)}" if done else "；只驗了格式（沒給 --final／--manifest，檔名也不是 E####.json）"))
             return 0
         raw_data, raw_error = read_strict_array(args.output, "輸出檔")
         entries, bad, meta = W.load_output(args.output)
-        accepted, acc_info = load_accepted(args.accepted_dir, rnd["round"]) if args.accepted_dir else (None, None)
+        accepted, acc_info = load_accepted(args.accepted_dir, rnd["round"]) if args.accepted_dir is not None else (None, None)
         lexicon = load_lexicon(args.lexicon) if args.lexicon else None
         size = os.path.getsize(args.output)
         res = check_file(entries, bad, rnd, rules, args.stage, args.attempt, meta, accepted, lexicon, size,
                          raw_error=raw_error, accepted_info=acc_info)
+        res["round_verified"] = done
         text = render_check(res, os.path.basename(args.output))
         code = 1 if res["gate"] == "FAIL" else 0
         if args.jsonout:

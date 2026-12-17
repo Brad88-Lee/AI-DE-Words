@@ -9,10 +9,12 @@
 import copy
 import json
 import os
+import shutil
 import subprocess
 import sys
 import tempfile
 import unittest
+from unittest import mock
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.join(HERE, "..")
@@ -100,6 +102,40 @@ class SelectTest(unittest.TestCase):
             ws = [r["word"] for r in ROUNDS[rid]["words"]]
             pairs = [w for w in ws if sum(1 for x in ws if x.casefold() == w.casefold()) == 2]
             self.assertGreaterEqual(len(pairs), 2, rid)
+            self.assertEqual(MAN["selection"]["coverage"][rid]["casepair"], len(pairs) // 2, rid)   # 記的是完整組數（D0213 R06）
+
+    def test_case_pair_counts_complete_groups(self):
+        # D0213 R06 的合成例：möchten 有了搭檔 Möchten；先選到 möchten（另一類）不能算成一組
+        final, index = json.loads(FINAL_B), json.loads(INDEX_B)
+        m = next(e for e in final if e["word"] == "möchten")
+        final.append(dict(copy.deepcopy(m), word="Möchten"))
+        index["words"]["Möchten"] = "A1"
+        index["count"] += 1
+        src = S.Source(json.dumps(final, ensure_ascii=False).encode("utf-8"), json.dumps(index, ensure_ascii=False).encode("utf-8"))
+        plan, sel = C.select(src, C.DEFAULT_ROUNDS, C.DEFAULT_SIZES, C.DEFAULT_SEED)
+        for rid in C.DEFAULT_ROUNDS:
+            ws = plan[rid]
+            groups = {w.casefold() for w in ws if sum(1 for x in ws if x.casefold() == w.casefold()) == 2}
+            self.assertEqual(sel["coverage"][rid]["casepair"], len(groups), rid)
+            self.assertGreaterEqual(len(groups), 1, rid)
+
+    def test_classes_reserved_for_later_rounds(self):
+        # D0213 R06：種子 14134 舊做法在 E9001 補滿時用掉兩個後綴、E9002 挑不出；先替每一輪挑風險類就不會
+        plan, sel = C.select(SRC, C.DEFAULT_ROUNDS, C.DEFAULT_SIZES, 14134)
+        self.assertGreaterEqual(sel["coverage"]["E9002"]["suffix"], 1)                  # suffix 的 home 是 E9002
+
+    def test_more_than_four_meanings(self):
+        # D0213 第四節第 2 點：n＝max(4, 意思數)，五個意思的義項要 5 句（合成，只驗句數）
+        final = json.loads(FINAL_B)
+        w = ROUNDS["E9001"]["words"][0]["word"]
+        next(e for e in final if e["word"] == w)["senses"][0]["zh"] = [f"測試{n}" for n in range(5)]
+        src = S.Source(json.dumps(final, ensure_ascii=False).encode("utf-8"), INDEX_B)
+        files = C.build(src, RULES_V, "test5", C.DEFAULT_SEED, C.DEFAULT_ROUNDS, C.DEFAULT_SIZES)
+        C.self_check(files, src, RULES_V)
+        m = json.loads(files["manifest_test5.json"])
+        slot = next(x for x in m["slots"] if x["word"] == w and x["i"] == 0)
+        self.assertEqual(slot["n"], 5)
+        self.assertEqual(m["rounds"][0]["sentences"], MAN["rounds"][0]["sentences"] + 1)
 
     def test_order_and_seq(self):
         for rid in C.DEFAULT_ROUNDS:
@@ -135,6 +171,10 @@ class SelectTest(unittest.TestCase):
             C.select(SRC, ("E9001",), (10,), 1)                            # 放不下風險類
         with self.assertRaises(S.Fatal):
             C.select(SRC, ("X9001",), (100,), 1)
+        with self.assertRaises(S.Fatal):
+            C.select(SRC, ("E0001",), (25,), 1)                            # D0213 R04：試跑不能用正式輪號
+        with self.assertRaises(S.Fatal):
+            C.select(SRC, (), (), 1)                                         # D0213 R09：空的清單
         with self.assertRaises(S.Fatal):
             C.build(SRC, RULES_V, "批次", 1, C.DEFAULT_ROUNDS, C.DEFAULT_SIZES)
 
@@ -183,6 +223,23 @@ class VerifyTest(unittest.TestCase):
     def test_all_pass(self):
         for rid in C.DEFAULT_ROUNDS:
             self.assertEqual(self.verify(rid), ["來源", "清冊"])
+
+    def test_identity(self):
+        # D0213 R01：別輪的檔放到 E9001.json，檔名與預期輪次都要抓得到；清冊本身合法也一樣
+        rnd = E.validate_round(copy.deepcopy(ROUNDS["E9002"]), RULES_V)
+        self.assertEqual(S.check_identity(rnd, "word/E9002.json", "E9002", C.DEFAULT_BATCH), ["檔名", "預期輪次", "預期批次"])
+        for args in (("word/E9001.json",), (None, "E9001"), (None, None, "trial2")):
+            with self.assertRaises(S.Mismatch):
+                S.check_identity(rnd, *args)
+        self.assertEqual(S.check_identity(rnd, "tmp/x.json"), [])            # 非標準檔名：靠明傳的輪號
+        with self.assertRaises(S.Fatal):
+            S.verify_round(rnd, None, SRC, MAN)                               # 核對清冊一定要原始位元組
+
+    def test_commit_strict(self):
+        # D0213 R02：給了預期的提交，輪次檔記 null 也不收
+        src = S.Source(FINAL_B, INDEX_B, commit="a" * 40)
+        msg = self.mismatch("E9001", src=src, man=None)
+        self.assertIn("null", msg)
 
     def test_source_changed(self):
         rid, r = first_word(lambda r: len(r["senses"][0]["zh"]) >= 2)
@@ -284,6 +341,30 @@ class ManifestFormatTest(unittest.TestCase):
         self.bad(lambda m: m["source"]["final"].update(path="final/x.json"))
         self.bad(lambda m: m["source"].update(commit="abc"))
         self.bad(lambda m: None, rules_version=RULES_V + 1)
+        # D0213 R04、R05
+        self.bad(lambda m: m.update(chunker={"name": "de_example_chunk", "version": 999}))
+        self.bad(lambda m: m.update(chunker={"name": "de_example_chunk", "version": 1}))
+        self.bad(lambda m: m.update(schema_version=1.0))
+        self.bad(lambda m: m.update(fp_version=1.0))
+        self.bad(lambda m: m.update(selection={}))
+        self.bad(lambda m: m["rounds"].reverse())
+        self.bad(lambda m: m["selection"]["quotas"]["E9001"].update(A1=99))
+        self.bad(lambda m: m["selection"]["sizes"].update(E9001=99))
+        self.bad(lambda m: (m["slots"].reverse(), resign(m)))
+        with self.assertRaises(S.Fatal):
+            S.check_manifest(copy.deepcopy(MAN), E.NORM_VERSION, RULES_V, require_commit=True)   # 預覽（commit null）不能進批
+
+    def test_trial_round_names(self):
+        m = copy.deepcopy(MAN)
+        for x in m["rounds"]:
+            x["round"] = x["round"].replace("E9", "E0")
+        for x in m["slots"]:
+            x["round"] = x["round"].replace("E9", "E0")
+        for k in ("sizes", "quotas", "coverage"):
+            m["selection"][k] = {r.replace("E9", "E0"): v for r, v in m["selection"][k].items()}
+        m["slots_sha256"] = S.slots_sha(m["slots"])
+        with self.assertRaises(S.Fatal):
+            S.check_manifest(m, E.NORM_VERSION, RULES_V)
 
 
 class RoundFieldsTest(unittest.TestCase):
@@ -301,6 +382,10 @@ class RoundFieldsTest(unittest.TestCase):
         self.bad(lambda r: r.update(norm_version=2))
         self.bad(lambda r: r.update(fp_version=True))
         self.bad(lambda r: r.update(chunker={"name": "x", "version": 1}))
+        self.bad(lambda r: r.update(chunker={"name": "de_example_chunk", "version": 999}))   # D0213 R05
+        self.bad(lambda r: r.update(chunker={"name": "de_example_chunk", "version": 1}))
+        self.bad(lambda r: r.update(fp_version=1.0))
+        self.bad(lambda r: r.update(schema_version=1.0))
         self.bad(lambda r: r.update(slots_sha256="0" * 63))
         self.bad(lambda r: r.update(extra=1))
         self.bad(lambda r: r["source"].pop("commit"))
@@ -335,6 +420,8 @@ class SourceTest(unittest.TestCase):
             source_with(mutate_index=lambda ix: (ix["words"].pop("möchten"), ix.update(count=ix["count"] - 1)))
         with self.assertRaises(S.Fatal):
             S.Source(FINAL_B, INDEX_B, commit="HEAD")
+        with self.assertRaises(S.Fatal):                                      # D0213 R09：perf 是空字串
+            source_with(lambda d: d["fahren"]["senses"][0]["forms"].update(perf=""))
 
 
 class CliTest(unittest.TestCase):
@@ -343,7 +430,8 @@ class CliTest(unittest.TestCase):
         return p.returncode, p.stdout, p.stderr
 
     def test_trial_write_verify_round(self):
-        with tempfile.TemporaryDirectory() as d:
+        with tempfile.TemporaryDirectory() as top:
+            d = os.path.join(top, "out")
             code, out, err = self.cli(TOOL, "trial", "--repo", REPO, "--out-dir", d)
             self.assertEqual(code, 0, err)
             self.assertEqual(sorted(os.listdir(d)), sorted(FILES))
@@ -359,7 +447,41 @@ class CliTest(unittest.TestCase):
             for rid in C.DEFAULT_ROUNDS:
                 code, out, err = self.cli(CHECK, "round", os.path.join(d, f"{rid}.json"), "--final", FINAL, "--index", INDEX, "--manifest", man)
                 self.assertEqual(code, 0, err)
-                self.assertIn("已核對：來源、清冊", out)
+                self.assertIn("已核對：檔名、來源、清冊", out)
+                code, out, err = self.cli(CHECK, "round", os.path.join(d, f"{rid}.json"), "--expect-round", rid,
+                                          "--expect-batch", C.DEFAULT_BATCH, "--manifest", man)
+                self.assertEqual(code, 0, err)
+            self.assertEqual(os.listdir(top), ["out"])                                         # 暫存資料夾沒有留下來
+            # D0213 R01：別輪的完整檔放錯路徑
+            sw = os.path.join(top, "swap")
+            shutil.copytree(d, sw)
+            shutil.copy(os.path.join(sw, "E9002.json"), os.path.join(sw, "E9001.json"))
+            code, _, err = self.cli(CHECK, "round", os.path.join(sw, "E9001.json"), "--final", FINAL, "--index", INDEX,
+                                    "--manifest", os.path.join(sw, MAN_NAME))
+            self.assertEqual(code, 1)
+            self.assertIn("檔名是 E9001.json", err)
+            code, _, err = self.cli(CHECK, "round", os.path.join(sw, "E9002.json"), "--expect-round", "E9001")
+            self.assertEqual(code, 1)
+            code, _, err = self.cli(CHECK, "check", os.path.join(REPO, "tests", "fixtures", "example", "E9901A.json"),
+                                    os.path.join(sw, "E9001.json"), "--stage", "A")
+            self.assertEqual(code, 2)                                                            # check：身分不對＝停批，不是 A 的錯
+            self.assertIn("檔名", err)
+            for opt in ("--final", "--manifest", "--expect-round", "--source-commit"):
+                code, _, err = self.cli(CHECK, "round", os.path.join(d, "E9001.json"), opt, "")
+                self.assertEqual(code, 2, opt)                                                   # 空字串不是省略
+            code, _, err = self.cli(CHECK, "round", os.path.join(d, "E9001.json"), "--source-commit", "a" * 40)
+            self.assertEqual(code, 2)                                                            # 要和 --final 一起給
+            code, _, err = self.cli(CHECK, "round", os.path.join(d, "E9001.json"), "--final", FINAL, "--index", INDEX,
+                                    "--source-commit", "a" * 40)
+            self.assertEqual(code, 1)                                                            # 檔裡記 null
+            code, _, _ = self.cli(TOOL, "trial", "--repo", REPO, "--out-dir", sw, "--verify")
+            self.assertEqual(code, 1)
+            os.remove(os.path.join(sw, "E9001.json"))
+            shutil.copy(os.path.join(d, "E9001.json"), os.path.join(sw, "E9001.json"))
+            shutil.copy(os.path.join(d, "E9001.json"), os.path.join(sw, "E9009.json"))
+            code, _, err = self.cli(TOOL, "trial", "--repo", REPO, "--out-dir", sw, "--verify")
+            self.assertEqual(code, 1)                                                            # 多出來的輪次檔
+            self.assertIn("E9009.json", err)
             p = os.path.join(d, "E9002.json")
             with open(p, "ab") as f:
                 f.write(b" ")                                                               # 只多一個空白：內容一樣、位元組不同
@@ -374,11 +496,48 @@ class CliTest(unittest.TestCase):
 
     def test_env_errors(self):
         with tempfile.TemporaryDirectory() as d:
-            self.assertEqual(self.cli(TOOL, "trial", "--repo", d, "--out-dir", d)[0], 2)           # 沒有成品
-            self.assertEqual(self.cli(TOOL, "trial", "--repo", REPO, "--out-dir", os.path.join(d, "x"))[0], 2)
-            self.assertEqual(self.cli(TOOL, "trial", "--repo", REPO, "--out-dir", d, "--sizes", "100,50")[0], 2)
-            self.assertEqual(self.cli(TOOL, "trial", "--repo", REPO, "--out-dir", d, "--source-commit", "0" * 40)[0], 2)
+            new = os.path.join(d, "o")
+            self.assertEqual(self.cli(TOOL, "trial", "--repo", d, "--out-dir", new)[0], 2)           # 沒有成品
+            self.assertEqual(self.cli(TOOL, "trial", "--repo", REPO, "--out-dir", d)[0], 2)             # 已經存在
+            self.assertEqual(self.cli(TOOL, "trial", "--repo", REPO, "--out-dir", os.path.join(d, "no", "x"))[0], 2)
+            self.assertEqual(self.cli(TOOL, "trial", "--repo", REPO, "--out-dir", new, "--sizes", "100,50")[0], 2)
+            self.assertEqual(self.cli(TOOL, "trial", "--repo", REPO, "--out-dir", new, "--source-commit", "0" * 40)[0], 2)
+            self.assertEqual(self.cli(TOOL, "trial", "--repo", REPO, "--out-dir", new, "--rounds", "E0001", "--sizes", "25")[0], 2)
+            for bad in ((",", ","), ("E9001,", "100,"), ("", "")):                                    # D0213 R09
+                code, _, err = self.cli(TOOL, "trial", "--repo", REPO, "--out-dir", new, "--rounds", bad[0], "--sizes", bad[1])
+                self.assertEqual(code, 2, bad)
+                self.assertNotIn("Traceback", err)
             self.assertEqual(os.listdir(d), [])
+
+    def test_publish_all_or_nothing(self):
+        # D0213 R08：寫到一半失敗，不留下任何檔；發布前 out-dir 被別人建出來就不覆蓋
+        with tempfile.TemporaryDirectory() as d:
+            out = os.path.join(d, "o")
+            real_open = open
+            calls = []
+
+            def flaky(path, mode="r", *a, **kw):
+                if "x" in mode:
+                    calls.append(path)
+                    if len(calls) == 2:
+                        raise OSError(28, "No space left on device")
+                return real_open(path, mode, *a, **kw)
+            with mock.patch("builtins.open", flaky):
+                with self.assertRaises(OSError):
+                    C.publish(out, FILES, SRC, RULES_V)
+            self.assertEqual(os.listdir(d), [])
+            real_rename = os.rename
+
+            def race(a, b):
+                os.mkdir(b)
+                with real_open(os.path.join(b, "E9001.json"), "wb") as f:
+                    f.write(b"other")
+                return real_rename(a, b)
+            with mock.patch.object(C.os, "rename", race):
+                with self.assertRaises(OSError):
+                    C.publish(out, FILES, SRC, RULES_V)
+            self.assertEqual(rb(os.path.join(out, "E9001.json")), b"other")
+            self.assertEqual(sorted(os.listdir(d)), ["o"])
 
     def test_source_commit(self):
         p = subprocess.run(["git", "-C", REPO, "rev-parse", "HEAD"], capture_output=True, text=True)
@@ -389,10 +548,18 @@ class CliTest(unittest.TestCase):
         if q.returncode != 0 or q.stdout.strip() != SRC.info["final"]["git_blob"] or \
                 subprocess.run(["git", "-C", REPO, "rev-parse", f"{head}:{S.INDEX_REL}"], capture_output=True, text=True).stdout.strip() != SRC.info["index"]["git_blob"]:
             self.skipTest("工作目錄的成品和 HEAD 不同")
-        with tempfile.TemporaryDirectory() as d:
+        with tempfile.TemporaryDirectory() as top:
+            d = os.path.join(top, "o")
             code, _, err = self.cli(TOOL, "trial", "--repo", REPO, "--out-dir", d, "--source-commit", head)
             self.assertEqual(code, 0, err)
             self.assertEqual(json.loads(rb(os.path.join(d, "E9001.json")))["source"]["commit"], head)
+            code, _, err = self.cli(CHECK, "round", os.path.join(d, "E9001.json"), "--final", FINAL, "--index", INDEX,
+                                    "--manifest", os.path.join(d, MAN_NAME), "--source-commit", head)
+            self.assertEqual(code, 0, err)
+            tree = subprocess.run(["git", "-C", REPO, "rev-parse", "HEAD^{tree}"], capture_output=True, text=True).stdout.strip()
+            code, _, err = self.cli(TOOL, "trial", "--repo", REPO, "--out-dir", os.path.join(top, "t"), "--source-commit", tree)
+            self.assertEqual(code, 2)                                                            # D0213 R02：tree 不是 commit
+            self.assertIn("不是 commit", err)
 
 
 if __name__ == "__main__":
