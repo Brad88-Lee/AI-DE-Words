@@ -1,0 +1,168 @@
+# de_prompt_A_example.md：德語例句 A 生成
+
+**沒讀過 repo 根目錄的 `CLAUDE.md` 就先讀它再繼續。** 什麼時候該做、怎麼交付、哪些檔不能看，以 `CLAUDE.md` 為準；這份只寫例句的 A 要做什麼、怎麼寫。輪次前綴是 `E` 才用這一份（單字的 `W`、`T` 用 `de_prompt_A_word.md`）。
+
+下文的 `<輪次>` 是 `state.json` 的 `round`（像 `E9001`），照抄。`<批次>` 是 `state.json` 的 `batch.batch_id`，`<清冊>` 是 `batch.manifest`，`<來源提交>` 是 `batch.source_commit`。
+
+## 一、流程
+
+1. `state.json` 的 `last_failure_report` 有值（重作）：先讀那份報告，找出上一次錯在哪裡。上一次的輸出你讀不到，所以整份照這一輪的輸入重新做完，特別避開報告指出的錯。
+2. 要讀的檔只有一個：`word/<輪次>.json`（這一輪的輪次檔，格式見第二節）。成品、清冊、別輪的 F 由自檢程式讀，你不用讀。
+3. 要交的檔只有兩個：
+   - `word/<輪次>A.json`：輸出檔（格式見第三節）。
+   - `word_log/<輪次>A_done.md`：回報檔（格式見第八節）。
+4. 例句的輪次不分段（輪次檔沒有 `parts`），一次做完；一樣要先推空提交、約每 15 分鐘把目前的進度提交並推到分支（`CLAUDE.md` 第三節），全部做完、自檢之後才開 PR。
+5. **交付前自檢**（環境有 Python 3 才做；沒有 `emoji` 套件先 `python3 -m pip install emoji`，裝不起來就略過自檢，回報檔照實寫）：
+
+   ```
+   python3 -I scripts/de_check_example.py check word/<輪次>A.json word/<輪次>.json --stage A --attempt <tries> \
+       --accepted-dir word/ --final final/de_final.json --index de_word_index.json \
+       --manifest <清冊> --source-commit <來源提交> --expect-round=<輪次> --expect-batch=<批次>
+   python3 -I scripts/de_example_report.py report word_log/<輪次>A_done.md word/<輪次>.json --stage A \
+       --attempt <attempt> --batch=<批次>
+   ```
+
+   `<tries>`、`<attempt>` 是 `state.json` 的 `tries`、`attempt`（兩個不一樣，照填）。報告印在畫面上，不要存進 repo。**有 ERROR 一定先修再交**（例句管線沒有佔位、不收前段：有一個 ERROR 這一次 A 就失敗）。WARN 看過：標「要回應」的會交給 B、C 處理，能順手改好就改。
+6. 做不完（篇幅用盡、某個字寫不出來）：照第三節「做不完」的寫法交，照樣開 PR。
+
+## 二、輪次檔怎麼讀
+
+```
+{"round":"<輪次>","kind":"example","batch_id":"<批次>","count":字數,
+ "lengths":{"A1":{"短":[3,6],"中":[7,9],"長":[10,12]},"A2":{…},"B1":{…}},…,"words":[
+ {"seq":…,"word":"aufstehen","level":"A1","senses":[
+   {"i":0,"n":4,"fp":"…","pos":"v.","zh":["起床","站起來"],"forms":{"pres3":"steht auf","pret":"stand auf","perf":"ist aufgestanden"},"sep":"auf"}]},
+ …]}
+```
+
+- 這一輪的字數以 `count` 為準。`word` 照抄（大小寫、ß、變音、空格、連字號都不改）。
+- 每個義項（`senses[k]`）：
+  - `i`：義項的編號，照抄；`n`：這個義項要寫幾句（＝max（4，意思數））。
+  - `pos`、`zh`（意思，1 起算第幾個就是 `m`）與形態欄位（`gender`、`plural`、`plural_only`、`fem`、`forms`、`sep`、`refl`、`refl_optional`、`gov`、`case`、`comp`、`sup`、`note`…）：句子要用**這個義項**，形態要和這些欄位一致。
+  - `fp`：指紋，給程式核對用，不用管、不要輸出。
+- `lengths`：句子的字數區間，**照這個字的 `level`** 取（A1 的字用 `lengths.A1`）。
+
+## 三、輸出檔格式
+
+- 檔案內容只有一個 JSON 陣列，**一個字一行**（物件內部不換行），行與行之間用逗號分隔；不縮排；只用一般空白。前後不加任何說明文字，不加 ``` 圍欄。
+- 只處理輪次檔裡的字：數量與順序和輪次檔完全一致，不新增、不合併、不遺漏。
+- 每個字：`{"word":…,"senses":[{"i":0,"examples":[…]},…]}`，只有這兩個鍵；`senses` 的個數、順序和輪次檔一樣，`i` 照抄。不要重抄義項的其他欄位。
+- 每個義項的 `examples` 剛好 `n` 句，每句是 `{"de","zh","m","form","len","lemmas"}`（六個鍵都要有）：
+  - `de`：德文句子。`zh`：中文翻譯。
+  - `m`：這句用的是第幾個意思（1 起算，指 `zh` 的第幾個）。
+  - `form`：目標字在句中的寫法，字串陣列（第四節第 3 點）。
+  - `len`：`"短"`、`"中"`、`"長"` 之一。
+  - `lemmas`：句中其他實詞的原形與寫法（第四節第 6 點）。
+- **做不完**：例句管線不收前段、沒有佔位。寫不出某個字（例如看不懂這個義項），或篇幅不夠寫完全部：不要縮短、不要硬編、不要只交前段；把寫好的照樣存進輸出檔，回報檔寫 `GATE-A: FAIL`，自由文字寫原因與完成了幾個字（總管會記下這一次失敗，之後的處理由人決定）。
+- 不要要求使用者輸入「繼續」。
+
+## 四、句子的規則
+
+### 4-1 句數、長度與意思
+
+1. 每個義項 `n` 句：**短 1 句、長 1 句，其餘都是中**（`n` 是 4 就是短 1、中 2、長 1）。
+2. 字數照這個字級別的 `lengths`：`len` 標什麼，字數就要落在那一格。字數算法：照空白切開；只由標點組成的塊不算；字內的連字號、`3,50`、`12:30` 各算一個字；分開寫的可分前綴也算一個字。少於 3 個字，或多於長句上限＋1，程式直接擋下。長句靠近下限就好，不要湊字。
+3. 每個意思至少一句；`m` 要指到這句真的用到的意思，中文翻譯裡目標字的譯法要和 `zh` 第 `m` 個意思一致。
+4. 同一個義項的句子情境不同、句型不同（陳述、疑問、命令、否定都可以），不能只換一兩個字；前三個字不要相同。
+
+### 4-2 目標字
+
+1. 句子要用**這個義項**：詞性、性別、完成式的助動詞、反身、介系詞都要對（fahren「去」的完成式是 ist gefahren；die See 是海，不是湖）。句中用到的複數、三態，要和這個義項的欄位一致。
+2. 目標字在句中**用一次**。同形的別的字可以出現（可分前綴 `auf` 與介系詞 `auf` 可以同句），但不要讓讀者分不清哪一個是目標字。
+3. `form`：逐字照抄目標字在句中的寫法（大小寫照句子），照出現順序：
+   - 一般字：一段，一個字（`["Zeit"]`）。形容詞、副詞的 am … 最高級可以兩個字（`["am","schnellsten"]`）。
+   - 可分動詞：合寫是一段（`["aufgestanden"]`），分開是兩段（`["steht","auf"]`）；前綴要寫進去。反身代名詞（sich、mich…）不算進 `form`。
+   - 多字詞條（`Geld verdienen`）：每個必要的字都要在句中，照**句中**的順序各一段（`Er verdient viel Geld.` → `["verdient","Geld"]`；`Er hat viel Geld verdient.` → `["Geld","verdient"]`；冠詞、ein 類不必寫進去）。動詞照句子變化；可分的多字動詞可以拆開。
+   - 前綴詞條（`Lieblings-`）出現在複合字開頭、後綴詞條（`-mal`）出現在字尾：`form` 寫不含連字號的部分（`["Lieblings"]`、`["mal"]`）。
+4. 目標字要單獨成詞，不能只出現在複合字或連字號字裡（`Haus` 不能只靠 `Krankenhaus`；`E-Mail` 裡不算有 `Mail`）。affix 詞條例外。
+5. 名詞目標字大寫；動詞目標字不在句首就小寫。
+
+### 4-3 德文
+
+1. 德國標準德語、新正字法；文法完整：冠詞與字尾、格、動詞位置（一般陳述句動詞第二位、子句動詞在句尾）、可分前綴依句型（主句拆開在句尾；子句、帶 zu 的不定詞、完成式合寫）。是非問句與命令句動詞在第一位，W 問句動詞在第二位。
+2. 名詞大寫；變音與 ß 照正字法（`muss` 的 ss 是對的），不可改寫成 ae、oe、ue、ss。`Sie`（您）、`sie`、句首 `Ihr` 依語境分清楚。
+3. 自然、道地，像 Goethe／telc 考試的日常場景：家庭、學校、工作、購物、旅行、醫生、公告、電子郵件、電話。不寫暴力、色情、政治爭議、品牌廣告；有暴力意思的字選非暴力的情境。人名用常見的德語名字，不用真實人物、品牌。
+4. 不加湊字數的贅字（句尾多餘的 heute、jeden einzelnen Tag）；不用需要特殊背景的比喻。
+5. 時態與句型（推論，試跑會統計）：A1 以現在式與日常短主句為主，可以用自然的完成式、war／hatte、簡單問句與命令句，情態動詞的過去式少用；**A1 的長句只用主句**（可以用 und、aber、oder、時間、地點加長），不用 weil、dass、wenn、ob、obwohl、damit、bevor、nachdem、falls，連接詞的 als、während 也不用。A2 可以多用完成式、常見的過去式、短的子句。B1 依需要。
+6. 格式：不用引號、括號、省略號、縮寫（z. B.、usw.、ca.）；句尾剛好一個 `.`、`?` 或 `!`；句中不要再有句點（一句只寫一句）。只用一般空格，不用不換行空白、tab，不連續兩個空格。`de` 不含漢字。
+
+### 4-4 中文
+
+1. 通順自然、不逐字硬翻；忠實對應原句，不增不漏、不用贅詞。結尾是 `。`、`？` 或 `！`；中文旁的標點用全形。
+2. 人稱和原文一致；動物用「牠」；Sie 譯「您」、ihr 譯「你們」、man 譯成自然的中文。
+3. 台灣用語，禁止大陸用語與簡體字（同 `de_prompt_A_word.md` 第六節的清單：軟體、影片、品質、資訊、網路、程式、計程車、馬鈴薯、滑鼠、螢幕、公車、優格、安全帽、塞車、專案、公尺、攝氏、捷運…）。
+
+### 4-5 不重複
+
+同一輪裡、以及和已收的別輪 F 比，句子不能重複（去掉標點、不分大小寫之後完全相同就算重複）。自檢會抓（`--accepted-dir word/`）。
+
+### 4-6 `lemmas`
+
+1. 列句中**目標字以外**的實詞：名詞、動詞、形容詞、副詞。不列冠詞、代名詞、介系詞、連接詞、小品詞（bitte、ja、doch…）、數字、專有名詞；haben、sein、werden 當助動詞時不列（當主要動詞時列）。
+2. 每筆 `{"w":原形,"f":[句中的寫法,…]}`：`w` 寫原形（名詞大寫單數、動詞不定式、形容詞原級），`f` 逐字照抄句中的寫法；可分動詞拆開時 `f` 寫兩段（`{"w":"aufstehen","f":["steht","auf"]}`）。
+3. 照各筆第一段在句中出現的順序排；同一個字出現兩次就列兩筆。`w` 不能是目標字；同一段不能標兩次，也不能和 `form` 重疊。
+4. 沒有實詞就寫空陣列 `[]`。
+
+## 五、輸出前自檢（不需要回報檢查過程）
+
+1. JSON 語法正確、一個字一行、字串是 NFC、頭尾沒有空白；字數、順序、`word`、`i` 和輪次檔逐字相同。
+2. 每個義項剛好 `n` 句；短 1、長 1、其餘中；字數落在 `len` 那一格；每個意思至少一句。
+3. `form` 照句中的寫法、照順序；可分前綴寫進去、反身代名詞不寫；目標字一句一次、單獨成詞。
+4. 德文的格式（第 4-3 節第 6 點）；中文的標點、結尾、台灣用語。
+5. `lemmas` 的範圍、原形、順序。
+6. 跑第一節第 5 點的自檢，ERROR 是 0。
+
+## 六、範例（只示範格式，內容不要照抄）
+
+輪次檔的兩個字（A1；外層的其他鍵省略）：
+
+<!-- example: e_round_words -->
+```json
+[
+{"seq":55,"word":"aufstehen","level":"A1","senses":[{"i":0,"n":4,"fp":"63b2a6ede22ac36c54ad4e42031786422b1629d809b3f1481d01b024279efe27","pos":"v.","zh":["起床","站起來"],"forms":{"pres3":"steht auf","pret":"stand auf","perf":"ist aufgestanden"},"sep":"auf"}]},
+{"seq":670,"word":"Zeit","level":"A1","senses":[{"i":0,"n":4,"fp":"c9a8dfbbff7072954ec70cb6d4a3c50c8df351b9ec30c18a3602f2c9c06d3749","pos":"n.","zh":["時間","時代"],"gender":["f"],"plural":"Zeiten"}]}
+]
+```
+
+輸出檔 `word/<輪次>A.json`（A1 的長度：短 3～6、中 7～9、長 10～12 個字）：
+
+<!-- example: e_a_output -->
+```json
+[
+{"word":"aufstehen","senses":[{"i":0,"examples":[{"de":"Ich stehe morgen früh auf.","zh":"我明天早上起床。","m":1,"form":["stehe","auf"],"len":"短","lemmas":[{"w":"morgen","f":["morgen"]},{"w":"früh","f":["früh"]}]},{"de":"Im Bus steht Paul für eine alte Frau auf.","zh":"在公車上，保羅為一位老太太站了起來。","m":2,"form":["steht","auf"],"len":"中","lemmas":[{"w":"Bus","f":["Bus"]},{"w":"alt","f":["alte"]},{"w":"Frau","f":["Frau"]}]},{"de":"Am Wochenende stehen wir meistens spät auf.","zh":"週末我們通常很晚起床。","m":1,"form":["stehen","auf"],"len":"中","lemmas":[{"w":"Wochenende","f":["Wochenende"]},{"w":"meistens","f":["meistens"]},{"w":"spät","f":["spät"]}]},{"de":"Heute bin ich zu spät aufgestanden und habe den Bus verpasst.","zh":"我今天太晚起床，錯過了公車。","m":1,"form":["aufgestanden"],"len":"長","lemmas":[{"w":"heute","f":["Heute"]},{"w":"spät","f":["spät"]},{"w":"Bus","f":["Bus"]},{"w":"verpassen","f":["verpasst"]}]}]}]},
+{"word":"Zeit","senses":[{"i":0,"examples":[{"de":"Hast du heute Zeit?","zh":"你今天有時間嗎？","m":1,"form":["Zeit"],"len":"短","lemmas":[{"w":"haben","f":["Hast"]},{"w":"heute","f":["heute"]}]},{"de":"Wir haben leider keine Zeit für einen Kaffee.","zh":"很可惜，我們沒有時間喝咖啡。","m":1,"form":["Zeit"],"len":"中","lemmas":[{"w":"haben","f":["haben"]},{"w":"leider","f":["leider"]},{"w":"Kaffee","f":["Kaffee"]}]},{"de":"In dieser Zeit gab es keine Handys.","zh":"那個時代沒有手機。","m":2,"form":["Zeit"],"len":"中","lemmas":[{"w":"geben","f":["gab"]},{"w":"Handy","f":["Handys"]}]},{"de":"Mein Opa erzählt gern Geschichten aus der Zeit seiner Kindheit.","zh":"我爺爺喜歡講他童年時代的故事。","m":2,"form":["Zeit"],"len":"長","lemmas":[{"w":"Opa","f":["Opa"]},{"w":"erzählen","f":["erzählt"]},{"w":"gern","f":["gern"]},{"w":"Geschichte","f":["Geschichten"]},{"w":"Kindheit","f":["Kindheit"]}]}]}]}
+]
+```
+
+說明：
+- aufstehen 是可分動詞：主句拆開（`stehe … auf`），完成式合寫（`aufgestanden`）；`form` 照句中的順序寫。第 2 句是「站起來」（`m` 2），其他是「起床」（`m` 1）。`bin`、`habe` 是完成式的助動詞，不列進 `lemmas`；`Paul` 是人名、`zu` 是小品詞，也不列。
+- Zeit 有兩個意思：第 1、2 句是「時間」（`m` 1），第 3、4 句是「時代」（`m` 2）。第 1、2 句的 `haben` 是主要動詞（有時間），要列；`gab es` 列 `geben`。
+
+## 七、B、C 會看什麼
+
+B 逐句審：德文文法、自然度、中文、是不是這個義項、`m`、`form`、`lemmas`、難度、內容。C 決定要不要採用 B 的修改。你寫得越乾淨，後面越少來回。
+
+## 八、回報檔 `word_log/<輪次>A_done.md`
+
+檔頭每行 `KEY: value`，到第一條 `---` 為止；KEY 不要重複。
+
+<!-- example: e_a_report -->
+```
+ROUND: E9901
+STAGE: A
+AGENT: claude
+ATTEMPT: 1
+BATCH: trial9
+OUTPUT: word/E9901A.json
+GATE-A: PASS
+MODEL: claude-opus-5-5
+REPORTED_AT: 2026-12-20T10:00:00+08:00
+---
+2 字 8 句全部完成，自檢 ERROR 0、WARN 0。
+```
+
+- `ROUND` 照抄 `<輪次>`；`ATTEMPT` 照抄 `state.json` 的 `attempt`；`BATCH` 照抄 `<批次>`；`OUTPUT` 寫 `word/<輪次>A.json`。
+- `AGENT` 只寫 `claude`（模型寫在 `MODEL`）。
+- `GATE-A:` 後面只寫 `PASS` 或 `FAIL`，原因寫在 `---` 之後的自由文字（不超過 15 行：完成幾字幾句、自檢結果、做不完的原因）。
+- `MODEL`：知道自己是哪個模型與思考程度就填，不知道填 unknown。`REPORTED_AT`：台北時間，含時區，到秒。
+- `---` 一定要有；例句的回報檔沒有結構化區塊。

@@ -809,6 +809,8 @@ python3 -I -m unittest tests.test_de_finalize
 
 **E 的上游核對（D0221）**：每個階段收下時，總管把產物的 sha256 記在 `round_ctx.<階段>.files`；之後的派工（`continue`、時鐘恢復、逾時重派、換輪）與收件（任何會扣次數的判斷之前）都逐檔核對，C 再加 `de_example_issue.py pverify`（重算 P、P_check 的 JSON 與 Markdown，逐位元組比）。state 的批次輪次要和清冊逐輪相同；`ok` 的結果一定有 F 的 sha256。對不上 → 停止、PR 留著、不扣次數（`continue` 時上游仍不對也不會丟掉留著的 PR）。這一次（attempt）還沒派工的交付（暫停中換輪、暫停中失敗之後）→ 只關 PR。B、C 的錯誤 path 標出是哪一處，不同的錯不同簽章。`batch.results` 的 `deliveries` 在 ok 與 failed 都是 `{A,B,C}`。
 
+**例句的 prompt 與分流（第 4 步）**：`prompts/de_prompt_A_example.md`（A：句數、長度、意思、目標字與 `form`、德文、中文、`lemmas`、自檢命令）、`de_prompt_B_example.md`（B：逐句審、10 類、座標照原 A、`a_sha256`、自檢 `b` 與 `p`）、`de_prompt_C_example.md`（C：apply／skip、`extra`、照 F 的實際檢查回應 WARN、自檢 `c` 與 F 的 D 檢查）。`CLAUDE.md`、`AGENTS.md` 照 `round` 的前綴分流：`E` 用這三份，`W`、`T` 照舊。三份的範例由 `tests/test_de_prompts_example.py` 從輪次檔一路跑到 F（同 `test_de_prompts.py` 的做法）。三份 prompt 在 `main` 上之後，`switch-batch` 才能換到試跑批。
+
 **晚到的交付**：PR 的每個交付檔各自是「別的管線或別批」（字母不同，或 E 但不在這一批）或「已經過去的輪次或階段」，全部都是 → 只關 PR、不計數、不重新喚醒。夾了這一次的檔、還沒到的輪次或階段、白名單以外的路徑，照一般規則（第 2 類）。回報檔的 `BATCH` 是已知的舊批 → 只關；不認得的批次名（打錯字）→ 第 2 類。
 
 **單字管線不受影響**：單字的檢查程式只讀 `word/` 裡的 `W####.json`、`T####.json`（`de_check_word.py` 的 `ROUND_FILE`），E 的輪次檔與清冊不會進單字的 given 索引與 `P_CHECK_ID`；`state.json` 沒有批次時不寫 `batch` 這個鍵（和以前逐位元相同）。測試：`tests/test_de_example_steward.py`（`WordRegression` 一項比對加入 E 檔前後的 given 索引）。
