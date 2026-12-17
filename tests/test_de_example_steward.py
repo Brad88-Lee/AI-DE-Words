@@ -605,7 +605,7 @@ class WordRegression(unittest.TestCase):
         env = I.Env(os.path.join(word, "W0001.json"), os.path.join(X.SCRIPTS, "de_check_rules.json"),
                     os.path.join(X.ROOT, "de_paradigm.json"), os.path.join(X.ROOT, "de_word_index.json"), word,
                     os.path.join(X.ROOT, "de_used_emoji.txt"))
-        parts = [open(os.path.join(X.ROOT, p), "rb").read() for p in
+        parts = [S.read_bytes(os.path.join(X.ROOT, p)) for p in
                  ("word/W0001A.json", "word/W0001B.json", "word_log/W0001A_done.md")]
         return I.p_check_id(env, *parts)
 
