@@ -1,0 +1,401 @@
+{
+ "tool": "de_example_issue",
+ "cmd": "p",
+ "version": 1,
+ "round": "E9001",
+ "batch": "trial1",
+ "ok": true,
+ "fail_class": null,
+ "p_check_id": "e0109e4a38c0bb3a",
+ "a_attempt": 1,
+ "inputs": {
+  "a_sha256": "72bdb597548cedce07964b14d7eae0660729f2a22ab89cce21f2370883c76694",
+  "b_sha256": "fb450c03a937660a343dde3bba5c8a77dc4f36af9f1ce088b69354925af06147",
+  "report_a_sha256": "beb995768326a98788992c076d4097bd25588f3a86d44c28adc1b8b63a908206",
+  "round_sha256": "bd5d045e021241b693757e151c25c6ae91445978ddbf22036476bad2580de115",
+  "rules_version": 1,
+  "norm_version": 1,
+  "accepted": []
+ },
+ "issues": [
+  {
+   "n": 0,
+   "word": "lachen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 1,
+   "word": "legen",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 2,
+   "word": "Restaurant",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 3,
+   "word": "Altstadt",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 4,
+   "word": "Charakter",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 5,
+   "word": "Fernsehen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 6,
+   "word": "Ihr",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 7,
+   "word": "Ihr",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 8,
+   "word": "Kettenspiel",
+   "path": "senses[0].examples[3]",
+   "type": "content",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 9,
+   "word": "Navi",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 10,
+   "word": "eng",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 11,
+   "word": "Gerät",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 12,
+   "word": "Kredit",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "high",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 13,
+   "word": "Anstrengung",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 14,
+   "word": "Internet-Eintrag",
+   "path": "senses[0].examples[3]",
+   "type": "other",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 15,
+   "word": "Kanne",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 16,
+   "word": "melodisch",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 17,
+   "word": "Menü",
+   "path": "senses[0].examples[1]",
+   "type": "content",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 18,
+   "word": "roh",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 19,
+   "word": "Schulbuch",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 20,
+   "word": "Arbeitserlaubnis",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 21,
+   "word": "Büchse",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 22,
+   "word": "erholen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "high",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 23,
+   "word": "Gegner",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 24,
+   "word": "Gegner",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 25,
+   "word": "interkulturell",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 26,
+   "word": "original",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 27,
+   "word": "original",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 28,
+   "word": "schaden",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 29,
+   "word": "-weise",
+   "path": "senses[0].examples[1]",
+   "type": "m_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 30,
+   "word": "-weise",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 31,
+   "word": "-weise",
+   "path": "senses[0].examples[3]",
+   "type": "m_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 32,
+   "word": "wunderschön",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 33,
+   "word": "Kenntnis",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 34,
+   "word": "psychologisch",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 35,
+   "word": "undeutlich",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 36,
+   "word": "Vorsatz",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 37,
+   "word": "Zeitdruck",
+   "path": "senses[0].examples[3]",
+   "type": "content",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  }
+ ],
+ "issue_counts": {
+  "applied": 38,
+  "conflict": 0,
+  "invalid": 0,
+  "uncertain": 0,
+  "noop": 0
+ },
+ "severity": {
+  "high": 2,
+  "medium": 17,
+  "low": 19,
+  "uncertain": 0
+ },
+ "types": {
+  "de_grammar": 0,
+  "de_unnatural": 3,
+  "zh_wrong": 29,
+  "sense_mismatch": 0,
+  "m_wrong": 2,
+  "form_wrong": 0,
+  "lemma_wrong": 0,
+  "too_hard": 0,
+  "content": 3,
+  "other": 1
+ },
+ "sentences_proposed": 38,
+ "sentences_changed_p": 38,
+ "errors": [],
+ "warns": [],
+ "d_counts": {
+  "ERROR": 0,
+  "WARN": 0,
+  "INFO": 0,
+  "respond": 0
+ },
+ "checked_sentences": 424,
+ "signature": "none"
+}
