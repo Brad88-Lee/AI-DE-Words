@@ -1,2 +1,3 @@
 round,batch,outcome,stage,reason,sentences,a_deliveries,b_deliveries,c_deliveries,b_issues,b_high,c_apply,c_extra,f_warns,f_introduced,truncated_any,at
 E9001,trial1,ok,C,,424,1,1,1,38,2,33,4,0,0,0,2026-12-18T07:14:05+08:00
+E9002,trial1,ok,C,,212,1,1,1,31,0,25,6,1,0,0,2026-12-18T07:33:30+08:00

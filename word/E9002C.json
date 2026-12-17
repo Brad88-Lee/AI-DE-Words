@@ -1,0 +1,455 @@
+{
+ "p_check_id": "343ba10ad30812ea",
+ "decisions": [
+  {
+   "word": "Essen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：可惜放句首較通順"
+  },
+  {
+   "word": "essen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：語序較自然"
+  },
+  {
+   "word": "Fax",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：bis morgen 含明天"
+  },
+  {
+   "word": "fit",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯多了熬夜"
+  },
+  {
+   "word": "fit",
+   "path": "senses[1].examples[0]",
+   "type": "sense_mismatch",
+   "action": "apply",
+   "reason": "同意：義項要求 in + Dat，原句用 am"
+  },
+  {
+   "word": "Kursraum",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：語序較自然"
+  },
+  {
+   "word": "minus",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：語序較自然"
+  },
+  {
+   "word": "Mittel",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：主語是我們"
+  },
+  {
+   "word": "Ski",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：zum Auto 是搬到車旁"
+  },
+  {
+   "word": "einigen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：譯文較自然"
+  },
+  {
+   "word": "einigen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：譯文較自然"
+  },
+  {
+   "word": "Filiale",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修句譯文冗長，改寫進 extra"
+  },
+  {
+   "word": "Hotelangestellte",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：名牌別在制服上"
+  },
+  {
+   "word": "Pfeffersalami",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：主語是我"
+  },
+  {
+   "word": "ereignen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：語序較自然"
+  },
+  {
+   "word": "ereignen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：道路交通直譯生硬"
+  },
+  {
+   "word": "Garderobe",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修句用「服裝」偏離義項譯法，改寫進 extra"
+  },
+  {
+   "word": "Kerze",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修句加了原文沒有的「為了」，改寫進 extra"
+  },
+  {
+   "word": "landen",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "Schiff landet im Hafen 是 landen 靠岸的標準用法；修句語序與情境較不自然"
+  },
+  {
+   "word": "Ausgangsrechnung",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯「連續編號」已正確，修句冗長"
+  },
+  {
+   "word": "beitragen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：譯文較自然"
+  },
+  {
+   "word": "bewirtschaften",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：譯文較自然"
+  },
+  {
+   "word": "fern",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：避免誤讀為不必開車"
+  },
+  {
+   "word": "Glückliche",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：nur 是小品詞"
+  },
+  {
+   "word": "Glückliche",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原句沒說抽獎"
+  },
+  {
+   "word": "herausfordern",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修句省掉義項的「挑戰」，改寫進 extra"
+  },
+  {
+   "word": "herausfordern",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：nur 是小品詞"
+  },
+  {
+   "word": "herausfordern",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：語序較自然"
+  },
+  {
+   "word": "juhu",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：語序較自然"
+  },
+  {
+   "word": "juhu",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：引號讓呼喊聲清楚"
+  },
+  {
+   "word": "Kontierung",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：譯文較自然"
+  }
+ ],
+ "extra": [
+  {
+   "word": "Filiale",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Meine Schwester leitet seit Januar eine kleine Filiale einer Bank in Hamburg.",
+    "zh": "我姊姊從一月起在漢堡管理一家銀行的小分行。",
+    "m": 2,
+    "form": [
+     "Filiale"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Schwester",
+      "f": [
+       "Schwester"
+      ]
+     },
+     {
+      "w": "leiten",
+      "f": [
+       "leitet"
+      ]
+     },
+     {
+      "w": "Januar",
+      "f": [
+       "Januar"
+      ]
+     },
+     {
+      "w": "klein",
+      "f": [
+       "kleine"
+      ]
+     },
+     {
+      "w": "Bank",
+      "f": [
+       "Bank"
+      ]
+     }
+    ]
+   },
+   "reason": "中文語序改通順"
+  },
+  {
+   "word": "Garderobe",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Die Schauspielerin hat vom Theater für ihre Rolle eine elegante Garderobe aus den Zwanzigerjahren bekommen.",
+    "zh": "劇院為了她的角色，給了這位女演員一套二〇年代的優雅衣物。",
+    "m": 2,
+    "form": [
+     "Garderobe"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Schauspielerin",
+      "f": [
+       "Schauspielerin"
+      ]
+     },
+     {
+      "w": "Theater",
+      "f": [
+       "Theater"
+      ]
+     },
+     {
+      "w": "Rolle",
+      "f": [
+       "Rolle"
+      ]
+     },
+     {
+      "w": "elegant",
+      "f": [
+       "elegante"
+      ]
+     },
+     {
+      "w": "Zwanzigerjahre",
+      "f": [
+       "Zwanzigerjahren"
+      ]
+     },
+     {
+      "w": "bekommen",
+      "f": [
+       "bekommen"
+      ]
+     }
+    ]
+   },
+   "reason": "中文語序改通順，保留義項譯法衣物"
+  },
+  {
+   "word": "Kerze",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Auf dem Geburtstagskuchen stehen zehn bunte Kerzen für Mia.",
+    "zh": "米亞的生日蛋糕上插著十根彩色蠟燭。",
+    "m": 1,
+    "form": [
+     "Kerzen"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Geburtstagskuchen",
+      "f": [
+       "Geburtstagskuchen"
+      ]
+     },
+     {
+      "w": "stehen",
+      "f": [
+       "stehen"
+      ]
+     },
+     {
+      "w": "bunt",
+      "f": [
+       "bunte"
+      ]
+     }
+    ]
+   },
+   "reason": "für Mia 譯成米亞的生日蛋糕較自然"
+  },
+  {
+   "word": "herausfordern",
+   "path": "senses[0].examples[0]",
+   "value": {
+    "de": "Mein Bruder fordert mich zum Schach heraus.",
+    "zh": "我哥哥向我挑戰，要跟我下一盤西洋棋。",
+    "m": 1,
+    "form": [
+     "fordert",
+     "heraus"
+    ],
+    "len": "短",
+    "lemmas": [
+     {
+      "w": "Bruder",
+      "f": [
+       "Bruder"
+      ]
+     },
+     {
+      "w": "Schach",
+      "f": [
+       "Schach"
+      ]
+     }
+    ]
+   },
+   "reason": "保留義項譯法挑戰，語序改自然"
+  },
+  {
+   "word": "Glückliche",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Auf der Hochzeit sah man nur Glückliche, die lachten und tanzten.",
+    "zh": "婚禮上只看得到快樂的人，他們又笑又跳舞。",
+    "m": 2,
+    "form": [
+     "Glückliche"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Hochzeit",
+      "f": [
+       "Hochzeit"
+      ]
+     },
+     {
+      "w": "sehen",
+      "f": [
+       "sah"
+      ]
+     },
+     {
+      "w": "lachen",
+      "f": [
+       "lachten"
+      ]
+     },
+     {
+      "w": "tanzen",
+      "f": [
+       "tanzten"
+      ]
+     }
+    ]
+   },
+   "reason": "nur 是焦點小品詞，不列 lemmas（B 漏看）"
+  },
+  {
+   "word": "Mailbox",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Ich habe Tim angerufen, aber nur seine Mailbox erreicht.",
+    "zh": "我打電話給提姆，但只轉到他的語音信箱。",
+    "m": 1,
+    "form": [
+     "Mailbox"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "anrufen",
+      "f": [
+       "angerufen"
+      ]
+     },
+     {
+      "w": "erreichen",
+      "f": [
+       "erreicht"
+      ]
+     }
+    ]
+   },
+   "reason": "nur 是焦點小品詞，不列 lemmas（B 漏看）"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": []
+}
