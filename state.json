@@ -2,7 +2,7 @@
  "schema_version": 1,
  "round": "E9003",
  "last_round": "E9003",
- "stage": "A",
+ "stage": "B",
  "status": "waiting",
  "attempt": 1,
  "tries": 1,
@@ -11,27 +11,37 @@
  "last_failure_report": null,
  "last_error_signature": null,
  "last_fail_class": null,
- "stage_started_at": "2026-12-18T07:33:30+08:00",
- "deadline_at": "2026-12-18T10:33:30+08:00",
+ "stage_started_at": "2026-12-18T07:38:32+08:00",
+ "deadline_at": "2026-12-18T09:38:32+08:00",
  "pause_level": 0,
  "pause_reason": null,
  "paused_until": null,
  "held_pr": null,
- "daily_dispatch": 7,
+ "daily_dispatch": 8,
  "daily_date": "2026-12-18",
  "round_ctx": {
   "max_attempt": {
-   "A": 1
+   "A": 1,
+   "B": 1
+  },
+  "A": {
+   "a_attempt": 1,
+   "a_tries": 1,
+   "files": {
+    "word/E9003A.json": "515ef81de215bee6a05f3660e5709acbbdb18b4d7fa1f094fc4e6035e627e6d0",
+    "word_log/E9003A_done.md": "b27513ca62bf16526f3d5f600e3004de28301915e7a0d42a7853bdd957b7df44",
+    "word_log/E9003A_check.md": "b443ab3bc17923cc87df76f6180ddf7bea6c69d6b67d5f06ff66f77552b9810e"
+   }
   }
  },
  "round_stats": {
   "started_at": "2026-12-18T07:33:30+08:00",
   "timer_from": "2026-12-18T07:33:30+08:00",
-  "dispatches": 1,
-  "words": null,
+  "dispatches": 2,
+  "words": 25,
   "dispatch": {
    "A": 1,
-   "B": 0,
+   "B": 1,
    "C": 0
   },
   "timeouts": {
@@ -41,29 +51,33 @@
   },
   "began": {
    "A": "2026-12-18T07:33:30+08:00",
-   "B": null,
+   "B": "2026-12-18T07:38:32+08:00",
    "C": null
   },
   "sec": {
-   "A": null,
+   "A": 302,
    "B": null,
    "C": null
   },
   "attempts": {
-   "A": null,
+   "A": 1,
    "B": null,
    "C": null
   },
   "pauses": 0,
-  "a_tries": [],
+  "a_tries": [
+   "0/0"
+  ],
   "a1_band_err": null,
   "b": {},
   "c": {},
-  "models": {}
+  "models": {
+   "A": "claude-opus-5-5"
+  }
  },
  "open_issue": null,
  "last_ok_round": "E9002",
- "updated_at": "2026-12-18T07:33:30+08:00",
+ "updated_at": "2026-12-18T07:38:32+08:00",
  "batch": {
   "batch_id": "trial1",
   "kind": "example",
@@ -326,6 +340,40 @@
       "pr": 480,
       "head_sha": "2eb79dafdae72a84149abbf6649679a04b9f0196",
       "at": "2026-12-18T07:33:30+08:00"
+     }
+    ]
+   },
+   "E9003": {
+    "A": [
+     {
+      "attempt": 1,
+      "try": 1,
+      "missing": null,
+      "report_fail": false,
+      "gate": "PASS",
+      "errors": 0,
+      "warns": 0,
+      "respond": 0,
+      "truncated": false,
+      "diagnosis": {
+       "cut_tail": false,
+       "tail_missing_words": 0,
+       "error_entries": 0,
+       "raw_not_array": null
+      },
+      "expected_sentences": 128,
+      "received_sentences": 128,
+      "checked_sentences": 128,
+      "output_bytes": 36528,
+      "lemmas_bytes": 16028,
+      "by_rule": {},
+      "model": "claude-opus-5-5",
+      "verdict": "pass",
+      "fail_class": null,
+      "limit": null,
+      "pr": 482,
+      "head_sha": "0106a86ce8ce8b2b375ca04d18ac5a0fd057c582",
+      "at": "2026-12-18T07:38:32+08:00"
      }
     ]
    }
