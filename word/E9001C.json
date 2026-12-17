@@ -1,0 +1,429 @@
+{
+ "p_check_id": "e0109e4a38c0bb3a",
+ "decisions": [
+  {
+   "word": "lachen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：über den lustigen Clown lachen 在這個場景是被小丑逗笑。"
+  },
+  {
+   "word": "legen",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原句的 Wanderung 指一趟健行，現有譯文的「走了很長的健行」搭配不自然。"
+  },
+  {
+   "word": "Restaurant",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：訂餐廳座位在台灣通常說「訂位」，「訂了桌位」不自然。"
+  },
+  {
+   "word": "Altstadt",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：historische Altstadt 指歷史悠久的舊城區。"
+  },
+  {
+   "word": "Charakter",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "改寫進 extra：「她很有主見」偏離「性格堅強」，改譯「她個性很堅強」"
+  },
+  {
+   "word": "Fernsehen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：這裡的 Fernsehen 是電視媒體，「電視廣播」在這句容易讓讀者誤解為廣播電台。"
+  },
+  {
+   "word": "Ihr",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：同一句重複稱呼「各位」讓告示口吻不自然。"
+  },
+  {
+   "word": "Ihr",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原句指從下午兩點起房間就可使用，現有譯文把「起」和「準備好了」不自然地連在一起。"
+  },
+  {
+   "word": "Kettenspiel",
+   "path": "senses[0].examples[3]",
+   "type": "content",
+   "action": "skip",
+   "reason": "改寫進 extra：Beim Kettenspiel 比 Im Kettenspiel 自然"
+  },
+  {
+   "word": "Navi",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：導航裝置的地圖還沒收錄新路，「裝置還不知道」在中文不自然。"
+  },
+  {
+   "word": "eng",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：這裡表示持續保持聯繫，慣用搭配是 engen Kontakt haben。"
+  },
+  {
+   "word": "Gerät",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：elektrisch 指電氣或用電，和 elektronisch「電子的」範圍不同。"
+  },
+  {
+   "word": "Kredit",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：einen Kredit aufnehmen 指辦妥並取得貸款，原譯只說提出申請。"
+  },
+  {
+   "word": "Anstrengung",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "不採用：Anstrengung im Garten 本身自然，Umgraben 對學習者偏難"
+  },
+  {
+   "word": "Internet-Eintrag",
+   "path": "senses[0].examples[3]",
+   "type": "other",
+   "action": "apply",
+   "reason": "同意：還沒寫出貼文時無法重讀，應先寫好再於發表前重讀。"
+  },
+  {
+   "word": "Kanne",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：uns 表示泡給我們自己喝，現有譯文「我很快幫我們泡」在中文不通順。"
+  },
+  {
+   "word": "melodisch",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：形容語言聽起來優美時，「特別旋律優美」的搭配不通順。"
+  },
+  {
+   "word": "Menü",
+   "path": "senses[0].examples[1]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：des Tages 已表示今日的套餐，這裡再加 heute 是贅詞。"
+  },
+  {
+   "word": "roh",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：描述粗暴地對待別人，更自然的搭配是 roh mit jemandem umgehen。"
+  },
+  {
+   "word": "Schulbuch",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原句指學校負擔教科書的費用，中文不說「支付教科書」。"
+  },
+  {
+   "word": "Arbeitserlaubnis",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「她可惜不能」語序不自然，把 leider 放在句首較通順。"
+  },
+  {
+   "word": "Büchse",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：nur schnell 在此表示晚餐簡單處理，逐字譯成「只是很快地開」不自然。"
+  },
+  {
+   "word": "erholen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Grippe 是流感，與一般感冒不同。"
+  },
+  {
+   "word": "Gegner",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Unterschriften sammeln 在這裡指徵求民眾簽名，台灣用語是「募集連署簽名」。"
+  },
+  {
+   "word": "Gegner",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「很多這個計畫的反對者」語序生硬。"
+  },
+  {
+   "word": "interkulturell",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Training 在這裡指參加的課程，台灣較常說「訓練課程」。"
+  },
+  {
+   "word": "original",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「我可惜已經丟掉了」語序不自然。"
+  },
+  {
+   "word": "original",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "改寫進 extra：「把正本留著」是額外推論，改譯「而不是正本」"
+  },
+  {
+   "word": "schaden",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：風暴對樹木造成實際損傷，中文宜用「受損」來表達這個義項。"
+  },
+  {
+   "word": "-weise",
+   "path": "senses[0].examples[1]",
+   "type": "m_wrong",
+   "action": "apply",
+   "reason": "同意：beispielsweise 意思是「例如」，改用 paarweise 才能明確演示「以某種方式」。"
+  },
+  {
+   "word": "-weise",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯的被動句不自然，改成中文常用的主動表達。"
+  },
+  {
+   "word": "-weise",
+   "path": "senses[0].examples[3]",
+   "type": "m_wrong",
+   "action": "apply",
+   "reason": "同意：teilweise 表示「部分地」，是程度副詞，應標意思 1。"
+  },
+  {
+   "word": "wunderschön",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「走了一趟非常美的健行」搭配不自然；原句說的是一趟景色優美的健行。"
+  },
+  {
+   "word": "Kenntnis",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：台灣繁體中文通常寫「才得知」或「才瞭解到」。"
+  },
+  {
+   "word": "psychologisch",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「一個心理的問題」多了一個「的」。"
+  },
+  {
+   "word": "undeutlich",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「臉可惜很模糊」語序不自然。"
+  },
+  {
+   "word": "Vorsatz",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "改寫進 extra：「什麼…嗎」混用，改譯為是非問句"
+  },
+  {
+   "word": "Zeitdruck",
+   "path": "senses[0].examples[3]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：學生的考試通常集中在短時間內，並非所有考試都在同一時間進行。"
+  }
+ ],
+ "extra": [
+  {
+   "word": "Kettenspiel",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Beim Kettenspiel beginnt jedes Wort mit dem letzten Buchstaben des vorherigen.",
+    "zh": "玩接龍遊戲時，每個字都要用前一個字的最後一個字母開頭。",
+    "m": 1,
+    "form": [
+     "Kettenspiel"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "beginnen",
+      "f": [
+       "beginnt"
+      ]
+     },
+     {
+      "w": "Wort",
+      "f": [
+       "Wort"
+      ]
+     },
+     {
+      "w": "letzt",
+      "f": [
+       "letzten"
+      ]
+     },
+     {
+      "w": "Buchstabe",
+      "f": [
+       "Buchstaben"
+      ]
+     },
+     {
+      "w": "vorherig",
+      "f": [
+       "vorherigen"
+      ]
+     }
+    ]
+   },
+   "reason": "採用 B 的修正內容，但介系詞改用較自然的 Beim"
+  },
+  {
+   "word": "Charakter",
+   "path": "senses[0].examples[0]",
+   "value": {
+    "de": "Sie hat einen starken Charakter.",
+    "zh": "她的個性很堅強。",
+    "m": 1,
+    "form": [
+     "Charakter"
+    ],
+    "len": "短",
+    "lemmas": [
+     {
+      "w": "haben",
+      "f": [
+       "hat"
+      ]
+     },
+     {
+      "w": "stark",
+      "f": [
+       "starken"
+      ]
+     }
+    ]
+   },
+   "reason": "starker Charakter＝個性堅強"
+  },
+  {
+   "word": "original",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Kannst du mir eine Kopie und nicht das originale Dokument schicken?",
+    "zh": "你可以寄影本給我，而不是正本嗎？",
+    "m": 1,
+    "form": [
+     "originale"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "können",
+      "f": [
+       "Kannst"
+      ]
+     },
+     {
+      "w": "Kopie",
+      "f": [
+       "Kopie"
+      ]
+     },
+     {
+      "w": "Dokument",
+      "f": [
+       "Dokument"
+      ]
+     },
+     {
+      "w": "schicken",
+      "f": [
+       "schicken"
+      ]
+     }
+    ]
+   },
+   "reason": "originales Dokument 與影本相對，台灣稱正本"
+  },
+  {
+   "word": "Vorsatz",
+   "path": "senses[0].examples[0]",
+   "value": {
+    "de": "Hast du gute Vorsätze für das neue Jahr?",
+    "zh": "你為新的一年立下了好的決心嗎？",
+    "m": 1,
+    "form": [
+     "Vorsätze"
+    ],
+    "len": "短",
+    "lemmas": [
+     {
+      "w": "haben",
+      "f": [
+       "Hast"
+      ]
+     },
+     {
+      "w": "gut",
+      "f": [
+       "gute"
+      ]
+     },
+     {
+      "w": "neu",
+      "f": [
+       "neue"
+      ]
+     },
+     {
+      "w": "Jahr",
+      "f": [
+       "Jahr"
+      ]
+     }
+    ]
+   },
+   "reason": "避免「新年的新決心」重複，並保留 gute"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": []
+}
