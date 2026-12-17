@@ -786,7 +786,7 @@ python3 -I -m unittest tests.test_de_finalize
 
 ## 第 ⑥ 段：例句管線（輪次前綴 E；建置中，還不能開跑）
 
-規格：D0206＋D0208 第三節（衝突以 D0208 為準）＋D0211、D0213、D0215、D0218 的處理。和單字管線共用同一個總管、同一份 `state.json`、同一套 PR 收件、時鐘、看門狗，照輪次的字母分流（W、T 是單字；E 是例句）。
+規格：D0206＋D0208 第三節（衝突以 D0208 為準）＋D0211、D0213、D0215、D0218 的處理（第 3b 段另加 D0218 第二節第 1 題）。和單字管線共用同一個總管、同一份 `state.json`、同一套 PR 收件、時鐘、看門狗，照輪次的字母分流（W、T 是單字；E 是例句）。
 
 | 檔 | 內容 | 狀態 |
 |---|---|---|
@@ -794,7 +794,7 @@ python3 -I -m unittest tests.test_de_finalize
 | `scripts/de_example_src.py`、`scripts/de_example_chunk.py` | 來源版本、義項指紋、槽位清冊；切試跑三輪（`E9001`～`E9003`） | 第 2 步（#467） |
 | `scripts/de_example_report.py` | 例句的回報檔檢查（多一個 `BATCH`；沒有單字管線 A 的結構化區塊） | 第 3a 段 |
 | `scripts/de_steward.py` 的 `switch-batch`、E 的 A 收件 | 換批、E 的 A | 第 3a 段 |
-| E 的 B、C 收件（P、F）、統計 | | 第 3b 段（還沒做：現在收到 E 的 B、C 交付一律停止） |
+| `scripts/de_example_issue.py`；`de_steward.py` 的 E 的 B、C 收件 | B 檔驗證、P 與 P_check、C 的決定檔與 F；F 收下時記結果與統計（`metrics/de_example_rounds.csv`） | 第 3b 段 |
 | `prompts/de_prompt_{A,B,C}_example.md`、`CLAUDE.md`、`AGENTS.md` 的分流 | | 第 4 步（還沒做） |
 
 **換批（`switch-batch`）**：手動表單選 `switch-batch`、`batch` 填批次名（例如 `trial1`）。條件：`state.json` 是單字管線做完的 `W…`／`done`（第一批只能從這裡換）、B1 不在進行中、三份例句的 prompt 都在 `main`、這一批要寫的檔都還不存在、**沒有開著的交付 PR**（`de_event` 先用 `de_gh.py delivery-prs` 查開著、目標是 `main`、改到交付檔的 PR，草稿也算；查不到也不換）。任何一項不成立就結束碼 2、什麼都不寫。總管用換批前檢出的 `main` 的 HEAD 當來源提交，跑 `de_example_chunk.py trial --source-commit`，再 `--verify` 重切比一次，把三個輪次檔與清冊（`word/manifest_<批次>.json`）寫進 `word/`；`state.json` 換成這一批的第一輪、`A`、`stopped`，並記 `batch`（批次名、輪次、清冊的 sha256、來源提交、Python 版本、切輪與規則版本、換批前的狀態、已結束的批次名、各輪結果、每次交付的紀錄）。之後用 `continue` 開跑（還沒派過工之前不能 `redo`）。批次的輪次照清冊的順序換，終點固定是最後一輪（`continue --last-round` 不能縮短或延長）。合併與換批前仍照「開 PR 與合併的時機」查有沒有執行中或排隊的總管。目前只做試跑批；試跑做完要切正式批（`E0001` 起）時，程式會拒絕，等正式批的切法寫好。
@@ -802,6 +802,10 @@ python3 -I -m unittest tests.test_de_finalize
 **上游核對**：E 的輪次在派工前（`continue`、`redo`、換輪）與收件時（任何會扣次數的判斷之前，包括缺輸出檔、缺回報檔）都先核對：清冊的原始位元組和換批時固定的 sha256 相同；這一批應有與不應有的檔（前面的輪次有 F 若且唯若結果是 ok、目前這一輪只有目前階段之前的產物、後面的輪次什麼都沒有）；`de_check_example.py round`（輪次檔的 kind 與身分、成品、索引、清冊、來源提交、規則版本、已收的 F）。對不上 → 停止（`inconsistent`；工具或環境出錯是 `tool_error`），PR 留著、不算 A 的次數。
 
 **E 的 A 收件**：回報檔身分（`AGENT`、`ROUND`、`STAGE`、`ATTEMPT`、`BATCH`；`AGENT` 完整比對、身分欄位不能重複，檔頭之後要有一行 `---`）→ `de_check_example.py check --stage A`（一律帶成品、索引、清冊、來源提交、預期輪次與批次、`--accepted-dir word/`）→ 回報檔內容。main 上的 A 就是交付的原檔（不正規化）；不收前段、沒有佔位：交不出的字、截斷、程式碼圍欄都是這一次 A 失敗。D 檢查的結果只收兩種：結束碼 0／gate `PASS`／沒有 ERROR，或結束碼 1／gate `FAIL`／有效的 ERROR（`counts.ERROR` 相符；報告的工具、輪次、階段、嘗試編號和這一次相同）；其他都停止、不算次數。每一次扣了次數的交付都記進 `batch.log`（句數、截斷與診斷、輸出與 `lemmas` 的位元組數、ERROR／WARN）。試跑批裡一輪 A 到上限（`a_file_error`、`a_report_error`）不短暫停：記進 `batch.results`（最後一次派工的編號、這一次用掉幾次、實際交付幾次、有沒有截斷過）、接下一輪；暫停中到上限照樣記、換輪，但等暫停到期才派。三輪都有終態才 `done`，並開一個「批次結束：等人決定」的通知（舊的喚醒與暫停通知一起關）。
+
+**E 的 B 收件**：回報檔（同 A 的身分與分隔線規則；`AGENT` 是 `codex`）→ `de_example_issue.py b`（B 檔：頂層剛好 `round`、`checked`、`reviewed`、`gate`、`issues`；`reviewed` 是 A 的每一句一筆 `[字, k, j]`、照 A 的順序——逐句覆蓋可驗；issue 的 `path` 只能是 `senses[k].examples[j]`（整句）或 `senses[k].examples`（整個陣列），以原 A 的座標解讀；`type` 是 D0208 的 10 類；`uncertain` 的 `fix` 是 null、其他不能是 null；`word`＋`path`＋`type` 不重複）→ `de_example_issue.py p`（P＝A＋有效、非 uncertain、和 A 不同的建議；同一句只套最嚴重、最先出現的一筆，同一個義項整陣列與單句互斥；P 的 D 檢查帶已收的 F；`P_CHECK_ID` 綁 A、B、A 回報檔、輪次檔、規則與正規化版本、已收的 F）。產物：`word/E####P.json`、`word_log/E####P_check.json`、`.md`（第一行是 `P_CHECK_ID`）。格式的細節在 `de_example_issue.py` 開頭。
+
+**E 的 C 收件**：回報檔 → `de_example_issue.py c`（決定檔頂層剛好 `p_check_id`、`decisions`、`extra`、`doubt_views`、`warn_views`；B 的每一筆 issue 恰好一筆決定，只有 `applied`、`conflict` 的能 apply，同一句最多一筆、同一個義項不能同時 apply 整陣列與單句；`extra` 不能和 apply 的位置或彼此重疊——要改 B 的修句就 skip 那一筆、寫一筆完整的 `extra`；`doubt_views` 一定是空陣列；P_check 每一筆要回應的 WARN 恰好一筆 `warn_views`，`fix` 要 F 在那一句和 P 不同；`p_check_id` 不是這一份 → 第 2 類；main 上的 P_check 和重算的不同 → 停止 `p_mismatch`）→ `de_check_example.py check --stage F`（帶已收的 F；結果契約同 A）。F＝A＋apply 的 B 的修正＋`extra`。F 有 ERROR 是這一次 C 的錯，沒有救援。F 收下時：`word/E####F.json`、`word_log/E####F_check.md`（列出 C 新引入、P 沒有的 WARN）、`batch.results` 的 `ok`（F 的 sha256、句數、各階段交付次數）、`metrics/de_example_rounds.csv` 一列，和 `state.json` 同一次提交；之後換輪或結批。試跑批裡 B、C 到上限（`b_fail_limit`、`c_structure_limit`）也是記 `failed`、接下一輪。單字管線的 emoji 清單、疑義、待補、`de_rounds.csv` 都不動。
 
 **晚到的交付**：PR 的每個交付檔各自是「別的管線或別批」（字母不同，或 E 但不在這一批）或「已經過去的輪次或階段」，全部都是 → 只關 PR、不計數、不重新喚醒。夾了這一次的檔、還沒到的輪次或階段、白名單以外的路徑，照一般規則（第 2 類）。回報檔的 `BATCH` 是已知的舊批 → 只關；不認得的批次名（打錯字）→ 第 2 類。
 

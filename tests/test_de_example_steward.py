@@ -303,12 +303,14 @@ class Halts(Base):
         self.assertEqual((res["verdict"], res["halt"]), ("halt", "inconsistent"))   # 上游核對（round 回 1）
         self.assertEqual(self.st()["attempt"], 1)
 
-    def test_b_and_c_not_yet(self):
+    def test_b_without_a_on_main_halts(self):
+        # 第 3b 步之後 B、C 照常收件（tests/test_de_example_bc.py）；上游的 A 不在 main 上 → 停止、不扣次數
         e = self.e
         self.assertEqual(e.deliver("A")["verdict"], "pass")
-        res = e.deliver("B")
-        self.assertEqual((res["verdict"], res["halt"]), ("halt", "tool_error"))
-        self.assertIn("第 3b 步", res["reasons"][0])
+        os.remove(e.path("word/E9001A.json"))
+        res = e.deliver("B", out="{}", rep=X.report("E9001", "B", 1, "trial1"))
+        self.assertEqual(res["verdict"], "halt")
+        self.assertEqual(self.st()["attempt"], 1)
 
     def test_rules_version_changed_halts(self):
         e = self.e
