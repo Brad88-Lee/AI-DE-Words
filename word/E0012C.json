@@ -1,0 +1,433 @@
+{
+ "p_check_id": "eccedeae5cffc6ed",
+ "decisions": [
+  {
+   "word": "ihm",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句自然，給它很多時間的中文也通順，不需要改"
+  },
+  {
+   "word": "ihnen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原文沒說是他們結婚，譯成五月的婚禮較忠實"
+  },
+  {
+   "word": "im",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "ganz oben 在冰箱裡就是最上層，原譯可接受"
+  },
+  {
+   "word": "Indien",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "zwei Wochen nach Indien fliegen 是常見說法，指去兩週，不會讀成飛行時間"
+  },
+  {
+   "word": "indirekt",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：indirekt über Hamburg 描述路線不自然；新句用法自然、長度與 A1 主句都符合"
+  },
+  {
+   "word": "Institution",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "小孩已表示年幼的孩子，原譯沒有錯"
+  },
+  {
+   "word": "Internet-Profil",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：新譯更順"
+  },
+  {
+   "word": "interviewen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯搭配不自然，新譯通順"
+  },
+  {
+   "word": "IT-Spezialist",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Arbeitszeiten 比 Zeiten 明確"
+  },
+  {
+   "word": "Jahreszeit",
+   "path": "senses[0].examples[3]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：im Jahr 多餘；新句自然"
+  },
+  {
+   "word": "jeweils",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯重複且不順"
+  },
+  {
+   "word": "jobben",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：so 是方式副詞，應列入 lemmas"
+  },
+  {
+   "word": "Juni",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「那個六月」讀起來彆扭，原譯可接受"
+  },
+  {
+   "word": "Juni",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Ausflug 譯小旅行較貼切"
+  },
+  {
+   "word": "Kanada",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：durch Kanada 是在加拿大各地旅行"
+  },
+  {
+   "word": "Karnevalsfest",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：im Rathaus 是地點"
+  },
+  {
+   "word": "Kasten",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "uncertain，一律 skip"
+  },
+  {
+   "word": "Kirche",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "依 A 規則範例 Opa 譯爺爺的慣例，爺爺奶奶是 Großeltern 的常見口語譯法，不算錯"
+  },
+  {
+   "word": "Kleid",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句在行李箱情境下 Kleider 讀作衣服；新譯「收好」與 einpacken 不符"
+  },
+  {
+   "word": "Kleid",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：用長褲和毛衣表明 Kleider 泛指衣服"
+  },
+  {
+   "word": "klingen",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句可用 klingen 表示鐘響，中文對應「響」；新譯失去「響」的對應"
+  },
+  {
+   "word": "klingen",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句自然，又可避免兩句都以 Die Glocken 開頭"
+  },
+  {
+   "word": "Klosterlikör",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "Kräuterlikör 常譯藥草酒，藥草可接受；香草在台灣易讀成香草（vanilla）"
+  },
+  {
+   "word": "Knie",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "依 A 規則範例 Opa 譯爺爺的慣例，Oma 譯奶奶可接受，且保留口語語氣"
+  },
+  {
+   "word": "Kombination",
+   "path": "senses[0].examples[0]",
+   "type": "content",
+   "action": "skip",
+   "reason": "問題成立，但新譯「這組數字是對的」沒有對應組合，改寫進 extra"
+  },
+  {
+   "word": "komisch",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：herrlich 與小丑提供好笑義的線索"
+  },
+  {
+   "word": "komisch",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "問題成立，但新譯「好笑的故事逗得我笑了」重複且時態不符，改寫進 extra"
+  },
+  {
+   "word": "Kompliment",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "新譯沒有對應 Kompliment 的讚美與 schön，原譯可接受"
+  },
+  {
+   "word": "Konzert",
+   "path": "senses[0].examples[0]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：klassisch 提示是音樂會"
+  },
+  {
+   "word": "Kostüm",
+   "path": "senses[0].examples[0]",
+   "type": "content",
+   "action": "skip",
+   "reason": "問題成立，但 Karneval 與同義項第 3 句情境重複，改寫進 extra"
+  },
+  {
+   "word": "Kostüm",
+   "path": "senses[1].examples[0]",
+   "type": "content",
+   "action": "skip",
+   "reason": "問題成立，但句首 Ihr 分不清她的或您的，改寫進 extra"
+  },
+  {
+   "word": "krank sein",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「整個星期都在生病」是自然的中文，原譯可接受"
+  },
+  {
+   "word": "Krankenhaus",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "新譯「他住院了」失去目標字醫院的對應"
+  },
+  {
+   "word": "Krankenhaus",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Unfall 不一定是車禍"
+  },
+  {
+   "word": "Krankheit",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「好好治療」語意偏差"
+  },
+  {
+   "word": "Küchenschrank",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：im 表示在櫃內，Gläser 譯玻璃杯"
+  },
+  {
+   "word": "Kuckucksuhr",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "依 A 規則範例 Opa 譯爺爺的慣例，爺爺奶奶可接受"
+  },
+  {
+   "word": "kühl",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "ein kühles Glas Wasser 是德語常見的說法，不需要改"
+  }
+ ],
+ "extra": [
+  {
+   "word": "informell",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Einer Freundin schreibt man einen informellen Brief.",
+    "zh": "寫給朋友的信是非正式的。",
+    "m": 1,
+    "form": [
+     "informellen"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Freundin",
+      "f": [
+       "Freundin"
+      ]
+     },
+     {
+      "w": "schreiben",
+      "f": [
+       "schreibt"
+      ]
+     },
+     {
+      "w": "Brief",
+      "f": [
+       "Brief"
+      ]
+     }
+    ]
+   },
+   "reason": "原譯「寫給朋友的信是非正式的信」重複「信」"
+  },
+  {
+   "word": "Kombination",
+   "path": "senses[0].examples[0]",
+   "value": {
+    "de": "Diese Kombination aus Zahlen passt.",
+    "zh": "這個數字組合是對的。",
+    "m": 1,
+    "form": [
+     "Kombination"
+    ],
+    "len": "短",
+    "lemmas": [
+     {
+      "w": "Zahl",
+      "f": [
+       "Zahlen"
+      ]
+     },
+     {
+      "w": "passen",
+      "f": [
+       "passt"
+      ]
+     }
+    ]
+   },
+   "reason": "原句看不出 Kombination 指什麼；採 B 的德文，中文保留「組合」"
+  },
+  {
+   "word": "komisch",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Opas komische Geschichten bringen mich zum Lachen.",
+    "zh": "爺爺那些好笑的故事會逗我笑。",
+    "m": 1,
+    "form": [
+     "komische"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Opa",
+      "f": [
+       "Opas"
+      ]
+     },
+     {
+      "w": "Geschichte",
+      "f": [
+       "Geschichten"
+      ]
+     },
+     {
+      "w": "bringen",
+      "f": [
+       "bringen"
+      ]
+     },
+     {
+      "w": "Lachen",
+      "f": [
+       "Lachen"
+      ]
+     }
+    ]
+   },
+   "reason": "原句分不出好笑或古怪；採 B 的德文，中文改成現在式"
+  },
+  {
+   "word": "Kostüm",
+   "path": "senses[0].examples[0]",
+   "value": {
+    "de": "Mein Kostüm für Halloween ist fertig.",
+    "zh": "我的萬聖節變裝服做好了。",
+    "m": 2,
+    "form": [
+     "Kostüm"
+    ],
+    "len": "短",
+    "lemmas": [
+     {
+      "w": "sein",
+      "f": [
+       "ist"
+      ]
+     },
+     {
+      "w": "fertig",
+      "f": [
+       "fertig"
+      ]
+     }
+    ]
+   },
+   "reason": "加上用途表明是變裝服，並避開與第 3 句相同的狂歡節情境"
+  },
+  {
+   "word": "Kostüm",
+   "path": "senses[1].examples[0]",
+   "value": {
+    "de": "Zum Kostüm trägt sie eine Bluse.",
+    "zh": "她穿女用套裝，搭一件襯衫。",
+    "m": 1,
+    "form": [
+     "Kostüm"
+    ],
+    "len": "短",
+    "lemmas": [
+     {
+      "w": "tragen",
+      "f": [
+       "trägt"
+      ]
+     },
+     {
+      "w": "Bluse",
+      "f": [
+       "Bluse"
+      ]
+     }
+    ]
+   },
+   "reason": "加上襯衫的搭配線索表明是女用套裝，避免 Ihr 的歧義"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": []
+}
