@@ -1,0 +1,630 @@
+{
+ "p_check_id": "c9b6c748b677bdc3",
+ "decisions": [
+  {
+   "word": "funktionieren",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句的 Trick mit dem Wecker 單獨看也懂，修句沒有明顯更好"
+  },
+  {
+   "word": "Fußgänger",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "問題成立但修句的中文停車易讀成泊車，改寫進 extra"
+  },
+  {
+   "word": "Garage",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "把車庫關上是自然的中文，不需改"
+  },
+  {
+   "word": "Gebiet",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "Experte auf diesem Gebiet 是常見說法，單獨看也懂；修句還刪了 gern"
+  },
+  {
+   "word": "Gedicht",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：lernen ein Gedicht 是背詩"
+  },
+  {
+   "word": "gegenseitig",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句自然且意思清楚，修句 gegenseitig 加 der anderen 重複"
+  },
+  {
+   "word": "Gegenstand",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "問題成立但修句的中文多了找到，改寫進 extra"
+  },
+  {
+   "word": "gemeinsam",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：gemeinsam 譯成一起辦更自然"
+  },
+  {
+   "word": "genau",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：鐘錶走時準確用 genau gehen 較道地"
+  },
+  {
+   "word": "genauso … wie",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "他和我一樣大在比年齡時是自然說法"
+  },
+  {
+   "word": "Gestell",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句看不出是框架義，桌子的框架較明確"
+  },
+  {
+   "word": "Gestell",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：台灣說鏡框"
+  },
+  {
+   "word": "Gitarre",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：去掉重複的動詞"
+  },
+  {
+   "word": "glatte Haare",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "skip",
+   "reason": "möchten 作為學習者詞表的原形保留，與前幾輪一致"
+  },
+  {
+   "word": "gleichfalls",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：同樣也疊用"
+  },
+  {
+   "word": "grau",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：grau 指天色陰沉"
+  },
+  {
+   "word": "großschreiben",
+   "path": "senses[0].examples[0]",
+   "type": "content",
+   "action": "skip",
+   "reason": "原句正確自然，與第二句情境不同，不需換"
+  },
+  {
+   "word": "großschreiben",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：am Anfang 含糊，改為第一個字母"
+  },
+  {
+   "word": "Grund",
+   "path": "senses[1].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "der Grund im Wald 可理解為地面，修句的中文加了踩、漏了我們的"
+  },
+  {
+   "word": "gründlich",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：中文改成考前得徹底複習較自然"
+  },
+  {
+   "word": "guten Abend",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "skip",
+   "reason": "willkommen 是形容詞，列入 lemmas 可接受"
+  },
+  {
+   "word": "guten Tag",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "skip",
+   "reason": "敬稱改您好成立，但 lemmas 保留 möchten，改寫進 extra"
+  },
+  {
+   "word": "Gutschein",
+   "path": "senses[0].examples[1]",
+   "type": "m_wrong",
+   "action": "skip",
+   "reason": "問題成立但修句與第三句都用 Rabatt；改保留原德文、m 改 1 禮券，寫進 extra"
+  },
+  {
+   "word": "Hafen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "問題成立但專賣是原文沒有的，改寫進 extra"
+  },
+  {
+   "word": "halb",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：只剩一半較自然"
+  },
+  {
+   "word": "Halt",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "停靠是這個義項的譯法；修句把現在式改成過去式"
+  },
+  {
+   "word": "Halt",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修句刪了我的腳，抓地力也偏離義項譯法支撐；原譯可懂"
+  },
+  {
+   "word": "Haushalt",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：一戶較口語，仍保留戶的意思"
+  },
+  {
+   "word": "Haushalt",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：垃圾清運日程表較符合台灣說法"
+  },
+  {
+   "word": "Haushalt",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：做家事較自然"
+  },
+  {
+   "word": "Haushalt",
+   "path": "senses[2].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：unseren Haushalt 易讀成家務，加機構可辨認預算義"
+  },
+  {
+   "word": "Hausnummer",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：steht klein 生硬"
+  },
+  {
+   "word": "Heizung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：指暖氣費用"
+  },
+  {
+   "word": "Helm",
+   "path": "senses[0].examples[3]",
+   "type": "content",
+   "action": "skip",
+   "reason": "Auf der Baustelle 是一般情境，原句沒有錯"
+  },
+  {
+   "word": "Herzlichen Glückwunsch",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "Glückwunsch zum Baby 是德語常見的祝賀說法"
+  },
+  {
+   "word": "Himmelsrichtung",
+   "path": "senses[0].examples[3]",
+   "type": "content",
+   "action": "skip",
+   "reason": "原句沒有錯，修句的 leichter 缺比較對象"
+  },
+  {
+   "word": "hinkommen",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "只差兩歐元在中文就是金額不足，原譯可接受"
+  },
+  {
+   "word": "Hörtext",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "問題成立但修句的中文冗長且偏離義項譯法，改寫進 extra"
+  },
+  {
+   "word": "hübsch",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "Tasse mit kleinen Katzen 一般理解為圖案，Katzenmotiv 對 A1 偏難"
+  },
+  {
+   "word": "Hunde an die Leine nehmen",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "skip",
+   "reason": "warum 是疑問副詞，A 不列入，與 A 的做法一致"
+  },
+  {
+   "word": "Husten",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句語序自然，修句把 für Kinder 前置反而較不自然"
+  },
+  {
+   "word": "husten",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：hingesehen 交代看的方向"
+  }
+ ],
+ "extra": [
+  {
+   "word": "Fußgänger",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "An der Ampel müssen Autos für Fußgänger halten.",
+    "zh": "在紅綠燈前，汽車必須為行人停下來。",
+    "m": 1,
+    "form": [
+     "Fußgänger"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Ampel",
+      "f": [
+       "Ampel"
+      ]
+     },
+     {
+      "w": "müssen",
+      "f": [
+       "müssen"
+      ]
+     },
+     {
+      "w": "Auto",
+      "f": [
+       "Autos"
+      ]
+     },
+     {
+      "w": "halten",
+      "f": [
+       "halten"
+      ]
+     }
+    ]
+   },
+   "reason": "用 B 的德文語序消除歧義，中文用停下來"
+  },
+  {
+   "word": "Gegenstand",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Im Fundbüro liegen viele Gegenstände aus der Bahn.",
+    "zh": "失物招領處放著許多火車上的物品。",
+    "m": 1,
+    "form": [
+     "Gegenstände"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Fundbüro",
+      "f": [
+       "Fundbüro"
+      ]
+     },
+     {
+      "w": "liegen",
+      "f": [
+       "liegen"
+      ]
+     },
+     {
+      "w": "viel",
+      "f": [
+       "viele"
+      ]
+     },
+     {
+      "w": "Bahn",
+      "f": [
+       "Bahn"
+      ]
+     }
+    ]
+   },
+   "reason": "來自火車的物品易讀成火車設備，改為火車上的物品"
+  },
+  {
+   "word": "guten Tag",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Guten Tag, ich möchte gern einen Termin machen.",
+    "zh": "您好，我想預約時間。",
+    "m": 1,
+    "form": [
+     "Guten",
+     "Tag"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "möchten",
+      "f": [
+       "möchte"
+      ]
+     },
+     {
+      "w": "gern",
+      "f": [
+       "gern"
+      ]
+     },
+     {
+      "w": "Termin",
+      "f": [
+       "Termin"
+      ]
+     },
+     {
+      "w": "machen",
+      "f": [
+       "machen"
+      ]
+     }
+    ]
+   },
+   "reason": "預約的情境用敬稱您好"
+  },
+  {
+   "word": "Gutschein",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Kann ich mit diesem Gutschein auch online bezahlen?",
+    "zh": "我可以用這張禮券在網路上付款嗎？",
+    "m": 1,
+    "form": [
+     "Gutschein"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "können",
+      "f": [
+       "Kann"
+      ]
+     },
+     {
+      "w": "online",
+      "f": [
+       "online"
+      ]
+     },
+     {
+      "w": "bezahlen",
+      "f": [
+       "bezahlen"
+      ]
+     }
+    ]
+   },
+   "reason": "能拿來付款的是禮券，m 改 1"
+  },
+  {
+   "word": "Hafen",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Am Hafen gibt es viele kleine Fischrestaurants.",
+    "zh": "港口邊有很多賣魚料理的小餐廳。",
+    "m": 1,
+    "form": [
+     "Hafen"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "geben",
+      "f": [
+       "gibt"
+      ]
+     },
+     {
+      "w": "viel",
+      "f": [
+       "viele"
+      ]
+     },
+     {
+      "w": "klein",
+      "f": [
+       "kleine"
+      ]
+     },
+     {
+      "w": "Fischrestaurant",
+      "f": [
+       "Fischrestaurants"
+      ]
+     }
+    ]
+   },
+   "reason": "小型的魚料理餐廳修飾堆疊，改得自然"
+  },
+  {
+   "word": "Hörtext",
+   "path": "senses[0].examples[0]",
+   "value": {
+    "de": "Der Hörtext ist zu schnell.",
+    "zh": "這段聽力文本唸得太快了。",
+    "m": 1,
+    "form": [
+     "Hörtext"
+    ],
+    "len": "短",
+    "lemmas": [
+     {
+      "w": "sein",
+      "f": [
+       "ist"
+      ]
+     },
+     {
+      "w": "schnell",
+      "f": [
+       "schnell"
+      ]
+     }
+    ]
+   },
+   "reason": "文本太快不通，補出唸的速度"
+  },
+  {
+   "word": "furchtbar",
+   "path": "senses[1].examples[3]",
+   "value": {
+    "de": "Die Suppe im Restaurant war gestern furchtbar salzig und ziemlich kalt.",
+    "zh": "昨天餐廳的湯非常鹹，而且還滿冷的。",
+    "m": 1,
+    "form": [
+     "furchtbar"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Suppe",
+      "f": [
+       "Suppe"
+      ]
+     },
+     {
+      "w": "Restaurant",
+      "f": [
+       "Restaurant"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "war"
+      ]
+     },
+     {
+      "w": "gestern",
+      "f": [
+       "gestern"
+      ]
+     },
+     {
+      "w": "salzig",
+      "f": [
+       "salzig"
+      ]
+     },
+     {
+      "w": "ziemlich",
+      "f": [
+       "ziemlich"
+      ]
+     },
+     {
+      "w": "kalt",
+      "f": [
+       "kalt"
+      ]
+     }
+    ]
+   },
+   "reason": "極其鹹不是自然的中文"
+  },
+  {
+   "word": "hassen",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Unsere Katze hasst laute Musik und lange Autofahrten.",
+    "zh": "我們的貓討厭大聲的音樂和長途搭車。",
+    "m": 2,
+    "form": [
+     "hasst"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Katze",
+      "f": [
+       "Katze"
+      ]
+     },
+     {
+      "w": "laut",
+      "f": [
+       "laute"
+      ]
+     },
+     {
+      "w": "Musik",
+      "f": [
+       "Musik"
+      ]
+     },
+     {
+      "w": "lang",
+      "f": [
+       "lange"
+      ]
+     },
+     {
+      "w": "Autofahrt",
+      "f": [
+       "Autofahrten"
+      ]
+     }
+    ]
+   },
+   "reason": "長途開車會讀成貓在開車"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": []
+}
