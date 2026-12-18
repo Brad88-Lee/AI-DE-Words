@@ -1,0 +1,623 @@
+{
+ "tool": "de_example_issue",
+ "cmd": "p",
+ "version": 1,
+ "round": "E0006",
+ "batch": "formal-A1",
+ "ok": true,
+ "fail_class": null,
+ "p_check_id": "efc8f7f1febcb7a0",
+ "a_attempt": 1,
+ "inputs": {
+  "a_sha256": "5e403090db5c6b7df90cbc1654b054fe825c16fc0e976e543a043813de457b91",
+  "b_sha256": "4626a1ee5a09d0249dd155e9b23e76e30b3abfb72b1e5225df8610b2f09ba3db",
+  "report_a_sha256": "6207191b9b46ef401b67e2bff7b2f71c55dd39bd0719f1c835ce9af12c969731",
+  "round_sha256": "9f173cc5424cdef92096009e9fc27ca5c7b9669a613dabab6b24375736d5cada",
+  "rules_version": 1,
+  "norm_version": 1,
+  "accepted": [
+   [
+    "E0001F.json",
+    "b88b9cbbf17ce095f2d587cfe1828225bed34d918f6b16bf5d105f57e7a079bc"
+   ],
+   [
+    "E0002F.json",
+    "56468499c552fdd82e9d42b5e6bf92001e2e46dabd260fdeceae0198ec15253b"
+   ],
+   [
+    "E0003F.json",
+    "fb0a845b97f1e8d270f1e237f8ca757a4772ba7500367a3d1accb9b03aa0a0a8"
+   ],
+   [
+    "E0004F.json",
+    "c42a16030092379aa0569034c7df121d4882bfce7cb35ee25ca51b7558d85881"
+   ],
+   [
+    "E0005F.json",
+    "833bca0eaf60fbee14cfaafb56ee96809ab8852ca441a6973921d6a3c630aa0a"
+   ],
+   [
+    "E9001F.json",
+    "727c2fd00dc7b089bdfea3952a2464cae7cd375fcaa176edb29768138df8e0a8"
+   ],
+   [
+    "E9002F.json",
+    "7136c34a839b4fdde891b3799f1a32c948ebdc56fb064d132bf313a600a9af16"
+   ],
+   [
+    "E9003F.json",
+    "489a0eaff4642210dfab55bdb439ead709f1064b5e6a9978a6273d90b94ab488"
+   ]
+  ]
+ },
+ "issues": [
+  {
+   "n": 0,
+   "word": "Reiseführer",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 1,
+   "word": "reparieren",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 2,
+   "word": "richtig",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 3,
+   "word": "riechen",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 4,
+   "word": "Saft",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 5,
+   "word": "sagen",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 6,
+   "word": "sagen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 7,
+   "word": "Schalter",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 8,
+   "word": "Schalter",
+   "path": "senses[1].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 9,
+   "word": "scheinen",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 10,
+   "word": "schließen",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 11,
+   "word": "schon",
+   "path": "senses[1].examples[3]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 12,
+   "word": "schön",
+   "path": "senses[0].examples[2]",
+   "type": "sense_mismatch",
+   "severity": "high",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 13,
+   "word": "Schrank",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 14,
+   "word": "Schüler",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 15,
+   "word": "Schüler",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 16,
+   "word": "Schwester",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 17,
+   "word": "Schwester",
+   "path": "senses[1].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 18,
+   "word": "Schwester",
+   "path": "senses[1].examples[2]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 19,
+   "word": "See",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 20,
+   "word": "sein",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 21,
+   "word": "seit",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 22,
+   "word": "seit",
+   "path": "senses[1].examples[0]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 23,
+   "word": "selbstständig",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 24,
+   "word": "Sie",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 25,
+   "word": "so",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 26,
+   "word": "Sohn",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 27,
+   "word": "spät",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 28,
+   "word": "spät",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 29,
+   "word": "später",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 30,
+   "word": "Sprache",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 31,
+   "word": "sprechen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 32,
+   "word": "Stadt",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 33,
+   "word": "Stelle",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 34,
+   "word": "stellen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 35,
+   "word": "stellen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 36,
+   "word": "Stock",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 37,
+   "word": "Student",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 38,
+   "word": "Student",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 39,
+   "word": "studieren",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 40,
+   "word": "Studium",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 41,
+   "word": "Studium",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 42,
+   "word": "Studium",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 43,
+   "word": "tanzen",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 44,
+   "word": "Tasche",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 45,
+   "word": "Teil",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 46,
+   "word": "Teil",
+   "path": "senses[1].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 47,
+   "word": "Test",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 48,
+   "word": "Test",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 49,
+   "word": "Ticket",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 50,
+   "word": "Tochter",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 51,
+   "word": "Toilette",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 52,
+   "word": "tot",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 53,
+   "word": "treffen",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 54,
+   "word": "trinken",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 55,
+   "word": "über",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 56,
+   "word": "überweisen",
+   "path": "senses[1].examples[0]",
+   "type": "sense_mismatch",
+   "severity": "high",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 57,
+   "word": "überweisen",
+   "path": "senses[1].examples[2]",
+   "type": "sense_mismatch",
+   "severity": "high",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 58,
+   "word": "überweisen",
+   "path": "senses[1].examples[3]",
+   "type": "sense_mismatch",
+   "severity": "high",
+   "status": "applied",
+   "why": ""
+  }
+ ],
+ "issue_counts": {
+  "applied": 59,
+  "conflict": 0,
+  "invalid": 0,
+  "uncertain": 0,
+  "noop": 0
+ },
+ "severity": {
+  "high": 4,
+  "medium": 50,
+  "low": 5,
+  "uncertain": 0
+ },
+ "types": {
+  "de_grammar": 0,
+  "de_unnatural": 18,
+  "zh_wrong": 28,
+  "sense_mismatch": 4,
+  "m_wrong": 0,
+  "form_wrong": 0,
+  "lemma_wrong": 9,
+  "too_hard": 0,
+  "content": 0,
+  "other": 0
+ },
+ "sentences_proposed": 59,
+ "sentences_changed_p": 59,
+ "errors": [],
+ "warns": [],
+ "d_counts": {
+  "ERROR": 0,
+  "WARN": 0,
+  "INFO": 0,
+  "respond": 0
+ },
+ "checked_sentences": 464,
+ "signature": "none"
+}
