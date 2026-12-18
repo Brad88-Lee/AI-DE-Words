@@ -1,0 +1,484 @@
+{
+ "p_check_id": "ed176c52259ac6b6",
+ "decisions": [
+  {
+   "word": "bewölkt",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：bleibt 表示多雲天氣將持續，原譯只預告明天天氣，沒有帶出持續語意"
+  },
+  {
+   "word": "bieten",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "問題成立，但 B 的修句沒有譯出 bieten（提供），和義項譯法不一致；改寫成 extra"
+  },
+  {
+   "word": "bis zu",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Haltestelle 是車輛停靠站，站牌只指標示這個站的牌子"
+  },
+  {
+   "word": "bis zu",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：dürfen bis zu 指家長允許的上限，「多達」容易被理解成在強調看得很多"
+  },
+  {
+   "word": "bitte sehr",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：habe ... geholfen 指週末已經幫過忙，原譯「我很樂意」容易讀成還沒做的事"
+  },
+  {
+   "word": "blitzen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「外面在閃電」直接把名詞當作進行中的動作使用"
+  },
+  {
+   "word": "blitzen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：blitzen 在這裡描寫貓眼在暗處閃亮，「發出閃光」容易讓人以為眼睛本身會發光"
+  },
+  {
+   "word": "blonde Haare",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「現在是深棕色」沒有寫出顏色描述的對象，容易讀成指人的膚色"
+  },
+  {
+   "word": "Braten",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：肉在烤箱裡繼續烤，中文的「放一個小時」容易被理解成烤好後還要擱置"
+  },
+  {
+   "word": "brauchbar",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：ganz brauchbar 表示還相當好用，原譯「完全可以用」容易讓人以為功能毫無問題"
+  },
+  {
+   "word": "Brust",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "A 的句子自然，胸部是第 1 個意思，單獨看也不會誤解；B 的修句少了 mir，中文卻多了「我」"
+  },
+  {
+   "word": "Campingstuhl",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「露營椅可惜壞了」把評語放在椅子與述語中間，中文語序生硬"
+  },
+  {
+   "word": "Castingshow",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「贏了一個大型選秀節目」容易被讀成贏得了節目本身，應表達在選秀中獲勝"
+  },
+  {
+   "word": "Chat",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Chat 在這裡指能寫下訊息的聊天室，「線上聊天裡」把活動當成承載訊息的空間"
+  },
+  {
+   "word": "Chat",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「在線上聊天裡」把活動直接當成空間，中文可用「在聊天室裡」"
+  },
+  {
+   "word": "Chat",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的修句多了原文沒有的「我」，又漏了 nur；A 的譯文可以接受"
+  },
+  {
+   "word": "Chat",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "中文不分朋友性別，「朋友們」可接受；A 的「在線上聊天」已表達 im Chat，B 的修句冗長"
+  },
+  {
+   "word": "das",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「在收音機上聽」把聲音來源用成承載物體的表面，這裡指聽廣播"
+  },
+  {
+   "word": "davon",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：後半句重複「說起關於那趟旅行的事」，davon 回指前句旅行即可"
+  },
+  {
+   "word": "denken",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "B 的 Denk bitte logisch 不自然；問題成立，改寫成 extra"
+  },
+  {
+   "word": "denken",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "B 的 in Ruhe denken 也不夠道地；問題成立，改寫成 extra"
+  },
+  {
+   "word": "denken",
+   "path": "senses[1].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "an dich denken 譯「想念」是這個義項的第 2 個意思，A 的譯法可以接受"
+  },
+  {
+   "word": "denken",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「想到」是這個義項的第 1 個意思，A 的譯法讀得通；改成「記得」會偏離義項譯法"
+  },
+  {
+   "word": "Designer",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Möbel machen 不清楚設計師是設計家具還是親手製作，改用 entwerfen 可說清楚專業工作"
+  },
+  {
+   "word": "Designer-Tasche",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「很便宜地買」把價格形容詞硬接成中文方式副詞"
+  },
+  {
+   "word": "Dialog",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "einen Dialog im Restaurant 是教材常見說法，單獨看也清楚；Restaurantszene 反而生硬"
+  },
+  {
+   "word": "Dienstreise",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "skip",
+   "reason": "lemmas 的 w 要寫形容詞原級，Nächste 的原級是 nah，A 正確"
+  },
+  {
+   "word": "Dienstreise",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "問題成立，但「長期出差」偏向長期派駐；改寫成 extra"
+  },
+  {
+   "word": "direkt",
+   "path": "senses[1].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Ich komme direkt 單獨顯示可能指直接去某處，回電話的情境更清楚顯示立刻義"
+  },
+  {
+   "word": "Donnerstag",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：bis Donnerstag 把星期四算作截止日，「星期四以前」容易被理解成不含星期四"
+  },
+  {
+   "word": "dorthin",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「常往那裡去」在表示反覆到公園的中文口語中語序生硬"
+  },
+  {
+   "word": "Drehbuchausschnitt",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "問題成立，但 B 加了原文沒有的「請」；改寫成 extra"
+  },
+  {
+   "word": "Drehbuchausschnitt",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：bis Freitag 把星期五當作最後期限，原譯「星期五以前」容易被讀成不包含當天"
+  },
+  {
+   "word": "dringend",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「一則緊急的消息要給您」把緊急聯絡要說的事情寫成要交付的東西"
+  },
+  {
+   "word": "dritt",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「我們是三個人一起」用「是」連到缺少動詞的「一起」，句子不完整"
+  },
+  {
+   "word": "durchkommen",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原文是說無法打通對方的電話，「我電話打不通」也可能被理解成別人打不進我的電話"
+  },
+  {
+   "word": "ebenfalls",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「同樣也會」把兩個作用相同的副詞連著使用"
+  },
+  {
+   "word": "echt",
+   "path": "senses[1].examples[0]",
+   "type": "sense_mismatch",
+   "action": "skip",
+   "reason": "這個義項的第 2 個意思是表示驚訝的「真的嗎」，句首 Echt 正是 note 說的用法，A 正確"
+  },
+  {
+   "word": "Eigenschaft",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「兒童老師」像是把年齡形容詞用在老師身上，原文指教孩子的老師"
+  },
+  {
+   "word": "ein bisschen",
+   "path": "senses[0].examples[0]",
+   "type": "sense_mismatch",
+   "action": "skip",
+   "reason": "note 寫明 ein bisschen 也可修飾程度（ein bisschen müde），A 符合義項"
+  },
+  {
+   "word": "ein bisschen",
+   "path": "senses[0].examples[3]",
+   "type": "sense_mismatch",
+   "action": "skip",
+   "reason": "note 允許修飾程度，A 的句子自然；B 的修句中文多了「用」且不比 A 好"
+  }
+ ],
+ "extra": [
+  {
+   "word": "bieten",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Der neue Job bietet mir mehr Geld und auch flexible Arbeitszeiten.",
+    "zh": "這份新工作提供我更高的薪水，還有彈性的工作時間。",
+    "m": 1,
+    "form": [
+     "bietet"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "neu",
+      "f": [
+       "neue"
+      ]
+     },
+     {
+      "w": "Job",
+      "f": [
+       "Job"
+      ]
+     },
+     {
+      "w": "viel",
+      "f": [
+       "mehr"
+      ]
+     },
+     {
+      "w": "Geld",
+      "f": [
+       "Geld"
+      ]
+     },
+     {
+      "w": "flexibel",
+      "f": [
+       "flexible"
+      ]
+     },
+     {
+      "w": "Arbeitszeit",
+      "f": [
+       "Arbeitszeiten"
+      ]
+     }
+    ]
+   },
+   "reason": "「提供我更多的錢」生硬；改成薪水，保留提供的譯法"
+  },
+  {
+   "word": "denken",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Sie denkt zu viel und schläft schlecht.",
+    "zh": "她想太多，睡不好。",
+    "m": 1,
+    "form": [
+     "denkt"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "viel",
+      "f": [
+       "viel"
+      ]
+     },
+     {
+      "w": "schlafen",
+      "f": [
+       "schläft"
+      ]
+     },
+     {
+      "w": "schlecht",
+      "f": [
+       "schlecht"
+      ]
+     }
+    ]
+   },
+   "reason": "Lass mich kurz denken 不道地（應是 nachdenken）；換成自然的 denken 用法"
+  },
+  {
+   "word": "denken",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Nach der langen Nacht kann ich heute nicht klar denken.",
+    "zh": "經過漫長的一夜，我今天沒辦法清楚地想事情。",
+    "m": 1,
+    "form": [
+     "denken"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "lang",
+      "f": [
+       "langen"
+      ]
+     },
+     {
+      "w": "Nacht",
+      "f": [
+       "Nacht"
+      ]
+     },
+     {
+      "w": "können",
+      "f": [
+       "kann"
+      ]
+     },
+     {
+      "w": "heute",
+      "f": [
+       "heute"
+      ]
+     },
+     {
+      "w": "klar",
+      "f": [
+       "klar"
+      ]
+     }
+    ]
+   },
+   "reason": "Ich habe lange gedacht 單獨用不道地；換成 nicht klar denken"
+  },
+  {
+   "word": "Dienstreise",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Wie war denn deine lange Dienstreise nach London?",
+    "zh": "你去倫敦出差了那麼久，怎麼樣？",
+    "m": 1,
+    "form": [
+     "Dienstreise"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "sein",
+      "f": [
+       "war"
+      ]
+     },
+     {
+      "w": "lang",
+      "f": [
+       "lange"
+      ]
+     }
+    ]
+   },
+   "reason": "「很長的倫敦出差」修飾語堆疊；改成通順的說法"
+  },
+  {
+   "word": "Drehbuchausschnitt",
+   "path": "senses[0].examples[0]",
+   "value": {
+    "de": "Lies den Drehbuchausschnitt laut!",
+    "zh": "大聲念出這個劇本片段！",
+    "m": 1,
+    "form": [
+     "Drehbuchausschnitt"
+    ],
+    "len": "短",
+    "lemmas": [
+     {
+      "w": "lesen",
+      "f": [
+       "Lies"
+      ]
+     },
+     {
+      "w": "laut",
+      "f": [
+       "laut"
+      ]
+     }
+    ]
+   },
+   "reason": "「這段劇本片段」重複段字；不加原文沒有的「請」"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": []
+}
