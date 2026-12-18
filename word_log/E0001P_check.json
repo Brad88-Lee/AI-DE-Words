@@ -1,0 +1,519 @@
+{
+ "tool": "de_example_issue",
+ "cmd": "p",
+ "version": 1,
+ "round": "E0001",
+ "batch": "formal-A1",
+ "ok": true,
+ "fail_class": null,
+ "p_check_id": "5ca34b1971da2a2f",
+ "a_attempt": 1,
+ "inputs": {
+  "a_sha256": "5412c76f7930384553db82541502a792fc9d2c587dbb3cea7458b6ef22f442d5",
+  "b_sha256": "f3afc99320f42e4397017d681f74a1203acfed3090212ed98a5d4acc3d1422c7",
+  "report_a_sha256": "7726cb89305b122e8ad6ba0c17aa4eab3f54097ce3d4de46ad4701ceaa847721",
+  "round_sha256": "cf65aca8f51271561a4c09590c3d55919f570ecf02af208eace9777ab69be2fc",
+  "rules_version": 1,
+  "norm_version": 1,
+  "accepted": [
+   [
+    "E9001F.json",
+    "727c2fd00dc7b089bdfea3952a2464cae7cd375fcaa176edb29768138df8e0a8"
+   ],
+   [
+    "E9002F.json",
+    "7136c34a839b4fdde891b3799f1a32c948ebdc56fb064d132bf313a600a9af16"
+   ],
+   [
+    "E9003F.json",
+    "489a0eaff4642210dfab55bdb439ead709f1064b5e6a9978a6273d90b94ab488"
+   ]
+  ]
+ },
+ "issues": [
+  {
+   "n": 0,
+   "word": "aber",
+   "path": "senses[1].examples[0]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 1,
+   "word": "Absender",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 2,
+   "word": "Achtung",
+   "path": "senses[1].examples[0]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 3,
+   "word": "Achtung",
+   "path": "senses[1].examples[1]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 4,
+   "word": "Adresse",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 5,
+   "word": "allein",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 6,
+   "word": "alt",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 7,
+   "word": "anbieten",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 8,
+   "word": "anbieten",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 9,
+   "word": "Anfang",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 10,
+   "word": "anmelden",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 11,
+   "word": "Anmeldung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 12,
+   "word": "Anruf",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 13,
+   "word": "Ansage",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 14,
+   "word": "Anschluss",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 15,
+   "word": "Anzeige",
+   "path": "senses[2].examples[1]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 16,
+   "word": "Anzeige",
+   "path": "senses[2].examples[3]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 17,
+   "word": "anziehen",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 18,
+   "word": "anziehen",
+   "path": "senses[1].examples[2]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 19,
+   "word": "Appetit",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 20,
+   "word": "Arbeit",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 21,
+   "word": "arbeiten",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 22,
+   "word": "arbeitslos",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 23,
+   "word": "Arzt",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 24,
+   "word": "auch",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 25,
+   "word": "Aufgabe",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 26,
+   "word": "Aufzug",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "high",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 27,
+   "word": "ausfüllen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 28,
+   "word": "Auskunft",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 29,
+   "word": "Ausländer",
+   "path": "senses[0].examples[1]",
+   "type": "other",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 30,
+   "word": "Ausländer",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 31,
+   "word": "ausziehen",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 32,
+   "word": "Automat",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 33,
+   "word": "automatisch",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 34,
+   "word": "Baby",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 35,
+   "word": "Bad",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 36,
+   "word": "baden",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 37,
+   "word": "Banane",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 38,
+   "word": "Bank",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 39,
+   "word": "Bauch",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "high",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 40,
+   "word": "Beamte",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 41,
+   "word": "bedeuten",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 42,
+   "word": "bedeuten",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 43,
+   "word": "beginnen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 44,
+   "word": "beide",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 45,
+   "word": "Beispiel",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  }
+ ],
+ "issue_counts": {
+  "applied": 46,
+  "conflict": 0,
+  "invalid": 0,
+  "uncertain": 0,
+  "noop": 0
+ },
+ "severity": {
+  "high": 2,
+  "medium": 21,
+  "low": 23,
+  "uncertain": 0
+ },
+ "types": {
+  "de_grammar": 0,
+  "de_unnatural": 7,
+  "zh_wrong": 38,
+  "sense_mismatch": 0,
+  "m_wrong": 0,
+  "form_wrong": 0,
+  "lemma_wrong": 0,
+  "too_hard": 0,
+  "content": 0,
+  "other": 1
+ },
+ "sentences_proposed": 46,
+ "sentences_changed_p": 46,
+ "errors": [],
+ "warns": [
+  {
+   "id": "w001",
+   "respond": false,
+   "rule": "E10w",
+   "word": "anmelden",
+   "path": "senses[0].examples[0]",
+   "msg": "lemmas 是空陣列，句子有 5 個字"
+  },
+  {
+   "id": "w002",
+   "respond": false,
+   "rule": "E10w",
+   "word": "anmelden",
+   "path": "senses[1].examples[0]",
+   "msg": "lemmas 是空陣列，句子有 5 個字"
+  },
+  {
+   "id": "w003",
+   "respond": false,
+   "rule": "E10w",
+   "word": "ausmachen",
+   "path": "senses[2].examples[0]",
+   "msg": "lemmas 是空陣列，句子有 5 個字"
+  },
+  {
+   "id": "w004",
+   "respond": true,
+   "rule": "E11b",
+   "word": "Auto",
+   "path": "senses[0].examples[3]",
+   "msg": "A1 長句有 als：比較的 als、介系詞 während 可以，連接詞不行"
+  }
+ ],
+ "d_counts": {
+  "ERROR": 0,
+  "WARN": 4,
+  "INFO": 0,
+  "respond": 1
+ },
+ "checked_sentences": 460,
+ "signature": "none"
+}

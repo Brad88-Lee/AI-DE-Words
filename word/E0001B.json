@@ -1,0 +1,4207 @@
+{
+  "round": "E0001",
+  "a_sha256": "5412c76f7930384553db82541502a792fc9d2c587dbb3cea7458b6ef22f442d5",
+  "checked": 460,
+  "reviewed": [
+    [
+      "ab",
+      0,
+      0
+    ],
+    [
+      "ab",
+      0,
+      1
+    ],
+    [
+      "ab",
+      0,
+      2
+    ],
+    [
+      "ab",
+      0,
+      3
+    ],
+    [
+      "ab",
+      1,
+      0
+    ],
+    [
+      "ab",
+      1,
+      1
+    ],
+    [
+      "ab",
+      1,
+      2
+    ],
+    [
+      "ab",
+      1,
+      3
+    ],
+    [
+      "aber",
+      0,
+      0
+    ],
+    [
+      "aber",
+      0,
+      1
+    ],
+    [
+      "aber",
+      0,
+      2
+    ],
+    [
+      "aber",
+      0,
+      3
+    ],
+    [
+      "aber",
+      1,
+      0
+    ],
+    [
+      "aber",
+      1,
+      1
+    ],
+    [
+      "aber",
+      1,
+      2
+    ],
+    [
+      "aber",
+      1,
+      3
+    ],
+    [
+      "abfahren",
+      0,
+      0
+    ],
+    [
+      "abfahren",
+      0,
+      1
+    ],
+    [
+      "abfahren",
+      0,
+      2
+    ],
+    [
+      "abfahren",
+      0,
+      3
+    ],
+    [
+      "Abfahrt",
+      0,
+      0
+    ],
+    [
+      "Abfahrt",
+      0,
+      1
+    ],
+    [
+      "Abfahrt",
+      0,
+      2
+    ],
+    [
+      "Abfahrt",
+      0,
+      3
+    ],
+    [
+      "abfliegen",
+      0,
+      0
+    ],
+    [
+      "abfliegen",
+      0,
+      1
+    ],
+    [
+      "abfliegen",
+      0,
+      2
+    ],
+    [
+      "abfliegen",
+      0,
+      3
+    ],
+    [
+      "Abflug",
+      0,
+      0
+    ],
+    [
+      "Abflug",
+      0,
+      1
+    ],
+    [
+      "Abflug",
+      0,
+      2
+    ],
+    [
+      "Abflug",
+      0,
+      3
+    ],
+    [
+      "abgeben",
+      0,
+      0
+    ],
+    [
+      "abgeben",
+      0,
+      1
+    ],
+    [
+      "abgeben",
+      0,
+      2
+    ],
+    [
+      "abgeben",
+      0,
+      3
+    ],
+    [
+      "abholen",
+      0,
+      0
+    ],
+    [
+      "abholen",
+      0,
+      1
+    ],
+    [
+      "abholen",
+      0,
+      2
+    ],
+    [
+      "abholen",
+      0,
+      3
+    ],
+    [
+      "Absender",
+      0,
+      0
+    ],
+    [
+      "Absender",
+      0,
+      1
+    ],
+    [
+      "Absender",
+      0,
+      2
+    ],
+    [
+      "Absender",
+      0,
+      3
+    ],
+    [
+      "Achtung",
+      0,
+      0
+    ],
+    [
+      "Achtung",
+      0,
+      1
+    ],
+    [
+      "Achtung",
+      0,
+      2
+    ],
+    [
+      "Achtung",
+      0,
+      3
+    ],
+    [
+      "Achtung",
+      1,
+      0
+    ],
+    [
+      "Achtung",
+      1,
+      1
+    ],
+    [
+      "Achtung",
+      1,
+      2
+    ],
+    [
+      "Achtung",
+      1,
+      3
+    ],
+    [
+      "Adresse",
+      0,
+      0
+    ],
+    [
+      "Adresse",
+      0,
+      1
+    ],
+    [
+      "Adresse",
+      0,
+      2
+    ],
+    [
+      "Adresse",
+      0,
+      3
+    ],
+    [
+      "alle",
+      0,
+      0
+    ],
+    [
+      "alle",
+      0,
+      1
+    ],
+    [
+      "alle",
+      0,
+      2
+    ],
+    [
+      "alle",
+      0,
+      3
+    ],
+    [
+      "allein",
+      0,
+      0
+    ],
+    [
+      "allein",
+      0,
+      1
+    ],
+    [
+      "allein",
+      0,
+      2
+    ],
+    [
+      "allein",
+      0,
+      3
+    ],
+    [
+      "allein",
+      1,
+      0
+    ],
+    [
+      "allein",
+      1,
+      1
+    ],
+    [
+      "allein",
+      1,
+      2
+    ],
+    [
+      "allein",
+      1,
+      3
+    ],
+    [
+      "also",
+      0,
+      0
+    ],
+    [
+      "also",
+      0,
+      1
+    ],
+    [
+      "also",
+      0,
+      2
+    ],
+    [
+      "also",
+      0,
+      3
+    ],
+    [
+      "also",
+      1,
+      0
+    ],
+    [
+      "also",
+      1,
+      1
+    ],
+    [
+      "also",
+      1,
+      2
+    ],
+    [
+      "also",
+      1,
+      3
+    ],
+    [
+      "alt",
+      0,
+      0
+    ],
+    [
+      "alt",
+      0,
+      1
+    ],
+    [
+      "alt",
+      0,
+      2
+    ],
+    [
+      "alt",
+      0,
+      3
+    ],
+    [
+      "Alter",
+      0,
+      0
+    ],
+    [
+      "Alter",
+      0,
+      1
+    ],
+    [
+      "Alter",
+      0,
+      2
+    ],
+    [
+      "Alter",
+      0,
+      3
+    ],
+    [
+      "an",
+      0,
+      0
+    ],
+    [
+      "an",
+      0,
+      1
+    ],
+    [
+      "an",
+      0,
+      2
+    ],
+    [
+      "an",
+      0,
+      3
+    ],
+    [
+      "an",
+      1,
+      0
+    ],
+    [
+      "an",
+      1,
+      1
+    ],
+    [
+      "an",
+      1,
+      2
+    ],
+    [
+      "an",
+      1,
+      3
+    ],
+    [
+      "an sein",
+      0,
+      0
+    ],
+    [
+      "an sein",
+      0,
+      1
+    ],
+    [
+      "an sein",
+      0,
+      2
+    ],
+    [
+      "an sein",
+      0,
+      3
+    ],
+    [
+      "anbieten",
+      0,
+      0
+    ],
+    [
+      "anbieten",
+      0,
+      1
+    ],
+    [
+      "anbieten",
+      0,
+      2
+    ],
+    [
+      "anbieten",
+      0,
+      3
+    ],
+    [
+      "andere",
+      0,
+      0
+    ],
+    [
+      "andere",
+      0,
+      1
+    ],
+    [
+      "andere",
+      0,
+      2
+    ],
+    [
+      "andere",
+      0,
+      3
+    ],
+    [
+      "Anfang",
+      0,
+      0
+    ],
+    [
+      "Anfang",
+      0,
+      1
+    ],
+    [
+      "Anfang",
+      0,
+      2
+    ],
+    [
+      "Anfang",
+      0,
+      3
+    ],
+    [
+      "anfangen",
+      0,
+      0
+    ],
+    [
+      "anfangen",
+      0,
+      1
+    ],
+    [
+      "anfangen",
+      0,
+      2
+    ],
+    [
+      "anfangen",
+      0,
+      3
+    ],
+    [
+      "Angebot",
+      0,
+      0
+    ],
+    [
+      "Angebot",
+      0,
+      1
+    ],
+    [
+      "Angebot",
+      0,
+      2
+    ],
+    [
+      "Angebot",
+      0,
+      3
+    ],
+    [
+      "anklicken",
+      0,
+      0
+    ],
+    [
+      "anklicken",
+      0,
+      1
+    ],
+    [
+      "anklicken",
+      0,
+      2
+    ],
+    [
+      "anklicken",
+      0,
+      3
+    ],
+    [
+      "ankreuzen",
+      0,
+      0
+    ],
+    [
+      "ankreuzen",
+      0,
+      1
+    ],
+    [
+      "ankreuzen",
+      0,
+      2
+    ],
+    [
+      "ankreuzen",
+      0,
+      3
+    ],
+    [
+      "Ankunft",
+      0,
+      0
+    ],
+    [
+      "Ankunft",
+      0,
+      1
+    ],
+    [
+      "Ankunft",
+      0,
+      2
+    ],
+    [
+      "Ankunft",
+      0,
+      3
+    ],
+    [
+      "anmachen",
+      0,
+      0
+    ],
+    [
+      "anmachen",
+      0,
+      1
+    ],
+    [
+      "anmachen",
+      0,
+      2
+    ],
+    [
+      "anmachen",
+      0,
+      3
+    ],
+    [
+      "anmelden",
+      0,
+      0
+    ],
+    [
+      "anmelden",
+      0,
+      1
+    ],
+    [
+      "anmelden",
+      0,
+      2
+    ],
+    [
+      "anmelden",
+      0,
+      3
+    ],
+    [
+      "anmelden",
+      1,
+      0
+    ],
+    [
+      "anmelden",
+      1,
+      1
+    ],
+    [
+      "anmelden",
+      1,
+      2
+    ],
+    [
+      "anmelden",
+      1,
+      3
+    ],
+    [
+      "Anmeldung",
+      0,
+      0
+    ],
+    [
+      "Anmeldung",
+      0,
+      1
+    ],
+    [
+      "Anmeldung",
+      0,
+      2
+    ],
+    [
+      "Anmeldung",
+      0,
+      3
+    ],
+    [
+      "Anrede",
+      0,
+      0
+    ],
+    [
+      "Anrede",
+      0,
+      1
+    ],
+    [
+      "Anrede",
+      0,
+      2
+    ],
+    [
+      "Anrede",
+      0,
+      3
+    ],
+    [
+      "Anruf",
+      0,
+      0
+    ],
+    [
+      "Anruf",
+      0,
+      1
+    ],
+    [
+      "Anruf",
+      0,
+      2
+    ],
+    [
+      "Anruf",
+      0,
+      3
+    ],
+    [
+      "Anrufbeantworter",
+      0,
+      0
+    ],
+    [
+      "Anrufbeantworter",
+      0,
+      1
+    ],
+    [
+      "Anrufbeantworter",
+      0,
+      2
+    ],
+    [
+      "Anrufbeantworter",
+      0,
+      3
+    ],
+    [
+      "anrufen",
+      0,
+      0
+    ],
+    [
+      "anrufen",
+      0,
+      1
+    ],
+    [
+      "anrufen",
+      0,
+      2
+    ],
+    [
+      "anrufen",
+      0,
+      3
+    ],
+    [
+      "Ansage",
+      0,
+      0
+    ],
+    [
+      "Ansage",
+      0,
+      1
+    ],
+    [
+      "Ansage",
+      0,
+      2
+    ],
+    [
+      "Ansage",
+      0,
+      3
+    ],
+    [
+      "Anschluss",
+      0,
+      0
+    ],
+    [
+      "Anschluss",
+      0,
+      1
+    ],
+    [
+      "Anschluss",
+      0,
+      2
+    ],
+    [
+      "Anschluss",
+      0,
+      3
+    ],
+    [
+      "Antwort",
+      0,
+      0
+    ],
+    [
+      "Antwort",
+      0,
+      1
+    ],
+    [
+      "Antwort",
+      0,
+      2
+    ],
+    [
+      "Antwort",
+      0,
+      3
+    ],
+    [
+      "antworten",
+      0,
+      0
+    ],
+    [
+      "antworten",
+      0,
+      1
+    ],
+    [
+      "antworten",
+      0,
+      2
+    ],
+    [
+      "antworten",
+      0,
+      3
+    ],
+    [
+      "Anzeige",
+      0,
+      0
+    ],
+    [
+      "Anzeige",
+      0,
+      1
+    ],
+    [
+      "Anzeige",
+      0,
+      2
+    ],
+    [
+      "Anzeige",
+      0,
+      3
+    ],
+    [
+      "Anzeige",
+      1,
+      0
+    ],
+    [
+      "Anzeige",
+      1,
+      1
+    ],
+    [
+      "Anzeige",
+      1,
+      2
+    ],
+    [
+      "Anzeige",
+      1,
+      3
+    ],
+    [
+      "Anzeige",
+      2,
+      0
+    ],
+    [
+      "Anzeige",
+      2,
+      1
+    ],
+    [
+      "Anzeige",
+      2,
+      2
+    ],
+    [
+      "Anzeige",
+      2,
+      3
+    ],
+    [
+      "anziehen",
+      0,
+      0
+    ],
+    [
+      "anziehen",
+      0,
+      1
+    ],
+    [
+      "anziehen",
+      0,
+      2
+    ],
+    [
+      "anziehen",
+      0,
+      3
+    ],
+    [
+      "anziehen",
+      1,
+      0
+    ],
+    [
+      "anziehen",
+      1,
+      1
+    ],
+    [
+      "anziehen",
+      1,
+      2
+    ],
+    [
+      "anziehen",
+      1,
+      3
+    ],
+    [
+      "Apartment",
+      0,
+      0
+    ],
+    [
+      "Apartment",
+      0,
+      1
+    ],
+    [
+      "Apartment",
+      0,
+      2
+    ],
+    [
+      "Apartment",
+      0,
+      3
+    ],
+    [
+      "Apfel",
+      0,
+      0
+    ],
+    [
+      "Apfel",
+      0,
+      1
+    ],
+    [
+      "Apfel",
+      0,
+      2
+    ],
+    [
+      "Apfel",
+      0,
+      3
+    ],
+    [
+      "Appetit",
+      0,
+      0
+    ],
+    [
+      "Appetit",
+      0,
+      1
+    ],
+    [
+      "Appetit",
+      0,
+      2
+    ],
+    [
+      "Appetit",
+      0,
+      3
+    ],
+    [
+      "Arbeit",
+      0,
+      0
+    ],
+    [
+      "Arbeit",
+      0,
+      1
+    ],
+    [
+      "Arbeit",
+      0,
+      2
+    ],
+    [
+      "Arbeit",
+      0,
+      3
+    ],
+    [
+      "arbeiten",
+      0,
+      0
+    ],
+    [
+      "arbeiten",
+      0,
+      1
+    ],
+    [
+      "arbeiten",
+      0,
+      2
+    ],
+    [
+      "arbeiten",
+      0,
+      3
+    ],
+    [
+      "arbeitslos",
+      0,
+      0
+    ],
+    [
+      "arbeitslos",
+      0,
+      1
+    ],
+    [
+      "arbeitslos",
+      0,
+      2
+    ],
+    [
+      "arbeitslos",
+      0,
+      3
+    ],
+    [
+      "Arbeitsplatz",
+      0,
+      0
+    ],
+    [
+      "Arbeitsplatz",
+      0,
+      1
+    ],
+    [
+      "Arbeitsplatz",
+      0,
+      2
+    ],
+    [
+      "Arbeitsplatz",
+      0,
+      3
+    ],
+    [
+      "Arm",
+      0,
+      0
+    ],
+    [
+      "Arm",
+      0,
+      1
+    ],
+    [
+      "Arm",
+      0,
+      2
+    ],
+    [
+      "Arm",
+      0,
+      3
+    ],
+    [
+      "Arzt",
+      0,
+      0
+    ],
+    [
+      "Arzt",
+      0,
+      1
+    ],
+    [
+      "Arzt",
+      0,
+      2
+    ],
+    [
+      "Arzt",
+      0,
+      3
+    ],
+    [
+      "auch",
+      0,
+      0
+    ],
+    [
+      "auch",
+      0,
+      1
+    ],
+    [
+      "auch",
+      0,
+      2
+    ],
+    [
+      "auch",
+      0,
+      3
+    ],
+    [
+      "auch",
+      1,
+      0
+    ],
+    [
+      "auch",
+      1,
+      1
+    ],
+    [
+      "auch",
+      1,
+      2
+    ],
+    [
+      "auch",
+      1,
+      3
+    ],
+    [
+      "auf",
+      0,
+      0
+    ],
+    [
+      "auf",
+      0,
+      1
+    ],
+    [
+      "auf",
+      0,
+      2
+    ],
+    [
+      "auf",
+      0,
+      3
+    ],
+    [
+      "auf",
+      1,
+      0
+    ],
+    [
+      "auf",
+      1,
+      1
+    ],
+    [
+      "auf",
+      1,
+      2
+    ],
+    [
+      "auf",
+      1,
+      3
+    ],
+    [
+      "Aufgabe",
+      0,
+      0
+    ],
+    [
+      "Aufgabe",
+      0,
+      1
+    ],
+    [
+      "Aufgabe",
+      0,
+      2
+    ],
+    [
+      "Aufgabe",
+      0,
+      3
+    ],
+    [
+      "aufhören",
+      0,
+      0
+    ],
+    [
+      "aufhören",
+      0,
+      1
+    ],
+    [
+      "aufhören",
+      0,
+      2
+    ],
+    [
+      "aufhören",
+      0,
+      3
+    ],
+    [
+      "aufstehen",
+      0,
+      0
+    ],
+    [
+      "aufstehen",
+      0,
+      1
+    ],
+    [
+      "aufstehen",
+      0,
+      2
+    ],
+    [
+      "aufstehen",
+      0,
+      3
+    ],
+    [
+      "Aufzug",
+      0,
+      0
+    ],
+    [
+      "Aufzug",
+      0,
+      1
+    ],
+    [
+      "Aufzug",
+      0,
+      2
+    ],
+    [
+      "Aufzug",
+      0,
+      3
+    ],
+    [
+      "Auge",
+      0,
+      0
+    ],
+    [
+      "Auge",
+      0,
+      1
+    ],
+    [
+      "Auge",
+      0,
+      2
+    ],
+    [
+      "Auge",
+      0,
+      3
+    ],
+    [
+      "aus",
+      0,
+      0
+    ],
+    [
+      "aus",
+      0,
+      1
+    ],
+    [
+      "aus",
+      0,
+      2
+    ],
+    [
+      "aus",
+      0,
+      3
+    ],
+    [
+      "aus",
+      1,
+      0
+    ],
+    [
+      "aus",
+      1,
+      1
+    ],
+    [
+      "aus",
+      1,
+      2
+    ],
+    [
+      "aus",
+      1,
+      3
+    ],
+    [
+      "aus sein",
+      0,
+      0
+    ],
+    [
+      "aus sein",
+      0,
+      1
+    ],
+    [
+      "aus sein",
+      0,
+      2
+    ],
+    [
+      "aus sein",
+      0,
+      3
+    ],
+    [
+      "Ausflug",
+      0,
+      0
+    ],
+    [
+      "Ausflug",
+      0,
+      1
+    ],
+    [
+      "Ausflug",
+      0,
+      2
+    ],
+    [
+      "Ausflug",
+      0,
+      3
+    ],
+    [
+      "ausfüllen",
+      0,
+      0
+    ],
+    [
+      "ausfüllen",
+      0,
+      1
+    ],
+    [
+      "ausfüllen",
+      0,
+      2
+    ],
+    [
+      "ausfüllen",
+      0,
+      3
+    ],
+    [
+      "Ausgang",
+      0,
+      0
+    ],
+    [
+      "Ausgang",
+      0,
+      1
+    ],
+    [
+      "Ausgang",
+      0,
+      2
+    ],
+    [
+      "Ausgang",
+      0,
+      3
+    ],
+    [
+      "Ausgang",
+      1,
+      0
+    ],
+    [
+      "Ausgang",
+      1,
+      1
+    ],
+    [
+      "Ausgang",
+      1,
+      2
+    ],
+    [
+      "Ausgang",
+      1,
+      3
+    ],
+    [
+      "Auskunft",
+      0,
+      0
+    ],
+    [
+      "Auskunft",
+      0,
+      1
+    ],
+    [
+      "Auskunft",
+      0,
+      2
+    ],
+    [
+      "Auskunft",
+      0,
+      3
+    ],
+    [
+      "Ausland",
+      0,
+      0
+    ],
+    [
+      "Ausland",
+      0,
+      1
+    ],
+    [
+      "Ausland",
+      0,
+      2
+    ],
+    [
+      "Ausland",
+      0,
+      3
+    ],
+    [
+      "Ausländer",
+      0,
+      0
+    ],
+    [
+      "Ausländer",
+      0,
+      1
+    ],
+    [
+      "Ausländer",
+      0,
+      2
+    ],
+    [
+      "Ausländer",
+      0,
+      3
+    ],
+    [
+      "ausmachen",
+      0,
+      0
+    ],
+    [
+      "ausmachen",
+      0,
+      1
+    ],
+    [
+      "ausmachen",
+      0,
+      2
+    ],
+    [
+      "ausmachen",
+      0,
+      3
+    ],
+    [
+      "ausmachen",
+      1,
+      0
+    ],
+    [
+      "ausmachen",
+      1,
+      1
+    ],
+    [
+      "ausmachen",
+      1,
+      2
+    ],
+    [
+      "ausmachen",
+      1,
+      3
+    ],
+    [
+      "ausmachen",
+      2,
+      0
+    ],
+    [
+      "ausmachen",
+      2,
+      1
+    ],
+    [
+      "ausmachen",
+      2,
+      2
+    ],
+    [
+      "ausmachen",
+      2,
+      3
+    ],
+    [
+      "Aussage",
+      0,
+      0
+    ],
+    [
+      "Aussage",
+      0,
+      1
+    ],
+    [
+      "Aussage",
+      0,
+      2
+    ],
+    [
+      "Aussage",
+      0,
+      3
+    ],
+    [
+      "aussehen",
+      0,
+      0
+    ],
+    [
+      "aussehen",
+      0,
+      1
+    ],
+    [
+      "aussehen",
+      0,
+      2
+    ],
+    [
+      "aussehen",
+      0,
+      3
+    ],
+    [
+      "aussteigen",
+      0,
+      0
+    ],
+    [
+      "aussteigen",
+      0,
+      1
+    ],
+    [
+      "aussteigen",
+      0,
+      2
+    ],
+    [
+      "aussteigen",
+      0,
+      3
+    ],
+    [
+      "Ausweis",
+      0,
+      0
+    ],
+    [
+      "Ausweis",
+      0,
+      1
+    ],
+    [
+      "Ausweis",
+      0,
+      2
+    ],
+    [
+      "Ausweis",
+      0,
+      3
+    ],
+    [
+      "ausziehen",
+      0,
+      0
+    ],
+    [
+      "ausziehen",
+      0,
+      1
+    ],
+    [
+      "ausziehen",
+      0,
+      2
+    ],
+    [
+      "ausziehen",
+      0,
+      3
+    ],
+    [
+      "ausziehen",
+      1,
+      0
+    ],
+    [
+      "ausziehen",
+      1,
+      1
+    ],
+    [
+      "ausziehen",
+      1,
+      2
+    ],
+    [
+      "ausziehen",
+      1,
+      3
+    ],
+    [
+      "ausziehen",
+      2,
+      0
+    ],
+    [
+      "ausziehen",
+      2,
+      1
+    ],
+    [
+      "ausziehen",
+      2,
+      2
+    ],
+    [
+      "ausziehen",
+      2,
+      3
+    ],
+    [
+      "Auto",
+      0,
+      0
+    ],
+    [
+      "Auto",
+      0,
+      1
+    ],
+    [
+      "Auto",
+      0,
+      2
+    ],
+    [
+      "Auto",
+      0,
+      3
+    ],
+    [
+      "Autobahn",
+      0,
+      0
+    ],
+    [
+      "Autobahn",
+      0,
+      1
+    ],
+    [
+      "Autobahn",
+      0,
+      2
+    ],
+    [
+      "Autobahn",
+      0,
+      3
+    ],
+    [
+      "Automat",
+      0,
+      0
+    ],
+    [
+      "Automat",
+      0,
+      1
+    ],
+    [
+      "Automat",
+      0,
+      2
+    ],
+    [
+      "Automat",
+      0,
+      3
+    ],
+    [
+      "automatisch",
+      0,
+      0
+    ],
+    [
+      "automatisch",
+      0,
+      1
+    ],
+    [
+      "automatisch",
+      0,
+      2
+    ],
+    [
+      "automatisch",
+      0,
+      3
+    ],
+    [
+      "Baby",
+      0,
+      0
+    ],
+    [
+      "Baby",
+      0,
+      1
+    ],
+    [
+      "Baby",
+      0,
+      2
+    ],
+    [
+      "Baby",
+      0,
+      3
+    ],
+    [
+      "Bäckerei",
+      0,
+      0
+    ],
+    [
+      "Bäckerei",
+      0,
+      1
+    ],
+    [
+      "Bäckerei",
+      0,
+      2
+    ],
+    [
+      "Bäckerei",
+      0,
+      3
+    ],
+    [
+      "Bad",
+      0,
+      0
+    ],
+    [
+      "Bad",
+      0,
+      1
+    ],
+    [
+      "Bad",
+      0,
+      2
+    ],
+    [
+      "Bad",
+      0,
+      3
+    ],
+    [
+      "baden",
+      0,
+      0
+    ],
+    [
+      "baden",
+      0,
+      1
+    ],
+    [
+      "baden",
+      0,
+      2
+    ],
+    [
+      "baden",
+      0,
+      3
+    ],
+    [
+      "Bahnhof",
+      0,
+      0
+    ],
+    [
+      "Bahnhof",
+      0,
+      1
+    ],
+    [
+      "Bahnhof",
+      0,
+      2
+    ],
+    [
+      "Bahnhof",
+      0,
+      3
+    ],
+    [
+      "Bahnsteig",
+      0,
+      0
+    ],
+    [
+      "Bahnsteig",
+      0,
+      1
+    ],
+    [
+      "Bahnsteig",
+      0,
+      2
+    ],
+    [
+      "Bahnsteig",
+      0,
+      3
+    ],
+    [
+      "bald",
+      0,
+      0
+    ],
+    [
+      "bald",
+      0,
+      1
+    ],
+    [
+      "bald",
+      0,
+      2
+    ],
+    [
+      "bald",
+      0,
+      3
+    ],
+    [
+      "Balkon",
+      0,
+      0
+    ],
+    [
+      "Balkon",
+      0,
+      1
+    ],
+    [
+      "Balkon",
+      0,
+      2
+    ],
+    [
+      "Balkon",
+      0,
+      3
+    ],
+    [
+      "Banane",
+      0,
+      0
+    ],
+    [
+      "Banane",
+      0,
+      1
+    ],
+    [
+      "Banane",
+      0,
+      2
+    ],
+    [
+      "Banane",
+      0,
+      3
+    ],
+    [
+      "Bank",
+      0,
+      0
+    ],
+    [
+      "Bank",
+      0,
+      1
+    ],
+    [
+      "Bank",
+      0,
+      2
+    ],
+    [
+      "Bank",
+      0,
+      3
+    ],
+    [
+      "Bank",
+      1,
+      0
+    ],
+    [
+      "Bank",
+      1,
+      1
+    ],
+    [
+      "Bank",
+      1,
+      2
+    ],
+    [
+      "Bank",
+      1,
+      3
+    ],
+    [
+      "bar",
+      0,
+      0
+    ],
+    [
+      "bar",
+      0,
+      1
+    ],
+    [
+      "bar",
+      0,
+      2
+    ],
+    [
+      "bar",
+      0,
+      3
+    ],
+    [
+      "Bauch",
+      0,
+      0
+    ],
+    [
+      "Bauch",
+      0,
+      1
+    ],
+    [
+      "Bauch",
+      0,
+      2
+    ],
+    [
+      "Bauch",
+      0,
+      3
+    ],
+    [
+      "Baum",
+      0,
+      0
+    ],
+    [
+      "Baum",
+      0,
+      1
+    ],
+    [
+      "Baum",
+      0,
+      2
+    ],
+    [
+      "Baum",
+      0,
+      3
+    ],
+    [
+      "Beamte",
+      0,
+      0
+    ],
+    [
+      "Beamte",
+      0,
+      1
+    ],
+    [
+      "Beamte",
+      0,
+      2
+    ],
+    [
+      "Beamte",
+      0,
+      3
+    ],
+    [
+      "bedeuten",
+      0,
+      0
+    ],
+    [
+      "bedeuten",
+      0,
+      1
+    ],
+    [
+      "bedeuten",
+      0,
+      2
+    ],
+    [
+      "bedeuten",
+      0,
+      3
+    ],
+    [
+      "beginnen",
+      0,
+      0
+    ],
+    [
+      "beginnen",
+      0,
+      1
+    ],
+    [
+      "beginnen",
+      0,
+      2
+    ],
+    [
+      "beginnen",
+      0,
+      3
+    ],
+    [
+      "beide",
+      0,
+      0
+    ],
+    [
+      "beide",
+      0,
+      1
+    ],
+    [
+      "beide",
+      0,
+      2
+    ],
+    [
+      "beide",
+      0,
+      3
+    ],
+    [
+      "Bein",
+      0,
+      0
+    ],
+    [
+      "Bein",
+      0,
+      1
+    ],
+    [
+      "Bein",
+      0,
+      2
+    ],
+    [
+      "Bein",
+      0,
+      3
+    ],
+    [
+      "Beispiel",
+      0,
+      0
+    ],
+    [
+      "Beispiel",
+      0,
+      1
+    ],
+    [
+      "Beispiel",
+      0,
+      2
+    ],
+    [
+      "Beispiel",
+      0,
+      3
+    ],
+    [
+      "bekannt",
+      0,
+      0
+    ],
+    [
+      "bekannt",
+      0,
+      1
+    ],
+    [
+      "bekannt",
+      0,
+      2
+    ],
+    [
+      "bekannt",
+      0,
+      3
+    ],
+    [
+      "Bekannte",
+      0,
+      0
+    ],
+    [
+      "Bekannte",
+      0,
+      1
+    ],
+    [
+      "Bekannte",
+      0,
+      2
+    ],
+    [
+      "Bekannte",
+      0,
+      3
+    ],
+    [
+      "bekommen",
+      0,
+      0
+    ],
+    [
+      "bekommen",
+      0,
+      1
+    ],
+    [
+      "bekommen",
+      0,
+      2
+    ],
+    [
+      "bekommen",
+      0,
+      3
+    ],
+    [
+      "benutzen",
+      0,
+      0
+    ],
+    [
+      "benutzen",
+      0,
+      1
+    ],
+    [
+      "benutzen",
+      0,
+      2
+    ],
+    [
+      "benutzen",
+      0,
+      3
+    ]
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "aber",
+      "path": "senses[1].examples[0]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Das ist aber schön!",
+        "zh": "這真漂亮！",
+        "m": 1,
+        "form": [
+          "aber"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "schön",
+            "f": [
+              "schön"
+            ]
+          }
+        ]
+      },
+      "reason": "「這真是漂亮」的搭配生硬，感嘆句可直接用「真漂亮」。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Absender",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Ohne Absender kann die Post den Brief leider nicht zurückschicken.",
+        "zh": "可惜沒有寄件人資料，郵局就沒辦法把信退回。",
+        "m": 1,
+        "form": [
+          "Absender"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "können",
+            "f": [
+              "kann"
+            ]
+          },
+          {
+            "w": "Post",
+            "f": [
+              "Post"
+            ]
+          },
+          {
+            "w": "Brief",
+            "f": [
+              "Brief"
+            ]
+          },
+          {
+            "w": "leider",
+            "f": [
+              "leider"
+            ]
+          },
+          {
+            "w": "zurückschicken",
+            "f": [
+              "zurückschicken"
+            ]
+          }
+        ]
+      },
+      "reason": "「郵局可惜沒辦法」把表遺憾的副詞放在主語後，讀起來生硬。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Achtung",
+      "path": "senses[1].examples[0]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Kinder brauchen auch Achtung.",
+        "zh": "孩子也需要受到尊重。",
+        "m": 1,
+        "form": [
+          "Achtung"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Kind",
+            "f": [
+              "Kinder"
+            ]
+          },
+          {
+            "w": "brauchen",
+            "f": [
+              "brauchen"
+            ]
+          }
+        ]
+      },
+      "reason": "「孩子需要尊重」容易被讀成孩子應該尊重別人，這裡是孩子也需要受到尊重。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Achtung",
+      "path": "senses[1].examples[1]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Ich habe große Achtung vor meiner ehemaligen Lehrerin.",
+        "zh": "我對我以前的老師懷有很大的敬意。",
+        "m": 2,
+        "form": [
+          "Achtung"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "haben",
+            "f": [
+              "habe"
+            ]
+          },
+          {
+            "w": "groß",
+            "f": [
+              "große"
+            ]
+          },
+          {
+            "w": "ehemalig",
+            "f": [
+              "ehemaligen"
+            ]
+          },
+          {
+            "w": "Lehrerin",
+            "f": [
+              "Lehrerin"
+            ]
+          }
+        ]
+      },
+      "reason": "alte Lehrerin 單獨看可能表示年長的老師或以前的老師，ehemalige 能明示時間關係。"
+    },
+    {
+      "word": "Adresse",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Nach dem Umzug hat meine Bank leider noch die alte Adresse.",
+        "zh": "可惜我搬家後，銀行留的還是我的舊地址。",
+        "m": 1,
+        "form": [
+          "Adresse"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Umzug",
+            "f": [
+              "Umzug"
+            ]
+          },
+          {
+            "w": "haben",
+            "f": [
+              "hat"
+            ]
+          },
+          {
+            "w": "Bank",
+            "f": [
+              "Bank"
+            ]
+          },
+          {
+            "w": "leider",
+            "f": [
+              "leider"
+            ]
+          },
+          {
+            "w": "alt",
+            "f": [
+              "alte"
+            ]
+          }
+        ]
+      },
+      "reason": "「我的銀行可惜還是」語序生硬，且缺少銀行留有什麼資料的表達。",
+      "sub": "fluency"
+    },
+    {
+      "word": "allein",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Ich wohne allein.",
+        "zh": "我一個人住。",
+        "m": 1,
+        "form": [
+          "allein"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "wohnen",
+            "f": [
+              "wohne"
+            ]
+          }
+        ]
+      },
+      "reason": "「獨自一個人」重複表達同一個意思。",
+      "sub": "fluency"
+    },
+    {
+      "word": "alt",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Meine Tochter ist sieben Jahre alt und geht in die Schule.",
+        "zh": "我女兒七歲，正在上學。",
+        "m": 3,
+        "form": [
+          "alt"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Tochter",
+            "f": [
+              "Tochter"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "Jahr",
+            "f": [
+              "Jahre"
+            ]
+          },
+          {
+            "w": "gehen",
+            "f": [
+              "geht"
+            ]
+          },
+          {
+            "w": "Schule",
+            "f": [
+              "Schule"
+            ]
+          }
+        ]
+      },
+      "reason": "「在上學了」同時使用進行標記和完成語氣，單獨讀不自然。",
+      "sub": "fluency"
+    },
+    {
+      "word": "anbieten",
+      "path": "senses[0].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Darf ich Ihnen Tee anbieten?",
+        "zh": "我可以請您喝茶嗎？",
+        "m": 2,
+        "form": [
+          "anbieten"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "dürfen",
+            "f": [
+              "Darf"
+            ]
+          },
+          {
+            "w": "Tee",
+            "f": [
+              "Tee"
+            ]
+          }
+        ]
+      },
+      "reason": "etwas 不足以判斷提供的是吃喝或其他事物，單獨顯示時可直接說出飲品。"
+    },
+    {
+      "word": "anbieten",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Meine Nachbarin hat mir einen Tee angeboten.",
+        "zh": "我的鄰居問我要不要喝杯茶。",
+        "m": 2,
+        "form": [
+          "angeboten"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Nachbarin",
+            "f": [
+              "Nachbarin"
+            ]
+          },
+          {
+            "w": "Tee",
+            "f": [
+              "Tee"
+            ]
+          }
+        ]
+      },
+      "reason": "angeboten 表示提出請喝茶，原譯寫成已經喝了茶。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Anfang",
+      "path": "senses[0].examples[1]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Am Anfang hatte ich Probleme mit Deutsch.",
+        "zh": "一開始，我在德文方面遇到了困難。",
+        "m": 1,
+        "form": [
+          "Anfang"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "haben",
+            "f": [
+              "hatte"
+            ]
+          },
+          {
+            "w": "Problem",
+            "f": [
+              "Probleme"
+            ]
+          },
+          {
+            "w": "Deutsch",
+            "f": [
+              "Deutsch"
+            ]
+          }
+        ]
+      },
+      "reason": "der Sprache 在單句中指不出是哪一種語言，應給出具體語言。"
+    },
+    {
+      "word": "anmelden",
+      "path": "senses[1].examples[1]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Habt ihr die Kinder schon für die Schule angemeldet?",
+        "zh": "你們已經替孩子辦理入學登記了嗎？",
+        "m": 1,
+        "form": [
+          "angemeldet"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Kind",
+            "f": [
+              "Kinder"
+            ]
+          },
+          {
+            "w": "Schule",
+            "f": [
+              "Schule"
+            ]
+          }
+        ]
+      },
+      "reason": "「幫孩子報名學校」缺少報名的事項，中文通常說替孩子辦理入學登記。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Anmeldung",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Schicken Sie uns Ihre Anmeldung für das Sommerfest bitte bis Freitag.",
+        "zh": "請您最晚在星期五把夏日派對的報名資料寄給我們。",
+        "m": 1,
+        "form": [
+          "Anmeldung"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "schicken",
+            "f": [
+              "Schicken"
+            ]
+          },
+          {
+            "w": "Sommerfest",
+            "f": [
+              "Sommerfest"
+            ]
+          },
+          {
+            "w": "Freitag",
+            "f": [
+              "Freitag"
+            ]
+          }
+        ]
+      },
+      "reason": "bis Freitag 包含星期五，而「星期五之前」可能被讀成當天以前就截止。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Anruf",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Ein kurzer Anruf beim Arzt genügt, dann bekommst du einen Termin.",
+        "zh": "只要簡單打通電話到診所，就能約到看診時間。",
+        "m": 1,
+        "form": [
+          "Anruf"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "kurz",
+            "f": [
+              "kurzer"
+            ]
+          },
+          {
+            "w": "Arzt",
+            "f": [
+              "Arzt"
+            ]
+          },
+          {
+            "w": "genügen",
+            "f": [
+              "genügt"
+            ]
+          },
+          {
+            "w": "dann",
+            "f": [
+              "dann"
+            ]
+          },
+          {
+            "w": "bekommen",
+            "f": [
+              "bekommst"
+            ]
+          },
+          {
+            "w": "Termin",
+            "f": [
+              "Termin"
+            ]
+          }
+        ]
+      },
+      "reason": "「拿到預約」的動賓搭配生硬，這裡是打電話就能約到看診時間。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Ansage",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Die Ansage im Zug war leider sehr leise.",
+        "zh": "可惜火車上的廣播通知聲音很小。",
+        "m": 1,
+        "form": [
+          "Ansage"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Zug",
+            "f": [
+              "Zug"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "war"
+            ]
+          },
+          {
+            "w": "leider",
+            "f": [
+              "leider"
+            ]
+          },
+          {
+            "w": "sehr",
+            "f": [
+              "sehr"
+            ]
+          },
+          {
+            "w": "leise",
+            "f": [
+              "leise"
+            ]
+          }
+        ]
+      },
+      "reason": "「廣播通知可惜很小聲」把表遺憾的副詞放在主語後，語序不順。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Anschluss",
+      "path": "senses[0].examples[2]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Die neue Wohnung hat noch keinen Anschluss fürs Internet.",
+        "zh": "新公寓還沒有網路線路。",
+        "m": 3,
+        "form": [
+          "Anschluss"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "neu",
+            "f": [
+              "neue"
+            ]
+          },
+          {
+            "w": "Wohnung",
+            "f": [
+              "Wohnung"
+            ]
+          },
+          {
+            "w": "haben",
+            "f": [
+              "hat"
+            ]
+          },
+          {
+            "w": "Internet",
+            "f": [
+              "Internet"
+            ]
+          }
+        ]
+      },
+      "reason": "單獨說 Anschluss für Internet 缺少慣用的冠詞，這裡可用 fürs Internet。"
+    },
+    {
+      "word": "Anzeige",
+      "path": "senses[2].examples[1]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Laut Anzeige kommt die Bahn in drei Minuten.",
+        "zh": "根據顯示的到站資訊，電車三分鐘後會到。",
+        "m": 1,
+        "form": [
+          "Anzeige"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "kommen",
+            "f": [
+              "kommt"
+            ]
+          },
+          {
+            "w": "Bahn",
+            "f": [
+              "Bahn"
+            ]
+          },
+          {
+            "w": "Minute",
+            "f": [
+              "Minuten"
+            ]
+          }
+        ]
+      },
+      "reason": "「根據顯示」單獨看不知道是什麼顯示，車站情境可說明是顯示的到站資訊。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Anzeige",
+      "path": "senses[2].examples[3]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Auf der Anzeige von der Heizung steht nur sechzehn Grad.",
+        "zh": "暖氣顯示的溫度只有十六度。",
+        "m": 1,
+        "form": [
+          "Anzeige"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Heizung",
+            "f": [
+              "Heizung"
+            ]
+          },
+          {
+            "w": "stehen",
+            "f": [
+              "steht"
+            ]
+          },
+          {
+            "w": "Grad",
+            "f": [
+              "Grad"
+            ]
+          }
+        ]
+      },
+      "reason": "「暖氣的顯示上寫著」把顯示的內容當作裝置，語意不清。",
+      "sub": "fluency"
+    },
+    {
+      "word": "anziehen",
+      "path": "senses[0].examples[1]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Mutter zieht das Baby nach seinem Bad an.",
+        "zh": "寶寶洗完澡後，媽媽替寶寶穿衣服。",
+        "m": 2,
+        "form": [
+          "zieht",
+          "an"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Mutter",
+            "f": [
+              "Mutter"
+            ]
+          },
+          {
+            "w": "Baby",
+            "f": [
+              "Baby"
+            ]
+          },
+          {
+            "w": "Bad",
+            "f": [
+              "Bad"
+            ]
+          }
+        ]
+      },
+      "reason": "nach dem Baden 可能指媽媽或寶寶洗完澡，補上所有格可明確指出是寶寶洗澡。"
+    },
+    {
+      "word": "anziehen",
+      "path": "senses[1].examples[2]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Ich habe mich heute für das Bewerbungsgespräch schön angezogen.",
+        "zh": "為了面試，我今天穿得很漂亮。",
+        "m": 1,
+        "form": [
+          "angezogen"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "heute",
+            "f": [
+              "heute"
+            ]
+          },
+          {
+            "w": "Bewerbungsgespräch",
+            "f": [
+              "Bewerbungsgespräch"
+            ]
+          },
+          {
+            "w": "schön",
+            "f": [
+              "schön"
+            ]
+          }
+        ]
+      },
+      "reason": "Interview 也可能是媒體訪談，改為 Bewerbungsgespräch 可明確表達中文的求職面試情境。"
+    },
+    {
+      "word": "Appetit",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Nach dem Sport habe ich immer großen Appetit.",
+        "zh": "我運動後總是很有胃口。",
+        "m": 1,
+        "form": [
+          "Appetit"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Sport",
+            "f": [
+              "Sport"
+            ]
+          },
+          {
+            "w": "haben",
+            "f": [
+              "habe"
+            ]
+          },
+          {
+            "w": "immer",
+            "f": [
+              "immer"
+            ]
+          },
+          {
+            "w": "groß",
+            "f": [
+              "großen"
+            ]
+          }
+        ]
+      },
+      "reason": "形容食慾旺盛通常說「很有胃口」，「胃口很大」容易被讀成食量很大。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Arbeit",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Wie kommst du jeden Tag zur Arbeit?",
+        "zh": "你每天怎麼去上班？",
+        "m": 1,
+        "form": [
+          "Arbeit"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "kommen",
+            "f": [
+              "kommst"
+            ]
+          },
+          {
+            "w": "Tag",
+            "f": [
+              "Tag"
+            ]
+          }
+        ]
+      },
+      "reason": "問通勤方式時，「怎麼去工作」易被理解成問怎麼做那份工作。",
+      "sub": "fluency"
+    },
+    {
+      "word": "arbeiten",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Am Samstag muss ich leider auch arbeiten.",
+        "zh": "可惜星期六我也得工作。",
+        "m": 1,
+        "form": [
+          "arbeiten"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Samstag",
+            "f": [
+              "Samstag"
+            ]
+          },
+          {
+            "w": "müssen",
+            "f": [
+              "muss"
+            ]
+          },
+          {
+            "w": "leider",
+            "f": [
+              "leider"
+            ]
+          }
+        ]
+      },
+      "reason": "「我可惜也得工作」語序生硬。",
+      "sub": "fluency"
+    },
+    {
+      "word": "arbeitslos",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Er ist leider arbeitslos.",
+        "zh": "可惜他失業了。",
+        "m": 1,
+        "form": [
+          "arbeitslos"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "leider",
+            "f": [
+              "leider"
+            ]
+          }
+        ]
+      },
+      "reason": "「他可惜失業了」語序生硬。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Arzt",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Der Arzt gibt mir ein Rezept für Tabletten.",
+        "zh": "醫生開了張處方給我，開的是藥錠。",
+        "m": 1,
+        "form": [
+          "Arzt"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "geben",
+            "f": [
+              "gibt"
+            ]
+          },
+          {
+            "w": "Rezept",
+            "f": [
+              "Rezept"
+            ]
+          },
+          {
+            "w": "Tablette",
+            "f": [
+              "Tabletten"
+            ]
+          }
+        ]
+      },
+      "reason": "「一張藥錠的處方」把藥錠和處方接成不自然的名詞組。",
+      "sub": "fluency"
+    },
+    {
+      "word": "auch",
+      "path": "senses[1].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Der Kuchen ist weg, er war ja auch wirklich sehr lecker.",
+        "zh": "蛋糕已經沒了，畢竟真的很好吃。",
+        "m": 1,
+        "form": [
+          "auch"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Kuchen",
+            "f": [
+              "Kuchen"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "weg",
+            "f": [
+              "weg"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "war"
+            ]
+          },
+          {
+            "w": "wirklich",
+            "f": [
+              "wirklich"
+            ]
+          },
+          {
+            "w": "sehr",
+            "f": [
+              "sehr"
+            ]
+          },
+          {
+            "w": "lecker",
+            "f": [
+              "lecker"
+            ]
+          }
+        ]
+      },
+      "reason": "「它也真是」多了一個無所承接的「也」，而後半句是在解釋蛋糕為什麼沒了。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Aufgabe",
+      "path": "senses[0].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Aufgabe im Mathebuch ist leicht.",
+        "zh": "數學課本裡這道習題很簡單。",
+        "m": 2,
+        "form": [
+          "Aufgabe"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Mathebuch",
+            "f": [
+              "Mathebuch"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "leicht",
+            "f": [
+              "leicht"
+            ]
+          }
+        ]
+      },
+      "reason": "Aufgabe 單獨使用分不出是工作任務還是習題，加入數學課本即可給出線索。"
+    },
+    {
+      "word": "Aufzug",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": {
+        "de": "Nehmen Sie bitte den Aufzug in den dritten Stock.",
+        "zh": "請您搭電梯到四樓。",
+        "m": 1,
+        "form": [
+          "Aufzug"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "nehmen",
+            "f": [
+              "Nehmen"
+            ]
+          },
+          {
+            "w": "Stock",
+            "f": [
+              "Stock"
+            ]
+          }
+        ]
+      },
+      "reason": "德國以地面層為 Erdgeschoss，dritter Stock 一般對應台灣的四樓。",
+      "sub": "meaning"
+    },
+    {
+      "word": "ausfüllen",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Meine Tochter füllt den Antrag für ihren neuen Pass aus.",
+        "zh": "我女兒正在填寫新護照的申請表。",
+        "m": 1,
+        "form": [
+          "füllt",
+          "aus"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Tochter",
+            "f": [
+              "Tochter"
+            ]
+          },
+          {
+            "w": "Antrag",
+            "f": [
+              "Antrag"
+            ]
+          },
+          {
+            "w": "neu",
+            "f": [
+              "neuen"
+            ]
+          },
+          {
+            "w": "Pass",
+            "f": [
+              "Pass"
+            ]
+          }
+        ]
+      },
+      "reason": "「她新護照的申請書」把所有格誤接到新護照，應指為了辦新護照而填的表格。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Auskunft",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Leider konnte mir am Telefon niemand eine genaue Auskunft geben.",
+        "zh": "可惜我透過電話問不到確切的資訊。",
+        "m": 1,
+        "form": [
+          "Auskunft"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "leider",
+            "f": [
+              "Leider"
+            ]
+          },
+          {
+            "w": "können",
+            "f": [
+              "konnte"
+            ]
+          },
+          {
+            "w": "Telefon",
+            "f": [
+              "Telefon"
+            ]
+          },
+          {
+            "w": "genau",
+            "f": [
+              "genaue"
+            ]
+          },
+          {
+            "w": "geben",
+            "f": [
+              "geben"
+            ]
+          }
+        ]
+      },
+      "reason": "「電話上」不適合表示透過電話取得資訊的管道。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Ausländer",
+      "path": "senses[0].examples[1]",
+      "type": "other",
+      "severity": "medium",
+      "fix": {
+        "de": "Ausländer brauchen für die Einreise oft ein Visum.",
+        "zh": "外國人入境時往往需要簽證。",
+        "m": 1,
+        "form": [
+          "Ausländer"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "brauchen",
+            "f": [
+              "brauchen"
+            ]
+          },
+          {
+            "w": "Einreise",
+            "f": [
+              "Einreise"
+            ]
+          },
+          {
+            "w": "oft",
+            "f": [
+              "oft"
+            ]
+          },
+          {
+            "w": "Visum",
+            "f": [
+              "Visum"
+            ]
+          }
+        ]
+      },
+      "reason": "簽證規定因國籍和入境目的等因素而異，應避免把簽證說成所有外國人的入境條件。"
+    },
+    {
+      "word": "Ausländer",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "In unserem Haus wohnen Deutsche und Ausländer schon lange friedlich zusammen.",
+        "zh": "我們這棟樓裡的德國人和外國人已經和睦相處很久了。",
+        "m": 1,
+        "form": [
+          "Ausländer"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Haus",
+            "f": [
+              "Haus"
+            ]
+          },
+          {
+            "w": "wohnen",
+            "f": [
+              "wohnen"
+            ]
+          },
+          {
+            "w": "Deutsche",
+            "f": [
+              "Deutsche"
+            ]
+          },
+          {
+            "w": "lange",
+            "f": [
+              "lange"
+            ]
+          },
+          {
+            "w": "friedlich",
+            "f": [
+              "friedlich"
+            ]
+          },
+          {
+            "w": "zusammen",
+            "f": [
+              "zusammen"
+            ]
+          }
+        ]
+      },
+      "reason": "早就一起住容易被讀成共用住所，原句描述的是同棟樓的居民長期和睦相處。",
+      "sub": "meaning"
+    },
+    {
+      "word": "ausziehen",
+      "path": "senses[1].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Mein kleiner Sohn kann sich schon allein ausziehen.",
+        "zh": "我兒子年紀還小，已經會自己脫衣服了。",
+        "m": 1,
+        "form": [
+          "ausziehen"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "klein",
+            "f": [
+              "kleiner"
+            ]
+          },
+          {
+            "w": "Sohn",
+            "f": [
+              "Sohn"
+            ]
+          },
+          {
+            "w": "können",
+            "f": [
+              "kann"
+            ]
+          },
+          {
+            "w": "allein",
+            "f": [
+              "allein"
+            ]
+          }
+        ]
+      },
+      "reason": "kleiner Sohn 指年幼的兒子，原譯「小兒子」容易理解為排行最小。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Automat",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Der Automat hat mein Geld genommen, aber keine Schokolade herausgegeben.",
+        "zh": "自動販賣機收了我的錢，巧克力卻沒出來。",
+        "m": 1,
+        "form": [
+          "Automat"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Geld",
+            "f": [
+              "Geld"
+            ]
+          },
+          {
+            "w": "nehmen",
+            "f": [
+              "genommen"
+            ]
+          },
+          {
+            "w": "Schokolade",
+            "f": [
+              "Schokolade"
+            ]
+          },
+          {
+            "w": "herausgeben",
+            "f": [
+              "herausgegeben"
+            ]
+          }
+        ]
+      },
+      "reason": "自動販賣機「給出巧克力」是逐字翻譯，中文可直接說巧克力沒出來。",
+      "sub": "fluency"
+    },
+    {
+      "word": "automatisch",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Miete wird jeden Monat automatisch vom Konto abgebucht.",
+        "zh": "每個月的房租會自動從帳戶扣除。",
+        "m": 1,
+        "form": [
+          "automatisch"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Miete",
+            "f": [
+              "Miete"
+            ]
+          },
+          {
+            "w": "Monat",
+            "f": [
+              "Monat"
+            ]
+          },
+          {
+            "w": "Konto",
+            "f": [
+              "Konto"
+            ]
+          },
+          {
+            "w": "abbuchen",
+            "f": [
+              "abgebucht"
+            ]
+          }
+        ]
+      },
+      "reason": "「房租會扣款」把房租寫成執行扣款的一方。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Baby",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Unsere Nachbarn haben im Mai ein Baby bekommen.",
+        "zh": "我們的鄰居五月有了寶寶。",
+        "m": 1,
+        "form": [
+          "Baby"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Nachbar",
+            "f": [
+              "Nachbarn"
+            ]
+          },
+          {
+            "w": "Mai",
+            "f": [
+              "Mai"
+            ]
+          },
+          {
+            "w": "bekommen",
+            "f": [
+              "bekommen"
+            ]
+          }
+        ]
+      },
+      "reason": "「添了一個嬰兒」搭配生硬，中文通常說「有了寶寶」。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Bad",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Unsere neue Wohnung hat ein großes Bad mit Fenster und Badewanne.",
+        "zh": "我們的新公寓有一間大浴室，裡面有窗戶和浴缸。",
+        "m": 1,
+        "form": [
+          "Bad"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "neu",
+            "f": [
+              "neue"
+            ]
+          },
+          {
+            "w": "Wohnung",
+            "f": [
+              "Wohnung"
+            ]
+          },
+          {
+            "w": "haben",
+            "f": [
+              "hat"
+            ]
+          },
+          {
+            "w": "groß",
+            "f": [
+              "großes"
+            ]
+          },
+          {
+            "w": "Fenster",
+            "f": [
+              "Fenster"
+            ]
+          },
+          {
+            "w": "Badewanne",
+            "f": [
+              "Badewanne"
+            ]
+          }
+        ]
+      },
+      "reason": "「有一間有窗戶和浴缸的大浴室」在同一個名詞組堆了兩層「有」。",
+      "sub": "fluency"
+    },
+    {
+      "word": "baden",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Am Abend bade ich gern mit viel Schaum.",
+        "zh": "晚上我喜歡泡在滿是泡泡的水裡洗澡。",
+        "m": 2,
+        "form": [
+          "bade"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Abend",
+            "f": [
+              "Abend"
+            ]
+          },
+          {
+            "w": "gern",
+            "f": [
+              "gern"
+            ]
+          },
+          {
+            "w": "viel",
+            "f": [
+              "viel"
+            ]
+          },
+          {
+            "w": "Schaum",
+            "f": [
+              "Schaum"
+            ]
+          }
+        ]
+      },
+      "reason": "mit viel Schaum 只說泡澡時有很多泡泡，原譯另寫了加入泡泡的動作。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Banane",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Zum Frühstück esse ich Müsli mit Banane.",
+        "zh": "早餐我吃加了香蕉的什錦穀片。",
+        "m": 1,
+        "form": [
+          "Banane"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Frühstück",
+            "f": [
+              "Frühstück"
+            ]
+          },
+          {
+            "w": "essen",
+            "f": [
+              "esse"
+            ]
+          },
+          {
+            "w": "Müsli",
+            "f": [
+              "Müsli"
+            ]
+          }
+        ]
+      },
+      "reason": "Müsli 指什錦穀片，原譯把食物縮成單純的燕麥片。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Bank",
+      "path": "senses[1].examples[2]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Die Bänke im Garten sind noch nass vom Regen.",
+        "zh": "花園裡的長椅被雨淋濕了，到現在還沒乾。",
+        "m": 1,
+        "form": [
+          "Bänke"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Garten",
+            "f": [
+              "Garten"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "sind"
+            ]
+          },
+          {
+            "w": "nass",
+            "f": [
+              "nass"
+            ]
+          },
+          {
+            "w": "Regen",
+            "f": [
+              "Regen"
+            ]
+          }
+        ]
+      },
+      "reason": "「還因為下雨濕濕的」容易把「還」誤讀成補充原因，原句的 noch 修飾的是持續未乾的狀態。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Bauch",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": {
+        "de": "Für diese Übung legen Sie sich bitte flach auf den Bauch.",
+        "zh": "做這個練習時，請您肚子朝下趴著。",
+        "m": 1,
+        "form": [
+          "Bauch"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Übung",
+            "f": [
+              "Übung"
+            ]
+          },
+          {
+            "w": "legen",
+            "f": [
+              "legen"
+            ]
+          },
+          {
+            "w": "flach",
+            "f": [
+              "flach"
+            ]
+          }
+        ]
+      },
+      "reason": "auf den Bauch 是腹部朝下的俯臥姿勢，「平躺」通常會被理解為仰躺。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Beamte",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Im Rathaus hat mir ein junger Beamter mit dem Antrag geholfen.",
+        "zh": "在市政廳，一位年輕的公務員協助我辦理申請。",
+        "m": 1,
+        "form": [
+          "Beamter"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Rathaus",
+            "f": [
+              "Rathaus"
+            ]
+          },
+          {
+            "w": "jung",
+            "f": [
+              "junger"
+            ]
+          },
+          {
+            "w": "Antrag",
+            "f": [
+              "Antrag"
+            ]
+          },
+          {
+            "w": "helfen",
+            "f": [
+              "geholfen"
+            ]
+          }
+        ]
+      },
+      "reason": "mit dem Antrag geholfen 是協助辦理申請，原譯把它寫成公務員代辦完成。",
+      "sub": "meaning"
+    },
+    {
+      "word": "bedeuten",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Ein rotes Licht an der Ampel bedeutet Stopp.",
+        "zh": "交通號誌亮紅燈就表示要停下來。",
+        "m": 1,
+        "form": [
+          "bedeutet"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "rot",
+            "f": [
+              "rotes"
+            ]
+          },
+          {
+            "w": "Licht",
+            "f": [
+              "Licht"
+            ]
+          },
+          {
+            "w": "Ampel",
+            "f": [
+              "Ampel"
+            ]
+          },
+          {
+            "w": "Stopp",
+            "f": [
+              "Stopp"
+            ]
+          }
+        ]
+      },
+      "reason": "「紅綠燈亮紅燈的意思是停止」把交通指令生硬地譯成名詞。",
+      "sub": "fluency"
+    },
+    {
+      "word": "bedeuten",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Ein Kind bedeutet viel Arbeit und viel Freude.",
+        "zh": "有了孩子，事情會多很多，也會多很多快樂。",
+        "m": 2,
+        "form": [
+          "bedeutet"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Kind",
+            "f": [
+              "Kind"
+            ]
+          },
+          {
+            "w": "viel",
+            "f": [
+              "viel"
+            ]
+          },
+          {
+            "w": "Arbeit",
+            "f": [
+              "Arbeit"
+            ]
+          },
+          {
+            "w": "viel",
+            "f": [
+              "viel"
+            ]
+          },
+          {
+            "w": "Freude",
+            "f": [
+              "Freude"
+            ]
+          }
+        ]
+      },
+      "reason": "「一個孩子意味著很多工作」容易讀成工作職缺，此處說的是有小孩會多出許多要做的事。",
+      "sub": "fluency"
+    },
+    {
+      "word": "beginnen",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Das Konzert hat leider eine Stunde später begonnen.",
+        "zh": "可惜音樂會晚了一個小時才開始。",
+        "m": 1,
+        "form": [
+          "begonnen"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Konzert",
+            "f": [
+              "Konzert"
+            ]
+          },
+          {
+            "w": "leider",
+            "f": [
+              "leider"
+            ]
+          },
+          {
+            "w": "Stunde",
+            "f": [
+              "Stunde"
+            ]
+          },
+          {
+            "w": "spät",
+            "f": [
+              "später"
+            ]
+          }
+        ]
+      },
+      "reason": "「音樂會可惜晚了」把表達遺憾的副詞放在主語後，語序生硬。",
+      "sub": "fluency"
+    },
+    {
+      "word": "beide",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Nach dem Streit geben sich beide Nachbarn wieder die Hand.",
+        "zh": "吵架後，兩位鄰居又互相握手了。",
+        "m": 2,
+        "form": [
+          "beide"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Streit",
+            "f": [
+              "Streit"
+            ]
+          },
+          {
+            "w": "geben",
+            "f": [
+              "geben"
+            ]
+          },
+          {
+            "w": "Nachbar",
+            "f": [
+              "Nachbarn"
+            ]
+          },
+          {
+            "w": "wieder",
+            "f": [
+              "wieder"
+            ]
+          },
+          {
+            "w": "Hand",
+            "f": [
+              "Hand"
+            ]
+          }
+        ]
+      },
+      "reason": "「雙方鄰居」容易被理解為雙方各自的鄰居，原句說的是吵架的那兩位鄰居。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Beispiel",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Ich esse gern Obst, zum Beispiel Äpfel, Birnen und Erdbeeren.",
+        "zh": "我喜歡吃水果，例如蘋果、梨子和草莓。",
+        "m": 1,
+        "form": [
+          "Beispiel"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "essen",
+            "f": [
+              "esse"
+            ]
+          },
+          {
+            "w": "gern",
+            "f": [
+              "gern"
+            ]
+          },
+          {
+            "w": "Obst",
+            "f": [
+              "Obst"
+            ]
+          },
+          {
+            "w": "Apfel",
+            "f": [
+              "Äpfel"
+            ]
+          },
+          {
+            "w": "Birne",
+            "f": [
+              "Birnen"
+            ]
+          },
+          {
+            "w": "Erdbeere",
+            "f": [
+              "Erdbeeren"
+            ]
+          }
+        ]
+      },
+      "reason": "「舉例來說」後直接接水果清單並用逗點分開，讀起來像漏了後半句。",
+      "sub": "fluency"
+    }
+  ]
+}
