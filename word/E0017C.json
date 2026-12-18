@@ -1,0 +1,527 @@
+{
+ "p_check_id": "90f61a4567708111",
+ "decisions": [
+  {
+   "word": "Temperatur",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「水溫度」把同一概念的兩種說法接在一起。"
+  },
+  {
+   "word": "temporal",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「時間說明語」難以理解，用動作交代練習要求較清楚。"
+  },
+  {
+   "word": "Tennis spielen",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：möchte 是 mögen 的第二虛擬式，原形應為 mögen。"
+  },
+  {
+   "word": "Terrasse",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：mit Blumen 未說露台種滿花，也未說花是以何種方式放置的。"
+  },
+  {
+   "word": "Textanfang",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：表示文字出現的位置，am Textanfang 是自然搭配。"
+  },
+  {
+   "word": "Textanfang",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：am Textanfang 清楚標示要找單字的位置。"
+  },
+  {
+   "word": "tja",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：letzte 是帶詞尾的形式，原形欄應填 letzt。"
+  },
+  {
+   "word": "tragen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Ausflug 指出遊，原文沒有說是學校正式安排的教學活動。"
+  },
+  {
+   "word": "traurig",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 traurig 的程度副詞 so。"
+  },
+  {
+   "word": "traurig",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「他的狗」對中性的 Kind 是自然的泛指，「家裡的狗」反而多出原文沒有的資訊"
+  },
+  {
+   "word": "trotzdem",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「不過儘管如此」把兩種轉折用法擠在一起。"
+  },
+  {
+   "word": "Türkei",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：Letztes 是帶詞尾的形式，原形欄應填 letzt。"
+  },
+  {
+   "word": "typisch",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「這對他來說很典型」逐字套用 für ihn，中文搭配生硬。"
+  },
+  {
+   "word": "typisch",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：möchte 是 mögen 的第二虛擬式，原形應為 mögen。"
+  },
+  {
+   "word": "typisch",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「下雨在德國很典型」直接套用德文語序。"
+  },
+  {
+   "word": "U-Bahn",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "skip",
+   "reason": "B 的修法把 am 標成 gut 的寫法、又把 besten 當原形，A 的 gut/besten 已正確"
+  },
+  {
+   "word": "Überraschungsparty",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "Opa 譯「爺爺」是台灣常見自然說法，「祖父」放在小孩口語的句子裡太生硬，不算錯誤"
+  },
+  {
+   "word": "übersetzen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「翻譯英文書」已表達原文是英文；「翻譯成其他語言」是原文沒有的資訊"
+  },
+  {
+   "word": "übersetzen",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：ersten 的原形應為 erst。"
+  },
+  {
+   "word": "um die Welt segeln",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：nächstes 是帶詞尾的形式，原形欄應填 nächst。"
+  },
+  {
+   "word": "um die Welt segeln",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「開著她的船，駕帆船」重複說明交通方式，並補正 möchte 的原形。"
+  },
+  {
+   "word": "umsteigen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：飲品通常用「改喝」描述，並把 Letztes 的原形改為 letzt。"
+  },
+  {
+   "word": "unfreundlich",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 unfreundlich 的程度副詞 so。"
+  },
+  {
+   "word": "unglücklich",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：unglücklich stürzen 是描述失足受傷的自然搭配。"
+  },
+  {
+   "word": "unhöflich",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「不是有意不禮貌的」照搬德文否定結構，中文讀起來繞口。"
+  },
+  {
+   "word": "uninteressant",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 uninteressant 的程度副詞 so。"
+  },
+  {
+   "word": "uninteressant",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 Leute 的 viele。"
+  },
+  {
+   "word": "Universität",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：möchte 是 mögen 的第二虛擬式，原形應為 mögen。"
+  },
+  {
+   "word": "unsympathisch",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 unsympathisch 的程度副詞 so。"
+  },
+  {
+   "word": "unsympathisch",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：中文可直接表達他的行為引起反感，「讓自己變得令人反感」生硬。"
+  },
+  {
+   "word": "Urlaubsfoto",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "Oma 譯「奶奶」是常見自然說法，不算錯誤"
+  },
+  {
+   "word": "Urlaubsfoto",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：letztem 是帶詞尾的形式，原形欄應填 letzt。"
+  },
+  {
+   "word": "Vanilleeis",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：möchte 是 mögen 的第二虛擬式，原形應為 mögen。"
+  },
+  {
+   "word": "Variante",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：食譜的變化形式在這裡指同一道菜的另一個版本。"
+  },
+  {
+   "word": "verabreden",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "A 的 sich mit Lisa im Café verabreden 是很自然的說法，單獨看也懂；B 的改寫沒有更好"
+  },
+  {
+   "word": "verabschieden",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "Oma 譯「奶奶」是常見自然說法，不算錯誤"
+  },
+  {
+   "word": "verabschieden",
+   "path": "senses[1].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "A 的句子自然道地；B 的 Herr Wolf geht nach dreißig Jahren und … 反而生硬"
+  },
+  {
+   "word": "Vergangene",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「講……他年輕的時候」缺乏自然搭配，也不應指定祖父是爺爺。"
+  },
+  {
+   "word": "Vergangenheit",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：lernen wir die Vergangenheit 單獨看可理解成學歷史，加入 Zeitformen 可確立文法義。"
+  },
+  {
+   "word": "vergleichen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「拿德國的學校制度和我們的做比較」留下不自然的名詞省略。"
+  },
+  {
+   "word": "Verlag",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：erstes 是帶詞尾的形式，原形欄應填 erst。"
+  },
+  {
+   "word": "verschieben",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「因為下雪」「校外教學」對學校的 Ausflug 是自然且正確的譯法，B 只是換說法"
+  },
+  {
+   "word": "verschiedene",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「各種的」在這個搭配中多了「的」。"
+  },
+  {
+   "word": "verstärken",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "A 的中文已通順，B 的「才能充實團隊人力」多出原文沒有的因果"
+  },
+  {
+   "word": "versteigern",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "Opa 譯「爺爺」是常見自然說法，不算錯誤"
+  },
+  {
+   "word": "Verwendung",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「對你有用途」照搬 dafür Verwendung haben 的結構，中文應直接問能否用上。"
+  },
+  {
+   "word": "viele Fremdsprachen lernen",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 viele 的程度副詞 so。"
+  },
+  {
+   "word": "viele Fremdsprachen lernen",
+   "path": "senses[0].examples[3]",
+   "type": "de_grammar",
+   "action": "apply",
+   "reason": "同意：以一般旅行義示範德國標準語時，reisen 的完成式用 sein，原句把 haben 同時用在 gelernt 和 gereist。"
+  },
+  {
+   "word": "vielen Dank",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "A 的 jemandem vielen Dank sagen 文法正確；B 的 Für die Blumen vielen Dank 語序反而不自然"
+  },
+  {
+   "word": "Viertel vor",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：letzte 是帶詞尾的形式，原形欄應填 letzt。"
+  },
+  {
+   "word": "Vitamin C",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "Oma 譯「奶奶」是常見自然說法；「維他命C」寫法不需改"
+  },
+  {
+   "word": "vorbeifahren",
+   "path": "senses[1].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "Oma 譯「奶奶」是常見自然說法，不算錯誤"
+  },
+  {
+   "word": "vorlesen",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：ersten 是帶詞尾的形式，原形欄應填 erst。"
+  },
+  {
+   "word": "vorlesen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 刪掉「她」使「最喜歡的書」歸屬不清，A 的譯文正確"
+  },
+  {
+   "word": "Vorliebe",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「對貓有一種偏好」直接照搬德文的名詞搭配。"
+  },
+  {
+   "word": "vorn",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：vorn im Zug 指列車組成的一部分，原譯容易理解成餐車在列車外面。"
+  },
+  {
+   "word": "vorschlagen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「為我們的假期建議了一本好書」把用途寫成了建議的對象。"
+  },
+  {
+   "word": "Vorspeise",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：möchte 是 mögen 的第二虛擬式，原形欄應填 mögen。"
+  },
+  {
+   "word": "vorspielen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「用小提琴演奏了一些東西」把口語省略的 etwas 當作具體物件直譯。"
+  },
+  {
+   "word": "vorspielen",
+   "path": "senses[1].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "Er spielt uns nur etwas vor 是「假裝」的固定說法；B 的 spielt uns Freude vor 不自然"
+  },
+  {
+   "word": "vorspielen",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「假裝心情好給我看」讀起來像把心情當成物件展示。"
+  },
+  {
+   "word": "vorspielen",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 指出的問題成立，但修句加了原文沒有的「當時」、漏了 nur，改寫在 extra"
+  },
+  {
+   "word": "vorspielen",
+   "path": "senses[1].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "A 的 den braven Sohn vorspielen 是道地的「假裝」用法；B 的改寫不比 A 好"
+  },
+  {
+   "word": "waagerecht",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯「掛得不水平」照搬德文，在中文通常說掛歪了。"
+  },
+  {
+   "word": "Wahnsinn",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「這簡直是瘋狂」照搬用名詞作述語的德文結構。"
+  },
+  {
+   "word": "Wahnsinn",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「慢跑根本是瘋狂」逐字翻譯了德文名詞述語。"
+  },
+  {
+   "word": "wahnsinnig",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「快要瘋狂了」無法自然表達 macht mich wahnsinnig 的使役語意。"
+  }
+ ],
+ "extra": [
+  {
+   "word": "vorspielen",
+   "path": "senses[1].examples[2]",
+   "value": {
+    "de": "Hat sie dir die Krankheit nur vorgespielt?",
+    "zh": "她只是在你面前裝病嗎？",
+    "m": 1,
+    "form": [
+     "vorgespielt"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Krankheit",
+      "f": [
+       "Krankheit"
+      ]
+     },
+     {
+      "w": "nur",
+      "f": [
+       "nur"
+      ]
+     }
+    ]
+   },
+   "reason": "A 的「她的病只是假裝給你看的嗎」把病當成假裝的主體，改成自然說法並保留 nur"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": [
+  {
+   "id": "w001",
+   "view": "accept",
+   "reason": "「C」是單一字母，form 已標出 Vitamin 與 C，程式的相像比對對單字母誤判"
+  },
+  {
+   "id": "w002",
+   "view": "accept",
+   "reason": "「C」是單一字母，form 已標出 Vitamin 與 C，程式的相像比對對單字母誤判"
+  },
+  {
+   "id": "w003",
+   "view": "accept",
+   "reason": "「C」是單一字母，form 已標出 Vitamin 與 C，程式的相像比對對單字母誤判"
+  },
+  {
+   "id": "w004",
+   "view": "accept",
+   "reason": "「C」是單一字母，form 已標出 Vitamin 與 C，程式的相像比對對單字母誤判"
+  }
+ ]
+}
