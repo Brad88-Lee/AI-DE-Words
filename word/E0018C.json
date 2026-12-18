@@ -1,0 +1,1215 @@
+{
+ "p_check_id": "f7b864ec0f2ec830",
+ "decisions": [
+  {
+   "word": "Wanduhr",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "Oma/Opa 譯成奶奶、爺爺是常見譯法；祖母、祖父嚴格說也只指父系，改了沒有更準確，保留 A"
+  },
+  {
+   "word": "warm",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「暖洋洋的」已包含溫暖的意思，原譯重複。"
+  },
+  {
+   "word": "warm",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "skip",
+   "reason": "möchten 是 A1 常用的獨立詞條原形，A 的標法不算錯，保留 A"
+  },
+  {
+   "word": "warm",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「溫暖的外套」是通順的說法，且對應義項 1 的「溫暖的」；B 的「保暖」離開義項譯法，保留 A"
+  },
+  {
+   "word": "Warmmiete",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "問題成立，但 B 的中文多了「房租含雜費」這個斷言，改寫在 extra"
+  },
+  {
+   "word": "Warmmiete",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "問題成立，但 B 的中文少了目標字的譯法「含雜費的房租」，改寫在 extra"
+  },
+  {
+   "word": "Wäsche waschen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：中文例句中的人物姓名應和同輪其他譯文一樣譯成中文。"
+  },
+  {
+   "word": "Wegbeschreibung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「找到到我們家」兩個相鄰的「到」容易讀錯。"
+  },
+  {
+   "word": "Weihnachten",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "Oma/Opa 譯成奶奶、爺爺是常見譯法；祖母、祖父嚴格說也只指父系，改了沒有更準確，保留 A"
+  },
+  {
+   "word": "weiterhören",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "action": "skip",
+   "reason": "möchten 是 A1 常用的獨立詞條原形，A 的標法不算錯，保留 A"
+  },
+  {
+   "word": "weiterhören",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「繼續聽到這首歌的最後」的動作和終點接得不自然。"
+  },
+  {
+   "word": "Wendung",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "德文改法對，但中文「好轉」不是義項 2「轉變」，改寫在 extra"
+  },
+  {
+   "word": "Werkstatt",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "Oma/Opa 譯成奶奶、爺爺是常見譯法；祖母、祖父嚴格說也只指父系，改了沒有更準確，保留 A"
+  },
+  {
+   "word": "Wetterassoziation",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "德文改法對，但中文少了目標字「天氣聯想」，改寫在 extra"
+  },
+  {
+   "word": "wieder",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "skip",
+   "reason": "möchten 是 A1 常用的獨立詞條原形，A 的標法不算錯，保留 A"
+  },
+  {
+   "word": "windig",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「天氣這麼多風」不是中文描述風勢的自然搭配。"
+  },
+  {
+   "word": "wirklich",
+   "path": "senses[1].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "問題成立，但 einen wirklichen Kern 也不道地（慣用 wahren Kern），改寫在 extra"
+  },
+  {
+   "word": "wirklich",
+   "path": "senses[1].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "德文改法對，但中文「實際」是義項 2，句子標 m=1，中文改回「真實的」寫在 extra"
+  },
+  {
+   "word": "Woche",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列表示次數的副詞 zweimal。"
+  },
+  {
+   "word": "Woche",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：nächste 是帶詞尾的形式，原形欄應填 nächst。"
+  },
+  {
+   "word": "wohl",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：中文例句中的人物姓名應和同輪其他譯文一樣譯成中文。"
+  },
+  {
+   "word": "wohl",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "Oma/Opa 譯成奶奶、爺爺是常見譯法；祖母、祖父嚴格說也只指父系，改了沒有更準確，保留 A"
+  },
+  {
+   "word": "Wohngemeinschaft",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "問題成立，但 B 加了原文沒有的「我們」，改寫在 extra"
+  },
+  {
+   "word": "Wohnungsmarkt",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "問題成立，但 B 的 städtischen Wohnungsmarkt 加 die Wohnungen 不自然，改寫在 extra"
+  },
+  {
+   "word": "wolkenlos",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「天空會是無雲的」把德文的形容詞述語照搬到中文。"
+  },
+  {
+   "word": "wolkenlos",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：bis zu den Bergen 指視線能到達的最遠處，原譯的「一直」容易被讀成時間上的持續。"
+  },
+  {
+   "word": "Wunsch",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的「祝福」不是義項 2 的「祝願」，也漏了 viele；A 通順，保留"
+  },
+  {
+   "word": "zählen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "問題成立，但「清點」不是義項 2「計算」，改寫在 extra"
+  },
+  {
+   "word": "zählen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "問題成立，但「不算」少了義項 3「算數」，改寫在 extra"
+  },
+  {
+   "word": "Zahn",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「刷牙齒」逐字對應 Zähne putzen，日常說法是刷牙。"
+  },
+  {
+   "word": "Zahn",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Schmerzen am Zahn 搭配不自然，ein Zahn tut mir weh 可清楚說明疼痛位置。"
+  },
+  {
+   "word": "zeigen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的「帶我看」不再對應義項 2「指給看」；A 的譯法對應義項，可以接受"
+  },
+  {
+   "word": "Zeitung lesen",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "Oma/Opa 譯成奶奶、爺爺是常見譯法；祖母、祖父嚴格說也只指父系，改了沒有更準確，保留 A"
+  },
+  {
+   "word": "Zeitung lesen",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句 auf Papier Zeitung lesen 的排列不自然，改為兩種閱讀方式的對照，保留很少讀紙本的意思。"
+  },
+  {
+   "word": "Zelt",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：靠湖的地點自然用 am See，neben dem See 形容湖泊的位置關係不自然。"
+  },
+  {
+   "word": "zerschneiden",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "問題成立，但 B 的「切成」少了義項 1「切開」，改寫在 extra"
+  },
+  {
+   "word": "zerschneiden",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "問題成立，但 B 的「剪成」不是義項 1「切開」，改寫在 extra"
+  },
+  {
+   "word": "ziehen",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：中文例句中的人物姓名應和同輪其他譯文一樣譯成中文。"
+  },
+  {
+   "word": "Zimmergröße",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "問題成立，但「這麼大的房間」容易讀成強調房間很大，且少了「房間大小」，改寫在 extra"
+  },
+  {
+   "word": "Zitrone",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "skip",
+   "reason": "möchten 是 A1 常用的獨立詞條原形，A 的標法不算錯，保留 A"
+  },
+  {
+   "word": "Zukunft",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "skip",
+   "reason": "möchten 是 A1 常用的獨立詞條原形，A 的標法不算錯，保留 A"
+  },
+  {
+   "word": "Zukunft",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "這句是義項 2「未來式」：die Zukunft mit werden 是課堂上自然的說法；B 的 Zeitform für die Zukunft 讓 Zukunft 變成義項 1，和 m=2 不符"
+  },
+  {
+   "word": "zuordnen",
+   "path": "senses[0].examples[2]",
+   "type": "de_grammar",
+   "action": "apply",
+   "reason": "同意：用與格 einem Thema 明列歸類的對象，原句 nach Themen 只交代分類依據。"
+  },
+  {
+   "word": "zurückbleiben",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：明寫 Lernstoff 可避免 zurückgeblieben 被理解為對提姆本人的負面描述。"
+  },
+  {
+   "word": "zurückkommen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯把回程時提袋子的動作插在「買完東西」前面，容易誤讀時間順序。"
+  },
+  {
+   "word": "zurückkommen",
+   "path": "senses[1].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「再重提」重複成立，但「再談」不是義項「重提」，改寫在 extra"
+  },
+  {
+   "word": "zurückkommen",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「再重提」重複成立，但「再談」不是義項「重提」，改寫在 extra"
+  },
+  {
+   "word": "zurückkommen",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「再重提」重複成立，但「再談」不是義項「重提」，改寫在 extra"
+  },
+  {
+   "word": "zurückrufen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：中文例句中的人物姓名應和同輪其他譯文一樣譯成中文。"
+  },
+  {
+   "word": "zusagen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "問題成立，但「答應」是義項 1，句子標 m=2「應允」，改寫在 extra"
+  },
+  {
+   "word": "zusammenarbeiten",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "中文問題成立，但 möchten 保留 A 的標法，中文改寫在 extra"
+  },
+  {
+   "word": "zusammengehören",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「一雙」不再對應義項 1「同屬一組」；A 通順，保留"
+  },
+  {
+   "word": "zusammengehören",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：中文例句中的人物姓名應和同輪其他譯文一樣譯成中文。"
+  },
+  {
+   "word": "zusammenleben",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：中文例句中的人物姓名應和同輪其他譯文一樣譯成中文。"
+  },
+  {
+   "word": "Zustand",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "問題成立，但 B 的中文「狀況」是義項 2 卻標 m=1，且和第 1 句同樣是病況穩定，改寫在 extra"
+  },
+  {
+   "word": "zuwerfen",
+   "path": "senses[1].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 fest 的程度副詞 so。"
+  },
+  {
+   "word": "zuwerfen",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 拿掉了義項「用力關上」的「用力」，改寫在 extra"
+  }
+ ],
+ "extra": [
+  {
+   "word": "Warmmiete",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Sind die Kosten für Wasser in der Warmmiete enthalten?",
+    "zh": "水費算在含雜費的房租裡嗎？",
+    "m": 1,
+    "form": [
+     "Warmmiete"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "sein",
+      "f": [
+       "Sind"
+      ]
+     },
+     {
+      "w": "Kosten",
+      "f": [
+       "Kosten"
+      ]
+     },
+     {
+      "w": "Wasser",
+      "f": [
+       "Wasser"
+      ]
+     },
+     {
+      "w": "enthalten",
+      "f": [
+       "enthalten"
+      ]
+     }
+    ]
+   },
+   "reason": "中文去掉「包含在含」的重複"
+  },
+  {
+   "word": "Warmmiete",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Die Kaltmiete ist günstig, aber die Warmmiete ist leider ziemlich hoch.",
+    "zh": "不含雜費的房租很便宜，可惜含雜費的房租相當高。",
+    "m": 1,
+    "form": [
+     "Warmmiete"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Kaltmiete",
+      "f": [
+       "Kaltmiete"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "ist"
+      ]
+     },
+     {
+      "w": "günstig",
+      "f": [
+       "günstig"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "ist"
+      ]
+     },
+     {
+      "w": "leider",
+      "f": [
+       "leider"
+      ]
+     },
+     {
+      "w": "ziemlich",
+      "f": [
+       "ziemlich"
+      ]
+     },
+     {
+      "w": "hoch",
+      "f": [
+       "hoch"
+      ]
+     }
+    ]
+   },
+   "reason": "「可惜」放回句子中間的自然位置，保留目標字譯法"
+  },
+  {
+   "word": "Wohngemeinschaft",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Die Wohngemeinschaft sucht ab März eine neue Mitbewohnerin.",
+    "zh": "這間合租公寓在找一位三月起入住的新女室友。",
+    "m": 1,
+    "form": [
+     "Wohngemeinschaft"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "suchen",
+      "f": [
+       "sucht"
+      ]
+     },
+     {
+      "w": "März",
+      "f": [
+       "März"
+      ]
+     },
+     {
+      "w": "neu",
+      "f": [
+       "neue"
+      ]
+     },
+     {
+      "w": "Mitbewohnerin",
+      "f": [
+       "Mitbewohnerin"
+      ]
+     }
+    ]
+   },
+   "reason": "三月是入住時間；不加原文沒有的「我們」"
+  },
+  {
+   "word": "Wohnungsmarkt",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Die Preise auf dem Wohnungsmarkt sind sehr hoch.",
+    "zh": "房屋市場的價格非常高。",
+    "m": 1,
+    "form": [
+     "Wohnungsmarkt"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Preis",
+      "f": [
+       "Preise"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "sind"
+      ]
+     },
+     {
+      "w": "sehr",
+      "f": [
+       "sehr"
+      ]
+     },
+     {
+      "w": "hoch",
+      "f": [
+       "hoch"
+      ]
+     }
+    ]
+   },
+   "reason": "市場本身不會貴；改說市場上的價格"
+  },
+  {
+   "word": "Wendung",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Mit der neuen Stelle nahm sein Leben eine Wendung zum Besseren.",
+    "zh": "有了這份新工作，他的人生出現了好的轉變。",
+    "m": 2,
+    "form": [
+     "Wendung"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "neu",
+      "f": [
+       "neuen"
+      ]
+     },
+     {
+      "w": "Stelle",
+      "f": [
+       "Stelle"
+      ]
+     },
+     {
+      "w": "nehmen",
+      "f": [
+       "nahm"
+      ]
+     },
+     {
+      "w": "Leben",
+      "f": [
+       "Leben"
+      ]
+     },
+     {
+      "w": "gut",
+      "f": [
+       "Besseren"
+      ]
+     }
+    ]
+   },
+   "reason": "採 B 的德文，中文用義項 2「轉變」"
+  },
+  {
+   "word": "Wetterassoziation",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Meine Wetterassoziation für den Sommer ist strahlender Sonnenschein.",
+    "zh": "我對夏天的天氣聯想是燦爛的陽光。",
+    "m": 1,
+    "form": [
+     "Wetterassoziation"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Sommer",
+      "f": [
+       "Sommer"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "ist"
+      ]
+     },
+     {
+      "w": "strahlend",
+      "f": [
+       "strahlender"
+      ]
+     },
+     {
+      "w": "Sonnenschein",
+      "f": [
+       "Sonnenschein"
+      ]
+     }
+    ]
+   },
+   "reason": "採 B 的德文，中文保留「天氣聯想」"
+  },
+  {
+   "word": "wirklich",
+   "path": "senses[1].examples[0]",
+   "value": {
+    "de": "Der Film zeigt das wirkliche Leben.",
+    "zh": "這部電影呈現真實的生活。",
+    "m": 1,
+    "form": [
+     "wirkliche"
+    ],
+    "len": "短",
+    "lemmas": [
+     {
+      "w": "Film",
+      "f": [
+       "Film"
+      ]
+     },
+     {
+      "w": "zeigen",
+      "f": [
+       "zeigt"
+      ]
+     },
+     {
+      "w": "Leben",
+      "f": [
+       "Leben"
+      ]
+     }
+    ]
+   },
+   "reason": "das wirkliche Leben 是自然搭配，義項 1「真實的」"
+  },
+  {
+   "word": "wirklich",
+   "path": "senses[1].examples[1]",
+   "value": {
+    "de": "Die wirklichen Kosten sind leider viel höher.",
+    "zh": "可惜實際的費用高很多。",
+    "m": 2,
+    "form": [
+     "wirklichen"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Kosten",
+      "f": [
+       "Kosten"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "sind"
+      ]
+     },
+     {
+      "w": "leider",
+      "f": [
+       "leider"
+      ]
+     },
+     {
+      "w": "viel",
+      "f": [
+       "viel"
+      ]
+     },
+     {
+      "w": "hoch",
+      "f": [
+       "höher"
+      ]
+     }
+    ]
+   },
+   "reason": "「可惜」放在主詞後面不自然，移到句首"
+  },
+  {
+   "word": "wirklich",
+   "path": "senses[1].examples[3]",
+   "value": {
+    "de": "Auf den Fotos sieht man den wirklichen Zustand der Wohnung nicht.",
+    "zh": "照片看不出這間公寓真實的狀況。",
+    "m": 1,
+    "form": [
+     "wirklichen"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Foto",
+      "f": [
+       "Fotos"
+      ]
+     },
+     {
+      "w": "sehen",
+      "f": [
+       "sieht"
+      ]
+     },
+     {
+      "w": "Zustand",
+      "f": [
+       "Zustand"
+      ]
+     },
+     {
+      "w": "Wohnung",
+      "f": [
+       "Wohnung"
+      ]
+     }
+    ]
+   },
+   "reason": "採 B 的德文；中文用義項 1「真實的」"
+  },
+  {
+   "word": "zählen",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Die Kassiererin zählt das Geld am Abend noch einmal.",
+    "zh": "收銀員晚上把錢再算一次。",
+    "m": 2,
+    "form": [
+     "zählt"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Kassiererin",
+      "f": [
+       "Kassiererin"
+      ]
+     },
+     {
+      "w": "Geld",
+      "f": [
+       "Geld"
+      ]
+     },
+     {
+      "w": "Abend",
+      "f": [
+       "Abend"
+      ]
+     },
+     {
+      "w": "noch",
+      "f": [
+       "noch"
+      ]
+     },
+     {
+      "w": "einmal",
+      "f": [
+       "einmal"
+      ]
+     }
+    ]
+   },
+   "reason": "「計算一次錢」不順；「算」是計算，搭配自然"
+  },
+  {
+   "word": "zählen",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Das Tor zählt nicht, der Spieler stand im Abseits.",
+    "zh": "這個進球不算數，那名球員越位了。",
+    "m": 3,
+    "form": [
+     "zählt"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Tor",
+      "f": [
+       "Tor"
+      ]
+     },
+     {
+      "w": "Spieler",
+      "f": [
+       "Spieler"
+      ]
+     },
+     {
+      "w": "stehen",
+      "f": [
+       "stand"
+      ]
+     },
+     {
+      "w": "Abseits",
+      "f": [
+       "Abseits"
+      ]
+     }
+    ]
+   },
+   "reason": "Tor 是進球；保留義項 3「算數」"
+  },
+  {
+   "word": "zerschneiden",
+   "path": "senses[0].examples[0]",
+   "value": {
+    "de": "Zerschneide bitte das Seil!",
+    "zh": "請把繩子切開！",
+    "m": 1,
+    "form": [
+     "Zerschneide"
+    ],
+    "len": "短",
+    "lemmas": [
+     {
+      "w": "Seil",
+      "f": [
+       "Seil"
+      ]
+     }
+    ]
+   },
+   "reason": "蛋糕分塊通常用 schneiden；改成繩子"
+  },
+  {
+   "word": "zerschneiden",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Kannst du das Klebeband am Paket zerschneiden?",
+    "zh": "你可以把包裹上的膠帶切開嗎？",
+    "m": 1,
+    "form": [
+     "zerschneiden"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "können",
+      "f": [
+       "Kannst"
+      ]
+     },
+     {
+      "w": "Klebeband",
+      "f": [
+       "Klebeband"
+      ]
+     },
+     {
+      "w": "Paket",
+      "f": [
+       "Paket"
+      ]
+     }
+    ]
+   },
+   "reason": "披薩分片通常用 schneiden；改成膠帶，中文對應「切開」"
+  },
+  {
+   "word": "Zimmergröße",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Bei dieser Zimmergröße passen nur ein Bett und ein Schreibtisch hinein.",
+    "zh": "以這樣的房間大小，只放得下一張床和一張書桌。",
+    "m": 1,
+    "form": [
+     "Zimmergröße"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "passen",
+      "f": [
+       "passen"
+      ]
+     },
+     {
+      "w": "nur",
+      "f": [
+       "nur"
+      ]
+     },
+     {
+      "w": "Bett",
+      "f": [
+       "Bett"
+      ]
+     },
+     {
+      "w": "Schreibtisch",
+      "f": [
+       "Schreibtisch"
+      ]
+     },
+     {
+      "w": "hinein",
+      "f": [
+       "hinein"
+      ]
+     }
+    ]
+   },
+   "reason": "「這種房間大小只放得下」主語不順；保留「房間大小」"
+  },
+  {
+   "word": "zurückkommen",
+   "path": "senses[1].examples[0]",
+   "value": {
+    "de": "Ich komme darauf zurück.",
+    "zh": "我會重提這件事。",
+    "m": 1,
+    "form": [
+     "komme",
+     "zurück"
+    ],
+    "len": "短",
+    "lemmas": []
+   },
+   "reason": "去掉「再重提」的重複"
+  },
+  {
+   "word": "zurückkommen",
+   "path": "senses[1].examples[1]",
+   "value": {
+    "de": "Darf ich noch einmal auf Ihre Frage zurückkommen?",
+    "zh": "我可以重提一下您的問題嗎？",
+    "m": 1,
+    "form": [
+     "zurückkommen"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "dürfen",
+      "f": [
+       "Darf"
+      ]
+     },
+     {
+      "w": "noch",
+      "f": [
+       "noch"
+      ]
+     },
+     {
+      "w": "einmal",
+      "f": [
+       "einmal"
+      ]
+     },
+     {
+      "w": "Frage",
+      "f": [
+       "Frage"
+      ]
+     }
+    ]
+   },
+   "reason": "去掉「再重提」的重複"
+  },
+  {
+   "word": "zurückkommen",
+   "path": "senses[1].examples[2]",
+   "value": {
+    "de": "Wir kommen morgen auf dieses Thema zurück.",
+    "zh": "我們明天會重提這個話題。",
+    "m": 1,
+    "form": [
+     "kommen",
+     "zurück"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "morgen",
+      "f": [
+       "morgen"
+      ]
+     },
+     {
+      "w": "Thema",
+      "f": [
+       "Thema"
+      ]
+     }
+    ]
+   },
+   "reason": "去掉「再重提」的重複"
+  },
+  {
+   "word": "zusagen",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Die Firma sagt mir die Stelle endlich zu.",
+    "zh": "公司終於應允讓我擔任這個職位了。",
+    "m": 2,
+    "form": [
+     "sagt",
+     "zu"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Firma",
+      "f": [
+       "Firma"
+      ]
+     },
+     {
+      "w": "Stelle",
+      "f": [
+       "Stelle"
+      ]
+     },
+     {
+      "w": "endlich",
+      "f": [
+       "endlich"
+      ]
+     }
+    ]
+   },
+   "reason": "「應允給我這個職位」生硬；保留義項 2「應允」"
+  },
+  {
+   "word": "zusammenarbeiten",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Möchtest du bei diesem Projekt mit mir zusammenarbeiten?",
+    "zh": "你想跟我合作做這個計畫嗎？",
+    "m": 1,
+    "form": [
+     "zusammenarbeiten"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "möchten",
+      "f": [
+       "Möchtest"
+      ]
+     },
+     {
+      "w": "Projekt",
+      "f": [
+       "Projekt"
+      ]
+     }
+    ]
+   },
+   "reason": "去掉「一起合作」的重複，möchten 保留"
+  },
+  {
+   "word": "Zustand",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Nach dem langen Winter ist der Garten in einem schlechten Zustand.",
+    "zh": "經過漫長的冬天，花園處於很差的狀態。",
+    "m": 1,
+    "form": [
+     "Zustand"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "lang",
+      "f": [
+       "langen"
+      ]
+     },
+     {
+      "w": "Winter",
+      "f": [
+       "Winter"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "ist"
+      ]
+     },
+     {
+      "w": "Garten",
+      "f": [
+       "Garten"
+      ]
+     },
+     {
+      "w": "schlecht",
+      "f": [
+       "schlechten"
+      ]
+     }
+    ]
+   },
+   "reason": "in einem müden Zustand 不自然；改成另一個情境，義項 1「狀態」"
+  },
+  {
+   "word": "zuwerfen",
+   "path": "senses[1].examples[3]",
+   "value": {
+    "de": "Nach dem Streit wirft Lisa die Tür von ihrem Zimmer laut zu.",
+    "zh": "吵架之後，莉莎砰的一聲用力關上房門。",
+    "m": 1,
+    "form": [
+     "wirft",
+     "zu"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Streit",
+      "f": [
+       "Streit"
+      ]
+     },
+     {
+      "w": "Tür",
+      "f": [
+       "Tür"
+      ]
+     },
+     {
+      "w": "Zimmer",
+      "f": [
+       "Zimmer"
+      ]
+     },
+     {
+      "w": "laut",
+      "f": [
+       "laut"
+      ]
+     }
+    ]
+   },
+   "reason": "採 B 的人名與「房門」，保留義項的「用力」"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": []
+}
