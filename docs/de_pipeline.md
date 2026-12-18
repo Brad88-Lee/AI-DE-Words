@@ -784,20 +784,29 @@ python3 -I -m unittest tests.test_de_finalize
 2. `gov` 不標直接受詞（不寫單獨的「`+ Akk`」）；`als` 的用法寫進 `note`。已生成的資料不回頭改。
 3. 形態相同、只有意思不同而拆開的義項：資料不改，進 App 時在顯示層合併成一張卡、意思分行列出。
 
-## 第 ⑥ 段：例句管線（輪次前綴 E；建置中，還不能開跑）
+## 第 ⑥ 段：例句管線（輪次前綴 E；試跑批 2026-12-18 做完，正式批照級別分三批）
 
 規格：D0206＋D0208 第三節（衝突以 D0208 為準）＋D0211、D0213、D0215、D0218 的處理（第 3b 段另加 D0218 第二節第 1 題）。和單字管線共用同一個總管、同一份 `state.json`、同一套 PR 收件、時鐘、看門狗，照輪次的字母分流（W、T 是單字；E 是例句）。
 
 | 檔 | 內容 | 狀態 |
 |---|---|---|
 | `scripts/de_check_example.py`、`scripts/de_check_rules_example.json` | 例句的 D 檢查（A／P／F）、輪次檔的核對 | 第 1 步（#466） |
-| `scripts/de_example_src.py`、`scripts/de_example_chunk.py` | 來源版本、義項指紋、槽位清冊；切試跑三輪（`E9001`～`E9003`） | 第 2 步（#467） |
+| `scripts/de_example_src.py`、`scripts/de_example_chunk.py` | 來源版本、義項指紋、槽位清冊；切試跑三輪（`E9001`～`E9003`）、切正式批 | 第 2 步（#467）、正式批 |
 | `scripts/de_example_report.py` | 例句的回報檔檢查（多一個 `BATCH`；沒有單字管線 A 的結構化區塊） | 第 3a 段 |
 | `scripts/de_steward.py` 的 `switch-batch`、E 的 A 收件 | 換批、E 的 A | 第 3a 段 |
 | `scripts/de_example_issue.py`；`de_steward.py` 的 E 的 B、C 收件 | B 檔驗證、P 與 P_check、C 的決定檔與 F；F 收下時記結果與統計（`metrics/de_example_rounds.csv`） | 第 3b 段 |
-| `prompts/de_prompt_{A,B,C}_example.md`、`CLAUDE.md`、`AGENTS.md` 的分流 | | 第 4 步（還沒做） |
+| `prompts/de_prompt_{A,B,C}_example.md`、`CLAUDE.md`、`AGENTS.md` 的分流 | 三份例句 prompt | 第 4 步（#470）、正式批小改 |
 
-**換批（`switch-batch`）**：手動表單選 `switch-batch`、`batch` 填批次名（例如 `trial1`）。條件：`state.json` 是單字管線做完的 `W…`／`done`（第一批只能從這裡換）、B1 不在進行中、三份例句的 prompt 都在 `main`、這一批要寫的檔都還不存在、**沒有開著的交付 PR**（`de_event` 先用 `de_gh.py delivery-prs` 查開著、目標是 `main`、改到交付檔的 PR，草稿也算；查不到也不換）。任何一項不成立就結束碼 2、什麼都不寫。總管用換批前檢出的 `main` 的 HEAD 當來源提交，跑 `de_example_chunk.py trial --source-commit`，再 `--verify` 重切比一次，把三個輪次檔與清冊（`word/manifest_<批次>.json`）寫進 `word/`；`state.json` 換成這一批的第一輪、`A`、`stopped`，並記 `batch`（批次名、輪次、清冊的 sha256、來源提交、Python 版本、切輪與規則版本、換批前的狀態、已結束的批次名、各輪結果、每次交付的紀錄）。之後用 `continue` 開跑（還沒派過工之前不能 `redo`）。批次的輪次照清冊的順序換，終點固定是最後一輪（`continue --last-round` 不能縮短或延長）。合併與換批前仍照「開 PR 與合併的時機」查有沒有執行中或排隊的總管。目前只做試跑批；試跑做完要切正式批（`E0001` 起）時，程式會拒絕，等正式批的切法寫好。
+**換批（`switch-batch`）**：手動表單選 `switch-batch`、`batch` 填批次名（例如 `trial1`）。條件：`state.json` 是 `done`（第一批只能從單字管線做完的 `W…`／`done` 換）、B1 不在進行中、三份例句的 prompt 都在 `main`、這一批要寫的檔都還不存在、**沒有開著的交付 PR**（`de_event` 先用 `de_gh.py delivery-prs` 查開著、目標是 `main`、改到交付檔的 PR，草稿也算；查不到也不換）。任何一項不成立就結束碼 2、什麼都不寫。總管用換批前檢出的 `main` 的 HEAD 當來源提交，跑 `de_example_chunk.py trial --source-commit`，再 `--verify` 重切比一次，把三個輪次檔與清冊（`word/manifest_<批次>.json`）寫進 `word/`；`state.json` 換成這一批的第一輪、`A`、`stopped`，並記 `batch`（批次名、輪次、清冊的 sha256、來源提交、Python 版本、切輪與規則版本、換批前的狀態、已結束的批次名、各輪結果、每次交付的紀錄）。之後用 `continue` 開跑（還沒派過工之前不能 `redo`）。批次的輪次照清冊的順序換，終點固定是最後一輪（`continue --last-round` 不能縮短或延長）。合併與換批前仍照「開 PR 與合併的時機」查有沒有執行中或排隊的總管。
+
+**正式批**：順序由程式固定，`batch` 只能填下一批的名字——試跑批 → `formal-A1` → `formal-A2` → `formal-B1`，填別的會拒絕。和試跑批不同的地方：
+- 切法：`de_example_chunk.py formal --prior <已收的 F 清單>`。一個級別一批，照成品的順序，每輪最多 100 字、平均分（不留小尾巴）；輪號三批連號（`E0001` 起，不用 `E9xxx`）。清單由總管從 `state.json` 與上一批的清冊產生。
+- 試跑的句子佔槽：換批時用現在的規則重跑試跑每一份 F 的 D 檢查（ERROR 要是 0），義項要和現在的成品逐欄相同；有一項不過就不換批。採用的槽列在清冊的 `adopted`，要生的列在 `slots`，合起來剛好是這個級別的全部義項（派工與收件時也重算）。改 `de_check_rules_example.json` 的版本會讓試跑的輪次檔不能重驗，要先想好怎麼遷移。
+- 舊批的 F：清冊的 `prior` 固定每一份已收 F 的 sha256；派工與收件前都核對，`word/` 裡有不認得的 F 也停止（`inconsistent`）。
+- 上一批的紀錄（各輪結果、每次交付）存成 `metrics/de_example_batch_<批次>.json`，之後 `state.json` 的 `batch` 換成新的一批。
+- 到上限：照一般規則短暫停 6 小時、多給一次，再失敗就停止等人；不會記 `failed` 跳過。所以正式批 `done` 表示每一輪都是 `ok`。
+- 做完會開「批次結束：等人決定」的通知。要不要往下由人決定（書中例句比對與獨立抽查都在不公開的環境做）。
+- 批次進行中沒有「人工暫停」的動作：要停就在畫面上暫停 `DE-A`（或 Codex 的排程），處理完再打開、用 `continue`。
 
 **上游核對**：E 的輪次在派工前（`continue`、`redo`、換輪）與收件時（任何會扣次數的判斷之前，包括缺輸出檔、缺回報檔）都先核對：清冊的原始位元組和換批時固定的 sha256 相同；這一批應有與不應有的檔（前面的輪次有 F 若且唯若結果是 ok、目前這一輪只有目前階段之前的產物、後面的輪次什麼都沒有）；`de_check_example.py round`（輪次檔的 kind 與身分、成品、索引、清冊、來源提交、規則版本、已收的 F）。對不上 → 停止（`inconsistent`；工具或環境出錯是 `tool_error`），PR 留著、不算 A 的次數。
 
@@ -809,11 +818,11 @@ python3 -I -m unittest tests.test_de_finalize
 
 **E 的上游核對（D0221）**：每個階段收下時，總管把產物的 sha256 記在 `round_ctx.<階段>.files`；之後的派工（`continue`、時鐘恢復、逾時重派、第 2 類之後的重新喚醒、換輪）與收件（任何會扣次數的判斷之前）都逐檔核對（應有的檔要剛好是那幾個：A 三個、B 五個），C 的重新派工與收件再加 `de_example_issue.py pverify`（重算 P、P_check 的 JSON 與 Markdown，逐位元組比）；B 通過、同一次事件直接派 C 時，P 是剛產生、寫入時逐檔核對 sha256 的，不另跑。state 的批次輪次要和清冊逐輪相同；`ok` 的結果一定有 F 的 sha256。對不上 → 停止、PR 留著、不扣次數（`continue` 時上游仍不對也不會丟掉留著的 PR）。這一次（attempt）還沒派工的交付（暫停中換輪、暫停中失敗之後）→ 只關 PR。B、C 的錯誤 path 標出是哪一處，不同的錯不同簽章。`batch.results` 的 `deliveries` 在 ok 與 failed 都是 `{A,B,C}`。
 
-**例句的 prompt 與分流（第 4 步）**：`prompts/de_prompt_A_example.md`（A：句數、長度、意思、目標字與 `form`、德文、中文、`lemmas`、自檢命令）、`de_prompt_B_example.md`（B：逐句審、10 類、座標照原 A、`a_sha256`、自檢 `b` 與 `p`）、`de_prompt_C_example.md`（C：apply／skip、`extra`、照 F 的實際檢查回應 WARN、自檢 `c` 與 F 的 D 檢查）。`CLAUDE.md`、`AGENTS.md` 照 `round` 的前綴分流：`E` 用這三份，`W`、`T` 照舊。三份的範例由 `tests/test_de_prompts_example.py` 從輪次檔一路跑到 F（同 `test_de_prompts.py` 的做法）。三份 prompt 在 `main` 上之後，`switch-batch` 才能換到試跑批。
+**例句的 prompt 與分流（第 4 步）**：`prompts/de_prompt_A_example.md`（A：句數、長度、意思、目標字與 `form`、德文、中文、`lemmas`、自檢命令）、`de_prompt_B_example.md`（B：逐句審、10 類、座標照原 A、`a_sha256`、自檢 `b` 與 `p`）、`de_prompt_C_example.md`（C：apply／skip、`extra`、照 F 的實際檢查回應 WARN、自檢 `c` 與 F 的 D 檢查）。`CLAUDE.md`、`AGENTS.md` 照 `round` 的前綴分流：`E` 用這三份，`W`、`T` 照舊。三份的範例由 `tests/test_de_prompts_example.py` 從輪次檔一路跑到 F（同 `test_de_prompts.py` 的做法）。三份 prompt 在 `main` 上之後，`switch-batch` 才能換批。
 
 **晚到的交付**：PR 的每個交付檔各自是「別的管線或別批」（字母不同，或 E 但不在這一批）或「已經過去的輪次或階段」，全部都是 → 只關 PR、不計數、不重新喚醒。夾了這一次的檔、還沒到的輪次或階段、白名單以外的路徑，照一般規則（第 2 類）。回報檔的 `BATCH` 是已知的舊批 → 只關；不認得的批次名（打錯字）→ 第 2 類。
 
-**單字管線不受影響**：單字的檢查程式只讀 `word/` 裡的 `W####.json`、`T####.json`（`de_check_word.py` 的 `ROUND_FILE`），E 的輪次檔與清冊不會進單字的 given 索引與 `P_CHECK_ID`；`state.json` 沒有批次時不寫 `batch` 這個鍵（和以前逐位元相同）。測試：`tests/test_de_example_steward.py`（`WordRegression` 一項比對加入 E 檔前後的 given 索引）。
+**單字管線不受影響**：單字的檢查程式只讀 `word/` 裡的 `W####.json`、`T####.json`（`de_check_word.py` 的 `ROUND_FILE`），E 的輪次檔與清冊不會進單字的 given 索引與 `P_CHECK_ID`；`state.json` 沒有批次時不寫 `batch` 這個鍵（和以前逐位元相同）。測試：`tests/test_de_example_steward.py`（`WordRegression` 一項比對加入 E 檔前後的 given 索引）。正式批的切輪、換批順序、佔槽與舊批核對在 `tests/test_de_example_formal.py`。
 
 ## 這一版沒有的（A5）
 

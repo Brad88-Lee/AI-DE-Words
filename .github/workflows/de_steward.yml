@@ -67,7 +67,7 @@ on:
         required: false
         default: false
       batch:
-        description: switch-batch 用：批次名（例如 trial1）
+        description: switch-batch 用：批次名（試跑批例如 trial1；正式批依序是 formal-A1、formal-A2、formal-B1）
         type: string
         required: false
         default: ''

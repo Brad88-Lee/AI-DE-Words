@@ -4,7 +4,7 @@
 執行（在 repo 根目錄）：python3 -I -m unittest discover -s tests -p "test_de_prompts_example.py" -v
 
 prompt 裡的範例前面有一行 `<!-- example: 名稱 -->`，緊接著一個程式碼圍欄（同 test_de_prompts.py）。測試用範例的假輪次 E9901
-（aufstehen、Zeit 兩個字；輪次檔的外層欄位借用 switch-batch 切出來的 E9001）從頭跑一遍，每一步都用命令列：
+（fernsehen、Sache 兩個字；輪次檔的外層欄位借用 switch-batch 切出來的 E9001）從頭跑一遍，每一步都用命令列：
   A 的範例輸出 → D 檢查 PASS、沒有 WARN；A 的回報檔範例通過。
   B 的範例輸入（A 故意寫錯兩處）→ D 檢查 PASS → B 檔（填入算出來的 a_sha256）通過 → P：兩筆都 applied、沒有要回應的 WARN。
   C 的範例決定檔（填入算出來的 p_check_id）→ 通過；F 的 D 檢查 PASS，而且 F 等於 A 的範例輸出。B、C 的回報檔範例通過。
@@ -85,11 +85,12 @@ class Chain(unittest.TestCase):
         self.assertTrue(rep["ok"], rep["errors"])
         return p
 
-    def test_example_words_not_in_trial(self):
-        """範例的字不在試跑批裡（A 照抄範例句也不會變成試跑的交付）；範例的 fp 是成品算出來的真指紋。"""
+    def test_example_words_are_adopted(self):
+        """範例的字是試跑已經採用的字：正式批不會再生，A 照抄範例句也不會變成交付（D0232；原本是避開試跑批）。
+        範例的 fp 是成品算出來的真指紋。"""
         trial = {w["word"] for r in ("E9001", "E9002", "E9003") for w in self.env.round_json(r)["words"]}
         words = json.loads(EX["e_round_words"])
-        self.assertFalse({w["word"] for w in words} & trial)
+        self.assertLessEqual({w["word"] for w in words}, trial)
         fin = {e["word"]: e for e in json.loads(read(os.path.join(ROOT, "final", "de_final.json")))}
         for w in words:
             for s in w["senses"]:

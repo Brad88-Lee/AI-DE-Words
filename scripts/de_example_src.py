@@ -14,8 +14,11 @@
   （含 note、parts 等所有欄位；zh 保留順序；缺欄位和 null 不同）。canon＝鍵排序、不轉義非 ASCII、無空白的 JSON。
   義項用 (word, i) 對應（i＝在成品 senses 裡的位置，0 起算），再比指紋；程式不猜位置（R05）。
 - 輪次檔的義項：i、n、fp，再照成品的鍵順序抄義項的欄位（不抄 parts、parts_form：D0206 2-1）。
-- 槽位清冊（manifest）：每個 (word, i) 一筆：級別、seq、輪次、句數 n、fp、採用的來源（adopted，試跑後才填）。
+- 槽位清冊（manifest）：每個 (word, i) 一筆：級別、seq、輪次、句數 n、fp、adopted（一律 null，見下一條）。
   輪次檔記 slots_sha256＝canon(清冊的 slots) 的 sha256；清冊記每個輪次檔的 sha256，所以兩邊不互相引用。
+- 正式批的清冊（mode formal，一個級別一批；D0232）另外有：level、prior（換批時已經收下的每一份 F：輪次、批次、sha256）、
+  adopted（這個級別採用試跑句子的槽：字、義項、級別、seq、n、fp、來源輪次）。slots 是這一批要生的，adopted 是不用生的，
+  兩邊不重疊、合起來剛好是這個級別的全部義項（R07：每個槽恰好一個有效來源）。試跑的清冊不改（sha256 已固定）。
 """
 import hashlib
 import json
@@ -54,7 +57,11 @@ QUOTA_RULE = "字數的三分之一，餘數照 A1、A2、B1 的順序補"      
 CLASS_SCOPES = ("round", "total")
 GENDERS = ("m", "f", "n")
 MODES = ("full",)                  # 輪次檔的模式：目前只有完整輪（每個字的全部義項）；補句輪之後另加（D0211 第二節）
-BATCH_MODES = ("trial",)           # 清冊的模式：目前只有試跑；正式批（formal）等試跑後再加
+BATCH_MODES = ("trial", "formal")   # 清冊的模式：試跑、正式批（一個級別一批；D0232）
+FORMAL_ROUND = re.compile(r"E[0-8][0-9]{3}")     # 正式的輪號（E0001～，三批連號）；E9xxx 留給試跑
+FORMAL_BATCH = {f"formal-{lv}": lv for lv in CEFR}     # 正式批的批次名固定，順序就是開跑的順序
+FORMAL_MAX_WORDS = 100              # 正式批每輪最多幾字（使用者 2026-12-18）；平均分，不留小尾巴
+SPLIT_RULE = "每輪最多 max_words 字，輪數取最少，字數平均分（多的放前面的輪）"     # selection.split（固定說明）
 
 Fatal = W.Fatal
 
@@ -248,10 +255,27 @@ def check_versions(obj, where, norm_version, rules_version=None):
 
 
 SLOT_KEYS = ("word", "i", "level", "seq", "round", "n", "fp", "adopted")
+ADOPTED_KEYS = ("word", "i", "level", "seq", "round", "n", "fp")
+PRIOR_KEYS = ("round", "batch_id", "f_sha256")
+MANIFEST_KEYS = {
+    "trial": ("schema_version", "kind", "batch_id", "mode", "chunker", "rules_version", "norm_version", "fp_version",
+              "source", "seed", "selection", "rounds", "slots_sha256", "slots"),
+    "formal": ("schema_version", "kind", "batch_id", "mode", "chunker", "rules_version", "norm_version", "fp_version",
+               "source", "level", "selection", "prior", "rounds", "slots_sha256", "adopted", "slots")}
+FORMAL_SELECTION_KEYS = ("max_words", "split", "order", "sizes", "total")
+
+
+def even_sizes(n, limit):
+    """n 個字平均分成最少的輪數，每輪不超過 limit：回傳每輪的字數（多的放前面）。"""
+    k = -(-n // limit)
+    base, rest = divmod(n, k) if k else (0, 0)
+    return [base + (1 if j < rest else 0) for j in range(k)]
 
 
 def check_manifest(m, norm_version, rules_version=None, require_commit=False):
     """清冊的格式（不比來源）。回傳 m。
+    正式批（mode formal）多出來的 level、prior、adopted 與每輪字數在 _check_formal 驗；涵蓋（合起來是這個級別的全部義項）
+    要有成品才算得出來，在 check_coverage 驗。
     試跑批（mode trial）的輪號要是 E9xxx；selection 的 sizes、quotas 要和 slots 重算的一致；slots 要照 rounds 的順序、
     同一輪裡照「級別 A1→A2→B1、同級別照 seq」排（D0213 R04）。風險類的涵蓋要有成品才算得出來，由 trial --verify 重切核對，
     切批時再固定整份清冊的 sha256（第 3 步）。require_commit：進批用，source.commit 不能是 null（D0213 R02）。"""
@@ -260,22 +284,25 @@ def check_manifest(m, norm_version, rules_version=None, require_commit=False):
     if not isinstance(m, dict):
         bad("最外層不是物件")
     check_encodable(m, "清冊")
-    keys = ("schema_version", "kind", "batch_id", "mode", "chunker", "rules_version", "norm_version", "fp_version",
-            "source", "seed", "selection", "rounds", "slots_sha256", "slots")
+    if not isinstance(m.get("mode"), str) or m["mode"] not in BATCH_MODES:
+        bad(f"mode 要是 {'、'.join(BATCH_MODES)} 之一")
+    formal = m["mode"] == "formal"
+    keys = MANIFEST_KEYS[m["mode"]]
     if set(m) != set(keys):
         bad("鍵要剛好是 " + "、".join(keys))
     if m["kind"] != "example_manifest":
         bad("kind 要是 example_manifest")
-    if m["mode"] not in BATCH_MODES:
-        bad(f"mode 要是 {'、'.join(BATCH_MODES)} 之一")
     check_versions(m, "清冊", norm_version, rules_version)
     if require_commit and m["source"]["commit"] is None:
         bad("source.commit 是 null：這份是本機預覽，不能進批（切批時要給 --source-commit，D0213 R02）")
-    if not _int(m["seed"]):
+    if formal != (m["batch_id"] in FORMAL_BATCH):
+        bad(f"批次名和 mode 不合：正式批剛好是 {'、'.join(FORMAL_BATCH)}，試跑批不能用這些名字（{m['batch_id']}、{m['mode']}）")
+    if not formal and not _int(m["seed"]):
         bad("seed 要是整數")
     sel = m["selection"]
-    if not isinstance(sel, dict) or set(sel) != set(SELECTION_KEYS):
-        bad("selection 的鍵要剛好是 " + "、".join(SELECTION_KEYS))
+    sel_keys = FORMAL_SELECTION_KEYS if formal else SELECTION_KEYS
+    if not isinstance(sel, dict) or set(sel) != set(sel_keys):
+        bad("selection 的鍵要剛好是 " + "、".join(sel_keys))
     rounds = m["rounds"]
     if not isinstance(rounds, list) or not rounds:
         bad("rounds 要是非空陣列")
@@ -287,6 +314,8 @@ def check_manifest(m, norm_version, rules_version=None, require_commit=False):
             bad(f"rounds 的 round 或 file_sha256 不對：{r.get('round')!r}")
         if m["mode"] == "trial" and not TRIAL_ROUND.fullmatch(r["round"]):
             bad(f"試跑批的輪號要是 E9 開頭（E9001～）：{r['round']}（正式輪號不能掛在試跑批，D0213 R04）")
+        if formal and not FORMAL_ROUND.fullmatch(r["round"]):
+            bad(f"正式批的輪號要是 E0001～E8999：{r['round']}")
         if not all(_int(r[k]) and r[k] >= 1 for k in ("words", "senses", "sentences")):
             bad(f"{r['round']} 的 words、senses、sentences 要是正整數")
         names.append(r["round"])
@@ -306,7 +335,7 @@ def check_manifest(m, norm_version, rules_version=None, require_commit=False):
         if s["level"] not in CEFR or s["round"] not in names or not _hex(s["fp"], HEX64):
             bad(f"slots 的 level、round 或 fp 不對：{s['word']}")
         if s["adopted"] is not None:
-            bad(f"slots 的 adopted 目前只能是 null（採用在試跑後才填）：{s['word']}")
+            bad(f"slots 的 adopted 只能是 null（採用的槽另外列在正式批清冊的 adopted）：{s['word']}")
         if (s["word"], s["i"]) in seen:
             bad(f"slots 的 (word, i) 重複：{s['word']} {s['i']}（每個槽恰好一個來源，R07）")
         seen.add((s["word"], s["i"]))
@@ -320,6 +349,9 @@ def check_manifest(m, norm_version, rules_version=None, require_commit=False):
     want = sorted(slots, key=lambda s: (names.index(s["round"]), CEFR.index(s["level"]), s["seq"], s["i"]))
     if want != slots:
         bad("slots 的順序要照 rounds 的順序、同一輪照「級別 A1→A2→B1、同級別照 seq、同字照 i」")
+    if formal:
+        _check_formal(m, names, bad)
+        return m
     # selection 的 sizes、quotas 和 slots 重算的要一致（seed、coverage 靠重切核對）
     if not isinstance(sel["sizes"], dict) or list(sel["sizes"]) != names or not isinstance(sel["quotas"], dict) \
             or list(sel["quotas"]) != names or not isinstance(sel["coverage"], dict) or list(sel["coverage"]) != names:
@@ -335,6 +367,82 @@ def check_manifest(m, norm_version, rules_version=None, require_commit=False):
         if sel["quotas"][rid] != lv:
             bad(f"selection.quotas.{rid} 是 {sel['quotas'][rid]!r}，slots 算出 {lv}")
     return m
+
+
+def _check_formal(m, names, bad):
+    """正式批清冊多出來的部分（不比來源）：級別、連號、每輪字數、已收的 F（prior）、採用的槽（adopted）。"""
+    lv, sel, slots = m["level"], m["selection"], m["slots"]
+    if lv != FORMAL_BATCH[m["batch_id"]]:
+        bad(f"level 是 {lv!r}，批次 {m['batch_id']} 應該是 {FORMAL_BATCH[m['batch_id']]}")
+    nums = [int(r[1:]) for r in names]
+    if nums[0] < 1 or nums != list(range(nums[0], nums[0] + len(nums))):
+        bad("正式批的輪號要從 E0001 以後連號")
+    if any(s["level"] != lv for s in slots):
+        bad(f"slots 有不是 {lv} 的字")
+    prior = m["prior"]
+    if not isinstance(prior, list) or not prior:
+        bad("prior 要是非空陣列（換批時已經收下的 F）")
+    seen = []
+    for p in prior:
+        if not isinstance(p, dict) or tuple(p) != PRIOR_KEYS:
+            bad("prior 的每筆鍵要依序是 " + "、".join(PRIOR_KEYS))
+        if not isinstance(p["round"], str) or not ROUND_NAME.fullmatch(p["round"]) or not _hex(p["f_sha256"], HEX64) \
+                or not isinstance(p["batch_id"], str) or not BATCH_ID.fullmatch(p["batch_id"]):
+            bad(f"prior 的 round、batch_id 或 f_sha256 不對：{p.get('round')!r}")
+        if (TRIAL_ROUND.fullmatch(p["round"]) is None) != (p["batch_id"] in FORMAL_BATCH):
+            bad(f"prior 的輪號和批次不合：{p['round']}、{p['batch_id']}")
+        seen.append(p["round"])
+    if seen != sorted(set(seen)) or set(seen) & set(names):
+        bad("prior 要照輪號排、不重複，也不能是這一批的輪次")
+    done = [FORMAL_BATCH[p["batch_id"]] for p in prior if p["batch_id"] in FORMAL_BATCH]
+    if set(done) != set(CEFR[:CEFR.index(lv)]):
+        bad(f"prior 的正式批要剛好是 {lv} 之前的級別（照 {'→'.join(CEFR)} 的順序做）")
+    last = max([int(r[1:]) for r in seen if not TRIAL_ROUND.fullmatch(r)], default=0)
+    if nums[0] != last + 1:
+        bad(f"第一輪要接在已收的正式輪之後（E{last + 1:04d}），寫的是 {names[0]}")
+    ad = m["adopted"]
+    if not isinstance(ad, list):
+        bad("adopted 要是陣列")
+    trial = {r for r in seen if TRIAL_ROUND.fullmatch(r)}
+    mine, idx = {s["word"] for s in slots}, {}
+    for a in ad:
+        if not isinstance(a, dict) or tuple(a) != ADOPTED_KEYS:
+            bad("adopted 的每筆鍵要依序是 " + "、".join(ADOPTED_KEYS))
+        if not isinstance(a["word"], str) or not a["word"] or not all(_int(a[k]) for k in ("i", "seq", "n")) or a["seq"] < 1 \
+                or a["n"] < 4 or a["level"] != lv or not _hex(a["fp"], HEX64) or not isinstance(a["round"], str):
+            bad(f"adopted 的值不對：{a.get('word')!r}")
+        if a["round"] not in trial:
+            bad(f"adopted 的來源輪次 {a['round']} 不在 prior 的試跑輪裡：{a['word']}")
+        if a["word"] in mine:
+            bad(f"{a['word']} 同時在 slots 與 adopted（每個槽恰好一個來源，R07）")
+        if a["i"] != idx.get((a["word"], a["seq"], a["round"]), 0):
+            bad(f"adopted 的義項要從 0 連續編號、同一個字只有一個來源：{a['word']} {a['i']}")
+        idx[(a["word"], a["seq"], a["round"])] = a["i"] + 1
+    if len({w for w, _, _ in idx}) != len(idx) or ad != sorted(ad, key=lambda a: (a["seq"], a["i"])):
+        bad("adopted 要照 seq、i 排，一個字只有一個來源")
+    if not _int(sel["max_words"]) or not 1 <= sel["max_words"] <= FORMAL_MAX_WORDS:
+        bad(f"selection.max_words 要是 1～{FORMAL_MAX_WORDS} 的整數")
+    sizes = [r["words"] for r in m["rounds"]]
+    if not isinstance(sel["sizes"], dict) or list(sel["sizes"]) != names or not all(_int(v) for v in sel["sizes"].values()) \
+            or list(sel["sizes"].values()) != sizes or sizes != even_sizes(sum(sizes), sel["max_words"]):
+        bad("selection.sizes 要照 rounds 的順序、和 slots 算的字數相同，而且是平均分的結果")
+    if sel["order"] != ORDER_RULE or sel["split"] != SPLIT_RULE:
+        bad("selection.order、split 要是切輪程式寫的固定說明")
+    want = {"words": len(mine) + len(idx), "senses": len(slots) + len(ad),
+            "sentences": sum(s["n"] for s in slots) + sum(a["n"] for a in ad)}
+    if not isinstance(sel["total"], dict) or sel["total"] != want or not all(_int(v) for v in sel["total"].values()):
+        bad(f"selection.total 要是 {want}（slots 加 adopted）")
+
+
+def check_coverage(m, source):
+    """正式批：slots 加 adopted 剛好是成品裡這個級別的全部義項，n、seq、指紋都相同（R05、R07）。回傳對不上的清單。"""
+    want = {(e["word"], k): (source.pos[e["word"]] + 1, max(4, len(s["zh"])), fingerprint(e["word"], m["level"], s))
+            for e in source.entries if source.level[e["word"]] == m["level"] for k, s in enumerate(e["senses"])}
+    have = {(s["word"], s["i"]): (s["seq"], s["n"], s["fp"]) for s in (*m["slots"], *m["adopted"])}
+    errs = [f"清冊沒有涵蓋：{w} {i}" for w, i in want if (w, i) not in have]
+    errs += [f"成品的 {m['level']} 沒有這個義項：{w} {i}" for w, i in have if (w, i) not in want]
+    errs += [f"和成品不同（seq、句數或指紋）：{w} {i}" for (w, i), v in have.items() if want.get((w, i), v) != v]
+    return errs
 
 
 def _check_selection(sel, names, bad):
@@ -435,6 +543,9 @@ def verify_round(rnd, raw=None, source=None, manifest=None):
         lv = [CEFR.index(r["level"]) for r in rnd["words"]]
         if list(zip(lv, order)) != sorted(zip(lv, order)):
             errs.append("詞條的順序不是「級別 A1→A2→B1，同級別照成品的順序」")
+    if source is not None and manifest is not None and manifest["mode"] == "formal":
+        done.append("級別涵蓋")
+        errs += check_coverage(manifest, source)
     if manifest is not None:
         done.append("清冊")
         for k in ("batch_id", "chunker", "rules_version", "norm_version", "fp_version", "source"):
