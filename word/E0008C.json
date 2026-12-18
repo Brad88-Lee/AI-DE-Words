@@ -1,0 +1,387 @@
+{
+ "p_check_id": "446faccc4244a17a",
+ "decisions": [
+  {
+   "word": "achten",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：im Zug 放在 Taschen 後可能被讀成指火車裡的包包，放到句首可明確限定提醒的場合"
+  },
+  {
+   "word": "akzeptieren",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：sofort anfangen 沒交代可以開始哪項活動，單獨顯示時欠缺指涉"
+  },
+  {
+   "word": "Alphabet",
+   "path": "senses[0].examples[0]",
+   "type": "content",
+   "action": "skip",
+   "reason": "B 的 Grundbuchstaben 對 A1 生僻；問題成立，改寫成通行的 26 個字母放在 extra"
+  },
+  {
+   "word": "Alphabet",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「倒著說出字母表」容易被讀成說出名稱，原文問的是倒著唸出字母序列"
+  },
+  {
+   "word": "Alternative",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：eine Alternative für den Ausflug 不清楚是要替代郊遊，還是替郊遊找不同地點或做法"
+  },
+  {
+   "word": "am meisten",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：von uns 應緊接在句首的比較範圍或清楚修飾最高級，原句後置讀起來生硬"
+  },
+  {
+   "word": "angeben",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Bewerbung 是求職申請資料，原文沒有指明寫在求職信裡"
+  },
+  {
+   "word": "Angestellte",
+   "path": "senses[0].examples[1]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：三十天休假取決於工時與契約，改以單一職場情境呈現這個數字"
+  },
+  {
+   "word": "ansehen",
+   "path": "senses[0].examples[0]",
+   "type": "sense_mismatch",
+   "action": "skip",
+   "reason": "此義項 refl_optional 為真，Sieh mich bitte an 正確示範「看某人」，其他三句已有反身用法"
+  },
+  {
+   "word": "Arbeitgeber",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：只說雇主準時付款，沒有指出是薪水還是支付其他款項"
+  },
+  {
+   "word": "Arbeitgeber",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「給員工足夠的時間留給家庭」重複使用「給」並疊了兩層受益關係"
+  },
+  {
+   "word": "auf Wiedersehen",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：電話道別的典型用語是 auf Wiederhören，用面對面道別情境更能準確示範本詞條"
+  },
+  {
+   "word": "Aufforderung",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：eine letzte Aufforderung 沒有說明催告要求做什麼，改為 zur Zahlung 才能交代內容"
+  },
+  {
+   "word": "Aufforderung",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Nach der Aufforderung 預設讀者知道前面是哪項要求，原句單獨顯示應交代是司機提出要求"
+  },
+  {
+   "word": "aufhängen",
+   "path": "senses[1].examples",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "uncertain，一律 skip"
+  },
+  {
+   "word": "Augenarzt",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「可惜沒有空的時段」把惋惜放在日期和述語之間，而且「沒有空的時段」不如「沒空診可約」明確"
+  },
+  {
+   "word": "Auktion",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：辦拍賣的標準搭配是 eine Auktion veranstalten，machen 在這裡籠統"
+  },
+  {
+   "word": "ausräumen",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：die Spülmaschine ausräumen 是清空洗碗機，不限於取出碗盤兩種餐具"
+  },
+  {
+   "word": "ausräumen",
+   "path": "senses[1].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：vor der Operation 可以讀成消除疑慮發生在手術前，也可以被理解為害怕手術，改用 wegen 說明疑慮的來源"
+  },
+  {
+   "word": "äußern",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「表達對菜單的希望」把 Wünsche 硬譯成希望，這裡是客人對餐點的偏好或要求"
+  },
+  {
+   "word": "Ausstellung",
+   "path": "senses[1].examples[0]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：直接說開立護照免費容易被當成通則，可改成個人的等候時間以保留核發義項"
+  },
+  {
+   "word": "Ball spielen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「玩了一整個下午的球」把時長和玩球兩部分拆得太開"
+  },
+  {
+   "word": "Band",
+   "path": "senses[2].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：meine Haare 指說話者的頭髮，原譯省掉了是誰要綁頭髮"
+  },
+  {
+   "word": "beenden",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「結束上課」搭配生硬，表示提前停止授課可直接說提早下課"
+  },
+  {
+   "word": "Befinden",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：seinem 沒有明確的陽性先行詞，單獨顯示時不清楚家人在關心誰"
+  },
+  {
+   "word": "Begrüßung",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的中文多出原文沒有的「現場」，改寫中文放在 extra"
+  },
+  {
+   "word": "Beitrag",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Beitrag 本身就是款項，說 Der Beitrag kostet 容易把款項和收費項目混在一起"
+  },
+  {
+   "word": "beruflich",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「我來這裡是工作上的事」把人到場的原因和「工作上的事」直接用「是」連接"
+  },
+  {
+   "word": "beruflich",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「在德國職業上的機會更好了」把地點和職涯機會的修飾語硬接在一起"
+  },
+  {
+   "word": "bestehen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的中文「用了哪些食材」沒有對應此義項「由…組成」，改寫中文放在 extra"
+  },
+  {
+   "word": "bestehen",
+   "path": "senses[2].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「機會還存在嗎」像在問抽象的存在，原文是在問現在能否取得課程名額"
+  },
+  {
+   "word": "Bestellung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「您的訂單我們下個星期才能送貨」把訂單和送貨動詞當成受詞錯接"
+  },
+  {
+   "word": "Bewegung",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「在新鮮空氣中多做身體活動」逐字堆疊片語，意思只是要多到戶外活動"
+  },
+  {
+   "word": "Bewegung",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「在辦公室裡身體活動太少」用抽象名詞直接接程度，中文缺少自然的述語"
+  },
+  {
+   "word": "Bewegung",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「做一個小時的身體活動」是把 Bewegung 硬譯成抽象名詞的說法"
+  },
+  {
+   "word": "Bewegung",
+   "path": "senses[2].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Bewegung der Arbeiter 也可能是工人的肢體動作，補上權益主題才能明確指社會運動"
+  },
+  {
+   "word": "bewerben",
+   "path": "senses[0].examples[2]",
+   "type": "sense_mismatch",
+   "action": "skip",
+   "reason": "note 明載也可用 für + Akk，A 原句正確，且第 2 句已示範 um"
+  }
+ ],
+ "extra": [
+  {
+   "word": "Alphabet",
+   "path": "senses[0].examples[0]",
+   "value": {
+    "de": "Das deutsche Alphabet hat 26 Buchstaben.",
+    "zh": "德語字母表有26個字母。",
+    "m": 1,
+    "form": [
+     "Alphabet"
+    ],
+    "len": "短",
+    "lemmas": [
+     {
+      "w": "deutsch",
+      "f": [
+       "deutsche"
+      ]
+     },
+     {
+      "w": "haben",
+      "f": [
+       "hat"
+      ]
+     },
+     {
+      "w": "Buchstabe",
+      "f": [
+       "Buchstaben"
+      ]
+     }
+    ]
+   },
+   "reason": "30 個字母的算法有爭議，改用通行的 26 個字母"
+  },
+  {
+   "word": "Begrüßung",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Zur Begrüßung gibt es Kaffee und Kuchen.",
+    "zh": "為了表示歡迎，準備了咖啡和蛋糕。",
+    "m": 2,
+    "form": [
+     "Begrüßung"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "geben",
+      "f": [
+       "gibt"
+      ]
+     },
+     {
+      "w": "Kaffee",
+      "f": [
+       "Kaffee"
+      ]
+     },
+     {
+      "w": "Kuchen",
+      "f": [
+       "Kuchen"
+      ]
+     }
+    ]
+   },
+   "reason": "A 的「作為歡迎，有」生硬；不加原文沒有的場所"
+  },
+  {
+   "word": "bestehen",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Woraus besteht der leckere Salat von gestern eigentlich?",
+    "zh": "對了，昨天那道好吃的沙拉是由哪些材料組成的？",
+    "m": 1,
+    "form": [
+     "besteht"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "lecker",
+      "f": [
+       "leckere"
+      ]
+     },
+     {
+      "w": "Salat",
+      "f": [
+       "Salat"
+      ]
+     },
+     {
+      "w": "gestern",
+      "f": [
+       "gestern"
+      ]
+     },
+     {
+      "w": "eigentlich",
+      "f": [
+       "eigentlich"
+      ]
+     }
+    ]
+   },
+   "reason": "中文保留「由…組成」，eigentlich 譯「對了」，去掉生硬的「到底」"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": [
+  {
+   "id": "w001",
+   "view": "accept",
+   "reason": "這裡的 als 是比較級後的 als（voller als gestern），不是連接詞，A1 允許"
+  },
+  {
+   "id": "w002",
+   "view": "accept",
+   "reason": "這裡的 als 是 jemanden als … ansehen 的「作為」，不是連接詞，A1 允許"
+  }
+ ]
+}
