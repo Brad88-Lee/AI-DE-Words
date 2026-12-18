@@ -58,7 +58,7 @@
 - **PASS 與 FAIL**：
   - `GATE-A: PASS` 只能在：輸出檔有輪次檔的**全部**字、每個義項剛好 `n` 句，而且第一節第 5 點的自檢 ERROR 0。
   - 做不完（篇幅不夠、某個字寫不出來）：不要縮短、不要硬編、不要用 `{"word","error"}` 佔位。輸出檔留下已經寫完的完整詞條（合法的 JSON 陣列，只給診斷用，**不會被收下**），回報檔寫 `GATE-A: FAIL`，自由文字寫原因與完成了幾個字幾句。
-  - 總管怎麼處理 FAIL（試跑批）：這一次 A 算失敗、整份重派（不續寫前段）；同一輪第 3 次還失敗，這一輪記「失敗」，自動接下一輪。
+  - 總管怎麼處理 FAIL：這一次 A 算失敗、整份重派（不續寫前段）。同一輪第 3 次還失敗：正式批（`batch.mode` 是 `formal`）先暫停，再失敗就停下等人；試跑批（`trial`）這一輪記「失敗」，自動接下一輪。
 - 不要要求使用者輸入「繼續」。
 
 ## 四、句子的規則
@@ -88,12 +88,17 @@
 2. 名詞大寫（多字動詞片語裡的名詞也大寫：`Geld verdienen`）；變音與 ß 照正字法（`muss` 的 ss 是對的），不可改寫成 ae、oe、ue、ss。`Sie`、`sie`、`ihr`、`Ihr` 依義項、格、動詞變化和上下文分清楚（`Sie ist müde.` 是「她」；`Ich helfe ihr.` 是與格的「她」；`Ist das Ihr Pass?` 是敬稱「您的」）。
 3. 自然、道地，像 Goethe／telc 考試的日常場景：家庭、學校、工作、購物、旅行、醫生、公告、電子郵件、電話。不寫暴力、色情、政治爭議、品牌廣告；有暴力意思的字選非暴力的情境。人名用常見的德語名字，不用真實人物、品牌。
 4. 不加湊字數的贅字（句尾多餘的 heute、jeden einzelnen Tag）；不用需要特殊背景的比喻。
-5. 時態與句型（推論，試跑會統計）：A1 以現在式與日常短主句為主，可以用自然的完成式、war／hatte、簡單問句與命令句，情態動詞的過去式少用；**A1 的長句只用主句**（可以用 und、aber、oder、時間、地點加長），不用 weil、dass、wenn、ob、obwohl、damit、bevor、nachdem、falls，連接詞的 als、während 也不用。A2 可以多用完成式、常見的過去式、短的子句。B1 依需要。
+5. 時態與句型：A1 以現在式與日常短主句為主，可以用自然的完成式、war／hatte、簡單問句與命令句，情態動詞的過去式少用；**A1 的長句只用主句**（可以用 und、aber、oder、時間、地點加長），不用 weil、dass、wenn、ob、obwohl、damit、bevor、nachdem、falls，連接詞的 als、während 也不用。A1 的義項非用較難的結構不可時（例如 `von` 表示被動句的施事者），保留那個結構，其他部分用現在式、常見詞、簡單的名詞組（長句仍然只用主句）。A2 可以多用完成式、常見的過去式、短的子句。B1 依需要。
 6. 格式：不用引號、括號、省略號、縮寫（z. B.、usw.、ca.）；句尾剛好一個 `.`、`?` 或 `!`；句中不要再有句點（一句只寫一句）。只用一般空格，不用不換行空白、tab，不連續兩個空格。`de` 不含漢字。
+7. 例句會**單獨顯示**，前後沒有別的句子：讀者要看得出修飾語修飾誰、籠統的名詞指什麼。一個片語可以接在兩個地方、意思不同時，移動它的位置；名詞太籠統時換成具體的（`Das hängt von der Zeit ab.` → `Das hängt von der Abfahrtszeit ab.`）。目標字本身不能換：籠統的名詞就是目標字時保留它，在句子裡給線索。
 
 ### 4-4 中文
 
-1. 通順自然、不逐字硬翻；忠實對應原句，不增不漏、不用贅詞。結尾是 `。`、`？` 或 `！`；中文旁的標點用全形。
+1. 通順自然、不逐字硬翻；忠實對應原句，不增不漏、不用贅詞。寫完照這個順序看兩次：
+   - **先只看中文**：不看德文也要讀一次就懂。名詞前面堆了好幾層修飾語，就拆成兩個短分句，地點、時間往前放；搭配要是中文平常的說法；不要有讓人讀錯或明顯累贅的重複（「廚房秤秤一下」會讀錯；「爺爺」、「好好」、「談談」這類稱謂、疊詞、動詞重疊是正常的）。例：`In der Stadtbibliothek gibt es einen kostenlosen Vortrag über gesunde Ernährung.` 譯「市立圖書館有一場免費演講，主題是健康飲食。」，不要譯「有一場在市立圖書館的關於健康飲食的免費演講。」
+   - **再對照德文**：原文沒說的場所、動作、原因、結果都不寫，就算很可能是那樣（中文需要的量詞、語序調整不算多寫）。例：`Er ist nicht gekommen.` 譯「他沒有來。」，不要譯「他臨時沒有來。」
+
+   結尾是 `。`、`？` 或 `！`；中文旁的標點用全形。
 2. 人稱和原文一致，照德文實際的意思譯（敬稱 `Sie` 譯「您」或「各位」；`sie` 是「她」或「他們」；`ihr` 可能是「你們」「她（與格）」「她的」「他們的」）；動物用「牠」；man 譯成自然的中文。不要為了套簡化的對照改錯譯文或語序。
 3. 台灣用語，禁止大陸用語與簡體字（同 `de_prompt_A_word.md` 第六節的清單：軟體、影片、品質、資訊、網路、程式、計程車、馬鈴薯、滑鼠、螢幕、公車、優格、安全帽、塞車、專案、公尺、攝氏、捷運…）。
 
@@ -113,7 +118,7 @@
 1. JSON 語法正確、一個字一行、字串是 NFC、頭尾沒有空白；字數、順序、`word`、`i` 和輪次檔逐字相同。
 2. 每個義項剛好 `n` 句；短 1、長 1、其餘中；字數落在 `len` 那一格；每個意思至少一句。
 3. `form` 照句中的寫法、照順序（第 4-2 節第 3 點）；目標字一句一次、單獨成詞（affix 除外）。
-4. 德文的格式（第 4-3 節第 6 點）；中文的標點、結尾、台灣用語。
+4. 德文的格式（第 4-3 節第 6 點）、單獨看得懂（第 7 點）；中文照第 4-4 節第 1 點看兩次，再看標點、結尾、台灣用語。
 5. `lemmas` 的範圍、原形、順序。
 6. 跑第一節第 5 點的自檢，兩條都結束碼 0、ERROR 0，才寫 `GATE-A: PASS`。
 
@@ -124,8 +129,8 @@
 <!-- example: e_round_words -->
 ```json
 [
-{"seq":55,"word":"aufstehen","level":"A1","senses":[{"i":0,"n":4,"fp":"63b2a6ede22ac36c54ad4e42031786422b1629d809b3f1481d01b024279efe27","pos":"v.","zh":["起床","站起來"],"forms":{"pres3":"steht auf","pret":"stand auf","perf":"ist aufgestanden"},"sep":"auf"}]},
-{"seq":670,"word":"Zeit","level":"A1","senses":[{"i":0,"n":4,"fp":"c9a8dfbbff7072954ec70cb6d4a3c50c8df351b9ec30c18a3602f2c9c06d3749","pos":"n.","zh":["時間","時代"],"gender":["f"],"plural":"Zeiten"}]}
+{"seq":222,"word":"fernsehen","level":"A1","senses":[{"i":0,"n":4,"fp":"32cf0d0c2b4516416f5a138e2d0518cb61393d808f8c12145813b18ba2951d25","pos":"v.","zh":["看電視"],"forms":{"pres3":"sieht fern","pret":"sah fern","perf":"hat ferngesehen"},"sep":"fern"}]},
+{"seq":1450,"word":"Sache","level":"A1","senses":[{"i":0,"n":4,"fp":"d506eed81aa11053de2e218a926c57370c40c0b29926cd25eff3f00cc456e7f7","pos":"n.","zh":["東西","事情"],"gender":["f"],"plural":"Sachen"}]}
 ]
 ```
 
@@ -134,14 +139,14 @@
 <!-- example: e_a_output -->
 ```json
 [
-{"word":"aufstehen","senses":[{"i":0,"examples":[{"de":"Ich stehe morgen früh auf.","zh":"我明天早上起床。","m":1,"form":["stehe","auf"],"len":"短","lemmas":[{"w":"morgen","f":["morgen"]},{"w":"früh","f":["früh"]}]},{"de":"Im Bus steht Paul für eine alte Frau auf.","zh":"在公車上，保羅為一位老太太站了起來。","m":2,"form":["steht","auf"],"len":"中","lemmas":[{"w":"Bus","f":["Bus"]},{"w":"alt","f":["alte"]},{"w":"Frau","f":["Frau"]}]},{"de":"Am Wochenende stehen wir meistens spät auf.","zh":"週末我們通常很晚起床。","m":1,"form":["stehen","auf"],"len":"中","lemmas":[{"w":"Wochenende","f":["Wochenende"]},{"w":"meistens","f":["meistens"]},{"w":"spät","f":["spät"]}]},{"de":"Heute bin ich zu spät aufgestanden und habe den Bus verpasst.","zh":"我今天太晚起床，錯過了公車。","m":1,"form":["aufgestanden"],"len":"長","lemmas":[{"w":"heute","f":["Heute"]},{"w":"spät","f":["spät"]},{"w":"Bus","f":["Bus"]},{"w":"verpassen","f":["verpasst"]}]}]}]},
-{"word":"Zeit","senses":[{"i":0,"examples":[{"de":"Hast du heute Zeit?","zh":"你今天有時間嗎？","m":1,"form":["Zeit"],"len":"短","lemmas":[{"w":"haben","f":["Hast"]},{"w":"heute","f":["heute"]}]},{"de":"Wir haben leider keine Zeit für einen Kaffee.","zh":"很可惜，我們沒有時間喝咖啡。","m":1,"form":["Zeit"],"len":"中","lemmas":[{"w":"haben","f":["haben"]},{"w":"leider","f":["leider"]},{"w":"Kaffee","f":["Kaffee"]}]},{"de":"In dieser Zeit gab es keine Handys.","zh":"那個時代沒有手機。","m":2,"form":["Zeit"],"len":"中","lemmas":[{"w":"geben","f":["gab"]},{"w":"Handy","f":["Handys"]}]},{"de":"Mein Opa erzählt oft von der Zeit vor dem Internet.","zh":"我爺爺常談起還沒有網路的那個時代。","m":2,"form":["Zeit"],"len":"長","lemmas":[{"w":"Opa","f":["Opa"]},{"w":"erzählen","f":["erzählt"]},{"w":"oft","f":["oft"]},{"w":"Internet","f":["Internet"]}]}]}]}
+{"word":"fernsehen","senses":[{"i":0,"examples":[{"de":"Wir sehen abends fern.","zh":"我們晚上看電視。","m":1,"form":["sehen","fern"],"len":"短","lemmas":[{"w":"abends","f":["abends"]}]},{"de":"Darfst du am Abend mit deinen Eltern fernsehen?","zh":"你晚上可以和爸媽一起看電視嗎？","m":1,"form":["fernsehen"],"len":"中","lemmas":[{"w":"dürfen","f":["Darfst"]},{"w":"Abend","f":["Abend"]},{"w":"Eltern","f":["Eltern"]}]},{"de":"Mein Opa sieht jeden Tag drei Stunden fern.","zh":"我爺爺每天看三個小時電視。","m":1,"form":["sieht","fern"],"len":"中","lemmas":[{"w":"Opa","f":["Opa"]},{"w":"Tag","f":["Tag"]},{"w":"Stunde","f":["Stunden"]}]},{"de":"Gestern habe ich nach der Arbeit nur kurz ferngesehen und dann geschlafen.","zh":"昨天下班後我只看了一下電視，然後就睡了。","m":1,"form":["ferngesehen"],"len":"長","lemmas":[{"w":"gestern","f":["Gestern"]},{"w":"Arbeit","f":["Arbeit"]},{"w":"kurz","f":["kurz"]},{"w":"dann","f":["dann"]},{"w":"schlafen","f":["geschlafen"]}]}]}]},
+{"word":"Sache","senses":[{"i":0,"examples":[{"de":"Wo sind meine Sachen?","zh":"我的東西在哪裡？","m":1,"form":["Sachen"],"len":"短","lemmas":[{"w":"sein","f":["sind"]}]},{"de":"Pack deine Sachen, wir fahren gleich los!","zh":"收拾你的東西，我們馬上出發！","m":1,"form":["Sachen"],"len":"中","lemmas":[{"w":"packen","f":["Pack"]},{"w":"losfahren","f":["fahren","los"]},{"w":"gleich","f":["gleich"]}]},{"de":"Das ist eine wichtige Sache für mich.","zh":"這對我來說是一件重要的事情。","m":2,"form":["Sache"],"len":"中","lemmas":[{"w":"sein","f":["ist"]},{"w":"wichtig","f":["wichtige"]}]},{"de":"Die Rechnung ist falsch und ich will die Sache gleich klären.","zh":"帳單有誤，我想馬上把這件事情弄清楚。","m":2,"form":["Sache"],"len":"長","lemmas":[{"w":"Rechnung","f":["Rechnung"]},{"w":"sein","f":["ist"]},{"w":"falsch","f":["falsch"]},{"w":"wollen","f":["will"]},{"w":"gleich","f":["gleich"]},{"w":"klären","f":["klären"]}]}]}]}
 ]
 ```
 
 說明：
-- aufstehen 是可分動詞：主句拆開（`stehe … auf`），完成式合寫（`aufgestanden`）；`form` 照句中的順序寫。第 2 句是「站起來」（`m` 2），其他是「起床」（`m` 1）。`bin`、`habe` 是完成式的助動詞，不列進 `lemmas`；`Paul` 是人名、`zu` 是小品詞，也不列。
-- Zeit 有兩個意思：第 1、2 句是「時間」（`m` 1），第 3、4 句是「時代」（`m` 2）。第 1、2 句的 `haben` 是主要動詞（有時間），要列；`gab es` 列 `geben`。
+- fernsehen 是可分動詞：主句拆開（`sehen … fern`），接在情態動詞後面（`fernsehen`）與完成式（`ferngesehen`）合寫；`form` 照句中的順序寫。只有一個意思，`m` 都是 1。`habe` 是完成式的助動詞，不列進 `lemmas`；情態動詞 `Darfst` 要列（`dürfen`）。
+- Sache 有兩個意思：第 1、2 句是「東西」（`m` 1），第 3、4 句是「事情」（`m` 2）。第 1、3 句的 `sind`、`ist` 是主要動詞，要列 `sein`；`fahren … los` 是另一個可分動詞，`f` 寫兩段。
 
 ## 七、B、C 會看什麼
 

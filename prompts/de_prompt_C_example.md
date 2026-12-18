@@ -40,7 +40,7 @@
    - `c` 回 `C0`（`p_mismatch`）：main 上的 P、P_check 和重算的不同，是上游的問題，不是你的決定錯。確認讀的是同一版 main，回報檔寫明，不要反覆改決定。
    - F 的檢查有 ERROR：改決定（skip 造成問題的那一筆，或用 `extra` 修好），整段重跑。F 有 ERROR 時程式暫不追 F 新出現的 WARN，修完 ERROR 重跑才會列出來。
    - 命令真的跑不起來（不是有錯），回報檔寫明哪一條、結束碼、缺什麼。
-6. **PASS 與 FAIL**：`GATE-C: PASS` 只能在 B 的每一筆都有決定、自檢兩段都結束碼 0（F 的 ERROR 0）、回報檔驗過。做不完：決定檔有寫好的就附上（不要造假補齊），回報檔寫 `GATE-C: FAIL`、原因與進度，照樣開 PR（預留時間）。這一次 C 算失敗，總管會重派；同樣的錯第二次就到上限（試跑批記這一輪失敗、接下一輪）。
+6. **PASS 與 FAIL**：`GATE-C: PASS` 只能在 B 的每一筆都有決定、自檢兩段都結束碼 0（F 的 ERROR 0）、回報檔驗過。做不完：決定檔有寫好的就附上（不要造假補齊），回報檔寫 `GATE-C: FAIL`、原因與進度，照樣開 PR（預留時間）。這一次 C 算失敗，總管會重派；同樣的錯第二次就到上限（正式批先暫停、再失敗就停下等人；試跑批記這一輪失敗、接下一輪）。
 
 ## 二、F 是怎麼來的（先弄懂這一節）
 
@@ -60,11 +60,11 @@ B 的 `issues` 每一筆都要**恰好一筆**決定，用 `word`＋`path`＋`ty
 1. `uncertain`、`invalid`、`noop`：一律 skip（P_check 有標）。
 2. 只有 `applied`、`conflict` 能 apply。同一句最多一筆 apply；同一個義項不能同時 apply 整陣列與單句。要改選 `conflict` 的那一筆，就把 P 原本套的那一筆 skip。
 3. apply 之前確認：修句真的比 A 好、用的是這個義項、德文與中文都對、長度照 `len`、`form` 與 `lemmas` 照規則。不比 A 好就 skip。
-4. 你想用不同的寫法：skip 那一筆，寫進 `extra`。
+4. B 指出的問題成立、但它的修句還有錯：skip 那一筆，把改好的寫進 `extra`。只是想換個寫法，不要寫 `extra`。
 
 ### 3-2 自己再掃一次（B 可能漏看）
 
-在心裡組出 F，逐句看：德文文法與自然度、中文、`m`、`form`、`lemmas`、長度、情境。發現問題就直接修，寫進 `extra`（完整句子物件，或牽動多句時整個陣列，句數剛好 `n`）。P_check 的 `e###`（F 會擋的錯）一定要處理掉。
+在心裡組出 F，逐句看：德文文法與自然度、中文、`m`、`form`、`lemmas`、長度、情境。中文照 A 的 prompt 第 4-4 節第 1 點看兩次：先只看中文讀不讀得通，再對照德文有沒有漏掉或多出來的場所、動作、原因、結果。標準和 B 的 prompt 第四節相同：說得出哪裡錯才改，只是能換個更順的說法就保留。**你 apply 的 B 的修句、你自己寫的 `extra` 也要過這兩次**。發現問題就直接修，寫進 `extra`（能只改中文就保留德文與標註；那一句已經 apply 了 B 的修句，就改成 skip 再寫 `extra`；完整句子物件，或牽動多句時整個陣列，句數剛好 `n`）。P_check 的 `e###`（F 會擋的錯）一定要處理掉。
 
 ### 3-3 `warn_views`：要回應的 WARN
 
@@ -101,7 +101,7 @@ B 的 `issues` 每一筆都要**恰好一筆**決定，用 `word`＋`path`＋`ty
 
 ## 五、範例（只示範格式，內容不要照抄）
 
-接著 B 的範例（`prompts/de_prompt_B_example.md` 第六節）：A 把 aufstehen 第 3 句的 spät 譯成「很早」、Zeit 第 3 句的 `m` 寫成 1；B 報了這兩筆，P 都套了（`applied`），P_check 沒有要回應的 WARN。
+接著 B 的範例（`prompts/de_prompt_B_example.md` 第六節）：A 把 fernsehen 第 3 句的 jeden Tag 譯成「每週」、Sache 第 3 句的 `m` 寫成 1；B 報了這兩筆，P 都套了（`applied`），P_check 沒有要回應的 WARN。
 
 C 的決定：兩筆都對，都 apply；自己再掃一次沒有別的問題。
 
@@ -111,14 +111,14 @@ C 的決定：兩筆都對，都 apply；自己再掃一次沒有別的問題。
 ```json
 {"p_check_id":"（照抄 P_check.md 第一行）",
  "decisions":[
-  {"word":"aufstehen","path":"senses[0].examples[2]","type":"zh_wrong","action":"apply","reason":"同意：spät 是晚"},
-  {"word":"Zeit","path":"senses[0].examples[2]","type":"m_wrong","action":"apply","reason":"同意：這句是「時代」"}],
+  {"word":"fernsehen","path":"senses[0].examples[2]","type":"zh_wrong","action":"apply","reason":"同意：jeden Tag 是每天"},
+  {"word":"Sache","path":"senses[0].examples[2]","type":"m_wrong","action":"apply","reason":"同意：這句是「事情」"}],
  "extra":[],
  "doubt_views":[],
  "warn_views":[]}
 ```
 
-要改 B 的修句時：skip 那一筆，再寫 `{"word":"Zeit","path":"senses[0].examples[2]","value":{完整的句子物件},"reason":"…"}`。
+要改 B 的修句時：skip 那一筆，再寫 `{"word":"Sache","path":"senses[0].examples[2]","value":{完整的句子物件},"reason":"…"}`。
 
 ## 六、回報檔 `word_log/<輪次>C_done.md`
 

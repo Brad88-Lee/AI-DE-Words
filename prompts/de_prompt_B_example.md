@@ -31,7 +31,7 @@
    `<attempt>` 是 `state.json` 的 `attempt`（這一次派工）。第一條（`b`）結束碼不是 0 就先修。第二條（`p`）**結束碼一律是 0，要讀 `$d/pcheck.json`**：`issues[].status` 是 `invalid`（格式不對，含整陣列只改一句）的照原因改寫或刪掉；`noop`（和 A 一樣）刪掉；`conflict`（同一處已有更嚴重或更早的一筆，或同義項整陣列與單句互斥）想清楚要不要留；`errors` 有東西表示你的修句本身有錯（字數、`form`、重複…），要改；`warns` 標 `respond` 的是 C 要回應的。`p` 的結果不保證 F 會過，C 還會再決定。第三條驗回報檔（漏 `---`、批次寫錯都會被擋）。命令真的跑不起來（不是有錯），回報檔寫明哪一條、結束碼、缺什麼。
 6. **PASS 與 FAIL**：
    - `GATE-B: PASS`（`gate.pass: true`）表示**審完了全部的句子**（發現 high 的問題也照樣是 PASS）：`checked` 等於 A 的總句數、`reviewed` 列出每一句，自檢的 `b` 結束碼 0。
-   - 做不完：`gate.pass: false`、`reason` 寫原因；`checked`、`reviewed` **只記真的審過的句子**，不要造假；回報檔寫 `GATE-B: FAIL`、原因與進度。這一次 B 算失敗，總管會重派；同樣的錯第二次就到上限（試跑批記這一輪失敗、接下一輪）。照樣開 PR，預留開 PR 的時間。
+   - 做不完：`gate.pass: false`、`reason` 寫原因；`checked`、`reviewed` **只記真的審過的句子**，不要造假；回報檔寫 `GATE-B: FAIL`、原因與進度。這一次 B 算失敗，總管會重派；同樣的錯第二次就到上限（正式批先暫停、再失敗就停下等人；試跑批記這一輪失敗、接下一輪）。照樣開 PR，預留開 PR 的時間。
 
 ## 二、角色
 
@@ -56,9 +56,11 @@
 
 - 只回報你**有把握**的問題。有具體疑點、但給不出可靠的修法時，`severity` 標 `uncertain`、`fix` 填 null，`reason` 簡短說明疑點；不要硬猜。
 - 類型怎麼選：德文用錯義項（詞性、性別、助動詞、意思）報 `sense_mismatch`；德文對、但 `m` 的編號錯報 `m_wrong`；意思與編號都對、只是中文譯錯報 `zh_wrong`。
+- **審中文分兩步**（A 的 prompt 第 4-4 節第 1 點）：先只看中文、不看德文，**指得出哪裡會讀錯、哪裡搭配不通或明顯累贅**才報 `zh_wrong`（`sub` 寫 `fluency`），只是能換個更順的說法就不要報；稱謂、疊詞、動詞重疊（爺爺、好好、談談）是正常的。再對照德文，找漏掉的和**多出來的**場所、動作、原因、結果 → `zh_wrong`（`sub` 寫 `meaning`），`reason` 寫出是哪個原文沒有的事；中文需要的量詞、語序調整不算。你寫的修句也要過這兩步，能只改中文就不要動德文。
+- 例句是單獨顯示的：修飾語可以接在兩個地方、意思不同，或籠統的名詞看不出指什麼，也要報（德文要改就是 `de_unnatural`）。
 - 同一句有好幾個錯：只報一筆，`severity` 取最嚴重的、`type` 取最主要的，`fix` 是一個把全部錯都改好的完整句子，`reason` 一句話。
 - A 的 prompt 第 4-3、4-4 節的人稱與可分動詞是依語境的規則，不是逐字對照：先看義項、格、動詞變化與上下文，對的句子不要改壞。
-- 不要回報純用詞偏好。嚴重度：`high`（會誤導學習：文法錯、意思錯、不是這個義項）、`medium`（不自然、漏譯、`lemmas` 錯）、`low`（有明確修正方式的小瑕疵）、`uncertain`（不確定）。
+- 不要回報純用詞偏好。嚴重度：`high`（會誤導學習：文法錯、意思錯、不是這個義項）、`medium`（不自然、漏譯、增譯、`lemmas` 錯）、`low`（有明確修正方式的小瑕疵）、`uncertain`（不確定）。
 - 不要重新輸出沒有問題的句子。每一筆的 `word`＋`path`＋`type` 不得重複；`reason` 只寫一句話。
 - 程式已經擋掉的格式錯（字數、標點、重複）不用再報；`A_check.md` 的 WARN（標「要回應」的）要看，真的是問題就報。
 - 不要求每句都能出四種題；不審時態比例。
@@ -88,13 +90,13 @@
 
 ### 範例（只示範格式，內容不要照抄）
 
-假設 `word/E9901A.json` 是這樣（A 寫錯了兩處：aufstehen 第 3 句的中文把 spät（晚）譯成「很早」；Zeit 第 3 句用的是「時代」，`m` 卻寫 1）：
+假設 `word/E9901A.json` 是這樣（A 寫錯了兩處：fernsehen 第 3 句的中文把 jeden Tag（每天）譯成「每週」；Sache 第 3 句用的是「事情」，`m` 卻寫 1）：
 
 <!-- example: e_b_input_a -->
 ```json
 [
-{"word":"aufstehen","senses":[{"i":0,"examples":[{"de":"Ich stehe morgen früh auf.","zh":"我明天早上起床。","m":1,"form":["stehe","auf"],"len":"短","lemmas":[{"w":"morgen","f":["morgen"]},{"w":"früh","f":["früh"]}]},{"de":"Im Bus steht Paul für eine alte Frau auf.","zh":"在公車上，保羅為一位老太太站了起來。","m":2,"form":["steht","auf"],"len":"中","lemmas":[{"w":"Bus","f":["Bus"]},{"w":"alt","f":["alte"]},{"w":"Frau","f":["Frau"]}]},{"de":"Am Wochenende stehen wir meistens spät auf.","zh":"週末我們通常很早起床。","m":1,"form":["stehen","auf"],"len":"中","lemmas":[{"w":"Wochenende","f":["Wochenende"]},{"w":"meistens","f":["meistens"]},{"w":"spät","f":["spät"]}]},{"de":"Heute bin ich zu spät aufgestanden und habe den Bus verpasst.","zh":"我今天太晚起床，錯過了公車。","m":1,"form":["aufgestanden"],"len":"長","lemmas":[{"w":"heute","f":["Heute"]},{"w":"spät","f":["spät"]},{"w":"Bus","f":["Bus"]},{"w":"verpassen","f":["verpasst"]}]}]}]},
-{"word":"Zeit","senses":[{"i":0,"examples":[{"de":"Hast du heute Zeit?","zh":"你今天有時間嗎？","m":1,"form":["Zeit"],"len":"短","lemmas":[{"w":"haben","f":["Hast"]},{"w":"heute","f":["heute"]}]},{"de":"Wir haben leider keine Zeit für einen Kaffee.","zh":"很可惜，我們沒有時間喝咖啡。","m":1,"form":["Zeit"],"len":"中","lemmas":[{"w":"haben","f":["haben"]},{"w":"leider","f":["leider"]},{"w":"Kaffee","f":["Kaffee"]}]},{"de":"In dieser Zeit gab es keine Handys.","zh":"那個時代沒有手機。","m":1,"form":["Zeit"],"len":"中","lemmas":[{"w":"geben","f":["gab"]},{"w":"Handy","f":["Handys"]}]},{"de":"Mein Opa erzählt oft von der Zeit vor dem Internet.","zh":"我爺爺常談起還沒有網路的那個時代。","m":2,"form":["Zeit"],"len":"長","lemmas":[{"w":"Opa","f":["Opa"]},{"w":"erzählen","f":["erzählt"]},{"w":"oft","f":["oft"]},{"w":"Internet","f":["Internet"]}]}]}]}
+{"word":"fernsehen","senses":[{"i":0,"examples":[{"de":"Wir sehen abends fern.","zh":"我們晚上看電視。","m":1,"form":["sehen","fern"],"len":"短","lemmas":[{"w":"abends","f":["abends"]}]},{"de":"Darfst du am Abend mit deinen Eltern fernsehen?","zh":"你晚上可以和爸媽一起看電視嗎？","m":1,"form":["fernsehen"],"len":"中","lemmas":[{"w":"dürfen","f":["Darfst"]},{"w":"Abend","f":["Abend"]},{"w":"Eltern","f":["Eltern"]}]},{"de":"Mein Opa sieht jeden Tag drei Stunden fern.","zh":"我爺爺每週看三個小時電視。","m":1,"form":["sieht","fern"],"len":"中","lemmas":[{"w":"Opa","f":["Opa"]},{"w":"Tag","f":["Tag"]},{"w":"Stunde","f":["Stunden"]}]},{"de":"Gestern habe ich nach der Arbeit nur kurz ferngesehen und dann geschlafen.","zh":"昨天下班後我只看了一下電視，然後就睡了。","m":1,"form":["ferngesehen"],"len":"長","lemmas":[{"w":"gestern","f":["Gestern"]},{"w":"Arbeit","f":["Arbeit"]},{"w":"kurz","f":["kurz"]},{"w":"dann","f":["dann"]},{"w":"schlafen","f":["geschlafen"]}]}]}]},
+{"word":"Sache","senses":[{"i":0,"examples":[{"de":"Wo sind meine Sachen?","zh":"我的東西在哪裡？","m":1,"form":["Sachen"],"len":"短","lemmas":[{"w":"sein","f":["sind"]}]},{"de":"Pack deine Sachen, wir fahren gleich los!","zh":"收拾你的東西，我們馬上出發！","m":1,"form":["Sachen"],"len":"中","lemmas":[{"w":"packen","f":["Pack"]},{"w":"losfahren","f":["fahren","los"]},{"w":"gleich","f":["gleich"]}]},{"de":"Das ist eine wichtige Sache für mich.","zh":"這對我來說是一件重要的事情。","m":1,"form":["Sache"],"len":"中","lemmas":[{"w":"sein","f":["ist"]},{"w":"wichtig","f":["wichtige"]}]},{"de":"Die Rechnung ist falsch und ich will die Sache gleich klären.","zh":"帳單有誤，我想馬上把這件事情弄清楚。","m":2,"form":["Sache"],"len":"長","lemmas":[{"w":"Rechnung","f":["Rechnung"]},{"w":"sein","f":["ist"]},{"w":"falsch","f":["falsch"]},{"w":"wollen","f":["will"]},{"w":"gleich","f":["gleich"]},{"w":"klären","f":["klären"]}]}]}]}
 ]
 ```
 
@@ -103,11 +105,11 @@
 <!-- example: e_b_output -->
 ```json
 {"round":"E9901","a_sha256":"（sha256sum word/E9901A.json 算出的 64 碼）","checked":8,
- "reviewed":[["aufstehen",0,0],["aufstehen",0,1],["aufstehen",0,2],["aufstehen",0,3],["Zeit",0,0],["Zeit",0,1],["Zeit",0,2],["Zeit",0,3]],
+ "reviewed":[["fernsehen",0,0],["fernsehen",0,1],["fernsehen",0,2],["fernsehen",0,3],["Sache",0,0],["Sache",0,1],["Sache",0,2],["Sache",0,3]],
  "gate":{"pass":true,"reason":""},
  "issues":[
-  {"word":"aufstehen","path":"senses[0].examples[2]","type":"zh_wrong","sub":"meaning","severity":"high","fix":{"de":"Am Wochenende stehen wir meistens spät auf.","zh":"週末我們通常很晚起床。","m":1,"form":["stehen","auf"],"len":"中","lemmas":[{"w":"Wochenende","f":["Wochenende"]},{"w":"meistens","f":["meistens"]},{"w":"spät","f":["spät"]}]},"reason":"spät 是晚，不是早"},
-  {"word":"Zeit","path":"senses[0].examples[2]","type":"m_wrong","severity":"high","fix":{"de":"In dieser Zeit gab es keine Handys.","zh":"那個時代沒有手機。","m":2,"form":["Zeit"],"len":"中","lemmas":[{"w":"geben","f":["gab"]},{"w":"Handy","f":["Handys"]}]},"reason":"這句的 Zeit 是「時代」，是第 2 個意思"}]}
+  {"word":"fernsehen","path":"senses[0].examples[2]","type":"zh_wrong","sub":"meaning","severity":"high","fix":{"de":"Mein Opa sieht jeden Tag drei Stunden fern.","zh":"我爺爺每天看三個小時電視。","m":1,"form":["sieht","fern"],"len":"中","lemmas":[{"w":"Opa","f":["Opa"]},{"w":"Tag","f":["Tag"]},{"w":"Stunde","f":["Stunden"]}]},"reason":"jeden Tag 是每天，不是每週"},
+  {"word":"Sache","path":"senses[0].examples[2]","type":"m_wrong","severity":"high","fix":{"de":"Das ist eine wichtige Sache für mich.","zh":"這對我來說是一件重要的事情。","m":2,"form":["Sache"],"len":"中","lemmas":[{"w":"sein","f":["ist"]},{"w":"wichtig","f":["wichtige"]}]},"reason":"這句的 Sache 是「事情」，是第 2 個意思"}]}
 ```
 
 不確定時的寫法：`{"word":"…","path":"senses[0].examples[3]","type":"de_unnatural","severity":"uncertain","fix":null,"reason":"這個搭配在德國少見，不確定"}`。
