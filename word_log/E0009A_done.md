@@ -1,0 +1,11 @@
+ROUND: E0009
+STAGE: A
+AGENT: claude
+ATTEMPT: 1
+BATCH: formal-A1
+OUTPUT: word/E0009A.json
+GATE-A: PASS
+MODEL: claude-opus-5-5
+REPORTED_AT: 2026-12-19T02:27:05+08:00
+---
+96 字 105 義項 420 句全部完成，自檢 ERROR 0、WARN 0。
