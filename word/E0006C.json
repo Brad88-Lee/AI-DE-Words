@@ -1,0 +1,792 @@
+{
+ "p_check_id": "efc8f7f1febcb7a0",
+ "decisions": [
+  {
+   "word": "Reiseführer",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「很多餐廳的推薦」容易讀成由餐廳提出的推薦"
+  },
+  {
+   "word": "reparieren",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "lampe im Wohnzimmer 的歧義不影響意思；aus dem Wohnzimmer 反而像燈被拿出客廳，不比 A 好"
+  },
+  {
+   "word": "richtig",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「錶走得準確」把形容準確度的用詞硬接到走時動詞上"
+  },
+  {
+   "word": "riechen",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：riecht nach Zitrone 指聞起來有檸檬香，原譯可能被讀成喝起來有檸檬味"
+  },
+  {
+   "word": "Saft",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：Möchtest 是 mögen 的第二虛擬式，原形應填 mögen"
+  },
+  {
+   "word": "sagen",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「這件事你怎麼說？」是自然的問看法說法，且保留 sagen 的「說」；B 的譯法丟掉目標字譯法"
+  },
+  {
+   "word": "sagen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "問題成立，但 B 的譯文沒有用「告訴」（m=2）；改寫在 extra"
+  },
+  {
+   "word": "Schalter",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「在窗口前，我前面」相鄰兩處方位重複寫，中文可一次交代排隊地點與人數"
+  },
+  {
+   "word": "Schalter",
+   "path": "senses[1].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Schalter 單獨出現也能指櫃檯，原句缺少指明機器或電器的線索"
+  },
+  {
+   "word": "scheinen",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：在室內直說 ein Licht scheint 不像日常表示燈還亮著的說法，可說光從門口照出來"
+  },
+  {
+   "word": "schließen",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "Schulfest 譯成「校慶」不準；改用 die Stunde 寫在 extra"
+  },
+  {
+   "word": "schon",
+   "path": "senses[1].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：möchte 是 mögen 的第二虛擬式，原形應填 mögen"
+  },
+  {
+   "word": "schön",
+   "path": "senses[0].examples[2]",
+   "type": "sense_mismatch",
+   "action": "skip",
+   "reason": "Schön 單獨作答話正是「好的」這個意思；Das ist schön, dann… 反而生硬"
+  },
+  {
+   "word": "Schrank",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：im Schrank 指盤子在櫃子裡，原譯的「櫃子左上方」可能指櫃子外的上方"
+  },
+  {
+   "word": "Schüler",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：einen Test schreiben 是參加或作答測驗，「寫一份測驗」也會被讀成出考題"
+  },
+  {
+   "word": "Schüler",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：bei den Aufgaben helfen 指協助學生做習題，「幫學生寫」容易被讀成代寫"
+  },
+  {
+   "word": "Schwester",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：miteinander 是表示相互動作的副詞，原清單漏列"
+  },
+  {
+   "word": "Schwester",
+   "path": "senses[1].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Schwester 端餐的句子沒有醫療場所線索，可能被理解為姊姊或妹妹"
+  },
+  {
+   "word": "Schwester",
+   "path": "senses[1].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：單獨叫人向 Schwester 要毯子，讀者可能以為是向姊姊或妹妹要"
+  },
+  {
+   "word": "See",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「這座湖也可以游泳嗎」容易把湖讀成游泳的主體，需指出是在湖裡游泳"
+  },
+  {
+   "word": "sein",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「到星期五前都還在」重疊兩個時間界線，原文是持續到星期五"
+  },
+  {
+   "word": "seit",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "問題成立，但 B 的譯文丟掉「自從」（m=1）；改寫在 extra"
+  },
+  {
+   "word": "seit",
+   "path": "senses[1].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「從…以來」正是這個義項的譯法，A 的中文通順，不需改"
+  },
+  {
+   "word": "selbstständig",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：möchte 是 mögen 的第二虛擬式，原形應填 mögen"
+  },
+  {
+   "word": "Sie",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 刪掉「各位」，Sie 的譯法沒了；A 的中文可接受"
+  },
+  {
+   "word": "so",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：so 和 gegen 都標示約略時間，放在一起重複且不利於示範 so 自己就能表示大約"
+  },
+  {
+   "word": "Sohn",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：möchte 是 mögen 的第二虛擬式，原形應填 mögen"
+  },
+  {
+   "word": "spät",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「到晚上很晚才」把時段和程度直接疊在一起"
+  },
+  {
+   "word": "spät",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：sehr spät 和 letzter Bus 表明是深夜，光寫十二點半可能被讀成中午"
+  },
+  {
+   "word": "später",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：möchte 是 mögen 的第二虛擬式，原形應填 mögen"
+  },
+  {
+   "word": "Sprache",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "問題成立，但 Beim Lernen der … 名詞化對 A1 太難；改寫在 extra"
+  },
+  {
+   "word": "sprechen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「聊了很久夏天度假的事」把表示時長的補語卡在動詞和主題之間"
+  },
+  {
+   "word": "Stadt",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：單獨說 im Norden 沒交代是什麼地方的北部"
+  },
+  {
+   "word": "Stelle",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：只問 die richtige Stelle 沒線索可判斷是地點、段落還是職位"
+  },
+  {
+   "word": "stellen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：gern 在這裡是鼓勵大家提問，沒有要求大家盡量多問"
+  },
+  {
+   "word": "stellen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：im Keller 說的是把瓶子放在地下室裡，中文的「地下室的門旁邊」也可能被讀成在外面"
+  },
+  {
+   "word": "Stock",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：fünf Stock hoch 是偏地區口語的樓層計數，標準課堂用語可改用序數加 Stock"
+  },
+  {
+   "word": "Student",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Viele Studenten 配上 zusammen in einer Wohnung 容易理解成這裡許多學生全部擠在"
+  },
+  {
+   "word": "Student",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「新大學生」把「新」黏在身分上，容易讀成剛成為大學生而不是新來的學生"
+  },
+  {
+   "word": "studieren",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：möchte 是 mögen 的第二虛擬式，原形應填 mögen"
+  },
+  {
+   "word": "Studium",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「大學科系」不是 Studium 的意思；改寫在 extra"
+  },
+  {
+   "word": "Studium",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：möchte 是 mögen 的第二虛擬式，原形應填 mögen"
+  },
+  {
+   "word": "Studium",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「上大學」沒對應義項「大學學業」；改寫在 extra"
+  },
+  {
+   "word": "tanzen",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：ihre Gruppe 過於籠統，單獨顯示時不清楚是和哪種團體跳舞"
+  },
+  {
+   "word": "Tasche",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「把手插在口袋裡」在中文本來就可描述狀態，B 的譯法較不自然"
+  },
+  {
+   "word": "Teil",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "問題成立，但 Teil eins der Serie 不自然；改寫在 extra"
+  },
+  {
+   "word": "Teil",
+   "path": "senses[1].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "Ein Teil 看不出中性，不能示範 das Teil；改寫在 extra"
+  },
+  {
+   "word": "Test",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的中文丟掉目標字「測驗」；改寫在 extra"
+  },
+  {
+   "word": "Test",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「我測驗只錯了兩個地方」像是測驗地點出錯，原文說答題只有兩處錯誤"
+  },
+  {
+   "word": "Ticket",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：beim Fahrer zeigen 只表示在司機那裡出示，表示把票給司機看應用與格 dem Fahrer"
+  },
+  {
+   "word": "Tochter",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：eigentlich 在這個詢問年齡的句子是自然轉入話題，原譯的「到底」帶出追問或不耐煩"
+  },
+  {
+   "word": "Toilette",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：am Ende von jedem Wagen 在公共告示中生硬，且應說清楚是這班列車的配置"
+  },
+  {
+   "word": "tot",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「植物可惜已經死了」把說話者的惋惜放在植物後面，讀起來像是植物自身的心情"
+  },
+  {
+   "word": "treffen",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：meine alte Lehrerin 既能指以前的老師，也能指年長的老師"
+  },
+  {
+   "word": "trinken",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：möchten 是 mögen 的第二虛擬式，原形應填 mögen"
+  },
+  {
+   "word": "über",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「還是濕的」多了原文沒有的「還」；只改中文寫在 extra"
+  },
+  {
+   "word": "überweisen",
+   "path": "senses[1].examples[0]",
+   "type": "sense_mismatch",
+   "action": "skip",
+   "reason": "義項註明也常用 zu + Dat，保留一句 zum 示範；另兩句已改 an + Akk"
+  },
+  {
+   "word": "überweisen",
+   "path": "senses[1].examples[2]",
+   "type": "sense_mismatch",
+   "action": "apply",
+   "reason": "同意：轉診義項指定 an 加第四格，原句用的是 zu 加第三格"
+  },
+  {
+   "word": "überweisen",
+   "path": "senses[1].examples[3]",
+   "type": "sense_mismatch",
+   "action": "apply",
+   "reason": "同意：轉診義項指定 an 加第四格，原句用的是 zu 加第三格"
+  }
+ ],
+ "extra": [
+  {
+   "word": "sagen",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Warum hast du mir nichts von deinem neuen Job gesagt?",
+    "zh": "你的新工作，你為什麼什麼都沒告訴我？",
+    "m": 2,
+    "form": [
+     "gesagt"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "neu",
+      "f": [
+       "neuen"
+      ]
+     },
+     {
+      "w": "Job",
+      "f": [
+       "Job"
+      ]
+     }
+    ]
+   },
+   "reason": "原譯兩個受詞連在一起；改成先提主題，保留「告訴」"
+  },
+  {
+   "word": "schließen",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Die Lehrerin schließt die Stunde mit einem Lied.",
+    "zh": "老師用一首歌結束這堂課。",
+    "m": 3,
+    "form": [
+     "schließt"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Lehrerin",
+      "f": [
+       "Lehrerin"
+      ]
+     },
+     {
+      "w": "Stunde",
+      "f": [
+       "Stunde"
+      ]
+     },
+     {
+      "w": "Lied",
+      "f": [
+       "Lied"
+      ]
+     }
+    ]
+   },
+   "reason": "den Unterricht schließen 生硬，改 die Stunde"
+  },
+  {
+   "word": "seit",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Seit Montag regnet es hier ohne Pause.",
+    "zh": "自從星期一起，這裡就一直下雨。",
+    "m": 1,
+    "form": [
+     "Seit"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Montag",
+      "f": [
+       "Montag"
+      ]
+     },
+     {
+      "w": "regnen",
+      "f": [
+       "regnet"
+      ]
+     },
+     {
+      "w": "hier",
+      "f": [
+       "hier"
+      ]
+     },
+     {
+      "w": "Pause",
+      "f": [
+       "Pause"
+      ]
+     }
+    ]
+   },
+   "reason": "中文補上「下雨」，保留「自從」"
+  },
+  {
+   "word": "Sprache",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "In Japan sind die Sprache und die Schrift für viele Touristen schwer.",
+    "zh": "在日本，語言和文字對很多觀光客來說都很難。",
+    "m": 1,
+    "form": [
+     "Sprache"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "sein",
+      "f": [
+       "sind"
+      ]
+     },
+     {
+      "w": "Schrift",
+      "f": [
+       "Schrift"
+      ]
+     },
+     {
+      "w": "viel",
+      "f": [
+       "viele"
+      ]
+     },
+     {
+      "w": "Tourist",
+      "f": [
+       "Touristen"
+      ]
+     },
+     {
+      "w": "schwer",
+      "f": [
+       "schwer"
+      ]
+     }
+    ]
+   },
+   "reason": "原句 das Land 沒有指涉；改成具體國家、A1 主句"
+  },
+  {
+   "word": "Studium",
+   "path": "senses[0].examples[0]",
+   "value": {
+    "de": "Das Studium dauert vier Jahre.",
+    "zh": "完成大學學業需要四年。",
+    "m": 1,
+    "form": [
+     "Studium"
+    ],
+    "len": "短",
+    "lemmas": [
+     {
+      "w": "dauern",
+      "f": [
+       "dauert"
+      ]
+     },
+     {
+      "w": "Jahr",
+      "f": [
+       "Jahre"
+      ]
+     }
+    ]
+   },
+   "reason": "「讀」硬接「學業」；改成自然說法並保留「大學學業」"
+  },
+  {
+   "word": "Studium",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Neben dem Studium arbeitet Jan jeden Freitag in einem kleinen Café.",
+    "zh": "大學學業之外，揚每個星期五還在一家小咖啡館工作。",
+    "m": 1,
+    "form": [
+     "Studium"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "arbeiten",
+      "f": [
+       "arbeitet"
+      ]
+     },
+     {
+      "w": "Freitag",
+      "f": [
+       "Freitag"
+      ]
+     },
+     {
+      "w": "klein",
+      "f": [
+       "kleinen"
+      ]
+     },
+     {
+      "w": "Café",
+      "f": [
+       "Café"
+      ]
+     }
+    ]
+   },
+   "reason": "補成平行結構並保留「大學學業」"
+  },
+  {
+   "word": "Teil",
+   "path": "senses[0].examples[0]",
+   "value": {
+    "de": "Der Film hat drei Teile.",
+    "zh": "這部電影分成三個部分。",
+    "m": 1,
+    "form": [
+     "Teile"
+    ],
+    "len": "短",
+    "lemmas": [
+     {
+      "w": "Film",
+      "f": [
+       "Film"
+      ]
+     },
+     {
+      "w": "haben",
+      "f": [
+       "hat"
+      ]
+     }
+    ]
+   },
+   "reason": "der erste Teil 沒有指涉；改成交代是電影的部分，長度留在短句"
+  },
+  {
+   "word": "Teil",
+   "path": "senses[1].examples[0]",
+   "value": {
+    "de": "Dieses Teil am Fahrrad ist kaputt.",
+    "zh": "腳踏車上的這個零件壞了。",
+    "m": 1,
+    "form": [
+     "Teil"
+    ],
+    "len": "短",
+    "lemmas": [
+     {
+      "w": "Fahrrad",
+      "f": [
+       "Fahrrad"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "ist"
+      ]
+     },
+     {
+      "w": "kaputt",
+      "f": [
+       "kaputt"
+      ]
+     }
+    ]
+   },
+   "reason": "Das Teil 單獨看不出是零件；加上腳踏車，用 dieses 示範中性"
+  },
+  {
+   "word": "Test",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Morgen schreiben wir einen Test in Englisch.",
+    "zh": "明天我們要考英文測驗。",
+    "m": 1,
+    "form": [
+     "Test"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "morgen",
+      "f": [
+       "Morgen"
+      ]
+     },
+     {
+      "w": "schreiben",
+      "f": [
+       "schreiben"
+      ]
+     },
+     {
+      "w": "Englisch",
+      "f": [
+       "Englisch"
+      ]
+     }
+    ]
+   },
+   "reason": "「寫測驗」可能讀成出題；改「考」並保留「測驗」"
+  },
+  {
+   "word": "über",
+   "path": "senses[1].examples[3]",
+   "value": {
+    "de": "Es hat die ganze Nacht über geregnet, jetzt ist der Garten nass.",
+    "zh": "雨下了一整夜，現在花園都濕了。",
+    "m": 2,
+    "form": [
+     "über"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "ganz",
+      "f": [
+       "ganze"
+      ]
+     },
+     {
+      "w": "Nacht",
+      "f": [
+       "Nacht"
+      ]
+     },
+     {
+      "w": "regnen",
+      "f": [
+       "geregnet"
+      ]
+     },
+     {
+      "w": "jetzt",
+      "f": [
+       "jetzt"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "ist"
+      ]
+     },
+     {
+      "w": "Garten",
+      "f": [
+       "Garten"
+      ]
+     },
+     {
+      "w": "nass",
+      "f": [
+       "nass"
+      ]
+     }
+    ]
+   },
+   "reason": "「整個晚上」不是整夜；改成一整夜"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": []
+}
