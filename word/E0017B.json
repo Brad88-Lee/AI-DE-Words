@@ -1,0 +1,4749 @@
+{
+  "round": "E0017",
+  "a_sha256": "3e229f20dfe6d8a6ca1980410e7b06dc48b521f14b2997f10b7e43fa20b5e6c7",
+  "checked": 412,
+  "reviewed": [
+    [
+      "Teller",
+      0,
+      0
+    ],
+    [
+      "Teller",
+      0,
+      1
+    ],
+    [
+      "Teller",
+      0,
+      2
+    ],
+    [
+      "Teller",
+      0,
+      3
+    ],
+    [
+      "Temperatur",
+      0,
+      0
+    ],
+    [
+      "Temperatur",
+      0,
+      1
+    ],
+    [
+      "Temperatur",
+      0,
+      2
+    ],
+    [
+      "Temperatur",
+      0,
+      3
+    ],
+    [
+      "temporal",
+      0,
+      0
+    ],
+    [
+      "temporal",
+      0,
+      1
+    ],
+    [
+      "temporal",
+      0,
+      2
+    ],
+    [
+      "temporal",
+      0,
+      3
+    ],
+    [
+      "Tennis spielen",
+      0,
+      0
+    ],
+    [
+      "Tennis spielen",
+      0,
+      1
+    ],
+    [
+      "Tennis spielen",
+      0,
+      2
+    ],
+    [
+      "Tennis spielen",
+      0,
+      3
+    ],
+    [
+      "Teppich",
+      0,
+      0
+    ],
+    [
+      "Teppich",
+      0,
+      1
+    ],
+    [
+      "Teppich",
+      0,
+      2
+    ],
+    [
+      "Teppich",
+      0,
+      3
+    ],
+    [
+      "Terminkalender",
+      0,
+      0
+    ],
+    [
+      "Terminkalender",
+      0,
+      1
+    ],
+    [
+      "Terminkalender",
+      0,
+      2
+    ],
+    [
+      "Terminkalender",
+      0,
+      3
+    ],
+    [
+      "Terrasse",
+      0,
+      0
+    ],
+    [
+      "Terrasse",
+      0,
+      1
+    ],
+    [
+      "Terrasse",
+      0,
+      2
+    ],
+    [
+      "Terrasse",
+      0,
+      3
+    ],
+    [
+      "Textanfang",
+      0,
+      0
+    ],
+    [
+      "Textanfang",
+      0,
+      1
+    ],
+    [
+      "Textanfang",
+      0,
+      2
+    ],
+    [
+      "Textanfang",
+      0,
+      3
+    ],
+    [
+      "texten",
+      0,
+      0
+    ],
+    [
+      "texten",
+      0,
+      1
+    ],
+    [
+      "texten",
+      0,
+      2
+    ],
+    [
+      "texten",
+      0,
+      3
+    ],
+    [
+      "Theater",
+      0,
+      0
+    ],
+    [
+      "Theater",
+      0,
+      1
+    ],
+    [
+      "Theater",
+      0,
+      2
+    ],
+    [
+      "Theater",
+      0,
+      3
+    ],
+    [
+      "Tiefgarage",
+      0,
+      0
+    ],
+    [
+      "Tiefgarage",
+      0,
+      1
+    ],
+    [
+      "Tiefgarage",
+      0,
+      2
+    ],
+    [
+      "Tiefgarage",
+      0,
+      3
+    ],
+    [
+      "tja",
+      0,
+      0
+    ],
+    [
+      "tja",
+      0,
+      1
+    ],
+    [
+      "tja",
+      0,
+      2
+    ],
+    [
+      "tja",
+      0,
+      3
+    ],
+    [
+      "Tomatensalat",
+      0,
+      0
+    ],
+    [
+      "Tomatensalat",
+      0,
+      1
+    ],
+    [
+      "Tomatensalat",
+      0,
+      2
+    ],
+    [
+      "Tomatensalat",
+      0,
+      3
+    ],
+    [
+      "Top-Designer",
+      0,
+      0
+    ],
+    [
+      "Top-Designer",
+      0,
+      1
+    ],
+    [
+      "Top-Designer",
+      0,
+      2
+    ],
+    [
+      "Top-Designer",
+      0,
+      3
+    ],
+    [
+      "Top-Party-Erlebnis",
+      0,
+      0
+    ],
+    [
+      "Top-Party-Erlebnis",
+      0,
+      1
+    ],
+    [
+      "Top-Party-Erlebnis",
+      0,
+      2
+    ],
+    [
+      "Top-Party-Erlebnis",
+      0,
+      3
+    ],
+    [
+      "tragen",
+      0,
+      0
+    ],
+    [
+      "tragen",
+      0,
+      1
+    ],
+    [
+      "tragen",
+      0,
+      2
+    ],
+    [
+      "tragen",
+      0,
+      3
+    ],
+    [
+      "Traum",
+      0,
+      0
+    ],
+    [
+      "Traum",
+      0,
+      1
+    ],
+    [
+      "Traum",
+      0,
+      2
+    ],
+    [
+      "Traum",
+      0,
+      3
+    ],
+    [
+      "Traumhaus",
+      0,
+      0
+    ],
+    [
+      "Traumhaus",
+      0,
+      1
+    ],
+    [
+      "Traumhaus",
+      0,
+      2
+    ],
+    [
+      "Traumhaus",
+      0,
+      3
+    ],
+    [
+      "Traumwetter",
+      0,
+      0
+    ],
+    [
+      "Traumwetter",
+      0,
+      1
+    ],
+    [
+      "Traumwetter",
+      0,
+      2
+    ],
+    [
+      "Traumwetter",
+      0,
+      3
+    ],
+    [
+      "Traumwohnung",
+      0,
+      0
+    ],
+    [
+      "Traumwohnung",
+      0,
+      1
+    ],
+    [
+      "Traumwohnung",
+      0,
+      2
+    ],
+    [
+      "Traumwohnung",
+      0,
+      3
+    ],
+    [
+      "traurig",
+      0,
+      0
+    ],
+    [
+      "traurig",
+      0,
+      1
+    ],
+    [
+      "traurig",
+      0,
+      2
+    ],
+    [
+      "traurig",
+      0,
+      3
+    ],
+    [
+      "trotzdem",
+      0,
+      0
+    ],
+    [
+      "trotzdem",
+      0,
+      1
+    ],
+    [
+      "trotzdem",
+      0,
+      2
+    ],
+    [
+      "trotzdem",
+      0,
+      3
+    ],
+    [
+      "Tschechisch",
+      0,
+      0
+    ],
+    [
+      "Tschechisch",
+      0,
+      1
+    ],
+    [
+      "Tschechisch",
+      0,
+      2
+    ],
+    [
+      "Tschechisch",
+      0,
+      3
+    ],
+    [
+      "Türkei",
+      0,
+      0
+    ],
+    [
+      "Türkei",
+      0,
+      1
+    ],
+    [
+      "Türkei",
+      0,
+      2
+    ],
+    [
+      "Türkei",
+      0,
+      3
+    ],
+    [
+      "Turm",
+      0,
+      0
+    ],
+    [
+      "Turm",
+      0,
+      1
+    ],
+    [
+      "Turm",
+      0,
+      2
+    ],
+    [
+      "Turm",
+      0,
+      3
+    ],
+    [
+      "typisch",
+      0,
+      0
+    ],
+    [
+      "typisch",
+      0,
+      1
+    ],
+    [
+      "typisch",
+      0,
+      2
+    ],
+    [
+      "typisch",
+      0,
+      3
+    ],
+    [
+      "U-Bahn",
+      0,
+      0
+    ],
+    [
+      "U-Bahn",
+      0,
+      1
+    ],
+    [
+      "U-Bahn",
+      0,
+      2
+    ],
+    [
+      "U-Bahn",
+      0,
+      3
+    ],
+    [
+      "üben",
+      0,
+      0
+    ],
+    [
+      "üben",
+      0,
+      1
+    ],
+    [
+      "üben",
+      0,
+      2
+    ],
+    [
+      "üben",
+      0,
+      3
+    ],
+    [
+      "überall",
+      0,
+      0
+    ],
+    [
+      "überall",
+      0,
+      1
+    ],
+    [
+      "überall",
+      0,
+      2
+    ],
+    [
+      "überall",
+      0,
+      3
+    ],
+    [
+      "überfliegen",
+      0,
+      0
+    ],
+    [
+      "überfliegen",
+      0,
+      1
+    ],
+    [
+      "überfliegen",
+      0,
+      2
+    ],
+    [
+      "überfliegen",
+      0,
+      3
+    ],
+    [
+      "überlegen",
+      0,
+      0
+    ],
+    [
+      "überlegen",
+      0,
+      1
+    ],
+    [
+      "überlegen",
+      0,
+      2
+    ],
+    [
+      "überlegen",
+      0,
+      3
+    ],
+    [
+      "überprüfen",
+      0,
+      0
+    ],
+    [
+      "überprüfen",
+      0,
+      1
+    ],
+    [
+      "überprüfen",
+      0,
+      2
+    ],
+    [
+      "überprüfen",
+      0,
+      3
+    ],
+    [
+      "Überraschungsparty",
+      0,
+      0
+    ],
+    [
+      "Überraschungsparty",
+      0,
+      1
+    ],
+    [
+      "Überraschungsparty",
+      0,
+      2
+    ],
+    [
+      "Überraschungsparty",
+      0,
+      3
+    ],
+    [
+      "übersetzen",
+      0,
+      0
+    ],
+    [
+      "übersetzen",
+      0,
+      1
+    ],
+    [
+      "übersetzen",
+      0,
+      2
+    ],
+    [
+      "übersetzen",
+      0,
+      3
+    ],
+    [
+      "Uhrzeit",
+      0,
+      0
+    ],
+    [
+      "Uhrzeit",
+      0,
+      1
+    ],
+    [
+      "Uhrzeit",
+      0,
+      2
+    ],
+    [
+      "Uhrzeit",
+      0,
+      3
+    ],
+    [
+      "um die Welt segeln",
+      0,
+      0
+    ],
+    [
+      "um die Welt segeln",
+      0,
+      1
+    ],
+    [
+      "um die Welt segeln",
+      0,
+      2
+    ],
+    [
+      "um die Welt segeln",
+      0,
+      3
+    ],
+    [
+      "Umfrage",
+      0,
+      0
+    ],
+    [
+      "Umfrage",
+      0,
+      1
+    ],
+    [
+      "Umfrage",
+      0,
+      2
+    ],
+    [
+      "Umfrage",
+      0,
+      3
+    ],
+    [
+      "umsteigen",
+      0,
+      0
+    ],
+    [
+      "umsteigen",
+      0,
+      1
+    ],
+    [
+      "umsteigen",
+      0,
+      2
+    ],
+    [
+      "umsteigen",
+      0,
+      3
+    ],
+    [
+      "unbedingt",
+      0,
+      0
+    ],
+    [
+      "unbedingt",
+      0,
+      1
+    ],
+    [
+      "unbedingt",
+      0,
+      2
+    ],
+    [
+      "unbedingt",
+      0,
+      3
+    ],
+    [
+      "unfreundlich",
+      0,
+      0
+    ],
+    [
+      "unfreundlich",
+      0,
+      1
+    ],
+    [
+      "unfreundlich",
+      0,
+      2
+    ],
+    [
+      "unfreundlich",
+      0,
+      3
+    ],
+    [
+      "Ungarisch",
+      0,
+      0
+    ],
+    [
+      "Ungarisch",
+      0,
+      1
+    ],
+    [
+      "Ungarisch",
+      0,
+      2
+    ],
+    [
+      "Ungarisch",
+      0,
+      3
+    ],
+    [
+      "ungefähr",
+      0,
+      0
+    ],
+    [
+      "ungefähr",
+      0,
+      1
+    ],
+    [
+      "ungefähr",
+      0,
+      2
+    ],
+    [
+      "ungefähr",
+      0,
+      3
+    ],
+    [
+      "unglaublich",
+      0,
+      0
+    ],
+    [
+      "unglaublich",
+      0,
+      1
+    ],
+    [
+      "unglaublich",
+      0,
+      2
+    ],
+    [
+      "unglaublich",
+      0,
+      3
+    ],
+    [
+      "unglücklich",
+      0,
+      0
+    ],
+    [
+      "unglücklich",
+      0,
+      1
+    ],
+    [
+      "unglücklich",
+      0,
+      2
+    ],
+    [
+      "unglücklich",
+      0,
+      3
+    ],
+    [
+      "unhöflich",
+      0,
+      0
+    ],
+    [
+      "unhöflich",
+      0,
+      1
+    ],
+    [
+      "unhöflich",
+      0,
+      2
+    ],
+    [
+      "unhöflich",
+      0,
+      3
+    ],
+    [
+      "Uni",
+      0,
+      0
+    ],
+    [
+      "Uni",
+      0,
+      1
+    ],
+    [
+      "Uni",
+      0,
+      2
+    ],
+    [
+      "Uni",
+      0,
+      3
+    ],
+    [
+      "uninteressant",
+      0,
+      0
+    ],
+    [
+      "uninteressant",
+      0,
+      1
+    ],
+    [
+      "uninteressant",
+      0,
+      2
+    ],
+    [
+      "uninteressant",
+      0,
+      3
+    ],
+    [
+      "Universität",
+      0,
+      0
+    ],
+    [
+      "Universität",
+      0,
+      1
+    ],
+    [
+      "Universität",
+      0,
+      2
+    ],
+    [
+      "Universität",
+      0,
+      3
+    ],
+    [
+      "Unordnung",
+      0,
+      0
+    ],
+    [
+      "Unordnung",
+      0,
+      1
+    ],
+    [
+      "Unordnung",
+      0,
+      2
+    ],
+    [
+      "Unordnung",
+      0,
+      3
+    ],
+    [
+      "unregelmäßig",
+      0,
+      0
+    ],
+    [
+      "unregelmäßig",
+      0,
+      1
+    ],
+    [
+      "unregelmäßig",
+      0,
+      2
+    ],
+    [
+      "unregelmäßig",
+      0,
+      3
+    ],
+    [
+      "unsympathisch",
+      0,
+      0
+    ],
+    [
+      "unsympathisch",
+      0,
+      1
+    ],
+    [
+      "unsympathisch",
+      0,
+      2
+    ],
+    [
+      "unsympathisch",
+      0,
+      3
+    ],
+    [
+      "Unterschied",
+      0,
+      0
+    ],
+    [
+      "Unterschied",
+      0,
+      1
+    ],
+    [
+      "Unterschied",
+      0,
+      2
+    ],
+    [
+      "Unterschied",
+      0,
+      3
+    ],
+    [
+      "Unwetter",
+      0,
+      0
+    ],
+    [
+      "Unwetter",
+      0,
+      1
+    ],
+    [
+      "Unwetter",
+      0,
+      2
+    ],
+    [
+      "Unwetter",
+      0,
+      3
+    ],
+    [
+      "Urlaubsfoto",
+      0,
+      0
+    ],
+    [
+      "Urlaubsfoto",
+      0,
+      1
+    ],
+    [
+      "Urlaubsfoto",
+      0,
+      2
+    ],
+    [
+      "Urlaubsfoto",
+      0,
+      3
+    ],
+    [
+      "Urlaubsort",
+      0,
+      0
+    ],
+    [
+      "Urlaubsort",
+      0,
+      1
+    ],
+    [
+      "Urlaubsort",
+      0,
+      2
+    ],
+    [
+      "Urlaubsort",
+      0,
+      3
+    ],
+    [
+      "Vanilleeis",
+      0,
+      0
+    ],
+    [
+      "Vanilleeis",
+      0,
+      1
+    ],
+    [
+      "Vanilleeis",
+      0,
+      2
+    ],
+    [
+      "Vanilleeis",
+      0,
+      3
+    ],
+    [
+      "Variante",
+      0,
+      0
+    ],
+    [
+      "Variante",
+      0,
+      1
+    ],
+    [
+      "Variante",
+      0,
+      2
+    ],
+    [
+      "Variante",
+      0,
+      3
+    ],
+    [
+      "verabreden",
+      0,
+      0
+    ],
+    [
+      "verabreden",
+      0,
+      1
+    ],
+    [
+      "verabreden",
+      0,
+      2
+    ],
+    [
+      "verabreden",
+      0,
+      3
+    ],
+    [
+      "verabreden",
+      1,
+      0
+    ],
+    [
+      "verabreden",
+      1,
+      1
+    ],
+    [
+      "verabreden",
+      1,
+      2
+    ],
+    [
+      "verabreden",
+      1,
+      3
+    ],
+    [
+      "verabschieden",
+      0,
+      0
+    ],
+    [
+      "verabschieden",
+      0,
+      1
+    ],
+    [
+      "verabschieden",
+      0,
+      2
+    ],
+    [
+      "verabschieden",
+      0,
+      3
+    ],
+    [
+      "verabschieden",
+      1,
+      0
+    ],
+    [
+      "verabschieden",
+      1,
+      1
+    ],
+    [
+      "verabschieden",
+      1,
+      2
+    ],
+    [
+      "verabschieden",
+      1,
+      3
+    ],
+    [
+      "verabschieden",
+      2,
+      0
+    ],
+    [
+      "verabschieden",
+      2,
+      1
+    ],
+    [
+      "verabschieden",
+      2,
+      2
+    ],
+    [
+      "verabschieden",
+      2,
+      3
+    ],
+    [
+      "verbieten",
+      0,
+      0
+    ],
+    [
+      "verbieten",
+      0,
+      1
+    ],
+    [
+      "verbieten",
+      0,
+      2
+    ],
+    [
+      "verbieten",
+      0,
+      3
+    ],
+    [
+      "vereinbaren",
+      0,
+      0
+    ],
+    [
+      "vereinbaren",
+      0,
+      1
+    ],
+    [
+      "vereinbaren",
+      0,
+      2
+    ],
+    [
+      "vereinbaren",
+      0,
+      3
+    ],
+    [
+      "Vergangene",
+      0,
+      0
+    ],
+    [
+      "Vergangene",
+      0,
+      1
+    ],
+    [
+      "Vergangene",
+      0,
+      2
+    ],
+    [
+      "Vergangene",
+      0,
+      3
+    ],
+    [
+      "Vergangenheit",
+      0,
+      0
+    ],
+    [
+      "Vergangenheit",
+      0,
+      1
+    ],
+    [
+      "Vergangenheit",
+      0,
+      2
+    ],
+    [
+      "Vergangenheit",
+      0,
+      3
+    ],
+    [
+      "Vergleich",
+      0,
+      0
+    ],
+    [
+      "Vergleich",
+      0,
+      1
+    ],
+    [
+      "Vergleich",
+      0,
+      2
+    ],
+    [
+      "Vergleich",
+      0,
+      3
+    ],
+    [
+      "vergleichen",
+      0,
+      0
+    ],
+    [
+      "vergleichen",
+      0,
+      1
+    ],
+    [
+      "vergleichen",
+      0,
+      2
+    ],
+    [
+      "vergleichen",
+      0,
+      3
+    ],
+    [
+      "Verkehrsmittel",
+      0,
+      0
+    ],
+    [
+      "Verkehrsmittel",
+      0,
+      1
+    ],
+    [
+      "Verkehrsmittel",
+      0,
+      2
+    ],
+    [
+      "Verkehrsmittel",
+      0,
+      3
+    ],
+    [
+      "Verlag",
+      0,
+      0
+    ],
+    [
+      "Verlag",
+      0,
+      1
+    ],
+    [
+      "Verlag",
+      0,
+      2
+    ],
+    [
+      "Verlag",
+      0,
+      3
+    ],
+    [
+      "vermuten",
+      0,
+      0
+    ],
+    [
+      "vermuten",
+      0,
+      1
+    ],
+    [
+      "vermuten",
+      0,
+      2
+    ],
+    [
+      "vermuten",
+      0,
+      3
+    ],
+    [
+      "Vermutung",
+      0,
+      0
+    ],
+    [
+      "Vermutung",
+      0,
+      1
+    ],
+    [
+      "Vermutung",
+      0,
+      2
+    ],
+    [
+      "Vermutung",
+      0,
+      3
+    ],
+    [
+      "verschieben",
+      0,
+      0
+    ],
+    [
+      "verschieben",
+      0,
+      1
+    ],
+    [
+      "verschieben",
+      0,
+      2
+    ],
+    [
+      "verschieben",
+      0,
+      3
+    ],
+    [
+      "verschiedene",
+      0,
+      0
+    ],
+    [
+      "verschiedene",
+      0,
+      1
+    ],
+    [
+      "verschiedene",
+      0,
+      2
+    ],
+    [
+      "verschiedene",
+      0,
+      3
+    ],
+    [
+      "verstärken",
+      0,
+      0
+    ],
+    [
+      "verstärken",
+      0,
+      1
+    ],
+    [
+      "verstärken",
+      0,
+      2
+    ],
+    [
+      "verstärken",
+      0,
+      3
+    ],
+    [
+      "versteigern",
+      0,
+      0
+    ],
+    [
+      "versteigern",
+      0,
+      1
+    ],
+    [
+      "versteigern",
+      0,
+      2
+    ],
+    [
+      "versteigern",
+      0,
+      3
+    ],
+    [
+      "verwenden",
+      0,
+      0
+    ],
+    [
+      "verwenden",
+      0,
+      1
+    ],
+    [
+      "verwenden",
+      0,
+      2
+    ],
+    [
+      "verwenden",
+      0,
+      3
+    ],
+    [
+      "Verwendung",
+      0,
+      0
+    ],
+    [
+      "Verwendung",
+      0,
+      1
+    ],
+    [
+      "Verwendung",
+      0,
+      2
+    ],
+    [
+      "Verwendung",
+      0,
+      3
+    ],
+    [
+      "viele",
+      0,
+      0
+    ],
+    [
+      "viele",
+      0,
+      1
+    ],
+    [
+      "viele",
+      0,
+      2
+    ],
+    [
+      "viele",
+      0,
+      3
+    ],
+    [
+      "viele Fremdsprachen lernen",
+      0,
+      0
+    ],
+    [
+      "viele Fremdsprachen lernen",
+      0,
+      1
+    ],
+    [
+      "viele Fremdsprachen lernen",
+      0,
+      2
+    ],
+    [
+      "viele Fremdsprachen lernen",
+      0,
+      3
+    ],
+    [
+      "vielen Dank",
+      0,
+      0
+    ],
+    [
+      "vielen Dank",
+      0,
+      1
+    ],
+    [
+      "vielen Dank",
+      0,
+      2
+    ],
+    [
+      "vielen Dank",
+      0,
+      3
+    ],
+    [
+      "Viertel",
+      0,
+      0
+    ],
+    [
+      "Viertel",
+      0,
+      1
+    ],
+    [
+      "Viertel",
+      0,
+      2
+    ],
+    [
+      "Viertel",
+      0,
+      3
+    ],
+    [
+      "Viertel",
+      1,
+      0
+    ],
+    [
+      "Viertel",
+      1,
+      1
+    ],
+    [
+      "Viertel",
+      1,
+      2
+    ],
+    [
+      "Viertel",
+      1,
+      3
+    ],
+    [
+      "Viertel nach",
+      0,
+      0
+    ],
+    [
+      "Viertel nach",
+      0,
+      1
+    ],
+    [
+      "Viertel nach",
+      0,
+      2
+    ],
+    [
+      "Viertel nach",
+      0,
+      3
+    ],
+    [
+      "Viertel vor",
+      0,
+      0
+    ],
+    [
+      "Viertel vor",
+      0,
+      1
+    ],
+    [
+      "Viertel vor",
+      0,
+      2
+    ],
+    [
+      "Viertel vor",
+      0,
+      3
+    ],
+    [
+      "Visitenkarte",
+      0,
+      0
+    ],
+    [
+      "Visitenkarte",
+      0,
+      1
+    ],
+    [
+      "Visitenkarte",
+      0,
+      2
+    ],
+    [
+      "Visitenkarte",
+      0,
+      3
+    ],
+    [
+      "Vitamin C",
+      0,
+      0
+    ],
+    [
+      "Vitamin C",
+      0,
+      1
+    ],
+    [
+      "Vitamin C",
+      0,
+      2
+    ],
+    [
+      "Vitamin C",
+      0,
+      3
+    ],
+    [
+      "von … bis",
+      0,
+      0
+    ],
+    [
+      "von … bis",
+      0,
+      1
+    ],
+    [
+      "von … bis",
+      0,
+      2
+    ],
+    [
+      "von … bis",
+      0,
+      3
+    ],
+    [
+      "vorbeifahren",
+      0,
+      0
+    ],
+    [
+      "vorbeifahren",
+      0,
+      1
+    ],
+    [
+      "vorbeifahren",
+      0,
+      2
+    ],
+    [
+      "vorbeifahren",
+      0,
+      3
+    ],
+    [
+      "vorbeifahren",
+      1,
+      0
+    ],
+    [
+      "vorbeifahren",
+      1,
+      1
+    ],
+    [
+      "vorbeifahren",
+      1,
+      2
+    ],
+    [
+      "vorbeifahren",
+      1,
+      3
+    ],
+    [
+      "vorlesen",
+      0,
+      0
+    ],
+    [
+      "vorlesen",
+      0,
+      1
+    ],
+    [
+      "vorlesen",
+      0,
+      2
+    ],
+    [
+      "vorlesen",
+      0,
+      3
+    ],
+    [
+      "Vorliebe",
+      0,
+      0
+    ],
+    [
+      "Vorliebe",
+      0,
+      1
+    ],
+    [
+      "Vorliebe",
+      0,
+      2
+    ],
+    [
+      "Vorliebe",
+      0,
+      3
+    ],
+    [
+      "Vormittag",
+      0,
+      0
+    ],
+    [
+      "Vormittag",
+      0,
+      1
+    ],
+    [
+      "Vormittag",
+      0,
+      2
+    ],
+    [
+      "Vormittag",
+      0,
+      3
+    ],
+    [
+      "vorn",
+      0,
+      0
+    ],
+    [
+      "vorn",
+      0,
+      1
+    ],
+    [
+      "vorn",
+      0,
+      2
+    ],
+    [
+      "vorn",
+      0,
+      3
+    ],
+    [
+      "Vorschlag",
+      0,
+      0
+    ],
+    [
+      "Vorschlag",
+      0,
+      1
+    ],
+    [
+      "Vorschlag",
+      0,
+      2
+    ],
+    [
+      "Vorschlag",
+      0,
+      3
+    ],
+    [
+      "vorschlagen",
+      0,
+      0
+    ],
+    [
+      "vorschlagen",
+      0,
+      1
+    ],
+    [
+      "vorschlagen",
+      0,
+      2
+    ],
+    [
+      "vorschlagen",
+      0,
+      3
+    ],
+    [
+      "Vorspeise",
+      0,
+      0
+    ],
+    [
+      "Vorspeise",
+      0,
+      1
+    ],
+    [
+      "Vorspeise",
+      0,
+      2
+    ],
+    [
+      "Vorspeise",
+      0,
+      3
+    ],
+    [
+      "vorspielen",
+      0,
+      0
+    ],
+    [
+      "vorspielen",
+      0,
+      1
+    ],
+    [
+      "vorspielen",
+      0,
+      2
+    ],
+    [
+      "vorspielen",
+      0,
+      3
+    ],
+    [
+      "vorspielen",
+      1,
+      0
+    ],
+    [
+      "vorspielen",
+      1,
+      1
+    ],
+    [
+      "vorspielen",
+      1,
+      2
+    ],
+    [
+      "vorspielen",
+      1,
+      3
+    ],
+    [
+      "waagerecht",
+      0,
+      0
+    ],
+    [
+      "waagerecht",
+      0,
+      1
+    ],
+    [
+      "waagerecht",
+      0,
+      2
+    ],
+    [
+      "waagerecht",
+      0,
+      3
+    ],
+    [
+      "Wahnsinn",
+      0,
+      0
+    ],
+    [
+      "Wahnsinn",
+      0,
+      1
+    ],
+    [
+      "Wahnsinn",
+      0,
+      2
+    ],
+    [
+      "Wahnsinn",
+      0,
+      3
+    ],
+    [
+      "Wahnsinn",
+      1,
+      0
+    ],
+    [
+      "Wahnsinn",
+      1,
+      1
+    ],
+    [
+      "Wahnsinn",
+      1,
+      2
+    ],
+    [
+      "Wahnsinn",
+      1,
+      3
+    ],
+    [
+      "wahnsinnig",
+      0,
+      0
+    ],
+    [
+      "wahnsinnig",
+      0,
+      1
+    ],
+    [
+      "wahnsinnig",
+      0,
+      2
+    ],
+    [
+      "wahnsinnig",
+      0,
+      3
+    ]
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Temperatur",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Welche Temperatur hat das Wasser im Schwimmbad?",
+        "zh": "游泳池的水溫是多少？",
+        "m": 1,
+        "form": [
+          "Temperatur"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "haben",
+            "f": [
+              "hat"
+            ]
+          },
+          {
+            "w": "Wasser",
+            "f": [
+              "Wasser"
+            ]
+          },
+          {
+            "w": "Schwimmbad",
+            "f": [
+              "Schwimmbad"
+            ]
+          }
+        ]
+      },
+      "reason": "「水溫度」把同一概念的兩種說法接在一起。",
+      "sub": "fluency"
+    },
+    {
+      "word": "temporal",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "In dieser Übung schreibt ihr zehn Sätze mit temporalen Angaben.",
+        "zh": "這個練習要你們寫十個句子，每句都要說明時間。",
+        "m": 1,
+        "form": [
+          "temporalen"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Übung",
+            "f": [
+              "Übung"
+            ]
+          },
+          {
+            "w": "schreiben",
+            "f": [
+              "schreibt"
+            ]
+          },
+          {
+            "w": "Satz",
+            "f": [
+              "Sätze"
+            ]
+          },
+          {
+            "w": "Angabe",
+            "f": [
+              "Angaben"
+            ]
+          }
+        ]
+      },
+      "reason": "「時間說明語」難以理解，用動作交代練習要求較清楚。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Tennis spielen",
+      "path": "senses[0].examples[2]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Meine Tochter möchte im Sommer Tennis spielen.",
+        "zh": "我女兒夏天想打網球。",
+        "m": 1,
+        "form": [
+          "Tennis",
+          "spielen"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Tochter",
+            "f": [
+              "Tochter"
+            ]
+          },
+          {
+            "w": "mögen",
+            "f": [
+              "möchte"
+            ]
+          },
+          {
+            "w": "Sommer",
+            "f": [
+              "Sommer"
+            ]
+          }
+        ]
+      },
+      "reason": "möchte 是 mögen 的第二虛擬式，原形應為 mögen。"
+    },
+    {
+      "word": "Terrasse",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Wohnung hat eine große Terrasse mit Blumen.",
+        "zh": "這間公寓有一個大露台，露台上有花。",
+        "m": 1,
+        "form": [
+          "Terrasse"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Wohnung",
+            "f": [
+              "Wohnung"
+            ]
+          },
+          {
+            "w": "haben",
+            "f": [
+              "hat"
+            ]
+          },
+          {
+            "w": "groß",
+            "f": [
+              "große"
+            ]
+          },
+          {
+            "w": "Blume",
+            "f": [
+              "Blumen"
+            ]
+          }
+        ]
+      },
+      "reason": "mit Blumen 未說露台種滿花，也未說花是以何種方式放置的。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Textanfang",
+      "path": "senses[0].examples[2]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Was steht am Textanfang über die Familie?",
+        "zh": "文章開頭對這家人說了些什麼？",
+        "m": 1,
+        "form": [
+          "Textanfang"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "stehen",
+            "f": [
+              "steht"
+            ]
+          },
+          {
+            "w": "Familie",
+            "f": [
+              "Familie"
+            ]
+          }
+        ]
+      },
+      "reason": "表示文字出現的位置，am Textanfang 是自然搭配。"
+    },
+    {
+      "word": "Textanfang",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Markiert bitte alle unbekannten Wörter am Textanfang mit einem Stift.",
+        "zh": "請用筆標出文章開頭所有不認識的字。",
+        "m": 1,
+        "form": [
+          "Textanfang"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "markieren",
+            "f": [
+              "Markiert"
+            ]
+          },
+          {
+            "w": "unbekannt",
+            "f": [
+              "unbekannten"
+            ]
+          },
+          {
+            "w": "Wort",
+            "f": [
+              "Wörter"
+            ]
+          },
+          {
+            "w": "Stift",
+            "f": [
+              "Stift"
+            ]
+          }
+        ]
+      },
+      "reason": "am Textanfang 清楚標示要找單字的位置。"
+    },
+    {
+      "word": "tja",
+      "path": "senses[0].examples[3]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Tja, der letzte Bus ist schon weg, also gehen wir zu Fuß.",
+        "zh": "唉，末班公車已經開走了，那我們就走路吧。",
+        "m": 2,
+        "form": [
+          "Tja"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "letzt",
+            "f": [
+              "letzte"
+            ]
+          },
+          {
+            "w": "Bus",
+            "f": [
+              "Bus"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "schon",
+            "f": [
+              "schon"
+            ]
+          },
+          {
+            "w": "weg",
+            "f": [
+              "weg"
+            ]
+          },
+          {
+            "w": "also",
+            "f": [
+              "also"
+            ]
+          },
+          {
+            "w": "gehen",
+            "f": [
+              "gehen"
+            ]
+          },
+          {
+            "w": "Fuß",
+            "f": [
+              "Fuß"
+            ]
+          }
+        ]
+      },
+      "reason": "letzte 是帶詞尾的形式，原形欄應填 letzt。"
+    },
+    {
+      "word": "tragen",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Eltern tragen die Kosten für den Ausflug, nicht die Schule.",
+        "zh": "這次出遊的費用由家長負擔，學校不出錢。",
+        "m": 4,
+        "form": [
+          "tragen"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Eltern",
+            "f": [
+              "Eltern"
+            ]
+          },
+          {
+            "w": "Kosten",
+            "f": [
+              "Kosten"
+            ]
+          },
+          {
+            "w": "Ausflug",
+            "f": [
+              "Ausflug"
+            ]
+          },
+          {
+            "w": "Schule",
+            "f": [
+              "Schule"
+            ]
+          }
+        ]
+      },
+      "reason": "Ausflug 指出遊，原文沒有說是學校正式安排的教學活動。",
+      "sub": "meaning"
+    },
+    {
+      "word": "traurig",
+      "path": "senses[0].examples[0]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Warum bist du so traurig?",
+        "zh": "你為什麼這麼傷心？",
+        "m": 1,
+        "form": [
+          "traurig"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "sein",
+            "f": [
+              "bist"
+            ]
+          },
+          {
+            "w": "so",
+            "f": [
+              "so"
+            ]
+          }
+        ]
+      },
+      "reason": "漏列修飾 traurig 的程度副詞 so。"
+    },
+    {
+      "word": "traurig",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Das Kind ist traurig, denn sein Hund ist krank.",
+        "zh": "孩子很傷心，因為家裡的狗生病了。",
+        "m": 1,
+        "form": [
+          "traurig"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Kind",
+            "f": [
+              "Kind"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "Hund",
+            "f": [
+              "Hund"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "krank",
+            "f": [
+              "krank"
+            ]
+          }
+        ]
+      },
+      "reason": "孩子的性別沒有交代，sein 與中性名詞 Kind 一致。",
+      "sub": "person"
+    },
+    {
+      "word": "trotzdem",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Wohnung ist klein, aber trotzdem sehr gemütlich.",
+        "zh": "這間公寓很小，儘管如此，住起來還是很舒適。",
+        "m": 1,
+        "form": [
+          "trotzdem"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Wohnung",
+            "f": [
+              "Wohnung"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "klein",
+            "f": [
+              "klein"
+            ]
+          },
+          {
+            "w": "sehr",
+            "f": [
+              "sehr"
+            ]
+          },
+          {
+            "w": "gemütlich",
+            "f": [
+              "gemütlich"
+            ]
+          }
+        ]
+      },
+      "reason": "「不過儘管如此」把兩種轉折用法擠在一起。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Türkei",
+      "path": "senses[0].examples[3]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Letztes Jahr haben wir zwei Wochen Urlaub in der Türkei gemacht.",
+        "zh": "去年我們在土耳其度假兩個星期。",
+        "m": 1,
+        "form": [
+          "Türkei"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "letzt",
+            "f": [
+              "Letztes"
+            ]
+          },
+          {
+            "w": "Jahr",
+            "f": [
+              "Jahr"
+            ]
+          },
+          {
+            "w": "Woche",
+            "f": [
+              "Wochen"
+            ]
+          },
+          {
+            "w": "Urlaub",
+            "f": [
+              "Urlaub"
+            ]
+          },
+          {
+            "w": "machen",
+            "f": [
+              "gemacht"
+            ]
+          }
+        ]
+      },
+      "reason": "Letztes 是帶詞尾的形式，原形欄應填 letzt。"
+    },
+    {
+      "word": "typisch",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Das ist typisch für ihn!",
+        "zh": "這真是他一貫的作風！",
+        "m": 1,
+        "form": [
+          "typisch"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          }
+        ]
+      },
+      "reason": "「這對他來說很典型」逐字套用 für ihn，中文搭配生硬。",
+      "sub": "fluency"
+    },
+    {
+      "word": "typisch",
+      "path": "senses[0].examples[1]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Ich möchte ein typisches Gericht aus Bayern probieren.",
+        "zh": "我想嚐一道巴伐利亞特有的菜。",
+        "m": 2,
+        "form": [
+          "typisches"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "mögen",
+            "f": [
+              "möchte"
+            ]
+          },
+          {
+            "w": "Gericht",
+            "f": [
+              "Gericht"
+            ]
+          },
+          {
+            "w": "probieren",
+            "f": [
+              "probieren"
+            ]
+          }
+        ]
+      },
+      "reason": "möchte 是 mögen 的第二虛擬式，原形應為 mögen。"
+    },
+    {
+      "word": "typisch",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Regen im April ist typisch für Deutschland.",
+        "zh": "四月下雨是德國常見的天氣現象。",
+        "m": 1,
+        "form": [
+          "typisch"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Regen",
+            "f": [
+              "Regen"
+            ]
+          },
+          {
+            "w": "April",
+            "f": [
+              "April"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          }
+        ]
+      },
+      "reason": "「下雨在德國很典型」直接套用德文語序。",
+      "sub": "fluency"
+    },
+    {
+      "word": "U-Bahn",
+      "path": "senses[0].examples[2]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Nimm am besten die U-Bahn, das geht schneller.",
+        "zh": "最好搭地鐵，這樣比較快。",
+        "m": 1,
+        "form": [
+          "U-Bahn"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "nehmen",
+            "f": [
+              "Nimm"
+            ]
+          },
+          {
+            "w": "gut",
+            "f": [
+              "am"
+            ]
+          },
+          {
+            "w": "besten",
+            "f": [
+              "besten"
+            ]
+          },
+          {
+            "w": "gehen",
+            "f": [
+              "geht"
+            ]
+          },
+          {
+            "w": "schnell",
+            "f": [
+              "schneller"
+            ]
+          }
+        ]
+      },
+      "reason": "最高級副詞在此以 am besten 整體出現，應記錄完整的句中形式。"
+    },
+    {
+      "word": "Überraschungsparty",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Pst, Opa weiß nichts von der Überraschungsparty!",
+        "zh": "噓，祖父不知道驚喜派對的事！",
+        "m": 1,
+        "form": [
+          "Überraschungsparty"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Opa",
+            "f": [
+              "Opa"
+            ]
+          },
+          {
+            "w": "wissen",
+            "f": [
+              "weiß"
+            ]
+          }
+        ]
+      },
+      "reason": "Opa 沒有指明是爺爺還是外公。",
+      "sub": "meaning"
+    },
+    {
+      "word": "übersetzen",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Meine Mutter übersetzt Bücher aus dem Englischen.",
+        "zh": "我媽媽把英文原著翻譯成其他語言。",
+        "m": 1,
+        "form": [
+          "übersetzt"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Mutter",
+            "f": [
+              "Mutter"
+            ]
+          },
+          {
+            "w": "Buch",
+            "f": [
+              "Bücher"
+            ]
+          },
+          {
+            "w": "Englisch",
+            "f": [
+              "Englischen"
+            ]
+          }
+        ]
+      },
+      "reason": "aus dem Englischen 表示原文是英文，原譯沒有說明翻譯方向。",
+      "sub": "meaning"
+    },
+    {
+      "word": "übersetzen",
+      "path": "senses[0].examples[2]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Übersetzt bitte die ersten fünf Sätze ins Deutsche.",
+        "zh": "請你們把前五個句子翻譯成德文。",
+        "m": 1,
+        "form": [
+          "Übersetzt"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "erst",
+            "f": [
+              "ersten"
+            ]
+          },
+          {
+            "w": "Satz",
+            "f": [
+              "Sätze"
+            ]
+          },
+          {
+            "w": "Deutsch",
+            "f": [
+              "Deutsche"
+            ]
+          }
+        ]
+      },
+      "reason": "ersten 的原形應為 erst。"
+    },
+    {
+      "word": "um die Welt segeln",
+      "path": "senses[0].examples[1]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Wir wollen nächstes Jahr um die Welt segeln.",
+        "zh": "我們明年想駕帆船環遊世界。",
+        "m": 1,
+        "form": [
+          "um",
+          "Welt",
+          "segeln"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "wollen",
+            "f": [
+              "wollen"
+            ]
+          },
+          {
+            "w": "nächst",
+            "f": [
+              "nächstes"
+            ]
+          },
+          {
+            "w": "Jahr",
+            "f": [
+              "Jahr"
+            ]
+          }
+        ]
+      },
+      "reason": "nächstes 是帶詞尾的形式，原形欄應填 nächst。"
+    },
+    {
+      "word": "um die Welt segeln",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Meine Oma möchte mit ihrem Boot einmal um die Welt segeln.",
+        "zh": "我祖母想有一天駕著自己的帆船環遊世界。",
+        "m": 1,
+        "form": [
+          "um",
+          "Welt",
+          "segeln"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Oma",
+            "f": [
+              "Oma"
+            ]
+          },
+          {
+            "w": "mögen",
+            "f": [
+              "möchte"
+            ]
+          },
+          {
+            "w": "Boot",
+            "f": [
+              "Boot"
+            ]
+          },
+          {
+            "w": "einmal",
+            "f": [
+              "einmal"
+            ]
+          }
+        ]
+      },
+      "reason": "「開著她的船，駕帆船」重複說明交通方式，並補正 möchte 的原形。",
+      "sub": "fluency"
+    },
+    {
+      "word": "umsteigen",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Letztes Jahr ist mein Vater von Kaffee auf Tee umgestiegen.",
+        "zh": "我爸爸去年從喝咖啡改成喝茶。",
+        "m": 2,
+        "form": [
+          "umgestiegen"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "letzt",
+            "f": [
+              "Letztes"
+            ]
+          },
+          {
+            "w": "Jahr",
+            "f": [
+              "Jahr"
+            ]
+          },
+          {
+            "w": "Vater",
+            "f": [
+              "Vater"
+            ]
+          },
+          {
+            "w": "Kaffee",
+            "f": [
+              "Kaffee"
+            ]
+          },
+          {
+            "w": "Tee",
+            "f": [
+              "Tee"
+            ]
+          }
+        ]
+      },
+      "reason": "飲品通常用「改喝」描述，並把 Letztes 的原形改為 letzt。",
+      "sub": "fluency"
+    },
+    {
+      "word": "unfreundlich",
+      "path": "senses[0].examples[2]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Warum bist du heute so unfreundlich zu mir?",
+        "zh": "你今天為什麼對我這麼不友善？",
+        "m": 1,
+        "form": [
+          "unfreundlich"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "sein",
+            "f": [
+              "bist"
+            ]
+          },
+          {
+            "w": "heute",
+            "f": [
+              "heute"
+            ]
+          },
+          {
+            "w": "so",
+            "f": [
+              "so"
+            ]
+          }
+        ]
+      },
+      "reason": "漏列修飾 unfreundlich 的程度副詞 so。"
+    },
+    {
+      "word": "unglücklich",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Max ist auf dem Eis unglücklich gestürzt und trägt jetzt einen Gips.",
+        "zh": "麥克斯在冰上不幸摔倒，現在打著石膏。",
+        "m": 2,
+        "form": [
+          "unglücklich"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Eis",
+            "f": [
+              "Eis"
+            ]
+          },
+          {
+            "w": "stürzen",
+            "f": [
+              "gestürzt"
+            ]
+          },
+          {
+            "w": "tragen",
+            "f": [
+              "trägt"
+            ]
+          },
+          {
+            "w": "jetzt",
+            "f": [
+              "jetzt"
+            ]
+          },
+          {
+            "w": "Gips",
+            "f": [
+              "Gips"
+            ]
+          }
+        ]
+      },
+      "reason": "unglücklich stürzen 是描述失足受傷的自然搭配。"
+    },
+    {
+      "word": "unhöflich",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Entschuldigung, ich wollte wirklich nicht unhöflich sein.",
+        "zh": "對不起，我真的無意失禮。",
+        "m": 1,
+        "form": [
+          "unhöflich"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Entschuldigung",
+            "f": [
+              "Entschuldigung"
+            ]
+          },
+          {
+            "w": "wollen",
+            "f": [
+              "wollte"
+            ]
+          },
+          {
+            "w": "wirklich",
+            "f": [
+              "wirklich"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "sein"
+            ]
+          }
+        ]
+      },
+      "reason": "「不是有意不禮貌的」照搬德文否定結構，中文讀起來繞口。",
+      "sub": "fluency"
+    },
+    {
+      "word": "uninteressant",
+      "path": "senses[0].examples[2]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Findest du Fußball im Fernsehen wirklich so uninteressant?",
+        "zh": "你真的覺得電視上的足球這麼無趣嗎？",
+        "m": 1,
+        "form": [
+          "uninteressant"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "finden",
+            "f": [
+              "Findest"
+            ]
+          },
+          {
+            "w": "Fußball",
+            "f": [
+              "Fußball"
+            ]
+          },
+          {
+            "w": "Fernsehen",
+            "f": [
+              "Fernsehen"
+            ]
+          },
+          {
+            "w": "wirklich",
+            "f": [
+              "wirklich"
+            ]
+          },
+          {
+            "w": "so",
+            "f": [
+              "so"
+            ]
+          }
+        ]
+      },
+      "reason": "漏列修飾 uninteressant 的程度副詞 so。"
+    },
+    {
+      "word": "uninteressant",
+      "path": "senses[0].examples[3]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Der Vortrag war lang und uninteressant, deshalb sind viele Leute früher gegangen.",
+        "zh": "這場演講又長又無趣，所以很多人提早離開了。",
+        "m": 1,
+        "form": [
+          "uninteressant"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Vortrag",
+            "f": [
+              "Vortrag"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "war"
+            ]
+          },
+          {
+            "w": "lang",
+            "f": [
+              "lang"
+            ]
+          },
+          {
+            "w": "deshalb",
+            "f": [
+              "deshalb"
+            ]
+          },
+          {
+            "w": "viel",
+            "f": [
+              "viele"
+            ]
+          },
+          {
+            "w": "Leute",
+            "f": [
+              "Leute"
+            ]
+          },
+          {
+            "w": "früh",
+            "f": [
+              "früher"
+            ]
+          },
+          {
+            "w": "gehen",
+            "f": [
+              "gegangen"
+            ]
+          }
+        ]
+      },
+      "reason": "漏列修飾 Leute 的 viele。"
+    },
+    {
+      "word": "Universität",
+      "path": "senses[0].examples[1]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Mein Bruder möchte später an der Universität studieren.",
+        "zh": "我弟弟以後想在大學念書。",
+        "m": 1,
+        "form": [
+          "Universität"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Bruder",
+            "f": [
+              "Bruder"
+            ]
+          },
+          {
+            "w": "mögen",
+            "f": [
+              "möchte"
+            ]
+          },
+          {
+            "w": "später",
+            "f": [
+              "später"
+            ]
+          },
+          {
+            "w": "studieren",
+            "f": [
+              "studieren"
+            ]
+          }
+        ]
+      },
+      "reason": "möchte 是 mögen 的第二虛擬式，原形應為 mögen。"
+    },
+    {
+      "word": "unsympathisch",
+      "path": "senses[0].examples[2]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Warum ist dir der neue Nachbar so unsympathisch?",
+        "zh": "你為什麼覺得新鄰居這麼不討人喜歡？",
+        "m": 1,
+        "form": [
+          "unsympathisch"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "neu",
+            "f": [
+              "neue"
+            ]
+          },
+          {
+            "w": "Nachbar",
+            "f": [
+              "Nachbar"
+            ]
+          },
+          {
+            "w": "so",
+            "f": [
+              "so"
+            ]
+          }
+        ]
+      },
+      "reason": "漏列修飾 unsympathisch 的程度副詞 so。"
+    },
+    {
+      "word": "unsympathisch",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Mit seinen lauten Telefonaten im Zug macht er sich unsympathisch.",
+        "zh": "他在火車上大聲講電話，惹人反感。",
+        "m": 2,
+        "form": [
+          "unsympathisch"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "laut",
+            "f": [
+              "lauten"
+            ]
+          },
+          {
+            "w": "Telefonat",
+            "f": [
+              "Telefonaten"
+            ]
+          },
+          {
+            "w": "Zug",
+            "f": [
+              "Zug"
+            ]
+          },
+          {
+            "w": "machen",
+            "f": [
+              "macht"
+            ]
+          }
+        ]
+      },
+      "reason": "中文可直接表達他的行為引起反感，「讓自己變得令人反感」生硬。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Urlaubsfoto",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Oma hat unser Urlaubsfoto an die Wand gehängt.",
+        "zh": "祖母把我們的度假照片掛在牆上。",
+        "m": 1,
+        "form": [
+          "Urlaubsfoto"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Oma",
+            "f": [
+              "Oma"
+            ]
+          },
+          {
+            "w": "Wand",
+            "f": [
+              "Wand"
+            ]
+          },
+          {
+            "w": "hängen",
+            "f": [
+              "gehängt"
+            ]
+          }
+        ]
+      },
+      "reason": "Oma 沒有指明是奶奶還是外婆。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Urlaubsfoto",
+      "path": "senses[0].examples[3]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Am Abend schauen wir zusammen die Urlaubsfotos von letztem Sommer an.",
+        "zh": "晚上我們一起看去年夏天的度假照片。",
+        "m": 1,
+        "form": [
+          "Urlaubsfotos"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Abend",
+            "f": [
+              "Abend"
+            ]
+          },
+          {
+            "w": "anschauen",
+            "f": [
+              "schauen",
+              "an"
+            ]
+          },
+          {
+            "w": "zusammen",
+            "f": [
+              "zusammen"
+            ]
+          },
+          {
+            "w": "letzt",
+            "f": [
+              "letztem"
+            ]
+          },
+          {
+            "w": "Sommer",
+            "f": [
+              "Sommer"
+            ]
+          }
+        ]
+      },
+      "reason": "letztem 是帶詞尾的形式，原形欄應填 letzt。"
+    },
+    {
+      "word": "Vanilleeis",
+      "path": "senses[0].examples[0]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Ich möchte zwei Kugeln Vanilleeis.",
+        "zh": "我要兩球香草冰淇淋。",
+        "m": 1,
+        "form": [
+          "Vanilleeis"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "mögen",
+            "f": [
+              "möchte"
+            ]
+          },
+          {
+            "w": "Kugel",
+            "f": [
+              "Kugeln"
+            ]
+          }
+        ]
+      },
+      "reason": "möchte 是 mögen 的第二虛擬式，原形應為 mögen。"
+    },
+    {
+      "word": "Variante",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Das Rezept gibt es auch in einer Variante ohne Fleisch und Eier.",
+        "zh": "這份食譜也有不加肉和蛋的版本。",
+        "m": 2,
+        "form": [
+          "Variante"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Rezept",
+            "f": [
+              "Rezept"
+            ]
+          },
+          {
+            "w": "geben",
+            "f": [
+              "gibt"
+            ]
+          },
+          {
+            "w": "auch",
+            "f": [
+              "auch"
+            ]
+          },
+          {
+            "w": "Fleisch",
+            "f": [
+              "Fleisch"
+            ]
+          },
+          {
+            "w": "Ei",
+            "f": [
+              "Eier"
+            ]
+          }
+        ]
+      },
+      "reason": "食譜的變化形式在這裡指同一道菜的另一個版本。",
+      "sub": "fluency"
+    },
+    {
+      "word": "verabreden",
+      "path": "senses[0].examples[1]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Lisa und ich sind im Café zum Frühstück verabredet.",
+        "zh": "我和莉莎約好在咖啡館吃早餐。",
+        "m": 1,
+        "form": [
+          "verabredet"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Frühstück",
+            "f": [
+              "Frühstück"
+            ]
+          }
+        ]
+      },
+      "reason": "原句的 im Café 也可能是訂約當下所在的位置，改用 sein verabredet 搭配活動來交代約見內容。"
+    },
+    {
+      "word": "verabschieden",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Ich muss mich noch von meiner Oma verabschieden.",
+        "zh": "我還得跟祖母道別。",
+        "m": 1,
+        "form": [
+          "verabschieden"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "müssen",
+            "f": [
+              "muss"
+            ]
+          },
+          {
+            "w": "noch",
+            "f": [
+              "noch"
+            ]
+          },
+          {
+            "w": "Oma",
+            "f": [
+              "Oma"
+            ]
+          }
+        ]
+      },
+      "reason": "Oma 沒有指明父系或母系。",
+      "sub": "meaning"
+    },
+    {
+      "word": "verabschieden",
+      "path": "senses[1].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Herr Wolf geht nach dreißig Jahren und die Kollegen verabschieden ihn herzlich.",
+        "zh": "沃爾夫先生工作三十年後離開，同事熱情地為他送別。",
+        "m": 1,
+        "form": [
+          "verabschieden"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Herr",
+            "f": [
+              "Herr"
+            ]
+          },
+          {
+            "w": "gehen",
+            "f": [
+              "geht"
+            ]
+          },
+          {
+            "w": "Jahr",
+            "f": [
+              "Jahren"
+            ]
+          },
+          {
+            "w": "Kollege",
+            "f": [
+              "Kollegen"
+            ]
+          },
+          {
+            "w": "herzlich",
+            "f": [
+              "herzlich"
+            ]
+          }
+        ]
+      },
+      "reason": "原句的三十年可能連到同事，改用沃爾夫先生為第一個主句的主詞。"
+    },
+    {
+      "word": "Vergangene",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Opa erzählt beim Abendessen gern vom Vergangenen und von seiner Jugend.",
+        "zh": "祖父吃晚餐時喜歡聊往事，也會說起自己的年輕歲月。",
+        "m": 1,
+        "form": [
+          "Vergangenen"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Opa",
+            "f": [
+              "Opa"
+            ]
+          },
+          {
+            "w": "erzählen",
+            "f": [
+              "erzählt"
+            ]
+          },
+          {
+            "w": "Abendessen",
+            "f": [
+              "Abendessen"
+            ]
+          },
+          {
+            "w": "gern",
+            "f": [
+              "gern"
+            ]
+          },
+          {
+            "w": "Jugend",
+            "f": [
+              "Jugend"
+            ]
+          }
+        ]
+      },
+      "reason": "「講……他年輕的時候」缺乏自然搭配，也不應指定祖父是爺爺。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Vergangenheit",
+      "path": "senses[0].examples[1]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Im Deutschkurs üben wir die Zeitformen der Vergangenheit.",
+        "zh": "德語課上，我們練習各種過去時態。",
+        "m": 2,
+        "form": [
+          "Vergangenheit"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Deutschkurs",
+            "f": [
+              "Deutschkurs"
+            ]
+          },
+          {
+            "w": "üben",
+            "f": [
+              "üben"
+            ]
+          },
+          {
+            "w": "Zeitform",
+            "f": [
+              "Zeitformen"
+            ]
+          }
+        ]
+      },
+      "reason": "lernen wir die Vergangenheit 單獨看可理解成學歷史，加入 Zeitformen 可確立文法義。"
+    },
+    {
+      "word": "vergleichen",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Im Unterricht vergleichen wir heute das deutsche Schulsystem mit unserem.",
+        "zh": "今天上課時，我們比較德國和我們自己的學校制度。",
+        "m": 1,
+        "form": [
+          "vergleichen"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Unterricht",
+            "f": [
+              "Unterricht"
+            ]
+          },
+          {
+            "w": "heute",
+            "f": [
+              "heute"
+            ]
+          },
+          {
+            "w": "deutsch",
+            "f": [
+              "deutsche"
+            ]
+          },
+          {
+            "w": "Schulsystem",
+            "f": [
+              "Schulsystem"
+            ]
+          }
+        ]
+      },
+      "reason": "「拿德國的學校制度和我們的做比較」留下不自然的名詞省略。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Verlag",
+      "path": "senses[0].examples[2]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Bei welchem Verlag ist dein erstes Buch erschienen?",
+        "zh": "你的第一本書是在哪家出版社出版的？",
+        "m": 1,
+        "form": [
+          "Verlag"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "erst",
+            "f": [
+              "erstes"
+            ]
+          },
+          {
+            "w": "Buch",
+            "f": [
+              "Buch"
+            ]
+          },
+          {
+            "w": "erscheinen",
+            "f": [
+              "erschienen"
+            ]
+          }
+        ]
+      },
+      "reason": "erstes 是帶詞尾的形式，原形欄應填 erst。"
+    },
+    {
+      "word": "verschieben",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Wegen des Schnees hat die Schule den Ausflug um eine Woche verschoben.",
+        "zh": "因為積雪，學校把校外旅行延期一週。",
+        "m": 1,
+        "form": [
+          "verschoben"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Schnee",
+            "f": [
+              "Schnees"
+            ]
+          },
+          {
+            "w": "Schule",
+            "f": [
+              "Schule"
+            ]
+          },
+          {
+            "w": "Ausflug",
+            "f": [
+              "Ausflug"
+            ]
+          },
+          {
+            "w": "Woche",
+            "f": [
+              "Woche"
+            ]
+          }
+        ]
+      },
+      "reason": "wegen des Schnees 指雪造成的狀況，句子沒有說當時正在下雪。",
+      "sub": "meaning"
+    },
+    {
+      "word": "verschiedene",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Ich habe verschiedene Ideen.",
+        "zh": "我有各式各樣的想法。",
+        "m": 1,
+        "form": [
+          "verschiedene"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "haben",
+            "f": [
+              "habe"
+            ]
+          },
+          {
+            "w": "Idee",
+            "f": [
+              "Ideen"
+            ]
+          }
+        ]
+      },
+      "reason": "「各種的」在這個搭配中多了「的」。",
+      "sub": "fluency"
+    },
+    {
+      "word": "verstärken",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Wir müssen das Team mit zwei Leuten verstärken.",
+        "zh": "我們得再找兩個人加入，才能充實團隊人力。",
+        "m": 1,
+        "form": [
+          "verstärken"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "müssen",
+            "f": [
+              "müssen"
+            ]
+          },
+          {
+            "w": "Team",
+            "f": [
+              "Team"
+            ]
+          },
+          {
+            "w": "Leute",
+            "f": [
+              "Leuten"
+            ]
+          }
+        ]
+      },
+      "reason": "「多加兩個人來加強團隊」直接搬用德文的及物搭配。",
+      "sub": "fluency"
+    },
+    {
+      "word": "versteigern",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Wann wird das alte Auto von Opa versteigert?",
+        "zh": "祖父的舊車什麼時候要拍賣？",
+        "m": 1,
+        "form": [
+          "versteigert"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "alt",
+            "f": [
+              "alte"
+            ]
+          },
+          {
+            "w": "Auto",
+            "f": [
+              "Auto"
+            ]
+          },
+          {
+            "w": "Opa",
+            "f": [
+              "Opa"
+            ]
+          }
+        ]
+      },
+      "reason": "Opa 沒有指明是爺爺還是外公。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Verwendung",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Hast du dafür Verwendung?",
+        "zh": "這個你用得上嗎？",
+        "m": 2,
+        "form": [
+          "Verwendung"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "haben",
+            "f": [
+              "Hast"
+            ]
+          },
+          {
+            "w": "dafür",
+            "f": [
+              "dafür"
+            ]
+          }
+        ]
+      },
+      "reason": "「對你有用途」照搬 dafür Verwendung haben 的結構，中文應直接問能否用上。",
+      "sub": "fluency"
+    },
+    {
+      "word": "viele Fremdsprachen lernen",
+      "path": "senses[0].examples[2]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Warum lernt dein Bruder so viele Fremdsprachen?",
+        "zh": "你哥哥為什麼學習這麼多種外語？",
+        "m": 1,
+        "form": [
+          "lernt",
+          "viele",
+          "Fremdsprachen"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Bruder",
+            "f": [
+              "Bruder"
+            ]
+          },
+          {
+            "w": "so",
+            "f": [
+              "so"
+            ]
+          }
+        ]
+      },
+      "reason": "漏列修飾 viele 的程度副詞 so。"
+    },
+    {
+      "word": "viele Fremdsprachen lernen",
+      "path": "senses[0].examples[3]",
+      "type": "de_grammar",
+      "severity": "high",
+      "fix": {
+        "de": "Mein Opa hat viele Fremdsprachen gelernt und ist viel gereist.",
+        "zh": "我祖父學過多種外語，也常去旅行。",
+        "m": 1,
+        "form": [
+          "viele",
+          "Fremdsprachen",
+          "gelernt"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Opa",
+            "f": [
+              "Opa"
+            ]
+          },
+          {
+            "w": "viel",
+            "f": [
+              "viel"
+            ]
+          },
+          {
+            "w": "reisen",
+            "f": [
+              "gereist"
+            ]
+          }
+        ]
+      },
+      "reason": "以一般旅行義示範德國標準語時，reisen 的完成式用 sein，原句把 haben 同時用在 gelernt 和 gereist。"
+    },
+    {
+      "word": "vielen Dank",
+      "path": "senses[0].examples[2]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Für die Blumen vielen Dank, sie sind wunderschön!",
+        "zh": "非常感謝你送的花，花真漂亮！",
+        "m": 1,
+        "form": [
+          "vielen",
+          "Dank"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Blume",
+            "f": [
+              "Blumen"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "sind"
+            ]
+          },
+          {
+            "w": "wunderschön",
+            "f": [
+              "wunderschön"
+            ]
+          }
+        ]
+      },
+      "reason": "直接使用 Vielen Dank 為花道謝，比在 möchte sagen 中嵌入整段致謝自然。"
+    },
+    {
+      "word": "Viertel vor",
+      "path": "senses[0].examples[3]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Der letzte Bus fährt heute schon um Viertel vor elf.",
+        "zh": "今天末班公車十點四十五分就開了。",
+        "m": 1,
+        "form": [
+          "Viertel",
+          "vor"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "letzt",
+            "f": [
+              "letzte"
+            ]
+          },
+          {
+            "w": "Bus",
+            "f": [
+              "Bus"
+            ]
+          },
+          {
+            "w": "fahren",
+            "f": [
+              "fährt"
+            ]
+          },
+          {
+            "w": "heute",
+            "f": [
+              "heute"
+            ]
+          },
+          {
+            "w": "schon",
+            "f": [
+              "schon"
+            ]
+          }
+        ]
+      },
+      "reason": "letzte 是帶詞尾的形式，原形欄應填 letzt。"
+    },
+    {
+      "word": "Vitamin C",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Bei einer Erkältung trinkt Oma heißen Zitronensaft mit viel Vitamin C.",
+        "zh": "感冒時，祖母會喝富含維他命 C 的熱檸檬汁。",
+        "m": 1,
+        "form": [
+          "Vitamin",
+          "C"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Erkältung",
+            "f": [
+              "Erkältung"
+            ]
+          },
+          {
+            "w": "trinken",
+            "f": [
+              "trinkt"
+            ]
+          },
+          {
+            "w": "Oma",
+            "f": [
+              "Oma"
+            ]
+          },
+          {
+            "w": "heiß",
+            "f": [
+              "heißen"
+            ]
+          },
+          {
+            "w": "Zitronensaft",
+            "f": [
+              "Zitronensaft"
+            ]
+          },
+          {
+            "w": "viel",
+            "f": [
+              "viel"
+            ]
+          }
+        ]
+      },
+      "reason": "Oma 沒有指明是奶奶還是外婆。",
+      "sub": "meaning"
+    },
+    {
+      "word": "vorbeifahren",
+      "path": "senses[1].examples[0]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Ich fahre kurz bei Oma vorbei.",
+        "zh": "我順路去一下祖母家。",
+        "m": 1,
+        "form": [
+          "fahre",
+          "vorbei"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "kurz",
+            "f": [
+              "kurz"
+            ]
+          },
+          {
+            "w": "Oma",
+            "f": [
+              "Oma"
+            ]
+          }
+        ]
+      },
+      "reason": "Oma 沒有指明是奶奶還是外婆。",
+      "sub": "meaning"
+    },
+    {
+      "word": "vorlesen",
+      "path": "senses[0].examples[1]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Lies bitte den ersten Absatz laut vor.",
+        "zh": "請大聲朗讀第一段。",
+        "m": 1,
+        "form": [
+          "Lies",
+          "vor"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "erst",
+            "f": [
+              "ersten"
+            ]
+          },
+          {
+            "w": "Absatz",
+            "f": [
+              "Absatz"
+            ]
+          },
+          {
+            "w": "laut",
+            "f": [
+              "laut"
+            ]
+          }
+        ]
+      },
+      "reason": "ersten 是帶詞尾的形式，原形欄應填 erst。"
+    },
+    {
+      "word": "vorlesen",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Am Abend hat Oma den Kindern ein Märchen aus ihrem Lieblingsbuch vorgelesen.",
+        "zh": "晚上祖母從最喜歡的書裡唸了一篇童話給孩子們聽。",
+        "m": 2,
+        "form": [
+          "vorgelesen"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Abend",
+            "f": [
+              "Abend"
+            ]
+          },
+          {
+            "w": "Oma",
+            "f": [
+              "Oma"
+            ]
+          },
+          {
+            "w": "Kind",
+            "f": [
+              "Kindern"
+            ]
+          },
+          {
+            "w": "Märchen",
+            "f": [
+              "Märchen"
+            ]
+          },
+          {
+            "w": "Lieblingsbuch",
+            "f": [
+              "Lieblingsbuch"
+            ]
+          }
+        ]
+      },
+      "reason": "Oma 沒有指明是奶奶還是外婆。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Vorliebe",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Sie hat eine Vorliebe für Katzen.",
+        "zh": "她特別偏愛貓。",
+        "m": 1,
+        "form": [
+          "Vorliebe"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "haben",
+            "f": [
+              "hat"
+            ]
+          },
+          {
+            "w": "Katze",
+            "f": [
+              "Katzen"
+            ]
+          }
+        ]
+      },
+      "reason": "「對貓有一種偏好」直接照搬德文的名詞搭配。",
+      "sub": "fluency"
+    },
+    {
+      "word": "vorn",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Der Speisewagen befindet sich vorn im Zug.",
+        "zh": "餐車在列車的前段。",
+        "m": 1,
+        "form": [
+          "vorn"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Speisewagen",
+            "f": [
+              "Speisewagen"
+            ]
+          },
+          {
+            "w": "befinden",
+            "f": [
+              "befindet"
+            ]
+          },
+          {
+            "w": "Zug",
+            "f": [
+              "Zug"
+            ]
+          }
+        ]
+      },
+      "reason": "vorn im Zug 指列車組成的一部分，原譯容易理解成餐車在列車外面。",
+      "sub": "meaning"
+    },
+    {
+      "word": "vorschlagen",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Lehrerin hat uns ein gutes Buch für die Ferien vorgeschlagen.",
+        "zh": "老師推薦了一本好書，讓我們假期時讀。",
+        "m": 2,
+        "form": [
+          "vorgeschlagen"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Lehrerin",
+            "f": [
+              "Lehrerin"
+            ]
+          },
+          {
+            "w": "gut",
+            "f": [
+              "gutes"
+            ]
+          },
+          {
+            "w": "Buch",
+            "f": [
+              "Buch"
+            ]
+          },
+          {
+            "w": "Ferien",
+            "f": [
+              "Ferien"
+            ]
+          }
+        ]
+      },
+      "reason": "「為我們的假期建議了一本好書」把用途寫成了建議的對象。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Vorspeise",
+      "path": "senses[0].examples[1]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Möchten Sie vor dem Hauptgericht eine Vorspeise bestellen?",
+        "zh": "您在主菜之前想點一道前菜嗎？",
+        "m": 1,
+        "form": [
+          "Vorspeise"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "mögen",
+            "f": [
+              "Möchten"
+            ]
+          },
+          {
+            "w": "Hauptgericht",
+            "f": [
+              "Hauptgericht"
+            ]
+          },
+          {
+            "w": "bestellen",
+            "f": [
+              "bestellen"
+            ]
+          }
+        ]
+      },
+      "reason": "möchte 是 mögen 的第二虛擬式，原形欄應填 mögen。"
+    },
+    {
+      "word": "vorspielen",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Nach dem Essen hat meine Nichte uns etwas auf der Geige vorgespielt.",
+        "zh": "飯後，我姪女拉了一段小提琴給我們聽。",
+        "m": 1,
+        "form": [
+          "vorgespielt"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Essen",
+            "f": [
+              "Essen"
+            ]
+          },
+          {
+            "w": "Nichte",
+            "f": [
+              "Nichte"
+            ]
+          },
+          {
+            "w": "Geige",
+            "f": [
+              "Geige"
+            ]
+          }
+        ]
+      },
+      "reason": "「用小提琴演奏了一些東西」把口語省略的 etwas 當作具體物件直譯。",
+      "sub": "fluency"
+    },
+    {
+      "word": "vorspielen",
+      "path": "senses[1].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Er spielt uns Freude vor.",
+        "zh": "他在我們面前裝得很開心。",
+        "m": 1,
+        "form": [
+          "spielt",
+          "vor"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Freude",
+            "f": [
+              "Freude"
+            ]
+          }
+        ]
+      },
+      "reason": "原句的 etwas vorspielen 也可解讀成演奏，指定假裝的情緒可看出此義項。"
+    },
+    {
+      "word": "vorspielen",
+      "path": "senses[1].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Du musst mir keine gute Laune vorspielen.",
+        "zh": "你不用在我面前裝得心情很好。",
+        "m": 1,
+        "form": [
+          "vorspielen"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "müssen",
+            "f": [
+              "musst"
+            ]
+          },
+          {
+            "w": "gut",
+            "f": [
+              "gute"
+            ]
+          },
+          {
+            "w": "Laune",
+            "f": [
+              "Laune"
+            ]
+          }
+        ]
+      },
+      "reason": "「假裝心情好給我看」讀起來像把心情當成物件展示。",
+      "sub": "fluency"
+    },
+    {
+      "word": "vorspielen",
+      "path": "senses[1].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Hat sie dir die Krankheit nur vorgespielt?",
+        "zh": "她當時是在你面前裝病嗎？",
+        "m": 1,
+        "form": [
+          "vorgespielt"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Krankheit",
+            "f": [
+              "Krankheit"
+            ]
+          },
+          {
+            "w": "nur",
+            "f": [
+              "nur"
+            ]
+          }
+        ]
+      },
+      "reason": "「她的病只是假裝給你看」把疾病當成假裝的主體。",
+      "sub": "fluency"
+    },
+    {
+      "word": "vorspielen",
+      "path": "senses[1].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Ben spielt seinen Eltern immer großes Interesse an Mathe vor.",
+        "zh": "班總在父母面前假裝自己對數學很有興趣。",
+        "m": 1,
+        "form": [
+          "spielt",
+          "vor"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Eltern",
+            "f": [
+              "Eltern"
+            ]
+          },
+          {
+            "w": "immer",
+            "f": [
+              "immer"
+            ]
+          },
+          {
+            "w": "groß",
+            "f": [
+              "großes"
+            ]
+          },
+          {
+            "w": "Interesse",
+            "f": [
+              "Interesse"
+            ]
+          },
+          {
+            "w": "Mathe",
+            "f": [
+              "Mathe"
+            ]
+          }
+        ]
+      },
+      "reason": "vorspielen 用於假裝時明寫所裝出的情緒或態度較自然。"
+    },
+    {
+      "word": "waagerecht",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Das Bild hängt nicht waagerecht.",
+        "zh": "這幅畫掛歪了。",
+        "m": 1,
+        "form": [
+          "waagerecht"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Bild",
+            "f": [
+              "Bild"
+            ]
+          },
+          {
+            "w": "hängen",
+            "f": [
+              "hängt"
+            ]
+          }
+        ]
+      },
+      "reason": "原譯「掛得不水平」照搬德文，在中文通常說掛歪了。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Wahnsinn",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Das ist doch Wahnsinn!",
+        "zh": "這簡直太瘋狂了！",
+        "m": 1,
+        "form": [
+          "Wahnsinn"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          }
+        ]
+      },
+      "reason": "「這簡直是瘋狂」照搬用名詞作述語的德文結構。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Wahnsinn",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Joggen bei dieser Hitze ist totaler Wahnsinn.",
+        "zh": "這麼熱還去慢跑，實在太瘋狂了。",
+        "m": 1,
+        "form": [
+          "Wahnsinn"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Joggen",
+            "f": [
+              "Joggen"
+            ]
+          },
+          {
+            "w": "Hitze",
+            "f": [
+              "Hitze"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "total",
+            "f": [
+              "totaler"
+            ]
+          }
+        ]
+      },
+      "reason": "「慢跑根本是瘋狂」逐字翻譯了德文名詞述語。",
+      "sub": "fluency"
+    },
+    {
+      "word": "wahnsinnig",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Der Lärm von der Baustelle macht mich wahnsinnig.",
+        "zh": "工地的噪音快把我逼瘋了。",
+        "m": 1,
+        "form": [
+          "wahnsinnig"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Lärm",
+            "f": [
+              "Lärm"
+            ]
+          },
+          {
+            "w": "Baustelle",
+            "f": [
+              "Baustelle"
+            ]
+          },
+          {
+            "w": "machen",
+            "f": [
+              "macht"
+            ]
+          }
+        ]
+      },
+      "reason": "「快要瘋狂了」無法自然表達 macht mich wahnsinnig 的使役語意。",
+      "sub": "fluency"
+    }
+  ]
+}
