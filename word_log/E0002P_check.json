@@ -1,0 +1,679 @@
+{
+ "tool": "de_example_issue",
+ "cmd": "p",
+ "version": 1,
+ "round": "E0002",
+ "batch": "formal-A1",
+ "ok": true,
+ "fail_class": null,
+ "p_check_id": "92641969e1347cfe",
+ "a_attempt": 1,
+ "inputs": {
+  "a_sha256": "737107df798d54db478199339fd2e34facde44d052d69448976a55c6ece9ca82",
+  "b_sha256": "57ad9162c6e8187c370fa09520c37f8b3043714bce74eaf8033d853c7cd9b626",
+  "report_a_sha256": "2cb83fee485b239bb1575f701a794d908569a41c622cf02133942492f9dda655",
+  "round_sha256": "aaf3b6682d8375a1965543a4220258a25f92c9ea5f476c26aaa4b2971d918ce8",
+  "rules_version": 1,
+  "norm_version": 1,
+  "accepted": [
+   [
+    "E0001F.json",
+    "b88b9cbbf17ce095f2d587cfe1828225bed34d918f6b16bf5d105f57e7a079bc"
+   ],
+   [
+    "E9001F.json",
+    "727c2fd00dc7b089bdfea3952a2464cae7cd375fcaa176edb29768138df8e0a8"
+   ],
+   [
+    "E9002F.json",
+    "7136c34a839b4fdde891b3799f1a32c948ebdc56fb064d132bf313a600a9af16"
+   ],
+   [
+    "E9003F.json",
+    "489a0eaff4642210dfab55bdb439ead709f1064b5e6a9978a6273d90b94ab488"
+   ]
+  ]
+ },
+ "issues": [
+  {
+   "n": 0,
+   "word": "Beruf",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 1,
+   "word": "besichtigen",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 2,
+   "word": "besser",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 3,
+   "word": "bestellen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 4,
+   "word": "bezahlen",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 5,
+   "word": "Bier",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 6,
+   "word": "Bild",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 7,
+   "word": "billig",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 8,
+   "word": "bis",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 9,
+   "word": "bisschen",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 10,
+   "word": "bitte",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 11,
+   "word": "bitten",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 12,
+   "word": "bleiben",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 13,
+   "word": "Blick",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 14,
+   "word": "Bogen",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 15,
+   "word": "böse",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 16,
+   "word": "bringen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 17,
+   "word": "Brötchen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 18,
+   "word": "Buchstabe",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 19,
+   "word": "buchstabieren",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 20,
+   "word": "buchstabieren",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 21,
+   "word": "daneben",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 22,
+   "word": "daneben",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 23,
+   "word": "Dank",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 24,
+   "word": "danke",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 25,
+   "word": "dann",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 26,
+   "word": "Datum",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 27,
+   "word": "Datum",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 28,
+   "word": "denn",
+   "path": "senses[1].examples[3]",
+   "type": "m_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 29,
+   "word": "der",
+   "path": "senses[1].examples[3]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 30,
+   "word": "dich",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 31,
+   "word": "dieser",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 32,
+   "word": "Doktor",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 33,
+   "word": "Dorf",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 34,
+   "word": "dort",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 35,
+   "word": "draußen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 36,
+   "word": "durch",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 37,
+   "word": "durch",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 38,
+   "word": "Durchsage",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 39,
+   "word": "Durst",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 40,
+   "word": "Dusche",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 41,
+   "word": "Dusche",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 42,
+   "word": "duschen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 43,
+   "word": "Ehepartner",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 44,
+   "word": "Ehepartner",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 45,
+   "word": "Ehepartner",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 46,
+   "word": "Ei",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 47,
+   "word": "ein",
+   "path": "senses[1].examples[0]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 48,
+   "word": "ein",
+   "path": "senses[1].examples[1]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 49,
+   "word": "ein",
+   "path": "senses[1].examples[3]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 50,
+   "word": "einfach",
+   "path": "senses[1].examples[2]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 51,
+   "word": "einladen",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 52,
+   "word": "Einladung",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 53,
+   "word": "einmal",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 54,
+   "word": "einsteigen",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 55,
+   "word": "Eintritt",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 56,
+   "word": "Eintritt",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 57,
+   "word": "Einzelzimmer",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 58,
+   "word": "empfehlen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 59,
+   "word": "empfehlen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 60,
+   "word": "Ende",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 61,
+   "word": "enden",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 62,
+   "word": "enden",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 63,
+   "word": "Entschuldigung",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 64,
+   "word": "er",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 65,
+   "word": "Ergebnis",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  }
+ ],
+ "issue_counts": {
+  "applied": 66,
+  "conflict": 0,
+  "invalid": 0,
+  "uncertain": 0,
+  "noop": 0
+ },
+ "severity": {
+  "high": 0,
+  "medium": 49,
+  "low": 17,
+  "uncertain": 0
+ },
+ "types": {
+  "de_grammar": 0,
+  "de_unnatural": 13,
+  "zh_wrong": 38,
+  "sense_mismatch": 0,
+  "m_wrong": 1,
+  "form_wrong": 0,
+  "lemma_wrong": 14,
+  "too_hard": 0,
+  "content": 0,
+  "other": 0
+ },
+ "sentences_proposed": 66,
+ "sentences_changed_p": 66,
+ "errors": [],
+ "warns": [
+  {
+   "id": "w001",
+   "respond": false,
+   "rule": "E10w",
+   "word": "entschuldigen",
+   "path": "senses[1].examples[0]",
+   "msg": "lemmas 是空陣列，句子有 5 個字"
+  }
+ ],
+ "d_counts": {
+  "ERROR": 0,
+  "WARN": 1,
+  "INFO": 0,
+  "respond": 0
+ },
+ "checked_sentences": 448,
+ "signature": "none"
+}
