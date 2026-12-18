@@ -1,0 +1,4405 @@
+{
+  "round": "E0014",
+  "a_sha256": "dc5a4f11619b8bd6a61a2bba078ed361d24f14446909926447fb668901a9a71c",
+  "checked": 432,
+  "reviewed": [
+    [
+      "Motorradfahrer",
+      0,
+      0
+    ],
+    [
+      "Motorradfahrer",
+      0,
+      1
+    ],
+    [
+      "Motorradfahrer",
+      0,
+      2
+    ],
+    [
+      "Motorradfahrer",
+      0,
+      3
+    ],
+    [
+      "Müll",
+      0,
+      0
+    ],
+    [
+      "Müll",
+      0,
+      1
+    ],
+    [
+      "Müll",
+      0,
+      2
+    ],
+    [
+      "Müll",
+      0,
+      3
+    ],
+    [
+      "Müll rausbringen",
+      0,
+      0
+    ],
+    [
+      "Müll rausbringen",
+      0,
+      1
+    ],
+    [
+      "Müll rausbringen",
+      0,
+      2
+    ],
+    [
+      "Müll rausbringen",
+      0,
+      3
+    ],
+    [
+      "Museum",
+      0,
+      0
+    ],
+    [
+      "Museum",
+      0,
+      1
+    ],
+    [
+      "Museum",
+      0,
+      2
+    ],
+    [
+      "Museum",
+      0,
+      3
+    ],
+    [
+      "Musik",
+      0,
+      0
+    ],
+    [
+      "Musik",
+      0,
+      1
+    ],
+    [
+      "Musik",
+      0,
+      2
+    ],
+    [
+      "Musik",
+      0,
+      3
+    ],
+    [
+      "Musik hören",
+      0,
+      0
+    ],
+    [
+      "Musik hören",
+      0,
+      1
+    ],
+    [
+      "Musik hören",
+      0,
+      2
+    ],
+    [
+      "Musik hören",
+      0,
+      3
+    ],
+    [
+      "Musiker",
+      0,
+      0
+    ],
+    [
+      "Musiker",
+      0,
+      1
+    ],
+    [
+      "Musiker",
+      0,
+      2
+    ],
+    [
+      "Musiker",
+      0,
+      3
+    ],
+    [
+      "Musikinstrument",
+      0,
+      0
+    ],
+    [
+      "Musikinstrument",
+      0,
+      1
+    ],
+    [
+      "Musikinstrument",
+      0,
+      2
+    ],
+    [
+      "Musikinstrument",
+      0,
+      3
+    ],
+    [
+      "Musikproduktion",
+      0,
+      0
+    ],
+    [
+      "Musikproduktion",
+      0,
+      1
+    ],
+    [
+      "Musikproduktion",
+      0,
+      2
+    ],
+    [
+      "Musikproduktion",
+      0,
+      3
+    ],
+    [
+      "Musikschule",
+      0,
+      0
+    ],
+    [
+      "Musikschule",
+      0,
+      1
+    ],
+    [
+      "Musikschule",
+      0,
+      2
+    ],
+    [
+      "Musikschule",
+      0,
+      3
+    ],
+    [
+      "Müsli",
+      0,
+      0
+    ],
+    [
+      "Müsli",
+      0,
+      1
+    ],
+    [
+      "Müsli",
+      0,
+      2
+    ],
+    [
+      "Müsli",
+      0,
+      3
+    ],
+    [
+      "Muttersprache",
+      0,
+      0
+    ],
+    [
+      "Muttersprache",
+      0,
+      1
+    ],
+    [
+      "Muttersprache",
+      0,
+      2
+    ],
+    [
+      "Muttersprache",
+      0,
+      3
+    ],
+    [
+      "Mütze",
+      0,
+      0
+    ],
+    [
+      "Mütze",
+      0,
+      1
+    ],
+    [
+      "Mütze",
+      0,
+      2
+    ],
+    [
+      "Mütze",
+      0,
+      3
+    ],
+    [
+      "na los",
+      0,
+      0
+    ],
+    [
+      "na los",
+      0,
+      1
+    ],
+    [
+      "na los",
+      0,
+      2
+    ],
+    [
+      "na los",
+      0,
+      3
+    ],
+    [
+      "Nachbarhaus",
+      0,
+      0
+    ],
+    [
+      "Nachbarhaus",
+      0,
+      1
+    ],
+    [
+      "Nachbarhaus",
+      0,
+      2
+    ],
+    [
+      "Nachbarhaus",
+      0,
+      3
+    ],
+    [
+      "Nachmittag",
+      0,
+      0
+    ],
+    [
+      "Nachmittag",
+      0,
+      1
+    ],
+    [
+      "Nachmittag",
+      0,
+      2
+    ],
+    [
+      "Nachmittag",
+      0,
+      3
+    ],
+    [
+      "nachmittags",
+      0,
+      0
+    ],
+    [
+      "nachmittags",
+      0,
+      1
+    ],
+    [
+      "nachmittags",
+      0,
+      2
+    ],
+    [
+      "nachmittags",
+      0,
+      3
+    ],
+    [
+      "nachsprechen",
+      0,
+      0
+    ],
+    [
+      "nachsprechen",
+      0,
+      1
+    ],
+    [
+      "nachsprechen",
+      0,
+      2
+    ],
+    [
+      "nachsprechen",
+      0,
+      3
+    ],
+    [
+      "Nacht",
+      0,
+      0
+    ],
+    [
+      "Nacht",
+      0,
+      1
+    ],
+    [
+      "Nacht",
+      0,
+      2
+    ],
+    [
+      "Nacht",
+      0,
+      3
+    ],
+    [
+      "Nähe",
+      0,
+      0
+    ],
+    [
+      "Nähe",
+      0,
+      1
+    ],
+    [
+      "Nähe",
+      0,
+      2
+    ],
+    [
+      "Nähe",
+      0,
+      3
+    ],
+    [
+      "Namensschild",
+      0,
+      0
+    ],
+    [
+      "Namensschild",
+      0,
+      1
+    ],
+    [
+      "Namensschild",
+      0,
+      2
+    ],
+    [
+      "Namensschild",
+      0,
+      3
+    ],
+    [
+      "nämlich",
+      0,
+      0
+    ],
+    [
+      "nämlich",
+      0,
+      1
+    ],
+    [
+      "nämlich",
+      0,
+      2
+    ],
+    [
+      "nämlich",
+      0,
+      3
+    ],
+    [
+      "Nase",
+      0,
+      0
+    ],
+    [
+      "Nase",
+      0,
+      1
+    ],
+    [
+      "Nase",
+      0,
+      2
+    ],
+    [
+      "Nase",
+      0,
+      3
+    ],
+    [
+      "Natur",
+      0,
+      0
+    ],
+    [
+      "Natur",
+      0,
+      1
+    ],
+    [
+      "Natur",
+      0,
+      2
+    ],
+    [
+      "Natur",
+      0,
+      3
+    ],
+    [
+      "natürlich",
+      0,
+      0
+    ],
+    [
+      "natürlich",
+      0,
+      1
+    ],
+    [
+      "natürlich",
+      0,
+      2
+    ],
+    [
+      "natürlich",
+      0,
+      3
+    ],
+    [
+      "natürlich",
+      1,
+      0
+    ],
+    [
+      "natürlich",
+      1,
+      1
+    ],
+    [
+      "natürlich",
+      1,
+      2
+    ],
+    [
+      "natürlich",
+      1,
+      3
+    ],
+    [
+      "Naturmedizin",
+      0,
+      0
+    ],
+    [
+      "Naturmedizin",
+      0,
+      1
+    ],
+    [
+      "Naturmedizin",
+      0,
+      2
+    ],
+    [
+      "Naturmedizin",
+      0,
+      3
+    ],
+    [
+      "Navigator",
+      0,
+      0
+    ],
+    [
+      "Navigator",
+      0,
+      1
+    ],
+    [
+      "Navigator",
+      0,
+      2
+    ],
+    [
+      "Navigator",
+      0,
+      3
+    ],
+    [
+      "Nebel",
+      0,
+      0
+    ],
+    [
+      "Nebel",
+      0,
+      1
+    ],
+    [
+      "Nebel",
+      0,
+      2
+    ],
+    [
+      "Nebel",
+      0,
+      3
+    ],
+    [
+      "neben",
+      0,
+      0
+    ],
+    [
+      "neben",
+      0,
+      1
+    ],
+    [
+      "neben",
+      0,
+      2
+    ],
+    [
+      "neben",
+      0,
+      3
+    ],
+    [
+      "neben",
+      1,
+      0
+    ],
+    [
+      "neben",
+      1,
+      1
+    ],
+    [
+      "neben",
+      1,
+      2
+    ],
+    [
+      "neben",
+      1,
+      3
+    ],
+    [
+      "Nebenkosten",
+      0,
+      0
+    ],
+    [
+      "Nebenkosten",
+      0,
+      1
+    ],
+    [
+      "Nebenkosten",
+      0,
+      2
+    ],
+    [
+      "Nebenkosten",
+      0,
+      3
+    ],
+    [
+      "neblig",
+      0,
+      0
+    ],
+    [
+      "neblig",
+      0,
+      1
+    ],
+    [
+      "neblig",
+      0,
+      2
+    ],
+    [
+      "neblig",
+      0,
+      3
+    ],
+    [
+      "negativ",
+      0,
+      0
+    ],
+    [
+      "negativ",
+      0,
+      1
+    ],
+    [
+      "negativ",
+      0,
+      2
+    ],
+    [
+      "negativ",
+      0,
+      3
+    ],
+    [
+      "negativ",
+      1,
+      0
+    ],
+    [
+      "negativ",
+      1,
+      1
+    ],
+    [
+      "negativ",
+      1,
+      2
+    ],
+    [
+      "negativ",
+      1,
+      3
+    ],
+    [
+      "nennen",
+      0,
+      0
+    ],
+    [
+      "nennen",
+      0,
+      1
+    ],
+    [
+      "nennen",
+      0,
+      2
+    ],
+    [
+      "nennen",
+      0,
+      3
+    ],
+    [
+      "nerven",
+      0,
+      0
+    ],
+    [
+      "nerven",
+      0,
+      1
+    ],
+    [
+      "nerven",
+      0,
+      2
+    ],
+    [
+      "nerven",
+      0,
+      3
+    ],
+    [
+      "nett",
+      0,
+      0
+    ],
+    [
+      "nett",
+      0,
+      1
+    ],
+    [
+      "nett",
+      0,
+      2
+    ],
+    [
+      "nett",
+      0,
+      3
+    ],
+    [
+      "Neujahr",
+      0,
+      0
+    ],
+    [
+      "Neujahr",
+      0,
+      1
+    ],
+    [
+      "Neujahr",
+      0,
+      2
+    ],
+    [
+      "Neujahr",
+      0,
+      3
+    ],
+    [
+      "Neuschnee",
+      0,
+      0
+    ],
+    [
+      "Neuschnee",
+      0,
+      1
+    ],
+    [
+      "Neuschnee",
+      0,
+      2
+    ],
+    [
+      "Neuschnee",
+      0,
+      3
+    ],
+    [
+      "neutral",
+      0,
+      0
+    ],
+    [
+      "neutral",
+      0,
+      1
+    ],
+    [
+      "neutral",
+      0,
+      2
+    ],
+    [
+      "neutral",
+      0,
+      3
+    ],
+    [
+      "nicht mehr",
+      0,
+      0
+    ],
+    [
+      "nicht mehr",
+      0,
+      1
+    ],
+    [
+      "nicht mehr",
+      0,
+      2
+    ],
+    [
+      "nicht mehr",
+      0,
+      3
+    ],
+    [
+      "nicht so",
+      0,
+      0
+    ],
+    [
+      "nicht so",
+      0,
+      1
+    ],
+    [
+      "nicht so",
+      0,
+      2
+    ],
+    [
+      "nicht so",
+      0,
+      3
+    ],
+    [
+      "Niederländisch",
+      0,
+      0
+    ],
+    [
+      "Niederländisch",
+      0,
+      1
+    ],
+    [
+      "Niederländisch",
+      0,
+      2
+    ],
+    [
+      "Niederländisch",
+      0,
+      3
+    ],
+    [
+      "noch einmal",
+      0,
+      0
+    ],
+    [
+      "noch einmal",
+      0,
+      1
+    ],
+    [
+      "noch einmal",
+      0,
+      2
+    ],
+    [
+      "noch einmal",
+      0,
+      3
+    ],
+    [
+      "Norden",
+      0,
+      0
+    ],
+    [
+      "Norden",
+      0,
+      1
+    ],
+    [
+      "Norden",
+      0,
+      2
+    ],
+    [
+      "Norden",
+      0,
+      3
+    ],
+    [
+      "Norwegen",
+      0,
+      0
+    ],
+    [
+      "Norwegen",
+      0,
+      1
+    ],
+    [
+      "Norwegen",
+      0,
+      2
+    ],
+    [
+      "Norwegen",
+      0,
+      3
+    ],
+    [
+      "notieren",
+      0,
+      0
+    ],
+    [
+      "notieren",
+      0,
+      1
+    ],
+    [
+      "notieren",
+      0,
+      2
+    ],
+    [
+      "notieren",
+      0,
+      3
+    ],
+    [
+      "Notiz",
+      0,
+      0
+    ],
+    [
+      "Notiz",
+      0,
+      1
+    ],
+    [
+      "Notiz",
+      0,
+      2
+    ],
+    [
+      "Notiz",
+      0,
+      3
+    ],
+    [
+      "Notizbuch",
+      0,
+      0
+    ],
+    [
+      "Notizbuch",
+      0,
+      1
+    ],
+    [
+      "Notizbuch",
+      0,
+      2
+    ],
+    [
+      "Notizbuch",
+      0,
+      3
+    ],
+    [
+      "November",
+      0,
+      0
+    ],
+    [
+      "November",
+      0,
+      1
+    ],
+    [
+      "November",
+      0,
+      2
+    ],
+    [
+      "November",
+      0,
+      3
+    ],
+    [
+      "nun",
+      0,
+      0
+    ],
+    [
+      "nun",
+      0,
+      1
+    ],
+    [
+      "nun",
+      0,
+      2
+    ],
+    [
+      "nun",
+      0,
+      3
+    ],
+    [
+      "ob",
+      0,
+      0
+    ],
+    [
+      "ob",
+      0,
+      1
+    ],
+    [
+      "ob",
+      0,
+      2
+    ],
+    [
+      "ob",
+      0,
+      3
+    ],
+    [
+      "oh nein",
+      0,
+      0
+    ],
+    [
+      "oh nein",
+      0,
+      1
+    ],
+    [
+      "oh nein",
+      0,
+      2
+    ],
+    [
+      "oh nein",
+      0,
+      3
+    ],
+    [
+      "Ohr",
+      0,
+      0
+    ],
+    [
+      "Ohr",
+      0,
+      1
+    ],
+    [
+      "Ohr",
+      0,
+      2
+    ],
+    [
+      "Ohr",
+      0,
+      3
+    ],
+    [
+      "okay",
+      0,
+      0
+    ],
+    [
+      "okay",
+      0,
+      1
+    ],
+    [
+      "okay",
+      0,
+      2
+    ],
+    [
+      "okay",
+      0,
+      3
+    ],
+    [
+      "okay",
+      1,
+      0
+    ],
+    [
+      "okay",
+      1,
+      1
+    ],
+    [
+      "okay",
+      1,
+      2
+    ],
+    [
+      "okay",
+      1,
+      3
+    ],
+    [
+      "Oktober",
+      0,
+      0
+    ],
+    [
+      "Oktober",
+      0,
+      1
+    ],
+    [
+      "Oktober",
+      0,
+      2
+    ],
+    [
+      "Oktober",
+      0,
+      3
+    ],
+    [
+      "Oktoberfest",
+      0,
+      0
+    ],
+    [
+      "Oktoberfest",
+      0,
+      1
+    ],
+    [
+      "Oktoberfest",
+      0,
+      2
+    ],
+    [
+      "Oktoberfest",
+      0,
+      3
+    ],
+    [
+      "Onkel",
+      0,
+      0
+    ],
+    [
+      "Onkel",
+      0,
+      1
+    ],
+    [
+      "Onkel",
+      0,
+      2
+    ],
+    [
+      "Onkel",
+      0,
+      3
+    ],
+    [
+      "Open-Air-Party",
+      0,
+      0
+    ],
+    [
+      "Open-Air-Party",
+      0,
+      1
+    ],
+    [
+      "Open-Air-Party",
+      0,
+      2
+    ],
+    [
+      "Open-Air-Party",
+      0,
+      3
+    ],
+    [
+      "Optik",
+      0,
+      0
+    ],
+    [
+      "Optik",
+      0,
+      1
+    ],
+    [
+      "Optik",
+      0,
+      2
+    ],
+    [
+      "Optik",
+      0,
+      3
+    ],
+    [
+      "Optik",
+      1,
+      0
+    ],
+    [
+      "Optik",
+      1,
+      1
+    ],
+    [
+      "Optik",
+      1,
+      2
+    ],
+    [
+      "Optik",
+      1,
+      3
+    ],
+    [
+      "Orange",
+      0,
+      0
+    ],
+    [
+      "Orange",
+      0,
+      1
+    ],
+    [
+      "Orange",
+      0,
+      2
+    ],
+    [
+      "Orange",
+      0,
+      3
+    ],
+    [
+      "orange",
+      0,
+      0
+    ],
+    [
+      "orange",
+      0,
+      1
+    ],
+    [
+      "orange",
+      0,
+      2
+    ],
+    [
+      "orange",
+      0,
+      3
+    ],
+    [
+      "Orangensaft",
+      0,
+      0
+    ],
+    [
+      "Orangensaft",
+      0,
+      1
+    ],
+    [
+      "Orangensaft",
+      0,
+      2
+    ],
+    [
+      "Orangensaft",
+      0,
+      3
+    ],
+    [
+      "Orchesterprobe",
+      0,
+      0
+    ],
+    [
+      "Orchesterprobe",
+      0,
+      1
+    ],
+    [
+      "Orchesterprobe",
+      0,
+      2
+    ],
+    [
+      "Orchesterprobe",
+      0,
+      3
+    ],
+    [
+      "ordentlich",
+      0,
+      0
+    ],
+    [
+      "ordentlich",
+      0,
+      1
+    ],
+    [
+      "ordentlich",
+      0,
+      2
+    ],
+    [
+      "ordentlich",
+      0,
+      3
+    ],
+    [
+      "ordnen",
+      0,
+      0
+    ],
+    [
+      "ordnen",
+      0,
+      1
+    ],
+    [
+      "ordnen",
+      0,
+      2
+    ],
+    [
+      "ordnen",
+      0,
+      3
+    ],
+    [
+      "Osten",
+      0,
+      0
+    ],
+    [
+      "Osten",
+      0,
+      1
+    ],
+    [
+      "Osten",
+      0,
+      2
+    ],
+    [
+      "Osten",
+      0,
+      3
+    ],
+    [
+      "Ostern",
+      0,
+      0
+    ],
+    [
+      "Ostern",
+      0,
+      1
+    ],
+    [
+      "Ostern",
+      0,
+      2
+    ],
+    [
+      "Ostern",
+      0,
+      3
+    ],
+    [
+      "Österreich",
+      0,
+      0
+    ],
+    [
+      "Österreich",
+      0,
+      1
+    ],
+    [
+      "Österreich",
+      0,
+      2
+    ],
+    [
+      "Österreich",
+      0,
+      3
+    ],
+    [
+      "Paar",
+      0,
+      0
+    ],
+    [
+      "Paar",
+      0,
+      1
+    ],
+    [
+      "Paar",
+      0,
+      2
+    ],
+    [
+      "Paar",
+      0,
+      3
+    ],
+    [
+      "Pantomime-Spiel",
+      0,
+      0
+    ],
+    [
+      "Pantomime-Spiel",
+      0,
+      1
+    ],
+    [
+      "Pantomime-Spiel",
+      0,
+      2
+    ],
+    [
+      "Pantomime-Spiel",
+      0,
+      3
+    ],
+    [
+      "Papa",
+      0,
+      0
+    ],
+    [
+      "Papa",
+      0,
+      1
+    ],
+    [
+      "Papa",
+      0,
+      2
+    ],
+    [
+      "Papa",
+      0,
+      3
+    ],
+    [
+      "Park",
+      0,
+      0
+    ],
+    [
+      "Park",
+      0,
+      1
+    ],
+    [
+      "Park",
+      0,
+      2
+    ],
+    [
+      "Park",
+      0,
+      3
+    ],
+    [
+      "parken",
+      0,
+      0
+    ],
+    [
+      "parken",
+      0,
+      1
+    ],
+    [
+      "parken",
+      0,
+      2
+    ],
+    [
+      "parken",
+      0,
+      3
+    ],
+    [
+      "passen",
+      0,
+      0
+    ],
+    [
+      "passen",
+      0,
+      1
+    ],
+    [
+      "passen",
+      0,
+      2
+    ],
+    [
+      "passen",
+      0,
+      3
+    ],
+    [
+      "passen",
+      1,
+      0
+    ],
+    [
+      "passen",
+      1,
+      1
+    ],
+    [
+      "passen",
+      1,
+      2
+    ],
+    [
+      "passen",
+      1,
+      3
+    ],
+    [
+      "passieren",
+      0,
+      0
+    ],
+    [
+      "passieren",
+      0,
+      1
+    ],
+    [
+      "passieren",
+      0,
+      2
+    ],
+    [
+      "passieren",
+      0,
+      3
+    ],
+    [
+      "passieren",
+      1,
+      0
+    ],
+    [
+      "passieren",
+      1,
+      1
+    ],
+    [
+      "passieren",
+      1,
+      2
+    ],
+    [
+      "passieren",
+      1,
+      3
+    ],
+    [
+      "Pech",
+      0,
+      0
+    ],
+    [
+      "Pech",
+      0,
+      1
+    ],
+    [
+      "Pech",
+      0,
+      2
+    ],
+    [
+      "Pech",
+      0,
+      3
+    ],
+    [
+      "peinlich",
+      0,
+      0
+    ],
+    [
+      "peinlich",
+      0,
+      1
+    ],
+    [
+      "peinlich",
+      0,
+      2
+    ],
+    [
+      "peinlich",
+      0,
+      3
+    ],
+    [
+      "Person",
+      0,
+      0
+    ],
+    [
+      "Person",
+      0,
+      1
+    ],
+    [
+      "Person",
+      0,
+      2
+    ],
+    [
+      "Person",
+      0,
+      3
+    ],
+    [
+      "Persönliches",
+      0,
+      0
+    ],
+    [
+      "Persönliches",
+      0,
+      1
+    ],
+    [
+      "Persönliches",
+      0,
+      2
+    ],
+    [
+      "Persönliches",
+      0,
+      3
+    ],
+    [
+      "Persönlichkeit",
+      0,
+      0
+    ],
+    [
+      "Persönlichkeit",
+      0,
+      1
+    ],
+    [
+      "Persönlichkeit",
+      0,
+      2
+    ],
+    [
+      "Persönlichkeit",
+      0,
+      3
+    ],
+    [
+      "Pfeffer",
+      0,
+      0
+    ],
+    [
+      "Pfeffer",
+      0,
+      1
+    ],
+    [
+      "Pfeffer",
+      0,
+      2
+    ],
+    [
+      "Pfeffer",
+      0,
+      3
+    ],
+    [
+      "Pflaster",
+      0,
+      0
+    ],
+    [
+      "Pflaster",
+      0,
+      1
+    ],
+    [
+      "Pflaster",
+      0,
+      2
+    ],
+    [
+      "Pflaster",
+      0,
+      3
+    ],
+    [
+      "Pflaster",
+      1,
+      0
+    ],
+    [
+      "Pflaster",
+      1,
+      1
+    ],
+    [
+      "Pflaster",
+      1,
+      2
+    ],
+    [
+      "Pflaster",
+      1,
+      3
+    ],
+    [
+      "Physik",
+      0,
+      0
+    ],
+    [
+      "Physik",
+      0,
+      1
+    ],
+    [
+      "Physik",
+      0,
+      2
+    ],
+    [
+      "Physik",
+      0,
+      3
+    ],
+    [
+      "Picknick",
+      0,
+      0
+    ],
+    [
+      "Picknick",
+      0,
+      1
+    ],
+    [
+      "Picknick",
+      0,
+      2
+    ],
+    [
+      "Picknick",
+      0,
+      3
+    ],
+    [
+      "Pizza",
+      0,
+      0
+    ],
+    [
+      "Pizza",
+      0,
+      1
+    ],
+    [
+      "Pizza",
+      0,
+      2
+    ],
+    [
+      "Pizza",
+      0,
+      3
+    ],
+    [
+      "Plakat",
+      0,
+      0
+    ],
+    [
+      "Plakat",
+      0,
+      1
+    ],
+    [
+      "Plakat",
+      0,
+      2
+    ],
+    [
+      "Plakat",
+      0,
+      3
+    ],
+    [
+      "planen",
+      0,
+      0
+    ],
+    [
+      "planen",
+      0,
+      1
+    ],
+    [
+      "planen",
+      0,
+      2
+    ],
+    [
+      "planen",
+      0,
+      3
+    ],
+    [
+      "Plastik",
+      0,
+      0
+    ],
+    [
+      "Plastik",
+      0,
+      1
+    ],
+    [
+      "Plastik",
+      0,
+      2
+    ],
+    [
+      "Plastik",
+      0,
+      3
+    ],
+    [
+      "Plastik",
+      1,
+      0
+    ],
+    [
+      "Plastik",
+      1,
+      1
+    ],
+    [
+      "Plastik",
+      1,
+      2
+    ],
+    [
+      "Plastik",
+      1,
+      3
+    ],
+    [
+      "plus",
+      0,
+      0
+    ],
+    [
+      "plus",
+      0,
+      1
+    ],
+    [
+      "plus",
+      0,
+      2
+    ],
+    [
+      "plus",
+      0,
+      3
+    ],
+    [
+      "plus",
+      1,
+      0
+    ],
+    [
+      "plus",
+      1,
+      1
+    ],
+    [
+      "plus",
+      1,
+      2
+    ],
+    [
+      "plus",
+      1,
+      3
+    ],
+    [
+      "Politiker",
+      0,
+      0
+    ],
+    [
+      "Politiker",
+      0,
+      1
+    ],
+    [
+      "Politiker",
+      0,
+      2
+    ],
+    [
+      "Politiker",
+      0,
+      3
+    ],
+    [
+      "Politiker werden",
+      0,
+      0
+    ],
+    [
+      "Politiker werden",
+      0,
+      1
+    ],
+    [
+      "Politiker werden",
+      0,
+      2
+    ],
+    [
+      "Politiker werden",
+      0,
+      3
+    ],
+    [
+      "Polizist",
+      0,
+      0
+    ],
+    [
+      "Polizist",
+      0,
+      1
+    ],
+    [
+      "Polizist",
+      0,
+      2
+    ],
+    [
+      "Polizist",
+      0,
+      3
+    ],
+    [
+      "Polnisch",
+      0,
+      0
+    ],
+    [
+      "Polnisch",
+      0,
+      1
+    ],
+    [
+      "Polnisch",
+      0,
+      2
+    ],
+    [
+      "Polnisch",
+      0,
+      3
+    ],
+    [
+      "Portugal",
+      0,
+      0
+    ],
+    [
+      "Portugal",
+      0,
+      1
+    ],
+    [
+      "Portugal",
+      0,
+      2
+    ],
+    [
+      "Portugal",
+      0,
+      3
+    ],
+    [
+      "Position",
+      0,
+      0
+    ],
+    [
+      "Position",
+      0,
+      1
+    ],
+    [
+      "Position",
+      0,
+      2
+    ],
+    [
+      "Position",
+      0,
+      3
+    ],
+    [
+      "positiv",
+      0,
+      0
+    ],
+    [
+      "positiv",
+      0,
+      1
+    ],
+    [
+      "positiv",
+      0,
+      2
+    ],
+    [
+      "positiv",
+      0,
+      3
+    ],
+    [
+      "positiv",
+      1,
+      0
+    ],
+    [
+      "positiv",
+      1,
+      1
+    ],
+    [
+      "positiv",
+      1,
+      2
+    ],
+    [
+      "positiv",
+      1,
+      3
+    ],
+    [
+      "praktisch",
+      0,
+      0
+    ],
+    [
+      "praktisch",
+      0,
+      1
+    ],
+    [
+      "praktisch",
+      0,
+      2
+    ],
+    [
+      "praktisch",
+      0,
+      3
+    ],
+    [
+      "praktisch",
+      1,
+      0
+    ],
+    [
+      "praktisch",
+      1,
+      1
+    ],
+    [
+      "praktisch",
+      1,
+      2
+    ],
+    [
+      "praktisch",
+      1,
+      3
+    ]
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Müll",
+      "path": "senses[0].examples[2]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Wir trennen Papier und Plastik vom übrigen Müll.",
+        "zh": "我們把紙類和塑膠與其他垃圾分開。",
+        "m": 1,
+        "form": [
+          "Müll"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "trennen",
+            "f": [
+              "trennen"
+            ]
+          },
+          {
+            "w": "Papier",
+            "f": [
+              "Papier"
+            ]
+          },
+          {
+            "w": "Plastik",
+            "f": [
+              "Plastik"
+            ]
+          },
+          {
+            "w": "übrig",
+            "f": [
+              "übrigen"
+            ]
+          }
+        ]
+      },
+      "reason": "原句容易讓人以為垃圾只有紙和塑膠兩類。"
+    },
+    {
+      "word": "Musik hören",
+      "path": "senses[0].examples[1]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Beim Kochen höre ich gern laute Musik.",
+        "zh": "我做飯時喜歡聽很大聲的音樂。",
+        "m": 1,
+        "form": [
+          "höre",
+          "Musik"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Kochen",
+            "f": [
+              "Kochen"
+            ]
+          },
+          {
+            "w": "gern",
+            "f": [
+              "gern"
+            ]
+          },
+          {
+            "w": "laut",
+            "f": [
+              "laute"
+            ]
+          }
+        ]
+      },
+      "reason": "immer gern 把頻率和偏好擠在一起，例句只需清楚說明做飯時的習慣。"
+    },
+    {
+      "word": "Musikinstrument",
+      "path": "senses[0].examples[3]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Meine Tochter möchte ein Musikinstrument lernen und übt jeden Tag Flöte.",
+        "zh": "我女兒想學一種樂器，每天都練習吹笛子。",
+        "m": 1,
+        "form": [
+          "Musikinstrument"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Tochter",
+            "f": [
+              "Tochter"
+            ]
+          },
+          {
+            "w": "mögen",
+            "f": [
+              "möchte"
+            ]
+          },
+          {
+            "w": "lernen",
+            "f": [
+              "lernen"
+            ]
+          },
+          {
+            "w": "üben",
+            "f": [
+              "übt"
+            ]
+          },
+          {
+            "w": "Tag",
+            "f": [
+              "Tag"
+            ]
+          },
+          {
+            "w": "Flöte",
+            "f": [
+              "Flöte"
+            ]
+          }
+        ]
+      },
+      "reason": "möchte 是 mögen 的第二虛擬式，原形欄應填 mögen。"
+    },
+    {
+      "word": "Musikproduktion",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Für die Musikproduktion braucht man einen guten Computer.",
+        "zh": "製作音樂需要一台好電腦。",
+        "m": 1,
+        "form": [
+          "Musikproduktion"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "brauchen",
+            "f": [
+              "braucht"
+            ]
+          },
+          {
+            "w": "gut",
+            "f": [
+              "guten"
+            ]
+          },
+          {
+            "w": "Computer",
+            "f": [
+              "Computer"
+            ]
+          }
+        ]
+      },
+      "reason": "「做音樂製作」重複表達製作的動作。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Mütze",
+      "path": "senses[0].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Wo ist meine Mütze aus Wolle?",
+        "zh": "我的毛帽在哪裡？",
+        "m": 2,
+        "form": [
+          "Mütze"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "Wolle",
+            "f": [
+              "Wolle"
+            ]
+          }
+        ]
+      },
+      "reason": "Mütze 可以指不同材質的帽子，補上羊毛才能讓毛帽義項清楚。"
+    },
+    {
+      "word": "nachsprechen",
+      "path": "senses[0].examples[2]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Kannst du bitte den letzten Satz vom Lehrer nachsprechen?",
+        "zh": "你可以跟著複述老師最後說的那句話嗎？",
+        "m": 2,
+        "form": [
+          "nachsprechen"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "können",
+            "f": [
+              "Kannst"
+            ]
+          },
+          {
+            "w": "letzt",
+            "f": [
+              "letzten"
+            ]
+          },
+          {
+            "w": "Satz",
+            "f": [
+              "Satz"
+            ]
+          },
+          {
+            "w": "Lehrer",
+            "f": [
+              "Lehrer"
+            ]
+          }
+        ]
+      },
+      "reason": "以 nachsprechen 表達模仿剛聽到的話較自然，核對地址通常用 wiederholen。"
+    },
+    {
+      "word": "nämlich",
+      "path": "senses[0].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Ich fehle, ich bin nämlich krank.",
+        "zh": "我不會到，因為我生病了。",
+        "m": 1,
+        "form": [
+          "nämlich"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "fehlen",
+            "f": [
+              "fehle"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "bin"
+            ]
+          },
+          {
+            "w": "krank",
+            "f": [
+              "krank"
+            ]
+          }
+        ]
+      },
+      "reason": "原句單獨出現時沒有交代生病在解釋哪一件事。"
+    },
+    {
+      "word": "Nase",
+      "path": "senses[0].examples[1]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Nase vom Baby ist wie die vom Vater.",
+        "zh": "這個寶寶的鼻子跟爸爸的鼻子一樣。",
+        "m": 1,
+        "form": [
+          "Nase"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Baby",
+            "f": [
+              "Baby"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "Vater",
+            "f": [
+              "Vater"
+            ]
+          }
+        ]
+      },
+      "reason": "原句的 wie sein Vater 可能讀成爸爸同樣有小鼻子，改寫可直接比較兩人的鼻子。"
+    },
+    {
+      "word": "Naturmedizin",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Meine Oma vertraut der Naturmedizin.",
+        "zh": "我祖母信任自然療法。",
+        "m": 1,
+        "form": [
+          "Naturmedizin"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Oma",
+            "f": [
+              "Oma"
+            ]
+          },
+          {
+            "w": "vertrauen",
+            "f": [
+              "vertraut"
+            ]
+          }
+        ]
+      },
+      "reason": "Oma 沒有指明是奶奶還是外婆。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Nebenkosten",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Im Winter heizen wir viel, und deshalb steigen die Nebenkosten.",
+        "zh": "冬天暖氣用得多，所以房屋雜費會增加。",
+        "m": 1,
+        "form": [
+          "Nebenkosten"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Winter",
+            "f": [
+              "Winter"
+            ]
+          },
+          {
+            "w": "heizen",
+            "f": [
+              "heizen"
+            ]
+          },
+          {
+            "w": "viel",
+            "f": [
+              "viel"
+            ]
+          },
+          {
+            "w": "deshalb",
+            "f": [
+              "deshalb"
+            ]
+          },
+          {
+            "w": "steigen",
+            "f": [
+              "steigen"
+            ]
+          }
+        ]
+      },
+      "reason": "heizen wir viel 強調用暖氣的量，沒有指開暖氣的次數。",
+      "sub": "meaning"
+    },
+    {
+      "word": "neblig",
+      "path": "senses[0].examples[2]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "War es am Flughafen auch so neblig?",
+        "zh": "機場那邊也有這麼大的霧嗎？",
+        "m": 1,
+        "form": [
+          "neblig"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "sein",
+            "f": [
+              "War"
+            ]
+          },
+          {
+            "w": "Flughafen",
+            "f": [
+              "Flughafen"
+            ]
+          },
+          {
+            "w": "auch",
+            "f": [
+              "auch"
+            ]
+          },
+          {
+            "w": "so",
+            "f": [
+              "so"
+            ]
+          }
+        ]
+      },
+      "reason": "漏列修飾 neblig 的程度副詞 so。"
+    },
+    {
+      "word": "negativ",
+      "path": "senses[1].examples[1]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Auf dem Thermometer sind die Werte nachts oft negativ.",
+        "zh": "溫度計上的讀數在夜裡常是負值。",
+        "m": 2,
+        "form": [
+          "negativ"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Thermometer",
+            "f": [
+              "Thermometer"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "sind"
+            ]
+          },
+          {
+            "w": "Wert",
+            "f": [
+              "Werte"
+            ]
+          },
+          {
+            "w": "nachts",
+            "f": [
+              "nachts"
+            ]
+          },
+          {
+            "w": "oft",
+            "f": [
+              "oft"
+            ]
+          }
+        ]
+      },
+      "reason": "日常說氣溫低於零度通常用 unter null，這裡以讀數示範 negativ 的數值用法更自然。"
+    },
+    {
+      "word": "negativ",
+      "path": "senses[1].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "In Mathe lernen wir heute negative Zahlen.",
+        "zh": "今天數學課要學負數。",
+        "m": 2,
+        "form": [
+          "negative"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Mathe",
+            "f": [
+              "Mathe"
+            ]
+          },
+          {
+            "w": "lernen",
+            "f": [
+              "lernen"
+            ]
+          },
+          {
+            "w": "heute",
+            "f": [
+              "heute"
+            ]
+          },
+          {
+            "w": "Zahl",
+            "f": [
+              "Zahlen"
+            ]
+          }
+        ]
+      },
+      "reason": "negative Zahlen 在數學課中應使用術語「負數」。",
+      "sub": "term"
+    },
+    {
+      "word": "nerven",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Nervt dich das laute Telefon im Büro nicht?",
+        "zh": "辦公室的電話聲那麼大，你不覺得煩嗎？",
+        "m": 1,
+        "form": [
+          "Nervt"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "laut",
+            "f": [
+              "laute"
+            ]
+          },
+          {
+            "w": "Telefon",
+            "f": [
+              "Telefon"
+            ]
+          },
+          {
+            "w": "Büro",
+            "f": [
+              "Büro"
+            ]
+          }
+        ]
+      },
+      "reason": "「吵鬧的電話」把聲音的特性直接套到電話這個物件上。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Neujahr",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Wir feiern Neujahr bei meinen Großeltern und essen dort zusammen Fondue.",
+        "zh": "我們在祖父母家過新年，大家一起吃火鍋。",
+        "m": 1,
+        "form": [
+          "Neujahr"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "feiern",
+            "f": [
+              "feiern"
+            ]
+          },
+          {
+            "w": "Großeltern",
+            "f": [
+              "Großeltern"
+            ]
+          },
+          {
+            "w": "essen",
+            "f": [
+              "essen"
+            ]
+          },
+          {
+            "w": "dort",
+            "f": [
+              "dort"
+            ]
+          },
+          {
+            "w": "zusammen",
+            "f": [
+              "zusammen"
+            ]
+          },
+          {
+            "w": "Fondue",
+            "f": [
+              "Fondue"
+            ]
+          }
+        ]
+      },
+      "reason": "Fondue 可以有多種做法，句子沒有指明是起司火鍋。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Neuschnee",
+      "path": "senses[0].examples[1]",
+      "type": "content",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Kinder bauen im Garten einen Schneemann aus Neuschnee.",
+        "zh": "孩子們在花園裡用新雪堆雪人。",
+        "m": 1,
+        "form": [
+          "Neuschnee"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Kind",
+            "f": [
+              "Kinder"
+            ]
+          },
+          {
+            "w": "bauen",
+            "f": [
+              "bauen"
+            ]
+          },
+          {
+            "w": "Garten",
+            "f": [
+              "Garten"
+            ]
+          },
+          {
+            "w": "Schneemann",
+            "f": [
+              "Schneemann"
+            ]
+          }
+        ]
+      },
+      "reason": "Neuschnee 本身就是剛下的雪，frisch 在這裡重複說明。"
+    },
+    {
+      "word": "neutral",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Dieses Öl hat einen neutralen Geschmack und passt gut zum Salat.",
+        "zh": "這種油的味道很中性，很適合搭配沙拉。",
+        "m": 2,
+        "form": [
+          "neutralen"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Öl",
+            "f": [
+              "Öl"
+            ]
+          },
+          {
+            "w": "haben",
+            "f": [
+              "hat"
+            ]
+          },
+          {
+            "w": "Geschmack",
+            "f": [
+              "Geschmack"
+            ]
+          },
+          {
+            "w": "passen",
+            "f": [
+              "passt"
+            ]
+          },
+          {
+            "w": "gut",
+            "f": [
+              "gut"
+            ]
+          },
+          {
+            "w": "Salat",
+            "f": [
+              "Salat"
+            ]
+          }
+        ]
+      },
+      "reason": "肥皂的 neutral 可能指香味或酸鹼值，明確指出是味道能展示中性義。"
+    },
+    {
+      "word": "Niederländisch",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Seit dem Sommer lerne ich in einem Kurs Niederländisch.",
+        "zh": "從夏天起，我就一直在上課學荷蘭語。",
+        "m": 1,
+        "form": [
+          "Niederländisch"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Sommer",
+            "f": [
+              "Sommer"
+            ]
+          },
+          {
+            "w": "lernen",
+            "f": [
+              "lerne"
+            ]
+          },
+          {
+            "w": "Kurs",
+            "f": [
+              "Kurs"
+            ]
+          }
+        ]
+      },
+      "reason": "seit 表示從夏天持續到現在，原譯容易讀成僅交代開始時間。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Norden",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Morgen kommt kalte Luft aus dem Norden, und es wird regnen.",
+        "zh": "明天冷空氣會從北方過來，而且會下雨。",
+        "m": 1,
+        "form": [
+          "Norden"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "morgen",
+            "f": [
+              "Morgen"
+            ]
+          },
+          {
+            "w": "kommen",
+            "f": [
+              "kommt"
+            ]
+          },
+          {
+            "w": "kalt",
+            "f": [
+              "kalte"
+            ]
+          },
+          {
+            "w": "Luft",
+            "f": [
+              "Luft"
+            ]
+          },
+          {
+            "w": "regnen",
+            "f": [
+              "regnen"
+            ]
+          }
+        ]
+      },
+      "reason": "原譯把「北方」放在句首，容易讀成下雨的地點也限定在北方。",
+      "sub": "fluency"
+    },
+    {
+      "word": "nun",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Wir wohnen nun schon drei Jahre in Köln.",
+        "zh": "我們在科隆已經住了三年。",
+        "m": 1,
+        "form": [
+          "nun"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "wohnen",
+            "f": [
+              "wohnen"
+            ]
+          },
+          {
+            "w": "schon",
+            "f": [
+              "schon"
+            ]
+          },
+          {
+            "w": "Jahr",
+            "f": [
+              "Jahre"
+            ]
+          }
+        ]
+      },
+      "reason": "「我們現在已經在科隆住三年了」把兩個時間副詞擠在一起，語序生硬。",
+      "sub": "fluency"
+    },
+    {
+      "word": "nun",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Nun gut, dann treffen wir uns morgen um acht vor dem Kino.",
+        "zh": "那好吧，我們明天八點在電影院前見。",
+        "m": 2,
+        "form": [
+          "Nun"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "gut",
+            "f": [
+              "gut"
+            ]
+          },
+          {
+            "w": "dann",
+            "f": [
+              "dann"
+            ]
+          },
+          {
+            "w": "treffen",
+            "f": [
+              "treffen"
+            ]
+          },
+          {
+            "w": "morgen",
+            "f": [
+              "morgen"
+            ]
+          },
+          {
+            "w": "Kino",
+            "f": [
+              "Kino"
+            ]
+          }
+        ]
+      },
+      "reason": "「那麼好吧」逐字對應 Nun gut，中文通常用「那好吧」承接前文。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Ohr",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Sie flüstert ihrem Freund etwas ins Ohr.",
+        "zh": "她在朋友耳邊低聲說了些話。",
+        "m": 1,
+        "form": [
+          "Ohr"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "flüstern",
+            "f": [
+              "flüstert"
+            ]
+          },
+          {
+            "w": "Freund",
+            "f": [
+              "Freund"
+            ]
+          }
+        ]
+      },
+      "reason": "原文沒有寫「湊過去」這個動作。",
+      "sub": "meaning"
+    },
+    {
+      "word": "okay",
+      "path": "senses[1].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Der neue Kollege ist echt okay und hilft mir oft am Computer.",
+        "zh": "新同事人真的不錯，常在我用電腦時幫忙。",
+        "m": 2,
+        "form": [
+          "okay"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "neu",
+            "f": [
+              "neue"
+            ]
+          },
+          {
+            "w": "Kollege",
+            "f": [
+              "Kollege"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "echt",
+            "f": [
+              "echt"
+            ]
+          },
+          {
+            "w": "helfen",
+            "f": [
+              "hilft"
+            ]
+          },
+          {
+            "w": "oft",
+            "f": [
+              "oft"
+            ]
+          },
+          {
+            "w": "Computer",
+            "f": [
+              "Computer"
+            ]
+          }
+        ]
+      },
+      "reason": "「幫我弄電腦」容易讀成幫忙修理或設定電腦，原文只說在用電腦時提供協助。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Oktober",
+      "path": "senses[0].examples[2]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Hast du deinen Urlaub für Oktober schon geplant?",
+        "zh": "你已經規劃好十月的假期了嗎？",
+        "m": 1,
+        "form": [
+          "Oktober"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Urlaub",
+            "f": [
+              "Urlaub"
+            ]
+          },
+          {
+            "w": "schon",
+            "f": [
+              "schon"
+            ]
+          },
+          {
+            "w": "planen",
+            "f": [
+              "geplant"
+            ]
+          }
+        ]
+      },
+      "reason": "im Oktober 可修飾規劃的動作，也可修飾休假時間，für Oktober 可消除歧義。"
+    },
+    {
+      "word": "Onkel",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Der jüngere Bruder von Papa ist mein Onkel Peter.",
+        "zh": "彼得叔叔是我爸爸的弟弟。",
+        "m": 1,
+        "form": [
+          "Onkel"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "jung",
+            "f": [
+              "jüngere"
+            ]
+          },
+          {
+            "w": "Bruder",
+            "f": [
+              "Bruder"
+            ]
+          },
+          {
+            "w": "Papa",
+            "f": [
+              "Papa"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          }
+        ]
+      },
+      "reason": "「我的彼得叔叔」把德語所有詞和稱呼的次序照搬到中文。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Onkel",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Tante Eva ist Papas Schwester, und ihr Mann ist mein Onkel Tom.",
+        "zh": "艾娃姑姑是爸爸的姊妹，她的先生是湯姆姑丈。",
+        "m": 4,
+        "form": [
+          "Onkel"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Tante",
+            "f": [
+              "Tante"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "Papa",
+            "f": [
+              "Papas"
+            ]
+          },
+          {
+            "w": "Schwester",
+            "f": [
+              "Schwester"
+            ]
+          },
+          {
+            "w": "Mann",
+            "f": [
+              "Mann"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          }
+        ]
+      },
+      "reason": "「我的湯姆姑丈」把德語所有詞和稱呼的次序照搬到中文。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Optik",
+      "path": "senses[1].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Optik der Jacke gefällt mir.",
+        "zh": "我喜歡這件外套的外觀。",
+        "m": 1,
+        "form": [
+          "Optik"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Jacke",
+            "f": [
+              "Jacke"
+            ]
+          },
+          {
+            "w": "gefallen",
+            "f": [
+              "gefällt"
+            ]
+          }
+        ]
+      },
+      "reason": "單獨讀時應交代是哪個物件的外觀。"
+    },
+    {
+      "word": "Orange",
+      "path": "senses[0].examples[1]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Möchtest du eine Orange oder lieber einen Apfel?",
+        "zh": "你想要柳橙，還是比較想要蘋果？",
+        "m": 1,
+        "form": [
+          "Orange"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "mögen",
+            "f": [
+              "Möchtest"
+            ]
+          },
+          {
+            "w": "gern",
+            "f": [
+              "lieber"
+            ]
+          },
+          {
+            "w": "Apfel",
+            "f": [
+              "Apfel"
+            ]
+          }
+        ]
+      },
+      "reason": "möchte 是 mögen 的第二虛擬式，原形應為 mögen。"
+    },
+    {
+      "word": "Orange",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Zum Frühstück schneide ich eine Orange in kleine Stücke für die Kinder.",
+        "zh": "早餐時，我把一顆柳橙切成小塊給孩子們吃。",
+        "m": 1,
+        "form": [
+          "Orange"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Frühstück",
+            "f": [
+              "Frühstück"
+            ]
+          },
+          {
+            "w": "schneiden",
+            "f": [
+              "schneide"
+            ]
+          },
+          {
+            "w": "klein",
+            "f": [
+              "kleine"
+            ]
+          },
+          {
+            "w": "Stück",
+            "f": [
+              "Stücke"
+            ]
+          },
+          {
+            "w": "Kind",
+            "f": [
+              "Kinder"
+            ]
+          }
+        ]
+      },
+      "reason": "原譯「我為孩子們把」語序生硬，將用途放在動作後面較清楚。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Papa",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Papa, kannst du mir bei den Hausaufgaben helfen?",
+        "zh": "爸爸，你可以指導我做功課嗎？",
+        "m": 1,
+        "form": [
+          "Papa"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "können",
+            "f": [
+              "kannst"
+            ]
+          },
+          {
+            "w": "Hausaufgabe",
+            "f": [
+              "Hausaufgaben"
+            ]
+          },
+          {
+            "w": "helfen",
+            "f": [
+              "helfen"
+            ]
+          }
+        ]
+      },
+      "reason": "bei den Hausaufgaben helfen 是協助做作業，原譯可能被理解成請爸爸代寫。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Park",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Der Park am Fluss ist bei gutem Wetter ideal zum Picknicken.",
+        "zh": "天氣好時，河邊那座公園很適合野餐。",
+        "m": 1,
+        "form": [
+          "Park"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Fluss",
+            "f": [
+              "Fluss"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "gut",
+            "f": [
+              "gutem"
+            ]
+          },
+          {
+            "w": "Wetter",
+            "f": [
+              "Wetter"
+            ]
+          },
+          {
+            "w": "ideal",
+            "f": [
+              "ideal"
+            ]
+          },
+          {
+            "w": "Picknicken",
+            "f": [
+              "Picknicken"
+            ]
+          }
+        ]
+      },
+      "reason": "句尾 am Fluss 也可能修飾野餐的地點，移到主詞裡可清楚連到公園。"
+    },
+    {
+      "word": "parken",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Wo kann ich in der Stadt günstig parken?",
+        "zh": "市區哪裡停車比較便宜？",
+        "m": 1,
+        "form": [
+          "parken"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "können",
+            "f": [
+              "kann"
+            ]
+          },
+          {
+            "w": "Stadt",
+            "f": [
+              "Stadt"
+            ]
+          },
+          {
+            "w": "günstig",
+            "f": [
+              "günstig"
+            ]
+          }
+        ]
+      },
+      "reason": "中文通常形容停車費或某地停車便宜，「可以便宜停車」是直譯。",
+      "sub": "fluency"
+    },
+    {
+      "word": "passen",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Die neuen Schuhe passen meinem Sohn sehr gut.",
+        "zh": "新鞋我兒子穿起來很合腳。",
+        "m": 2,
+        "form": [
+          "passen"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "neu",
+            "f": [
+              "neuen"
+            ]
+          },
+          {
+            "w": "Schuh",
+            "f": [
+              "Schuhe"
+            ]
+          },
+          {
+            "w": "Sohn",
+            "f": [
+              "Sohn"
+            ]
+          },
+          {
+            "w": "sehr",
+            "f": [
+              "sehr"
+            ]
+          },
+          {
+            "w": "gut",
+            "f": [
+              "gut"
+            ]
+          }
+        ]
+      },
+      "reason": "鞋子的尺寸應用「合腳」，「合身」通常形容衣服。",
+      "sub": "fluency"
+    },
+    {
+      "word": "passieren",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Zum Glück ist bei dem Unfall nichts passiert.",
+        "zh": "幸好那場意外沒有造成什麼嚴重後果。",
+        "m": 1,
+        "form": [
+          "passiert"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Glück",
+            "f": [
+              "Glück"
+            ]
+          },
+          {
+            "w": "Unfall",
+            "f": [
+              "Unfall"
+            ]
+          }
+        ]
+      },
+      "reason": "事故已經發生，nichts passiert 在此表示沒有造成進一步傷害或損失。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Pech",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Im Urlaub hatten wir Pech mit dem Wetter.",
+        "zh": "我們度假時運氣不好，碰上壞天氣。",
+        "m": 1,
+        "form": [
+          "Pech"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Urlaub",
+            "f": [
+              "Urlaub"
+            ]
+          },
+          {
+            "w": "haben",
+            "f": [
+              "hatten"
+            ]
+          },
+          {
+            "w": "Wetter",
+            "f": [
+              "Wetter"
+            ]
+          }
+        ]
+      },
+      "reason": "「在天氣上運氣不好」直接照搬 mit dem Wetter 的結構。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Pech",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Ich hatte heute Pech, mein Bus ist ohne mich abgefahren.",
+        "zh": "我今天運氣不好，沒搭上公車，車已經開走了。",
+        "m": 1,
+        "form": [
+          "Pech"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "haben",
+            "f": [
+              "hatte"
+            ]
+          },
+          {
+            "w": "heute",
+            "f": [
+              "heute"
+            ]
+          },
+          {
+            "w": "Bus",
+            "f": [
+              "Bus"
+            ]
+          },
+          {
+            "w": "abfahren",
+            "f": [
+              "abgefahren"
+            ]
+          }
+        ]
+      },
+      "reason": "ohne mich abgefahren 只說人沒搭上，原譯「沒等我」加上了司機的行為。",
+      "sub": "meaning"
+    },
+    {
+      "word": "peinlich",
+      "path": "senses[0].examples[2]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "War dir der Fleck auf dem Hemd peinlich?",
+        "zh": "襯衫上的污漬讓你覺得尷尬嗎？",
+        "m": 1,
+        "form": [
+          "peinlich"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "sein",
+            "f": [
+              "War"
+            ]
+          },
+          {
+            "w": "Fleck",
+            "f": [
+              "Fleck"
+            ]
+          },
+          {
+            "w": "Hemd",
+            "f": [
+              "Hemd"
+            ]
+          }
+        ]
+      },
+      "reason": "原句沒有說明用餐時發生了什麼，換成具體情況可讓句子獨立成立。"
+    },
+    {
+      "word": "Person",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Ein Tisch für vier Personen, bitte.",
+        "zh": "麻煩給我們一張四人桌。",
+        "m": 1,
+        "form": [
+          "Personen"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Tisch",
+            "f": [
+              "Tisch"
+            ]
+          }
+        ]
+      },
+      "reason": "「一張四個人的桌子」像在描述桌子的所有人，四人桌才表示容量。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Persönlichkeit",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Mein Großvater hatte eine fröhliche Persönlichkeit und alle im Dorf mochten ihn.",
+        "zh": "我祖父個性開朗，村子裡的人都喜歡他。",
+        "m": 1,
+        "form": [
+          "Persönlichkeit"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Großvater",
+            "f": [
+              "Großvater"
+            ]
+          },
+          {
+            "w": "haben",
+            "f": [
+              "hatte"
+            ]
+          },
+          {
+            "w": "fröhlich",
+            "f": [
+              "fröhliche"
+            ]
+          },
+          {
+            "w": "Dorf",
+            "f": [
+              "Dorf"
+            ]
+          },
+          {
+            "w": "mögen",
+            "f": [
+              "mochten"
+            ]
+          }
+        ]
+      },
+      "reason": "eine Persönlichkeit sein 把人格當成對此人身分的描述，用 eine Persönlichkeit haben 可直接形容個性。"
+    },
+    {
+      "word": "Pfeffer",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Isst du dein Steak gern mit viel Pfeffer?",
+        "zh": "你喜歡牛排加很多胡椒嗎？",
+        "m": 1,
+        "form": [
+          "Pfeffer"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "essen",
+            "f": [
+              "Isst"
+            ]
+          },
+          {
+            "w": "Steak",
+            "f": [
+              "Steak"
+            ]
+          },
+          {
+            "w": "gern",
+            "f": [
+              "gern"
+            ]
+          },
+          {
+            "w": "viel",
+            "f": [
+              "viel"
+            ]
+          }
+        ]
+      },
+      "reason": "中文不必在牛排前加「你的」，原句問的是調味喜好。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Pflaster",
+      "path": "senses[0].examples[2]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Das Pflaster auf meinem Rücken bleibt lange warm.",
+        "zh": "我背上的貼布會熱好一陣子。",
+        "m": 2,
+        "form": [
+          "Pflaster"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Rücken",
+            "f": [
+              "Rücken"
+            ]
+          },
+          {
+            "w": "bleiben",
+            "f": [
+              "bleibt"
+            ]
+          },
+          {
+            "w": "lange",
+            "f": [
+              "lange"
+            ]
+          },
+          {
+            "w": "warm",
+            "f": [
+              "warm"
+            ]
+          }
+        ]
+      },
+      "reason": "warmes Pflaster 沒有明確展示是持續發熱的貼布，交代持續時間可讓用途清楚。"
+    },
+    {
+      "word": "Pizza",
+      "path": "senses[0].examples[2]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Welche Pizza möchtest du, mit Käse oder mit Schinken?",
+        "zh": "你要哪一種披薩，起司的還是火腿的？",
+        "m": 1,
+        "form": [
+          "Pizza"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "mögen",
+            "f": [
+              "möchtest"
+            ]
+          },
+          {
+            "w": "Käse",
+            "f": [
+              "Käse"
+            ]
+          },
+          {
+            "w": "Schinken",
+            "f": [
+              "Schinken"
+            ]
+          }
+        ]
+      },
+      "reason": "möchte 是 mögen 的第二虛擬式，原形應為 mögen。"
+    },
+    {
+      "word": "Plakat",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Für das Schulfest malen die Kinder bunte Plakate.",
+        "zh": "孩子們為學校的慶祝活動畫彩色海報。",
+        "m": 1,
+        "form": [
+          "Plakate"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Schulfest",
+            "f": [
+              "Schulfest"
+            ]
+          },
+          {
+            "w": "malen",
+            "f": [
+              "malen"
+            ]
+          },
+          {
+            "w": "Kind",
+            "f": [
+              "Kinder"
+            ]
+          },
+          {
+            "w": "bunt",
+            "f": [
+              "bunte"
+            ]
+          }
+        ]
+      },
+      "reason": "Schulfest 泛指學校辦的慶祝活動，原文沒有交代是園遊會。",
+      "sub": "meaning"
+    },
+    {
+      "word": "planen",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Was plant ihr für den Geburtstag von Oma?",
+        "zh": "你們為祖母的生日規劃了什麼？",
+        "m": 1,
+        "form": [
+          "plant"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Geburtstag",
+            "f": [
+              "Geburtstag"
+            ]
+          },
+          {
+            "w": "Oma",
+            "f": [
+              "Oma"
+            ]
+          }
+        ]
+      },
+      "reason": "Oma 沒有指明是奶奶還是外婆。",
+      "sub": "meaning"
+    },
+    {
+      "word": "plus",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Kinder rechnen heute in der Schule fünf plus sieben.",
+        "zh": "孩子們今天在學校算五加七。",
+        "m": 1,
+        "form": [
+          "plus"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Kind",
+            "f": [
+              "Kinder"
+            ]
+          },
+          {
+            "w": "rechnen",
+            "f": [
+              "rechnen"
+            ]
+          },
+          {
+            "w": "heute",
+            "f": [
+              "heute"
+            ]
+          },
+          {
+            "w": "Schule",
+            "f": [
+              "Schule"
+            ]
+          }
+        ]
+      },
+      "reason": "Aufgaben lernen 搭配生硬，rechnen 直接表達孩子在算加法。"
+    },
+    {
+      "word": "plus",
+      "path": "senses[1].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Sie bekommen den Laptop plus einer Tasche für nur 400 Euro.",
+        "zh": "只要四百歐元，您就能買到一台筆電和一個包包。",
+        "m": 1,
+        "form": [
+          "plus"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "bekommen",
+            "f": [
+              "bekommen"
+            ]
+          },
+          {
+            "w": "Laptop",
+            "f": [
+              "Laptop"
+            ]
+          },
+          {
+            "w": "Tasche",
+            "f": [
+              "Tasche"
+            ]
+          },
+          {
+            "w": "nur",
+            "f": [
+              "nur"
+            ]
+          },
+          {
+            "w": "Euro",
+            "f": [
+              "Euro"
+            ]
+          }
+        ]
+      },
+      "reason": "「得到筆電加上一個包包」照搬德文語序，合購時可自然列出兩件商品。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Politiker werden",
+      "path": "senses[0].examples[2]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Warum möchtest du später unbedingt Politiker werden?",
+        "zh": "你以後為什麼一定要成為政治人物？",
+        "m": 1,
+        "form": [
+          "Politiker",
+          "werden"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "mögen",
+            "f": [
+              "möchtest"
+            ]
+          },
+          {
+            "w": "später",
+            "f": [
+              "später"
+            ]
+          },
+          {
+            "w": "unbedingt",
+            "f": [
+              "unbedingt"
+            ]
+          }
+        ]
+      },
+      "reason": "möchte 是 mögen 的第二虛擬式，原形應為 mögen。"
+    },
+    {
+      "word": "Polizist",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Am Morgen steht ein Polizist an der Kreuzung und regelt den Verkehr.",
+        "zh": "早上有一位警察站在十字路口指揮交通。",
+        "m": 1,
+        "form": [
+          "Polizist"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Morgen",
+            "f": [
+              "Morgen"
+            ]
+          },
+          {
+            "w": "stehen",
+            "f": [
+              "steht"
+            ]
+          },
+          {
+            "w": "Kreuzung",
+            "f": [
+              "Kreuzung"
+            ]
+          },
+          {
+            "w": "regeln",
+            "f": [
+              "regelt"
+            ]
+          },
+          {
+            "w": "Verkehr",
+            "f": [
+              "Verkehr"
+            ]
+          }
+        ]
+      },
+      "reason": "把 am Morgen 前移，可清楚標示它修飾整個事件。"
+    },
+    {
+      "word": "Polnisch",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Meine Großmutter kommt aus Krakau und spricht Polnisch.",
+        "zh": "我祖母來自克拉科夫，會說波蘭語。",
+        "m": 1,
+        "form": [
+          "Polnisch"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Großmutter",
+            "f": [
+              "Großmutter"
+            ]
+          },
+          {
+            "w": "kommen",
+            "f": [
+              "kommt"
+            ]
+          },
+          {
+            "w": "sprechen",
+            "f": [
+              "spricht"
+            ]
+          }
+        ]
+      },
+      "reason": "Großmutter 沒有指明是奶奶還是外婆。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Portugal",
+      "path": "senses[0].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Portugal liegt am Atlantik.",
+        "zh": "葡萄牙位於大西洋沿岸。",
+        "m": 1,
+        "form": [
+          "Portugal"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "liegen",
+            "f": [
+              "liegt"
+            ]
+          },
+          {
+            "w": "Atlantik",
+            "f": [
+              "Atlantik"
+            ]
+          }
+        ]
+      },
+      "reason": "把國家的海岸說成 am Meer 太籠統，指出大西洋更自然。"
+    },
+    {
+      "word": "positiv",
+      "path": "senses[1].examples[1]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Werte auf dem Thermometer sind wieder positiv.",
+        "zh": "溫度計的讀數又回到正值了。",
+        "m": 2,
+        "form": [
+          "positiv"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Wert",
+            "f": [
+              "Werte"
+            ]
+          },
+          {
+            "w": "Thermometer",
+            "f": [
+              "Thermometer"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "sind"
+            ]
+          },
+          {
+            "w": "wieder",
+            "f": [
+              "wieder"
+            ]
+          }
+        ]
+      },
+      "reason": "日常描述氣溫通常說高於零度，用讀數能自然展示數值義。"
+    },
+    {
+      "word": "positiv",
+      "path": "senses[1].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Wir rechnen in Mathe mit positiven und negativen Zahlen bis hundert.",
+        "zh": "數學課上，我們用一百以內的正數和負數做運算。",
+        "m": 2,
+        "form": [
+          "positiven"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "rechnen",
+            "f": [
+              "rechnen"
+            ]
+          },
+          {
+            "w": "Mathe",
+            "f": [
+              "Mathe"
+            ]
+          },
+          {
+            "w": "negativ",
+            "f": [
+              "negativen"
+            ]
+          },
+          {
+            "w": "Zahl",
+            "f": [
+              "Zahlen"
+            ]
+          }
+        ]
+      },
+      "reason": "數學用語用「正數」和「負數」，「正的和負的數字」較像在描述單一數字的外形。",
+      "sub": "term"
+    },
+    {
+      "word": "praktisch",
+      "path": "senses[0].examples[2]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Im Kurs üben wir praktische Arbeiten mit Holz.",
+        "zh": "課程中，我們會練習實際的木工操作。",
+        "m": 3,
+        "form": [
+          "praktische"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Kurs",
+            "f": [
+              "Kurs"
+            ]
+          },
+          {
+            "w": "üben",
+            "f": [
+              "üben"
+            ]
+          },
+          {
+            "w": "Arbeit",
+            "f": [
+              "Arbeiten"
+            ]
+          },
+          {
+            "w": "Holz",
+            "f": [
+              "Holz"
+            ]
+          }
+        ]
+      },
+      "reason": "praktische Dinge 沒有交代實際操作的內容，改以木工課程為例。"
+    },
+    {
+      "word": "praktisch",
+      "path": "senses[1].examples[2]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Er studiert offiziell, praktisch arbeitet er jeden Tag.",
+        "zh": "他名義上在念書，實際上每天都在工作。",
+        "m": 2,
+        "form": [
+          "praktisch"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "studieren",
+            "f": [
+              "studiert"
+            ]
+          },
+          {
+            "w": "offiziell",
+            "f": [
+              "offiziell"
+            ]
+          },
+          {
+            "w": "arbeiten",
+            "f": [
+              "arbeitet"
+            ]
+          },
+          {
+            "w": "Tag",
+            "f": [
+              "Tag"
+            ]
+          }
+        ]
+      },
+      "reason": "原句的 praktisch arbeitet er schon 容易讀成他幾乎已經開始工作，補上對照可凸顯實際狀態。"
+    }
+  ]
+}
