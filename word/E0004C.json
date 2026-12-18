@@ -1,0 +1,484 @@
+{
+ "p_check_id": "8aec92a0922786ce",
+ "decisions": [
+  {
+   "word": "hallo",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "A 的「很快說聲哈囉」已對應 kurz；B 的修句把 kurz 譯掉了，不比 A 好"
+  },
+  {
+   "word": "Haltestelle",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：frieren 表示覺得冷，原文沒有說冷到發抖"
+  },
+  {
+   "word": "heißen",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "Was heißt dieses Schild an der Tür? 是自然的口語問法，門上的牌子有足夠線索；B 的寫法只是換說法"
+  },
+  {
+   "word": "helfen",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「這個茶真的有效」是台灣自然口語，也對應義項的「有效」；B 只是換說法"
+  },
+  {
+   "word": "hell",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：程度副詞 sehr 是句中的實詞，原清單漏列"
+  },
+  {
+   "word": "hell",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：時間副詞 schon 是句中的實詞，原清單漏列"
+  },
+  {
+   "word": "Herd",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「爐灶可惜只有」像在描述爐灶的心情，leider 是說話者的評語"
+  },
+  {
+   "word": "Herr",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：Sehr geehrte 中漏列程度副詞 sehr，geehrte 則是動詞 ehren 的第二分詞"
+  },
+  {
+   "word": "Hilfe",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Unfall 只表示事故，沒有說是車禍"
+  },
+  {
+   "word": "hinten",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：im Restaurant 指餐廳裡面，原譯容易讓人往餐廳外面的後方找"
+  },
+  {
+   "word": "hinten",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：hinten 指從公車後段上車，原譯容易讓人以為要走到車尾外側"
+  },
+  {
+   "word": "Hochzeit",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "die beiden 接在 Hochzeit 之後指新人很清楚；B 改用 Brautpaar 超出 A1 常用詞，不比 A 好"
+  },
+  {
+   "word": "ich",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「我明天可惜沒時間」把「可惜」塞在主詞與述語之間"
+  },
+  {
+   "word": "immer",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：副詞 noch 漏列，中文也將未指明類型的 Unfall 誤譯為車禍"
+  },
+  {
+   "word": "Information",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「到詢問處問」疊用同一個動作，中文單獨讀不順"
+  },
+  {
+   "word": "international",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Von Frankfurt gibt es 少了說明出發點的 aus，這個搭配生硬"
+  },
+  {
+   "word": "jeder",
+   "path": "senses[0].examples[3]",
+   "type": "sense_mismatch",
+   "action": "apply",
+   "reason": "同意：jeder 在原句獨立當代名詞，輪次檔指定的是限定詞"
+  },
+  {
+   "word": "jetzt",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「醫生現在可惜沒有空」的語氣副詞位置生硬"
+  },
+  {
+   "word": "Job",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Wie gefällt dir 問對新工作的感想，原譯只問喜不喜歡"
+  },
+  {
+   "word": "Kaffee",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：Möchtest 是 mögen 的第二虛擬式，möchten 不是此處的動詞不定式"
+  },
+  {
+   "word": "kaputt",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：原清單漏了表示破損已經發生的時間副詞 schon"
+  },
+  {
+   "word": "Karte",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：單獨問 die Karte 可能是地圖或票券，句中沒有用餐線索可判斷是菜單"
+  },
+  {
+   "word": "kennen",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：noch nicht 中的 noch 表示到目前為止，原清單漏列"
+  },
+  {
+   "word": "kennenlernen",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：möchte 是 mögen 的第二虛擬式，原形應填 mögen"
+  },
+  {
+   "word": "Kind",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：原清單漏了表示動作已經發生的時間副詞 schon"
+  },
+  {
+   "word": "Kind",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：deiner 是單數「你的」，原譯用了複數「你們的」"
+  },
+  {
+   "word": "Kiosk",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：nachts 指夜間，中文的「晚上」容易被讀成傍晚到入夜前的時段"
+  },
+  {
+   "word": "Kiosk",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「買個水」把沒有指定容器的水用「個」計數"
+  },
+  {
+   "word": "klar",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：原清單漏了程度副詞 sehr"
+  },
+  {
+   "word": "klar",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「天空變得清澈」誤用主要描寫液體透明度的搭配"
+  },
+  {
+   "word": "klein",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「一杯小杯啤酒」重複使用同一量詞"
+  },
+  {
+   "word": "kochen",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：原清單漏了表示水已沸騰的時間副詞 schon"
+  },
+  {
+   "word": "Koffer",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「你旅行的行李箱」會讓讀者一時分不清旅行修飾誰"
+  },
+  {
+   "word": "Koffer",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「行李箱可惜在機場弄丟了」既錯置語氣副詞又讓行李箱像是弄丟東西的主詞"
+  },
+  {
+   "word": "kommen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：mit der Post 只說郵寄，沒有指明是哪位郵差親自送的"
+  },
+  {
+   "word": "Konto",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：möchte 的原形是 mögen"
+  },
+  {
+   "word": "Küche",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：原清單漏了修飾 gern 的程度副詞 sehr"
+  },
+  {
+   "word": "Kuchen",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：Möchten 的原形是 mögen，原清單也漏了表示再加一塊的 noch"
+  },
+  {
+   "word": "Kugelschreiber",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「原子筆可惜寫不出來」把說話者的評語放到原子筆這個主詞後"
+  },
+  {
+   "word": "kulturell",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "kulturell interessant 是自然德文，副詞用法讓本義項句型多樣；B 的 kulturelle Angebote 和第 2 句的 kulturelle Veranstaltungen 太接近"
+  },
+  {
+   "word": "kulturell",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：原清單漏了表示另有學習內容的副詞 auch"
+  },
+  {
+   "word": "kümmern",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：原清單漏了程度副詞 sehr"
+  },
+  {
+   "word": "kümmern",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "A 的 Im Urlaub 在中文已譯成「我們度假時」，德文單獨看也通；B 的中文「這些花」缺少指涉，不比 A 好"
+  },
+  {
+   "word": "kümmern",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「噪音不會讓你在意」把中文的感受動詞硬譯成使役句"
+  },
+  {
+   "word": "kümmern",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「餐廳的高價格」逐字搬用德文的名詞修飾語，中文用句子表示價格高較清楚"
+  },
+  {
+   "word": "Kunde",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：原清單漏了表示已經在等的時間副詞 schon"
+  },
+  {
+   "word": "Kunde",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：原清單漏了程度副詞 sehr"
+  },
+  {
+   "word": "Kunde",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：原清單漏了表示動作是否已發生的時間副詞 schon"
+  },
+  {
+   "word": "Laden",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：hat 只說她有一家玩具店，原文沒有說她開了這家店"
+  },
+  {
+   "word": "Land",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：möchtest 的原形是 mögen，而 besuchen 也應譯出拜訪或造訪的意思"
+  },
+  {
+   "word": "Land",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "das größte Land in Deutschland 是自然說法；B 加的 flächenmäßig 對 A1 太難"
+  },
+  {
+   "word": "Land",
+   "path": "senses[1].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：原清單漏了表示船仍離陸地很遠的時間副詞 noch"
+  },
+  {
+   "word": "lang",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：原清單漏了修飾 langer 的程度副詞 sehr"
+  },
+  {
+   "word": "lange",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：原清單漏了表示已經等了一段時間的副詞 schon"
+  },
+  {
+   "word": "lange",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：原清單漏了修飾 lange 的程度副詞 sehr"
+  },
+  {
+   "word": "langsam",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「電腦可惜很慢」把說話者的惋惜硬接在主詞後"
+  },
+  {
+   "word": "laufen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：läuft 只問當晚播放哪一部，「上映」可能被讀成當晚才開始上映"
+  },
+  {
+   "word": "laufen",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：原清單漏了交代已經運轉多久的 schon 和仍未洗完的 noch"
+  },
+  {
+   "word": "laut",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：原清單漏了程度副詞 sehr"
+  },
+  {
+   "word": "laut",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「根據月台上的顯示」沒有交代提供資訊的具體設備"
+  },
+  {
+   "word": "leben",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：原清單漏了修飾 gesund 的程度副詞 sehr"
+  },
+  {
+   "word": "ledig",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：原清單漏了表示婚姻狀態持續的時間副詞 noch"
+  },
+  {
+   "word": "ledig",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：原清單漏了表示婚姻狀態持續的時間副詞 noch"
+  },
+  {
+   "word": "leicht",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：原清單漏了修飾 leicht 的程度副詞 ganz"
+  },
+  {
+   "word": "leicht",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：原清單漏了修飾 leicht 的程度副詞 sehr"
+  },
+  {
+   "word": "leider",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：表示下個週末的 nächste 是表示時間次序的 nächst，不是表示空間距離的 nah"
+  },
+  {
+   "word": "leise",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：原清單漏了修飾 leise 的程度副詞 sehr"
+  },
+  {
+   "word": "leise",
+   "path": "senses[0].examples[2]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：flüstern 已表示小聲說話，再加 leise 重複同一層意思"
+  }
+ ],
+ "extra": [],
+ "doubt_views": [],
+ "warn_views": []
+}
