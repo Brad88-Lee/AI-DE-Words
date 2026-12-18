@@ -1,0 +1,769 @@
+{
+ "p_check_id": "92641969e1347cfe",
+ "decisions": [
+  {
+   "word": "Beruf",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「學哪一種職業」搭配生硬，中文通常用「學哪一行」來問想接受哪種職業訓練。"
+  },
+  {
+   "word": "besichtigen",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：auch 在此聚焦星期天這個額外時段，屬小品詞。"
+  },
+  {
+   "word": "besser",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：auch 在此把便宜列為額外的優點，屬小品詞。"
+  },
+  {
+   "word": "bestellen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「星期六四個人的桌位」把日期、人數和座位擠在同一個名詞組裡。"
+  },
+  {
+   "word": "bezahlen",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：auch 在此聚焦可選的付款方式，屬小品詞。"
+  },
+  {
+   "word": "Bier",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「外面的花園裡」把戶外地點重複疊在同一名詞前。"
+  },
+  {
+   "word": "Bild",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「有花的大圖畫」容易讀成畫上放著花，這裡指畫的主題。"
+  },
+  {
+   "word": "billig",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「機票可惜不便宜」把表示遺憾的副詞放在主語後面，語序生硬。"
+  },
+  {
+   "word": "bis",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「我等你直到十點」直接照搬原文的時間補語，中文宜說「等到十點」。"
+  },
+  {
+   "word": "bisschen",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：nur 限定早上喝的東西，是焦點小品詞。"
+  },
+  {
+   "word": "bitte",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：schön 是遞物套語 bitte schön 的一部分，原譯的「熱小圓麵包」也需要補出自然的修飾結構。"
+  },
+  {
+   "word": "bitten",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「請求您告訴我您的名字」疊了太多敬語，詢問姓名時可直接用「請您」。"
+  },
+  {
+   "word": "bleiben",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的譯文丟了 bleiben 的「維持」（m=2），改寫進 extra"
+  },
+  {
+   "word": "Blick",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「從陽台的視野」把抽象的視野當成了觀察的位置。"
+  },
+  {
+   "word": "Bogen",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "弧線不是這個義項的「弧形」，A 的譯法和 m=1 一致，沒有錯"
+  },
+  {
+   "word": "böse",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Unfall 只說發生意外，原譯增添了車禍這個事故類型。"
+  },
+  {
+   "word": "bringen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：zu unserem Nachbarn 只交代送件對象，原譯把交件地點限定在鄰居家。"
+  },
+  {
+   "word": "Brötchen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：mit Butter oder mit Marmelade 只問搭配哪一種，原譯另外寫了塗抹的動作。"
+  },
+  {
+   "word": "Buchstabe",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：großer Buchstabe 可能指字體較大或大寫，改成第一個字母就能明確指出少了哪個字。"
+  },
+  {
+   "word": "buchstabieren",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「在電話上」在台灣也很常用，A 沒有錯"
+  },
+  {
+   "word": "buchstabieren",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：buchstabieren 是逐字母念出，「在黑板上拼」容易誤解為寫在黑板上。"
+  },
+  {
+   "word": "daneben",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "daneben 本身就是目標字，「就在旁邊」單獨看也懂；B 的修句和第 2 句句型重複"
+  },
+  {
+   "word": "daneben",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 把「此外」改成「另外」，和 m=2 的譯法不一致；問題成立，改寫進 extra"
+  },
+  {
+   "word": "Dank",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：jemandem seinen Dank schicken 在一般往來中搭配生硬，可直接感謝對方迅速回覆。"
+  },
+  {
+   "word": "danke",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：schön 在 danke schön 裡屬於固定的致謝語氣，沒有另外表示漂亮的意思。"
+  },
+  {
+   "word": "dann",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 把目標字 dann 的「然後」拿掉了；只去掉多餘的「再」，改寫進 extra"
+  },
+  {
+   "word": "Datum",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：auf der Milch 把本體當作可標日期的表面，補出 Milchpackung 就知道日期印在哪裡。"
+  },
+  {
+   "word": "Datum",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「寫地點、日期和簽名」把簽名當成要填寫的第三項文字，應把簽名這個動作獨立出來。"
+  },
+  {
+   "word": "denn",
+   "path": "senses[1].examples[3]",
+   "type": "m_wrong",
+   "action": "apply",
+   "reason": "同意：這句是一般詢問價格，沒有追問語境，應用第 1 義項的疑問語氣。"
+  },
+  {
+   "word": "der",
+   "path": "senses[1].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Fenster 單獨看也可指一般窗戶，應說明那件裙子在商店的櫥窗裡。"
+  },
+  {
+   "word": "dich",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的「打給你一下」不順；問題成立（原文沒有「再」），改寫進 extra"
+  },
+  {
+   "word": "dieser",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「這裡這件藍色的毛衣」疊了兩個指示語，也讓人看不出是在選同款毛衣的顏色。"
+  },
+  {
+   "word": "Doktor",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「到家裡看我生病的爺爺」沒說清楚是誰家，nach Hause 在這句指爺爺的住處。"
+  },
+  {
+   "word": "Dorf",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：nur 限定村莊裡的商店數量，是焦點小品詞。"
+  },
+  {
+   "word": "dort",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "dort 是目標字，A 句可單獨理解；B 的修句和第 4 句句型相同（fahren nach … dort），且用了 A1 少用的過去式"
+  },
+  {
+   "word": "draußen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「外面門口」把兩個方位詞生硬地疊在一起，實際位置是門外。"
+  },
+  {
+   "word": "durch",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Wohnung 指公寓或居住單位，原譯「房子」容易被理解為整棟住宅。"
+  },
+  {
+   "word": "durch",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：die ganze Nacht 指整夜，「整個晚上」可能只指晚間到就寢前。"
+  },
+  {
+   "word": "Durchsage",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「我可惜沒聽懂」語序生硬，leider 的評價適合放在句首。"
+  },
+  {
+   "word": "Durst",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：nur 在這裡限定喝的東西，是焦點小品詞。"
+  },
+  {
+   "word": "Dusche",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「來一次冷水淋浴」搭配生硬，中文通常說「洗個冷水澡」。"
+  },
+  {
+   "word": "Dusche",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的「可以供應溫水」生硬；問題成立，改寫進 extra"
+  },
+  {
+   "word": "duschen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「很快地淋浴一下」用兩個成分表達短時間，中文可直接說「沖個澡」。"
+  },
+  {
+   "word": "Ehepartner",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：auch 在這裡聚焦另外受邀的配偶，是焦點小品詞。"
+  },
+  {
+   "word": "Ehepartner",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「配偶們坐在一起」像是把所有人的配偶集中安排在一起，原句是每對夫妻並排坐。"
+  },
+  {
+   "word": "Ehepartner",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：auch 表示申請時另外還需要一份文件，在此是焦點小品詞。"
+  },
+  {
+   "word": "Ei",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「冰箱裡可惜沒有」把表示遺憾的副詞放在地點後，語序生硬。"
+  },
+  {
+   "word": "ein",
+   "path": "senses[1].examples[0]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：nur 限定所拿的麵包數量，是焦點小品詞。"
+  },
+  {
+   "word": "ein",
+   "path": "senses[1].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：nur 限定停留的晚數，是焦點小品詞。"
+  },
+  {
+   "word": "ein",
+   "path": "senses[1].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：nur 限定女兒的人數，是焦點小品詞。"
+  },
+  {
+   "word": "einfach",
+   "path": "senses[1].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：kaufen 的受詞用 Fahrkarte 能明示買的是單程車票，nur 在此也無須列入 lemmas。"
+  },
+  {
+   "word": "einladen",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "Ich lade dich ein 本身就是常見的請客說法，中文「我請你」清楚；Zum Eis 前置反而不自然"
+  },
+  {
+   "word": "Einladung",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "eine Einladung absagen 就是婉拒邀請，A 的德文自然正確"
+  },
+  {
+   "word": "einmal",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「散個短短的步的時間」把動作拆開再接兩層修飾，讀起來不順。"
+  },
+  {
+   "word": "einsteigen",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：描述乘客登上渡輪時，用 in die Fähre einsteigen 可直接示範進入公共交通工具的搭配。"
+  },
+  {
+   "word": "Eintritt",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：für Kinder im Zoo 容易把動物園理解為孩子所在的地點，應改成明確指入場的 Eintritt in den Zoo。"
+  },
+  {
+   "word": "Eintritt",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：nur 聚焦憑票這項條件，是焦點小品詞。"
+  },
+  {
+   "word": "Einzelzimmer",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：詢問早餐是否含在房價裡，德語常用 im Preis enthalten，Preis ist mit Frühstück 搭配生硬。"
+  },
+  {
+   "word": "empfehlen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「推薦我們魚配飯」連接了兩個沒有關係標記的受詞。"
+  },
+  {
+   "word": "empfehlen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「推薦我這本書」容易讀成同事推薦的是說話者，中文宜用「向我推薦」。"
+  },
+  {
+   "word": "Ende",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「結尾可惜很悲傷」把表示遺憾的副詞放在主語後，語序生硬。"
+  },
+  {
+   "word": "enden",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的「放學」拿掉了目標字 enden 的「結束」；改寫進 extra"
+  },
+  {
+   "word": "enden",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「足球比賽可惜以」把表示遺憾的副詞放在主語後，語序生硬。"
+  },
+  {
+   "word": "Entschuldigung",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「我對昨天的事的道歉」疊了兩個「的」字結構，拆開可讓讀者一次看懂。"
+  },
+  {
+   "word": "er",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「到晚上很晚」直接拼接了時間和程度，可用中文習慣的「工作到很晚」。"
+  },
+  {
+   "word": "Ergebnis",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Ergebnis 缺少所指的事情，補上問卷調查即可讓句子獨立理解。"
+  }
+ ],
+ "extra": [
+  {
+   "word": "bleiben",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Gestern ist das Wetter den ganzen Tag schön und warm geblieben.",
+    "zh": "昨天天氣一整天都維持得又好又暖和。",
+    "m": 2,
+    "form": [
+     "geblieben"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "gestern",
+      "f": [
+       "Gestern"
+      ]
+     },
+     {
+      "w": "Wetter",
+      "f": [
+       "Wetter"
+      ]
+     },
+     {
+      "w": "ganz",
+      "f": [
+       "ganzen"
+      ]
+     },
+     {
+      "w": "Tag",
+      "f": [
+       "Tag"
+      ]
+     },
+     {
+      "w": "schön",
+      "f": [
+       "schön"
+      ]
+     },
+     {
+      "w": "warm",
+      "f": [
+       "warm"
+      ]
+     }
+    ]
+   },
+   "reason": "schön 不一定是晴朗；保留「維持」對應 m=2"
+  },
+  {
+   "word": "daneben",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Ich arbeite viel und daneben lerne ich Deutsch.",
+    "zh": "我花很多時間工作，此外還在學德文。",
+    "m": 2,
+    "form": [
+     "daneben"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "arbeiten",
+      "f": [
+       "arbeite"
+      ]
+     },
+     {
+      "w": "viel",
+      "f": [
+       "viel"
+      ]
+     },
+     {
+      "w": "lernen",
+      "f": [
+       "lerne"
+      ]
+     },
+     {
+      "w": "Deutsch",
+      "f": [
+       "Deutsch"
+      ]
+     }
+    ]
+   },
+   "reason": "「工作很多」易誤解；保留「此外」對應 m=2"
+  },
+  {
+   "word": "dann",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Wir fahren zuerst nach Köln und dann weiter nach Bonn.",
+    "zh": "我們先去科隆，然後繼續前往波昂。",
+    "m": 1,
+    "form": [
+     "dann"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "fahren",
+      "f": [
+       "fahren"
+      ]
+     },
+     {
+      "w": "zuerst",
+      "f": [
+       "zuerst"
+      ]
+     },
+     {
+      "w": "weiter",
+      "f": [
+       "weiter"
+      ]
+     }
+    ]
+   },
+   "reason": "去掉多餘的「再」，保留目標字的「然後」"
+  },
+  {
+   "word": "dich",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Kann ich dich heute Abend noch kurz anrufen?",
+    "zh": "我今晚可以打個簡短的電話給你嗎？",
+    "m": 1,
+    "form": [
+     "dich"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "können",
+      "f": [
+       "Kann"
+      ]
+     },
+     {
+      "w": "heute",
+      "f": [
+       "heute"
+      ]
+     },
+     {
+      "w": "Abend",
+      "f": [
+       "Abend"
+      ]
+     },
+     {
+      "w": "noch",
+      "f": [
+       "noch"
+      ]
+     },
+     {
+      "w": "kurz",
+      "f": [
+       "kurz"
+      ]
+     },
+     {
+      "w": "anrufen",
+      "f": [
+       "anrufen"
+      ]
+     }
+    ]
+   },
+   "reason": "原文沒有「再一次」；kurz 譯成簡短"
+  },
+  {
+   "word": "Dusche",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Im Bad gibt es eine Badewanne und eine Dusche mit warmem Wasser.",
+    "zh": "浴室裡有浴缸，也有能出熱水的淋浴設備。",
+    "m": 2,
+    "form": [
+     "Dusche"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Bad",
+      "f": [
+       "Bad"
+      ]
+     },
+     {
+      "w": "geben",
+      "f": [
+       "gibt"
+      ]
+     },
+     {
+      "w": "Badewanne",
+      "f": [
+       "Badewanne"
+      ]
+     },
+     {
+      "w": "warm",
+      "f": [
+       "warmem"
+      ]
+     },
+     {
+      "w": "Wasser",
+      "f": [
+       "Wasser"
+      ]
+     }
+    ]
+   },
+   "reason": "拆開疊用的「有」，保留 und 的並列"
+  },
+  {
+   "word": "enden",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Um wie viel Uhr endet die Schule heute?",
+    "zh": "今天學校的課幾點結束？",
+    "m": 1,
+    "form": [
+     "endet"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "viel",
+      "f": [
+       "viel"
+      ]
+     },
+     {
+      "w": "Uhr",
+      "f": [
+       "Uhr"
+      ]
+     },
+     {
+      "w": "Schule",
+      "f": [
+       "Schule"
+      ]
+     },
+     {
+      "w": "heute",
+      "f": [
+       "heute"
+      ]
+     }
+    ]
+   },
+   "reason": "「學校幾點結束」搭配生硬；保留目標字「結束」"
+  },
+  {
+   "word": "Briefmarke",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Eine Briefmarke für eine Postkarte nach Italien kostet 95 Cent.",
+    "zh": "寄往義大利的明信片，一張郵票要九十五歐分。",
+    "m": 1,
+    "form": [
+     "Briefmarke"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Postkarte",
+      "f": [
+       "Postkarte"
+      ]
+     },
+     {
+      "w": "kosten",
+      "f": [
+       "kostet"
+      ]
+     },
+     {
+      "w": "Cent",
+      "f": [
+       "Cent"
+      ]
+     }
+    ]
+   },
+   "reason": "「九十五分」看不出是錢；Cent 譯歐分"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": []
+}
