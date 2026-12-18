@@ -1,0 +1,4456 @@
+{
+  "round": "E0018",
+  "a_sha256": "3251a37ccbf3773a2c544e98b9a533fc81920b0c664884d8efa9e18485da6b65",
+  "checked": 436,
+  "reviewed": [
+    [
+      "Wald",
+      0,
+      0
+    ],
+    [
+      "Wald",
+      0,
+      1
+    ],
+    [
+      "Wald",
+      0,
+      2
+    ],
+    [
+      "Wald",
+      0,
+      3
+    ],
+    [
+      "Wanduhr",
+      0,
+      0
+    ],
+    [
+      "Wanduhr",
+      0,
+      1
+    ],
+    [
+      "Wanduhr",
+      0,
+      2
+    ],
+    [
+      "Wanduhr",
+      0,
+      3
+    ],
+    [
+      "warm",
+      0,
+      0
+    ],
+    [
+      "warm",
+      0,
+      1
+    ],
+    [
+      "warm",
+      0,
+      2
+    ],
+    [
+      "warm",
+      0,
+      3
+    ],
+    [
+      "Warmmiete",
+      0,
+      0
+    ],
+    [
+      "Warmmiete",
+      0,
+      1
+    ],
+    [
+      "Warmmiete",
+      0,
+      2
+    ],
+    [
+      "Warmmiete",
+      0,
+      3
+    ],
+    [
+      "Wäsche",
+      0,
+      0
+    ],
+    [
+      "Wäsche",
+      0,
+      1
+    ],
+    [
+      "Wäsche",
+      0,
+      2
+    ],
+    [
+      "Wäsche",
+      0,
+      3
+    ],
+    [
+      "Wäsche waschen",
+      0,
+      0
+    ],
+    [
+      "Wäsche waschen",
+      0,
+      1
+    ],
+    [
+      "Wäsche waschen",
+      0,
+      2
+    ],
+    [
+      "Wäsche waschen",
+      0,
+      3
+    ],
+    [
+      "Wecker",
+      0,
+      0
+    ],
+    [
+      "Wecker",
+      0,
+      1
+    ],
+    [
+      "Wecker",
+      0,
+      2
+    ],
+    [
+      "Wecker",
+      0,
+      3
+    ],
+    [
+      "Wegbeschreibung",
+      0,
+      0
+    ],
+    [
+      "Wegbeschreibung",
+      0,
+      1
+    ],
+    [
+      "Wegbeschreibung",
+      0,
+      2
+    ],
+    [
+      "Wegbeschreibung",
+      0,
+      3
+    ],
+    [
+      "Weihnachten",
+      0,
+      0
+    ],
+    [
+      "Weihnachten",
+      0,
+      1
+    ],
+    [
+      "Weihnachten",
+      0,
+      2
+    ],
+    [
+      "Weihnachten",
+      0,
+      3
+    ],
+    [
+      "weiß",
+      0,
+      0
+    ],
+    [
+      "weiß",
+      0,
+      1
+    ],
+    [
+      "weiß",
+      0,
+      2
+    ],
+    [
+      "weiß",
+      0,
+      3
+    ],
+    [
+      "Weißbier",
+      0,
+      0
+    ],
+    [
+      "Weißbier",
+      0,
+      1
+    ],
+    [
+      "Weißbier",
+      0,
+      2
+    ],
+    [
+      "Weißbier",
+      0,
+      3
+    ],
+    [
+      "weitere",
+      0,
+      0
+    ],
+    [
+      "weitere",
+      0,
+      1
+    ],
+    [
+      "weitere",
+      0,
+      2
+    ],
+    [
+      "weitere",
+      0,
+      3
+    ],
+    [
+      "weiterfahren",
+      0,
+      0
+    ],
+    [
+      "weiterfahren",
+      0,
+      1
+    ],
+    [
+      "weiterfahren",
+      0,
+      2
+    ],
+    [
+      "weiterfahren",
+      0,
+      3
+    ],
+    [
+      "weitergehen",
+      0,
+      0
+    ],
+    [
+      "weitergehen",
+      0,
+      1
+    ],
+    [
+      "weitergehen",
+      0,
+      2
+    ],
+    [
+      "weitergehen",
+      0,
+      3
+    ],
+    [
+      "weiterhören",
+      0,
+      0
+    ],
+    [
+      "weiterhören",
+      0,
+      1
+    ],
+    [
+      "weiterhören",
+      0,
+      2
+    ],
+    [
+      "weiterhören",
+      0,
+      3
+    ],
+    [
+      "weiterlesen",
+      0,
+      0
+    ],
+    [
+      "weiterlesen",
+      0,
+      1
+    ],
+    [
+      "weiterlesen",
+      0,
+      2
+    ],
+    [
+      "weiterlesen",
+      0,
+      3
+    ],
+    [
+      "welche",
+      0,
+      0
+    ],
+    [
+      "welche",
+      0,
+      1
+    ],
+    [
+      "welche",
+      0,
+      2
+    ],
+    [
+      "welche",
+      0,
+      3
+    ],
+    [
+      "welche",
+      1,
+      0
+    ],
+    [
+      "welche",
+      1,
+      1
+    ],
+    [
+      "welche",
+      1,
+      2
+    ],
+    [
+      "welche",
+      1,
+      3
+    ],
+    [
+      "wenden",
+      0,
+      0
+    ],
+    [
+      "wenden",
+      0,
+      1
+    ],
+    [
+      "wenden",
+      0,
+      2
+    ],
+    [
+      "wenden",
+      0,
+      3
+    ],
+    [
+      "wenden",
+      1,
+      0
+    ],
+    [
+      "wenden",
+      1,
+      1
+    ],
+    [
+      "wenden",
+      1,
+      2
+    ],
+    [
+      "wenden",
+      1,
+      3
+    ],
+    [
+      "Wendung",
+      0,
+      0
+    ],
+    [
+      "Wendung",
+      0,
+      1
+    ],
+    [
+      "Wendung",
+      0,
+      2
+    ],
+    [
+      "Wendung",
+      0,
+      3
+    ],
+    [
+      "Wendung",
+      1,
+      0
+    ],
+    [
+      "Wendung",
+      1,
+      1
+    ],
+    [
+      "Wendung",
+      1,
+      2
+    ],
+    [
+      "Wendung",
+      1,
+      3
+    ],
+    [
+      "Werkstatt",
+      0,
+      0
+    ],
+    [
+      "Werkstatt",
+      0,
+      1
+    ],
+    [
+      "Werkstatt",
+      0,
+      2
+    ],
+    [
+      "Werkstatt",
+      0,
+      3
+    ],
+    [
+      "Westen",
+      0,
+      0
+    ],
+    [
+      "Westen",
+      0,
+      1
+    ],
+    [
+      "Westen",
+      0,
+      2
+    ],
+    [
+      "Westen",
+      0,
+      3
+    ],
+    [
+      "Wetterassoziation",
+      0,
+      0
+    ],
+    [
+      "Wetterassoziation",
+      0,
+      1
+    ],
+    [
+      "Wetterassoziation",
+      0,
+      2
+    ],
+    [
+      "Wetterassoziation",
+      0,
+      3
+    ],
+    [
+      "WG-Zimmer",
+      0,
+      0
+    ],
+    [
+      "WG-Zimmer",
+      0,
+      1
+    ],
+    [
+      "WG-Zimmer",
+      0,
+      2
+    ],
+    [
+      "WG-Zimmer",
+      0,
+      3
+    ],
+    [
+      "wie oft",
+      0,
+      0
+    ],
+    [
+      "wie oft",
+      0,
+      1
+    ],
+    [
+      "wie oft",
+      0,
+      2
+    ],
+    [
+      "wie oft",
+      0,
+      3
+    ],
+    [
+      "wieder",
+      0,
+      0
+    ],
+    [
+      "wieder",
+      0,
+      1
+    ],
+    [
+      "wieder",
+      0,
+      2
+    ],
+    [
+      "wieder",
+      0,
+      3
+    ],
+    [
+      "Wiederholung",
+      0,
+      0
+    ],
+    [
+      "Wiederholung",
+      0,
+      1
+    ],
+    [
+      "Wiederholung",
+      0,
+      2
+    ],
+    [
+      "Wiederholung",
+      0,
+      3
+    ],
+    [
+      "Wiener Schnitzel",
+      0,
+      0
+    ],
+    [
+      "Wiener Schnitzel",
+      0,
+      1
+    ],
+    [
+      "Wiener Schnitzel",
+      0,
+      2
+    ],
+    [
+      "Wiener Schnitzel",
+      0,
+      3
+    ],
+    [
+      "Wiese",
+      0,
+      0
+    ],
+    [
+      "Wiese",
+      0,
+      1
+    ],
+    [
+      "Wiese",
+      0,
+      2
+    ],
+    [
+      "Wiese",
+      0,
+      3
+    ],
+    [
+      "windig",
+      0,
+      0
+    ],
+    [
+      "windig",
+      0,
+      1
+    ],
+    [
+      "windig",
+      0,
+      2
+    ],
+    [
+      "windig",
+      0,
+      3
+    ],
+    [
+      "Winter",
+      0,
+      0
+    ],
+    [
+      "Winter",
+      0,
+      1
+    ],
+    [
+      "Winter",
+      0,
+      2
+    ],
+    [
+      "Winter",
+      0,
+      3
+    ],
+    [
+      "wirklich",
+      0,
+      0
+    ],
+    [
+      "wirklich",
+      0,
+      1
+    ],
+    [
+      "wirklich",
+      0,
+      2
+    ],
+    [
+      "wirklich",
+      0,
+      3
+    ],
+    [
+      "wirklich",
+      1,
+      0
+    ],
+    [
+      "wirklich",
+      1,
+      1
+    ],
+    [
+      "wirklich",
+      1,
+      2
+    ],
+    [
+      "wirklich",
+      1,
+      3
+    ],
+    [
+      "wischen",
+      0,
+      0
+    ],
+    [
+      "wischen",
+      0,
+      1
+    ],
+    [
+      "wischen",
+      0,
+      2
+    ],
+    [
+      "wischen",
+      0,
+      3
+    ],
+    [
+      "Woche",
+      0,
+      0
+    ],
+    [
+      "Woche",
+      0,
+      1
+    ],
+    [
+      "Woche",
+      0,
+      2
+    ],
+    [
+      "Woche",
+      0,
+      3
+    ],
+    [
+      "Wochenende",
+      0,
+      0
+    ],
+    [
+      "Wochenende",
+      0,
+      1
+    ],
+    [
+      "Wochenende",
+      0,
+      2
+    ],
+    [
+      "Wochenende",
+      0,
+      3
+    ],
+    [
+      "Wochentag",
+      0,
+      0
+    ],
+    [
+      "Wochentag",
+      0,
+      1
+    ],
+    [
+      "Wochentag",
+      0,
+      2
+    ],
+    [
+      "Wochentag",
+      0,
+      3
+    ],
+    [
+      "wohl",
+      0,
+      0
+    ],
+    [
+      "wohl",
+      0,
+      1
+    ],
+    [
+      "wohl",
+      0,
+      2
+    ],
+    [
+      "wohl",
+      0,
+      3
+    ],
+    [
+      "wohl",
+      1,
+      0
+    ],
+    [
+      "wohl",
+      1,
+      1
+    ],
+    [
+      "wohl",
+      1,
+      2
+    ],
+    [
+      "wohl",
+      1,
+      3
+    ],
+    [
+      "Wohngemeinschaft",
+      0,
+      0
+    ],
+    [
+      "Wohngemeinschaft",
+      0,
+      1
+    ],
+    [
+      "Wohngemeinschaft",
+      0,
+      2
+    ],
+    [
+      "Wohngemeinschaft",
+      0,
+      3
+    ],
+    [
+      "Wohnort",
+      0,
+      0
+    ],
+    [
+      "Wohnort",
+      0,
+      1
+    ],
+    [
+      "Wohnort",
+      0,
+      2
+    ],
+    [
+      "Wohnort",
+      0,
+      3
+    ],
+    [
+      "Wohnraum",
+      0,
+      0
+    ],
+    [
+      "Wohnraum",
+      0,
+      1
+    ],
+    [
+      "Wohnraum",
+      0,
+      2
+    ],
+    [
+      "Wohnraum",
+      0,
+      3
+    ],
+    [
+      "Wohnungsanzeige",
+      0,
+      0
+    ],
+    [
+      "Wohnungsanzeige",
+      0,
+      1
+    ],
+    [
+      "Wohnungsanzeige",
+      0,
+      2
+    ],
+    [
+      "Wohnungsanzeige",
+      0,
+      3
+    ],
+    [
+      "Wohnungsmarkt",
+      0,
+      0
+    ],
+    [
+      "Wohnungsmarkt",
+      0,
+      1
+    ],
+    [
+      "Wohnungsmarkt",
+      0,
+      2
+    ],
+    [
+      "Wohnungsmarkt",
+      0,
+      3
+    ],
+    [
+      "Wohnzimmer",
+      0,
+      0
+    ],
+    [
+      "Wohnzimmer",
+      0,
+      1
+    ],
+    [
+      "Wohnzimmer",
+      0,
+      2
+    ],
+    [
+      "Wohnzimmer",
+      0,
+      3
+    ],
+    [
+      "Wolke",
+      0,
+      0
+    ],
+    [
+      "Wolke",
+      0,
+      1
+    ],
+    [
+      "Wolke",
+      0,
+      2
+    ],
+    [
+      "Wolke",
+      0,
+      3
+    ],
+    [
+      "wolkenlos",
+      0,
+      0
+    ],
+    [
+      "wolkenlos",
+      0,
+      1
+    ],
+    [
+      "wolkenlos",
+      0,
+      2
+    ],
+    [
+      "wolkenlos",
+      0,
+      3
+    ],
+    [
+      "Wörterbuch",
+      0,
+      0
+    ],
+    [
+      "Wörterbuch",
+      0,
+      1
+    ],
+    [
+      "Wörterbuch",
+      0,
+      2
+    ],
+    [
+      "Wörterbuch",
+      0,
+      3
+    ],
+    [
+      "wow",
+      0,
+      0
+    ],
+    [
+      "wow",
+      0,
+      1
+    ],
+    [
+      "wow",
+      0,
+      2
+    ],
+    [
+      "wow",
+      0,
+      3
+    ],
+    [
+      "Wunsch",
+      0,
+      0
+    ],
+    [
+      "Wunsch",
+      0,
+      1
+    ],
+    [
+      "Wunsch",
+      0,
+      2
+    ],
+    [
+      "Wunsch",
+      0,
+      3
+    ],
+    [
+      "Würfel",
+      0,
+      0
+    ],
+    [
+      "Würfel",
+      0,
+      1
+    ],
+    [
+      "Würfel",
+      0,
+      2
+    ],
+    [
+      "Würfel",
+      0,
+      3
+    ],
+    [
+      "würfeln",
+      0,
+      0
+    ],
+    [
+      "würfeln",
+      0,
+      1
+    ],
+    [
+      "würfeln",
+      0,
+      2
+    ],
+    [
+      "würfeln",
+      0,
+      3
+    ],
+    [
+      "würfeln",
+      1,
+      0
+    ],
+    [
+      "würfeln",
+      1,
+      1
+    ],
+    [
+      "würfeln",
+      1,
+      2
+    ],
+    [
+      "würfeln",
+      1,
+      3
+    ],
+    [
+      "Würfelspiel",
+      0,
+      0
+    ],
+    [
+      "Würfelspiel",
+      0,
+      1
+    ],
+    [
+      "Würfelspiel",
+      0,
+      2
+    ],
+    [
+      "Würfelspiel",
+      0,
+      3
+    ],
+    [
+      "Yoga-Lehrer",
+      0,
+      0
+    ],
+    [
+      "Yoga-Lehrer",
+      0,
+      1
+    ],
+    [
+      "Yoga-Lehrer",
+      0,
+      2
+    ],
+    [
+      "Yoga-Lehrer",
+      0,
+      3
+    ],
+    [
+      "Zahl",
+      0,
+      0
+    ],
+    [
+      "Zahl",
+      0,
+      1
+    ],
+    [
+      "Zahl",
+      0,
+      2
+    ],
+    [
+      "Zahl",
+      0,
+      3
+    ],
+    [
+      "zählen",
+      0,
+      0
+    ],
+    [
+      "zählen",
+      0,
+      1
+    ],
+    [
+      "zählen",
+      0,
+      2
+    ],
+    [
+      "zählen",
+      0,
+      3
+    ],
+    [
+      "zählen",
+      1,
+      0
+    ],
+    [
+      "zählen",
+      1,
+      1
+    ],
+    [
+      "zählen",
+      1,
+      2
+    ],
+    [
+      "zählen",
+      1,
+      3
+    ],
+    [
+      "Zahlenreihe",
+      0,
+      0
+    ],
+    [
+      "Zahlenreihe",
+      0,
+      1
+    ],
+    [
+      "Zahlenreihe",
+      0,
+      2
+    ],
+    [
+      "Zahlenreihe",
+      0,
+      3
+    ],
+    [
+      "Zahlenschlange",
+      0,
+      0
+    ],
+    [
+      "Zahlenschlange",
+      0,
+      1
+    ],
+    [
+      "Zahlenschlange",
+      0,
+      2
+    ],
+    [
+      "Zahlenschlange",
+      0,
+      3
+    ],
+    [
+      "Zahn",
+      0,
+      0
+    ],
+    [
+      "Zahn",
+      0,
+      1
+    ],
+    [
+      "Zahn",
+      0,
+      2
+    ],
+    [
+      "Zahn",
+      0,
+      3
+    ],
+    [
+      "zeichnen",
+      0,
+      0
+    ],
+    [
+      "zeichnen",
+      0,
+      1
+    ],
+    [
+      "zeichnen",
+      0,
+      2
+    ],
+    [
+      "zeichnen",
+      0,
+      3
+    ],
+    [
+      "Zeichnung",
+      0,
+      0
+    ],
+    [
+      "Zeichnung",
+      0,
+      1
+    ],
+    [
+      "Zeichnung",
+      0,
+      2
+    ],
+    [
+      "Zeichnung",
+      0,
+      3
+    ],
+    [
+      "zeigen",
+      0,
+      0
+    ],
+    [
+      "zeigen",
+      0,
+      1
+    ],
+    [
+      "zeigen",
+      0,
+      2
+    ],
+    [
+      "zeigen",
+      0,
+      3
+    ],
+    [
+      "Zeile",
+      0,
+      0
+    ],
+    [
+      "Zeile",
+      0,
+      1
+    ],
+    [
+      "Zeile",
+      0,
+      2
+    ],
+    [
+      "Zeile",
+      0,
+      3
+    ],
+    [
+      "Zeitpunkt",
+      0,
+      0
+    ],
+    [
+      "Zeitpunkt",
+      0,
+      1
+    ],
+    [
+      "Zeitpunkt",
+      0,
+      2
+    ],
+    [
+      "Zeitpunkt",
+      0,
+      3
+    ],
+    [
+      "Zeitschrift",
+      0,
+      0
+    ],
+    [
+      "Zeitschrift",
+      0,
+      1
+    ],
+    [
+      "Zeitschrift",
+      0,
+      2
+    ],
+    [
+      "Zeitschrift",
+      0,
+      3
+    ],
+    [
+      "Zeitung lesen",
+      0,
+      0
+    ],
+    [
+      "Zeitung lesen",
+      0,
+      1
+    ],
+    [
+      "Zeitung lesen",
+      0,
+      2
+    ],
+    [
+      "Zeitung lesen",
+      0,
+      3
+    ],
+    [
+      "Zeitungstext",
+      0,
+      0
+    ],
+    [
+      "Zeitungstext",
+      0,
+      1
+    ],
+    [
+      "Zeitungstext",
+      0,
+      2
+    ],
+    [
+      "Zeitungstext",
+      0,
+      3
+    ],
+    [
+      "Zelt",
+      0,
+      0
+    ],
+    [
+      "Zelt",
+      0,
+      1
+    ],
+    [
+      "Zelt",
+      0,
+      2
+    ],
+    [
+      "Zelt",
+      0,
+      3
+    ],
+    [
+      "zelten",
+      0,
+      0
+    ],
+    [
+      "zelten",
+      0,
+      1
+    ],
+    [
+      "zelten",
+      0,
+      2
+    ],
+    [
+      "zelten",
+      0,
+      3
+    ],
+    [
+      "Zentrum",
+      0,
+      0
+    ],
+    [
+      "Zentrum",
+      0,
+      1
+    ],
+    [
+      "Zentrum",
+      0,
+      2
+    ],
+    [
+      "Zentrum",
+      0,
+      3
+    ],
+    [
+      "zerschneiden",
+      0,
+      0
+    ],
+    [
+      "zerschneiden",
+      0,
+      1
+    ],
+    [
+      "zerschneiden",
+      0,
+      2
+    ],
+    [
+      "zerschneiden",
+      0,
+      3
+    ],
+    [
+      "Zettel",
+      0,
+      0
+    ],
+    [
+      "Zettel",
+      0,
+      1
+    ],
+    [
+      "Zettel",
+      0,
+      2
+    ],
+    [
+      "Zettel",
+      0,
+      3
+    ],
+    [
+      "ziehen",
+      0,
+      0
+    ],
+    [
+      "ziehen",
+      0,
+      1
+    ],
+    [
+      "ziehen",
+      0,
+      2
+    ],
+    [
+      "ziehen",
+      0,
+      3
+    ],
+    [
+      "ziehen",
+      1,
+      0
+    ],
+    [
+      "ziehen",
+      1,
+      1
+    ],
+    [
+      "ziehen",
+      1,
+      2
+    ],
+    [
+      "ziehen",
+      1,
+      3
+    ],
+    [
+      "ziehen",
+      2,
+      0
+    ],
+    [
+      "ziehen",
+      2,
+      1
+    ],
+    [
+      "ziehen",
+      2,
+      2
+    ],
+    [
+      "ziehen",
+      2,
+      3
+    ],
+    [
+      "Ziel",
+      0,
+      0
+    ],
+    [
+      "Ziel",
+      0,
+      1
+    ],
+    [
+      "Ziel",
+      0,
+      2
+    ],
+    [
+      "Ziel",
+      0,
+      3
+    ],
+    [
+      "ziemlich",
+      0,
+      0
+    ],
+    [
+      "ziemlich",
+      0,
+      1
+    ],
+    [
+      "ziemlich",
+      0,
+      2
+    ],
+    [
+      "ziemlich",
+      0,
+      3
+    ],
+    [
+      "Zimmergröße",
+      0,
+      0
+    ],
+    [
+      "Zimmergröße",
+      0,
+      1
+    ],
+    [
+      "Zimmergröße",
+      0,
+      2
+    ],
+    [
+      "Zimmergröße",
+      0,
+      3
+    ],
+    [
+      "Zimmermädchen",
+      0,
+      0
+    ],
+    [
+      "Zimmermädchen",
+      0,
+      1
+    ],
+    [
+      "Zimmermädchen",
+      0,
+      2
+    ],
+    [
+      "Zimmermädchen",
+      0,
+      3
+    ],
+    [
+      "Zitrone",
+      0,
+      0
+    ],
+    [
+      "Zitrone",
+      0,
+      1
+    ],
+    [
+      "Zitrone",
+      0,
+      2
+    ],
+    [
+      "Zitrone",
+      0,
+      3
+    ],
+    [
+      "zu Fuß",
+      0,
+      0
+    ],
+    [
+      "zu Fuß",
+      0,
+      1
+    ],
+    [
+      "zu Fuß",
+      0,
+      2
+    ],
+    [
+      "zu Fuß",
+      0,
+      3
+    ],
+    [
+      "zu zweit",
+      0,
+      0
+    ],
+    [
+      "zu zweit",
+      0,
+      1
+    ],
+    [
+      "zu zweit",
+      0,
+      2
+    ],
+    [
+      "zu zweit",
+      0,
+      3
+    ],
+    [
+      "zuerst",
+      0,
+      0
+    ],
+    [
+      "zuerst",
+      0,
+      1
+    ],
+    [
+      "zuerst",
+      0,
+      2
+    ],
+    [
+      "zuerst",
+      0,
+      3
+    ],
+    [
+      "Zukunft",
+      0,
+      0
+    ],
+    [
+      "Zukunft",
+      0,
+      1
+    ],
+    [
+      "Zukunft",
+      0,
+      2
+    ],
+    [
+      "Zukunft",
+      0,
+      3
+    ],
+    [
+      "zuletzt",
+      0,
+      0
+    ],
+    [
+      "zuletzt",
+      0,
+      1
+    ],
+    [
+      "zuletzt",
+      0,
+      2
+    ],
+    [
+      "zuletzt",
+      0,
+      3
+    ],
+    [
+      "zumachen",
+      0,
+      0
+    ],
+    [
+      "zumachen",
+      0,
+      1
+    ],
+    [
+      "zumachen",
+      0,
+      2
+    ],
+    [
+      "zumachen",
+      0,
+      3
+    ],
+    [
+      "zuordnen",
+      0,
+      0
+    ],
+    [
+      "zuordnen",
+      0,
+      1
+    ],
+    [
+      "zuordnen",
+      0,
+      2
+    ],
+    [
+      "zuordnen",
+      0,
+      3
+    ],
+    [
+      "zurückbleiben",
+      0,
+      0
+    ],
+    [
+      "zurückbleiben",
+      0,
+      1
+    ],
+    [
+      "zurückbleiben",
+      0,
+      2
+    ],
+    [
+      "zurückbleiben",
+      0,
+      3
+    ],
+    [
+      "zurückfahren",
+      0,
+      0
+    ],
+    [
+      "zurückfahren",
+      0,
+      1
+    ],
+    [
+      "zurückfahren",
+      0,
+      2
+    ],
+    [
+      "zurückfahren",
+      0,
+      3
+    ],
+    [
+      "zurückkommen",
+      0,
+      0
+    ],
+    [
+      "zurückkommen",
+      0,
+      1
+    ],
+    [
+      "zurückkommen",
+      0,
+      2
+    ],
+    [
+      "zurückkommen",
+      0,
+      3
+    ],
+    [
+      "zurückkommen",
+      1,
+      0
+    ],
+    [
+      "zurückkommen",
+      1,
+      1
+    ],
+    [
+      "zurückkommen",
+      1,
+      2
+    ],
+    [
+      "zurückkommen",
+      1,
+      3
+    ],
+    [
+      "zurückrufen",
+      0,
+      0
+    ],
+    [
+      "zurückrufen",
+      0,
+      1
+    ],
+    [
+      "zurückrufen",
+      0,
+      2
+    ],
+    [
+      "zurückrufen",
+      0,
+      3
+    ],
+    [
+      "zusagen",
+      0,
+      0
+    ],
+    [
+      "zusagen",
+      0,
+      1
+    ],
+    [
+      "zusagen",
+      0,
+      2
+    ],
+    [
+      "zusagen",
+      0,
+      3
+    ],
+    [
+      "zusagen",
+      1,
+      0
+    ],
+    [
+      "zusagen",
+      1,
+      1
+    ],
+    [
+      "zusagen",
+      1,
+      2
+    ],
+    [
+      "zusagen",
+      1,
+      3
+    ],
+    [
+      "zusammenarbeiten",
+      0,
+      0
+    ],
+    [
+      "zusammenarbeiten",
+      0,
+      1
+    ],
+    [
+      "zusammenarbeiten",
+      0,
+      2
+    ],
+    [
+      "zusammenarbeiten",
+      0,
+      3
+    ],
+    [
+      "zusammengehören",
+      0,
+      0
+    ],
+    [
+      "zusammengehören",
+      0,
+      1
+    ],
+    [
+      "zusammengehören",
+      0,
+      2
+    ],
+    [
+      "zusammengehören",
+      0,
+      3
+    ],
+    [
+      "zusammenleben",
+      0,
+      0
+    ],
+    [
+      "zusammenleben",
+      0,
+      1
+    ],
+    [
+      "zusammenleben",
+      0,
+      2
+    ],
+    [
+      "zusammenleben",
+      0,
+      3
+    ],
+    [
+      "zusammensetzen",
+      0,
+      0
+    ],
+    [
+      "zusammensetzen",
+      0,
+      1
+    ],
+    [
+      "zusammensetzen",
+      0,
+      2
+    ],
+    [
+      "zusammensetzen",
+      0,
+      3
+    ],
+    [
+      "zusammensetzen",
+      1,
+      0
+    ],
+    [
+      "zusammensetzen",
+      1,
+      1
+    ],
+    [
+      "zusammensetzen",
+      1,
+      2
+    ],
+    [
+      "zusammensetzen",
+      1,
+      3
+    ],
+    [
+      "zusammensetzen",
+      2,
+      0
+    ],
+    [
+      "zusammensetzen",
+      2,
+      1
+    ],
+    [
+      "zusammensetzen",
+      2,
+      2
+    ],
+    [
+      "zusammensetzen",
+      2,
+      3
+    ],
+    [
+      "zusammenstellen",
+      0,
+      0
+    ],
+    [
+      "zusammenstellen",
+      0,
+      1
+    ],
+    [
+      "zusammenstellen",
+      0,
+      2
+    ],
+    [
+      "zusammenstellen",
+      0,
+      3
+    ],
+    [
+      "Zustand",
+      0,
+      0
+    ],
+    [
+      "Zustand",
+      0,
+      1
+    ],
+    [
+      "Zustand",
+      0,
+      2
+    ],
+    [
+      "Zustand",
+      0,
+      3
+    ],
+    [
+      "zuwerfen",
+      0,
+      0
+    ],
+    [
+      "zuwerfen",
+      0,
+      1
+    ],
+    [
+      "zuwerfen",
+      0,
+      2
+    ],
+    [
+      "zuwerfen",
+      0,
+      3
+    ],
+    [
+      "zuwerfen",
+      1,
+      0
+    ],
+    [
+      "zuwerfen",
+      1,
+      1
+    ],
+    [
+      "zuwerfen",
+      1,
+      2
+    ],
+    [
+      "zuwerfen",
+      1,
+      3
+    ],
+    [
+      "Zwiebel",
+      0,
+      0
+    ],
+    [
+      "Zwiebel",
+      0,
+      1
+    ],
+    [
+      "Zwiebel",
+      0,
+      2
+    ],
+    [
+      "Zwiebel",
+      0,
+      3
+    ]
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Wanduhr",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Meine Oma hat in der Küche eine große Wanduhr aus Holz.",
+        "zh": "我祖母的廚房裡有一個木製的大掛鐘。",
+        "m": 1,
+        "form": [
+          "Wanduhr"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Oma",
+            "f": [
+              "Oma"
+            ]
+          },
+          {
+            "w": "haben",
+            "f": [
+              "hat"
+            ]
+          },
+          {
+            "w": "Küche",
+            "f": [
+              "Küche"
+            ]
+          },
+          {
+            "w": "groß",
+            "f": [
+              "große"
+            ]
+          },
+          {
+            "w": "Holz",
+            "f": [
+              "Holz"
+            ]
+          }
+        ]
+      },
+      "reason": "Oma 沒有指明是奶奶還是外婆。",
+      "sub": "meaning"
+    },
+    {
+      "word": "warm",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Heute ist es schön warm.",
+        "zh": "今天暖洋洋的。",
+        "m": 1,
+        "form": [
+          "warm"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "heute",
+            "f": [
+              "Heute"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "schön",
+            "f": [
+              "schön"
+            ]
+          }
+        ]
+      },
+      "reason": "「暖洋洋的」已包含溫暖的意思，原譯重複。",
+      "sub": "fluency"
+    },
+    {
+      "word": "warm",
+      "path": "senses[0].examples[1]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Möchtest du ein warmes Essen oder nur Brot?",
+        "zh": "你想吃熱的飯菜，還是只吃麵包？",
+        "m": 2,
+        "form": [
+          "warmes"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "mögen",
+            "f": [
+              "Möchtest"
+            ]
+          },
+          {
+            "w": "Essen",
+            "f": [
+              "Essen"
+            ]
+          },
+          {
+            "w": "nur",
+            "f": [
+              "nur"
+            ]
+          },
+          {
+            "w": "Brot",
+            "f": [
+              "Brot"
+            ]
+          }
+        ]
+      },
+      "reason": "möchte 是 mögen 的第二虛擬式，原形應填 mögen。"
+    },
+    {
+      "word": "warm",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Im Winter trage ich immer eine warme Jacke.",
+        "zh": "冬天我總是穿一件保暖外套。",
+        "m": 1,
+        "form": [
+          "warme"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Winter",
+            "f": [
+              "Winter"
+            ]
+          },
+          {
+            "w": "tragen",
+            "f": [
+              "trage"
+            ]
+          },
+          {
+            "w": "immer",
+            "f": [
+              "immer"
+            ]
+          },
+          {
+            "w": "Jacke",
+            "f": [
+              "Jacke"
+            ]
+          }
+        ]
+      },
+      "reason": "形容外套能讓人保持溫暖時，「保暖」比直接說外套「溫暖」自然。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Warmmiete",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Sind die Kosten für Wasser in der Warmmiete enthalten?",
+        "zh": "房租含雜費，那水費也算在裡面嗎？",
+        "m": 1,
+        "form": [
+          "Warmmiete"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "sein",
+            "f": [
+              "Sind"
+            ]
+          },
+          {
+            "w": "Kosten",
+            "f": [
+              "Kosten"
+            ]
+          },
+          {
+            "w": "Wasser",
+            "f": [
+              "Wasser"
+            ]
+          },
+          {
+            "w": "enthalten",
+            "f": [
+              "enthalten"
+            ]
+          }
+        ]
+      },
+      "reason": "「包含在含雜費的房租裡」連用兩個「含」，拆開較容易讀。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Warmmiete",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Kaltmiete ist günstig, aber die Warmmiete ist leider ziemlich hoch.",
+        "zh": "不含雜費的房租很便宜，可惜一加上雜費就相當高。",
+        "m": 1,
+        "form": [
+          "Warmmiete"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Kaltmiete",
+            "f": [
+              "Kaltmiete"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "günstig",
+            "f": [
+              "günstig"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "leider",
+            "f": [
+              "leider"
+            ]
+          },
+          {
+            "w": "ziemlich",
+            "f": [
+              "ziemlich"
+            ]
+          },
+          {
+            "w": "hoch",
+            "f": [
+              "hoch"
+            ]
+          }
+        ]
+      },
+      "reason": "原譯把「可惜」放在第二個主詞後面，中文搭配生硬。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Wäsche waschen",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Am Samstag wäscht Lena immer ihre Wäsche.",
+        "zh": "莉娜星期六總是會洗衣服。",
+        "m": 1,
+        "form": [
+          "wäscht",
+          "Wäsche"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Samstag",
+            "f": [
+              "Samstag"
+            ]
+          },
+          {
+            "w": "immer",
+            "f": [
+              "immer"
+            ]
+          }
+        ]
+      },
+      "reason": "中文例句中的人物姓名應和同輪其他譯文一樣譯成中文。",
+      "sub": "term"
+    },
+    {
+      "word": "Wegbeschreibung",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "In der E-Mail findest du eine genaue Wegbeschreibung zu unserem Haus.",
+        "zh": "電子郵件裡有詳細的路線說明，告訴你怎麼到我們家。",
+        "m": 1,
+        "form": [
+          "Wegbeschreibung"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "E-Mail",
+            "f": [
+              "E-Mail"
+            ]
+          },
+          {
+            "w": "finden",
+            "f": [
+              "findest"
+            ]
+          },
+          {
+            "w": "genau",
+            "f": [
+              "genaue"
+            ]
+          },
+          {
+            "w": "Haus",
+            "f": [
+              "Haus"
+            ]
+          }
+        ]
+      },
+      "reason": "「找到到我們家」兩個相鄰的「到」容易讀錯。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Weihnachten",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Frohe Weihnachten, liebe Oma!",
+        "zh": "親愛的祖母，聖誕快樂！",
+        "m": 1,
+        "form": [
+          "Weihnachten"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "froh",
+            "f": [
+              "Frohe"
+            ]
+          },
+          {
+            "w": "lieb",
+            "f": [
+              "liebe"
+            ]
+          },
+          {
+            "w": "Oma",
+            "f": [
+              "Oma"
+            ]
+          }
+        ]
+      },
+      "reason": "Oma 沒有指明是奶奶還是外婆。",
+      "sub": "meaning"
+    },
+    {
+      "word": "weiterhören",
+      "path": "senses[0].examples[0]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Ich möchte noch weiterhören.",
+        "zh": "我還想繼續聽。",
+        "m": 1,
+        "form": [
+          "weiterhören"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "mögen",
+            "f": [
+              "möchte"
+            ]
+          },
+          {
+            "w": "noch",
+            "f": [
+              "noch"
+            ]
+          }
+        ]
+      },
+      "reason": "möchte 是 mögen 的第二虛擬式，原形應填 mögen。"
+    },
+    {
+      "word": "weiterhören",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Hör bitte bis zum Ende des Liedes weiter!",
+        "zh": "請繼續聽，把這首歌聽完！",
+        "m": 1,
+        "form": [
+          "Hör",
+          "weiter"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Ende",
+            "f": [
+              "Ende"
+            ]
+          },
+          {
+            "w": "Lied",
+            "f": [
+              "Liedes"
+            ]
+          }
+        ]
+      },
+      "reason": "「繼續聽到這首歌的最後」的動作和終點接得不自然。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Wendung",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Mit der neuen Stelle nahm sein Leben eine Wendung zum Besseren.",
+        "zh": "有了這份新工作後，他的人生開始好轉。",
+        "m": 2,
+        "form": [
+          "Wendung"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "neu",
+            "f": [
+              "neuen"
+            ]
+          },
+          {
+            "w": "Stelle",
+            "f": [
+              "Stelle"
+            ]
+          },
+          {
+            "w": "nehmen",
+            "f": [
+              "nahm"
+            ]
+          },
+          {
+            "w": "Leben",
+            "f": [
+              "Leben"
+            ]
+          },
+          {
+            "w": "gut",
+            "f": [
+              "Besseren"
+            ]
+          }
+        ]
+      },
+      "reason": "eine Wendung nehmen 是自然搭配，也能說明工作是帶來好轉的契機。"
+    },
+    {
+      "word": "Werkstatt",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Mein Opa baut in seiner Werkstatt kleine Holzmöbel.",
+        "zh": "我祖父在自己的工坊裡做小型木製家具。",
+        "m": 2,
+        "form": [
+          "Werkstatt"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Opa",
+            "f": [
+              "Opa"
+            ]
+          },
+          {
+            "w": "bauen",
+            "f": [
+              "baut"
+            ]
+          },
+          {
+            "w": "klein",
+            "f": [
+              "kleine"
+            ]
+          },
+          {
+            "w": "Holzmöbel",
+            "f": [
+              "Holzmöbel"
+            ]
+          }
+        ]
+      },
+      "reason": "Opa 沒有指明是爺爺還是外公。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Wetterassoziation",
+      "path": "senses[0].examples[2]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Meine Wetterassoziation für den Sommer ist strahlender Sonnenschein.",
+        "zh": "想到夏天的天氣，我就想到明亮的陽光。",
+        "m": 1,
+        "form": [
+          "Wetterassoziation"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Sommer",
+            "f": [
+              "Sommer"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "strahlend",
+            "f": [
+              "strahlender"
+            ]
+          },
+          {
+            "w": "Sonnenschein",
+            "f": [
+              "Sonnenschein"
+            ]
+          }
+        ]
+      },
+      "reason": "zu Sommer 少了冠詞，且原句用單數 ist 接兩項聯想。"
+    },
+    {
+      "word": "wieder",
+      "path": "senses[0].examples[1]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Ich möchte im Sommer wieder nach Spanien fahren.",
+        "zh": "我夏天想再去西班牙。",
+        "m": 1,
+        "form": [
+          "wieder"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "mögen",
+            "f": [
+              "möchte"
+            ]
+          },
+          {
+            "w": "Sommer",
+            "f": [
+              "Sommer"
+            ]
+          },
+          {
+            "w": "fahren",
+            "f": [
+              "fahren"
+            ]
+          }
+        ]
+      },
+      "reason": "möchte 是 mögen 的第二虛擬式，原形應填 mögen。"
+    },
+    {
+      "word": "windig",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "War das Wetter am Wochenende auch so windig?",
+        "zh": "週末的風也這麼大嗎？",
+        "m": 1,
+        "form": [
+          "windig"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "sein",
+            "f": [
+              "War"
+            ]
+          },
+          {
+            "w": "Wetter",
+            "f": [
+              "Wetter"
+            ]
+          },
+          {
+            "w": "Wochenende",
+            "f": [
+              "Wochenende"
+            ]
+          },
+          {
+            "w": "auch",
+            "f": [
+              "auch"
+            ]
+          },
+          {
+            "w": "so",
+            "f": [
+              "so"
+            ]
+          }
+        ]
+      },
+      "reason": "「天氣這麼多風」不是中文描述風勢的自然搭配。",
+      "sub": "fluency"
+    },
+    {
+      "word": "wirklich",
+      "path": "senses[1].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Geschichte hat einen wirklichen Kern.",
+        "zh": "這個故事有真實的成分。",
+        "m": 1,
+        "form": [
+          "wirklichen"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Geschichte",
+            "f": [
+              "Geschichte"
+            ]
+          },
+          {
+            "w": "haben",
+            "f": [
+              "hat"
+            ]
+          },
+          {
+            "w": "Kern",
+            "f": [
+              "Kern"
+            ]
+          }
+        ]
+      },
+      "reason": "要說整個故事為真，通常用 wahre Geschichte，wirklich 在此可自然形容真實的核心。"
+    },
+    {
+      "word": "wirklich",
+      "path": "senses[1].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Auf den Fotos sieht man den wirklichen Zustand der Wohnung nicht.",
+        "zh": "照片看不出這間公寓的實際狀況。",
+        "m": 1,
+        "form": [
+          "wirklichen"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Foto",
+            "f": [
+              "Fotos"
+            ]
+          },
+          {
+            "w": "sehen",
+            "f": [
+              "sieht"
+            ]
+          },
+          {
+            "w": "Zustand",
+            "f": [
+              "Zustand"
+            ]
+          },
+          {
+            "w": "Wohnung",
+            "f": [
+              "Wohnung"
+            ]
+          }
+        ]
+      },
+      "reason": "wirkliche Wohnung 可能讓人以為照片中的公寓不存在，改用 wirklichen Zustand 可清楚表達實際狀況。"
+    },
+    {
+      "word": "Woche",
+      "path": "senses[0].examples[1]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Ich habe zweimal in der Woche Deutschkurs.",
+        "zh": "我一個星期上兩次德語課。",
+        "m": 1,
+        "form": [
+          "Woche"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "haben",
+            "f": [
+              "habe"
+            ]
+          },
+          {
+            "w": "zweimal",
+            "f": [
+              "zweimal"
+            ]
+          },
+          {
+            "w": "Deutschkurs",
+            "f": [
+              "Deutschkurs"
+            ]
+          }
+        ]
+      },
+      "reason": "漏列表示次數的副詞 zweimal。"
+    },
+    {
+      "word": "Woche",
+      "path": "senses[0].examples[2]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Kommst du nächste Woche zu meiner Party?",
+        "zh": "你下星期會來我的派對嗎？",
+        "m": 1,
+        "form": [
+          "Woche"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "kommen",
+            "f": [
+              "Kommst"
+            ]
+          },
+          {
+            "w": "nächst",
+            "f": [
+              "nächste"
+            ]
+          },
+          {
+            "w": "Party",
+            "f": [
+              "Party"
+            ]
+          }
+        ]
+      },
+      "reason": "nächste 是帶詞尾的形式，原形欄應填 nächst。"
+    },
+    {
+      "word": "wohl",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Leb wohl, liebe Anna, und komm bald wieder!",
+        "zh": "親愛的安娜，祝你安好，記得早點再來喔！",
+        "m": 2,
+        "form": [
+          "wohl"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "leben",
+            "f": [
+              "Leb"
+            ]
+          },
+          {
+            "w": "lieb",
+            "f": [
+              "liebe"
+            ]
+          },
+          {
+            "w": "kommen",
+            "f": [
+              "komm"
+            ]
+          },
+          {
+            "w": "bald",
+            "f": [
+              "bald"
+            ]
+          },
+          {
+            "w": "wieder",
+            "f": [
+              "wieder"
+            ]
+          }
+        ]
+      },
+      "reason": "中文例句中的人物姓名應和同輪其他譯文一樣譯成中文。",
+      "sub": "term"
+    },
+    {
+      "word": "wohl",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Nach dem heißen Bad fühlt sich meine Oma wieder richtig wohl.",
+        "zh": "泡完熱水澡後，我祖母又覺得很舒服了。",
+        "m": 1,
+        "form": [
+          "wohl"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "heiß",
+            "f": [
+              "heißen"
+            ]
+          },
+          {
+            "w": "Bad",
+            "f": [
+              "Bad"
+            ]
+          },
+          {
+            "w": "fühlen",
+            "f": [
+              "fühlt"
+            ]
+          },
+          {
+            "w": "Oma",
+            "f": [
+              "Oma"
+            ]
+          },
+          {
+            "w": "wieder",
+            "f": [
+              "wieder"
+            ]
+          },
+          {
+            "w": "richtig",
+            "f": [
+              "richtig"
+            ]
+          }
+        ]
+      },
+      "reason": "Oma 沒有指明是奶奶還是外婆。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Wohngemeinschaft",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Wohngemeinschaft sucht ab März eine neue Mitbewohnerin.",
+        "zh": "我們這間合租公寓要找一位三月起入住的新女室友。",
+        "m": 1,
+        "form": [
+          "Wohngemeinschaft"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "suchen",
+            "f": [
+              "sucht"
+            ]
+          },
+          {
+            "w": "März",
+            "f": [
+              "März"
+            ]
+          },
+          {
+            "w": "neu",
+            "f": [
+              "neue"
+            ]
+          },
+          {
+            "w": "Mitbewohnerin",
+            "f": [
+              "Mitbewohnerin"
+            ]
+          }
+        ]
+      },
+      "reason": "原譯把公寓寫成找人的主體，也容易把三月讀成開始找人的時間。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Wohnungsmarkt",
+      "path": "senses[0].examples[2]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Auf dem städtischen Wohnungsmarkt sind die Wohnungen teuer.",
+        "zh": "在城市的房屋市場上，房價很高。",
+        "m": 1,
+        "form": [
+          "Wohnungsmarkt"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "städtisch",
+            "f": [
+              "städtischen"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "sind"
+            ]
+          },
+          {
+            "w": "Wohnung",
+            "f": [
+              "Wohnungen"
+            ]
+          },
+          {
+            "w": "teuer",
+            "f": [
+              "teuer"
+            ]
+          }
+        ]
+      },
+      "reason": "真正價格高的是房屋，直接說市場很貴容易被讀成市場本身要價很高。"
+    },
+    {
+      "word": "wolkenlos",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Morgen wird der Himmel über Bayern wolkenlos sein.",
+        "zh": "明天巴伐利亞上空將萬里無雲。",
+        "m": 1,
+        "form": [
+          "wolkenlos"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "morgen",
+            "f": [
+              "Morgen"
+            ]
+          },
+          {
+            "w": "Himmel",
+            "f": [
+              "Himmel"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "sein"
+            ]
+          }
+        ]
+      },
+      "reason": "「天空會是無雲的」把德文的形容詞述語照搬到中文。",
+      "sub": "fluency"
+    },
+    {
+      "word": "wolkenlos",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Bei wolkenlosem Wetter kann man vom Turm bis zu den Bergen sehen.",
+        "zh": "天空無雲時，站在塔上可以望見遠方的山。",
+        "m": 1,
+        "form": [
+          "wolkenlosem"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Wetter",
+            "f": [
+              "Wetter"
+            ]
+          },
+          {
+            "w": "können",
+            "f": [
+              "kann"
+            ]
+          },
+          {
+            "w": "Turm",
+            "f": [
+              "Turm"
+            ]
+          },
+          {
+            "w": "Berg",
+            "f": [
+              "Bergen"
+            ]
+          },
+          {
+            "w": "sehen",
+            "f": [
+              "sehen"
+            ]
+          }
+        ]
+      },
+      "reason": "bis zu den Bergen 指視線能到達的最遠處，原譯的「一直」容易被讀成時間上的持續。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Wunsch",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Viele gute Wünsche zum Geburtstag von uns allen!",
+        "zh": "我們大家都送上誠摯的生日祝福！",
+        "m": 2,
+        "form": [
+          "Wünsche"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "viel",
+            "f": [
+              "Viele"
+            ]
+          },
+          {
+            "w": "gut",
+            "f": [
+              "gute"
+            ]
+          },
+          {
+            "w": "Geburtstag",
+            "f": [
+              "Geburtstag"
+            ]
+          }
+        ]
+      },
+      "reason": "「許多美好的生日祝願」照搬名詞修飾語的排列。",
+      "sub": "fluency"
+    },
+    {
+      "word": "zählen",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Kassiererin zählt das Geld am Abend noch einmal.",
+        "zh": "收銀員晚上再清點一次現金。",
+        "m": 2,
+        "form": [
+          "zählt"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Kassiererin",
+            "f": [
+              "Kassiererin"
+            ]
+          },
+          {
+            "w": "Geld",
+            "f": [
+              "Geld"
+            ]
+          },
+          {
+            "w": "Abend",
+            "f": [
+              "Abend"
+            ]
+          },
+          {
+            "w": "noch",
+            "f": [
+              "noch"
+            ]
+          },
+          {
+            "w": "einmal",
+            "f": [
+              "einmal"
+            ]
+          }
+        ]
+      },
+      "reason": "zählt das Geld 是核點錢的數量，原譯「計算一次錢」搭配不自然。",
+      "sub": "meaning"
+    },
+    {
+      "word": "zählen",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Das Tor zählt nicht, der Spieler stand im Abseits.",
+        "zh": "這個進球不算，那名球員越位了。",
+        "m": 3,
+        "form": [
+          "zählt"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Tor",
+            "f": [
+              "Tor"
+            ]
+          },
+          {
+            "w": "Spieler",
+            "f": [
+              "Spieler"
+            ]
+          },
+          {
+            "w": "stehen",
+            "f": [
+              "stand"
+            ]
+          },
+          {
+            "w": "Abseits",
+            "f": [
+              "Abseits"
+            ]
+          }
+        ]
+      },
+      "reason": "Tor 在此指進球，「這一球」也可能只表示一次踢球。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Zahn",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Putz dir vor dem Schlafen die Zähne!",
+        "zh": "睡覺前要刷牙！",
+        "m": 1,
+        "form": [
+          "Zähne"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "putzen",
+            "f": [
+              "Putz"
+            ]
+          },
+          {
+            "w": "Schlafen",
+            "f": [
+              "Schlafen"
+            ]
+          }
+        ]
+      },
+      "reason": "「刷牙齒」逐字對應 Zähne putzen，日常說法是刷牙。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Zahn",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Ein Zahn tut mir weh und morgen gehe ich zum Zahnarzt.",
+        "zh": "我有顆牙在痛，明天要去看牙醫。",
+        "m": 1,
+        "form": [
+          "Zahn"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "wehtun",
+            "f": [
+              "tut",
+              "weh"
+            ]
+          },
+          {
+            "w": "morgen",
+            "f": [
+              "morgen"
+            ]
+          },
+          {
+            "w": "gehen",
+            "f": [
+              "gehe"
+            ]
+          },
+          {
+            "w": "Zahnarzt",
+            "f": [
+              "Zahnarzt"
+            ]
+          }
+        ]
+      },
+      "reason": "Schmerzen am Zahn 搭配不自然，ein Zahn tut mir weh 可清楚說明疼痛位置。"
+    },
+    {
+      "word": "zeigen",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Am ersten Tag zeigt mir die Kollegin das ganze Büro.",
+        "zh": "第一天，同事帶我看了整間辦公室。",
+        "m": 2,
+        "form": [
+          "zeigt"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Tag",
+            "f": [
+              "Tag"
+            ]
+          },
+          {
+            "w": "Kollegin",
+            "f": [
+              "Kollegin"
+            ]
+          },
+          {
+            "w": "ganz",
+            "f": [
+              "ganze"
+            ]
+          },
+          {
+            "w": "Büro",
+            "f": [
+              "Büro"
+            ]
+          }
+        ]
+      },
+      "reason": "「把整個辦公室指給我看」容易讀成只朝辦公室指了一下。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Zeitung lesen",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Opa liest jeden Morgen Zeitung.",
+        "zh": "祖父每天早上看報紙。",
+        "m": 1,
+        "form": [
+          "liest",
+          "Zeitung"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Opa",
+            "f": [
+              "Opa"
+            ]
+          },
+          {
+            "w": "Morgen",
+            "f": [
+              "Morgen"
+            ]
+          }
+        ]
+      },
+      "reason": "Opa 沒有指明是爺爺還是外公。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Zeitung lesen",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Junge Leute lesen heute oft online Zeitung und kaum noch auf Papier.",
+        "zh": "現在年輕人常在網路上看報，已經很少看紙本了。",
+        "m": 1,
+        "form": [
+          "lesen",
+          "Zeitung"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "jung",
+            "f": [
+              "Junge"
+            ]
+          },
+          {
+            "w": "Leute",
+            "f": [
+              "Leute"
+            ]
+          },
+          {
+            "w": "heute",
+            "f": [
+              "heute"
+            ]
+          },
+          {
+            "w": "oft",
+            "f": [
+              "oft"
+            ]
+          },
+          {
+            "w": "online",
+            "f": [
+              "online"
+            ]
+          },
+          {
+            "w": "kaum",
+            "f": [
+              "kaum"
+            ]
+          },
+          {
+            "w": "noch",
+            "f": [
+              "noch"
+            ]
+          },
+          {
+            "w": "Papier",
+            "f": [
+              "Papier"
+            ]
+          }
+        ]
+      },
+      "reason": "原句 auf Papier Zeitung lesen 的排列不自然，改為兩種閱讀方式的對照，保留很少讀紙本的意思。"
+    },
+    {
+      "word": "Zelt",
+      "path": "senses[0].examples[1]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Wir bauen das Zelt am See auf.",
+        "zh": "我們在湖邊搭帳篷。",
+        "m": 1,
+        "form": [
+          "Zelt"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "aufbauen",
+            "f": [
+              "bauen",
+              "auf"
+            ]
+          },
+          {
+            "w": "See",
+            "f": [
+              "See"
+            ]
+          }
+        ]
+      },
+      "reason": "靠湖的地點自然用 am See，neben dem See 形容湖泊的位置關係不自然。"
+    },
+    {
+      "word": "zerschneiden",
+      "path": "senses[0].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Zerschneide das Seil in zwei Teile.",
+        "zh": "把繩子切成兩段。",
+        "m": 1,
+        "form": [
+          "Zerschneide"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Seil",
+            "f": [
+              "Seil"
+            ]
+          },
+          {
+            "w": "Teil",
+            "f": [
+              "Teile"
+            ]
+          }
+        ]
+      },
+      "reason": "切蛋糕分份通常用 schneiden，zerschneiden 更自然地用於切開材料。"
+    },
+    {
+      "word": "zerschneiden",
+      "path": "senses[0].examples[2]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Kannst du den Stoff für uns in Streifen zerschneiden?",
+        "zh": "你可以幫我們把布料剪成一條一條的嗎？",
+        "m": 1,
+        "form": [
+          "zerschneiden"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "können",
+            "f": [
+              "Kannst"
+            ]
+          },
+          {
+            "w": "Stoff",
+            "f": [
+              "Stoff"
+            ]
+          },
+          {
+            "w": "Streifen",
+            "f": [
+              "Streifen"
+            ]
+          }
+        ]
+      },
+      "reason": "披薩分份通常用 schneiden，改成布料可示範 zerschneiden 的自然用法。"
+    },
+    {
+      "word": "ziehen",
+      "path": "senses[1].examples[3]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Nach der Hochzeit ziehen Anna und Paul in eine größere Wohnung.",
+        "zh": "婚後，安娜和保羅要搬進一間比較大的公寓。",
+        "m": 1,
+        "form": [
+          "ziehen"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Hochzeit",
+            "f": [
+              "Hochzeit"
+            ]
+          },
+          {
+            "w": "groß",
+            "f": [
+              "größere"
+            ]
+          },
+          {
+            "w": "Wohnung",
+            "f": [
+              "Wohnung"
+            ]
+          }
+        ]
+      },
+      "reason": "中文例句中的人物姓名應和同輪其他譯文一樣譯成中文。",
+      "sub": "term"
+    },
+    {
+      "word": "Zimmergröße",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Bei dieser Zimmergröße passen nur ein Bett und ein Schreibtisch hinein.",
+        "zh": "這麼大的房間只放得下一張床和一張書桌。",
+        "m": 1,
+        "form": [
+          "Zimmergröße"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "passen",
+            "f": [
+              "passen"
+            ]
+          },
+          {
+            "w": "nur",
+            "f": [
+              "nur"
+            ]
+          },
+          {
+            "w": "Bett",
+            "f": [
+              "Bett"
+            ]
+          },
+          {
+            "w": "Schreibtisch",
+            "f": [
+              "Schreibtisch"
+            ]
+          },
+          {
+            "w": "hinein",
+            "f": [
+              "hinein"
+            ]
+          }
+        ]
+      },
+      "reason": "「這種房間大小只放得下」把尺寸寫成能容納家具的空間。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Zitrone",
+      "path": "senses[0].examples[1]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Möchtest du Tee mit Zitrone oder mit Milch?",
+        "zh": "你想喝加檸檬的茶，還是加牛奶的？",
+        "m": 1,
+        "form": [
+          "Zitrone"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "mögen",
+            "f": [
+              "Möchtest"
+            ]
+          },
+          {
+            "w": "Tee",
+            "f": [
+              "Tee"
+            ]
+          },
+          {
+            "w": "Milch",
+            "f": [
+              "Milch"
+            ]
+          }
+        ]
+      },
+      "reason": "möchte 是 mögen 的第二虛擬式，原形應填 mögen。"
+    },
+    {
+      "word": "Zukunft",
+      "path": "senses[0].examples[1]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "In der Zukunft möchte ich als Ärztin arbeiten.",
+        "zh": "未來我想當醫生。",
+        "m": 1,
+        "form": [
+          "Zukunft"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "mögen",
+            "f": [
+              "möchte"
+            ]
+          },
+          {
+            "w": "Ärztin",
+            "f": [
+              "Ärztin"
+            ]
+          },
+          {
+            "w": "arbeiten",
+            "f": [
+              "arbeiten"
+            ]
+          }
+        ]
+      },
+      "reason": "möchte 是 mögen 的第二虛擬式，原形應填 mögen。"
+    },
+    {
+      "word": "Zukunft",
+      "path": "senses[0].examples[2]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Im Kurs üben wir die Zeitform für die Zukunft.",
+        "zh": "我們在課堂上練習未來式。",
+        "m": 2,
+        "form": [
+          "Zukunft"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Kurs",
+            "f": [
+              "Kurs"
+            ]
+          },
+          {
+            "w": "üben",
+            "f": [
+              "üben"
+            ]
+          },
+          {
+            "w": "Zeitform",
+            "f": [
+              "Zeitform"
+            ]
+          }
+        ]
+      },
+      "reason": "die Zukunft mit werden 意思不夠清楚，加上 Zeitform 可說明這是文法練習。"
+    },
+    {
+      "word": "zuordnen",
+      "path": "senses[0].examples[2]",
+      "type": "de_grammar",
+      "severity": "high",
+      "fix": {
+        "de": "Die Bibliothek ordnet jedes Buch einem Thema zu.",
+        "zh": "圖書館把每本書歸到一個主題下。",
+        "m": 2,
+        "form": [
+          "ordnet",
+          "zu"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Bibliothek",
+            "f": [
+              "Bibliothek"
+            ]
+          },
+          {
+            "w": "Buch",
+            "f": [
+              "Buch"
+            ]
+          },
+          {
+            "w": "Thema",
+            "f": [
+              "Thema"
+            ]
+          }
+        ]
+      },
+      "reason": "用與格 einem Thema 明列歸類的對象，原句 nach Themen 只交代分類依據。"
+    },
+    {
+      "word": "zurückbleiben",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Wegen der Krankheit ist Tim mit dem Lernstoff etwas zurückgeblieben.",
+        "zh": "因為生病，提姆的學習進度落後了一點。",
+        "m": 2,
+        "form": [
+          "zurückgeblieben"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Krankheit",
+            "f": [
+              "Krankheit"
+            ]
+          },
+          {
+            "w": "Lernstoff",
+            "f": [
+              "Lernstoff"
+            ]
+          }
+        ]
+      },
+      "reason": "明寫 Lernstoff 可避免 zurückgeblieben 被理解為對提姆本人的負面描述。"
+    },
+    {
+      "word": "zurückkommen",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Ich bin gerade mit vollen Taschen vom Einkaufen zurückgekommen.",
+        "zh": "我剛買完東西回來，提著裝得滿滿的購物袋。",
+        "m": 1,
+        "form": [
+          "zurückgekommen"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "gerade",
+            "f": [
+              "gerade"
+            ]
+          },
+          {
+            "w": "voll",
+            "f": [
+              "vollen"
+            ]
+          },
+          {
+            "w": "Tasche",
+            "f": [
+              "Taschen"
+            ]
+          },
+          {
+            "w": "Einkaufen",
+            "f": [
+              "Einkaufen"
+            ]
+          }
+        ]
+      },
+      "reason": "原譯把回程時提袋子的動作插在「買完東西」前面，容易誤讀時間順序。",
+      "sub": "fluency"
+    },
+    {
+      "word": "zurückkommen",
+      "path": "senses[1].examples[0]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Ich komme darauf zurück.",
+        "zh": "我會再談這件事。",
+        "m": 1,
+        "form": [
+          "komme",
+          "zurück"
+        ],
+        "len": "短",
+        "lemmas": []
+      },
+      "reason": "「重提」已經帶有「再」的意思，兩者疊用多餘。",
+      "sub": "fluency"
+    },
+    {
+      "word": "zurückkommen",
+      "path": "senses[1].examples[1]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Darf ich noch einmal auf Ihre Frage zurückkommen?",
+        "zh": "我可以再談一下您的問題嗎？",
+        "m": 1,
+        "form": [
+          "zurückkommen"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "dürfen",
+            "f": [
+              "Darf"
+            ]
+          },
+          {
+            "w": "noch",
+            "f": [
+              "noch"
+            ]
+          },
+          {
+            "w": "einmal",
+            "f": [
+              "einmal"
+            ]
+          },
+          {
+            "w": "Frage",
+            "f": [
+              "Frage"
+            ]
+          }
+        ]
+      },
+      "reason": "「再重提」重複表達再次提及。",
+      "sub": "fluency"
+    },
+    {
+      "word": "zurückkommen",
+      "path": "senses[1].examples[2]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Wir kommen morgen auf dieses Thema zurück.",
+        "zh": "我們明天再談這個話題。",
+        "m": 1,
+        "form": [
+          "kommen",
+          "zurück"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "morgen",
+            "f": [
+              "morgen"
+            ]
+          },
+          {
+            "w": "Thema",
+            "f": [
+              "Thema"
+            ]
+          }
+        ]
+      },
+      "reason": "「再重提」重複表達再次提及。",
+      "sub": "fluency"
+    },
+    {
+      "word": "zurückrufen",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Frau Berger hat gestern angerufen, bitte ruf sie heute noch zurück.",
+        "zh": "貝格女士昨天打過電話，請你今天之內回她電話。",
+        "m": 1,
+        "form": [
+          "ruf",
+          "zurück"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "gestern",
+            "f": [
+              "gestern"
+            ]
+          },
+          {
+            "w": "anrufen",
+            "f": [
+              "angerufen"
+            ]
+          },
+          {
+            "w": "heute",
+            "f": [
+              "heute"
+            ]
+          },
+          {
+            "w": "noch",
+            "f": [
+              "noch"
+            ]
+          }
+        ]
+      },
+      "reason": "中文例句中的人物姓名應和同輪其他譯文一樣譯成中文。",
+      "sub": "term"
+    },
+    {
+      "word": "zusagen",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Firma sagt mir die Stelle endlich zu.",
+        "zh": "公司終於答應讓我擔任這個職位。",
+        "m": 2,
+        "form": [
+          "sagt",
+          "zu"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Firma",
+            "f": [
+              "Firma"
+            ]
+          },
+          {
+            "w": "Stelle",
+            "f": [
+              "Stelle"
+            ]
+          },
+          {
+            "w": "endlich",
+            "f": [
+              "endlich"
+            ]
+          }
+        ]
+      },
+      "reason": "「應允給我這個職位」把所有關係生硬地接在允諾動詞後面。",
+      "sub": "fluency"
+    },
+    {
+      "word": "zusammenarbeiten",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Möchtest du bei diesem Projekt mit mir zusammenarbeiten?",
+        "zh": "你想跟我合作做這個計畫嗎？",
+        "m": 1,
+        "form": [
+          "zusammenarbeiten"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "mögen",
+            "f": [
+              "Möchtest"
+            ]
+          },
+          {
+            "w": "Projekt",
+            "f": [
+              "Projekt"
+            ]
+          }
+        ]
+      },
+      "reason": "「一起合作」語意重疊，「合作這個計畫」搭配生硬，也應修正 möchte 的原形。",
+      "sub": "fluency"
+    },
+    {
+      "word": "zusammengehören",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Die Socken gehören zusammen.",
+        "zh": "這兩隻襪子是一雙。",
+        "m": 1,
+        "form": [
+          "gehören",
+          "zusammen"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Socke",
+            "f": [
+              "Socken"
+            ]
+          }
+        ]
+      },
+      "reason": "這個情境下，中文用「一雙」表示兩隻襪子同屬一組。",
+      "sub": "fluency"
+    },
+    {
+      "word": "zusammengehören",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Paul und Lisa gehören einfach zusammen, oder?",
+        "zh": "保羅和莉莎就是彼此相配，對吧？",
+        "m": 2,
+        "form": [
+          "gehören",
+          "zusammen"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "einfach",
+            "f": [
+              "einfach"
+            ]
+          }
+        ]
+      },
+      "reason": "中文例句中的人物姓名應和同輪其他譯文一樣譯成中文。",
+      "sub": "term"
+    },
+    {
+      "word": "zusammenleben",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Tom und Maria wollen nach dem Studium zusammenleben.",
+        "zh": "湯姆和瑪麗亞畢業後想同居。",
+        "m": 2,
+        "form": [
+          "zusammenleben"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "wollen",
+            "f": [
+              "wollen"
+            ]
+          },
+          {
+            "w": "Studium",
+            "f": [
+              "Studium"
+            ]
+          }
+        ]
+      },
+      "reason": "中文例句中的人物姓名應和同輪其他譯文一樣譯成中文。",
+      "sub": "term"
+    },
+    {
+      "word": "Zustand",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Nach der Reise war ich krank, aber mein Zustand ist jetzt stabil.",
+        "zh": "旅行後我生了病，但現在狀況穩定。",
+        "m": 1,
+        "form": [
+          "Zustand"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Reise",
+            "f": [
+              "Reise"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "war"
+            ]
+          },
+          {
+            "w": "krank",
+            "f": [
+              "krank"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "jetzt",
+            "f": [
+              "jetzt"
+            ]
+          },
+          {
+            "w": "stabil",
+            "f": [
+              "stabil"
+            ]
+          }
+        ]
+      },
+      "reason": "in einem müden Zustand 不自然，改用 Zustand 表達病況可展示常見搭配。"
+    },
+    {
+      "word": "zuwerfen",
+      "path": "senses[1].examples[1]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Bitte wirf die Autotür nicht so fest zu!",
+        "zh": "請不要那麼用力關上車門！",
+        "m": 1,
+        "form": [
+          "wirf",
+          "zu"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Autotür",
+            "f": [
+              "Autotür"
+            ]
+          },
+          {
+            "w": "so",
+            "f": [
+              "so"
+            ]
+          },
+          {
+            "w": "fest",
+            "f": [
+              "fest"
+            ]
+          }
+        ]
+      },
+      "reason": "漏列修飾 fest 的程度副詞 so。"
+    },
+    {
+      "word": "zuwerfen",
+      "path": "senses[1].examples[3]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Nach dem Streit wirft Lisa die Tür von ihrem Zimmer laut zu.",
+        "zh": "吵架之後，莉莎砰的一聲關上房門。",
+        "m": 1,
+        "form": [
+          "wirft",
+          "zu"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Streit",
+            "f": [
+              "Streit"
+            ]
+          },
+          {
+            "w": "Tür",
+            "f": [
+              "Tür"
+            ]
+          },
+          {
+            "w": "Zimmer",
+            "f": [
+              "Zimmer"
+            ]
+          },
+          {
+            "w": "laut",
+            "f": [
+              "laut"
+            ]
+          }
+        ]
+      },
+      "reason": "中文例句中的人物姓名應和同輪其他譯文一樣譯成中文。",
+      "sub": "term"
+    }
+  ]
+}
