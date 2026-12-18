@@ -1,0 +1,679 @@
+{
+ "tool": "de_example_issue",
+ "cmd": "p",
+ "version": 1,
+ "round": "E0007",
+ "batch": "formal-A1",
+ "ok": true,
+ "fail_class": null,
+ "p_check_id": "dc5547a29d4f460a",
+ "a_attempt": 1,
+ "inputs": {
+  "a_sha256": "9670140805dac745080b6f8ebd9075c2d416fd2bd5e3015583aa51bf3c0df32b",
+  "b_sha256": "084fd9f52b9f5daf4bc8a58d519c2a21ae4307070b37e002f79ae33cea775eb4",
+  "report_a_sha256": "a365fb21fea70cb6d12f907f768b3683f7a5dc76541924202d8046aa3656c657",
+  "round_sha256": "09af3b30edf64f3d12766b91e3f612a6917cb7a648fe022af611922eac532f5f",
+  "rules_version": 1,
+  "norm_version": 1,
+  "accepted": [
+   [
+    "E0001F.json",
+    "b88b9cbbf17ce095f2d587cfe1828225bed34d918f6b16bf5d105f57e7a079bc"
+   ],
+   [
+    "E0002F.json",
+    "56468499c552fdd82e9d42b5e6bf92001e2e46dabd260fdeceae0198ec15253b"
+   ],
+   [
+    "E0003F.json",
+    "fb0a845b97f1e8d270f1e237f8ca757a4772ba7500367a3d1accb9b03aa0a0a8"
+   ],
+   [
+    "E0004F.json",
+    "c42a16030092379aa0569034c7df121d4882bfce7cb35ee25ca51b7558d85881"
+   ],
+   [
+    "E0005F.json",
+    "833bca0eaf60fbee14cfaafb56ee96809ab8852ca441a6973921d6a3c630aa0a"
+   ],
+   [
+    "E0006F.json",
+    "9e544b23989ed2080d216be1fc16a814f560da3f1de5ef310cfe352a5ec58f97"
+   ],
+   [
+    "E9001F.json",
+    "727c2fd00dc7b089bdfea3952a2464cae7cd375fcaa176edb29768138df8e0a8"
+   ],
+   [
+    "E9002F.json",
+    "7136c34a839b4fdde891b3799f1a32c948ebdc56fb064d132bf313a600a9af16"
+   ],
+   [
+    "E9003F.json",
+    "489a0eaff4642210dfab55bdb439ead709f1064b5e6a9978a6273d90b94ab488"
+   ]
+  ]
+ },
+ "issues": [
+  {
+   "n": 0,
+   "word": "um",
+   "path": "senses[2].examples[0]",
+   "type": "zh_wrong",
+   "severity": "high",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 1,
+   "word": "unser",
+   "path": "senses[0].examples[2]",
+   "type": "sense_mismatch",
+   "severity": "high",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 2,
+   "word": "Unterricht",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 3,
+   "word": "Unterschrift",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 4,
+   "word": "verboten",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 5,
+   "word": "verheiratet",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 6,
+   "word": "verkaufen",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 7,
+   "word": "verkaufen",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 8,
+   "word": "Verkäufer",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 9,
+   "word": "vermieten",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 10,
+   "word": "verstehen",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 11,
+   "word": "vielleicht",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 12,
+   "word": "vor",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 13,
+   "word": "vorstellen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 14,
+   "word": "vorstellen",
+   "path": "senses[1].examples[2]",
+   "type": "de_grammar",
+   "severity": "high",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 15,
+   "word": "wandern",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 16,
+   "word": "wann",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 17,
+   "word": "wann",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 18,
+   "word": "warum",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 19,
+   "word": "was",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 20,
+   "word": "waschen",
+   "path": "senses[1].examples[0]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 21,
+   "word": "waschen",
+   "path": "senses[1].examples[1]",
+   "type": "sense_mismatch",
+   "severity": "high",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 22,
+   "word": "waschen",
+   "path": "senses[1].examples[3]",
+   "type": "sense_mismatch",
+   "severity": "high",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 23,
+   "word": "weg sein",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 24,
+   "word": "weiblich",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 25,
+   "word": "Wein",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 26,
+   "word": "Wein",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 27,
+   "word": "weit",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 28,
+   "word": "weit",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 29,
+   "word": "welcher",
+   "path": "senses[0].examples[3]",
+   "type": "sense_mismatch",
+   "severity": "high",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 30,
+   "word": "wenig",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 31,
+   "word": "wenig",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 32,
+   "word": "werden",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 33,
+   "word": "wie viel",
+   "path": "senses[0].examples[0]",
+   "type": "sense_mismatch",
+   "severity": "high",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 34,
+   "word": "wiederholen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 35,
+   "word": "willkommen",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 36,
+   "word": "willkommen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 37,
+   "word": "willkommen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 38,
+   "word": "willkommen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 39,
+   "word": "woher",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 40,
+   "word": "wohin",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 41,
+   "word": "wohin",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "high",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 42,
+   "word": "Wort",
+   "path": "senses[1].examples[3]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 43,
+   "word": "zahlen",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 44,
+   "word": "Zeit",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 45,
+   "word": "zu",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 46,
+   "word": "zu sein",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 47,
+   "word": "zum Beispiel",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 48,
+   "word": "zurzeit",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 49,
+   "word": "2-Zimmer-Wohnung",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "severity": "high",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 50,
+   "word": "2-Zimmer-Wohnung",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "high",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 51,
+   "word": "2-Zimmer-Wohnung",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "high",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 52,
+   "word": "2-Zimmer-Wohnung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "high",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 53,
+   "word": "Aalsuppe",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 54,
+   "word": "Abfall",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 55,
+   "word": "Absage",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 56,
+   "word": "Absage",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 57,
+   "word": "absagen",
+   "path": "senses[1].examples[0]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 58,
+   "word": "Abschied",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 59,
+   "word": "Abschiedsparty",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 60,
+   "word": "Abschluss",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 61,
+   "word": "ach du liebe Zeit",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  }
+ ],
+ "issue_counts": {
+  "applied": 62,
+  "conflict": 0,
+  "invalid": 0,
+  "uncertain": 0,
+  "noop": 0
+ },
+ "severity": {
+  "high": 12,
+  "medium": 35,
+  "low": 15,
+  "uncertain": 0
+ },
+ "types": {
+  "de_grammar": 1,
+  "de_unnatural": 7,
+  "zh_wrong": 38,
+  "sense_mismatch": 5,
+  "m_wrong": 0,
+  "form_wrong": 0,
+  "lemma_wrong": 11,
+  "too_hard": 0,
+  "content": 0,
+  "other": 0
+ },
+ "sentences_proposed": 62,
+ "sentences_changed_p": 62,
+ "errors": [],
+ "warns": [
+  {
+   "id": "w001",
+   "respond": false,
+   "rule": "E10w",
+   "word": "vorstellen",
+   "path": "senses[1].examples[0]",
+   "msg": "lemmas 是空陣列，句子有 5 個字"
+  },
+  {
+   "id": "w002",
+   "respond": false,
+   "rule": "E10w",
+   "word": "vorstellen",
+   "path": "senses[2].examples[0]",
+   "msg": "lemmas 是空陣列，句子有 5 個字"
+  },
+  {
+   "id": "w003",
+   "respond": false,
+   "rule": "E10w",
+   "word": "abstimmen",
+   "path": "senses[2].examples[0]",
+   "msg": "lemmas 是空陣列，句子有 6 個字"
+  }
+ ],
+ "d_counts": {
+  "ERROR": 0,
+  "WARN": 3,
+  "INFO": 0,
+  "respond": 0
+ },
+ "checked_sentences": 468,
+ "signature": "none"
+}
