@@ -1,0 +1,526 @@
+{
+ "p_check_id": "2cdd2466bf76281e",
+ "decisions": [
+  {
+   "word": "Problemurlaub",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句 begann mit einem verlorenen Koffer am Flughafen 已自然清楚，改寫沒有比較好"
+  },
+  {
+   "word": "Produktname",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：詢問名稱通常用 Wie lautet，Wie ist der Produktname 聽起來像在詢問對名稱的評價。"
+  },
+  {
+   "word": "Prüfungszimmer",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：leise 通常修飾會發出聲音的動作，等候時保持安靜用 ruhig 較自然。"
+  },
+  {
+   "word": "Pullover",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：zum Geburtstag 交代毛衣的用途，沒有說是在生日當天織的，Oma 也沒區分父系或母系。"
+  },
+  {
+   "word": "Punkt",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：標示地圖上的位置可用 markieren，zeigt unser Hotel 容易讓人想到顯示飯店本身。"
+  },
+  {
+   "word": "Pyramide",
+   "path": "senses[0].examples[3]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：原句把正方形底面和四個側面說成所有角錐的特性，改用 diese 可限定為這個角錐。"
+  },
+  {
+   "word": "raten",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Opa 沒有指明是爺爺還是外公。"
+  },
+  {
+   "word": "raten",
+   "path": "senses[1].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列表示「只是」的副詞 nur。"
+  },
+  {
+   "word": "raten",
+   "path": "senses[1].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句用 Tiere 作 raten 的直接受詞不自然，先交代看圖再用 raten 可保留猜謎情境。"
+  },
+  {
+   "word": "Ratgeber",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "skip：修句和第 2 句（Mein Onkel ist … mein bester Ratgeber）句型重複，中文「老師是顧問」也不順；改寫進 extra"
+  },
+  {
+   "word": "Rätoromanisch",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列表示「只」的副詞 nur。"
+  },
+  {
+   "word": "Ratschlag",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Opa 沒有指明是爺爺還是外公。"
+  },
+  {
+   "word": "Rechtschreibung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「在拼字上幫我」逐字照搬介系詞結構。"
+  },
+  {
+   "word": "regelmäßig",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：im Urlaub 在原句可能被讀成鄰居自己在度假。"
+  },
+  {
+   "word": "regeln",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "skip：Anmeldung regeln 搭配仍不自然；改用 alles regeln 寫進 extra"
+  },
+  {
+   "word": "Reihe",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "skip：eine Reihe von Büchern 常讀成「好幾本書」，不是「系列」，和 m 3 不合；原句 liest … eine Reihe über Piraten 已看得出是書的系列"
+  },
+  {
+   "word": "Rentner",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Opa 沒有區分爺爺和外公。"
+  },
+  {
+   "word": "Rentner",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「從去年起成了退休人士」把持續狀態譯成事發的瞬間。"
+  },
+  {
+   "word": "Rhythmus",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「找回自己的規律」沒有指出是哪種規律，另補列 nur。"
+  },
+  {
+   "word": "Rhythmus",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「在睡覺和吃飯上需要固定的規律」逐字搬用德文的介系詞結構。"
+  },
+  {
+   "word": "Rock",
+   "path": "senses[1].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列表示「只」的副詞 nur。"
+  },
+  {
+   "word": "Rockmusik",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列表示「只」的副詞 nur。"
+  },
+  {
+   "word": "Rockmusik",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「來自美國的大聲搖滾樂」把音量當成音樂種類的形容。"
+  },
+  {
+   "word": "Rockmusik-Fan",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯的「到底」加重了追問語氣，並漏列了 eigentlich。"
+  },
+  {
+   "word": "Rösti",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：reiben 在這裡指用刨刀刨成細絲，Oma 也沒有指明是奶奶或外婆。"
+  },
+  {
+   "word": "Rote Grütze",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Oma 沒有區分奶奶和外婆。"
+  },
+  {
+   "word": "Ruhe",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Opa 沒有指明是爺爺還是外公。"
+  },
+  {
+   "word": "rund",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Großmutter 沒有指明是外婆還是奶奶。"
+  },
+  {
+   "word": "runterkommen",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：erst mal 中的 erst 表示「先」，是應列的時間副詞。"
+  },
+  {
+   "word": "Russisch",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「家裡的人在家」累贅，並補列表示「只」的 nur。"
+  },
+  {
+   "word": "Sahne",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：ganz steif 指打到鮮奶油可保持挺立，並非只要發泡。"
+  },
+  {
+   "word": "Salbe",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「為了我乾燥的皮膚」直接搬用介系詞結構，因由表達不自然。"
+  },
+  {
+   "word": "sammeln",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：中文通常說「收費用」，「收集費用」搭配生硬。"
+  },
+  {
+   "word": "schauen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「看了很久的山」容易被讀成「很久」修飾山。"
+  },
+  {
+   "word": "Schauspielkunst",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：直接說 für die Schauspielkunst klatschen 生硬，改以觀眾反應表現演技。"
+  },
+  {
+   "word": "schieben",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Wagen 單獨讀也可指多種車，明寫 Einkaufswagen 可交代人推的是哪種車。"
+  },
+  {
+   "word": "schlimm",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 schlimm 的程度副詞 so。"
+  },
+  {
+   "word": "Schmerz",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "skip：「您會疼痛嗎」在台灣是問當下會不會痛的自然說法；修句多加「哪裡」，原文沒有"
+  },
+  {
+   "word": "Schmerz",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "skip：修句漏譯 genau；改中文寫進 extra"
+  },
+  {
+   "word": "Schmerz",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：war ein großer Schmerz 把死亡直接等同於痛苦，Schmerz über den Tod 才清楚表達引起痛苦的原因。"
+  },
+  {
+   "word": "schmutzig",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 schmutzig 的程度副詞 so。"
+  },
+  {
+   "word": "schnell fahren",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 schnell 的程度副詞 so。"
+  },
+  {
+   "word": "Schokoladenkuchen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Oma 沒有指明是奶奶還是外婆。"
+  },
+  {
+   "word": "Schreibtraining",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯把受文者和文體都堆在動詞後，分開寫出兩種練習較清楚。"
+  },
+  {
+   "word": "schriftlich",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「考試的筆試部分是九十分鐘」重複說考試，且未明說是時長。"
+  },
+  {
+   "word": "schwanger",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：im fünften Monat 表示正處於第五個月，原譯容易讀成已經滿五個月。"
+  },
+  {
+   "word": "schwarz",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "skip：修句漏譯 unserem（我們的）；改中文寫進 extra"
+  },
+  {
+   "word": "schwarze Haare",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Opa 沒有指明是爺爺還是外公。"
+  },
+  {
+   "word": "Schwedisch",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「說一口」通常只接一種口語，原譯同時接上兩種語言，搭配不順。"
+  },
+  {
+   "word": "Schweiz",
+   "path": "senses[0].examples[3]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：原句把四種國家語言說成瑞士只使用的四種語言，應說明語言的地位。"
+  },
+  {
+   "word": "Sekretär",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Anrufe beantworten 指接聽來電，原譯的「回覆」可能理解成事後回電。"
+  }
+ ],
+ "extra": [
+  {
+   "word": "Ratgeber",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Bei Computerproblemen ist mein Nachbar ein guter Ratgeber.",
+    "zh": "電腦出問題時，我的鄰居是很好的顧問。",
+    "m": 1,
+    "form": [
+     "Ratgeber"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Computerproblem",
+      "f": [
+       "Computerproblemen"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "ist"
+      ]
+     },
+     {
+      "w": "Nachbar",
+      "f": [
+       "Nachbar"
+      ]
+     },
+     {
+      "w": "gut",
+      "f": [
+       "guter"
+      ]
+     }
+    ]
+   },
+   "reason": "原句的 Ratgeber für Finanzen 是職稱，應說 Finanzberater；改成提供建議的人"
+  },
+  {
+   "word": "regeln",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Meine Schwester hat nach dem Umzug alles bei der Stadt geregelt.",
+    "zh": "搬家後，我姊姊在市政府把所有事情都辦好了。",
+    "m": 3,
+    "form": [
+     "geregelt"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Schwester",
+      "f": [
+       "Schwester"
+      ]
+     },
+     {
+      "w": "Umzug",
+      "f": [
+       "Umzug"
+      ]
+     },
+     {
+      "w": "Stadt",
+      "f": [
+       "Stadt"
+      ]
+     }
+    ]
+   },
+   "reason": "Papiere regeln 不自然，alles regeln 是常見說法"
+  },
+  {
+   "word": "Schmerz",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Wo genau haben Sie seit gestern die Schmerzen?",
+    "zh": "從昨天起，您具體是哪個部位在痛？",
+    "m": 1,
+    "form": [
+     "Schmerzen"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "genau",
+      "f": [
+       "genau"
+      ]
+     },
+     {
+      "w": "haben",
+      "f": [
+       "haben"
+      ]
+     },
+     {
+      "w": "gestern",
+      "f": [
+       "gestern"
+      ]
+     }
+    ]
+   },
+   "reason": "去掉「到底」的追問語氣，保留 genau（具體）"
+  },
+  {
+   "word": "schwarz",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Nachts ist der Himmel über unserem Dorf schwarz und voller Sterne.",
+    "zh": "夜裡，我們村子上方的天空一片漆黑，布滿星星。",
+    "m": 1,
+    "form": [
+     "schwarz"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "nachts",
+      "f": [
+       "Nachts"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "ist"
+      ]
+     },
+     {
+      "w": "Himmel",
+      "f": [
+       "Himmel"
+      ]
+     },
+     {
+      "w": "Dorf",
+      "f": [
+       "Dorf"
+      ]
+     },
+     {
+      "w": "voll",
+      "f": [
+       "voller"
+      ]
+     },
+     {
+      "w": "Stern",
+      "f": [
+       "Sterne"
+      ]
+     }
+    ]
+   },
+   "reason": "「上空的天空」重複；保留「我們」"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": []
+}
