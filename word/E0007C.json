@@ -1,0 +1,958 @@
+{
+ "p_check_id": "dc5547a29d4f460a",
+ "decisions": [
+  {
+   "word": "um",
+   "path": "senses[2].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "義項 zh 就是「（時間）到了」，note 也寫 die Zeit ist um：時間到了；改成「結束了」偏離義項譯法"
+  },
+  {
+   "word": "unser",
+   "path": "senses[0].examples[2]",
+   "type": "sense_mismatch",
+   "action": "skip",
+   "reason": "輪次檔 note 寫明也可作代名詞用（unserer），原句不違規"
+  },
+  {
+   "word": "Unterricht",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Unterricht machen mit 生硬，改用 verwenden im Unterricht 較自然"
+  },
+  {
+   "word": "Unterschrift",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "問題成立，但 B 的「可惜沒有簽名」把條件句改成事實；改寫進 extra"
+  },
+  {
+   "word": "verboten",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「可惜」移到句首較通順"
+  },
+  {
+   "word": "verheiratet",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：eigentlich 是順口帶入問題，「到底」語氣太重"
+  },
+  {
+   "word": "verkaufen",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "skip",
+   "reason": "möchten 在 A1 詞表是獨立詞條，A 整輪一致標 möchten，不算錯；「盡快」的問題成立，改寫進 extra 並保留 möchten"
+  },
+  {
+   "word": "verkaufen",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「可惜」移到句首較通順"
+  },
+  {
+   "word": "Verkäufer",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "skip",
+   "reason": "möchten 在 A1 詞表是獨立詞條，A 整輪一致標 möchten，不算錯"
+  },
+  {
+   "word": "vermieten",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "Fahrräder für Gäste vermieten 是自然的德語，語意清楚；只是換說法"
+  },
+  {
+   "word": "verstehen",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「可惜」移到句首較通順"
+  },
+  {
+   "word": "vielleicht",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯兩個「也」擠在一起，問句生硬"
+  },
+  {
+   "word": "vor",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "laut springen 的問題成立，但 B 的中文丟掉了 vor（m=4 因為）的譯法；改寫進 extra"
+  },
+  {
+   "word": "vorstellen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "問題成立，但「專為…推出」多加了強調、也漏了 ihre；改寫進 extra"
+  },
+  {
+   "word": "vorstellen",
+   "path": "senses[1].examples[2]",
+   "type": "de_grammar",
+   "action": "skip",
+   "reason": "問題成立，但 B 把 möchte 的 lemma 改成 mögen，與整輪不一致；改寫進 extra"
+  },
+  {
+   "word": "wandern",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：Seid 是完成式助動詞，不列"
+  },
+  {
+   "word": "wann",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：genau 是問確切時間，不是催問"
+  },
+  {
+   "word": "wann",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：eigentlich 不是「到底」的催問語氣"
+  },
+  {
+   "word": "warum",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：孩子的好奇問句沒有催問語氣"
+  },
+  {
+   "word": "was",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "m=2 是「某事」，「剩菜」丟掉 was 的譯法，原譯「東西」對應目標字"
+  },
+  {
+   "word": "waschen",
+   "path": "senses[1].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "sich waschen 譯「洗澡」符合義項「洗（自己的身體）」，不算錯"
+  },
+  {
+   "word": "waschen",
+   "path": "senses[1].examples[1]",
+   "type": "sense_mismatch",
+   "action": "apply",
+   "reason": "同意：本義項是第四格反身，一個義項保留一句第三格（note 的用法）即可，這句改成第四格"
+  },
+  {
+   "word": "waschen",
+   "path": "senses[1].examples[3]",
+   "type": "sense_mismatch",
+   "action": "skip",
+   "reason": "輪次檔 note 寫明身體部位用 sich（Dat）的用法；這個義項保留這一句示範，另一句已改成第四格"
+  },
+  {
+   "word": "weg sein",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「可惜」移到句首較通順"
+  },
+  {
+   "word": "weiblich",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "skip",
+   "reason": "meist 是常見的詞條寫法，不算錯"
+  },
+  {
+   "word": "Wein",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "action": "skip",
+   "reason": "möchten 在 A1 詞表是獨立詞條，A 整輪一致標 möchten，不算錯"
+  },
+  {
+   "word": "Wein",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "問題成立，但 Hang 超出 A1；改用 auf den Hügeln 寫進 extra"
+  },
+  {
+   "word": "weit",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「可惜」移到句首、「我穿起來太鬆」較自然"
+  },
+  {
+   "word": "weit",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "問題成立，但「一大片土地」丟掉 m=3 廣闊的譯法、也漏了 wir；改寫進 extra"
+  },
+  {
+   "word": "welcher",
+   "path": "senses[0].examples[3]",
+   "type": "sense_mismatch",
+   "action": "skip",
+   "reason": "輪次檔 note 寫明也作疑問代名詞用，原句不違規"
+  },
+  {
+   "word": "wenig",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯把惋惜接在水果蔬菜上，改寫較通順"
+  },
+  {
+   "word": "wenig",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「可惜」移到句首較通順"
+  },
+  {
+   "word": "werden",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "skip",
+   "reason": "möchten 在 A1 詞表是獨立詞條，A 整輪一致標 möchten，不算錯"
+  },
+  {
+   "word": "wie viel",
+   "path": "senses[0].examples[0]",
+   "type": "sense_mismatch",
+   "action": "skip",
+   "reason": "輪次檔 note 寫明也可作代名詞用，Wie viel kostet das 是最常用的句子"
+  },
+  {
+   "word": "wiederholen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「再說一遍」丟掉目標字「重複」的譯法；原譯通順"
+  },
+  {
+   "word": "willkommen",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「你在我們這裡永遠是受歡迎的」不會讀錯，只是換說法"
+  },
+  {
+   "word": "willkommen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：willkommen 是樂意接納，不是人氣高"
+  },
+  {
+   "word": "willkommen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「咖啡很受歡迎」讀成人氣，改寫切合語意"
+  },
+  {
+   "word": "willkommen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：herzlich willkommen 是主辦方歡迎參加"
+  },
+  {
+   "word": "woher",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：句首 Und 單獨顯示時像接續前文"
+  },
+  {
+   "word": "wohin",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「往哪裡放」生硬，「放在哪裡」自然"
+  },
+  {
+   "word": "wohin",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Wohnwagen 是拖車，譯成露營拖車較準確"
+  },
+  {
+   "word": "Wort",
+   "path": "senses[1].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：對大家說話用 zu uns allen"
+  },
+  {
+   "word": "zahlen",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "action": "skip",
+   "reason": "möchten 在 A1 詞表是獨立詞條，A 整輪一致標 möchten，不算錯"
+  },
+  {
+   "word": "Zeit",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「離音樂會開始」讀來像斷開"
+  },
+  {
+   "word": "zu",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Hotels 是複數"
+  },
+  {
+   "word": "zu sein",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「沒有營業」可能讀成歇業，「打烊」準確"
+  },
+  {
+   "word": "zum Beispiel",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：viele 是實詞，應列 viel"
+  },
+  {
+   "word": "zurzeit",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「可惜」移到句首較通順"
+  },
+  {
+   "word": "2-Zimmer-Wohnung",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「兩房」的問題成立，但 B 的譯法冗長；改寫進 extra"
+  },
+  {
+   "word": "2-Zimmer-Wohnung",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「兩房」的問題成立，但 B 的譯法冗長；改寫進 extra"
+  },
+  {
+   "word": "2-Zimmer-Wohnung",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「兩房」的問題成立，但 B 加了德文沒有的說明；改寫進 extra"
+  },
+  {
+   "word": "2-Zimmer-Wohnung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「兩房」的問題成立，但 B 的譯法冗長；改寫進 extra"
+  },
+  {
+   "word": "Aalsuppe",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：viele 是實詞，應列 viel"
+  },
+  {
+   "word": "Abfall",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「可惜」移到句首較通順"
+  },
+  {
+   "word": "Absage",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句的 Absage 可能是活動取消，改寫後明確是婉拒（m=2）"
+  },
+  {
+   "word": "Absage",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯把邀請當成收回覆的主體"
+  },
+  {
+   "word": "absagen",
+   "path": "senses[1].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「我可惜得婉拒你」生硬，義項本身就是婉拒邀請"
+  },
+  {
+   "word": "Abschied",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「哭了很多」不是自然的中文"
+  },
+  {
+   "word": "Abschiedsparty",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「幾乎我所有的朋友」語序不自然"
+  },
+  {
+   "word": "Abschluss",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "skip",
+   "reason": "möchten 在 A1 詞表是獨立詞條，A 整輪一致標 möchten，不算錯"
+  },
+  {
+   "word": "ach du liebe Zeit",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：habe 是完成式助動詞，不列"
+  }
+ ],
+ "extra": [
+  {
+   "word": "Unterschrift",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Ohne Unterschrift ist der Vertrag leider nicht gültig.",
+    "zh": "很遺憾，沒有簽名的話，這份合約就無效。",
+    "m": 1,
+    "form": [
+     "Unterschrift"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "sein",
+      "f": [
+       "ist"
+      ]
+     },
+     {
+      "w": "Vertrag",
+      "f": [
+       "Vertrag"
+      ]
+     },
+     {
+      "w": "leider",
+      "f": [
+       "leider"
+      ]
+     },
+     {
+      "w": "gültig",
+      "f": [
+       "gültig"
+      ]
+     }
+    ]
+   },
+   "reason": "「可惜」插在主詞與述語之間生硬；保留條件句"
+  },
+  {
+   "word": "verkaufen",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Herr Wolf möchte seine alte Wohnung bald verkaufen.",
+    "zh": "沃爾夫先生想在近期出售他的舊公寓。",
+    "m": 2,
+    "form": [
+     "verkaufen"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Herr",
+      "f": [
+       "Herr"
+      ]
+     },
+     {
+      "w": "möchten",
+      "f": [
+       "möchte"
+      ]
+     },
+     {
+      "w": "alt",
+      "f": [
+       "alte"
+      ]
+     },
+     {
+      "w": "Wohnung",
+      "f": [
+       "Wohnung"
+      ]
+     },
+     {
+      "w": "bald",
+      "f": [
+       "bald"
+      ]
+     }
+    ]
+   },
+   "reason": "bald 是不久，「盡快」急迫感太強"
+  },
+  {
+   "word": "vor",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Die Kinder lachen vor Freude und hüpfen durch den Garten.",
+    "zh": "孩子們因為開心而大笑，在花園裡蹦蹦跳跳。",
+    "m": 4,
+    "form": [
+     "vor"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Kind",
+      "f": [
+       "Kinder"
+      ]
+     },
+     {
+      "w": "lachen",
+      "f": [
+       "lachen"
+      ]
+     },
+     {
+      "w": "Freude",
+      "f": [
+       "Freude"
+      ]
+     },
+     {
+      "w": "hüpfen",
+      "f": [
+       "hüpfen"
+      ]
+     },
+     {
+      "w": "Garten",
+      "f": [
+       "Garten"
+      ]
+     }
+    ]
+   },
+   "reason": "laut springen 不自然，改 hüpfen；中文保留 vor（因為）的譯法"
+  },
+  {
+   "word": "vorstellen",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Auf der Messe stellen viele Firmen ihre neuen Produkte für Kinder vor.",
+    "zh": "在展覽會上，很多公司展示自家的兒童新產品。",
+    "m": 2,
+    "form": [
+     "stellen",
+     "vor"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Messe",
+      "f": [
+       "Messe"
+      ]
+     },
+     {
+      "w": "Firma",
+      "f": [
+       "Firmen"
+      ]
+     },
+     {
+      "w": "neu",
+      "f": [
+       "neuen"
+      ]
+     },
+     {
+      "w": "Produkt",
+      "f": [
+       "Produkte"
+      ]
+     },
+     {
+      "w": "Kind",
+      "f": [
+       "Kinder"
+      ]
+     }
+    ]
+   },
+   "reason": "「他們給兒童的新產品」容易讀成交給兒童"
+  },
+  {
+   "word": "vorstellen",
+   "path": "senses[1].examples[2]",
+   "value": {
+    "de": "Ich möchte mich vorstellen, ich bin Ihr neuer Nachbar.",
+    "zh": "請容我自我介紹，我是您的新鄰居。",
+    "m": 1,
+    "form": [
+     "vorstellen"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "möchten",
+      "f": [
+       "möchte"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "bin"
+      ]
+     },
+     {
+      "w": "neu",
+      "f": [
+       "neuer"
+      ]
+     },
+     {
+      "w": "Nachbar",
+      "f": [
+       "Nachbar"
+      ]
+     }
+    ]
+   },
+   "reason": "是非問句後接陳述句、句尾句點不一致；改陳述句，lemma 照整輪寫 möchten"
+  },
+  {
+   "word": "Wein",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Auf den Hügeln am Rhein wächst viel Wein.",
+    "zh": "萊茵河邊的山坡上長著很多葡萄藤。",
+    "m": 2,
+    "form": [
+     "Wein"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Hügel",
+      "f": [
+       "Hügeln"
+      ]
+     },
+     {
+      "w": "wachsen",
+      "f": [
+       "wächst"
+      ]
+     },
+     {
+      "w": "viel",
+      "f": [
+       "viel"
+      ]
+     }
+    ]
+   },
+   "reason": "an den Hügeln 搭配不自然，auf den Hügeln 自然且不用超出 A1 的 Hang"
+  },
+  {
+   "word": "weit",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Vom Turm sehen wir das weite Land und die kleinen Dörfer.",
+    "zh": "從塔上，我們看到廣闊的大地和小村莊。",
+    "m": 3,
+    "form": [
+     "weite"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Turm",
+      "f": [
+       "Turm"
+      ]
+     },
+     {
+      "w": "sehen",
+      "f": [
+       "sehen"
+      ]
+     },
+     {
+      "w": "Land",
+      "f": [
+       "Land"
+      ]
+     },
+     {
+      "w": "klein",
+      "f": [
+       "kleinen"
+      ]
+     },
+     {
+      "w": "Dorf",
+      "f": [
+       "Dörfer"
+      ]
+     }
+    ]
+   },
+   "reason": "「田野」把 Land 限縮成田地；保留「廣闊的」與「我們」"
+  },
+  {
+   "word": "2-Zimmer-Wohnung",
+   "path": "senses[0].examples[0]",
+   "value": {
+    "de": "Wir suchen eine 2-Zimmer-Wohnung.",
+    "zh": "我們在找一間有兩間主要居室的公寓。",
+    "m": 1,
+    "form": [
+     "2-Zimmer-Wohnung"
+    ],
+    "len": "短",
+    "lemmas": [
+     {
+      "w": "suchen",
+      "f": [
+       "suchen"
+      ]
+     }
+    ]
+   },
+   "reason": "台灣的「兩房」指兩間臥室，照義項譯成兩間主要居室"
+  },
+  {
+   "word": "2-Zimmer-Wohnung",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Die 2-Zimmer-Wohnung hat auch einen kleinen Balkon.",
+    "zh": "這間公寓有兩間主要居室，也有一個小陽台。",
+    "m": 1,
+    "form": [
+     "2-Zimmer-Wohnung"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "haben",
+      "f": [
+       "hat"
+      ]
+     },
+     {
+      "w": "auch",
+      "f": [
+       "auch"
+      ]
+     },
+     {
+      "w": "klein",
+      "f": [
+       "kleinen"
+      ]
+     },
+     {
+      "w": "Balkon",
+      "f": [
+       "Balkon"
+      ]
+     }
+    ]
+   },
+   "reason": "台灣的「兩房」指兩間臥室，照義項譯成兩間主要居室"
+  },
+  {
+   "word": "2-Zimmer-Wohnung",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Für uns zwei ist eine 2-Zimmer-Wohnung genug.",
+    "zh": "對我們兩個人來說，有兩間主要居室的公寓就夠了。",
+    "m": 1,
+    "form": [
+     "2-Zimmer-Wohnung"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "sein",
+      "f": [
+       "ist"
+      ]
+     },
+     {
+      "w": "genug",
+      "f": [
+       "genug"
+      ]
+     }
+    ]
+   },
+   "reason": "台灣的「兩房」指兩間臥室，照義項譯成兩間主要居室"
+  },
+  {
+   "word": "2-Zimmer-Wohnung",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Meine Kollegin vermietet ab Mai ihre 2-Zimmer-Wohnung in der Innenstadt.",
+    "zh": "我同事五月起要出租她在市中心的公寓，有兩間主要居室。",
+    "m": 1,
+    "form": [
+     "2-Zimmer-Wohnung"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Kollegin",
+      "f": [
+       "Kollegin"
+      ]
+     },
+     {
+      "w": "vermieten",
+      "f": [
+       "vermietet"
+      ]
+     },
+     {
+      "w": "Mai",
+      "f": [
+       "Mai"
+      ]
+     },
+     {
+      "w": "Innenstadt",
+      "f": [
+       "Innenstadt"
+      ]
+     }
+    ]
+   },
+   "reason": "台灣的「兩房」指兩間臥室，照義項譯成兩間主要居室"
+  },
+  {
+   "word": "Wetter",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Das Wetter soll morgen leider schlecht werden.",
+    "zh": "可惜聽說明天天氣會變差。",
+    "m": 1,
+    "form": [
+     "Wetter"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "sollen",
+      "f": [
+       "soll"
+      ]
+     },
+     {
+      "w": "morgen",
+      "f": [
+       "morgen"
+      ]
+     },
+     {
+      "w": "leider",
+      "f": [
+       "leider"
+      ]
+     },
+     {
+      "w": "schlecht",
+      "f": [
+       "schlecht"
+      ]
+     },
+     {
+      "w": "werden",
+      "f": [
+       "werden"
+      ]
+     }
+    ]
+   },
+   "reason": "B 漏看：「天氣可惜會變差」把惋惜插在主詞與述語之間"
+  },
+  {
+   "word": "welcher",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "In welchem Stock wohnt deine Freundin eigentlich?",
+    "zh": "對了，你女朋友住在哪一層樓？",
+    "m": 1,
+    "form": [
+     "welchem"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Stock",
+      "f": [
+       "Stock"
+      ]
+     },
+     {
+      "w": "wohnen",
+      "f": [
+       "wohnt"
+      ]
+     },
+     {
+      "w": "Freundin",
+      "f": [
+       "Freundin"
+      ]
+     },
+     {
+      "w": "eigentlich",
+      "f": [
+       "eigentlich"
+      ]
+     }
+    ]
+   },
+   "reason": "B 漏看：eigentlich 是順口帶入問題，「到底」語氣太重（同 B 對 wann、warum 的修正）"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": []
+}
