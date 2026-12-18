@@ -1,0 +1,698 @@
+{
+ "p_check_id": "df13f2fe9c75f6bf",
+ "decisions": [
+  {
+   "word": "selbst",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "問題成立但 B 用「連…也」對應 m=2，改寫在 extra 保留「甚至」"
+  },
+  {
+   "word": "seltsam",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "A 的語序已自然，B 只是換寫法"
+  },
+  {
+   "word": "senkrecht",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「拿直」失去「垂直」的譯法；A 的譯文通順"
+  },
+  {
+   "word": "Sessel",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Opa 沒有指明是爺爺還是外公。"
+  },
+  {
+   "word": "Singer-Songwriter",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列用來引入問題的副詞 eigentlich。"
+  },
+  {
+   "word": "Situation",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「情況很困難」直接套用 schwierig，搭配不自然。"
+  },
+  {
+   "word": "Slowakisch",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Großmutter 沒有指明是奶奶還是外婆。"
+  },
+  {
+   "word": "Smalltalk",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「咖啡休息時間」直接照搬複合字結構，中文難以一眼看出是休息的時段。"
+  },
+  {
+   "word": "Sonderangebot",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「特價優惠中」重複表達折扣。"
+  },
+  {
+   "word": "sonnig",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：形容人的開朗性情時，sonnig 自然地搭配 Gemüt。"
+  },
+  {
+   "word": "Sonntag",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：meine Oma 是說話者的祖母，沒有指明是奶奶還是外婆。"
+  },
+  {
+   "word": "Spalte",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "A 的德文自然、中文校慶清楚；B 的中文修飾語堆疊"
+  },
+  {
+   "word": "Spaß",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的中文改成「喜歡」，失去義項「樂趣」的譯法"
+  },
+  {
+   "word": "Spaß",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "問題成立但「為了好玩」失去「玩笑」的譯法，改寫在 extra"
+  },
+  {
+   "word": "spazieren gehen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "問題成立但「和狗」不自然，改寫在 extra 用「帶狗」"
+  },
+  {
+   "word": "Spielplatz",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：描述人在遊樂場裡，德國標準語自然用 auf dem Spielplatz，am 也可能只表示在旁邊。"
+  },
+  {
+   "word": "Sprachkenntnisse",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的中文改成「懂哪些語言」，失去「語言能力」的譯法"
+  },
+  {
+   "word": "Sprachkenntnisse",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句單獨顯示時沒有交代履歷的哪一頁，改用具體頁碼。"
+  },
+  {
+   "word": "springen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「曾經」與「過」都表示過去的經驗，同時使用累贅。"
+  },
+  {
+   "word": "spülen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「放在冷水下」像在描述蔬菜靜置的位置，原文是用水沖洗。"
+  },
+  {
+   "word": "Spülmaschine",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯「這些玻璃杯不放進」像少了執行動作的人，改成自然指示可保留用途。"
+  },
+  {
+   "word": "Stadtteil-Bibliothek",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：以與格 den Kindern 明確指定故事的聽眾，避免 für Kinder 被讀成故事的類型。"
+  },
+  {
+   "word": "Stadtviertel",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：eigentlich 在此是用來引出問題的語氣，原譯用「到底」過強，也漏列了 eigentlich。"
+  },
+  {
+   "word": "Stall",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Kühe 在這句只指出母牛，沒有說是乳牛。"
+  },
+  {
+   "word": "Stapel",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "B 的中文用「一疊」，與 m=2「一堆」不符；A 的 dort 在命令句中可理解"
+  },
+  {
+   "word": "Starbrille",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Opa 沒有指明是爺爺還是外公，gut lesen 是指能順利閱讀。"
+  },
+  {
+   "word": "Stichpunkt",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「最重要的條列的重點」堆疊多個修飾語，改成條列的動作即可。"
+  },
+  {
+   "word": "stimmen",
+   "path": "senses[2].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「把小提琴調音」搭配不自然，用「替琴調音」能說清楚調整的對象。"
+  },
+  {
+   "word": "Straßenverkehr",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的中文去掉了「道路交通」的譯法；A 可接受"
+  },
+  {
+   "word": "Straßenverkehr",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「道路交通最重要的規則」讓重要的修飾關係不夠清楚。"
+  },
+  {
+   "word": "Strumpf",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Oma 沒有指明是奶奶還是外婆。"
+  },
+  {
+   "word": "Strumpf",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「一隻大紅色的長襪」把表示大小的 groß 誤讀成色名「大紅色」。"
+  },
+  {
+   "word": "Studienplatz",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：eine Antwort zu seinem Studienplatz 聽起來像名額已分配，改用正式通知表達等待結果。"
+  },
+  {
+   "word": "Sturm",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "A 的德文可接受，B 的「那晚」不如「夜裡」貼近 nachts"
+  },
+  {
+   "word": "Super-Badestrand",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：把宣傳內容改成可直接看到的照片，可用單一主句呈現。"
+  },
+  {
+   "word": "supergünstig",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「趟」量航班而非機票，應交代是哪一趟航班的票。"
+  },
+  {
+   "word": "Superstar",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：möchte 是 mögen 的第二虛擬式，原形欄應填 mögen。"
+  },
+  {
+   "word": "Suppe",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「再來第二碗」不自然，第二碗可用「再喝一碗」表達，並把 möchte 的原形改為 mögen。"
+  },
+  {
+   "word": "süß",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Kleid 在這句特指洋裝，原譯只寫泛稱「衣服」。"
+  },
+  {
+   "word": "Szene",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "A 的 Berliner Szene 自然清楚，B 的 in der Szene 更籠統"
+  },
+  {
+   "word": "Tabelle",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「排在排名表的最上面」逐字對照，榜首可直接表示第一名。"
+  },
+  {
+   "word": "Tablette",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的中文丟掉目標字譯法「藥片」，改寫在 extra"
+  },
+  {
+   "word": "Tafel",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「前面的黑板這裡」把兩種位置說法疊在一起。"
+  },
+  {
+   "word": "Tafel",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「兩整片蛋糕要用的巧克力」容易把量詞誤接到蛋糕。"
+  },
+  {
+   "word": "Tag",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Opa 沒有指明是爺爺還是外公。"
+  },
+  {
+   "word": "Tagesablauf",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「每日作息從每天早上」重複表達每日頻率。"
+  },
+  {
+   "word": "Tante",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Schwester 沒有交代伊娃和爸爸誰年紀較大。"
+  },
+  {
+   "word": "Tante",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Onkel 不能單獨判斷是爸爸的弟弟，補上親屬關係才能確立嬸嬸的義項。"
+  },
+  {
+   "word": "Tante",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Mamas Bruder 沒有交代舅舅和媽媽誰年紀較大。"
+  },
+  {
+   "word": "Tanzkurs",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「騷莎的舞蹈課」把舞種和課程拆開後搭配生硬。"
+  },
+  {
+   "word": "Techniker",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Techniker für das Internet 太籠統，交代網路故障能說明聯絡技術人員的原因。"
+  },
+  {
+   "word": "Telefonat",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "B 的中文丟掉「通話」與 unserer，改寫在 extra"
+  },
+  {
+   "word": "Telefonat",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的中文丟掉「通話」，改寫在 extra"
+  },
+  {
+   "word": "Telefongespräch",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的中文丟掉「電話交談」，改寫在 extra"
+  }
+ ],
+ "extra": [
+  {
+   "word": "selbst",
+   "path": "senses[1].examples[3]",
+   "value": {
+    "de": "Im Winter fährt mein Opa jeden Tag Rad, selbst bei Schnee.",
+    "zh": "冬天我祖父每天都騎腳踏車，甚至有雪的時候也騎。",
+    "m": 1,
+    "form": [
+     "selbst"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Winter",
+      "f": [
+       "Winter"
+      ]
+     },
+     {
+      "w": "fahren",
+      "f": [
+       "fährt"
+      ]
+     },
+     {
+      "w": "Opa",
+      "f": [
+       "Opa"
+      ]
+     },
+     {
+      "w": "Tag",
+      "f": [
+       "Tag"
+      ]
+     },
+     {
+      "w": "Rad",
+      "f": [
+       "Rad"
+      ]
+     },
+     {
+      "w": "Schnee",
+      "f": [
+       "Schnee"
+      ]
+     }
+    ]
+   },
+   "reason": "修正 B 指出的問題並保留義項譯法"
+  },
+  {
+   "word": "Spaß",
+   "path": "senses[1].examples[3]",
+   "value": {
+    "de": "Zum Spaß tragen wir heute im Büro alle bunte Hüte.",
+    "zh": "為了開玩笑，我們今天在辦公室都戴彩色的帽子。",
+    "m": 1,
+    "form": [
+     "Spaß"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "tragen",
+      "f": [
+       "tragen"
+      ]
+     },
+     {
+      "w": "heute",
+      "f": [
+       "heute"
+      ]
+     },
+     {
+      "w": "Büro",
+      "f": [
+       "Büro"
+      ]
+     },
+     {
+      "w": "bunt",
+      "f": [
+       "bunte"
+      ]
+     },
+     {
+      "w": "Hut",
+      "f": [
+       "Hüte"
+      ]
+     }
+    ]
+   },
+   "reason": "修正 B 指出的問題並保留義項譯法"
+  },
+  {
+   "word": "spazieren gehen",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Mein Opa geht jeden Morgen mit dem Hund im Park spazieren.",
+    "zh": "我祖父每天早上都帶狗在公園裡散步。",
+    "m": 1,
+    "form": [
+     "geht",
+     "spazieren"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Opa",
+      "f": [
+       "Opa"
+      ]
+     },
+     {
+      "w": "Morgen",
+      "f": [
+       "Morgen"
+      ]
+     },
+     {
+      "w": "Hund",
+      "f": [
+       "Hund"
+      ]
+     },
+     {
+      "w": "Park",
+      "f": [
+       "Park"
+      ]
+     }
+    ]
+   },
+   "reason": "修正 B 指出的問題並保留義項譯法"
+  },
+  {
+   "word": "Tablette",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Der Arzt gibt mir für die nächsten Tage starke Tabletten gegen Fieber.",
+    "zh": "醫生給了我強效的退燒藥片，供接下來幾天服用。",
+    "m": 1,
+    "form": [
+     "Tabletten"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Arzt",
+      "f": [
+       "Arzt"
+      ]
+     },
+     {
+      "w": "geben",
+      "f": [
+       "gibt"
+      ]
+     },
+     {
+      "w": "nächst",
+      "f": [
+       "nächsten"
+      ]
+     },
+     {
+      "w": "Tag",
+      "f": [
+       "Tage"
+      ]
+     },
+     {
+      "w": "stark",
+      "f": [
+       "starke"
+      ]
+     },
+     {
+      "w": "Fieber",
+      "f": [
+       "Fieber"
+      ]
+     }
+    ]
+   },
+   "reason": "修正 B 指出的問題並保留義項譯法"
+  },
+  {
+   "word": "Telefonat",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Ich habe gleich ein wichtiges Telefonat mit unserer Chefin.",
+    "zh": "我等一下要和我們主管進行一次重要的通話。",
+    "m": 1,
+    "form": [
+     "Telefonat"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "haben",
+      "f": [
+       "habe"
+      ]
+     },
+     {
+      "w": "gleich",
+      "f": [
+       "gleich"
+      ]
+     },
+     {
+      "w": "wichtig",
+      "f": [
+       "wichtiges"
+      ]
+     },
+     {
+      "w": "Chefin",
+      "f": [
+       "Chefin"
+      ]
+     }
+    ]
+   },
+   "reason": "修正 B 指出的問題並保留義項譯法"
+  },
+  {
+   "word": "Telefonat",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Für Telefonate ins Ausland zahlt man mit diesem Vertrag keine Extrakosten.",
+    "zh": "用這個方案，國際通話不用另外付費。",
+    "m": 1,
+    "form": [
+     "Telefonate"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Ausland",
+      "f": [
+       "Ausland"
+      ]
+     },
+     {
+      "w": "zahlen",
+      "f": [
+       "zahlt"
+      ]
+     },
+     {
+      "w": "Vertrag",
+      "f": [
+       "Vertrag"
+      ]
+     },
+     {
+      "w": "Extrakosten",
+      "f": [
+       "Extrakosten"
+      ]
+     }
+    ]
+   },
+   "reason": "修正 B 指出的問題並保留義項譯法"
+  },
+  {
+   "word": "Telefongespräch",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Ich hatte heute ein langes Telefongespräch mit Oma.",
+    "zh": "我今天跟祖母電話交談了很久。",
+    "m": 1,
+    "form": [
+     "Telefongespräch"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "haben",
+      "f": [
+       "hatte"
+      ]
+     },
+     {
+      "w": "heute",
+      "f": [
+       "heute"
+      ]
+     },
+     {
+      "w": "lang",
+      "f": [
+       "langes"
+      ]
+     },
+     {
+      "w": "Oma",
+      "f": [
+       "Oma"
+      ]
+     }
+    ]
+   },
+   "reason": "修正 B 指出的問題並保留義項譯法"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": []
+}
