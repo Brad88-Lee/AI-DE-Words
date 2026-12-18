@@ -1,0 +1,976 @@
+{
+ "p_check_id": "1a72696017aefded",
+ "decisions": [
+  {
+   "word": "Kursleiter",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 langsam 的程度副詞 sehr。"
+  },
+  {
+   "word": "Kursleiter",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列表示「已經」的副詞 schon。"
+  },
+  {
+   "word": "Kursteilnehmer",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 gut 的程度副詞 sehr。"
+  },
+  {
+   "word": "kurze Haare",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 praktisch 的程度副詞 sehr。"
+  },
+  {
+   "word": "kurze Haare",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 große 的程度副詞 sehr。"
+  },
+  {
+   "word": "Landschaft",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 bunt 的程度副詞 sehr。"
+  },
+  {
+   "word": "lange Haare",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「男人是長髮」把髮型寫成身分判斷。"
+  },
+  {
+   "word": "Laptop",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：alles 指所有寫下來的內容，原譯的「都」容易被讀成每個人都用。"
+  },
+  {
+   "word": "Laune",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 schlechte 的程度副詞 so。"
+  },
+  {
+   "word": "Leberknödelsuppe",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "改以 extra：補列 auch，但保留「奶奶」：Oma 在台灣口語通常譯奶奶，改成祖母一樣偏指父系，沒有更準"
+  },
+  {
+   "word": "leer",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 leer 的程度副詞 so。"
+  },
+  {
+   "word": "leer",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 ruhig 的程度副詞 sehr。"
+  },
+  {
+   "word": "leidtun",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 leidtun 的程度副詞 sehr。"
+  },
+  {
+   "word": "leidtun",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "A 原句文法自然，是常見的事後致歉說法，沒有錯誤；B 改寫只是換句"
+  },
+  {
+   "word": "Leuchtturm",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "A 原句 weit über das Meer sehen 自然，中文也通順，不需改寫"
+  },
+  {
+   "word": "Liebe",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「真正的愛情」可接受，且保留 zh 第 2 義「愛情」；B 的「戀情」與義項譯法不一致"
+  },
+  {
+   "word": "Lieblings-Kleidungsstück",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "A 中文已忠實通順，B 只是換說法"
+  },
+  {
+   "word": "Lieblingsband",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "A 中文一次讀得懂；B 的「是我最喜歡的樂團要演出」反而不順"
+  },
+  {
+   "word": "Lieblingsbuch",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列表示時間的副詞 schon。"
+  },
+  {
+   "word": "Lieblingsbuch",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：früher als Kind 重複交代時間，原問法也不如直接問哪一本書自然。"
+  },
+  {
+   "word": "Lieblingsessen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：eigentlich 在此自然帶出問題，「到底」加重了追問語氣。"
+  },
+  {
+   "word": "Lieblingsfest",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "A 原句文法正確、自然，沒有錯誤可指"
+  },
+  {
+   "word": "Lieblingskomponist",
+   "path": "senses[0].examples[0]",
+   "type": "content",
+   "action": "skip",
+   "reason": "問題成立（真實人物），但 B 的句子讓作曲家「演出」不自然；改寫進 extra"
+  },
+  {
+   "word": "Lieblingskomponist",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：eigentlich 是自然引入提問的語氣，原譯「到底」加上了追問意味。"
+  },
+  {
+   "word": "Lieblingskomponist",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：把 im Radio 前移，清楚交代音樂是透過廣播收聽。"
+  },
+  {
+   "word": "Lieblingstageszeit",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列表示「也」的副詞 auch。"
+  },
+  {
+   "word": "Lieblingswetter",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：eigentlich 在此自然帶出問題，原譯的「到底」加重追問語氣。"
+  },
+  {
+   "word": "lila",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "Oma 在台灣口語通常譯奶奶，祖母同樣偏指父系，沒有更準"
+  },
+  {
+   "word": "Liste",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列表示「還」的副詞 noch。"
+  },
+  {
+   "word": "Locke",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "Oma 在台灣口語通常譯奶奶，祖母同樣偏指父系，沒有更準"
+  },
+  {
+   "word": "lokal",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：lokale 和 aus der Region 重複表達菜餚來自當地。"
+  },
+  {
+   "word": "Lügengeschichte",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：eine Lügengeschichte 指一套編造的說詞，此處應保留原文的單數。"
+  },
+  {
+   "word": "Lügengeschichte",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「編造故事」直接接在量詞後面，容易被誤讀為動作。"
+  },
+  {
+   "word": "Lust",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列表示「再」的副詞 noch。"
+  },
+  {
+   "word": "Lust",
+   "path": "senses[1].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "B 的修句中文「特別想吃甜食」沒有表達義項「慾望」，較接近第 0 義；A 原句可接受"
+  },
+  {
+   "word": "Lust",
+   "path": "senses[1].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "問題成立（Lust nach Geld 不道地），但 B 的中文用「渴望」不是義項「慾望」；改寫進 extra"
+  },
+  {
+   "word": "Lust",
+   "path": "senses[1].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "B 的修句是 Lust auf … haben（第 0 義「想要」），中文也沒有「慾望」；A 原句可接受"
+  },
+  {
+   "word": "Luxus-Disco",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 schön 的程度副詞 so。"
+  },
+  {
+   "word": "Mail",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 kurz 的程度副詞 sehr。"
+  },
+  {
+   "word": "Mal",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列表示「也」的副詞 auch。"
+  },
+  {
+   "word": "Mal",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列表示「已經」的副詞 schon。"
+  },
+  {
+   "word": "mal",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "問題成立（漏譯搭飛機），但 B 漏掉 gern 的「很」；改寫進 extra"
+  },
+  {
+   "word": "malen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「一幅她的貓的畫」接連堆了兩個「的」，直接說出畫的是什麼更清楚。"
+  },
+  {
+   "word": "Mama",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列表示「已經」的副詞 schon。"
+  },
+  {
+   "word": "manchmal",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 laut 的程度副詞 sehr。"
+  },
+  {
+   "word": "Marke",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 bekannt 的程度副詞 sehr。"
+  },
+  {
+   "word": "Marke",
+   "path": "senses[1].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句單獨看時看不出 Marke 指郵票，補上寄信情境可確定義項。"
+  },
+  {
+   "word": "Marke",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯把明信片的目的地和用途一層層接在「郵票」前面，讓「一張」的指涉不清。"
+  },
+  {
+   "word": "markieren",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Termine 不限於約會，也包括其他約定時間的行程。"
+  },
+  {
+   "word": "markieren",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "mit Rot markieren 是自然說法，沒有錯誤"
+  },
+  {
+   "word": "Markt",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 schnell 的程度副詞 sehr。"
+  },
+  {
+   "word": "März",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列表示「還」的時間副詞 noch。"
+  },
+  {
+   "word": "maskulin",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Wochentage 指一週中各天的名稱，「所有的星期」容易被理解為每一週。"
+  },
+  {
+   "word": "maskulin",
+   "path": "senses[0].examples[3]",
+   "type": "content",
+   "action": "skip",
+   "reason": "原句是一般性陳述，沒有錯；不需限定為我們的字典"
+  },
+  {
+   "word": "maskulin",
+   "path": "senses[1].examples[0]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 maskulin 的程度副詞 sehr。"
+  },
+  {
+   "word": "maskulin",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的「太陽剛」和義項譯法「有男子氣概」不一致；A 可接受"
+  },
+  {
+   "word": "Maus",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "A 中文可懂且忠實；B 改了主語"
+  },
+  {
+   "word": "Mazedonien",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "nach Mazedonien an den See 是自然的德語說法，沒有錯"
+  },
+  {
+   "word": "Mechatroniker",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Werkstatt 不是動作的一部分，原譯「正在修車廠」讀起來像正在修理廠房。"
+  },
+  {
+   "word": "Medikament",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「把你的藥物吃了」在日常口語裡把服藥說得過度生硬。"
+  },
+  {
+   "word": "mehr als",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列表示「已經」的副詞 schon。"
+  },
+  {
+   "word": "meinen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：genau 詢問確切含義，原譯的「到底」帶有追問語氣。"
+  },
+  {
+   "word": "melden",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "問題成立（中文把室友變成主語），但 B 把 Bürgeramt 譯成市民服務中心不合台灣用語；改寫進 extra"
+  },
+  {
+   "word": "melden",
+   "path": "senses[1].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列表示「還」的副詞 noch。"
+  },
+  {
+   "word": "melden",
+   "path": "senses[1].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 oft 的程度副詞 sehr。"
+  },
+  {
+   "word": "melden",
+   "path": "senses[1].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列表示「已經」的副詞 schon。"
+  },
+  {
+   "word": "Menge",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "問題成立（Menge der Gäste 不道地），但 B 的中文「份量」不是義項「數量」；改寫進 extra"
+  },
+  {
+   "word": "Metall",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 heiß 的程度副詞 sehr。"
+  },
+  {
+   "word": "Metall",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Kontrolle 是安檢程序，應指明發出聲音的是掃描器。"
+  },
+  {
+   "word": "Mexiko",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 groß 的程度副詞 sehr。"
+  },
+  {
+   "word": "Mexiko",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Tacos 是塔可餅，「墨西哥捲餅」容易被理解為 Burritos，並補列 auch。"
+  },
+  {
+   "word": "Mexiko",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 gut 的程度副詞 sehr。"
+  },
+  {
+   "word": "mich",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "Oma 在台灣口語通常譯奶奶，祖母同樣偏指父系，沒有更準"
+  },
+  {
+   "word": "Milchkaffee",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列表示「也」的副詞 auch。"
+  },
+  {
+   "word": "Milchkaffee",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列限制價格的副詞 nur。"
+  },
+  {
+   "word": "mindestens",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列表示「已經」的副詞 schon。"
+  },
+  {
+   "word": "Mini-Projekt",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「是做什麼主題」把兩種問法接在一起，難以一次讀懂。"
+  },
+  {
+   "word": "mir",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「買一台新腳踏車給我自己」把自然的反身用法逐字拆開。"
+  },
+  {
+   "word": "mir",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「安排一個在家的舒適夜晚」搭配生硬，反身語意可用「好好享受」表達。"
+  },
+  {
+   "word": "mischen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "A 中文忠實通順，B 只是換說法"
+  },
+  {
+   "word": "Mist",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列 schon wieder 裡表示「已然再度」的副詞 schon。"
+  },
+  {
+   "word": "Mist",
+   "path": "senses[1].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列限制談話內容的副詞 nur。"
+  },
+  {
+   "word": "Mitbewohner",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列表示「已經」的副詞 schon。"
+  },
+  {
+   "word": "Mittag",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列表示「已經」的副詞 schon。"
+  },
+  {
+   "word": "Mittag",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 heiß 的程度副詞 sehr。"
+  },
+  {
+   "word": "Mittagspause",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列限制午休長度的副詞 nur。"
+  },
+  {
+   "word": "Mittagspause",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "問題成立（中文容易讀錯），但 B 的「中午休息」沒有用義項譯法「午休」；改寫進 extra"
+  },
+  {
+   "word": "mitten",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「正在半夜的時候」把表示半夜的時間語說得累贅。"
+  },
+  {
+   "word": "Mittwochabend",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列表示「已經」的副詞 schon。"
+  },
+  {
+   "word": "Möbelhaus",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「排隊的隊伍」重複描述人們排成一列。"
+  },
+  {
+   "word": "möbliert",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列表示「已經」和「仍然」的時間副詞 schon 與 noch。"
+  },
+  {
+   "word": "möbliert",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Auslandssemester 指在國外修讀一學期，原文沒有說是交換計畫。"
+  },
+  {
+   "word": "modern",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 modern 的程度副詞 sehr。"
+  },
+  {
+   "word": "modern",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "Oma 在台灣口語通常譯奶奶，祖母同樣偏指父系，沒有更準"
+  },
+  {
+   "word": "modern",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 modern 的程度副詞 sehr。"
+  },
+  {
+   "word": "modisch",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 modisch 的程度副詞 sehr。"
+  },
+  {
+   "word": "Möglichkeit",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「有快速解決這個問題的可能性」照搬名詞結構，掩蓋了在問有沒有辦法的意思。"
+  },
+  {
+   "word": "Monat",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "A 是常見的問句，不會造成誤解；B 改寫較繞"
+  },
+  {
+   "word": "Motorrad fahren",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：durch ganz Italien 指行程穿過義大利，不必然是繞行一圈。"
+  }
+ ],
+ "extra": [
+  {
+   "word": "Leberknödelsuppe",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Kocht deine Oma am Sonntag auch Leberknödelsuppe?",
+    "zh": "你奶奶星期天也煮肝丸子湯嗎？",
+    "m": 1,
+    "form": [
+     "Leberknödelsuppe"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "kochen",
+      "f": [
+       "Kocht"
+      ]
+     },
+     {
+      "w": "Oma",
+      "f": [
+       "Oma"
+      ]
+     },
+     {
+      "w": "Sonntag",
+      "f": [
+       "Sonntag"
+      ]
+     },
+     {
+      "w": "auch",
+      "f": [
+       "auch"
+      ]
+     }
+    ]
+   },
+   "reason": "補列副詞 auch，中文保留奶奶"
+  },
+  {
+   "word": "Lieblingskomponist",
+   "path": "senses[0].examples[0]",
+   "value": {
+    "de": "Mein Lieblingskomponist schreibt Filmmusik.",
+    "zh": "我最喜歡的作曲家寫電影配樂。",
+    "m": 1,
+    "form": [
+     "Lieblingskomponist"
+    ],
+    "len": "短",
+    "lemmas": [
+     {
+      "w": "schreiben",
+      "f": [
+       "schreibt"
+      ]
+     },
+     {
+      "w": "Filmmusik",
+      "f": [
+       "Filmmusik"
+      ]
+     }
+    ]
+   },
+   "reason": "原句用真實人物莫札特；改成不提人名的短句"
+  },
+  {
+   "word": "Lust",
+   "path": "senses[1].examples[2]",
+   "value": {
+    "de": "Die Lust auf Zucker ist manchmal sehr stark.",
+    "zh": "對糖的慾望有時候很強烈。",
+    "m": 1,
+    "form": [
+     "Lust"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Zucker",
+      "f": [
+       "Zucker"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "ist"
+      ]
+     },
+     {
+      "w": "manchmal",
+      "f": [
+       "manchmal"
+      ]
+     },
+     {
+      "w": "sehr",
+      "f": [
+       "sehr"
+      ]
+     },
+     {
+      "w": "stark",
+      "f": [
+       "stark"
+      ]
+     }
+    ]
+   },
+   "reason": "Lust nach Geld 不道地；改用 Lust auf，中文保留義項「慾望」"
+  },
+  {
+   "word": "mal",
+   "path": "senses[1].examples[1]",
+   "value": {
+    "de": "Ich möchte gern mal nach Japan fliegen.",
+    "zh": "我很想搭飛機去一次日本。",
+    "m": 1,
+    "form": [
+     "mal"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "mögen",
+      "f": [
+       "möchte"
+      ]
+     },
+     {
+      "w": "gern",
+      "f": [
+       "gern"
+      ]
+     },
+     {
+      "w": "fliegen",
+      "f": [
+       "fliegen"
+      ]
+     }
+    ]
+   },
+   "reason": "補譯 fliegen（搭飛機），保留 gern 的「很想」"
+  },
+  {
+   "word": "melden",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Neue Mitbewohner muss man beim Bürgeramt melden.",
+    "zh": "必須到戶政事務所為新室友登記。",
+    "m": 3,
+    "form": [
+     "melden"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "neu",
+      "f": [
+       "Neue"
+      ]
+     },
+     {
+      "w": "Mitbewohner",
+      "f": [
+       "Mitbewohner"
+      ]
+     },
+     {
+      "w": "müssen",
+      "f": [
+       "muss"
+      ]
+     },
+     {
+      "w": "Bürgeramt",
+      "f": [
+       "Bürgeramt"
+      ]
+     }
+    ]
+   },
+   "reason": "man 泛指辦理的人，室友是被登記的對象；保留台灣用語戶政事務所"
+  },
+  {
+   "word": "Menge",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Die Menge der Pakete ist vor Weihnachten sehr groß.",
+    "zh": "聖誕節前包裹的數量非常多。",
+    "m": 1,
+    "form": [
+     "Menge"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Paket",
+      "f": [
+       "Pakete"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "ist"
+      ]
+     },
+     {
+      "w": "Weihnachten",
+      "f": [
+       "Weihnachten"
+      ]
+     },
+     {
+      "w": "sehr",
+      "f": [
+       "sehr"
+      ]
+     },
+     {
+      "w": "groß",
+      "f": [
+       "groß"
+      ]
+     }
+    ]
+   },
+   "reason": "Menge der Gäste 不道地；改成自然的 Menge der Pakete，中文用義項「數量」"
+  },
+  {
+   "word": "Mittagspause",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Das Büro ist in der Mittagspause von zwölf bis eins geschlossen.",
+    "zh": "午休時，辦公室從十二點到一點不開放。",
+    "m": 1,
+    "form": [
+     "Mittagspause"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Büro",
+      "f": [
+       "Büro"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "ist"
+      ]
+     },
+     {
+      "w": "geschlossen",
+      "f": [
+       "geschlossen"
+      ]
+     }
+    ]
+   },
+   "reason": "原譯會讀成午休時間本身不開放；拆開並保留「午休」"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": [
+  {
+   "id": "w001",
+   "view": "accept",
+   "reason": "als 是目標詞條 mehr als 本身的一部分（比較用法），不是連接詞，句子仍是單一主句"
+  }
+ ]
+}
