@@ -1,0 +1,553 @@
+{
+ "p_check_id": "e073bb847902d09e",
+ "decisions": [
+  {
+   "word": "Müll",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句容易讓人以為垃圾只有紙和塑膠兩類。"
+  },
+  {
+   "word": "Musik hören",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "immer gern 是自然的德語，原句沒有錯誤，不必改"
+  },
+  {
+   "word": "Musikinstrument",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：möchte 是 mögen 的第二虛擬式，原形欄應填 mögen。"
+  },
+  {
+   "word": "Musikproduktion",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「做音樂製作」重複表達製作的動作。"
+  },
+  {
+   "word": "Mütze",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Mütze 可以指不同材質的帽子，補上羊毛才能讓毛帽義項清楚。"
+  },
+  {
+   "word": "nachsprechen",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "zur Kontrolle nachsprechen 複述地址確認是可以的用法，原句沒有錯"
+  },
+  {
+   "word": "nämlich",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "同意原句缺上下文，但 Ich fehle 單用不自然；skip，改寫進 extra"
+  },
+  {
+   "word": "Nase",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "同意原句有歧義，但 Die Nase vom Baby 口語且生硬；skip，改寫進 extra"
+  },
+  {
+   "word": "Naturmedizin",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Oma 沒有指明是奶奶還是外婆。"
+  },
+  {
+   "word": "Nebenkosten",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：heizen wir viel 強調用暖氣的量，沒有指開暖氣的次數。"
+  },
+  {
+   "word": "neblig",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 neblig 的程度副詞 so。"
+  },
+  {
+   "word": "negativ",
+   "path": "senses[1].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句不算錯；修句的 Auf dem Thermometer sind die Werte 生硬"
+  },
+  {
+   "word": "negativ",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "同意改成負數，但修句漏掉主詞「我們」；skip，改寫進 extra"
+  },
+  {
+   "word": "nerven",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「吵鬧的電話」把聲音的特性直接套到電話這個物件上。"
+  },
+  {
+   "word": "Neujahr",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "Fondue 單說通常指起司火鍋，中文「火鍋」反而會讀成台式火鍋；保留原譯"
+  },
+  {
+   "word": "Neuschnee",
+   "path": "senses[0].examples[1]",
+   "type": "content",
+   "action": "skip",
+   "reason": "frischer Neuschnee 是常見搭配，原句沒有錯"
+  },
+  {
+   "word": "neutral",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "中性肥皂（酸鹼中性）是常見用法，原句沒有錯"
+  },
+  {
+   "word": "Niederländisch",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：seit 表示從夏天持續到現在，原譯容易讀成僅交代開始時間。"
+  },
+  {
+   "word": "Norden",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯把「北方」放在句首，容易讀成下雨的地點也限定在北方。"
+  },
+  {
+   "word": "nun",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「我們現在已經在科隆住三年了」把兩個時間副詞擠在一起，語序生硬。"
+  },
+  {
+   "word": "nun",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「那麼好吧」逐字對應 Nun gut，中文通常用「那好吧」承接前文。"
+  },
+  {
+   "word": "Ohr",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原文沒有寫「湊過去」這個動作。"
+  },
+  {
+   "word": "okay",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「幫我弄電腦」容易讀成幫忙修理或設定電腦，原文只說在用電腦時提供協助。"
+  },
+  {
+   "word": "Oktober",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "im Oktober schon Urlaub geplant 自然，原句沒有錯"
+  },
+  {
+   "word": "Onkel",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「我的彼得叔叔」把德語所有詞和稱呼的次序照搬到中文。"
+  },
+  {
+   "word": "Onkel",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「我的湯姆姑丈」把德語所有詞和稱呼的次序照搬到中文。"
+  },
+  {
+   "word": "Optik",
+   "path": "senses[1].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：單獨讀時應交代是哪個物件的外觀。"
+  },
+  {
+   "word": "Orange",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：möchte 是 mögen 的第二虛擬式，原形應為 mögen。"
+  },
+  {
+   "word": "Orange",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯「我為孩子們把」語序生硬，將用途放在動作後面較清楚。"
+  },
+  {
+   "word": "Papa",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「幫我寫作業」在台灣口語就是協助做作業；「指導」對爸爸說太正式"
+  },
+  {
+   "word": "Park",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "im Park am Fluss 是自然的名詞組，原句沒有錯"
+  },
+  {
+   "word": "parken",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：中文通常形容停車費或某地停車便宜，「可以便宜停車」是直譯。"
+  },
+  {
+   "word": "passen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：鞋子的尺寸應用「合腳」，「合身」通常形容衣服。"
+  },
+  {
+   "word": "passieren",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：事故已經發生，nichts passiert 在此表示沒有造成進一步傷害或損失。"
+  },
+  {
+   "word": "Pech",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「在天氣上運氣不好」直接照搬 mit dem Wetter 的結構。"
+  },
+  {
+   "word": "Pech",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「公車沒等我就開走了」是自然中文，修句較冗長"
+  },
+  {
+   "word": "peinlich",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句可以獨立理解，不算錯"
+  },
+  {
+   "word": "Person",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「一張四個人的桌子」像在描述桌子的所有人，四人桌才表示容量。"
+  },
+  {
+   "word": "Persönlichkeit",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：eine Persönlichkeit sein 把人格當成對此人身分的描述，用 eine Persönlichkeit haben 可直接形容個性。"
+  },
+  {
+   "word": "Pfeffer",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：中文不必在牛排前加「你的」，原句問的是調味喜好。"
+  },
+  {
+   "word": "Pflaster",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "warmes Pflaster（熱敷貼布）是常見說法，原句沒有錯"
+  },
+  {
+   "word": "Pizza",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：möchte 是 mögen 的第二虛擬式，原形應為 mögen。"
+  },
+  {
+   "word": "Plakat",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Schulfest 泛指學校辦的慶祝活動，原文沒有交代是園遊會。"
+  },
+  {
+   "word": "planen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Oma 沒有指明是奶奶還是外婆。"
+  },
+  {
+   "word": "plus",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Aufgaben lernen 搭配生硬，rechnen 直接表達孩子在算加法。"
+  },
+  {
+   "word": "plus",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「得到筆電加上一個包包」照搬德文語序，合購時可自然列出兩件商品。"
+  },
+  {
+   "word": "Politiker werden",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：möchte 是 mögen 的第二虛擬式，原形應為 mögen。"
+  },
+  {
+   "word": "Polizist",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：把 am Morgen 前移，可清楚標示它修飾整個事件。"
+  },
+  {
+   "word": "Polnisch",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Großmutter 沒有指明是奶奶還是外婆。"
+  },
+  {
+   "word": "Portugal",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：把國家的海岸說成 am Meer 太籠統，指出大西洋更自然。"
+  },
+  {
+   "word": "positiv",
+   "path": "senses[1].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "skip 修句（遺漏 Am Mittag 與 endlich）；中文另以 extra 修正"
+  },
+  {
+   "word": "positiv",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：數學用語用「正數」和「負數」，「正的和負的數字」較像在描述單一數字的外形。"
+  },
+  {
+   "word": "praktisch",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "praktische Dinge 不算錯，原句可保留"
+  },
+  {
+   "word": "praktisch",
+   "path": "senses[1].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "修句拿掉 aber 並改變意思；原句沒有錯"
+  }
+ ],
+ "extra": [
+  {
+   "word": "nämlich",
+   "path": "senses[0].examples[0]",
+   "value": {
+    "de": "Er fehlt, er ist nämlich krank.",
+    "zh": "他缺席了，因為他生病了。",
+    "m": 1,
+    "form": [
+     "nämlich"
+    ],
+    "len": "短",
+    "lemmas": [
+     {
+      "w": "fehlen",
+      "f": [
+       "fehlt"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "ist"
+      ]
+     },
+     {
+      "w": "krank",
+      "f": [
+       "krank"
+      ]
+     }
+    ]
+   },
+   "reason": "原句缺少被補述的前句；補上缺席交代原因"
+  },
+  {
+   "word": "Nase",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Das Baby hat die gleiche Nase wie sein Vater.",
+    "zh": "這個寶寶的鼻子跟他爸爸的一模一樣。",
+    "m": 1,
+    "form": [
+     "Nase"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Baby",
+      "f": [
+       "Baby"
+      ]
+     },
+     {
+      "w": "haben",
+      "f": [
+       "hat"
+      ]
+     },
+     {
+      "w": "gleich",
+      "f": [
+       "gleiche"
+      ]
+     },
+     {
+      "w": "Vater",
+      "f": [
+       "Vater"
+      ]
+     }
+    ]
+   },
+   "reason": "消除 wie sein Vater 修飾誰的歧義"
+  },
+  {
+   "word": "negativ",
+   "path": "senses[1].examples[2]",
+   "value": {
+    "de": "In Mathe lernen wir heute negative Zahlen.",
+    "zh": "今天數學課我們學負數。",
+    "m": 2,
+    "form": [
+     "negative"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Mathe",
+      "f": [
+       "Mathe"
+      ]
+     },
+     {
+      "w": "lernen",
+      "f": [
+       "lernen"
+      ]
+     },
+     {
+      "w": "heute",
+      "f": [
+       "heute"
+      ]
+     },
+     {
+      "w": "Zahl",
+      "f": [
+       "Zahlen"
+      ]
+     }
+    ]
+   },
+   "reason": "negative Zahlen 譯成術語負數，保留主詞我們"
+  },
+  {
+   "word": "positiv",
+   "path": "senses[1].examples[1]",
+   "value": {
+    "de": "Am Mittag ist die Temperatur endlich wieder positiv.",
+    "zh": "中午氣溫終於又回到正值了。",
+    "m": 2,
+    "form": [
+     "positiv"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Mittag",
+      "f": [
+       "Mittag"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "ist"
+      ]
+     },
+     {
+      "w": "Temperatur",
+      "f": [
+       "Temperatur"
+      ]
+     },
+     {
+      "w": "endlich",
+      "f": [
+       "endlich"
+      ]
+     },
+     {
+      "w": "wieder",
+      "f": [
+       "wieder"
+      ]
+     }
+    ]
+   },
+   "reason": "「回到正的了」不通順，改成正值"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": [
+  {
+   "id": "w002",
+   "view": "accept",
+   "reason": "目標字 ob 本身就是子句連接詞，這個義項的長句必須用 ob 子句"
+  }
+ ]
+}
