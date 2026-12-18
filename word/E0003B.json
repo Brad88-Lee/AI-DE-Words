@@ -1,0 +1,4069 @@
+{
+  "round": "E0003",
+  "a_sha256": "eaaca28acc86611836c79a3b93e0638f6cf865397293ea8008624579fd3e777c",
+  "checked": 436,
+  "reviewed": [
+    [
+      "erklären",
+      0,
+      0
+    ],
+    [
+      "erklären",
+      0,
+      1
+    ],
+    [
+      "erklären",
+      0,
+      2
+    ],
+    [
+      "erklären",
+      0,
+      3
+    ],
+    [
+      "erlauben",
+      0,
+      0
+    ],
+    [
+      "erlauben",
+      0,
+      1
+    ],
+    [
+      "erlauben",
+      0,
+      2
+    ],
+    [
+      "erlauben",
+      0,
+      3
+    ],
+    [
+      "Erwachsene",
+      0,
+      0
+    ],
+    [
+      "Erwachsene",
+      0,
+      1
+    ],
+    [
+      "Erwachsene",
+      0,
+      2
+    ],
+    [
+      "Erwachsene",
+      0,
+      3
+    ],
+    [
+      "erzählen",
+      0,
+      0
+    ],
+    [
+      "erzählen",
+      0,
+      1
+    ],
+    [
+      "erzählen",
+      0,
+      2
+    ],
+    [
+      "erzählen",
+      0,
+      3
+    ],
+    [
+      "es",
+      0,
+      0
+    ],
+    [
+      "es",
+      0,
+      1
+    ],
+    [
+      "es",
+      0,
+      2
+    ],
+    [
+      "es",
+      0,
+      3
+    ],
+    [
+      "euer",
+      0,
+      0
+    ],
+    [
+      "euer",
+      0,
+      1
+    ],
+    [
+      "euer",
+      0,
+      2
+    ],
+    [
+      "euer",
+      0,
+      3
+    ],
+    [
+      "fahren",
+      0,
+      0
+    ],
+    [
+      "fahren",
+      0,
+      1
+    ],
+    [
+      "fahren",
+      0,
+      2
+    ],
+    [
+      "fahren",
+      0,
+      3
+    ],
+    [
+      "fahren",
+      1,
+      0
+    ],
+    [
+      "fahren",
+      1,
+      1
+    ],
+    [
+      "fahren",
+      1,
+      2
+    ],
+    [
+      "fahren",
+      1,
+      3
+    ],
+    [
+      "Fahrer",
+      0,
+      0
+    ],
+    [
+      "Fahrer",
+      0,
+      1
+    ],
+    [
+      "Fahrer",
+      0,
+      2
+    ],
+    [
+      "Fahrer",
+      0,
+      3
+    ],
+    [
+      "Fahrrad",
+      0,
+      0
+    ],
+    [
+      "Fahrrad",
+      0,
+      1
+    ],
+    [
+      "Fahrrad",
+      0,
+      2
+    ],
+    [
+      "Fahrrad",
+      0,
+      3
+    ],
+    [
+      "falsch",
+      0,
+      0
+    ],
+    [
+      "falsch",
+      0,
+      1
+    ],
+    [
+      "falsch",
+      0,
+      2
+    ],
+    [
+      "falsch",
+      0,
+      3
+    ],
+    [
+      "Familie",
+      0,
+      0
+    ],
+    [
+      "Familie",
+      0,
+      1
+    ],
+    [
+      "Familie",
+      0,
+      2
+    ],
+    [
+      "Familie",
+      0,
+      3
+    ],
+    [
+      "Familienname",
+      0,
+      0
+    ],
+    [
+      "Familienname",
+      0,
+      1
+    ],
+    [
+      "Familienname",
+      0,
+      2
+    ],
+    [
+      "Familienname",
+      0,
+      3
+    ],
+    [
+      "Familienstand",
+      0,
+      0
+    ],
+    [
+      "Familienstand",
+      0,
+      1
+    ],
+    [
+      "Familienstand",
+      0,
+      2
+    ],
+    [
+      "Familienstand",
+      0,
+      3
+    ],
+    [
+      "Farbe",
+      0,
+      0
+    ],
+    [
+      "Farbe",
+      0,
+      1
+    ],
+    [
+      "Farbe",
+      0,
+      2
+    ],
+    [
+      "Farbe",
+      0,
+      3
+    ],
+    [
+      "fehlen",
+      0,
+      0
+    ],
+    [
+      "fehlen",
+      0,
+      1
+    ],
+    [
+      "fehlen",
+      0,
+      2
+    ],
+    [
+      "fehlen",
+      0,
+      3
+    ],
+    [
+      "Fehler",
+      0,
+      0
+    ],
+    [
+      "Fehler",
+      0,
+      1
+    ],
+    [
+      "Fehler",
+      0,
+      2
+    ],
+    [
+      "Fehler",
+      0,
+      3
+    ],
+    [
+      "Feier-",
+      0,
+      0
+    ],
+    [
+      "Feier-",
+      0,
+      1
+    ],
+    [
+      "Feier-",
+      0,
+      2
+    ],
+    [
+      "Feier-",
+      0,
+      3
+    ],
+    [
+      "feiern",
+      0,
+      0
+    ],
+    [
+      "feiern",
+      0,
+      1
+    ],
+    [
+      "feiern",
+      0,
+      2
+    ],
+    [
+      "feiern",
+      0,
+      3
+    ],
+    [
+      "fertig",
+      0,
+      0
+    ],
+    [
+      "fertig",
+      0,
+      1
+    ],
+    [
+      "fertig",
+      0,
+      2
+    ],
+    [
+      "fertig",
+      0,
+      3
+    ],
+    [
+      "Feuer",
+      0,
+      0
+    ],
+    [
+      "Feuer",
+      0,
+      1
+    ],
+    [
+      "Feuer",
+      0,
+      2
+    ],
+    [
+      "Feuer",
+      0,
+      3
+    ],
+    [
+      "Film",
+      0,
+      0
+    ],
+    [
+      "Film",
+      0,
+      1
+    ],
+    [
+      "Film",
+      0,
+      2
+    ],
+    [
+      "Film",
+      0,
+      3
+    ],
+    [
+      "finden",
+      0,
+      0
+    ],
+    [
+      "finden",
+      0,
+      1
+    ],
+    [
+      "finden",
+      0,
+      2
+    ],
+    [
+      "finden",
+      0,
+      3
+    ],
+    [
+      "Firma",
+      0,
+      0
+    ],
+    [
+      "Firma",
+      0,
+      1
+    ],
+    [
+      "Firma",
+      0,
+      2
+    ],
+    [
+      "Firma",
+      0,
+      3
+    ],
+    [
+      "Fisch",
+      0,
+      0
+    ],
+    [
+      "Fisch",
+      0,
+      1
+    ],
+    [
+      "Fisch",
+      0,
+      2
+    ],
+    [
+      "Fisch",
+      0,
+      3
+    ],
+    [
+      "Flasche",
+      0,
+      0
+    ],
+    [
+      "Flasche",
+      0,
+      1
+    ],
+    [
+      "Flasche",
+      0,
+      2
+    ],
+    [
+      "Flasche",
+      0,
+      3
+    ],
+    [
+      "Fleisch",
+      0,
+      0
+    ],
+    [
+      "Fleisch",
+      0,
+      1
+    ],
+    [
+      "Fleisch",
+      0,
+      2
+    ],
+    [
+      "Fleisch",
+      0,
+      3
+    ],
+    [
+      "fliegen",
+      0,
+      0
+    ],
+    [
+      "fliegen",
+      0,
+      1
+    ],
+    [
+      "fliegen",
+      0,
+      2
+    ],
+    [
+      "fliegen",
+      0,
+      3
+    ],
+    [
+      "Flughafen",
+      0,
+      0
+    ],
+    [
+      "Flughafen",
+      0,
+      1
+    ],
+    [
+      "Flughafen",
+      0,
+      2
+    ],
+    [
+      "Flughafen",
+      0,
+      3
+    ],
+    [
+      "Flugzeug",
+      0,
+      0
+    ],
+    [
+      "Flugzeug",
+      0,
+      1
+    ],
+    [
+      "Flugzeug",
+      0,
+      2
+    ],
+    [
+      "Flugzeug",
+      0,
+      3
+    ],
+    [
+      "Formular",
+      0,
+      0
+    ],
+    [
+      "Formular",
+      0,
+      1
+    ],
+    [
+      "Formular",
+      0,
+      2
+    ],
+    [
+      "Formular",
+      0,
+      3
+    ],
+    [
+      "Foto",
+      0,
+      0
+    ],
+    [
+      "Foto",
+      0,
+      1
+    ],
+    [
+      "Foto",
+      0,
+      2
+    ],
+    [
+      "Foto",
+      0,
+      3
+    ],
+    [
+      "Frage",
+      0,
+      0
+    ],
+    [
+      "Frage",
+      0,
+      1
+    ],
+    [
+      "Frage",
+      0,
+      2
+    ],
+    [
+      "Frage",
+      0,
+      3
+    ],
+    [
+      "fragen",
+      0,
+      0
+    ],
+    [
+      "fragen",
+      0,
+      1
+    ],
+    [
+      "fragen",
+      0,
+      2
+    ],
+    [
+      "fragen",
+      0,
+      3
+    ],
+    [
+      "Frau",
+      0,
+      0
+    ],
+    [
+      "Frau",
+      0,
+      1
+    ],
+    [
+      "Frau",
+      0,
+      2
+    ],
+    [
+      "Frau",
+      0,
+      3
+    ],
+    [
+      "frei",
+      0,
+      0
+    ],
+    [
+      "frei",
+      0,
+      1
+    ],
+    [
+      "frei",
+      0,
+      2
+    ],
+    [
+      "frei",
+      0,
+      3
+    ],
+    [
+      "Freizeit",
+      0,
+      0
+    ],
+    [
+      "Freizeit",
+      0,
+      1
+    ],
+    [
+      "Freizeit",
+      0,
+      2
+    ],
+    [
+      "Freizeit",
+      0,
+      3
+    ],
+    [
+      "fremd",
+      0,
+      0
+    ],
+    [
+      "fremd",
+      0,
+      1
+    ],
+    [
+      "fremd",
+      0,
+      2
+    ],
+    [
+      "fremd",
+      0,
+      3
+    ],
+    [
+      "freuen",
+      0,
+      0
+    ],
+    [
+      "freuen",
+      0,
+      1
+    ],
+    [
+      "freuen",
+      0,
+      2
+    ],
+    [
+      "freuen",
+      0,
+      3
+    ],
+    [
+      "freuen",
+      1,
+      0
+    ],
+    [
+      "freuen",
+      1,
+      1
+    ],
+    [
+      "freuen",
+      1,
+      2
+    ],
+    [
+      "freuen",
+      1,
+      3
+    ],
+    [
+      "freuen",
+      2,
+      0
+    ],
+    [
+      "freuen",
+      2,
+      1
+    ],
+    [
+      "freuen",
+      2,
+      2
+    ],
+    [
+      "freuen",
+      2,
+      3
+    ],
+    [
+      "Freund",
+      0,
+      0
+    ],
+    [
+      "Freund",
+      0,
+      1
+    ],
+    [
+      "Freund",
+      0,
+      2
+    ],
+    [
+      "Freund",
+      0,
+      3
+    ],
+    [
+      "früher",
+      0,
+      0
+    ],
+    [
+      "früher",
+      0,
+      1
+    ],
+    [
+      "früher",
+      0,
+      2
+    ],
+    [
+      "früher",
+      0,
+      3
+    ],
+    [
+      "früher",
+      1,
+      0
+    ],
+    [
+      "früher",
+      1,
+      1
+    ],
+    [
+      "früher",
+      1,
+      2
+    ],
+    [
+      "früher",
+      1,
+      3
+    ],
+    [
+      "Frühstück",
+      0,
+      0
+    ],
+    [
+      "Frühstück",
+      0,
+      1
+    ],
+    [
+      "Frühstück",
+      0,
+      2
+    ],
+    [
+      "Frühstück",
+      0,
+      3
+    ],
+    [
+      "frühstücken",
+      0,
+      0
+    ],
+    [
+      "frühstücken",
+      0,
+      1
+    ],
+    [
+      "frühstücken",
+      0,
+      2
+    ],
+    [
+      "frühstücken",
+      0,
+      3
+    ],
+    [
+      "Führung",
+      0,
+      0
+    ],
+    [
+      "Führung",
+      0,
+      1
+    ],
+    [
+      "Führung",
+      0,
+      2
+    ],
+    [
+      "Führung",
+      0,
+      3
+    ],
+    [
+      "Fuß",
+      0,
+      0
+    ],
+    [
+      "Fuß",
+      0,
+      1
+    ],
+    [
+      "Fuß",
+      0,
+      2
+    ],
+    [
+      "Fuß",
+      0,
+      3
+    ],
+    [
+      "Fußball",
+      0,
+      0
+    ],
+    [
+      "Fußball",
+      0,
+      1
+    ],
+    [
+      "Fußball",
+      0,
+      2
+    ],
+    [
+      "Fußball",
+      0,
+      3
+    ],
+    [
+      "Fußball",
+      1,
+      0
+    ],
+    [
+      "Fußball",
+      1,
+      1
+    ],
+    [
+      "Fußball",
+      1,
+      2
+    ],
+    [
+      "Fußball",
+      1,
+      3
+    ],
+    [
+      "Garten",
+      0,
+      0
+    ],
+    [
+      "Garten",
+      0,
+      1
+    ],
+    [
+      "Garten",
+      0,
+      2
+    ],
+    [
+      "Garten",
+      0,
+      3
+    ],
+    [
+      "Gast",
+      0,
+      0
+    ],
+    [
+      "Gast",
+      0,
+      1
+    ],
+    [
+      "Gast",
+      0,
+      2
+    ],
+    [
+      "Gast",
+      0,
+      3
+    ],
+    [
+      "geben",
+      0,
+      0
+    ],
+    [
+      "geben",
+      0,
+      1
+    ],
+    [
+      "geben",
+      0,
+      2
+    ],
+    [
+      "geben",
+      0,
+      3
+    ],
+    [
+      "geben",
+      1,
+      0
+    ],
+    [
+      "geben",
+      1,
+      1
+    ],
+    [
+      "geben",
+      1,
+      2
+    ],
+    [
+      "geben",
+      1,
+      3
+    ],
+    [
+      "geboren",
+      0,
+      0
+    ],
+    [
+      "geboren",
+      0,
+      1
+    ],
+    [
+      "geboren",
+      0,
+      2
+    ],
+    [
+      "geboren",
+      0,
+      3
+    ],
+    [
+      "Geburtsjahr",
+      0,
+      0
+    ],
+    [
+      "Geburtsjahr",
+      0,
+      1
+    ],
+    [
+      "Geburtsjahr",
+      0,
+      2
+    ],
+    [
+      "Geburtsjahr",
+      0,
+      3
+    ],
+    [
+      "Geburtsort",
+      0,
+      0
+    ],
+    [
+      "Geburtsort",
+      0,
+      1
+    ],
+    [
+      "Geburtsort",
+      0,
+      2
+    ],
+    [
+      "Geburtsort",
+      0,
+      3
+    ],
+    [
+      "Geburtstag",
+      0,
+      0
+    ],
+    [
+      "Geburtstag",
+      0,
+      1
+    ],
+    [
+      "Geburtstag",
+      0,
+      2
+    ],
+    [
+      "Geburtstag",
+      0,
+      3
+    ],
+    [
+      "gefallen",
+      0,
+      0
+    ],
+    [
+      "gefallen",
+      0,
+      1
+    ],
+    [
+      "gefallen",
+      0,
+      2
+    ],
+    [
+      "gefallen",
+      0,
+      3
+    ],
+    [
+      "gegen",
+      0,
+      0
+    ],
+    [
+      "gegen",
+      0,
+      1
+    ],
+    [
+      "gegen",
+      0,
+      2
+    ],
+    [
+      "gegen",
+      0,
+      3
+    ],
+    [
+      "gehen",
+      0,
+      0
+    ],
+    [
+      "gehen",
+      0,
+      1
+    ],
+    [
+      "gehen",
+      0,
+      2
+    ],
+    [
+      "gehen",
+      0,
+      3
+    ],
+    [
+      "gehören",
+      0,
+      0
+    ],
+    [
+      "gehören",
+      0,
+      1
+    ],
+    [
+      "gehören",
+      0,
+      2
+    ],
+    [
+      "gehören",
+      0,
+      3
+    ],
+    [
+      "gehören",
+      1,
+      0
+    ],
+    [
+      "gehören",
+      1,
+      1
+    ],
+    [
+      "gehören",
+      1,
+      2
+    ],
+    [
+      "gehören",
+      1,
+      3
+    ],
+    [
+      "Geld",
+      0,
+      0
+    ],
+    [
+      "Geld",
+      0,
+      1
+    ],
+    [
+      "Geld",
+      0,
+      2
+    ],
+    [
+      "Geld",
+      0,
+      3
+    ],
+    [
+      "Gemüse",
+      0,
+      0
+    ],
+    [
+      "Gemüse",
+      0,
+      1
+    ],
+    [
+      "Gemüse",
+      0,
+      2
+    ],
+    [
+      "Gemüse",
+      0,
+      3
+    ],
+    [
+      "geöffnet",
+      0,
+      0
+    ],
+    [
+      "geöffnet",
+      0,
+      1
+    ],
+    [
+      "geöffnet",
+      0,
+      2
+    ],
+    [
+      "geöffnet",
+      0,
+      3
+    ],
+    [
+      "Gepäck",
+      0,
+      0
+    ],
+    [
+      "Gepäck",
+      0,
+      1
+    ],
+    [
+      "Gepäck",
+      0,
+      2
+    ],
+    [
+      "Gepäck",
+      0,
+      3
+    ],
+    [
+      "gerade",
+      0,
+      0
+    ],
+    [
+      "gerade",
+      0,
+      1
+    ],
+    [
+      "gerade",
+      0,
+      2
+    ],
+    [
+      "gerade",
+      0,
+      3
+    ],
+    [
+      "gerade",
+      1,
+      0
+    ],
+    [
+      "gerade",
+      1,
+      1
+    ],
+    [
+      "gerade",
+      1,
+      2
+    ],
+    [
+      "gerade",
+      1,
+      3
+    ],
+    [
+      "gerade",
+      2,
+      0
+    ],
+    [
+      "gerade",
+      2,
+      1
+    ],
+    [
+      "gerade",
+      2,
+      2
+    ],
+    [
+      "gerade",
+      2,
+      3
+    ],
+    [
+      "geradeaus",
+      0,
+      0
+    ],
+    [
+      "geradeaus",
+      0,
+      1
+    ],
+    [
+      "geradeaus",
+      0,
+      2
+    ],
+    [
+      "geradeaus",
+      0,
+      3
+    ],
+    [
+      "gern",
+      0,
+      0
+    ],
+    [
+      "gern",
+      0,
+      1
+    ],
+    [
+      "gern",
+      0,
+      2
+    ],
+    [
+      "gern",
+      0,
+      3
+    ],
+    [
+      "Geschäft",
+      0,
+      0
+    ],
+    [
+      "Geschäft",
+      0,
+      1
+    ],
+    [
+      "Geschäft",
+      0,
+      2
+    ],
+    [
+      "Geschäft",
+      0,
+      3
+    ],
+    [
+      "Geschenk",
+      0,
+      0
+    ],
+    [
+      "Geschenk",
+      0,
+      1
+    ],
+    [
+      "Geschenk",
+      0,
+      2
+    ],
+    [
+      "Geschenk",
+      0,
+      3
+    ],
+    [
+      "geschlossen",
+      0,
+      0
+    ],
+    [
+      "geschlossen",
+      0,
+      1
+    ],
+    [
+      "geschlossen",
+      0,
+      2
+    ],
+    [
+      "geschlossen",
+      0,
+      3
+    ],
+    [
+      "Geschwister",
+      0,
+      0
+    ],
+    [
+      "Geschwister",
+      0,
+      1
+    ],
+    [
+      "Geschwister",
+      0,
+      2
+    ],
+    [
+      "Geschwister",
+      0,
+      3
+    ],
+    [
+      "Gespräch",
+      0,
+      0
+    ],
+    [
+      "Gespräch",
+      0,
+      1
+    ],
+    [
+      "Gespräch",
+      0,
+      2
+    ],
+    [
+      "Gespräch",
+      0,
+      3
+    ],
+    [
+      "gestern",
+      0,
+      0
+    ],
+    [
+      "gestern",
+      0,
+      1
+    ],
+    [
+      "gestern",
+      0,
+      2
+    ],
+    [
+      "gestern",
+      0,
+      3
+    ],
+    [
+      "gestorben",
+      0,
+      0
+    ],
+    [
+      "gestorben",
+      0,
+      1
+    ],
+    [
+      "gestorben",
+      0,
+      2
+    ],
+    [
+      "gestorben",
+      0,
+      3
+    ],
+    [
+      "Getränk",
+      0,
+      0
+    ],
+    [
+      "Getränk",
+      0,
+      1
+    ],
+    [
+      "Getränk",
+      0,
+      2
+    ],
+    [
+      "Getränk",
+      0,
+      3
+    ],
+    [
+      "Gewicht",
+      0,
+      0
+    ],
+    [
+      "Gewicht",
+      0,
+      1
+    ],
+    [
+      "Gewicht",
+      0,
+      2
+    ],
+    [
+      "Gewicht",
+      0,
+      3
+    ],
+    [
+      "gewinnen",
+      0,
+      0
+    ],
+    [
+      "gewinnen",
+      0,
+      1
+    ],
+    [
+      "gewinnen",
+      0,
+      2
+    ],
+    [
+      "gewinnen",
+      0,
+      3
+    ],
+    [
+      "Glas",
+      0,
+      0
+    ],
+    [
+      "Glas",
+      0,
+      1
+    ],
+    [
+      "Glas",
+      0,
+      2
+    ],
+    [
+      "Glas",
+      0,
+      3
+    ],
+    [
+      "Glas",
+      1,
+      0
+    ],
+    [
+      "Glas",
+      1,
+      1
+    ],
+    [
+      "Glas",
+      1,
+      2
+    ],
+    [
+      "Glas",
+      1,
+      3
+    ],
+    [
+      "glauben",
+      0,
+      0
+    ],
+    [
+      "glauben",
+      0,
+      1
+    ],
+    [
+      "glauben",
+      0,
+      2
+    ],
+    [
+      "glauben",
+      0,
+      3
+    ],
+    [
+      "glauben",
+      1,
+      0
+    ],
+    [
+      "glauben",
+      1,
+      1
+    ],
+    [
+      "glauben",
+      1,
+      2
+    ],
+    [
+      "glauben",
+      1,
+      3
+    ],
+    [
+      "gleich",
+      0,
+      0
+    ],
+    [
+      "gleich",
+      0,
+      1
+    ],
+    [
+      "gleich",
+      0,
+      2
+    ],
+    [
+      "gleich",
+      0,
+      3
+    ],
+    [
+      "gleich",
+      1,
+      0
+    ],
+    [
+      "gleich",
+      1,
+      1
+    ],
+    [
+      "gleich",
+      1,
+      2
+    ],
+    [
+      "gleich",
+      1,
+      3
+    ],
+    [
+      "gleich",
+      2,
+      0
+    ],
+    [
+      "gleich",
+      2,
+      1
+    ],
+    [
+      "gleich",
+      2,
+      2
+    ],
+    [
+      "gleich",
+      2,
+      3
+    ],
+    [
+      "Gleis",
+      0,
+      0
+    ],
+    [
+      "Gleis",
+      0,
+      1
+    ],
+    [
+      "Gleis",
+      0,
+      2
+    ],
+    [
+      "Gleis",
+      0,
+      3
+    ],
+    [
+      "Glück",
+      0,
+      0
+    ],
+    [
+      "Glück",
+      0,
+      1
+    ],
+    [
+      "Glück",
+      0,
+      2
+    ],
+    [
+      "Glück",
+      0,
+      3
+    ],
+    [
+      "glücklich",
+      0,
+      0
+    ],
+    [
+      "glücklich",
+      0,
+      1
+    ],
+    [
+      "glücklich",
+      0,
+      2
+    ],
+    [
+      "glücklich",
+      0,
+      3
+    ],
+    [
+      "Glückwunsch",
+      0,
+      0
+    ],
+    [
+      "Glückwunsch",
+      0,
+      1
+    ],
+    [
+      "Glückwunsch",
+      0,
+      2
+    ],
+    [
+      "Glückwunsch",
+      0,
+      3
+    ],
+    [
+      "Grad",
+      0,
+      0
+    ],
+    [
+      "Grad",
+      0,
+      1
+    ],
+    [
+      "Grad",
+      0,
+      2
+    ],
+    [
+      "Grad",
+      0,
+      3
+    ],
+    [
+      "gratulieren",
+      0,
+      0
+    ],
+    [
+      "gratulieren",
+      0,
+      1
+    ],
+    [
+      "gratulieren",
+      0,
+      2
+    ],
+    [
+      "gratulieren",
+      0,
+      3
+    ],
+    [
+      "grillen",
+      0,
+      0
+    ],
+    [
+      "grillen",
+      0,
+      1
+    ],
+    [
+      "grillen",
+      0,
+      2
+    ],
+    [
+      "grillen",
+      0,
+      3
+    ],
+    [
+      "groß",
+      0,
+      0
+    ],
+    [
+      "groß",
+      0,
+      1
+    ],
+    [
+      "groß",
+      0,
+      2
+    ],
+    [
+      "groß",
+      0,
+      3
+    ],
+    [
+      "Größe",
+      0,
+      0
+    ],
+    [
+      "Größe",
+      0,
+      1
+    ],
+    [
+      "Größe",
+      0,
+      2
+    ],
+    [
+      "Größe",
+      0,
+      3
+    ],
+    [
+      "Großeltern",
+      0,
+      0
+    ],
+    [
+      "Großeltern",
+      0,
+      1
+    ],
+    [
+      "Großeltern",
+      0,
+      2
+    ],
+    [
+      "Großeltern",
+      0,
+      3
+    ],
+    [
+      "Großmutter",
+      0,
+      0
+    ],
+    [
+      "Großmutter",
+      0,
+      1
+    ],
+    [
+      "Großmutter",
+      0,
+      2
+    ],
+    [
+      "Großmutter",
+      0,
+      3
+    ],
+    [
+      "Großvater",
+      0,
+      0
+    ],
+    [
+      "Großvater",
+      0,
+      1
+    ],
+    [
+      "Großvater",
+      0,
+      2
+    ],
+    [
+      "Großvater",
+      0,
+      3
+    ],
+    [
+      "Gruppe",
+      0,
+      0
+    ],
+    [
+      "Gruppe",
+      0,
+      1
+    ],
+    [
+      "Gruppe",
+      0,
+      2
+    ],
+    [
+      "Gruppe",
+      0,
+      3
+    ],
+    [
+      "Gruß",
+      0,
+      0
+    ],
+    [
+      "Gruß",
+      0,
+      1
+    ],
+    [
+      "Gruß",
+      0,
+      2
+    ],
+    [
+      "Gruß",
+      0,
+      3
+    ],
+    [
+      "gültig",
+      0,
+      0
+    ],
+    [
+      "gültig",
+      0,
+      1
+    ],
+    [
+      "gültig",
+      0,
+      2
+    ],
+    [
+      "gültig",
+      0,
+      3
+    ],
+    [
+      "günstig",
+      0,
+      0
+    ],
+    [
+      "günstig",
+      0,
+      1
+    ],
+    [
+      "günstig",
+      0,
+      2
+    ],
+    [
+      "günstig",
+      0,
+      3
+    ],
+    [
+      "gut",
+      0,
+      0
+    ],
+    [
+      "gut",
+      0,
+      1
+    ],
+    [
+      "gut",
+      0,
+      2
+    ],
+    [
+      "gut",
+      0,
+      3
+    ],
+    [
+      "Haar",
+      0,
+      0
+    ],
+    [
+      "Haar",
+      0,
+      1
+    ],
+    [
+      "Haar",
+      0,
+      2
+    ],
+    [
+      "Haar",
+      0,
+      3
+    ],
+    [
+      "haben",
+      0,
+      0
+    ],
+    [
+      "haben",
+      0,
+      1
+    ],
+    [
+      "haben",
+      0,
+      2
+    ],
+    [
+      "haben",
+      0,
+      3
+    ],
+    [
+      "Hähnchen",
+      0,
+      0
+    ],
+    [
+      "Hähnchen",
+      0,
+      1
+    ],
+    [
+      "Hähnchen",
+      0,
+      2
+    ],
+    [
+      "Hähnchen",
+      0,
+      3
+    ]
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "erlauben",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Der Arzt erlaubt mir ab Montag wieder Sport.",
+        "zh": "醫生允許我從星期一開始恢復運動。",
+        "m": 1,
+        "form": [
+          "erlaubt"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Arzt",
+            "f": [
+              "Arzt"
+            ]
+          },
+          {
+            "w": "Montag",
+            "f": [
+              "Montag"
+            ]
+          },
+          {
+            "w": "wieder",
+            "f": [
+              "wieder"
+            ]
+          },
+          {
+            "w": "Sport",
+            "f": [
+              "Sport"
+            ]
+          }
+        ]
+      },
+      "reason": "「從星期一起再做運動」的時間起點和恢復動作擠在一起",
+      "sub": "fluency"
+    },
+    {
+      "word": "fahren",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Der Zug fährt heute leider nur bis Köln.",
+        "zh": "可惜這班火車今天只開到科隆。",
+        "m": 2,
+        "form": [
+          "fährt"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Zug",
+            "f": [
+              "Zug"
+            ]
+          },
+          {
+            "w": "heute",
+            "f": [
+              "heute"
+            ]
+          },
+          {
+            "w": "leider",
+            "f": [
+              "leider"
+            ]
+          }
+        ]
+      },
+      "reason": "「今天可惜只行駛」把語氣副詞放在時間副詞和述語之間，讀起來突兀",
+      "sub": "fluency"
+    },
+    {
+      "word": "fahren",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Letzten Sommer sind wir mit dem Auto ans Meer gefahren.",
+        "zh": "去年夏天我們坐汽車去了海邊。",
+        "m": 3,
+        "form": [
+          "gefahren"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "letzt",
+            "f": [
+              "Letzten"
+            ]
+          },
+          {
+            "w": "Sommer",
+            "f": [
+              "Sommer"
+            ]
+          },
+          {
+            "w": "Auto",
+            "f": [
+              "Auto"
+            ]
+          },
+          {
+            "w": "Meer",
+            "f": [
+              "Meer"
+            ]
+          }
+        ]
+      },
+      "reason": "「坐車」漏掉 mit dem Auto 指明的汽車",
+      "sub": "meaning"
+    },
+    {
+      "word": "falsch",
+      "path": "senses[0].examples[2]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "In meiner Geldbörse lag ein falscher Fünf-Euro-Schein.",
+        "zh": "我的錢包裡有一張假的五歐元鈔票。",
+        "m": 2,
+        "form": [
+          "falscher"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Geldbörse",
+            "f": [
+              "Geldbörse"
+            ]
+          },
+          {
+            "w": "liegen",
+            "f": [
+              "lag"
+            ]
+          },
+          {
+            "w": "Fünf-Euro-Schein",
+            "f": [
+              "Fünf-Euro-Schein"
+            ]
+          }
+        ]
+      },
+      "reason": "戒指不是金的也可能是真的，原句的表語 falsch 沒有建立仿冒或偽造的情境"
+    },
+    {
+      "word": "falsch",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Wir sind in den falschen Zug gestiegen und müssen jetzt zurückfahren.",
+        "zh": "我們搭錯火車了，現在得搭車回去。",
+        "m": 1,
+        "form": [
+          "falschen"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Zug",
+            "f": [
+              "Zug"
+            ]
+          },
+          {
+            "w": "steigen",
+            "f": [
+              "gestiegen"
+            ]
+          },
+          {
+            "w": "müssen",
+            "f": [
+              "müssen"
+            ]
+          },
+          {
+            "w": "jetzt",
+            "f": [
+              "jetzt"
+            ]
+          },
+          {
+            "w": "zurückfahren",
+            "f": [
+              "zurückfahren"
+            ]
+          }
+        ]
+      },
+      "reason": "「坐回去」單獨讀時沒有交代要搭車折返",
+      "sub": "fluency"
+    },
+    {
+      "word": "Farbe",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Für das Kinderzimmer brauchen wir noch gelbe Farbe.",
+        "zh": "我們還需要一些黃色油漆，兒童房要用。",
+        "m": 2,
+        "form": [
+          "Farbe"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Kinderzimmer",
+            "f": [
+              "Kinderzimmer"
+            ]
+          },
+          {
+            "w": "brauchen",
+            "f": [
+              "brauchen"
+            ]
+          },
+          {
+            "w": "noch",
+            "f": [
+              "noch"
+            ]
+          },
+          {
+            "w": "gelb",
+            "f": [
+              "gelbe"
+            ]
+          }
+        ]
+      },
+      "reason": "兒童房用的 Farbe 是塗牆面的油漆，「顏料」容易被讀成美術材料",
+      "sub": "term"
+    },
+    {
+      "word": "fehlen",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Paul fehlt heute in der Schule, er ist krank.",
+        "zh": "保羅今天沒到校，他生病了。",
+        "m": 2,
+        "form": [
+          "fehlt"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "heute",
+            "f": [
+              "heute"
+            ]
+          },
+          {
+            "w": "Schule",
+            "f": [
+              "Schule"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "krank",
+            "f": [
+              "krank"
+            ]
+          }
+        ]
+      },
+      "reason": "「在學校缺席」把未到的地點寫成行為發生的地點",
+      "sub": "fluency"
+    },
+    {
+      "word": "Feier-",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Morgen ist ein Feiertag.",
+        "zh": "明天是國定假日。",
+        "m": 1,
+        "form": [
+          "Feier"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "morgen",
+            "f": [
+              "Morgen"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          }
+        ]
+      },
+      "reason": "「節慶假日」容易讓人以為一定有節慶活動，Feiertag 在此指公定假日",
+      "sub": "term"
+    },
+    {
+      "word": "Feier-",
+      "path": "senses[0].examples[1]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "An Feiertagen sind die meisten Geschäfte geschlossen.",
+        "zh": "國定假日，大多數商店都不營業。",
+        "m": 1,
+        "form": [
+          "Feier"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "sein",
+            "f": [
+              "sind"
+            ]
+          },
+          {
+            "w": "viel",
+            "f": [
+              "meisten"
+            ]
+          },
+          {
+            "w": "Geschäft",
+            "f": [
+              "Geschäfte"
+            ]
+          },
+          {
+            "w": "geschlossen",
+            "f": [
+              "geschlossen"
+            ]
+          }
+        ]
+      },
+      "reason": "die meisten 是 viel 的最高級，不是副詞 meist，且此處 Feiertag 是國定假日"
+    },
+    {
+      "word": "fertig",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Nach dem langen Arbeitstag bin ich total fertig.",
+        "zh": "一整天的工作下來，我已經筋疲力盡了。",
+        "m": 3,
+        "form": [
+          "fertig"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "lang",
+            "f": [
+              "langen"
+            ]
+          },
+          {
+            "w": "Arbeitstag",
+            "f": [
+              "Arbeitstag"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "bin"
+            ]
+          },
+          {
+            "w": "total",
+            "f": [
+              "total"
+            ]
+          }
+        ]
+      },
+      "reason": "「完全筋疲力盡」重複表達已經耗盡體力",
+      "sub": "fluency"
+    },
+    {
+      "word": "Feuer",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Gestern gab es ein Feuer in unserem Nachbarhaus.",
+        "zh": "昨天隔壁那棟房子發生了火災。",
+        "m": 2,
+        "form": [
+          "Feuer"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "gestern",
+            "f": [
+              "Gestern"
+            ]
+          },
+          {
+            "w": "geben",
+            "f": [
+              "gab"
+            ]
+          },
+          {
+            "w": "Nachbarhaus",
+            "f": [
+              "Nachbarhaus"
+            ]
+          }
+        ]
+      },
+      "reason": "Nachbarhaus 指隔壁那棟房子，「鄰居家」把起火地點縮限為某戶住家",
+      "sub": "meaning"
+    },
+    {
+      "word": "Film",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Mein Bruder macht mit dem Handy kurze Filme.",
+        "zh": "我哥哥用手機拍短片。",
+        "m": 2,
+        "form": [
+          "Filme"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Bruder",
+            "f": [
+              "Bruder"
+            ]
+          },
+          {
+            "w": "machen",
+            "f": [
+              "macht"
+            ]
+          },
+          {
+            "w": "Handy",
+            "f": [
+              "Handy"
+            ]
+          },
+          {
+            "w": "kurz",
+            "f": [
+              "kurze"
+            ]
+          }
+        ]
+      },
+      "reason": "「簡短的影片」用來形容影片的時長不自然",
+      "sub": "fluency"
+    },
+    {
+      "word": "Film",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Im Museum zeigen sie einen kurzen Film über die alte Stadt.",
+        "zh": "博物館播放一部介紹這座古城的短片。",
+        "m": 2,
+        "form": [
+          "Film"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Museum",
+            "f": [
+              "Museum"
+            ]
+          },
+          {
+            "w": "zeigen",
+            "f": [
+              "zeigen"
+            ]
+          },
+          {
+            "w": "kurz",
+            "f": [
+              "kurzen"
+            ]
+          },
+          {
+            "w": "alt",
+            "f": [
+              "alte"
+            ]
+          },
+          {
+            "w": "Stadt",
+            "f": [
+              "Stadt"
+            ]
+          }
+        ]
+      },
+      "reason": "「簡短影片」用來形容影片的時長不自然",
+      "sub": "fluency"
+    },
+    {
+      "word": "Firma",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Welche Firma repariert hier im Ort Waschmaschinen?",
+        "zh": "這一帶哪家公司修理洗衣機？",
+        "m": 1,
+        "form": [
+          "Firma"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "reparieren",
+            "f": [
+              "repariert"
+            ]
+          },
+          {
+            "w": "hier",
+            "f": [
+              "hier"
+            ]
+          },
+          {
+            "w": "Ort",
+            "f": [
+              "Ort"
+            ]
+          },
+          {
+            "w": "Waschmaschine",
+            "f": [
+              "Waschmaschinen"
+            ]
+          }
+        ]
+      },
+      "reason": "「這裡當地」重複指同一個地點",
+      "sub": "fluency"
+    },
+    {
+      "word": "Fleisch",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Beim Metzger kaufen wir frisches Fleisch für das Wochenende.",
+        "zh": "我們在肉店買新鮮的肉，留著週末吃。",
+        "m": 1,
+        "form": [
+          "Fleisch"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Metzger",
+            "f": [
+              "Metzger"
+            ]
+          },
+          {
+            "w": "kaufen",
+            "f": [
+              "kaufen"
+            ]
+          },
+          {
+            "w": "frisch",
+            "f": [
+              "frisches"
+            ]
+          },
+          {
+            "w": "Wochenende",
+            "f": [
+              "Wochenende"
+            ]
+          }
+        ]
+      },
+      "reason": "「新鮮肉」缺少形容詞與名詞的連接，且長修飾語讓句子難讀",
+      "sub": "fluency"
+    },
+    {
+      "word": "Flugzeug",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Im Flugzeug bekommen die Passagiere ein kleines Frühstück.",
+        "zh": "飛機上乘客會拿到一小份早餐。",
+        "m": 1,
+        "form": [
+          "Flugzeug"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "bekommen",
+            "f": [
+              "bekommen"
+            ]
+          },
+          {
+            "w": "Passagier",
+            "f": [
+              "Passagiere"
+            ]
+          },
+          {
+            "w": "klein",
+            "f": [
+              "kleines"
+            ]
+          },
+          {
+            "w": "Frühstück",
+            "f": [
+              "Frühstück"
+            ]
+          }
+        ]
+      },
+      "reason": "klein 說的是早餐份量小，「簡單」改成了內容或做法",
+      "sub": "meaning"
+    },
+    {
+      "word": "fragen",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Ein Tourist fragt mich nach dem Weg zum Bahnhof.",
+        "zh": "有個觀光客問我怎麼去火車站。",
+        "m": 1,
+        "form": [
+          "fragt"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Tourist",
+            "f": [
+              "Tourist"
+            ]
+          },
+          {
+            "w": "Weg",
+            "f": [
+              "Weg"
+            ]
+          },
+          {
+            "w": "Bahnhof",
+            "f": [
+              "Bahnhof"
+            ]
+          }
+        ]
+      },
+      "reason": "「向我問去火車站的路」的問路搭配生硬",
+      "sub": "fluency"
+    },
+    {
+      "word": "Freizeit",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Neben der Arbeit habe ich leider wenig Freizeit.",
+        "zh": "可惜工作之餘，我沒什麼空閒時間。",
+        "m": 1,
+        "form": [
+          "Freizeit"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Arbeit",
+            "f": [
+              "Arbeit"
+            ]
+          },
+          {
+            "w": "haben",
+            "f": [
+              "habe"
+            ]
+          },
+          {
+            "w": "leider",
+            "f": [
+              "leider"
+            ]
+          },
+          {
+            "w": "wenig",
+            "f": [
+              "wenig"
+            ]
+          }
+        ]
+      },
+      "reason": "「工作之餘我可惜」把「可惜」錯接到主詞後",
+      "sub": "fluency"
+    },
+    {
+      "word": "freuen",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Anna freut sich über die Blumen von Tom.",
+        "zh": "安娜收到湯姆送的花，很高興。",
+        "m": 1,
+        "form": [
+          "freut"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Blume",
+            "f": [
+              "Blumen"
+            ]
+          }
+        ]
+      },
+      "reason": "「對湯姆送的花感到很高興」把引發情緒的事物硬接成「對花」",
+      "sub": "fluency"
+    },
+    {
+      "word": "freuen",
+      "path": "senses[2].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Die gute Note in Mathe freut den Schüler und seine Eltern.",
+        "zh": "這個學生數學拿了好成績，他和爸媽都很高興。",
+        "m": 1,
+        "form": [
+          "freut"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "gut",
+            "f": [
+              "gute"
+            ]
+          },
+          {
+            "w": "Note",
+            "f": [
+              "Note"
+            ]
+          },
+          {
+            "w": "Mathe",
+            "f": [
+              "Mathe"
+            ]
+          },
+          {
+            "w": "Schüler",
+            "f": [
+              "Schüler"
+            ]
+          },
+          {
+            "w": "Eltern",
+            "f": [
+              "Eltern"
+            ]
+          }
+        ]
+      },
+      "reason": "「數學的好成績」的修飾關係不自然",
+      "sub": "fluency"
+    },
+    {
+      "word": "Freund",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Mein Freund und ich sind schon seit zwei Jahren ein Paar.",
+        "zh": "我和我男朋友已經交往兩年了。",
+        "m": 2,
+        "form": [
+          "Freund"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "sein",
+            "f": [
+              "sind"
+            ]
+          },
+          {
+            "w": "schon",
+            "f": [
+              "schon"
+            ]
+          },
+          {
+            "w": "Jahr",
+            "f": [
+              "Jahren"
+            ]
+          },
+          {
+            "w": "Paar",
+            "f": [
+              "Paar"
+            ]
+          }
+        ]
+      },
+      "reason": "單獨閱讀時，為說話者的家人做飯的 Freund 也可能只是朋友"
+    },
+    {
+      "word": "Frühstück",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Am Sonntag machen wir immer ein langes Frühstück mit der Familie.",
+        "zh": "星期天我們總是和家人一起慢慢吃早餐，吃上好一會兒。",
+        "m": 1,
+        "form": [
+          "Frühstück"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Sonntag",
+            "f": [
+              "Sonntag"
+            ]
+          },
+          {
+            "w": "machen",
+            "f": [
+              "machen"
+            ]
+          },
+          {
+            "w": "immer",
+            "f": [
+              "immer"
+            ]
+          },
+          {
+            "w": "lang",
+            "f": [
+              "langes"
+            ]
+          },
+          {
+            "w": "Familie",
+            "f": [
+              "Familie"
+            ]
+          }
+        ]
+      },
+      "reason": "「吃很久的早餐」容易把「很久」讀成形容早餐本身",
+      "sub": "fluency"
+    },
+    {
+      "word": "Fuß",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Nach der langen Wanderung haben meine Füße am Abend sehr wehgetan.",
+        "zh": "長途健行之後，到了晚上，我的腳痛得很厲害。",
+        "m": 1,
+        "form": [
+          "Füße"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "lang",
+            "f": [
+              "langen"
+            ]
+          },
+          {
+            "w": "Wanderung",
+            "f": [
+              "Wanderung"
+            ]
+          },
+          {
+            "w": "Abend",
+            "f": [
+              "Abend"
+            ]
+          },
+          {
+            "w": "sehr",
+            "f": [
+              "sehr"
+            ]
+          },
+          {
+            "w": "wehtun",
+            "f": [
+              "wehgetan"
+            ]
+          }
+        ]
+      },
+      "reason": "「我的腳到晚上非常痛」把說明時間的成分擠在部位和症狀之間",
+      "sub": "fluency"
+    },
+    {
+      "word": "geben",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Hast du der Katze heute schon Futter gegeben?",
+        "zh": "你今天餵貓吃飼料了嗎？",
+        "m": 1,
+        "form": [
+          "gegeben"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Katze",
+            "f": [
+              "Katze"
+            ]
+          },
+          {
+            "w": "heute",
+            "f": [
+              "heute"
+            ]
+          },
+          {
+            "w": "schon",
+            "f": [
+              "schon"
+            ]
+          },
+          {
+            "w": "Futter",
+            "f": [
+              "Futter"
+            ]
+          }
+        ]
+      },
+      "reason": "「給貓飼料了嗎」容易把「貓飼料」連讀成名詞",
+      "sub": "fluency"
+    },
+    {
+      "word": "geben",
+      "path": "senses[1].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Morgen gibt es leider keinen Unterricht, denn die Lehrerin ist krank.",
+        "zh": "可惜明天沒有課，因為老師生病了。",
+        "m": 1,
+        "form": [
+          "gibt"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "morgen",
+            "f": [
+              "Morgen"
+            ]
+          },
+          {
+            "w": "leider",
+            "f": [
+              "leider"
+            ]
+          },
+          {
+            "w": "Unterricht",
+            "f": [
+              "Unterricht"
+            ]
+          },
+          {
+            "w": "Lehrerin",
+            "f": [
+              "Lehrerin"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "krank",
+            "f": [
+              "krank"
+            ]
+          }
+        ]
+      },
+      "reason": "「明天可惜沒有課」把語氣副詞擠在時間和述語之間",
+      "sub": "fluency"
+    },
+    {
+      "word": "Geburtsort",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Im Sommer besuchen wir den Geburtsort meiner Mutter.",
+        "zh": "夏天我們會去看看我媽媽出生的地方。",
+        "m": 1,
+        "form": [
+          "Geburtsort"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Sommer",
+            "f": [
+              "Sommer"
+            ]
+          },
+          {
+            "w": "besuchen",
+            "f": [
+              "besuchen"
+            ]
+          },
+          {
+            "w": "Mutter",
+            "f": [
+              "Mutter"
+            ]
+          }
+        ]
+      },
+      "reason": "「拜訪出生地」把用於拜訪對象的說法套到地點",
+      "sub": "fluency"
+    },
+    {
+      "word": "gefallen",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Wie hat dir der Film gestern gefallen?",
+        "zh": "你覺得昨天那部電影怎麼樣？",
+        "m": 1,
+        "form": [
+          "gefallen"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Film",
+            "f": [
+              "Film"
+            ]
+          },
+          {
+            "w": "gestern",
+            "f": [
+              "gestern"
+            ]
+          }
+        ]
+      },
+      "reason": "Wie 問的是對電影的感想，「你喜歡嗎」變成只問喜不喜歡",
+      "sub": "meaning"
+    },
+    {
+      "word": "gehen",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Am Freitag geht es leider nicht.",
+        "zh": "可惜星期五不行。",
+        "m": 3,
+        "form": [
+          "geht"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Freitag",
+            "f": [
+              "Freitag"
+            ]
+          },
+          {
+            "w": "leider",
+            "f": [
+              "leider"
+            ]
+          }
+        ]
+      },
+      "reason": "「星期五可惜行不通」語氣副詞的位置和日期搭配生硬",
+      "sub": "fluency"
+    },
+    {
+      "word": "geöffnet",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Das Museum ist von Dienstag bis Sonntag von zehn bis sechs geöffnet.",
+        "zh": "博物館星期二到星期日十點到六點開放。",
+        "m": 2,
+        "form": [
+          "geöffnet"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Museum",
+            "f": [
+              "Museum"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "Dienstag",
+            "f": [
+              "Dienstag"
+            ]
+          },
+          {
+            "w": "Sonntag",
+            "f": [
+              "Sonntag"
+            ]
+          }
+        ]
+      },
+      "reason": "「開放營業」把博物館對外開放和商家營業的用詞疊在一起",
+      "sub": "term"
+    },
+    {
+      "word": "Gepäck",
+      "path": "senses[0].examples[2]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Bitte bleiben Sie immer bei Ihrem Gepäck.",
+        "zh": "請隨時留在您的行李旁。",
+        "m": 1,
+        "form": [
+          "Gepäck"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "bleiben",
+            "f": [
+              "bleiben"
+            ]
+          },
+          {
+            "w": "immer",
+            "f": [
+              "immer"
+            ]
+          }
+        ]
+      },
+      "reason": "Gepäck allein lassen 把需有人照看的行李當作可獨處的人"
+    },
+    {
+      "word": "geradeaus",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Gehen Sie immer geradeaus.",
+        "zh": "請一直往前走。",
+        "m": 1,
+        "form": [
+          "geradeaus"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "gehen",
+            "f": [
+              "Gehen"
+            ]
+          },
+          {
+            "w": "immer",
+            "f": [
+              "immer"
+            ]
+          }
+        ]
+      },
+      "reason": "「一直往前直走」重複交代同一個直行方向",
+      "sub": "fluency"
+    },
+    {
+      "word": "geschlossen",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Lass die Fenster bitte im Winter geschlossen.",
+        "zh": "冬天請把窗戶一直關著。",
+        "m": 1,
+        "form": [
+          "geschlossen"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "lassen",
+            "f": [
+              "Lass"
+            ]
+          },
+          {
+            "w": "Fenster",
+            "f": [
+              "Fenster"
+            ]
+          },
+          {
+            "w": "Winter",
+            "f": [
+              "Winter"
+            ]
+          }
+        ]
+      },
+      "reason": "「讓窗戶保持關著」把「保持」和口語狀態詞硬接在一起",
+      "sub": "fluency"
+    },
+    {
+      "word": "geschlossen",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Am Montag ist das Museum leider geschlossen.",
+        "zh": "可惜博物館星期一不開放。",
+        "m": 2,
+        "form": [
+          "geschlossen"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Montag",
+            "f": [
+              "Montag"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "Museum",
+            "f": [
+              "Museum"
+            ]
+          },
+          {
+            "w": "leider",
+            "f": [
+              "leider"
+            ]
+          }
+        ]
+      },
+      "reason": "「博物館可惜休息」對場館開放時間的說法和語氣位置都生硬",
+      "sub": "fluency"
+    },
+    {
+      "word": "Gespräch",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Das Gespräch mit Tokio war leider sehr teuer.",
+        "zh": "可惜那通和東京聯絡的電話費用很高。",
+        "m": 3,
+        "form": [
+          "Gespräch"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "sein",
+            "f": [
+              "war"
+            ]
+          },
+          {
+            "w": "leider",
+            "f": [
+              "leider"
+            ]
+          },
+          {
+            "w": "sehr",
+            "f": [
+              "sehr"
+            ]
+          },
+          {
+            "w": "teuer",
+            "f": [
+              "teuer"
+            ]
+          }
+        ]
+      },
+      "reason": "「和東京的通話」容易讓人誤讀為與城市本身通話",
+      "sub": "fluency"
+    },
+    {
+      "word": "gestorben",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Sein Hund ist leider gestorben.",
+        "zh": "可惜他的狗過世了。",
+        "m": 1,
+        "form": [
+          "gestorben"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Hund",
+            "f": [
+              "Hund"
+            ]
+          },
+          {
+            "w": "leider",
+            "f": [
+              "leider"
+            ]
+          }
+        ]
+      },
+      "reason": "「他的狗可惜過世了」把表態的「可惜」放在主詞和述語之間",
+      "sub": "fluency"
+    },
+    {
+      "word": "gestorben",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Unsere Katze ist im Winter mit achtzehn Jahren friedlich gestorben.",
+        "zh": "我們的貓在十八歲那年的冬天安詳地走了。",
+        "m": 1,
+        "form": [
+          "gestorben"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Katze",
+            "f": [
+              "Katze"
+            ]
+          },
+          {
+            "w": "Winter",
+            "f": [
+              "Winter"
+            ]
+          },
+          {
+            "w": "Jahr",
+            "f": [
+              "Jahren"
+            ]
+          },
+          {
+            "w": "friedlich",
+            "f": [
+              "friedlich"
+            ]
+          }
+        ]
+      },
+      "reason": "「冬天時在十八歲那年」把季節和年齡寫成兩層生硬的時間修飾",
+      "sub": "fluency"
+    },
+    {
+      "word": "Getränk",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Kalte Getränke sind im Sommer sehr beliebt, besonders bei Kindern.",
+        "zh": "冷飲在夏天很受歡迎，尤其受到小朋友喜愛。",
+        "m": 1,
+        "form": [
+          "Getränke"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "kalt",
+            "f": [
+              "Kalte"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "sind"
+            ]
+          },
+          {
+            "w": "Sommer",
+            "f": [
+              "Sommer"
+            ]
+          },
+          {
+            "w": "sehr",
+            "f": [
+              "sehr"
+            ]
+          },
+          {
+            "w": "beliebt",
+            "f": [
+              "beliebt"
+            ]
+          },
+          {
+            "w": "besonders",
+            "f": [
+              "besonders"
+            ]
+          },
+          {
+            "w": "Kind",
+            "f": [
+              "Kindern"
+            ]
+          }
+        ]
+      },
+      "reason": "「很受歡迎，特別是受孩子們歡迎」重複使用相同的述語",
+      "sub": "fluency"
+    },
+    {
+      "word": "glauben",
+      "path": "senses[1].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Der Trainer glaubt fest an seine junge Mannschaft.",
+        "zh": "教練對這支年輕的球隊很有信心。",
+        "m": 2,
+        "form": [
+          "glaubt"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Trainer",
+            "f": [
+              "Trainer"
+            ]
+          },
+          {
+            "w": "fest",
+            "f": [
+              "fest"
+            ]
+          },
+          {
+            "w": "jung",
+            "f": [
+              "junge"
+            ]
+          },
+          {
+            "w": "Mannschaft",
+            "f": [
+              "Mannschaft"
+            ]
+          }
+        ]
+      },
+      "reason": "「堅定地信任」把表信念的 fest an jemanden glauben 譯成不自然的動詞搭配",
+      "sub": "fluency"
+    },
+    {
+      "word": "gleich",
+      "path": "senses[0].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Wir tragen die gleiche Größe.",
+        "zh": "我們穿同一個尺寸。",
+        "m": 1,
+        "form": [
+          "gleiche"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "tragen",
+            "f": [
+              "tragen"
+            ]
+          },
+          {
+            "w": "Größe",
+            "f": [
+              "Größe"
+            ]
+          }
+        ]
+      },
+      "reason": "單獨說有一樣的 Größe 也可能是同樣高，穿戴的動詞才指向尺碼"
+    },
+    {
+      "word": "gleich",
+      "path": "senses[2].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Farbe vom Auto ist meinem Mann ganz gleich.",
+        "zh": "車子是什麼顏色，我先生完全不在意。",
+        "m": 1,
+        "form": [
+          "gleich"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Farbe",
+            "f": [
+              "Farbe"
+            ]
+          },
+          {
+            "w": "Auto",
+            "f": [
+              "Auto"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "Mann",
+            "f": [
+              "Mann"
+            ]
+          },
+          {
+            "w": "ganz",
+            "f": [
+              "ganz"
+            ]
+          }
+        ]
+      },
+      "reason": "「車子的顏色我先生完全無所謂」缺少銜接主題與感受的用語",
+      "sub": "fluency"
+    },
+    {
+      "word": "glücklich",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Das Paar ist seit vierzig Jahren glücklich verheiratet.",
+        "zh": "這對夫妻結婚四十年了，婚姻生活一直很幸福。",
+        "m": 1,
+        "form": [
+          "glücklich"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Paar",
+            "f": [
+              "Paar"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "Jahr",
+            "f": [
+              "Jahren"
+            ]
+          },
+          {
+            "w": "verheiratet",
+            "f": [
+              "verheiratet"
+            ]
+          }
+        ]
+      },
+      "reason": "「幸福地結婚四十年」把描述婚姻狀態的 glücklich 誤接到結婚動作",
+      "sub": "fluency"
+    },
+    {
+      "word": "Glückwunsch",
+      "path": "senses[0].examples[2]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Bitte richte deinem Bruder unsere herzlichen Glückwünsche aus!",
+        "zh": "請代我們向你哥哥致上衷心的祝賀！",
+        "m": 1,
+        "form": [
+          "Glückwünsche"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "ausrichten",
+            "f": [
+              "richte",
+              "aus"
+            ]
+          },
+          {
+            "w": "Bruder",
+            "f": [
+              "Bruder"
+            ]
+          },
+          {
+            "w": "herzlich",
+            "f": [
+              "herzlichen"
+            ]
+          }
+        ]
+      },
+      "reason": "轉達祝賀時通常說 Glückwünsche ausrichten，Glückwünsche sagen 的搭配不自然"
+    },
+    {
+      "word": "gratulieren",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Hast du Oma schon zum Geburtstag gratuliert?",
+        "zh": "你已經祝奶奶生日快樂了嗎？",
+        "m": 1,
+        "form": [
+          "gratuliert"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Oma",
+            "f": [
+              "Oma"
+            ]
+          },
+          {
+            "w": "schon",
+            "f": [
+              "schon"
+            ]
+          },
+          {
+            "w": "Geburtstag",
+            "f": [
+              "Geburtstag"
+            ]
+          }
+        ]
+      },
+      "reason": "「祝賀奶奶的生日」把祝賀的對象誤寫成生日",
+      "sub": "fluency"
+    },
+    {
+      "word": "Größe",
+      "path": "senses[0].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Welche Größe tragen Sie?",
+        "zh": "您穿什麼尺寸？",
+        "m": 1,
+        "form": [
+          "Größe"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "tragen",
+            "f": [
+              "tragen"
+            ]
+          }
+        ]
+      },
+      "reason": "單獨問 Größe haben 容易同時指身高和尺碼，動詞 tragen 能交代問的是衣物尺碼"
+    },
+    {
+      "word": "Gruß",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Opa schickt uns jedes Jahr zu Weihnachten eine Karte mit lieben Grüßen.",
+        "zh": "爺爺每年聖誕節都寄給我們一張卡片，寫上親切的問候。",
+        "m": 1,
+        "form": [
+          "Grüßen"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Opa",
+            "f": [
+              "Opa"
+            ]
+          },
+          {
+            "w": "schicken",
+            "f": [
+              "schickt"
+            ]
+          },
+          {
+            "w": "Jahr",
+            "f": [
+              "Jahr"
+            ]
+          },
+          {
+            "w": "Weihnachten",
+            "f": [
+              "Weihnachten"
+            ]
+          },
+          {
+            "w": "Karte",
+            "f": [
+              "Karte"
+            ]
+          },
+          {
+            "w": "lieb",
+            "f": [
+              "lieben"
+            ]
+          }
+        ]
+      },
+      "reason": "「一張附上親切問候的卡片」錯把主動的「附上」用來描述卡片本身",
+      "sub": "fluency"
+    },
+    {
+      "word": "haben",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Wir haben am Samstag leider keine Zeit.",
+        "zh": "可惜我們星期六沒時間。",
+        "m": 1,
+        "form": [
+          "haben"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Samstag",
+            "f": [
+              "Samstag"
+            ]
+          },
+          {
+            "w": "leider",
+            "f": [
+              "leider"
+            ]
+          },
+          {
+            "w": "Zeit",
+            "f": [
+              "Zeit"
+            ]
+          }
+        ]
+      },
+      "reason": "「星期六可惜沒有時間」把語氣副詞擠在時間和述語之間",
+      "sub": "fluency"
+    }
+  ]
+}
