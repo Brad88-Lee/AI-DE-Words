@@ -56,7 +56,7 @@
 
 - 只回報你**有把握**的問題。有具體疑點、但給不出可靠的修法時，`severity` 標 `uncertain`、`fix` 填 null，`reason` 簡短說明疑點；不要硬猜。
 - 類型怎麼選：德文用錯義項（詞性、性別、助動詞、意思）報 `sense_mismatch`；德文對、但 `m` 的編號錯報 `m_wrong`；意思與編號都對、只是中文譯錯報 `zh_wrong`。
-- **審中文分兩步**（A 的 prompt 第 4-4 節第 1 點）：先只看中文、不看德文，要讀兩次才懂、搭配不是中文平常的說法、同一個字緊連 → `zh_wrong`（`sub` 寫 `fluency`）；再對照德文，找漏掉的和**多出來的**場所、動作、原因、結果 → `zh_wrong`（`sub` 寫 `meaning`）。你寫的修句也要過這兩步。
+- **審中文分兩步**（A 的 prompt 第 4-4 節第 1 點）：先只看中文、不看德文，**指得出哪裡會讀錯、哪裡搭配不通或明顯累贅**才報 `zh_wrong`（`sub` 寫 `fluency`），只是能換個更順的說法就不要報；稱謂、疊詞、動詞重疊（爺爺、好好、談談）是正常的。再對照德文，找漏掉的和**多出來的**場所、動作、原因、結果 → `zh_wrong`（`sub` 寫 `meaning`），`reason` 寫出是哪個原文沒有的事；中文需要的量詞、語序調整不算。你寫的修句也要過這兩步，能只改中文就不要動德文。
 - 例句是單獨顯示的：修飾語可以接在兩個地方、意思不同，或籠統的名詞看不出指什麼，也要報（德文要改就是 `de_unnatural`）。
 - 同一句有好幾個錯：只報一筆，`severity` 取最嚴重的、`type` 取最主要的，`fix` 是一個把全部錯都改好的完整句子，`reason` 一句話。
 - A 的 prompt 第 4-3、4-4 節的人稱與可分動詞是依語境的規則，不是逐字對照：先看義項、格、動詞變化與上下文，對的句子不要改壞。
@@ -96,7 +96,7 @@
 ```json
 [
 {"word":"fernsehen","senses":[{"i":0,"examples":[{"de":"Wir sehen abends fern.","zh":"我們晚上看電視。","m":1,"form":["sehen","fern"],"len":"短","lemmas":[{"w":"abends","f":["abends"]}]},{"de":"Darfst du am Abend mit deinen Eltern fernsehen?","zh":"你晚上可以和爸媽一起看電視嗎？","m":1,"form":["fernsehen"],"len":"中","lemmas":[{"w":"dürfen","f":["Darfst"]},{"w":"Abend","f":["Abend"]},{"w":"Eltern","f":["Eltern"]}]},{"de":"Mein Opa sieht jeden Tag drei Stunden fern.","zh":"我爺爺每週看三個小時電視。","m":1,"form":["sieht","fern"],"len":"中","lemmas":[{"w":"Opa","f":["Opa"]},{"w":"Tag","f":["Tag"]},{"w":"Stunde","f":["Stunden"]}]},{"de":"Gestern habe ich nach der Arbeit nur kurz ferngesehen und dann geschlafen.","zh":"昨天下班後我只看了一下電視，然後就睡了。","m":1,"form":["ferngesehen"],"len":"長","lemmas":[{"w":"gestern","f":["Gestern"]},{"w":"Arbeit","f":["Arbeit"]},{"w":"kurz","f":["kurz"]},{"w":"dann","f":["dann"]},{"w":"schlafen","f":["geschlafen"]}]}]}]},
-{"word":"Sache","senses":[{"i":0,"examples":[{"de":"Wo sind meine Sachen?","zh":"我的東西在哪裡？","m":1,"form":["Sachen"],"len":"短","lemmas":[{"w":"sein","f":["sind"]}]},{"de":"Pack deine Sachen, wir fahren gleich los!","zh":"收拾你的東西，我們馬上出發！","m":1,"form":["Sachen"],"len":"中","lemmas":[{"w":"packen","f":["Pack"]},{"w":"losfahren","f":["fahren","los"]},{"w":"gleich","f":["gleich"]}]},{"de":"Das ist eine wichtige Sache für mich.","zh":"這對我來說是一件重要的事情。","m":1,"form":["Sache"],"len":"中","lemmas":[{"w":"sein","f":["ist"]},{"w":"wichtig","f":["wichtige"]}]},{"de":"Wir sprechen morgen in Ruhe über die Sache mit deinem Lehrer.","zh":"我們明天好好談談你老師那件事情。","m":2,"form":["Sache"],"len":"長","lemmas":[{"w":"sprechen","f":["sprechen"]},{"w":"morgen","f":["morgen"]},{"w":"Ruhe","f":["Ruhe"]},{"w":"Lehrer","f":["Lehrer"]}]}]}]}
+{"word":"Sache","senses":[{"i":0,"examples":[{"de":"Wo sind meine Sachen?","zh":"我的東西在哪裡？","m":1,"form":["Sachen"],"len":"短","lemmas":[{"w":"sein","f":["sind"]}]},{"de":"Pack deine Sachen, wir fahren gleich los!","zh":"收拾你的東西，我們馬上出發！","m":1,"form":["Sachen"],"len":"中","lemmas":[{"w":"packen","f":["Pack"]},{"w":"losfahren","f":["fahren","los"]},{"w":"gleich","f":["gleich"]}]},{"de":"Das ist eine wichtige Sache für mich.","zh":"這對我來說是一件重要的事情。","m":1,"form":["Sache"],"len":"中","lemmas":[{"w":"sein","f":["ist"]},{"w":"wichtig","f":["wichtige"]}]},{"de":"Die Rechnung ist falsch und ich will die Sache gleich klären.","zh":"帳單有誤，我想馬上把這件事情弄清楚。","m":2,"form":["Sache"],"len":"長","lemmas":[{"w":"Rechnung","f":["Rechnung"]},{"w":"sein","f":["ist"]},{"w":"falsch","f":["falsch"]},{"w":"wollen","f":["will"]},{"w":"gleich","f":["gleich"]},{"w":"klären","f":["klären"]}]}]}]}
 ]
 ```
 

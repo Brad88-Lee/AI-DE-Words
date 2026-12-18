@@ -175,7 +175,7 @@ class Refusals(Base):
         rules["version"] += 1
         S.jsave(path, rules)
         prior = os.path.join(e.root, "prior.json")
-        S.jsave(prior, S._prior_f(e.repo, self.st()["batch"]))
+        S.jsave(prior, S._history(e.repo, self.st()["batch"]))
         args = ["formal", "--repo", e.repo, "--out-dir", os.path.join(e.root, "o"), "--batch-id", "formal-A1", "--prior", prior]
         with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
             codes = [C.main([*args, *x]) for x in (["--rules", path], [], ["--verify"], ["--max-words", "101", "--verify"])]
@@ -185,8 +185,8 @@ class Refusals(Base):
         """試跑之後成品改了試跑用過的字 → 停下，不猜；改了別的字不影響佔槽。"""
         e = self.e
         rules = E.Rules(RULES)
-        prior = S._prior_f(e.repo, self.st()["batch"])
-        trials = C.check_prior(e.repo, prior, rules)
+        hist = S._history(e.repo, self.st()["batch"])
+        prior = hist["prior"]
         final = W.jread(e.path("final/de_final.json"))
         index = json.dumps(W.jread(e.path("de_word_index.json"))).encode()
         trial = {w["word"] for r in TRIAL for w in e.round_json(r)["words"]}
@@ -196,6 +196,7 @@ class Refusals(Base):
             x = next(x for x in data if pick(x["word"]))
             x["senses"][0]["zh"] = x["senses"][0]["zh"] + ["測試"]
             return SRC.Source(json.dumps(data, ensure_ascii=False).encode(), index)
+        trials = C.check_prior(e.repo, src(lambda w: w not in trial), prior, hist["failed"], rules)
         self.assertEqual(len(C.adopt(e.repo, src(lambda w: w not in trial), rules, "A1", prior, trials)), 65)
         with self.assertRaises(SRC.Fatal) as cm:
             C.adopt(e.repo, src(lambda w: w in trial), rules, "A1", prior, trials)
@@ -212,6 +213,165 @@ class Refusals(Base):
         back = {w["word"] for w in e.round_json("E9002")["words"] if w["level"] == "A1"}
         self.assertLessEqual(back, {s["word"] for s in man["slots"]})
         self.assertEqual(man["selection"]["total"]["sentences"], 8040)
+
+
+class History(Base):
+    """D0234：換批時重驗已經做完的批次（H1、M1）、結果要齊（M2）、三輪全失敗（M3）、錯名的 F（L1）。"""
+    batch = None
+
+    def run_batch(self, *levels):
+        for lv in levels:
+            self.e.switch(batch=f"formal-{lv}")
+            rounds = self.st()["batch"]["rounds"]
+            for x in rounds:
+                forge_f(self.e, x)
+            finish(self.e, rounds)
+
+    def commit(self, rel, data):
+        e = self.e
+        S.jsave(e.path(rel), data)
+        who = ("-c", "user.name=t", "-c", "user.email=t@t")
+        X.git(e.repo, *who, "add", rel)
+        X.git(e.repo, *who, "commit", "-q", "-m", "test")
+        e.head = X.git(e.repo, "rev-parse", "HEAD")
+
+    def test_h1_level_swap_after_a1(self):
+        """A1 做完後兩個詞對調級別：各級別的總數都不變，但一個義項會重複、另一個會漏掉 → 不換批。"""
+        self.run_batch("A1")
+        ix = W.jread(self.e.path("de_word_index.json"))
+        d = ix["words"]
+        d["abfahren"], d["Ahnung"] = d["Ahnung"], d["abfahren"]
+        self.commit("de_word_index.json", ix)
+        before = self.e.snapshot()
+        with self.assertRaises(S.Fatal) as cm:
+            self.e.switch(batch="formal-A2")
+        self.assertIn("abfahren", str(cm.exception))
+        self.assertIn("Ahnung", str(cm.exception))
+        self.assertEqual(self.e.snapshot(), before)
+
+    def test_h1_content_seq_and_commit(self):
+        """已經做完的級別：意思改過 → 擋（隔一批也擋）；只有 seq 移位不擋。"""
+        self.run_batch("A1", "A2")
+        e = self.e
+        src = SRC.Source.from_paths(e.path("final/de_final.json"), e.path("de_word_index.json"))
+        man = self.man()
+        moved = copy.deepcopy(man)
+        for s in moved["slots"] + moved["adopted"]:
+            s["seq"] += 1
+        self.assertEqual(SRC.check_coverage(moved, src, seq=False), [])
+        self.assertEqual(len(SRC.check_coverage(moved, src)), 2010)
+        hist = S._history(e.repo, self.st()["batch"])
+        word = man["slots"][0]["word"]
+        data = copy.deepcopy(src.entries)
+        next(x for x in data if x["word"] == word)["senses"][0]["zh"].append("測試")
+        new = SRC.Source(json.dumps(data, ensure_ascii=False).encode(), W.read(e.path("de_word_index.json")).encode())
+        C.check_prior(e.repo, src, hist["prior"], hist["failed"], E.Rules(RULES))
+        with self.assertRaises(SRC.Fatal) as cm:
+            C.check_prior(e.repo, new, hist["prior"], hist["failed"], E.Rules(RULES))
+        self.assertIn(f"{word} 0", str(cm.exception))
+
+    def test_m1_old_manifest_round_file_archive(self):
+        e = self.e
+        self.run_batch("A1", "A2")
+        rel = "word/manifest_formal-A1.json"
+        good = e.text(rel)
+        m = W.jread(e.path(rel))
+        for x in m["adopted"]:                                             # 整個字換成另一個真的有 F、但沒有這個字的試跑輪
+            if x["word"] == "ankommen":
+                self.assertEqual(x["round"], "E9001")
+                x["round"] = "E9002"
+        S.jsave(e.path(rel), m)
+        self.refused("formal-B1", "manifest_formal-A1")                    # 總管：和存檔記的 sha256 不同
+        hist = S._history
+        with self.assertRaises(SRC.Fatal) as cm:                           # 切輪程式自己也抓得到來源輪次不對
+            st = self.st()["batch"]
+            arch = e.path("metrics/de_example_batch_formal-A1.json")
+            keep = e.text("metrics/de_example_batch_formal-A1.json")
+            x = W.jread(arch)
+            x["batch"]["manifest_sha256"] = S.sha256_file(e.path(rel))
+            S.jsave(arch, x)
+            h = hist(e.repo, st)
+            put(e, "metrics/de_example_batch_formal-A1.json", keep)
+            src = SRC.Source.from_paths(e.path("final/de_final.json"), e.path("de_word_index.json"))
+            C.check_prior(e.repo, src, h["prior"], h["failed"], E.Rules(RULES))
+        self.assertIn("採用的槽", str(cm.exception))
+        put(e, rel, good)
+        for rel in ("word/E0001.json", "word/E9003.json", "metrics/de_example_batch_trial1.json", "metrics/de_example_batch_formal-A1.json"):
+            keep = e.text(rel)
+            os.remove(e.path(rel))
+            self.refused("formal-B1", os.path.basename(rel))
+            put(e, rel, keep)
+        e.switch(batch="formal-B1")
+
+    def test_m2_incomplete_results(self):
+        e = self.e
+        os.remove(e.path("word/E9003F.json"))
+        b = self.st()["batch"]
+        del b["results"]["E9003"]
+        e.set_state(batch=b)
+        for kw in ({"round": "E9002"}, {"round": "E9002", "last_round": "E9002", "batch": dict(b, rounds=b["rounds"][:2])}):
+            raw = dict(W.jread(e.path("state.json")), **kw)
+            S.jsave(e.path("state.json"), raw)
+            before = e.snapshot()
+            with self.assertRaises(S.Fatal):
+                e.switch(batch="formal-A1")
+            self.assertEqual(e.snapshot(), before)
+
+    def test_m3_all_trial_rounds_failed(self):
+        e = X.Env(start=False)
+        self.addCleanup(e.close)
+        trial_done(e, failed=TRIAL)
+        e.switch(batch="formal-A1")
+        man = W.jread(e.path("word/manifest_formal-A1.json"))
+        self.assertEqual((man["prior"], man["adopted"], [x["round"] for x in man["failed"]]), ([], [], TRIAL))
+        self.assertEqual(man["selection"]["total"], {"words": 1787, "senses": 2010, "sentences": 8040})
+        self.assertEqual(sum(x["sentences"] for x in man["rounds"]), 8040)
+        e.human("continue")
+        self.assertEqual(e.deliver("A")["verdict"], "pass")
+
+    def test_cli_prior_must_match_earlier_batches(self):
+        """直接呼叫切輪程式、清單少一份試跑的 F（檔也拿掉）：和 A1 清冊記的 prior 不同 → 拒絕；說成失敗也一樣。"""
+        self.run_batch("A1")
+        e = self.e
+        h = S._history(e.repo, self.st()["batch"])
+        os.remove(e.path("word/E9001F.json"))
+        h["prior"] = [x for x in h["prior"] if x["round"] != "E9001"]
+        path = os.path.join(e.root, "prior.json")
+        args = ["formal", "--repo", e.repo, "--out-dir", os.path.join(e.root, "o"), "--batch-id", "formal-A2", "--prior", path]
+        for failed in ([], [{"round": "E9001", "batch_id": "trial1"}]):
+            S.jsave(path, dict(h, failed=failed))
+            err = io.StringIO()
+            with contextlib.redirect_stderr(err):
+                self.assertEqual(C.main(args), 2)
+            self.assertIn("對不上" if not failed else "不一致", err.getvalue())
+
+    def test_l1_odd_f_names(self):
+        e = self.e
+        for name in ("E０００１F.json", "E001F.json", "e0001F.json"):
+            put(e, f"word/{name}", "[]")
+            self.refused(word="檔名不對")
+            os.remove(e.path(f"word/{name}"))
+        e.switch(batch="formal-A1")
+        put(e, "word/E０００１F.json", "[]")
+        e.human("continue")
+        self.assertEqual((self.st()["status"], self.st()["pause_reason"]), ("stopped", "inconsistent"))
+
+    def test_l2_prompt_example_words_are_adopted(self):
+        """三份 prompt 的範例字在 formal-A1 是採用的、不會再生；採用它們的那一輪若失敗，字會回到 slots（那時要另挑範例字）。"""
+        words = {"fernsehen", "Sache"}
+
+        def where(e):
+            e.switch(batch="formal-A1")
+            m = W.jread(e.path("word/manifest_formal-A1.json"))
+            return [words & {s["word"] for s in m[k]} for k in ("adopted", "slots")]
+        self.assertEqual(where(self.e), [words, set()])
+        e = X.Env(start=False)
+        self.addCleanup(e.close)
+        trial_done(e, failed=("E9001",))
+        self.assertEqual(where(e), [set(), words])
+
+    def test_shared_constants(self):
+        self.assertEqual((S.F_FILE, S.FORMAL_BATCHES), (SRC.F_FILE, tuple(SRC.FORMAL_BATCH)))
 
 
 class Run(Base):
@@ -240,7 +400,7 @@ class Run(Base):
         self.assertEqual(e.deliver("A")["verdict"], "pass")
 
     def test_limit_pauses_and_never_skips(self):
-        """正式批到上限：短暫停、再失敗就停止等人；不記 failed、不接下一輪（R03）。"""
+        """正式批到上限：短暫停、到期自動恢復多一次、再失敗就停止等人；redo 之後走完。從頭到尾不記 failed、不接下一輪（R03）。"""
         e = self.e
         e.human("continue")
         bad = X.synth_a(e.round_json())
@@ -251,6 +411,27 @@ class Run(Base):
         self.assertEqual((st["round"], st["status"], st["pause_reason"]), ("E0001", "paused", "a_file_error"))
         self.assertEqual(st["batch"]["results"], {})
         self.assertNotIn("試跑批", e.text("attempts/E0001A-try3/check_report.md"))
+        e.now = st["paused_until"]
+        S.on_resume_due(e.repo, e.now)
+        self.assertEqual((self.st()["round"], self.st()["status"]), ("E0001", "waiting"))
+        self.assertEqual(e.deliver("A", out=X.a_text(bad))["verdict"], "fail")
+        st = self.st()
+        self.assertEqual((st["round"], st["status"], st["batch"]["results"]), ("E0001", "stopped", {}))
+        e.human("redo", stage="A")
+        self.assertEqual([x["verdict"] for x in e.run_round_ok()], ["pass"] * 3)
+        st = self.st()
+        self.assertEqual((st["round"], sorted(st["batch"]["results"])), ("E0002", ["E0001"]))
+        self.assertEqual(st["batch"]["results"]["E0001"]["deliveries"], {"A": 5, "B": 1, "C": 1})
+
+    def test_manual_continue_resets_pause(self):
+        """到期之前人工 continue：短暫停的額度歸零，再失敗是再一次短暫停（手冊寫明的差異，D0234 第二節第 3 題）。"""
+        e = self.e
+        e.human("continue")
+        for _ in range(3):
+            e.deliver("A", out="[]")
+        e.human("continue")
+        e.deliver("A", out="[]")
+        self.assertEqual((self.st()["round"], self.st()["status"]), ("E0001", "paused"))
 
     def test_last_round_asks_human(self):
         e = self.e
@@ -308,6 +489,8 @@ class Shape(Base):
         bad(lambda m: m.update(level="A2"))
         bad(lambda m: m.update(seed=1))
         bad(lambda m: m.update(prior=[]))
+        bad(lambda m: m.update(failed=[{"round": "E9001", "batch_id": "trial1"}]))              # 同一輪又有 F 又失敗
+        bad(lambda m: m.update(failed=[{"round": "E0001", "batch_id": "formal-A1"}]))
         bad(lambda m: m["prior"].reverse())
         bad(lambda m: m["prior"][0].update(f_sha256="x"))
         bad(lambda m: m["prior"][0].update(batch_id="formal-A1"))

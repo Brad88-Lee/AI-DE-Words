@@ -17,6 +17,7 @@
 - 槽位清冊（manifest）：每個 (word, i) 一筆：級別、seq、輪次、句數 n、fp、adopted（一律 null，見下一條）。
   輪次檔記 slots_sha256＝canon(清冊的 slots) 的 sha256；清冊記每個輪次檔的 sha256，所以兩邊不互相引用。
 - 正式批的清冊（mode formal，一個級別一批；D0232）另外有：level、prior（換批時已經收下的每一份 F：輪次、批次、sha256）、
+  failed（試跑明確記為失敗、沒有 F 的輪；prior 加 failed 剛好是試跑的全部輪，D0234 M2、M3）、
   adopted（這個級別採用試跑句子的槽：字、義項、級別、seq、n、fp、來源輪次）。slots 是這一批要生的，adopted 是不用生的，
   兩邊不重疊、合起來剛好是這個級別的全部義項（R07：每個槽恰好一個有效來源）。試跑的清冊不改（sha256 已固定）。
 """
@@ -257,11 +258,13 @@ def check_versions(obj, where, norm_version, rules_version=None):
 SLOT_KEYS = ("word", "i", "level", "seq", "round", "n", "fp", "adopted")
 ADOPTED_KEYS = ("word", "i", "level", "seq", "round", "n", "fp")
 PRIOR_KEYS = ("round", "batch_id", "f_sha256")
+FAILED_KEYS = ("round", "batch_id")
+F_FILE = r"[EWT][0-9]{4}F\.json"     # word/ 裡 F 的檔名；結尾是 F.json 卻不合這個樣子的是錯名，換批與派工都擋（D0234 L1）
 MANIFEST_KEYS = {
     "trial": ("schema_version", "kind", "batch_id", "mode", "chunker", "rules_version", "norm_version", "fp_version",
               "source", "seed", "selection", "rounds", "slots_sha256", "slots"),
     "formal": ("schema_version", "kind", "batch_id", "mode", "chunker", "rules_version", "norm_version", "fp_version",
-               "source", "level", "selection", "prior", "rounds", "slots_sha256", "adopted", "slots")}
+               "source", "level", "selection", "prior", "failed", "rounds", "slots_sha256", "adopted", "slots")}
 FORMAL_SELECTION_KEYS = ("max_words", "split", "order", "sizes", "total")
 
 
@@ -380,8 +383,16 @@ def _check_formal(m, names, bad):
     if any(s["level"] != lv for s in slots):
         bad(f"slots 有不是 {lv} 的字")
     prior = m["prior"]
-    if not isinstance(prior, list) or not prior:
-        bad("prior 要是非空陣列（換批時已經收下的 F）")
+    failed = m["failed"]
+    if not isinstance(prior, list) or not isinstance(failed, list) or not (prior or failed):
+        bad("prior、failed 要是陣列，不能兩個都空（試跑的每一輪不是有 F 就是明確失敗，D0234 M2、M3）")
+    for p in failed:
+        if not isinstance(p, dict) or tuple(p) != FAILED_KEYS or not isinstance(p["round"], str) or not TRIAL_ROUND.fullmatch(p["round"]) \
+                or not isinstance(p["batch_id"], str) or not BATCH_ID.fullmatch(p["batch_id"]) or p["batch_id"] in FORMAL_BATCH:
+            bad("failed 的每筆鍵要依序是 " + "、".join(FAILED_KEYS) + "，而且只能是試跑輪（正式批沒有失敗的輪）")
+    gone = [p["round"] for p in failed]
+    if gone != sorted(set(gone)):
+        bad("failed 要照輪號排、不重複")
     seen = []
     for p in prior:
         if not isinstance(p, dict) or tuple(p) != PRIOR_KEYS:
@@ -392,8 +403,8 @@ def _check_formal(m, names, bad):
         if (TRIAL_ROUND.fullmatch(p["round"]) is None) != (p["batch_id"] in FORMAL_BATCH):
             bad(f"prior 的輪號和批次不合：{p['round']}、{p['batch_id']}")
         seen.append(p["round"])
-    if seen != sorted(set(seen)) or set(seen) & set(names):
-        bad("prior 要照輪號排、不重複，也不能是這一批的輪次")
+    if seen != sorted(set(seen)) or set(seen) & (set(names) | set(gone)):
+        bad("prior 要照輪號排、不重複，也不能是這一批或 failed 的輪次")
     done = [FORMAL_BATCH[p["batch_id"]] for p in prior if p["batch_id"] in FORMAL_BATCH]
     if set(done) != set(CEFR[:CEFR.index(lv)]):
         bad(f"prior 的正式批要剛好是 {lv} 之前的級別（照 {'→'.join(CEFR)} 的順序做）")
@@ -434,14 +445,16 @@ def _check_formal(m, names, bad):
         bad(f"selection.total 要是 {want}（slots 加 adopted）")
 
 
-def check_coverage(m, source):
-    """正式批：slots 加 adopted 剛好是成品裡這個級別的全部義項，n、seq、指紋都相同（R05、R07）。回傳對不上的清單。"""
+def check_coverage(m, source, seq=True):
+    """正式批：slots 加 adopted 剛好是成品裡這個級別的全部義項，n、seq、指紋都相同（R05、R07）。回傳對不上的清單。
+    seq=False：已經做完的批次換批時重驗用（D0234 H1）。別的詞條增刪會讓 seq 移位，句子仍對得上，所以不比 seq。"""
     want = {(e["word"], k): (source.pos[e["word"]] + 1, max(4, len(s["zh"])), fingerprint(e["word"], m["level"], s))
             for e in source.entries if source.level[e["word"]] == m["level"] for k, s in enumerate(e["senses"])}
     have = {(s["word"], s["i"]): (s["seq"], s["n"], s["fp"]) for s in (*m["slots"], *m["adopted"])}
     errs = [f"清冊沒有涵蓋：{w} {i}" for w, i in want if (w, i) not in have]
     errs += [f"成品的 {m['level']} 沒有這個義項：{w} {i}" for w, i in have if (w, i) not in want]
-    errs += [f"和成品不同（seq、句數或指紋）：{w} {i}" for (w, i), v in have.items() if want.get((w, i), v) != v]
+    k = 0 if seq else 1
+    errs += [f"和成品不同（{'seq、' if seq else ''}句數或指紋）：{w} {i}" for (w, i), v in have.items() if want.get((w, i), v)[k:] != v[k:]]
     return errs
 
 

@@ -29,9 +29,12 @@ trial：照 D0206 第七節＋D0208 R12 挑試跑的字、切三輪，寫出三�
   4. 每個字帶全部義項（完整輪）；義項帶 i、n＝max(4, 意思數)、fp（指紋）與成品的欄位（不帶 parts、parts_form）。
 
 formal（正式批，D0232）：一個級別一批，批次名決定級別；輪號接在已收的正式輪之後（formal-A1 從 E0001 起）。不用亂數。
-  --prior：總管給的清單 [{"round","batch_id","f_sha256"}…]＝換批時已經收下的每一份 F（試跑與之前的正式批），照輪號排。
-  1. 先核對 prior（read_prior、check_prior）：word/ 裡的 E####F.json 剛好是這些、sha256 相同；每一批的清冊在、輪次對得上
-     （正式批要整批都在；試跑批可以少掉失敗的輪）。
+  --prior：總管給的 {"prior":[{"round","batch_id","f_sha256"}…],"failed":[{"round","batch_id"}…]}：已經收下的每一份 F
+     （試跑與之前的正式批）與試跑明確失敗的輪，都照輪號排。試跑三輪全失敗時 prior 是空的，全部的字都要生（D0234 M3）。
+  1. 先核對歷史（read_prior、check_prior；D0234 H1、M1）：word/ 裡的 E####F.json 剛好是 prior、sha256 相同、沒有錯名的 F；
+     每一批的清冊在、輪次檔的 sha256 和清冊相同、輪次齊（正式批每一輪都有 F；試跑的每一輪不是有 F 就是在 failed）；
+     已經做完的正式批：它的 prior、failed 和現在的清單一致、採用的槽和試跑清冊逐筆相同，而且用**現在的成品**重算涵蓋
+     （成品改過、或詞條換了級別，就停下由人決定遷移或重生；只有 seq 移位不擋）。
   2. 試跑的句子佔槽（adopt，R07）：每一份試跑的 F 用現在的規則重跑 D 檢查（階段 F、帶全部已收的 F），ERROR 要是 0；
      這個級別的字，輪次檔裡的義項要和現在的成品逐欄相同（含指紋）。有一項不過就停（結束碼 2），不猜、不自動改成重生。
   3. 要生的字＝這個級別的字扣掉採用的，照成品的順序、平均分成最少的輪數，每輪不超過 --max-words。
@@ -44,6 +47,7 @@ formal（正式批，D0232）：一個級別一批，批次名決定級別；輪
 import argparse
 import os
 import random
+import re
 import shutil
 import subprocess
 import sys
@@ -228,16 +232,23 @@ def build(src, rules_version, batch_id, seed, rounds, sizes):
 def read_prior(path):
     """總管給的已收 F 清單。只驗型別；輪號、批次、順序的關係由清冊檢查（de_example_src._check_formal）驗。"""
     data = E.W.read_json(path, "已收的 F 清單")
-    if not isinstance(data, list) or not data or not all(
-            isinstance(p, dict) and set(p) == set(S.PRIOR_KEYS) and all(isinstance(v, str) for v in p.values()) for p in data):
-        raise Fatal(f"--prior 要是非空陣列，每筆剛好有 {'、'.join(S.PRIOR_KEYS)}（字串）")
-    for p in data:
-        if not S.ROUND_NAME.fullmatch(p["round"]) or not S.BATCH_ID.fullmatch(p["batch_id"]) or not S.HEX64.fullmatch(p["f_sha256"]):
-            raise Fatal(f"--prior 的值不對：{p['round']!r}、{p['batch_id']!r}")
-    rounds = [p["round"] for p in data]
-    if rounds != sorted(set(rounds)):
-        raise Fatal("--prior 要照輪號排、不重複")
-    return [{k: p[k] for k in S.PRIOR_KEYS} for p in data]
+    if not isinstance(data, dict) or set(data) != {"prior", "failed"} or not (data["prior"] or data["failed"]):
+        raise Fatal("--prior 要是 {prior, failed} 兩個陣列，不能兩個都空")
+    out = []
+    for name, keys in (("prior", S.PRIOR_KEYS), ("failed", S.FAILED_KEYS)):
+        items = data[name]
+        if not isinstance(items, list) or not all(
+                isinstance(p, dict) and set(p) == set(keys) and all(isinstance(v, str) for v in p.values()) for p in items):
+            raise Fatal(f"--prior 的 {name} 要是陣列，每筆剛好有 {'、'.join(keys)}（字串）")
+        for p in items:
+            if not S.ROUND_NAME.fullmatch(p["round"]) or not S.BATCH_ID.fullmatch(p["batch_id"]) \
+                    or not S.HEX64.fullmatch(p.get("f_sha256", "0" * 64)):
+                raise Fatal(f"--prior 的值不對：{p['round']!r}、{p['batch_id']!r}")
+        rounds = [p["round"] for p in items]
+        if rounds != sorted(set(rounds)):
+            raise Fatal(f"--prior 的 {name} 要照輪號排、不重複")
+        out.append([{k: p[k] for k in keys} for p in items])
+    return tuple(out)
 
 
 def _read(path, what):
@@ -248,18 +259,22 @@ def _read(path, what):
         raise Fatal(f"{what}讀不到：{path}（{e.strerror}）")
 
 
-def check_prior(repo, prior, rules):
-    """已收的 F 和清單、清冊對得上（R07：沒有缺輪、沒有孤立的 F）。回傳 {試跑的批次名: 清冊}。"""
+def check_prior(repo, src, prior, failed, rules):
+    """已經做完的批次和清單、清冊、輪次檔、現在的成品都對得上（R05、R07、D0234 H1、M1～M3）。回傳 {試跑的批次名: 清冊}。"""
     word = os.path.join(repo, "word")
     want = {p["round"]: p for p in prior}
-    have = sorted(m.group(1) for m in map(E.ACCEPTED_F.fullmatch, os.listdir(word)) if m)
+    names = os.listdir(word)
+    odd = sorted(n for n in names if n.endswith("F.json") and not re.fullmatch(S.F_FILE, n))
+    if odd:
+        raise Fatal(f"word/ 有檔名不對的 F：{odd[:3]}（先由人處理）")
+    have = sorted(m.group(1) for m in map(E.ACCEPTED_F.fullmatch, names) if m)
     if have != sorted(want):
         raise Fatal(f"word/ 裡的 F 和已收的清單不同：多出 {sorted(set(have) - set(want))}、缺少 {sorted(set(want) - set(have))}")
     for rid, p in want.items():
         if S.sha256(_read(os.path.join(word, f"{rid}F.json"), "已收的 F ")) != p["f_sha256"]:
             raise Fatal(f"word/{rid}F.json 和收下時的 sha256 不同（被改過）")
-    trials = {}
-    for bid in sorted({p["batch_id"] for p in prior}):
+    mans = {}
+    for bid in sorted({p["batch_id"] for p in (*prior, *failed)}):
         formal = bid in S.FORMAL_BATCH
         man = S.check_manifest(E.W.read_json(os.path.join(word, f"manifest_{bid}.json"), f"批次 {bid} 的清冊"),
                                E.NORM_VERSION, None if formal else rules.version, require_commit=True)
@@ -267,11 +282,36 @@ def check_prior(repo, prior, rules):
             raise Fatal(f"manifest_{bid}.json 裡的批次是 {man['batch_id']}")
         mine = [r["round"] for r in man["rounds"]]
         got = [p["round"] for p in prior if p["batch_id"] == bid]
-        if (got != mine) if formal else not set(got) <= set(mine):
-            raise Fatal(f"批次 {bid} 已收的輪次 {got} 和清冊的 {mine} 對不上")
-        if not formal:
-            trials[bid] = man
+        lost = [p["round"] for p in failed if p["batch_id"] == bid]
+        if sorted(got + lost) != mine or (formal and lost):
+            raise Fatal(f"批次 {bid} 已收 {got}、失敗 {lost}，和清冊的 {mine} 對不上（每一輪都要有結果）")
+        for r in man["rounds"]:
+            if S.sha256(_read(os.path.join(word, f"{r['round']}.json"), "輪次檔")) != r["file_sha256"]:
+                raise Fatal(f"word/{r['round']}.json 和清冊 {bid} 記的 sha256 不同（被改過）")
+        mans[bid] = man
+    trials = {b: m for b, m in mans.items() if b not in S.FORMAL_BATCH}
+    if len(trials) != 1:
+        raise Fatal(f"正式批之前要剛好有一個試跑批：{sorted(trials)}")
+    for bid, man in mans.items():
+        if bid not in trials:
+            _check_done(bid, man, src, prior, failed, next(iter(trials.values())))
     return trials
+
+
+def _check_done(bid, man, src, prior, failed, trial):
+    """已經做完的正式批：和現在的清單、試跑清冊、現在的成品一致。各批對同一份成品都剛好涵蓋自己的級別，
+    而一個詞條只有一個級別，所以批與批之間也不會有重複或漏掉的槽（D0234 H1）。"""
+    before = S.CEFR[:S.CEFR.index(man["level"])]
+    if man["failed"] != failed or man["prior"] != [p for p in prior if p["batch_id"] not in S.FORMAL_BATCH
+                                                   or S.FORMAL_BATCH[p["batch_id"]] in before]:
+        raise Fatal(f"清冊 {bid} 的 prior、failed 和現在的清單不一致（之前批次的 F 少了或換過）")
+    ok = {p["round"] for p in prior}
+    key = lambda s: (s["word"], s["i"], s["round"], s["n"], s["fp"])
+    if sorted(map(key, man["adopted"])) != sorted(key(s) for s in trial["slots"] if s["level"] == man["level"] and s["round"] in ok):
+        raise Fatal(f"清冊 {bid} 採用的槽和試跑清冊不同（來源輪次、句數或指紋）")
+    bad = S.check_coverage(man, src, seq=False)
+    if bad:
+        raise Fatal(f"批次 {bid} 做完之後成品改過，{len(bad)} 處對不上：{'；'.join(bad[:6])}（先由人決定遷移或重生，R05）")
 
 
 def recheck_trial(repo, rid, man, rules):
@@ -323,14 +363,14 @@ def adopt(repo, src, rules, level, prior, trials):
     return sorted(out, key=lambda a: (a["seq"], a["i"]))
 
 
-def build_formal(repo, src, rules, batch_id, prior, max_words):
+def build_formal(repo, src, rules, batch_id, prior, failed, max_words):
     """回傳 {檔名: 位元組}（輪次檔與清冊）。不寫檔。"""
     if batch_id not in S.FORMAL_BATCH:
         raise Fatal(f"正式批的批次名要是 {'、'.join(S.FORMAL_BATCH)} 之一：{batch_id!r}")
     if not 1 <= max_words <= S.FORMAL_MAX_WORDS:
         raise Fatal(f"--max-words 要是 1～{S.FORMAL_MAX_WORDS}：{max_words}")
     level = S.FORMAL_BATCH[batch_id]
-    trials = check_prior(repo, prior, rules)
+    trials = check_prior(repo, src, prior, failed, rules)
     adopted = adopt(repo, src, rules, level, prior, trials)
     used = {a["word"] for a in adopted}
     words = [e["word"] for e in src.entries if src.level[e["word"]] == level and e["word"] not in used]
@@ -352,7 +392,7 @@ def build_formal(repo, src, rules, batch_id, prior, max_words):
                  "total": {"words": len(words) + len(used), "senses": len(slots) + len(adopted),
                            "sentences": sum(s["n"] for s in (*slots, *adopted))}}
     head = {"schema_version": S.SCHEMA_VERSION, "kind": "example_manifest", "mode": "formal", **common, "level": level,
-            "selection": selection, "prior": prior, "rounds": entries, "slots_sha256": ssha, "adopted": adopted}
+            "selection": selection, "prior": prior, "failed": failed, "rounds": entries, "slots_sha256": ssha, "adopted": adopted}
     files[f"manifest_{batch_id}.json"] = S.dump_lines(head, "slots", slots)
     return files
 
@@ -547,7 +587,7 @@ def main(argv=None):
         if args.source_commit:
             check_commit(args.repo, args.source_commit, src)
         if args.cmd == "formal":
-            files = build_formal(args.repo, src, rules, args.batch_id, read_prior(args.prior), args.max_words)
+            files = build_formal(args.repo, src, rules, args.batch_id, *read_prior(args.prior), args.max_words)
         else:
             files = build(src, rules.version, args.batch_id, args.seed, args.rounds, args.sizes)
         self_check(files, src, rules.version)
