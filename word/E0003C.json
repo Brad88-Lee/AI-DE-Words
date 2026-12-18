@@ -1,0 +1,639 @@
+{
+ "p_check_id": "404346fe6a0befd5",
+ "decisions": [
+  {
+   "word": "erlauben",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「從星期一起再做運動」的時間起點和恢復動作擠在一起"
+  },
+  {
+   "word": "fahren",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「今天可惜只行駛」把語氣副詞放在時間副詞和述語之間，讀起來突兀"
+  },
+  {
+   "word": "fahren",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「坐車」漏掉 mit dem Auto 指明的汽車"
+  },
+  {
+   "word": "falsch",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "德文的問題成立，但 B 的修句用過去式 lag，A1 少用；改寫成現在完成式的 falsches Geld 寫進 extra"
+  },
+  {
+   "word": "falsch",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「坐回去」單獨讀時沒有交代要搭車折返"
+  },
+  {
+   "word": "Farbe",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "這句 m=2（顏料），改成「油漆」會和義項的譯法不一致；A 的譯法可以接受"
+  },
+  {
+   "word": "fehlen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「在學校缺席」把未到的地點寫成行為發生的地點"
+  },
+  {
+   "word": "Feier-",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「節慶假日」容易讓人以為一定有節慶活動，Feiertag 在此指公定假日"
+  },
+  {
+   "word": "Feier-",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：die meisten 是 viel 的最高級，不是副詞 meist，且此處 Feiertag 是國定假日"
+  },
+  {
+   "word": "fertig",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「完全筋疲力盡」重複表達已經耗盡體力"
+  },
+  {
+   "word": "Feuer",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Nachbarhaus 指隔壁那棟房子，「鄰居家」把起火地點縮限為某戶住家"
+  },
+  {
+   "word": "Film",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「簡短的影片」用來形容影片的時長不自然"
+  },
+  {
+   "word": "Film",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「簡短影片」用來形容影片的時長不自然"
+  },
+  {
+   "word": "Firma",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「這裡當地」重複指同一個地點"
+  },
+  {
+   "word": "Fleisch",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「新鮮肉」缺少形容詞與名詞的連接，且長修飾語讓句子難讀"
+  },
+  {
+   "word": "Flugzeug",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：klein 說的是早餐份量小，「簡單」改成了內容或做法"
+  },
+  {
+   "word": "fragen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「向我問去火車站的路」的問路搭配生硬"
+  },
+  {
+   "word": "Freizeit",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「工作之餘我可惜」把「可惜」錯接到主詞後"
+  },
+  {
+   "word": "freuen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「對湯姆送的花感到很高興」把引發情緒的事物硬接成「對花」"
+  },
+  {
+   "word": "freuen",
+   "path": "senses[2].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「數學的好成績」的修飾關係不自然"
+  },
+  {
+   "word": "Freund",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：單獨閱讀時，為說話者的家人做飯的 Freund 也可能只是朋友"
+  },
+  {
+   "word": "Frühstück",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「吃很久的早餐」容易把「很久」讀成形容早餐本身"
+  },
+  {
+   "word": "Fuß",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「我的腳到晚上非常痛」把說明時間的成分擠在部位和症狀之間"
+  },
+  {
+   "word": "geben",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的「餵」改掉了義項「給」的譯法；改寫進 extra 保留「給」"
+  },
+  {
+   "word": "geben",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「明天可惜沒有課」把語氣副詞擠在時間和述語之間"
+  },
+  {
+   "word": "Geburtsort",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「拜訪出生地」把用於拜訪對象的說法套到地點"
+  },
+  {
+   "word": "gefallen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "Wie hat dir … gefallen 譯「你喜歡嗎」可以接受，B 的修句丟掉義項「喜歡」的譯法"
+  },
+  {
+   "word": "gehen",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「星期五可惜行不通」語氣副詞的位置和日期搭配生硬"
+  },
+  {
+   "word": "geöffnet",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "m=2 是營業中的，B 的「開放」丟掉營業；改寫進 extra"
+  },
+  {
+   "word": "Gepäck",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Gepäck allein lassen 把需有人照看的行李當作可獨處的人"
+  },
+  {
+   "word": "geradeaus",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「一直往前直走」重複交代同一個直行方向"
+  },
+  {
+   "word": "geschlossen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「讓窗戶保持關著」把「保持」和口語狀態詞硬接在一起"
+  },
+  {
+   "word": "geschlossen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "m=2 是休息中的，B 的「不開放」丟掉休息；改寫進 extra 只調整「可惜」的位置"
+  },
+  {
+   "word": "Gespräch",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "m=3 是通話，B 的「那通電話」丟掉通話；改寫進 extra"
+  },
+  {
+   "word": "gestorben",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「他的狗可惜過世了」把表態的「可惜」放在主詞和述語之間"
+  },
+  {
+   "word": "gestorben",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「走了」偏離義項「去世的」的譯法；改寫進 extra"
+  },
+  {
+   "word": "Getränk",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「很受歡迎，特別是受孩子們歡迎」重複使用相同的述語"
+  },
+  {
+   "word": "glauben",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「很有信心」偏離義項「信任」的譯法；改寫進 extra"
+  },
+  {
+   "word": "gleich",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：單獨說有一樣的 Größe 也可能是同樣高，穿戴的動詞才指向尺碼"
+  },
+  {
+   "word": "gleich",
+   "path": "senses[2].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「車子的顏色我先生完全無所謂」缺少銜接主題與感受的用語"
+  },
+  {
+   "word": "glücklich",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「幸福地結婚四十年」把描述婚姻狀態的 glücklich 誤接到結婚動作"
+  },
+  {
+   "word": "Glückwunsch",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：轉達祝賀時通常說 Glückwünsche ausrichten，Glückwünsche sagen 的搭配不自然"
+  },
+  {
+   "word": "gratulieren",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「祝賀奶奶的生日」把祝賀的對象誤寫成生日"
+  },
+  {
+   "word": "Größe",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：單獨問 Größe haben 容易同時指身高和尺碼，動詞 tragen 能交代問的是衣物尺碼"
+  },
+  {
+   "word": "Gruß",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「一張附上親切問候的卡片」錯把主動的「附上」用來描述卡片本身"
+  },
+  {
+   "word": "haben",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「星期六可惜沒有時間」把語氣副詞擠在時間和述語之間"
+  }
+ ],
+ "extra": [
+  {
+   "word": "falsch",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Im Supermarkt hat jemand mit falschem Geld bezahlt.",
+    "zh": "有人在超市用假錢付了帳。",
+    "m": 2,
+    "form": [
+     "falschem"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Supermarkt",
+      "f": [
+       "Supermarkt"
+      ]
+     },
+     {
+      "w": "Geld",
+      "f": [
+       "Geld"
+      ]
+     },
+     {
+      "w": "bezahlen",
+      "f": [
+       "bezahlt"
+      ]
+     }
+    ]
+   },
+   "reason": "falsch 表示偽造時用 falsches Geld 最清楚；只用現在完成式"
+  },
+  {
+   "word": "falsch",
+   "path": "senses[0].examples[0]",
+   "value": {
+    "de": "Diese Rechnung ist leider falsch.",
+    "zh": "可惜這張帳單是錯的。",
+    "m": 1,
+    "form": [
+     "falsch"
+    ],
+    "len": "短",
+    "lemmas": [
+     {
+      "w": "Rechnung",
+      "f": [
+       "Rechnung"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "ist"
+      ]
+     },
+     {
+      "w": "leider",
+      "f": [
+       "leider"
+      ]
+     }
+    ]
+   },
+   "reason": "「帳單可惜是錯的」語氣副詞擠在主詞與述語間，移到句首"
+  },
+  {
+   "word": "geben",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Hast du der Katze heute schon Futter gegeben?",
+    "zh": "你今天已經給貓吃飼料了嗎？",
+    "m": 1,
+    "form": [
+     "gegeben"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Katze",
+      "f": [
+       "Katze"
+      ]
+     },
+     {
+      "w": "heute",
+      "f": [
+       "heute"
+      ]
+     },
+     {
+      "w": "schon",
+      "f": [
+       "schon"
+      ]
+     },
+     {
+      "w": "Futter",
+      "f": [
+       "Futter"
+      ]
+     }
+    ]
+   },
+   "reason": "避免「貓飼料」連讀，保留「給」"
+  },
+  {
+   "word": "geöffnet",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Das Museum ist von Dienstag bis Sonntag von zehn bis sechs geöffnet.",
+    "zh": "博物館星期二到星期日十點到六點營業。",
+    "m": 2,
+    "form": [
+     "geöffnet"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Museum",
+      "f": [
+       "Museum"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "ist"
+      ]
+     },
+     {
+      "w": "Dienstag",
+      "f": [
+       "Dienstag"
+      ]
+     },
+     {
+      "w": "Sonntag",
+      "f": [
+       "Sonntag"
+      ]
+     }
+    ]
+   },
+   "reason": "去掉重複的「開放」，保留義項的「營業」"
+  },
+  {
+   "word": "geschlossen",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Am Montag ist das Museum leider geschlossen.",
+    "zh": "可惜博物館星期一休息。",
+    "m": 2,
+    "form": [
+     "geschlossen"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Montag",
+      "f": [
+       "Montag"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "ist"
+      ]
+     },
+     {
+      "w": "Museum",
+      "f": [
+       "Museum"
+      ]
+     },
+     {
+      "w": "leider",
+      "f": [
+       "leider"
+      ]
+     }
+    ]
+   },
+   "reason": "調整「可惜」的位置，保留「休息」"
+  },
+  {
+   "word": "Gespräch",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Das Gespräch mit Tokio war leider sehr teuer.",
+    "zh": "可惜和東京那邊的通話很貴。",
+    "m": 3,
+    "form": [
+     "Gespräch"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "sein",
+      "f": [
+       "war"
+      ]
+     },
+     {
+      "w": "leider",
+      "f": [
+       "leider"
+      ]
+     },
+     {
+      "w": "sehr",
+      "f": [
+       "sehr"
+      ]
+     },
+     {
+      "w": "teuer",
+      "f": [
+       "teuer"
+      ]
+     }
+    ]
+   },
+   "reason": "加「那邊」避免讀成和城市通話，調整「可惜」的位置"
+  },
+  {
+   "word": "gestorben",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Unsere Katze ist im Winter mit achtzehn Jahren friedlich gestorben.",
+    "zh": "我們的貓在十八歲那年的冬天安詳地過世了。",
+    "m": 1,
+    "form": [
+     "gestorben"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Katze",
+      "f": [
+       "Katze"
+      ]
+     },
+     {
+      "w": "Winter",
+      "f": [
+       "Winter"
+      ]
+     },
+     {
+      "w": "Jahr",
+      "f": [
+       "Jahren"
+      ]
+     },
+     {
+      "w": "friedlich",
+      "f": [
+       "friedlich"
+      ]
+     }
+    ]
+   },
+   "reason": "合併兩層時間修飾，保留「過世」"
+  },
+  {
+   "word": "glauben",
+   "path": "senses[1].examples[2]",
+   "value": {
+    "de": "Der Trainer glaubt fest an seine junge Mannschaft.",
+    "zh": "教練非常信任他那支年輕的球隊。",
+    "m": 2,
+    "form": [
+     "glaubt"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Trainer",
+      "f": [
+       "Trainer"
+      ]
+     },
+     {
+      "w": "fest",
+      "f": [
+       "fest"
+      ]
+     },
+     {
+      "w": "jung",
+      "f": [
+       "junge"
+      ]
+     },
+     {
+      "w": "Mannschaft",
+      "f": [
+       "Mannschaft"
+      ]
+     }
+    ]
+   },
+   "reason": "「堅定地信任」生硬，改自然說法並保留「信任」"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": []
+}
