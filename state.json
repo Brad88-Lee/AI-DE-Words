@@ -2,7 +2,7 @@
  "schema_version": 1,
  "round": "E0015",
  "last_round": "E0018",
- "stage": "B",
+ "stage": "C",
  "status": "waiting",
  "attempt": 1,
  "tries": 1,
@@ -11,18 +11,19 @@
  "last_failure_report": null,
  "last_error_signature": null,
  "last_fail_class": null,
- "stage_started_at": "2026-12-19T05:47:04+08:00",
- "deadline_at": "2026-12-19T07:47:04+08:00",
+ "stage_started_at": "2026-12-19T05:51:33+08:00",
+ "deadline_at": "2026-12-19T08:51:33+08:00",
  "pause_level": 0,
  "pause_reason": null,
  "paused_until": null,
  "held_pr": null,
- "daily_dispatch": 31,
+ "daily_dispatch": 32,
  "daily_date": "2026-12-19",
  "round_ctx": {
   "max_attempt": {
    "A": 1,
-   "B": 1
+   "B": 1,
+   "C": 1
   },
   "A": {
    "a_attempt": 1,
@@ -32,17 +33,27 @@
     "word_log/E0015A_done.md": "4b0430ada3dae467260c233f31083583a0883e39ee85044e6c1df51648e0220f",
     "word_log/E0015A_check.md": "953c0f64192bc6c7b971189bb178e6c191937a4daad2506b62211911aa5b0499"
    }
+  },
+  "B": {
+   "p_check_id": "2cdd2466bf76281e",
+   "files": {
+    "word/E0015B.json": "440de08ba407b58a0c07136e0d4c4f821c8be03ee41f1b9923468b6168444d66",
+    "word_log/E0015B_done.md": "344f2bd851d13df43f201edfd7fd6f1679149be38252eb75dcfabb73bd517d0d",
+    "word/E0015P.json": "07754141080306c06ff043f16aa0e2a628414ca6d1ac51873dc917d9509d557d",
+    "word_log/E0015P_check.json": "560a9705b232454597a2e67ec87e8347deea257bb1039a9ea4e3b75157affeb1",
+    "word_log/E0015P_check.md": "9be1746f9dcd174a6f971394cb5de9b73d8342a4ebf8592d0e202d842ec74e0d"
+   }
   }
  },
  "round_stats": {
   "started_at": "2026-12-19T05:34:59+08:00",
   "timer_from": "2026-12-19T05:34:59+08:00",
-  "dispatches": 2,
+  "dispatches": 3,
   "words": 96,
   "dispatch": {
    "A": 1,
    "B": 1,
-   "C": 0
+   "C": 1
   },
   "timeouts": {
    "A": 0,
@@ -52,16 +63,16 @@
   "began": {
    "A": "2026-12-19T05:34:59+08:00",
    "B": "2026-12-19T05:47:04+08:00",
-   "C": null
+   "C": "2026-12-19T05:51:33+08:00"
   },
   "sec": {
    "A": 725,
-   "B": null,
+   "B": 269,
    "C": null
   },
   "attempts": {
    "A": 1,
-   "B": null,
+   "B": 1,
    "C": null
   },
   "pauses": 0,
@@ -69,15 +80,48 @@
    "0/0"
   ],
   "a1_band_err": null,
-  "b": {},
+  "b": {
+   "issues": 51,
+   "status": {
+    "applied": 51,
+    "conflict": 0,
+    "invalid": 0,
+    "uncertain": 0,
+    "noop": 0
+   },
+   "severity": {
+    "high": 1,
+    "medium": 50,
+    "low": 0,
+    "uncertain": 0
+   },
+   "types": {
+    "de_grammar": 0,
+    "de_unnatural": 12,
+    "zh_wrong": 29,
+    "sense_mismatch": 0,
+    "m_wrong": 0,
+    "form_wrong": 0,
+    "lemma_wrong": 8,
+    "too_hard": 0,
+    "content": 2,
+    "other": 0
+   },
+   "sentences_proposed": 51,
+   "sentences_changed_p": 51,
+   "p_errors": 0,
+   "p_warns": 0,
+   "p_respond": 0
+  },
   "c": {},
   "models": {
-   "A": "claude-opus-5-5"
+   "A": "claude-opus-5-5",
+   "B": "gpt-6"
   }
  },
  "open_issue": null,
  "last_ok_round": "E0014",
- "updated_at": "2026-12-19T05:47:04+08:00",
+ "updated_at": "2026-12-19T05:51:33+08:00",
  "batch": {
   "batch_id": "formal-A1",
   "kind": "example",
@@ -1822,6 +1866,50 @@
       "pr": 561,
       "head_sha": "e213850a877c95ae0901ba547a92691dd4f4a430",
       "at": "2026-12-19T05:47:04+08:00"
+     }
+    ],
+    "B": [
+     {
+      "attempt": 1,
+      "try": 1,
+      "model": "gpt-6",
+      "issues": 51,
+      "status": {
+       "applied": 51,
+       "conflict": 0,
+       "invalid": 0,
+       "uncertain": 0,
+       "noop": 0
+      },
+      "severity": {
+       "high": 1,
+       "medium": 50,
+       "low": 0,
+       "uncertain": 0
+      },
+      "types": {
+       "de_grammar": 0,
+       "de_unnatural": 12,
+       "zh_wrong": 29,
+       "sense_mismatch": 0,
+       "m_wrong": 0,
+       "form_wrong": 0,
+       "lemma_wrong": 8,
+       "too_hard": 0,
+       "content": 2,
+       "other": 0
+      },
+      "sentences_proposed": 51,
+      "sentences_changed_p": 51,
+      "p_errors": 0,
+      "p_warns": 0,
+      "p_respond": 0,
+      "verdict": "pass",
+      "fail_class": null,
+      "limit": null,
+      "pr": 562,
+      "head_sha": "f0b2704e949b4935b3cc0197dfe207e4c217a372",
+      "at": "2026-12-19T05:51:33+08:00"
      }
     ]
    }
