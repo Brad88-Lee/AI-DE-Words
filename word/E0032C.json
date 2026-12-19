@@ -1,0 +1,600 @@
+{
+ "p_check_id": "192eca2e031f033f",
+ "decisions": [
+  {
+   "word": "Abenteuer",
+   "path": "senses[0].examples[3]",
+   "type": "de_grammar",
+   "action": "apply",
+   "reason": "同意：Erzähl 引出的間接問句要用動詞置尾，原句用了直接問句的語序。"
+  },
+  {
+   "word": "abhängen",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：單獨呈現時，Das 沒有交代哪項安排取決於天氣。"
+  },
+  {
+   "word": "abhängig",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Unfall 未說明是哪一類事故，原譯多寫了車禍。"
+  },
+  {
+   "word": "abheben",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Automat 是泛稱，明寫 Geldautomat 才能讓例句單獨呈現提款機的語境。"
+  },
+  {
+   "word": "abmachen",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Kapuze 指連在衣服上的兜帽，原譯的「帽子」也會讓人想到獨立的帽子。"
+  },
+  {
+   "word": "Abonnement",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：drei Monate vorher 未交代從哪一天起算，補上 Vertragsende 才能看出期限的基準。"
+  },
+  {
+   "word": "absolut",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「絕對的專家」搭配生硬，absolut 在此強調對方確實是內行。"
+  },
+  {
+   "word": "Aktion",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「一個市立公園的反垃圾活動」既容易讓人誤以為由公園主辦，也沒說清楚活動目的。"
+  },
+  {
+   "word": "Aktion",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：jede zweite Packung 表示每兩包就有一包半價，原譯可能讓人以為優惠只適用於第一次買到的第二包。"
+  },
+  {
+   "word": "Alarm",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修譯加了原文沒有的「看到」，改寫在 extra"
+  },
+  {
+   "word": "Alarm",
+   "path": "senses[0].examples[3]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：原句只說有人忘記關警報，沒有交代讓警方到場的是警報響起。"
+  },
+  {
+   "word": "alltäglich",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Abendmode 泛指晚宴穿著，原譯擅自限定為女用晚禮服。"
+  },
+  {
+   "word": "als ob",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句 so dunkel, als ob 自然；修句刪了 dunkel，中文「天空這麼暗」對不上新德文"
+  },
+  {
+   "word": "Amt",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「做了十二年」缺少賓語，直接說任職多久和何時卸任才清楚。"
+  },
+  {
+   "word": "analysieren",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「血液會在實驗室裡仔細分析」容易誤讀成血液是分析動作的主語。"
+  },
+  {
+   "word": "Anbieter",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Anbieter 未交代商品或服務，改用電力業者讓比較的對象明確。"
+  },
+  {
+   "word": "andererseits",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句在沒有前文時看不出比較的是哪裡，也沒有交代 andererseits 用來對照的前一點。"
+  },
+  {
+   "word": "Änderung",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：bis Freitag 的期限包含星期五，「星期五前」可能被理解成排除當天。"
+  },
+  {
+   "word": "Angehörige",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「最近的親屬」容易被理解成距離醫院最近，nächste Angehörige 說的是親屬關係。"
+  },
+  {
+   "word": "Anlage",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句「音響大聲到鄰居來敲門」語境已清楚；修句 Die Anlage spielt laute Musik 反而較生硬"
+  },
+  {
+   "word": "Anlage",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「沒有附上表格的附件」容易被讀成附件有收到但裡面沒表格，原文說整份附件缺了。"
+  },
+  {
+   "word": "anschließen",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "vorher ging fast nichts 在網路語境下意思清楚，修句只是換內容"
+  },
+  {
+   "word": "ansprechen",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句的 sonst 指涉不明，改成 dabei 讓讀者看出父母容易對談錢這件事感到緊張。"
+  },
+  {
+   "word": "Anspruch",
+   "path": "senses[0].examples[3]",
+   "type": "content",
+   "action": "skip",
+   "reason": "原句是一般的乘客權利說明，可單獨理解；修句只是換說法"
+  },
+  {
+   "word": "anstellen",
+   "path": "senses[0].examples[1]",
+   "type": "de_grammar",
+   "action": "apply",
+   "reason": "同意：原句把直述句接在問句後卻共用問號，改用 damit 明確連接開收音機的目的。"
+  },
+  {
+   "word": "anstellen",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：ob keine 在此讓檢查的目標不清楚，而且褲子裡有面紙指的通常是口袋。"
+  },
+  {
+   "word": "anstellen",
+   "path": "senses[2].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句沒有線索說明門票為何叫 neue Konzertkarten，排隊是為了取得演唱會門票。"
+  },
+  {
+   "word": "anstellen",
+   "path": "senses[3].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「那場已經售完的比賽的票」把售完的對象接在比賽上，重排後可看出賣完的是門票。"
+  },
+  {
+   "word": "anstrengen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：eine Eins 是德國評分的最高等第，原譯「最高分」可以讓人誤以為她考了滿分。"
+  },
+  {
+   "word": "anstrengen",
+   "path": "senses[1].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句的 den ganzen Tag 可能指疲累持續一整天，改用 Arbeitstag 明確表示在電腦前工作了一整天。"
+  },
+  {
+   "word": "Antrag",
+   "path": "senses[1].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "修德文可以，但修譯「這項在地方議會提出的提案」修飾語堆疊，改寫在 extra"
+  },
+  {
+   "word": "Antrag",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：damit 說明提案的目的，原譯「讓」可能被讀成提案已經使體育館維持開放。"
+  },
+  {
+   "word": "Anwalt",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「跟房東的糾紛，我們需要」缺少連接成分，使糾紛和需要律師的關係不清楚。"
+  },
+  {
+   "word": "anzeigen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：bei der Polizei angezeigt 只說向警方報案，沒說親自去了警察局。"
+  },
+  {
+   "word": "Art",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「讓店裡所有顧客都很喜歡」沒有明確接出被喜歡的對象，換成讓顧客當主語就能保留這層關係。"
+  },
+  {
+   "word": "aufführen",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：依規則須列出 erst 的變化形 ersten。"
+  },
+  {
+   "word": "aufhalten",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Unfall 沒有指明涉及車輛，原譯加上了事故類型。"
+  },
+  {
+   "word": "aufhalten",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修譯多了原文沒有的「一點時間」，改寫在 extra"
+  },
+  {
+   "word": "aufheben",
+   "path": "senses[2].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修譯「重新開放」看不出 m=2「取消」的意思，改寫在 extra"
+  },
+  {
+   "word": "aufladen",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "aufladen 本身就是裝上車輛，原句自然、中文對應；修句加了 wollen 並省略冠詞，沒有改善"
+  },
+  {
+   "word": "auflösen",
+   "path": "senses[0].examples[3]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：麵粉拌入冷牛奶通常是分散而非溶解，改用糖示範溶解義。"
+  },
+  {
+   "word": "auflösen",
+   "path": "senses[1].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Vertrag für die alte Wohnung 也可能指住家相關的其他合約，改用 Mietvertrag 清楚對應租約。"
+  },
+  {
+   "word": "Aufnahme",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「冬天的我們村子」把所有格和時間修飾語排列得不自然。"
+  },
+  {
+   "word": "Aufnahme",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句的 Aufnahme von dem Dieb 也可能是照片，改寫後可從錄下的動作認出錄影義。"
+  },
+  {
+   "word": "aufnehmen",
+   "path": "senses[1].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：依規則須列出 erst 的變化形 erstes。"
+  },
+  {
+   "word": "aufnehmen",
+   "path": "senses[1].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：依規則須列出 erst 的變化形 ersten。"
+  },
+  {
+   "word": "auftreten",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：依規則須列出 erst 的變化形 ersten。"
+  },
+  {
+   "word": "Auftritt",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：依規則須列出 erst 的變化形 ersten。"
+  },
+  {
+   "word": "aufwärts",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：seit dem neuen Trainer 把指人的名詞直接當成時間起點，改用 mit 表示新教練到來後的情況。"
+  },
+  {
+   "word": "auseinander",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：alte Freunde sind auseinander 容易讀成伴侶分手，改用住處相隔的情境表達分開。"
+  },
+  {
+   "word": "Ausgabe",
+   "path": "senses[1].examples[3]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：原句用了格林兄弟這兩位真實人物，改用未具名的童話書示範版本義。"
+  },
+  {
+   "word": "ausrichten",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：es 沒有前文說明要轉達的是什麼，加上 Grüße 讓例句可獨立理解。"
+  },
+  {
+   "word": "ausrichten",
+   "path": "senses[2].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：用水平儀校準是把架子調到水平，原譯的「對準」沒說出是往哪個基準調整。"
+  },
+  {
+   "word": "ausschließen",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Das 沒有前文可辨認要排除的情況，加入 Fehler 提供必要線索。"
+  },
+  {
+   "word": "ausschließlich",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "這句 m 是「完全」，原譯「完全只用」保留了這個意思；修譯拿掉了「完全」，且 ausschließlich 只套在產地上"
+  },
+  {
+   "word": "ausschließlich",
+   "path": "senses[1].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句的 Privatautos dürfen nicht fahren 沒有限定地點，改成在公車道的用途裡直接指定可使用的車輛。"
+  },
+  {
+   "word": "Aussicht",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「週末的天氣展望不好」把原文直譯成不自然的預報搭配。"
+  },
+  {
+   "word": "Auswahl",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「演唱最美聖誕歌曲的精選」把選集當成能演唱的整體，中文應說選幾首來唱。"
+  },
+  {
+   "word": "Bankleitzahl",
+   "path": "senses[0].examples[2]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：卡片背面是否列印銀行代碼會因卡片而異，改成描述一張確實印有代碼的卡片。"
+  }
+ ],
+ "extra": [
+  {
+   "word": "Alarm",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Die Nachbarn haben Alarm geschlagen, weil Rauch aus dem Fenster kam.",
+    "zh": "有煙從窗戶冒出來，所以鄰居發出了警報。",
+    "m": 1,
+    "form": [
+     "Alarm"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Nachbar",
+      "f": [
+       "Nachbarn"
+      ]
+     },
+     {
+      "w": "schlagen",
+      "f": [
+       "geschlagen"
+      ]
+     },
+     {
+      "w": "Rauch",
+      "f": [
+       "Rauch"
+      ]
+     },
+     {
+      "w": "Fenster",
+      "f": [
+       "Fenster"
+      ]
+     },
+     {
+      "w": "kommen",
+      "f": [
+       "kam"
+      ]
+     }
+    ]
+   },
+   "reason": "Alarm schlagen 是發出警報，不是拉警報；也不加原文沒有的「看到」"
+  },
+  {
+   "word": "Antrag",
+   "path": "senses[1].examples[0]",
+   "value": {
+    "de": "Der Antrag im Gemeinderat wurde abgelehnt.",
+    "zh": "這項提案在地方議會被否決了。",
+    "m": 1,
+    "form": [
+     "Antrag"
+    ],
+    "len": "短",
+    "lemmas": [
+     {
+      "w": "Gemeinderat",
+      "f": [
+       "Gemeinderat"
+      ]
+     },
+     {
+      "w": "ablehnen",
+      "f": [
+       "abgelehnt"
+      ]
+     }
+    ]
+   },
+   "reason": "採用 B 補上議會語境的德文，中文改成不堆疊修飾語的說法"
+  },
+  {
+   "word": "aufhalten",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Entschuldige die Verspätung, mein Chef hat mich nach der Besprechung noch mit einer Frage aufgehalten.",
+    "zh": "抱歉我遲到了，會後老闆還有個問題要問我，把我耽擱了。",
+    "m": 2,
+    "form": [
+     "aufgehalten"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "entschuldigen",
+      "f": [
+       "Entschuldige"
+      ]
+     },
+     {
+      "w": "Verspätung",
+      "f": [
+       "Verspätung"
+      ]
+     },
+     {
+      "w": "Chef",
+      "f": [
+       "Chef"
+      ]
+     },
+     {
+      "w": "Besprechung",
+      "f": [
+       "Besprechung"
+      ]
+     },
+     {
+      "w": "noch",
+      "f": [
+       "noch"
+      ]
+     },
+     {
+      "w": "Frage",
+      "f": [
+       "Frage"
+      ]
+     }
+    ]
+   },
+   "reason": "原譯「拿一個問題把我留住」生硬；改譯不加原文沒有的時間長短"
+  },
+  {
+   "word": "aufheben",
+   "path": "senses[2].examples[3]",
+   "value": {
+    "de": "Nach dem Ende der Bauarbeiten wird die Sperrung der Brücke am Freitag endlich aufgehoben.",
+    "zh": "施工結束後，這座橋的封閉管制終於會在星期五取消。",
+    "m": 2,
+    "form": [
+     "aufgehoben"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Ende",
+      "f": [
+       "Ende"
+      ]
+     },
+     {
+      "w": "Bauarbeiten",
+      "f": [
+       "Bauarbeiten"
+      ]
+     },
+     {
+      "w": "Sperrung",
+      "f": [
+       "Sperrung"
+      ]
+     },
+     {
+      "w": "Brücke",
+      "f": [
+       "Brücke"
+      ]
+     },
+     {
+      "w": "Freitag",
+      "f": [
+       "Freitag"
+      ]
+     },
+     {
+      "w": "endlich",
+      "f": [
+       "endlich"
+      ]
+     }
+    ]
+   },
+   "reason": "原譯「橋的封閉…取消」生硬；改用「封閉管制…取消」，保留 m=2 取消的意思"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": []
+}
