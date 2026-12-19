@@ -1,0 +1,1609 @@
+{
+ "p_check_id": "2ce071767b2f4ffb",
+ "decisions": [
+  {
+   "word": "darum",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯的「重點主要在於」重複表達重點"
+  },
+  {
+   "word": "Datenbank",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：sein 是連接主語和表語的動詞，這裡不是助動詞"
+  },
+  {
+   "word": "Datenbank",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯「可以在網路上找到所有的書」正確通順，改成館藏只是換說法"
+  },
+  {
+   "word": "Datenbrille",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「雙手並用，同時照樣看」是德文句型的硬譯"
+  },
+  {
+   "word": "Datenpflege",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯在「做……的資料維護」裡堆疊太多名詞"
+  },
+  {
+   "word": "Datsche",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「城市邊緣」逐字譯自 Stadtrand，台灣通常說市郊"
+  },
+  {
+   "word": "DDR-Bürger",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：歷史語境下的 der Westen 指西方國家，單寫「西方」也可能被讀成西邊"
+  },
+  {
+   "word": "Deckel",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯正確；修句把 immer 改成「務必」，又加了「翻找」"
+  },
+  {
+   "word": "Demonstration",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯「爭取乾淨空氣的示威遊行」是通順的說法；修句加了「走上街頭」"
+  },
+  {
+   "word": "Demonstration",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「以現場展示呈現」語意重複"
+  },
+  {
+   "word": "demonstrieren",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：schließen soll 在勞資情境表示計畫關閉，「要關閉」未表達是預定的決定"
+  },
+  {
+   "word": "demonstrieren",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯正確；修句漏了 die Übung"
+  },
+  {
+   "word": "Depression",
+   "path": "senses[1].examples[1]",
+   "type": "de_grammar",
+   "action": "apply",
+   "reason": "同意：此處指經濟史上的大蕭條，作為事件名稱應寫 Große Depression"
+  },
+  {
+   "word": "Depression",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「三十年代」沒有說明世紀，補明是在講 1930 年代"
+  },
+  {
+   "word": "desto",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯讀得通；修句把 die Sprache 限定成德語，是增譯"
+  },
+  {
+   "word": "Deutsch-Zertifikat",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "das Deutsch-Zertifikat bestehen 是德語常見說法（Zertifikat 也是考試名稱），原句自然"
+  },
+  {
+   "word": "Deutsch-Zertifikat",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "sich auf das Zertifikat vorbereiten 是常見說法，原句與原譯都正確"
+  },
+  {
+   "word": "Deutschkarriere",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：把「漫長的德語學習經歷」改為時間敘述，避免名詞堆疊"
+  },
+  {
+   "word": "Dichter",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "skip",
+   "reason": "序數 ersten 屬數字，照 lemmas 規則不列，A 全輪一致"
+  },
+  {
+   "word": "Diplomarbeit",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「三月底前」是中文交件期限的一般說法，原譯沒有錯"
+  },
+  {
+   "word": "Diplomarbeit",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「在畢業論文上幫了我」逐字翻譯 bei 的結構"
+  },
+  {
+   "word": "Diskussionssendung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：lang 只說爭論持續很久，原譯的「冗長」加上負面評價"
+  },
+  {
+   "word": "Doktorarbeit",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯「班恩寫關於古代手稿的博士論文已經四年了」通順正確，只是換說法"
+  },
+  {
+   "word": "Dolmetscher",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「幫助我準確理解所有內容」在看診情境讀來生硬"
+  },
+  {
+   "word": "Dolmetscher",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「無法理解彼此」容易被讀成人際關係上的不理解"
+  },
+  {
+   "word": "Dorfbeschreibung",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「村莊描述聽起來比實際上美」缺少清楚的比較對象"
+  },
+  {
+   "word": "dran sein",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修句「這一排」容易讀成座位的一排，改寫在 extra"
+  },
+  {
+   "word": "dran sein",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "Bürgeramt 辦理住址登記、證件等，譯戶政事務所合理，只是換說法"
+  },
+  {
+   "word": "Drogenbesitz",
+   "path": "senses[0].examples[1]",
+   "type": "de_grammar",
+   "action": "apply",
+   "reason": "同意：正式語境用 wegen 加第二格，anzeige 在此表示向當局舉報"
+  },
+  {
+   "word": "durchfallen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「馬克斯很可惜在」讓可惜看起來在修飾人"
+  },
+  {
+   "word": "durchfallen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修句的「到了最後一輪才落選」帶出原文沒有的語氣，改寫在 extra"
+  },
+  {
+   "word": "durchschlafen",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "skip",
+   "reason": "序數 ersten 屬數字，照 lemmas 規則不列，A 全輪一致"
+  },
+  {
+   "word": "Durchschnittsalter",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：明確交代晚上上課，避免原句的 am Abend 可能接在不同成分上"
+  },
+  {
+   "word": "durchsetzen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「徹底貫徹」語意重疊，落實禁令用執行即可"
+  },
+  {
+   "word": "durchsetzen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：alle anderer Meinung 是大家的意見都和當事人不同，不代表每個人的意見都各不相同"
+  },
+  {
+   "word": "durchsetzen",
+   "path": "senses[1].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：比賽敘事中的 sich durchsetzen 表示勝出，佔上風只代表取得優勢"
+  },
+  {
+   "word": "Durchwahl",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修句加了原文沒有的「早上」，也漏了敬稱 Sie，改寫在 extra"
+  },
+  {
+   "word": "DVD-ROM-Übung",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯把練習當成聽到對話的主語"
+  },
+  {
+   "word": "DVD-ROM-Übung",
+   "path": "senses[0].examples[3]",
+   "type": "content",
+   "action": "skip",
+   "reason": "原句是一般的概括說法，沒有內容問題；修句只是換說法"
+  },
+  {
+   "word": "E-Mail-Nutzung",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「對在職場私人使用」語序生硬"
+  },
+  {
+   "word": "E-Mail-Nutzung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「使用電子郵件的情況明顯減少」把動作套進過多名詞"
+  },
+  {
+   "word": "Ehrenamt",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：helfen bei 指協助完成，「幫孩子寫作業」容易被讀成替孩子寫"
+  },
+  {
+   "word": "Eigeninitiative",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「主動」和「自發」語意重疊"
+  },
+  {
+   "word": "eigenverantwortlich",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：arbeiten 未限定在做功課，eigenverantwortlich 指學生自行負責做事方式"
+  },
+  {
+   "word": "eigenverantwortlich",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「自己負責自己的」語意重複"
+  },
+  {
+   "word": "Ein-Parteien-Diktatur",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：中文說實行某種制度，原譯「國家是一黨專政」把國家等同制度"
+  },
+  {
+   "word": "einatmen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Farbdämpfe 是油漆揮發出的蒸氣，「氣味」只說是否聞得到"
+  },
+  {
+   "word": "Einblick",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修句把 Geschäftsführung 譯成「管理部門」不準確，改寫在 extra"
+  },
+  {
+   "word": "einfließen lassen",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：補出融入經驗的是課程，讓短句不必依賴前文"
+  },
+  {
+   "word": "Eingangsrechnung",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「發票還沒付款」是常見說法，修句的「請款」丟了發票的意思"
+  },
+  {
+   "word": "eingehen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「投訴」在台灣也通用，原譯正確，只是換用詞"
+  },
+  {
+   "word": "eingehen",
+   "path": "senses[1].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：付款是動作，這裡收到的是付過來的款項"
+  },
+  {
+   "word": "eingehen",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Bewerbungen 未限定申請的格式是信件"
+  },
+  {
+   "word": "eingehen",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：中文銀行語境慣用「入帳」表示款項到達帳戶"
+  },
+  {
+   "word": "eingehen",
+   "path": "senses[2].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "einen Vertrag eingehen 是固定搭配，原句自然；修句丟了 letztes Jahr，又用了需要前文的 diesem"
+  },
+  {
+   "word": "eingehen",
+   "path": "senses[2].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "einen Mietvertrag eingehen 可以說，原句自然；修句較生硬"
+  },
+  {
+   "word": "eingehen",
+   "path": "senses[3].examples[2]",
+   "type": "lemma_wrong",
+   "action": "skip",
+   "reason": "序數 ersten 屬數字，照 lemmas 規則不列，A 全輪一致"
+  },
+  {
+   "word": "einhalten",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「遵守截止期限」是通用說法，原譯正確"
+  },
+  {
+   "word": "einhalten",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「幫了我們搬家」是照 helfen 的句型直譯"
+  },
+  {
+   "word": "Einheit",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「上課我們開始上課本」重複用上，容易讀錯"
+  },
+  {
+   "word": "Einheit",
+   "path": "senses[1].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句未交代是什麼地方統一，補明是兩德統一"
+  },
+  {
+   "word": "Einheit",
+   "path": "senses[1].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：als Einheit spielen 可自然表達團隊團結，starke Einheit zeigen 搭配生硬"
+  },
+  {
+   "word": "einjährig",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修句的「照護職訓」生硬，改寫在 extra"
+  },
+  {
+   "word": "einleiten",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「以一段致詞開始這個晚會」搭配生硬"
+  },
+  {
+   "word": "Einleitung",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「作為慶典的開始」按德文名詞片語直譯"
+  },
+  {
+   "word": "Einleitung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「一個清楚的主體」未說清楚指簡報的主要內容"
+  },
+  {
+   "word": "Einmarsch",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修句把 Einmarsch 譯成「進駐」，不合義項的「進軍」，改寫在 extra"
+  },
+  {
+   "word": "einmarschieren",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「布置得很有節慶氣氛」修飾過長"
+  },
+  {
+   "word": "Einpersonenhaushalt",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Einpersonenhaushalt 指家戶，一個人可以自成一戶，但不能說這個人就是家戶"
+  },
+  {
+   "word": "Einpersonenhaushalt",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修句「一個人住的人」重複，改寫在 extra"
+  },
+  {
+   "word": "Einpersonenhaushalt",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「成了住在城市邊緣的單人戶」把住戶型態套在個人身上"
+  },
+  {
+   "word": "einprägen",
+   "path": "senses[1].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：用不定詞說明需要牢記的是什麼行為，原句 Höflichkeit einprägen 搭配生硬"
+  },
+  {
+   "word": "einprägen",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修句漏了 immer，改寫在 extra"
+  },
+  {
+   "word": "einprägen",
+   "path": "senses[2].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "修句漏列 lassen（主要動詞）的 lemmas，改寫在 extra"
+  },
+  {
+   "word": "Einsatz",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「出動了很長時間」把一瞬間的出動和出勤的持續時間混在一起"
+  },
+  {
+   "word": "einschließen",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「廚房的報價」沒有交代報價內容，德語廚房交易語境指廚房設備"
+  },
+  {
+   "word": "Einstand",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「辦到職請客的聚會」堆疊太多修飾"
+  },
+  {
+   "word": "Einstand",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「作為到職請客」直譯名詞片語，中文可直接說明請客的原因"
+  },
+  {
+   "word": "Einstand",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「以歌手身分初次登場時」讀來生硬"
+  },
+  {
+   "word": "einstecken",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：einstecken 在出門情境可以表示隨身帶著，原譯額外限定放進口袋"
+  },
+  {
+   "word": "einstecken",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「烤麵包機不會動」容易被理解成機器本身要移動"
+  },
+  {
+   "word": "einstecken",
+   "path": "senses[1].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "einstecken 與 austeilen 對舉是固定說法，原句自然、單獨看也懂"
+  },
+  {
+   "word": "einstecken",
+   "path": "senses[1].examples[3]",
+   "type": "lemma_wrong",
+   "action": "skip",
+   "reason": "序數 ersten 屬數字，照 lemmas 規則不列，A 全輪一致"
+  },
+  {
+   "word": "Einsteiger",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「對初學者，我會先推薦」的語序照搬德文"
+  },
+  {
+   "word": "Einstellung",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：此處的 eigentlich 可用來帶出話題，原譯「到底」增添了追問語氣"
+  },
+  {
+   "word": "Einstellung",
+   "path": "senses[3].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「停駛……公車路線」位置不順，重排後能明確交代抗議對象"
+  },
+  {
+   "word": "Einstiegsgehalt",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「小心地問」通順正確，只是換說法"
+  },
+  {
+   "word": "Eintrag",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修句丟了 Vereinsregister，改寫在 extra"
+  },
+  {
+   "word": "Eintrittszeitpunkt",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "skip",
+   "reason": "序數 ersten 屬數字，照 lemmas 規則不列，A 全輪一致"
+  },
+  {
+   "word": "Einzelperson",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「價格以個人計算」不符合中文標價的慣例"
+  },
+  {
+   "word": "Einzelperson",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「對單獨一人來說」是德文單人語意的硬譯"
+  },
+  {
+   "word": "Elektroauto",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句 leise 修飾 fahren，意思清楚；修句丟了上班的情境"
+  },
+  {
+   "word": "emotional",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「在情緒上很難熬」照字面翻譯"
+  },
+  {
+   "word": "emotional",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「很多情感方面的支持」修飾堆疊生硬"
+  },
+  {
+   "word": "emotional",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「在情緒上非常疲憊」直譯德文抽象結構"
+  },
+  {
+   "word": "emotional",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「有怎樣的情感連結」逐字翻譯 welche Bindung"
+  },
+  {
+   "word": "emotional",
+   "path": "senses[1].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「決賽充滿強烈的情感」是生硬的名詞搭配"
+  },
+  {
+   "word": "energiesparend",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修句加了原文沒有的「通風」，改寫在 extra"
+  },
+  {
+   "word": "engagieren",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「投入心力」與「付出心力」只是用詞偏好"
+  },
+  {
+   "word": "Englischkenntnisse",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「我的英語能力去倫敦度假」容易把能力誤讀成去度假的主語"
+  },
+  {
+   "word": "Englischkenntnisse",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：補明是語言課，中文也保留 Auslandssemester 的一學期而不限定為交換生"
+  },
+  {
+   "word": "Entdeckungsreise",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修句丟了目標字「探索之旅」，改寫在 extra"
+  },
+  {
+   "word": "Entdeckungsreise",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "zu einer echten Entdeckungsreise werden 是自然說法，原句沒有問題"
+  },
+  {
+   "word": "entgegen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「和天氣預報相反」是通順的中文，原譯正確"
+  },
+  {
+   "word": "entgegennehmen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：中文在頒獎場合通常說領獎，für die ganze Schule 表示代表全校"
+  },
+  {
+   "word": "entgegennehmen",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "Telefonate und Nachrichten entgegennehmen 是自然說法，原句沒有問題"
+  },
+  {
+   "word": "Entscheidungshilfe",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「很好的決策輔助」照名詞片語直譯，中文可直接交代用途"
+  },
+  {
+   "word": "Entscheidungshilfe",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「很多免費的決策輔助」缺少可使用的具體事物"
+  },
+  {
+   "word": "Entscheidungshilfe",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「寫了一張列出……的清單，作為決策輔助」修飾堆疊太多"
+  },
+  {
+   "word": "entsprechen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Vorstellungen 指心中的期待或條件，原譯「符合想像」容易被讀成幻想"
+  },
+  {
+   "word": "Entstehung",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "德文改 erzählt von 正確，但序數 ersten 不列進 lemmas，改寫在 extra"
+  },
+  {
+   "word": "Entstehung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯的「到今天所知仍然很少」按德文語序直譯"
+  },
+  {
+   "word": "enttäuscht",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「去游泳池的出遊」搭配生硬"
+  },
+  {
+   "word": "Entwicklungsabteilung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：fester Vertrag 指有穩定的聘用關係，原譯「正式合約」沒有這層意思"
+  },
+  {
+   "word": "erarbeiten",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Schulhof 指學校的戶外場地，德語句子沒有交代是廣場"
+  },
+  {
+   "word": "erarbeiten",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「月底前」是中文期限的一般說法，原譯沒有錯"
+  },
+  {
+   "word": "erarbeiten",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「存下一筆不錯的環遊世界旅費」堆太多名詞修飾"
+  },
+  {
+   "word": "Erbe",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「遺產被分掉」在中文容易被讀成瓜分，在此是中性的分配"
+  },
+  {
+   "word": "Erfassung",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「用電子方式登記工作時間」較不符合台灣工作場所的說法"
+  },
+  {
+   "word": "erfreut",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修句加了「收到捐款後」，改寫在 extra"
+  },
+  {
+   "word": "Erhaltung",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「老品種的水果」容易被讀成保存水果本身"
+  },
+  {
+   "word": "Erkenntnis",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句自然、意思清楚，換成別的內容沒有必要"
+  },
+  {
+   "word": "Erkenntnis",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "skip",
+   "reason": "序數 ersten 屬數字，照 lemmas 規則不列，A 全輪一致"
+  },
+  {
+   "word": "erlebnisreich",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修句把 Das war 譯成「今天」，改寫在 extra"
+  },
+  {
+   "word": "erlebnisreich",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「校外教學充滿體驗又平安」照德文並列定語硬譯"
+  },
+  {
+   "word": "Erledigung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「處理修理事宜」是逐詞翻譯 Erledigung der Reparatur，中文直接說修好即可"
+  }
+ ],
+ "extra": [
+  {
+   "word": "dran sein",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Entschuldigung, wer ist hier in der Schlange als Nächstes dran?",
+    "zh": "不好意思，這裡排隊的人，下一個輪到誰？",
+    "m": 1,
+    "form": [
+     "ist",
+     "dran"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Entschuldigung",
+      "f": [
+       "Entschuldigung"
+      ]
+     },
+     {
+      "w": "hier",
+      "f": [
+       "hier"
+      ]
+     },
+     {
+      "w": "Schlange",
+      "f": [
+       "Schlange"
+      ]
+     },
+     {
+      "w": "nächst",
+      "f": [
+       "Nächstes"
+      ]
+     }
+    ]
+   },
+   "reason": "原譯語序生硬，改成先說排隊再問輪到誰"
+  },
+  {
+   "word": "durchfallen",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Beim Casting für das Musical ist Lena in der letzten Runde leider durchgefallen.",
+    "zh": "莉娜參加音樂劇試鏡，可惜在最後一輪落選了。",
+    "m": 2,
+    "form": [
+     "durchgefallen"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Casting",
+      "f": [
+       "Casting"
+      ]
+     },
+     {
+      "w": "Musical",
+      "f": [
+       "Musical"
+      ]
+     },
+     {
+      "w": "letzt",
+      "f": [
+       "letzten"
+      ]
+     },
+     {
+      "w": "Runde",
+      "f": [
+       "Runde"
+      ]
+     },
+     {
+      "w": "leider",
+      "f": [
+       "leider"
+      ]
+     }
+    ]
+   },
+   "reason": "可惜的位置不自然，改放動詞前"
+  },
+  {
+   "word": "Durchwahl",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Unter der Durchwahl 245 erreichen Sie unsere Kundenberatung von Montag bis Freitag ab acht Uhr.",
+    "zh": "從星期一到星期五，八點起，您都可以撥分機直撥號碼 245 聯絡我們的客戶諮詢部。",
+    "m": 1,
+    "form": [
+     "Durchwahl"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "erreichen",
+      "f": [
+       "erreichen"
+      ]
+     },
+     {
+      "w": "Kundenberatung",
+      "f": [
+       "Kundenberatung"
+      ]
+     },
+     {
+      "w": "Montag",
+      "f": [
+       "Montag"
+      ]
+     },
+     {
+      "w": "Freitag",
+      "f": [
+       "Freitag"
+      ]
+     },
+     {
+      "w": "Uhr",
+      "f": [
+       "Uhr"
+      ]
+     }
+    ]
+   },
+   "reason": "星期與時刻分開，不猜早晚，保留敬稱"
+  },
+  {
+   "word": "Einblick",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Als Assistentin der Geschäftsführung bekam sie schnell einen genauen Einblick in alle Projekte der Firma.",
+    "zh": "身為總經理的助理，她很快就詳細掌握了公司所有專案的狀況。",
+    "m": 1,
+    "form": [
+     "Einblick"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Assistentin",
+      "f": [
+       "Assistentin"
+      ]
+     },
+     {
+      "w": "Geschäftsführung",
+      "f": [
+       "Geschäftsführung"
+      ]
+     },
+     {
+      "w": "bekommen",
+      "f": [
+       "bekam"
+      ]
+     },
+     {
+      "w": "schnell",
+      "f": [
+       "schnell"
+      ]
+     },
+     {
+      "w": "genau",
+      "f": [
+       "genauen"
+      ]
+     },
+     {
+      "w": "Projekt",
+      "f": [
+       "Projekte"
+      ]
+     },
+     {
+      "w": "Firma",
+      "f": [
+       "Firma"
+      ]
+     }
+    ]
+   },
+   "reason": "「確切了解內情」搭配生硬"
+  },
+  {
+   "word": "einjährig",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Der einjährige Kurs bereitet die Teilnehmer auf eine Ausbildung in der Pflege vor.",
+    "zh": "這個為期一年的課程，幫助學員為護理職業訓練做好準備。",
+    "m": 1,
+    "form": [
+     "einjährige"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Kurs",
+      "f": [
+       "Kurs"
+      ]
+     },
+     {
+      "w": "vorbereiten",
+      "f": [
+       "bereitet",
+       "vor"
+      ]
+     },
+     {
+      "w": "Teilnehmer",
+      "f": [
+       "Teilnehmer"
+      ]
+     },
+     {
+      "w": "Ausbildung",
+      "f": [
+       "Ausbildung"
+      ]
+     },
+     {
+      "w": "Pflege",
+      "f": [
+       "Pflege"
+      ]
+     }
+    ]
+   },
+   "reason": "原譯「讓學員準備接受」生硬"
+  },
+  {
+   "word": "Einmarsch",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Im Geschichtsunterricht lernen wir, wie der Einmarsch der Armee das Leben der Menschen verändert hat.",
+    "zh": "歷史課上，我們學到軍隊進軍之後，人們的生活起了什麼變化。",
+    "m": 1,
+    "form": [
+     "Einmarsch"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Geschichtsunterricht",
+      "f": [
+       "Geschichtsunterricht"
+      ]
+     },
+     {
+      "w": "lernen",
+      "f": [
+       "lernen"
+      ]
+     },
+     {
+      "w": "Armee",
+      "f": [
+       "Armee"
+      ]
+     },
+     {
+      "w": "Leben",
+      "f": [
+       "Leben"
+      ]
+     },
+     {
+      "w": "Mensch",
+      "f": [
+       "Menschen"
+      ]
+     },
+     {
+      "w": "verändern",
+      "f": [
+       "verändert"
+      ]
+     }
+    ]
+   },
+   "reason": "原譯名詞結構直譯，改成動詞說法並保留進軍"
+  },
+  {
+   "word": "Einpersonenhaushalt",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Für einen Einpersonenhaushalt ist diese Packung Reis viel zu groß.",
+    "zh": "一個人住的話，這包米的分量太多了。",
+    "m": 1,
+    "form": [
+     "Einpersonenhaushalt"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "sein",
+      "f": [
+       "ist"
+      ]
+     },
+     {
+      "w": "Packung",
+      "f": [
+       "Packung"
+      ]
+     },
+     {
+      "w": "Reis",
+      "f": [
+       "Reis"
+      ]
+     },
+     {
+      "w": "viel",
+      "f": [
+       "viel"
+      ]
+     },
+     {
+      "w": "groß",
+      "f": [
+       "groß"
+      ]
+     }
+    ]
+   },
+   "reason": "「米太大」會讀成米粒大"
+  },
+  {
+   "word": "einprägen",
+   "path": "senses[1].examples[1]",
+   "value": {
+    "de": "Der Trainer prägt den Spielern ein, immer fair zu bleiben.",
+    "zh": "教練要球員牢記，無論何時都要公平競賽。",
+    "m": 1,
+    "form": [
+     "prägt",
+     "ein"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Trainer",
+      "f": [
+       "Trainer"
+      ]
+     },
+     {
+      "w": "Spieler",
+      "f": [
+       "Spielern"
+      ]
+     },
+     {
+      "w": "immer",
+      "f": [
+       "immer"
+      ]
+     },
+     {
+      "w": "fair",
+      "f": [
+       "fair"
+      ]
+     },
+     {
+      "w": "bleiben",
+      "f": [
+       "bleiben"
+      ]
+     }
+    ]
+   },
+   "reason": "原譯疊了兩層「要」，拆成兩段並保留 immer"
+  },
+  {
+   "word": "einprägen",
+   "path": "senses[2].examples[3]",
+   "value": {
+    "de": "Für unsere Hochzeit lassen wir unsere Namen und das Datum in kleine Lederschilder einprägen.",
+    "zh": "為了婚禮，我們請人在小皮牌上壓印我們的名字和日期。",
+    "m": 1,
+    "form": [
+     "einprägen"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Hochzeit",
+      "f": [
+       "Hochzeit"
+      ]
+     },
+     {
+      "w": "lassen",
+      "f": [
+       "lassen"
+      ]
+     },
+     {
+      "w": "Name",
+      "f": [
+       "Namen"
+      ]
+     },
+     {
+      "w": "Datum",
+      "f": [
+       "Datum"
+      ]
+     },
+     {
+      "w": "klein",
+      "f": [
+       "kleine"
+      ]
+     },
+     {
+      "w": "Lederschild",
+      "f": [
+       "Lederschilder"
+      ]
+     }
+    ]
+   },
+   "reason": "戒指一般是刻字不是壓印，改用皮牌；補列 lassen"
+  },
+  {
+   "word": "Eintrag",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Für den Eintrag ins Vereinsregister braucht unser Verein mehrere Formulare vom Amt.",
+    "zh": "我們社團要列入社團登記簿，需要向主管機關拿好幾份表格。",
+    "m": 2,
+    "form": [
+     "Eintrag"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Vereinsregister",
+      "f": [
+       "Vereinsregister"
+      ]
+     },
+     {
+      "w": "brauchen",
+      "f": [
+       "braucht"
+      ]
+     },
+     {
+      "w": "Verein",
+      "f": [
+       "Verein"
+      ]
+     },
+     {
+      "w": "Formular",
+      "f": [
+       "Formulare"
+      ]
+     },
+     {
+      "w": "Amt",
+      "f": [
+       "Amt"
+      ]
+     }
+    ]
+   },
+   "reason": "原譯「登記簿上登記」重複，Amt 也不一定是公所"
+  },
+  {
+   "word": "energiesparend",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Wer im Winter energiesparend heizen möchte, sollte die Fenster nur kurz und nicht stundenlang öffnen.",
+    "zh": "冬天想節能取暖的話，窗戶只要開一下就好，不要一開就好幾個小時。",
+    "m": 1,
+    "form": [
+     "energiesparend"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Winter",
+      "f": [
+       "Winter"
+      ]
+     },
+     {
+      "w": "heizen",
+      "f": [
+       "heizen"
+      ]
+     },
+     {
+      "w": "mögen",
+      "f": [
+       "möchte"
+      ]
+     },
+     {
+      "w": "sollen",
+      "f": [
+       "sollte"
+      ]
+     },
+     {
+      "w": "Fenster",
+      "f": [
+       "Fenster"
+      ]
+     },
+     {
+      "w": "kurz",
+      "f": [
+       "kurz"
+      ]
+     },
+     {
+      "w": "stundenlang",
+      "f": [
+       "stundenlang"
+      ]
+     },
+     {
+      "w": "öffnen",
+      "f": [
+       "öffnen"
+      ]
+     }
+    ]
+   },
+   "reason": "原譯主語從人跳到窗戶"
+  },
+  {
+   "word": "Entdeckungsreise",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Das Museum lädt Familien zu einer Entdeckungsreise durch die Geschichte ein.",
+    "zh": "博物館邀請全家大小來一趟歷史的探索之旅。",
+    "m": 1,
+    "form": [
+     "Entdeckungsreise"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Museum",
+      "f": [
+       "Museum"
+      ]
+     },
+     {
+      "w": "einladen",
+      "f": [
+       "lädt",
+       "ein"
+      ]
+     },
+     {
+      "w": "Familie",
+      "f": [
+       "Familien"
+      ]
+     },
+     {
+      "w": "Geschichte",
+      "f": [
+       "Geschichte"
+      ]
+     }
+    ]
+   },
+   "reason": "原譯修飾堆疊"
+  },
+  {
+   "word": "Entstehung",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Der Film erzählt von der Entstehung der ersten Fabrik in unserer Stadt.",
+    "zh": "這部電影講述我們市裡第一座工廠是怎麼建立的。",
+    "m": 2,
+    "form": [
+     "Entstehung"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Film",
+      "f": [
+       "Film"
+      ]
+     },
+     {
+      "w": "erzählen",
+      "f": [
+       "erzählt"
+      ]
+     },
+     {
+      "w": "Fabrik",
+      "f": [
+       "Fabrik"
+      ]
+     },
+     {
+      "w": "Stadt",
+      "f": [
+       "Stadt"
+      ]
+     }
+    ]
+   },
+   "reason": "erzählen von 才是講述主題的說法；序數不列 lemmas"
+  },
+  {
+   "word": "erfreut",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Am erfreutesten über die Spende war die Leiterin des Tierheims, die schon lange auf Hilfe wartete.",
+    "zh": "這筆捐款讓動物收容所的負責人最高興，她已經盼望援助很久了。",
+    "m": 1,
+    "form": [
+     "Am erfreutesten"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Spende",
+      "f": [
+       "Spende"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "war"
+      ]
+     },
+     {
+      "w": "Leiterin",
+      "f": [
+       "Leiterin"
+      ]
+     },
+     {
+      "w": "Tierheim",
+      "f": [
+       "Tierheims"
+      ]
+     },
+     {
+      "w": "schon",
+      "f": [
+       "schon"
+      ]
+     },
+     {
+      "w": "lange",
+      "f": [
+       "lange"
+      ]
+     },
+     {
+      "w": "Hilfe",
+      "f": [
+       "Hilfe"
+      ]
+     },
+     {
+      "w": "warten",
+      "f": [
+       "wartete"
+      ]
+     }
+    ]
+   },
+   "reason": "原譯「對這筆捐款最高興」搭配生硬"
+  },
+  {
+   "word": "erlebnisreich",
+   "path": "senses[0].examples[0]",
+   "value": {
+    "de": "Das war ein erlebnisreicher Tag!",
+    "zh": "這真是體驗豐富的一天！",
+    "m": 1,
+    "form": [
+     "erlebnisreicher"
+    ],
+    "len": "短",
+    "lemmas": [
+     {
+      "w": "sein",
+      "f": [
+       "war"
+      ]
+     },
+     {
+      "w": "Tag",
+      "f": [
+       "Tag"
+      ]
+     }
+    ]
+   },
+   "reason": "「充滿體驗的一天」是字面翻譯"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": []
+}
