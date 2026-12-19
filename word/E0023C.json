@@ -1,0 +1,260 @@
+{
+ "p_check_id": "4d190c8774c31d6e",
+ "decisions": [
+  {
+   "word": "ausverkauft",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "A 原句「schon nach einer Stunde」自然且情境清楚（開賣後），沒有錯，不必改"
+  },
+  {
+   "word": "Autoreifen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「在那裡交了出去」不自然，直接交代把輪胎送去回收即可。"
+  },
+  {
+   "word": "Ballett",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "ins Ballett gehen 是常見說法，in der Oper ins Ballett gehen 自然；B 的改寫沒有更好"
+  },
+  {
+   "word": "Bayerisch",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「很能聽懂」的程度副詞搭配生硬。"
+  },
+  {
+   "word": "beantragen",
+   "path": "senses[0].examples[2]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：德國 Kindergeld 通常向 Familienkasse 申請，Rathaus 容易誤導學習者。"
+  },
+  {
+   "word": "Befragung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Pausen 指課與課之間的休息時間，「下課時間」也可能讀成一天的放學時間。"
+  },
+  {
+   "word": "begeistern",
+   "path": "senses[1].examples[2]",
+   "type": "content",
+   "action": "skip",
+   "reason": "B 的 seit der Schulzeit 用在問嗜好的問句裡不自然；A 原句可用"
+  },
+  {
+   "word": "Begeisterung",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句沒有說誰的熱情高漲，應提供情境來定位。"
+  },
+  {
+   "word": "Beginn",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句單獨顯示時不知道什麼事情在八點開始。"
+  },
+  {
+   "word": "Begriff",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「附圖的醫學術語」把附圖直接當成術語本身的修飾語，改用分句說清楚。"
+  },
+  {
+   "word": "bekleben",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "A 的 Zetteln für die Zimmer 可懂且中文已說明；B 的關係子句較長、Zimmernamen 不自然"
+  },
+  {
+   "word": "Bericht",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：bis Freitag 通常包含星期五，原譯的「星期五之前」容易被理解成星期四前就得完成。"
+  },
+  {
+   "word": "Berufskolleg",
+   "path": "senses[0].examples[1]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：取得 Abitur 的途徑取決於各地制度和課程，應明示只有部分學校提供。"
+  },
+  {
+   "word": "Berufsschule",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Berufsschule haben 指當天有課，「要上職業學校」容易被理解成入學或就讀的決定。"
+  },
+  {
+   "word": "Betriebsklima",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「工作氣氛比很多錢更重要」搭配生硬，補出比較的是收入。"
+  },
+  {
+   "word": "bewegen",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「在新鮮空氣中活動」是逐字直譯，an der frischen Luft 在這裡指到戶外。"
+  },
+  {
+   "word": "beziehen",
+   "path": "senses[2].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "A 原句自然：在飯店待三個月後搬進新辦公室；B 的 Übergangsbüro 較難且不常用"
+  },
+  {
+   "word": "Bonbon",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Schale 在這裡指裝糖果的小碗，原譯「盤」容易令人想到平盤。"
+  },
+  {
+   "word": "Brauhaus",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯「參觀啤酒廠的導覽中」缺少清楚的動作主幹。"
+  },
+  {
+   "word": "Briefpapier",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：mit Blumen 可以聯想到實體花朵，Blumenmuster 明確指出是信紙上的花紋。"
+  },
+  {
+   "word": "Buchdrucker",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "A 原句在博物館情境下清楚指印刷工的工作方式，沒有錯"
+  },
+  {
+   "word": "Bundesministerium",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句以定冠詞指某個聯邦部會，單獨看無從知道是指哪個部會。"
+  },
+  {
+   "word": "Bundesministerium",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：應說明是哪一個部會的網站，也避免宣稱網站包羅所有資訊。"
+  },
+  {
+   "word": "Bürogemeinschaft",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「不想一個人」後面缺少表示狀態的字，像是說到一半。"
+  },
+  {
+   "word": "Busfahrer",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯沒有交代向誰詢問，還容易被看成是在問司機本人在哪裡下車。"
+  },
+  {
+   "word": "Carsharing-Nutzer",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「把車子乾淨地歸還」是逐字硬翻，原文要求的是歸還時的車況。"
+  },
+  {
+   "word": "Comic-Reihe",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「這套漫畫系列」重複標示一整套作品。"
+  },
+  {
+   "word": "dafür",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：dafür 需要明確的提議作為指涉，原句沒有交代贊成什麼。"
+  },
+  {
+   "word": "dagegen",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "Mein Vater ist dagegen. 是自然的短句；B 的「反對花錢」語意怪"
+  },
+  {
+   "word": "darüber",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "Lass uns darüber reden. 是自然常用句；B 的 Der Plan steht, … 逗號連句不自然、邏輯也怪"
+  },
+  {
+   "word": "darüber",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "A 原句自然；B 的 Die Reise steht, … 逗號連句不自然"
+  },
+  {
+   "word": "darüber",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：bis zwölf 把十二歲也算在免費範圍內，原譯容易被理解成未滿十二歲。"
+  },
+  {
+   "word": "Dauerfrost",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「持續霜凍已經好幾天」缺乏清楚的述語，將「持續」移到主詞後即可。"
+  },
+  {
+   "word": "Dauerfrost",
+   "path": "senses[0].examples[3]",
+   "type": "content",
+   "action": "skip",
+   "reason": "Dauerfrost 讓湖面結冰可溜冰是典型用法，A 原句沒有錯"
+  },
+  {
+   "word": "Desinteresse",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「漠不關心地看了」搭配不順，原意是他在看照片時表現得毫不在意。"
+  },
+  {
+   "word": "Deutschstunde",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「德文課停課」重複使用「課」，可直接表達今天不上課。"
+  }
+ ],
+ "extra": [],
+ "doubt_views": [],
+ "warn_views": []
+}
