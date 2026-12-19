@@ -1,0 +1,260 @@
+{
+ "p_check_id": "e2201387401989a5",
+ "decisions": [
+  {
+   "word": "Vogel",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：地點移到受詞前，句意更清楚"
+  },
+  {
+   "word": "vorher",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：補上來訪的時間參照"
+  },
+  {
+   "word": "vorher",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：補出對比的時段"
+  },
+  {
+   "word": "wählen",
+   "path": "senses[0].examples[3]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：國際冠碼是 00，交代從德國撥出"
+  },
+  {
+   "word": "Weg",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：補出路的目的地"
+  },
+  {
+   "word": "wegen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：大型施工搭配生硬"
+  },
+  {
+   "word": "Wettbewerb",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：in hartem Wettbewerb stehen 明確表示競爭"
+  },
+  {
+   "word": "Zoo",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "不採用：小象寶寶是台灣常見說法，不會讀錯，屬用詞偏好"
+  },
+  {
+   "word": "zurück-",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：補出回家的目的地"
+  },
+  {
+   "word": "Abitur",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：考…會考重複動作"
+  },
+  {
+   "word": "abschicken",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：bis Freitag 包含星期五"
+  },
+  {
+   "word": "Abstimmung",
+   "path": "senses[1].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：補出要協調的事"
+  },
+  {
+   "word": "Alkohol",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原譯洗手液與德文不符，改句明示消毒"
+  },
+  {
+   "word": "also gut",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：unbedingt willst 是堅持想要"
+  },
+  {
+   "word": "Amtssprache",
+   "path": "senses[0].examples[3]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：去掉沒有根據的也就是德語"
+  },
+  {
+   "word": "angestellt",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "不採用：fest angestellt 譯正式員工已表達固定聘僱，原譯正確"
+  },
+  {
+   "word": "anhören",
+   "path": "senses[0].examples[3]",
+   "type": "sense_mismatch",
+   "action": "apply",
+   "reason": "同意：sich anhören 較道地，refl 可加"
+  },
+  {
+   "word": "anschließend",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：補上前文情境"
+  },
+  {
+   "word": "ansonsten",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：指出例外的那一點"
+  },
+  {
+   "word": "ansonsten",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：bis Freitag 包含星期五"
+  },
+  {
+   "word": "Arbeitsleben",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯語序生硬"
+  },
+  {
+   "word": "Arbeitsvorgang",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Formen 是烘烤前整形"
+  },
+  {
+   "word": "ärgerlich",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：fehlte 指沒有送到"
+  },
+  {
+   "word": "Asphalt",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Kopfsteinpflaster 不是平整的石板"
+  },
+  {
+   "word": "aufbrechen",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：撬開地下室的門較通順"
+  },
+  {
+   "word": "Aus-alt-mach-neu-Markt",
+   "path": "senses[0].examples[2]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：補出舊物改造的性質"
+  },
+  {
+   "word": "ausdrücken",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：很美好地表達是生硬直譯"
+  },
+  {
+   "word": "ausdrücken",
+   "path": "senses[2].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：大蒜壓泥通常用 pressen，新句是擠出的典型用法"
+  },
+  {
+   "word": "ausfallen",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Strom ausfallen 是停電"
+  },
+  {
+   "word": "ausfallen",
+   "path": "senses[3].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "不採用：Der Ausflug ist ausgefallen 單獨看易誤讀成出遊取消；原句天氣比預報好也是自然用法"
+  },
+  {
+   "word": "ausgebucht",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：預訂額滿搭配生硬"
+  },
+  {
+   "word": "Auslandsaufenthalt",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯是名詞直譯"
+  },
+  {
+   "word": "Ausschnitt",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：補出片段的來源"
+  },
+  {
+   "word": "aussuchen",
+   "path": "senses[0].examples[1]",
+   "type": "sense_mismatch",
+   "action": "skip",
+   "reason": "不採用：義項的反身可省略，原句自然；加 dir 與 für Oma 語意相衝"
+  },
+  {
+   "word": "aussuchen",
+   "path": "senses[0].examples[2]",
+   "type": "sense_mismatch",
+   "action": "skip",
+   "reason": "不採用：義項的反身可省略，原句自然，同義項第 1、4 句已示範反身用法"
+  },
+  {
+   "word": "aussuchen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：am Ende der Stunde 是課快結束時"
+  }
+ ],
+ "extra": [],
+ "doubt_views": [],
+ "warn_views": []
+}
