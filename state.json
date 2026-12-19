@@ -2,7 +2,7 @@
  "schema_version": 1,
  "round": "E0032",
  "last_round": "E0055",
- "stage": "A",
+ "stage": "B",
  "status": "waiting",
  "attempt": 1,
  "tries": 1,
@@ -11,27 +11,37 @@
  "last_failure_report": null,
  "last_error_signature": null,
  "last_fail_class": null,
- "stage_started_at": "2026-12-19T23:36:40+08:00",
- "deadline_at": "2026-12-20T02:36:40+08:00",
+ "stage_started_at": "2026-12-19T23:57:24+08:00",
+ "deadline_at": "2026-12-20T01:57:24+08:00",
  "pause_level": 0,
  "pause_reason": null,
  "paused_until": null,
  "held_pr": null,
- "daily_dispatch": 81,
+ "daily_dispatch": 82,
  "daily_date": "2026-12-19",
  "round_ctx": {
   "max_attempt": {
-   "A": 1
+   "A": 1,
+   "B": 1
+  },
+  "A": {
+   "a_attempt": 1,
+   "a_tries": 1,
+   "files": {
+    "word/E0032A.json": "1b6adce04edf2e81e46ae6b853558898c1d10254c79e98c2e6abe394fdeaf06b",
+    "word_log/E0032A_done.md": "a4cde051bfb78c6c4efda5e3bcb2e870973456c67bb22d62b0b4c419523e04da",
+    "word_log/E0032A_check.md": "afe33a2e2cfb94d1fc61b8e8d2901bbf018a340bb2efc41d43abebcfaf2264b6"
+   }
   }
  },
  "round_stats": {
   "started_at": "2026-12-19T23:36:40+08:00",
   "timer_from": "2026-12-19T23:36:40+08:00",
-  "dispatches": 1,
-  "words": null,
+  "dispatches": 2,
+  "words": 100,
   "dispatch": {
    "A": 1,
-   "B": 0,
+   "B": 1,
    "C": 0
   },
   "timeouts": {
@@ -41,29 +51,33 @@
   },
   "began": {
    "A": "2026-12-19T23:36:40+08:00",
-   "B": null,
+   "B": "2026-12-19T23:57:24+08:00",
    "C": null
   },
   "sec": {
-   "A": null,
+   "A": 1244,
    "B": null,
    "C": null
   },
   "attempts": {
-   "A": null,
+   "A": 1,
    "B": null,
    "C": null
   },
   "pauses": 0,
-  "a_tries": [],
+  "a_tries": [
+   "0/2"
+  ],
   "a1_band_err": null,
   "b": {},
   "c": {},
-  "models": {}
+  "models": {
+   "A": "claude-opus-5-5"
+  }
  },
  "open_issue": null,
  "last_ok_round": null,
- "updated_at": "2026-12-19T23:36:40+08:00",
+ "updated_at": "2026-12-19T23:57:24+08:00",
  "batch": {
   "batch_id": "formal-B1",
   "kind": "example",
@@ -114,6 +128,43 @@
    "formal-A2"
   ],
   "results": {},
-  "log": {}
+  "log": {
+   "E0032": {
+    "A": [
+     {
+      "attempt": 1,
+      "try": 1,
+      "missing": null,
+      "report_fail": false,
+      "gate": "PASS",
+      "errors": 0,
+      "warns": 2,
+      "respond": 0,
+      "truncated": false,
+      "diagnosis": {
+       "cut_tail": false,
+       "tail_missing_words": 0,
+       "error_entries": 0,
+       "raw_not_array": null
+      },
+      "expected_sentences": 548,
+      "received_sentences": 548,
+      "checked_sentences": 548,
+      "output_bytes": 181077,
+      "lemmas_bytes": 83943,
+      "by_rule": {
+       "E10w": 2
+      },
+      "model": "claude-opus-5-5",
+      "verdict": "pass",
+      "fail_class": null,
+      "limit": null,
+      "pr": 651,
+      "head_sha": "cdbe8f0aeb720be62987f267b77d67a582e3129f",
+      "at": "2026-12-19T23:57:24+08:00"
+     }
+    ]
+   }
+  }
  }
 }
