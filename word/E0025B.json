@@ -1,0 +1,3541 @@
+{
+  "round": "E0025",
+  "a_sha256": "0d0a60f62ad7a7873cfd596201b8eb22f56e941e34b23fe24715abf693b5075f",
+  "checked": 400,
+  "reviewed": [
+    [
+      "Fett",
+      0,
+      0
+    ],
+    [
+      "Fett",
+      0,
+      1
+    ],
+    [
+      "Fett",
+      0,
+      2
+    ],
+    [
+      "Fett",
+      0,
+      3
+    ],
+    [
+      "fettarm",
+      0,
+      0
+    ],
+    [
+      "fettarm",
+      0,
+      1
+    ],
+    [
+      "fettarm",
+      0,
+      2
+    ],
+    [
+      "fettarm",
+      0,
+      3
+    ],
+    [
+      "feucht",
+      0,
+      0
+    ],
+    [
+      "feucht",
+      0,
+      1
+    ],
+    [
+      "feucht",
+      0,
+      2
+    ],
+    [
+      "feucht",
+      0,
+      3
+    ],
+    [
+      "Feuerwehr",
+      0,
+      0
+    ],
+    [
+      "Feuerwehr",
+      0,
+      1
+    ],
+    [
+      "Feuerwehr",
+      0,
+      2
+    ],
+    [
+      "Feuerwehr",
+      0,
+      3
+    ],
+    [
+      "Filmmuseum",
+      0,
+      0
+    ],
+    [
+      "Filmmuseum",
+      0,
+      1
+    ],
+    [
+      "Filmmuseum",
+      0,
+      2
+    ],
+    [
+      "Filmmuseum",
+      0,
+      3
+    ],
+    [
+      "Filmteam",
+      0,
+      0
+    ],
+    [
+      "Filmteam",
+      0,
+      1
+    ],
+    [
+      "Filmteam",
+      0,
+      2
+    ],
+    [
+      "Filmteam",
+      0,
+      3
+    ],
+    [
+      "Fingerabdruck",
+      0,
+      0
+    ],
+    [
+      "Fingerabdruck",
+      0,
+      1
+    ],
+    [
+      "Fingerabdruck",
+      0,
+      2
+    ],
+    [
+      "Fingerabdruck",
+      0,
+      3
+    ],
+    [
+      "Firmenberater",
+      0,
+      0
+    ],
+    [
+      "Firmenberater",
+      0,
+      1
+    ],
+    [
+      "Firmenberater",
+      0,
+      2
+    ],
+    [
+      "Firmenberater",
+      0,
+      3
+    ],
+    [
+      "Firmengeschichte",
+      0,
+      0
+    ],
+    [
+      "Firmengeschichte",
+      0,
+      1
+    ],
+    [
+      "Firmengeschichte",
+      0,
+      2
+    ],
+    [
+      "Firmengeschichte",
+      0,
+      3
+    ],
+    [
+      "Firmengründung",
+      0,
+      0
+    ],
+    [
+      "Firmengründung",
+      0,
+      1
+    ],
+    [
+      "Firmengründung",
+      0,
+      2
+    ],
+    [
+      "Firmengründung",
+      0,
+      3
+    ],
+    [
+      "Firmenjubiläum",
+      0,
+      0
+    ],
+    [
+      "Firmenjubiläum",
+      0,
+      1
+    ],
+    [
+      "Firmenjubiläum",
+      0,
+      2
+    ],
+    [
+      "Firmenjubiläum",
+      0,
+      3
+    ],
+    [
+      "Fitness- und Ernährungsplan",
+      0,
+      0
+    ],
+    [
+      "Fitness- und Ernährungsplan",
+      0,
+      1
+    ],
+    [
+      "Fitness- und Ernährungsplan",
+      0,
+      2
+    ],
+    [
+      "Fitness- und Ernährungsplan",
+      0,
+      3
+    ],
+    [
+      "Fitnessplan",
+      0,
+      0
+    ],
+    [
+      "Fitnessplan",
+      0,
+      1
+    ],
+    [
+      "Fitnessplan",
+      0,
+      2
+    ],
+    [
+      "Fitnessplan",
+      0,
+      3
+    ],
+    [
+      "Fitnessraum",
+      0,
+      0
+    ],
+    [
+      "Fitnessraum",
+      0,
+      1
+    ],
+    [
+      "Fitnessraum",
+      0,
+      2
+    ],
+    [
+      "Fitnessraum",
+      0,
+      3
+    ],
+    [
+      "Fitnesstraining",
+      0,
+      0
+    ],
+    [
+      "Fitnesstraining",
+      0,
+      1
+    ],
+    [
+      "Fitnesstraining",
+      0,
+      2
+    ],
+    [
+      "Fitnesstraining",
+      0,
+      3
+    ],
+    [
+      "Fitnesstraining machen",
+      0,
+      0
+    ],
+    [
+      "Fitnesstraining machen",
+      0,
+      1
+    ],
+    [
+      "Fitnesstraining machen",
+      0,
+      2
+    ],
+    [
+      "Fitnesstraining machen",
+      0,
+      3
+    ],
+    [
+      "flexibel",
+      0,
+      0
+    ],
+    [
+      "flexibel",
+      0,
+      1
+    ],
+    [
+      "flexibel",
+      0,
+      2
+    ],
+    [
+      "flexibel",
+      0,
+      3
+    ],
+    [
+      "Fließband",
+      0,
+      0
+    ],
+    [
+      "Fließband",
+      0,
+      1
+    ],
+    [
+      "Fließband",
+      0,
+      2
+    ],
+    [
+      "Fließband",
+      0,
+      3
+    ],
+    [
+      "Folge",
+      0,
+      0
+    ],
+    [
+      "Folge",
+      0,
+      1
+    ],
+    [
+      "Folge",
+      0,
+      2
+    ],
+    [
+      "Folge",
+      0,
+      3
+    ],
+    [
+      "Folge",
+      1,
+      0
+    ],
+    [
+      "Folge",
+      1,
+      1
+    ],
+    [
+      "Folge",
+      1,
+      2
+    ],
+    [
+      "Folge",
+      1,
+      3
+    ],
+    [
+      "Fortgeschrittene",
+      0,
+      0
+    ],
+    [
+      "Fortgeschrittene",
+      0,
+      1
+    ],
+    [
+      "Fortgeschrittene",
+      0,
+      2
+    ],
+    [
+      "Fortgeschrittene",
+      0,
+      3
+    ],
+    [
+      "Forumstext",
+      0,
+      0
+    ],
+    [
+      "Forumstext",
+      0,
+      1
+    ],
+    [
+      "Forumstext",
+      0,
+      2
+    ],
+    [
+      "Forumstext",
+      0,
+      3
+    ],
+    [
+      "Fotoworkshop",
+      0,
+      0
+    ],
+    [
+      "Fotoworkshop",
+      0,
+      1
+    ],
+    [
+      "Fotoworkshop",
+      0,
+      2
+    ],
+    [
+      "Fotoworkshop",
+      0,
+      3
+    ],
+    [
+      "freiberuflich",
+      0,
+      0
+    ],
+    [
+      "freiberuflich",
+      0,
+      1
+    ],
+    [
+      "freiberuflich",
+      0,
+      2
+    ],
+    [
+      "freiberuflich",
+      0,
+      3
+    ],
+    [
+      "Friedhof",
+      0,
+      0
+    ],
+    [
+      "Friedhof",
+      0,
+      1
+    ],
+    [
+      "Friedhof",
+      0,
+      2
+    ],
+    [
+      "Friedhof",
+      0,
+      3
+    ],
+    [
+      "Frischkäse",
+      0,
+      0
+    ],
+    [
+      "Frischkäse",
+      0,
+      1
+    ],
+    [
+      "Frischkäse",
+      0,
+      2
+    ],
+    [
+      "Frischkäse",
+      0,
+      3
+    ],
+    [
+      "Frosch",
+      0,
+      0
+    ],
+    [
+      "Frosch",
+      0,
+      1
+    ],
+    [
+      "Frosch",
+      0,
+      2
+    ],
+    [
+      "Frosch",
+      0,
+      3
+    ],
+    [
+      "Frost",
+      0,
+      0
+    ],
+    [
+      "Frost",
+      0,
+      1
+    ],
+    [
+      "Frost",
+      0,
+      2
+    ],
+    [
+      "Frost",
+      0,
+      3
+    ],
+    [
+      "Früchtetee",
+      0,
+      0
+    ],
+    [
+      "Früchtetee",
+      0,
+      1
+    ],
+    [
+      "Früchtetee",
+      0,
+      2
+    ],
+    [
+      "Früchtetee",
+      0,
+      3
+    ],
+    [
+      "Frühstücks-Café",
+      0,
+      0
+    ],
+    [
+      "Frühstücks-Café",
+      0,
+      1
+    ],
+    [
+      "Frühstücks-Café",
+      0,
+      2
+    ],
+    [
+      "Frühstücks-Café",
+      0,
+      3
+    ],
+    [
+      "Frühstückskarte",
+      0,
+      0
+    ],
+    [
+      "Frühstückskarte",
+      0,
+      1
+    ],
+    [
+      "Frühstückskarte",
+      0,
+      2
+    ],
+    [
+      "Frühstückskarte",
+      0,
+      3
+    ],
+    [
+      "Frühstücksraum",
+      0,
+      0
+    ],
+    [
+      "Frühstücksraum",
+      0,
+      1
+    ],
+    [
+      "Frühstücksraum",
+      0,
+      2
+    ],
+    [
+      "Frühstücksraum",
+      0,
+      3
+    ],
+    [
+      "Fußballbild",
+      0,
+      0
+    ],
+    [
+      "Fußballbild",
+      0,
+      1
+    ],
+    [
+      "Fußballbild",
+      0,
+      2
+    ],
+    [
+      "Fußballbild",
+      0,
+      3
+    ],
+    [
+      "Fußballbilder sammeln",
+      0,
+      0
+    ],
+    [
+      "Fußballbilder sammeln",
+      0,
+      1
+    ],
+    [
+      "Fußballbilder sammeln",
+      0,
+      2
+    ],
+    [
+      "Fußballbilder sammeln",
+      0,
+      3
+    ],
+    [
+      "Fußmatte",
+      0,
+      0
+    ],
+    [
+      "Fußmatte",
+      0,
+      1
+    ],
+    [
+      "Fußmatte",
+      0,
+      2
+    ],
+    [
+      "Fußmatte",
+      0,
+      3
+    ],
+    [
+      "Gartenarbeit",
+      0,
+      0
+    ],
+    [
+      "Gartenarbeit",
+      0,
+      1
+    ],
+    [
+      "Gartenarbeit",
+      0,
+      2
+    ],
+    [
+      "Gartenarbeit",
+      0,
+      3
+    ],
+    [
+      "Gärtner",
+      0,
+      0
+    ],
+    [
+      "Gärtner",
+      0,
+      1
+    ],
+    [
+      "Gärtner",
+      0,
+      2
+    ],
+    [
+      "Gärtner",
+      0,
+      3
+    ],
+    [
+      "Gästebuch",
+      0,
+      0
+    ],
+    [
+      "Gästebuch",
+      0,
+      1
+    ],
+    [
+      "Gästebuch",
+      0,
+      2
+    ],
+    [
+      "Gästebuch",
+      0,
+      3
+    ],
+    [
+      "Gaststätte",
+      0,
+      0
+    ],
+    [
+      "Gaststätte",
+      0,
+      1
+    ],
+    [
+      "Gaststätte",
+      0,
+      2
+    ],
+    [
+      "Gaststätte",
+      0,
+      3
+    ],
+    [
+      "Gebirge",
+      0,
+      0
+    ],
+    [
+      "Gebirge",
+      0,
+      1
+    ],
+    [
+      "Gebirge",
+      0,
+      2
+    ],
+    [
+      "Gebirge",
+      0,
+      3
+    ],
+    [
+      "gebrauchen",
+      0,
+      0
+    ],
+    [
+      "gebrauchen",
+      0,
+      1
+    ],
+    [
+      "gebrauchen",
+      0,
+      2
+    ],
+    [
+      "gebrauchen",
+      0,
+      3
+    ],
+    [
+      "Gebrauchsanweisung",
+      0,
+      0
+    ],
+    [
+      "Gebrauchsanweisung",
+      0,
+      1
+    ],
+    [
+      "Gebrauchsanweisung",
+      0,
+      2
+    ],
+    [
+      "Gebrauchsanweisung",
+      0,
+      3
+    ],
+    [
+      "Gebrauchsgegenstand",
+      0,
+      0
+    ],
+    [
+      "Gebrauchsgegenstand",
+      0,
+      1
+    ],
+    [
+      "Gebrauchsgegenstand",
+      0,
+      2
+    ],
+    [
+      "Gebrauchsgegenstand",
+      0,
+      3
+    ],
+    [
+      "Geburt",
+      0,
+      0
+    ],
+    [
+      "Geburt",
+      0,
+      1
+    ],
+    [
+      "Geburt",
+      0,
+      2
+    ],
+    [
+      "Geburt",
+      0,
+      3
+    ],
+    [
+      "Gegend",
+      0,
+      0
+    ],
+    [
+      "Gegend",
+      0,
+      1
+    ],
+    [
+      "Gegend",
+      0,
+      2
+    ],
+    [
+      "Gegend",
+      0,
+      3
+    ],
+    [
+      "Gegenwart",
+      0,
+      0
+    ],
+    [
+      "Gegenwart",
+      0,
+      1
+    ],
+    [
+      "Gegenwart",
+      0,
+      2
+    ],
+    [
+      "Gegenwart",
+      0,
+      3
+    ],
+    [
+      "Gegenwart",
+      1,
+      0
+    ],
+    [
+      "Gegenwart",
+      1,
+      1
+    ],
+    [
+      "Gegenwart",
+      1,
+      2
+    ],
+    [
+      "Gegenwart",
+      1,
+      3
+    ],
+    [
+      "Geldbeutel",
+      0,
+      0
+    ],
+    [
+      "Geldbeutel",
+      0,
+      1
+    ],
+    [
+      "Geldbeutel",
+      0,
+      2
+    ],
+    [
+      "Geldbeutel",
+      0,
+      3
+    ],
+    [
+      "Geldschein",
+      0,
+      0
+    ],
+    [
+      "Geldschein",
+      0,
+      1
+    ],
+    [
+      "Geldschein",
+      0,
+      2
+    ],
+    [
+      "Geldschein",
+      0,
+      3
+    ],
+    [
+      "Gemeinsamkeit",
+      0,
+      0
+    ],
+    [
+      "Gemeinsamkeit",
+      0,
+      1
+    ],
+    [
+      "Gemeinsamkeit",
+      0,
+      2
+    ],
+    [
+      "Gemeinsamkeit",
+      0,
+      3
+    ],
+    [
+      "Gemeinschaft",
+      0,
+      0
+    ],
+    [
+      "Gemeinschaft",
+      0,
+      1
+    ],
+    [
+      "Gemeinschaft",
+      0,
+      2
+    ],
+    [
+      "Gemeinschaft",
+      0,
+      3
+    ],
+    [
+      "Gemüsesuppe",
+      0,
+      0
+    ],
+    [
+      "Gemüsesuppe",
+      0,
+      1
+    ],
+    [
+      "Gemüsesuppe",
+      0,
+      2
+    ],
+    [
+      "Gemüsesuppe",
+      0,
+      3
+    ],
+    [
+      "Geräusch",
+      0,
+      0
+    ],
+    [
+      "Geräusch",
+      0,
+      1
+    ],
+    [
+      "Geräusch",
+      0,
+      2
+    ],
+    [
+      "Geräusch",
+      0,
+      3
+    ],
+    [
+      "Geruch",
+      0,
+      0
+    ],
+    [
+      "Geruch",
+      0,
+      1
+    ],
+    [
+      "Geruch",
+      0,
+      2
+    ],
+    [
+      "Geruch",
+      0,
+      3
+    ],
+    [
+      "Gesamtschule",
+      0,
+      0
+    ],
+    [
+      "Gesamtschule",
+      0,
+      1
+    ],
+    [
+      "Gesamtschule",
+      0,
+      2
+    ],
+    [
+      "Gesamtschule",
+      0,
+      3
+    ],
+    [
+      "Geschäftsidee",
+      0,
+      0
+    ],
+    [
+      "Geschäftsidee",
+      0,
+      1
+    ],
+    [
+      "Geschäftsidee",
+      0,
+      2
+    ],
+    [
+      "Geschäftsidee",
+      0,
+      3
+    ],
+    [
+      "Geschäftsleute",
+      0,
+      0
+    ],
+    [
+      "Geschäftsleute",
+      0,
+      1
+    ],
+    [
+      "Geschäftsleute",
+      0,
+      2
+    ],
+    [
+      "Geschäftsleute",
+      0,
+      3
+    ],
+    [
+      "Geschenkpapier",
+      0,
+      0
+    ],
+    [
+      "Geschenkpapier",
+      0,
+      1
+    ],
+    [
+      "Geschenkpapier",
+      0,
+      2
+    ],
+    [
+      "Geschenkpapier",
+      0,
+      3
+    ],
+    [
+      "Geschichten erzählen",
+      0,
+      0
+    ],
+    [
+      "Geschichten erzählen",
+      0,
+      1
+    ],
+    [
+      "Geschichten erzählen",
+      0,
+      2
+    ],
+    [
+      "Geschichten erzählen",
+      0,
+      3
+    ],
+    [
+      "Geschichten-Lotterie",
+      0,
+      0
+    ],
+    [
+      "Geschichten-Lotterie",
+      0,
+      1
+    ],
+    [
+      "Geschichten-Lotterie",
+      0,
+      2
+    ],
+    [
+      "Geschichten-Lotterie",
+      0,
+      3
+    ],
+    [
+      "Geschlecht",
+      0,
+      0
+    ],
+    [
+      "Geschlecht",
+      0,
+      1
+    ],
+    [
+      "Geschlecht",
+      0,
+      2
+    ],
+    [
+      "Geschlecht",
+      0,
+      3
+    ],
+    [
+      "Geschmackssache",
+      0,
+      0
+    ],
+    [
+      "Geschmackssache",
+      0,
+      1
+    ],
+    [
+      "Geschmackssache",
+      0,
+      2
+    ],
+    [
+      "Geschmackssache",
+      0,
+      3
+    ],
+    [
+      "Gesichtscreme",
+      0,
+      0
+    ],
+    [
+      "Gesichtscreme",
+      0,
+      1
+    ],
+    [
+      "Gesichtscreme",
+      0,
+      2
+    ],
+    [
+      "Gesichtscreme",
+      0,
+      3
+    ],
+    [
+      "Gesprächsausschnitt",
+      0,
+      0
+    ],
+    [
+      "Gesprächsausschnitt",
+      0,
+      1
+    ],
+    [
+      "Gesprächsausschnitt",
+      0,
+      2
+    ],
+    [
+      "Gesprächsausschnitt",
+      0,
+      3
+    ],
+    [
+      "gesundheitlich",
+      0,
+      0
+    ],
+    [
+      "gesundheitlich",
+      0,
+      1
+    ],
+    [
+      "gesundheitlich",
+      0,
+      2
+    ],
+    [
+      "gesundheitlich",
+      0,
+      3
+    ],
+    [
+      "Gesundheitskarte",
+      0,
+      0
+    ],
+    [
+      "Gesundheitskarte",
+      0,
+      1
+    ],
+    [
+      "Gesundheitskarte",
+      0,
+      2
+    ],
+    [
+      "Gesundheitskarte",
+      0,
+      3
+    ],
+    [
+      "Getränkeverpackung",
+      0,
+      0
+    ],
+    [
+      "Getränkeverpackung",
+      0,
+      1
+    ],
+    [
+      "Getränkeverpackung",
+      0,
+      2
+    ],
+    [
+      "Getränkeverpackung",
+      0,
+      3
+    ],
+    [
+      "Getreide",
+      0,
+      0
+    ],
+    [
+      "Getreide",
+      0,
+      1
+    ],
+    [
+      "Getreide",
+      0,
+      2
+    ],
+    [
+      "Getreide",
+      0,
+      3
+    ],
+    [
+      "Getreideprodukt",
+      0,
+      0
+    ],
+    [
+      "Getreideprodukt",
+      0,
+      1
+    ],
+    [
+      "Getreideprodukt",
+      0,
+      2
+    ],
+    [
+      "Getreideprodukt",
+      0,
+      3
+    ],
+    [
+      "Gewohnheit",
+      0,
+      0
+    ],
+    [
+      "Gewohnheit",
+      0,
+      1
+    ],
+    [
+      "Gewohnheit",
+      0,
+      2
+    ],
+    [
+      "Gewohnheit",
+      0,
+      3
+    ],
+    [
+      "Gläschen",
+      0,
+      0
+    ],
+    [
+      "Gläschen",
+      0,
+      1
+    ],
+    [
+      "Gläschen",
+      0,
+      2
+    ],
+    [
+      "Gläschen",
+      0,
+      3
+    ],
+    [
+      "Glastür",
+      0,
+      0
+    ],
+    [
+      "Glastür",
+      0,
+      1
+    ],
+    [
+      "Glastür",
+      0,
+      2
+    ],
+    [
+      "Glastür",
+      0,
+      3
+    ],
+    [
+      "Glühbirne",
+      0,
+      0
+    ],
+    [
+      "Glühbirne",
+      0,
+      1
+    ],
+    [
+      "Glühbirne",
+      0,
+      2
+    ],
+    [
+      "Glühbirne",
+      0,
+      3
+    ],
+    [
+      "Golf",
+      0,
+      0
+    ],
+    [
+      "Golf",
+      0,
+      1
+    ],
+    [
+      "Golf",
+      0,
+      2
+    ],
+    [
+      "Golf",
+      0,
+      3
+    ],
+    [
+      "Grafik",
+      0,
+      0
+    ],
+    [
+      "Grafik",
+      0,
+      1
+    ],
+    [
+      "Grafik",
+      0,
+      2
+    ],
+    [
+      "Grafik",
+      0,
+      3
+    ],
+    [
+      "Gramm",
+      0,
+      0
+    ],
+    [
+      "Gramm",
+      0,
+      1
+    ],
+    [
+      "Gramm",
+      0,
+      2
+    ],
+    [
+      "Gramm",
+      0,
+      3
+    ],
+    [
+      "Grenze",
+      0,
+      0
+    ],
+    [
+      "Grenze",
+      0,
+      1
+    ],
+    [
+      "Grenze",
+      0,
+      2
+    ],
+    [
+      "Grenze",
+      0,
+      3
+    ],
+    [
+      "großartig",
+      0,
+      0
+    ],
+    [
+      "großartig",
+      0,
+      1
+    ],
+    [
+      "großartig",
+      0,
+      2
+    ],
+    [
+      "großartig",
+      0,
+      3
+    ],
+    [
+      "Großstadt-Fan",
+      0,
+      0
+    ],
+    [
+      "Großstadt-Fan",
+      0,
+      1
+    ],
+    [
+      "Großstadt-Fan",
+      0,
+      2
+    ],
+    [
+      "Großstadt-Fan",
+      0,
+      3
+    ],
+    [
+      "Grundschule",
+      0,
+      0
+    ],
+    [
+      "Grundschule",
+      0,
+      1
+    ],
+    [
+      "Grundschule",
+      0,
+      2
+    ],
+    [
+      "Grundschule",
+      0,
+      3
+    ],
+    [
+      "Gummiband",
+      0,
+      0
+    ],
+    [
+      "Gummiband",
+      0,
+      1
+    ],
+    [
+      "Gummiband",
+      0,
+      2
+    ],
+    [
+      "Gummiband",
+      0,
+      3
+    ],
+    [
+      "Gurkenkönig",
+      0,
+      0
+    ],
+    [
+      "Gurkenkönig",
+      0,
+      1
+    ],
+    [
+      "Gurkenkönig",
+      0,
+      2
+    ],
+    [
+      "Gurkenkönig",
+      0,
+      3
+    ],
+    [
+      "Gymnasium",
+      0,
+      0
+    ],
+    [
+      "Gymnasium",
+      0,
+      1
+    ],
+    [
+      "Gymnasium",
+      0,
+      2
+    ],
+    [
+      "Gymnasium",
+      0,
+      3
+    ],
+    [
+      "Gymnastik",
+      0,
+      0
+    ],
+    [
+      "Gymnastik",
+      0,
+      1
+    ],
+    [
+      "Gymnastik",
+      0,
+      2
+    ],
+    [
+      "Gymnastik",
+      0,
+      3
+    ],
+    [
+      "Gymnastik machen",
+      0,
+      0
+    ],
+    [
+      "Gymnastik machen",
+      0,
+      1
+    ],
+    [
+      "Gymnastik machen",
+      0,
+      2
+    ],
+    [
+      "Gymnastik machen",
+      0,
+      3
+    ],
+    [
+      "Hagel",
+      0,
+      0
+    ],
+    [
+      "Hagel",
+      0,
+      1
+    ],
+    [
+      "Hagel",
+      0,
+      2
+    ],
+    [
+      "Hagel",
+      0,
+      3
+    ],
+    [
+      "Hähnchenbrust",
+      0,
+      0
+    ],
+    [
+      "Hähnchenbrust",
+      0,
+      1
+    ],
+    [
+      "Hähnchenbrust",
+      0,
+      2
+    ],
+    [
+      "Hähnchenbrust",
+      0,
+      3
+    ],
+    [
+      "Hälfte",
+      0,
+      0
+    ],
+    [
+      "Hälfte",
+      0,
+      1
+    ],
+    [
+      "Hälfte",
+      0,
+      2
+    ],
+    [
+      "Hälfte",
+      0,
+      3
+    ],
+    [
+      "Hammer",
+      0,
+      0
+    ],
+    [
+      "Hammer",
+      0,
+      1
+    ],
+    [
+      "Hammer",
+      0,
+      2
+    ],
+    [
+      "Hammer",
+      0,
+      3
+    ],
+    [
+      "Handball",
+      0,
+      0
+    ],
+    [
+      "Handball",
+      0,
+      1
+    ],
+    [
+      "Handball",
+      0,
+      2
+    ],
+    [
+      "Handball",
+      0,
+      3
+    ],
+    [
+      "Handball",
+      1,
+      0
+    ],
+    [
+      "Handball",
+      1,
+      1
+    ],
+    [
+      "Handball",
+      1,
+      2
+    ],
+    [
+      "Handball",
+      1,
+      3
+    ],
+    [
+      "Handschuh",
+      0,
+      0
+    ],
+    [
+      "Handschuh",
+      0,
+      1
+    ],
+    [
+      "Handschuh",
+      0,
+      2
+    ],
+    [
+      "Handschuh",
+      0,
+      3
+    ],
+    [
+      "haptisch",
+      0,
+      0
+    ],
+    [
+      "haptisch",
+      0,
+      1
+    ],
+    [
+      "haptisch",
+      0,
+      2
+    ],
+    [
+      "haptisch",
+      0,
+      3
+    ],
+    [
+      "häufig",
+      0,
+      0
+    ],
+    [
+      "häufig",
+      0,
+      1
+    ],
+    [
+      "häufig",
+      0,
+      2
+    ],
+    [
+      "häufig",
+      0,
+      3
+    ],
+    [
+      "Hauptdarsteller",
+      0,
+      0
+    ],
+    [
+      "Hauptdarsteller",
+      0,
+      1
+    ],
+    [
+      "Hauptdarsteller",
+      0,
+      2
+    ],
+    [
+      "Hauptdarsteller",
+      0,
+      3
+    ],
+    [
+      "Hauptrolle",
+      0,
+      0
+    ],
+    [
+      "Hauptrolle",
+      0,
+      1
+    ],
+    [
+      "Hauptrolle",
+      0,
+      2
+    ],
+    [
+      "Hauptrolle",
+      0,
+      3
+    ],
+    [
+      "Hauptschule",
+      0,
+      0
+    ],
+    [
+      "Hauptschule",
+      0,
+      1
+    ],
+    [
+      "Hauptschule",
+      0,
+      2
+    ],
+    [
+      "Hauptschule",
+      0,
+      3
+    ],
+    [
+      "Hauptstadtwetter",
+      0,
+      0
+    ],
+    [
+      "Hauptstadtwetter",
+      0,
+      1
+    ],
+    [
+      "Hauptstadtwetter",
+      0,
+      2
+    ],
+    [
+      "Hauptstadtwetter",
+      0,
+      3
+    ],
+    [
+      "Hausarzt",
+      0,
+      0
+    ],
+    [
+      "Hausarzt",
+      0,
+      1
+    ],
+    [
+      "Hausarzt",
+      0,
+      2
+    ],
+    [
+      "Hausarzt",
+      0,
+      3
+    ],
+    [
+      "Haushaltshilfe",
+      0,
+      0
+    ],
+    [
+      "Haushaltshilfe",
+      0,
+      1
+    ],
+    [
+      "Haushaltshilfe",
+      0,
+      2
+    ],
+    [
+      "Haushaltshilfe",
+      0,
+      3
+    ]
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Fett",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Für die Pfanne brauchst du nur wenig Fett.",
+        "zh": "用平底鍋煎東西，只需要一點油。",
+        "m": 2,
+        "form": [
+          "Fett"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Pfanne",
+            "f": [
+              "Pfanne"
+            ]
+          },
+          {
+            "w": "brauchen",
+            "f": [
+              "brauchst"
+            ]
+          },
+          {
+            "w": "wenig",
+            "f": [
+              "wenig"
+            ]
+          }
+        ]
+      },
+      "reason": "「用平底鍋只需要一點油脂」生硬，原句指下鍋煎食物時需要的油量。",
+      "sub": "fluency"
+    },
+    {
+      "word": "fettarm",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Seit meinem letzten Arztbesuch koche ich viel fettärmer und esse täglich Gemüse.",
+        "zh": "自從上次看醫生後，我做菜用的油少了很多，而且每天都吃蔬菜。",
+        "m": 1,
+        "form": [
+          "fettärmer"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "letzt",
+            "f": [
+              "letzten"
+            ]
+          },
+          {
+            "w": "Arztbesuch",
+            "f": [
+              "Arztbesuch"
+            ]
+          },
+          {
+            "w": "kochen",
+            "f": [
+              "koche"
+            ]
+          },
+          {
+            "w": "viel",
+            "f": [
+              "viel"
+            ]
+          },
+          {
+            "w": "essen",
+            "f": [
+              "esse"
+            ]
+          },
+          {
+            "w": "täglich",
+            "f": [
+              "täglich"
+            ]
+          },
+          {
+            "w": "Gemüse",
+            "f": [
+              "Gemüse"
+            ]
+          }
+        ]
+      },
+      "reason": "「我做菜低脂多了」把低脂直接接在動作後面，改為描述做菜用油量。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Firmenjubiläum",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Morgen feiern wir das Firmenjubiläum.",
+        "zh": "明天我們要慶祝公司成立週年。",
+        "m": 1,
+        "form": [
+          "Firmenjubiläum"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "morgen",
+            "f": [
+              "Morgen"
+            ]
+          },
+          {
+            "w": "feiern",
+            "f": [
+              "feiern"
+            ]
+          }
+        ]
+      },
+      "reason": "「慶祝公司成立週年紀念」把慶祝和紀念疊在一起。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Fitnesstraining",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": {
+        "de": "Das Fitnesstraining im Sportverein ist für alle Mitglieder über sechzig kostenlos.",
+        "zh": "運動協會的健身訓練，年齡超過六十歲的會員都可以免費參加。",
+        "m": 1,
+        "form": [
+          "Fitnesstraining"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Sportverein",
+            "f": [
+              "Sportverein"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "Mitglied",
+            "f": [
+              "Mitglieder"
+            ]
+          },
+          {
+            "w": "kostenlos",
+            "f": [
+              "kostenlos"
+            ]
+          }
+        ]
+      },
+      "reason": "über sechzig 指超過六十歲，原譯「六十歲以上」容易把剛滿六十歲的人算進去。",
+      "sub": "meaning"
+    },
+    {
+      "word": "flexibel",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Der neue Kollege ist sehr flexibel und lernt schnell.",
+        "zh": "新同事適應力很強，學得也快。",
+        "m": 2,
+        "form": [
+          "flexibel"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "neu",
+            "f": [
+              "neue"
+            ]
+          },
+          {
+            "w": "Kollege",
+            "f": [
+              "Kollege"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "sehr",
+            "f": [
+              "sehr"
+            ]
+          },
+          {
+            "w": "lernen",
+            "f": [
+              "lernt"
+            ]
+          },
+          {
+            "w": "schnell",
+            "f": [
+              "schnell"
+            ]
+          }
+        ]
+      },
+      "reason": "描述職場中的人時，flexibel 主要指能因應變動，「很靈活」可能被理解成動作敏捷。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Folge",
+      "path": "senses[0].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Zu wenig Schlaf hat schlimme Folgen.",
+        "zh": "睡得太少會帶來嚴重的後果。",
+        "m": 1,
+        "form": [
+          "Folgen"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "wenig",
+            "f": [
+              "wenig"
+            ]
+          },
+          {
+            "w": "Schlaf",
+            "f": [
+              "Schlaf"
+            ]
+          },
+          {
+            "w": "haben",
+            "f": [
+              "hat"
+            ]
+          },
+          {
+            "w": "schlimm",
+            "f": [
+              "schlimme"
+            ]
+          }
+        ]
+      },
+      "reason": "原句的 Das 缺乏前文，應說清楚是什麼帶來後果。"
+    },
+    {
+      "word": "Folge",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Der Zug hatte Verspätung, und in der Folge haben viele Leute ihren Anschluss verpasst.",
+        "zh": "火車誤點，因此很多人錯過了轉乘班次。",
+        "m": 2,
+        "form": [
+          "Folge"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Zug",
+            "f": [
+              "Zug"
+            ]
+          },
+          {
+            "w": "haben",
+            "f": [
+              "hatte"
+            ]
+          },
+          {
+            "w": "Verspätung",
+            "f": [
+              "Verspätung"
+            ]
+          },
+          {
+            "w": "viel",
+            "f": [
+              "viele"
+            ]
+          },
+          {
+            "w": "Leute",
+            "f": [
+              "Leute"
+            ]
+          },
+          {
+            "w": "Anschluss",
+            "f": [
+              "Anschluss"
+            ]
+          },
+          {
+            "w": "verpassen",
+            "f": [
+              "verpasst"
+            ]
+          }
+        ]
+      },
+      "reason": "原譯「後續有很多人錯過了轉乘」欠缺明確的因果和錯過的對象。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Folge",
+      "path": "senses[1].examples[1]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Hast du die neueste Folge der Serie schon gesehen?",
+        "zh": "這部影集最新的一集你已經看了嗎？",
+        "m": 1,
+        "form": [
+          "Folge"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "neu",
+            "f": [
+              "neueste"
+            ]
+          },
+          {
+            "w": "Serie",
+            "f": [
+              "Serie"
+            ]
+          },
+          {
+            "w": "schon",
+            "f": [
+              "schon"
+            ]
+          },
+          {
+            "w": "sehen",
+            "f": [
+              "gesehen"
+            ]
+          }
+        ]
+      },
+      "reason": "letzte Folge 單獨看也可能是影集的最後一集，neueste 可明確指最新播出的一集。"
+    },
+    {
+      "word": "Frosch",
+      "path": "senses[0].examples[1]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Hörst du abends die Frösche im Garten quaken?",
+        "zh": "你晚上聽得到花園裡的青蛙在叫嗎？",
+        "m": 1,
+        "form": [
+          "Frösche"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "hören",
+            "f": [
+              "Hörst"
+            ]
+          },
+          {
+            "w": "abends",
+            "f": [
+              "abends"
+            ]
+          },
+          {
+            "w": "Garten",
+            "f": [
+              "Garten"
+            ]
+          },
+          {
+            "w": "quaken",
+            "f": [
+              "quaken"
+            ]
+          }
+        ]
+      },
+      "reason": "明示聽到的是蛙鳴，並把時間放到前面以釐清語序。"
+    },
+    {
+      "word": "Frost",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Bei starkem Frost fahren die Busse oft später.",
+        "zh": "氣溫遠低於冰點時，公車常常比較晚發車。",
+        "m": 2,
+        "form": [
+          "Frost"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "stark",
+            "f": [
+              "starkem"
+            ]
+          },
+          {
+            "w": "fahren",
+            "f": [
+              "fahren"
+            ]
+          },
+          {
+            "w": "Bus",
+            "f": [
+              "Busse"
+            ]
+          },
+          {
+            "w": "oft",
+            "f": [
+              "oft"
+            ]
+          },
+          {
+            "w": "spät",
+            "f": [
+              "später"
+            ]
+          }
+        ]
+      },
+      "reason": "fahren später 說的是班車較晚行駛，原譯指定為抵達時間。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Frühstückskarte",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Frühstückskarte gilt nur bis elf Uhr, danach gibt es das Mittagessen.",
+        "zh": "早餐菜單上的餐點只供應到十一點，之後改供應午餐。",
+        "m": 1,
+        "form": [
+          "Frühstückskarte"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "gelten",
+            "f": [
+              "gilt"
+            ]
+          },
+          {
+            "w": "Uhr",
+            "f": [
+              "Uhr"
+            ]
+          },
+          {
+            "w": "danach",
+            "f": [
+              "danach"
+            ]
+          },
+          {
+            "w": "geben",
+            "f": [
+              "gibt"
+            ]
+          },
+          {
+            "w": "Mittagessen",
+            "f": [
+              "Mittagessen"
+            ]
+          }
+        ]
+      },
+      "reason": "供應的是菜單上的餐點，「供應菜單」會使原譯讀起來像是只在特定時間發菜單。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Fußballbild",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Willst du mein doppeltes Fußballbild gegen deins tauschen?",
+        "zh": "我多了一張一樣的足球圖卡，你想拿你的圖卡來換嗎？",
+        "m": 1,
+        "form": [
+          "Fußballbild"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "wollen",
+            "f": [
+              "Willst"
+            ]
+          },
+          {
+            "w": "doppelt",
+            "f": [
+              "doppeltes"
+            ]
+          },
+          {
+            "w": "tauschen",
+            "f": [
+              "tauschen"
+            ]
+          }
+        ]
+      },
+      "reason": "「我重複的足球圖卡」搭配不順，這裡指手上多了一張一樣的圖卡。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Fußballbild",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "In der Pause zeigen sich die Jungen auf dem Schulhof ihre neuen Fußballbilder.",
+        "zh": "下課時，男孩們在校園裡互相展示新的足球圖卡。",
+        "m": 1,
+        "form": [
+          "Fußballbilder"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Pause",
+            "f": [
+              "Pause"
+            ]
+          },
+          {
+            "w": "zeigen",
+            "f": [
+              "zeigen"
+            ]
+          },
+          {
+            "w": "Junge",
+            "f": [
+              "Jungen"
+            ]
+          },
+          {
+            "w": "Schulhof",
+            "f": [
+              "Schulhof"
+            ]
+          },
+          {
+            "w": "neu",
+            "f": [
+              "neuen"
+            ]
+          }
+        ]
+      },
+      "reason": "「互相」和「給對方」在原句重複表達了同一關係。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Gebirge",
+      "path": "senses[0].examples[2]",
+      "type": "content",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Alpen sind ein hohes Gebirge in Mitteleuropa.",
+        "zh": "阿爾卑斯山是中歐一座高大的山脈。",
+        "m": 2,
+        "form": [
+          "Gebirge"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "sein",
+            "f": [
+              "sind"
+            ]
+          },
+          {
+            "w": "hoch",
+            "f": [
+              "hohes"
+            ]
+          }
+        ]
+      },
+      "reason": "歐洲最高山脈的說法取決於是否把高加索算入歐洲，改為明確的地理描述。"
+    },
+    {
+      "word": "gebrauchen",
+      "path": "senses[0].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Den Werkzeugkasten kann ich gut gebrauchen.",
+        "zh": "這個工具箱我正好用得上。",
+        "m": 2,
+        "form": [
+          "gebrauchen"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Werkzeugkasten",
+            "f": [
+              "Werkzeugkasten"
+            ]
+          },
+          {
+            "w": "können",
+            "f": [
+              "kann"
+            ]
+          },
+          {
+            "w": "gut",
+            "f": [
+              "gut"
+            ]
+          }
+        ]
+      },
+      "reason": "原句的 Das 在沒有前文時不清楚指什麼。"
+    },
+    {
+      "word": "Geburt",
+      "path": "senses[0].examples[3]",
+      "type": "content",
+      "severity": "medium",
+      "fix": {
+        "de": "In Deutschland meldet man ein Kind innerhalb einer Woche nach der Geburt an.",
+        "zh": "在德國，孩子出生後一週內得辦理出生登記。",
+        "m": 1,
+        "form": [
+          "Geburt"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "anmelden",
+            "f": [
+              "meldet",
+              "an"
+            ]
+          },
+          {
+            "w": "Kind",
+            "f": [
+              "Kind"
+            ]
+          },
+          {
+            "w": "Woche",
+            "f": [
+              "Woche"
+            ]
+          }
+        ]
+      },
+      "reason": "出生登記期限因地區而異，應加上適用的國家。"
+    },
+    {
+      "word": "Gegenwart",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Im Kurs vergleichen wir das Leben im Mittelalter mit dem in der Gegenwart.",
+        "zh": "這門課我們要比較中世紀和現在的生活。",
+        "m": 1,
+        "form": [
+          "Gegenwart"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Kurs",
+            "f": [
+              "Kurs"
+            ]
+          },
+          {
+            "w": "vergleichen",
+            "f": [
+              "vergleichen"
+            ]
+          },
+          {
+            "w": "Leben",
+            "f": [
+              "Leben"
+            ]
+          },
+          {
+            "w": "Mittelalter",
+            "f": [
+              "Mittelalter"
+            ]
+          }
+        ]
+      },
+      "reason": "補上指代 Leben 的 dem，使比較的兩邊都是不同時代的生活。"
+    },
+    {
+      "word": "Gegenwart",
+      "path": "senses[1].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Kein Streit in Gegenwart der Kinder!",
+        "zh": "別在孩子面前吵架！",
+        "m": 1,
+        "form": [
+          "Gegenwart"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Streit",
+            "f": [
+              "Streit"
+            ]
+          },
+          {
+            "w": "Kind",
+            "f": [
+              "Kinder"
+            ]
+          }
+        ]
+      },
+      "reason": "原句的 seiner 和 darüber 都沒有前文可辨認，改句交代在誰面前不得做什麼。"
+    },
+    {
+      "word": "Gemeinsamkeit",
+      "path": "senses[0].examples[1]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Welche Gemeinsamkeiten haben Hamburg und Bremen im Norden Deutschlands?",
+        "zh": "德國北部的漢堡和不來梅有哪些共同點？",
+        "m": 1,
+        "form": [
+          "Gemeinsamkeiten"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "haben",
+            "f": [
+              "haben"
+            ]
+          },
+          {
+            "w": "Norden",
+            "f": [
+              "Norden"
+            ]
+          }
+        ]
+      },
+      "reason": "原句在沒有前文時不知道是哪兩座城市，改句直接指出城市名稱。"
+    },
+    {
+      "word": "Gemeinschaft",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "In unserem Haus leben wir wie eine große Gemeinschaft.",
+        "zh": "我們這棟樓的住戶就像一個大家庭。",
+        "m": 2,
+        "form": [
+          "Gemeinschaft"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Haus",
+            "f": [
+              "Haus"
+            ]
+          },
+          {
+            "w": "leben",
+            "f": [
+              "leben"
+            ]
+          },
+          {
+            "w": "groß",
+            "f": [
+              "große"
+            ]
+          }
+        ]
+      },
+      "reason": "「像一個大的共同體一樣生活」是生硬的字面翻譯，原意是住戶之間像共同生活的群體。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Geschäftsidee",
+      "path": "senses[0].examples[1]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Eine Freundin hat eine Geschäftsidee für gesunde Hundekekse.",
+        "zh": "我有位朋友想到賣健康狗餅乾的生意點子。",
+        "m": 1,
+        "form": [
+          "Geschäftsidee"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Freundin",
+            "f": [
+              "Freundin"
+            ]
+          },
+          {
+            "w": "haben",
+            "f": [
+              "hat"
+            ]
+          },
+          {
+            "w": "gesund",
+            "f": [
+              "gesunde"
+            ]
+          },
+          {
+            "w": "Hundekeks",
+            "f": [
+              "Hundekekse"
+            ]
+          }
+        ]
+      },
+      "reason": "für Hunde 沒有讓人知道商業點子是什麼，補上具體商品也能避免中文多層修飾。"
+    },
+    {
+      "word": "Geschichten-Lotterie",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Für die Geschichten-Lotterie schreibt jeder eine Person, einen Ort und ein Problem auf.",
+        "zh": "為了玩故事抽籤遊戲，每個人寫下一個人物、一個地點和一個待解決的難題。",
+        "m": 1,
+        "form": [
+          "Geschichten-Lotterie"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "aufschreiben",
+            "f": [
+              "schreibt",
+              "auf"
+            ]
+          },
+          {
+            "w": "Person",
+            "f": [
+              "Person"
+            ]
+          },
+          {
+            "w": "Ort",
+            "f": [
+              "Ort"
+            ]
+          },
+          {
+            "w": "Problem",
+            "f": [
+              "Problem"
+            ]
+          }
+        ]
+      },
+      "reason": "Problem 指故事裡的困難，原譯「問題」容易理解成待回答的問句。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Geschlecht",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "In der deutschen Sprache hat jedes Nomen ein Geschlecht.",
+        "zh": "德語的每個名詞都有文法上的性別。",
+        "m": 2,
+        "form": [
+          "Geschlecht"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "deutsch",
+            "f": [
+              "deutschen"
+            ]
+          },
+          {
+            "w": "Sprache",
+            "f": [
+              "Sprache"
+            ]
+          },
+          {
+            "w": "haben",
+            "f": [
+              "hat"
+            ]
+          },
+          {
+            "w": "Nomen",
+            "f": [
+              "Nomen"
+            ]
+          }
+        ]
+      },
+      "reason": "「有一個文法上的性」不完整，中文可明說這裡指名詞的文法性別。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Gesichtscreme",
+      "path": "senses[0].examples[2]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Diese Gesichtscreme ist teuer, aber sie hilft gegen rote Flecken.",
+        "zh": "這款面霜很貴，但能改善紅斑。",
+        "m": 1,
+        "form": [
+          "Gesichtscreme"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "teuer",
+            "f": [
+              "teuer"
+            ]
+          },
+          {
+            "w": "helfen",
+            "f": [
+              "hilft"
+            ]
+          },
+          {
+            "w": "rot",
+            "f": [
+              "rote"
+            ]
+          },
+          {
+            "w": "Fleck",
+            "f": [
+              "Flecken"
+            ]
+          }
+        ]
+      },
+      "reason": "原句只說面霜有效，沒有交代能改善什麼狀況。"
+    },
+    {
+      "word": "Gesprächsausschnitt",
+      "path": "senses[0].examples[1]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Im ersten Gesprächsausschnitt bestellt ein Mann eine Pizza.",
+        "zh": "在第一段對話片段裡，一位男士點了一份披薩。",
+        "m": 1,
+        "form": [
+          "Gesprächsausschnitt"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "erst",
+            "f": [
+              "ersten"
+            ]
+          },
+          {
+            "w": "bestellen",
+            "f": [
+              "bestellt"
+            ]
+          },
+          {
+            "w": "Mann",
+            "f": [
+              "Mann"
+            ]
+          },
+          {
+            "w": "Pizza",
+            "f": [
+              "Pizza"
+            ]
+          }
+        ]
+      },
+      "reason": "ersten 對應的詞條 erst 是本輪規則要求列出的詞。"
+    },
+    {
+      "word": "gesundheitlich",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Wie geht es deinem Vater gesundheitlich nach der Operation?",
+        "zh": "你爸爸手術後的身體狀況怎麼樣？",
+        "m": 1,
+        "form": [
+          "gesundheitlich"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "gehen",
+            "f": [
+              "geht"
+            ]
+          },
+          {
+            "w": "Vater",
+            "f": [
+              "Vater"
+            ]
+          },
+          {
+            "w": "Operation",
+            "f": [
+              "Operation"
+            ]
+          }
+        ]
+      },
+      "reason": "「開刀後，健康上還好嗎」的搭配生硬，原文是在詢問術後身體狀況。",
+      "sub": "fluency"
+    },
+    {
+      "word": "gesundheitlich",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Unsere Nachbarin musste letztes Jahr aus gesundheitlichen Gründen ihren Job aufgeben.",
+        "zh": "我們的鄰居去年因為健康因素，不得不放棄工作。",
+        "m": 1,
+        "form": [
+          "gesundheitlichen"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Nachbarin",
+            "f": [
+              "Nachbarin"
+            ]
+          },
+          {
+            "w": "müssen",
+            "f": [
+              "musste"
+            ]
+          },
+          {
+            "w": "letzt",
+            "f": [
+              "letztes"
+            ]
+          },
+          {
+            "w": "Jahr",
+            "f": [
+              "Jahr"
+            ]
+          },
+          {
+            "w": "Grund",
+            "f": [
+              "Gründen"
+            ]
+          },
+          {
+            "w": "Job",
+            "f": [
+              "Job"
+            ]
+          },
+          {
+            "w": "aufgeben",
+            "f": [
+              "aufgeben"
+            ]
+          }
+        ]
+      },
+      "reason": "這種因果語境通常用 aus gesundheitlichen Gründen，wegen gesundheitlicher Gründe 搭配生硬。"
+    },
+    {
+      "word": "Getränkeverpackung",
+      "path": "senses[0].examples[0]",
+      "type": "content",
+      "severity": "medium",
+      "fix": {
+        "de": "Diese Getränkeverpackung gehört in den gelben Sack.",
+        "zh": "這個飲料包裝應該丟進黃色回收袋。",
+        "m": 1,
+        "form": [
+          "Getränkeverpackung"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "gehören",
+            "f": [
+              "gehört"
+            ]
+          },
+          {
+            "w": "gelb",
+            "f": [
+              "gelben"
+            ]
+          },
+          {
+            "w": "Sack",
+            "f": [
+              "Sack"
+            ]
+          }
+        ]
+      },
+      "reason": "飲料包裝的分類取決於材質和回收制度，改句只指現場這一件包裝。"
+    },
+    {
+      "word": "Gläschen",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Wir haben auf den Geburtstag mit einem Gläschen Sekt angestoßen.",
+        "zh": "我們舉起一小杯氣泡酒，為生日乾杯。",
+        "m": 1,
+        "form": [
+          "Gläschen"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Geburtstag",
+            "f": [
+              "Geburtstag"
+            ]
+          },
+          {
+            "w": "Sekt",
+            "f": [
+              "Sekt"
+            ]
+          },
+          {
+            "w": "anstoßen",
+            "f": [
+              "angestoßen"
+            ]
+          }
+        ]
+      },
+      "reason": "「用一小杯氣泡酒舉杯」不自然，舉杯慶祝已明示動作。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Glühbirne",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Im dunklen Flur brauchen wir unbedingt eine hellere Glühbirne.",
+        "zh": "走廊很暗，我們非得用更亮的燈泡不可。",
+        "m": 1,
+        "form": [
+          "Glühbirne"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "dunkel",
+            "f": [
+              "dunklen"
+            ]
+          },
+          {
+            "w": "Flur",
+            "f": [
+              "Flur"
+            ]
+          },
+          {
+            "w": "brauchen",
+            "f": [
+              "brauchen"
+            ]
+          },
+          {
+            "w": "unbedingt",
+            "f": [
+              "unbedingt"
+            ]
+          },
+          {
+            "w": "hell",
+            "f": [
+              "hellere"
+            ]
+          }
+        ]
+      },
+      "reason": "原句是人需要燈泡，原譯讓走廊成了提出需求的主詞。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Hälfte",
+      "path": "senses[0].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Gib mir bitte die Hälfte vom Apfel!",
+        "zh": "請把蘋果分一半給我！",
+        "m": 1,
+        "form": [
+          "Hälfte"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "geben",
+            "f": [
+              "Gib"
+            ]
+          },
+          {
+            "w": "Apfel",
+            "f": [
+              "Apfel"
+            ]
+          }
+        ]
+      },
+      "reason": "原句沒有交代是哪個東西的一半，補上蘋果作為對象。"
+    },
+    {
+      "word": "haptisch",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Durch haptische Reize lernen Kinder viel, wenn sie Sand oder Wasser anfassen.",
+        "zh": "孩子摸沙子或水時，會從觸覺刺激中學到很多。",
+        "m": 1,
+        "form": [
+          "haptische"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Reiz",
+            "f": [
+              "Reize"
+            ]
+          },
+          {
+            "w": "lernen",
+            "f": [
+              "lernen"
+            ]
+          },
+          {
+            "w": "Kind",
+            "f": [
+              "Kinder"
+            ]
+          },
+          {
+            "w": "viel",
+            "f": [
+              "viel"
+            ]
+          },
+          {
+            "w": "Sand",
+            "f": [
+              "Sand"
+            ]
+          },
+          {
+            "w": "Wasser",
+            "f": [
+              "Wasser"
+            ]
+          },
+          {
+            "w": "anfassen",
+            "f": [
+              "anfassen"
+            ]
+          }
+        ]
+      },
+      "reason": "lernen über 也可能被理解成學習觸覺刺激這個主題，改用 durch 明確表示透過觸覺學習。"
+    },
+    {
+      "word": "häufig",
+      "path": "senses[0].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Dieser Aufzug bleibt häufig stehen.",
+        "zh": "這部電梯常常停住。",
+        "m": 1,
+        "form": [
+          "häufig"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Aufzug",
+            "f": [
+              "Aufzug"
+            ]
+          },
+          {
+            "w": "stehenbleiben",
+            "f": [
+              "bleibt",
+              "stehen"
+            ]
+          }
+        ]
+      },
+      "reason": "原句 Das passiert 沒有交代經常發生什麼。"
+    },
+    {
+      "word": "häufig",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Wegen der häufigen Staus fahre ich lieber mit dem Zug.",
+        "zh": "因為常塞車，我比較喜歡搭火車。",
+        "m": 2,
+        "form": [
+          "häufigen"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Stau",
+            "f": [
+              "Staus"
+            ]
+          },
+          {
+            "w": "fahren",
+            "f": [
+              "fahre"
+            ]
+          },
+          {
+            "w": "gern",
+            "f": [
+              "lieber"
+            ]
+          },
+          {
+            "w": "Zug",
+            "f": [
+              "Zug"
+            ]
+          }
+        ]
+      },
+      "reason": "「很頻繁塞車」沒有用適合修飾動作的副詞語序。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Hauptdarsteller",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Nach dem Film hat der Hauptdarsteller Autogramme gegeben.",
+        "zh": "電影放映後，主演簽名留念。",
+        "m": 1,
+        "form": [
+          "Hauptdarsteller"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Film",
+            "f": [
+              "Film"
+            ]
+          },
+          {
+            "w": "Autogramm",
+            "f": [
+              "Autogramme"
+            ]
+          },
+          {
+            "w": "geben",
+            "f": [
+              "gegeben"
+            ]
+          }
+        ]
+      },
+      "reason": "Autogramme geben 指為他人簽名留念，原譯單寫「簽了名」可能被理解為簽文件。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Hauptrolle",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Die junge Schauspielerin hat für ihre erste Hauptrolle sofort einen Preis gewonnen.",
+        "zh": "這位年輕女演員第一次演主角，就憑這次演出得了獎。",
+        "m": 1,
+        "form": [
+          "Hauptrolle"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "jung",
+            "f": [
+              "junge"
+            ]
+          },
+          {
+            "w": "Schauspielerin",
+            "f": [
+              "Schauspielerin"
+            ]
+          },
+          {
+            "w": "sofort",
+            "f": [
+              "sofort"
+            ]
+          },
+          {
+            "w": "Preis",
+            "f": [
+              "Preis"
+            ]
+          },
+          {
+            "w": "gewinnen",
+            "f": [
+              "gewonnen"
+            ]
+          }
+        ]
+      },
+      "reason": "für ihre erste Hauptrolle 說的是因這次演出得獎，原譯只說兩件事先後發生。",
+      "sub": "meaning"
+    }
+  ]
+}
