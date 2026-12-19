@@ -1,0 +1,493 @@
+{
+ "p_check_id": "e2d7c34c4a7d1f51",
+ "decisions": [
+  {
+   "word": "Stoff",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：für die Haut 放在名詞後容易讀成供皮膚使用，改用關係子句直接交代物質對皮膚有害。"
+  },
+  {
+   "word": "Stopp",
+   "path": "senses[1].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：施工停止的情境用 Stopp der Bauarbeiten，原句的 Stopp für alle Bauarbeiten 搭配生硬。"
+  },
+  {
+   "word": "stürmisch",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「天氣狂風大作」堆疊了兩個天候表達，且「很可惜沒有」夾在停航公告裡不夠順。"
+  },
+  {
+   "word": "Süße",
+   "path": "senses[0].examples[2]",
+   "type": "de_grammar",
+   "action": "apply",
+   "reason": "同意：Süße 在這裡是對女性的單數稱呼，原句卻用它同時稱呼所有孫子和孫女。"
+  },
+  {
+   "word": "tanken",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：an der Autobahn 表示在高速公路沿線，不是把車停在道路上加油。"
+  },
+  {
+   "word": "tanken",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「補充新的能量」把 neue Energie 逐字搬進中文，與休息後恢復活力的情境搭配生硬。"
+  },
+  {
+   "word": "Täter",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "B 指出的問題成立，但修句 sie sprühten Graffiti an Wände 是逗號接句、Wände 缺冠詞；改寫進 extra"
+  },
+  {
+   "word": "Tausch-Börse",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「平台簡單」沒有指明簡單的是使用方式，容易讀成平台功能簡陋。"
+  },
+  {
+   "word": "Tauschpartner",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：單獨讀原句時看不出要交換什麼，加入郵票作為線索。"
+  },
+  {
+   "word": "Technologie",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：dieser Technologie 沒有前文指出是哪項科技，加入攝影機作為具體線索。"
+  },
+  {
+   "word": "Teeladen",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：單說 Sorten 沒有交代是什麼商品的種類，原譯「個種類」也缺少具體對象。"
+  },
+  {
+   "word": "Teeladen",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：im Teeladen 容易讀成在茶葉店內把茶帶過來，改用 aus 標明綠茶的來源。"
+  },
+  {
+   "word": "Telefonkarte",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「這裡哪裡」把兩個地點指示直接疊在一起，會讓讀者停頓。"
+  },
+  {
+   "word": "Textabschnitt",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：ersten 是 erst 的變化形，依標註規則要列為實詞。"
+  },
+  {
+   "word": "Top-Preis",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯「只到星期五為止」已清楚表達期限，不是錯誤，B 的修句只是換說法"
+  },
+  {
+   "word": "Tourismus",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：seit dem neuen Flughafen 直接把設施當成時間起點，改成指出機場啟用這件事。"
+  },
+  {
+   "word": "touristisch",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯「觀光遊覽」對應 touristische Rundfahrt 沒有錯，只是換個說法"
+  },
+  {
+   "word": "touristisch",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：touristische Angebote 包含提供給遊客的各種服務或活動，原譯只限縮成行程。"
+  },
+  {
+   "word": "Treffpunkt",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句 Der Treffpunkt ist um acht Uhr vor dem Rathaus 是自然德語；B 改了德文卻沒改中文，中文和新德文不對應"
+  },
+  {
+   "word": "Trend",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：例句單獨顯示時，Das 沒有清楚指出是哪一種潮流。"
+  },
+  {
+   "word": "Trend",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「趨勢是走向」把趨勢當作會移動的主體，中文宜說清楚趨勢指向的選擇。"
+  },
+  {
+   "word": "TV-Erfolgsgeschichte",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「電視界真正的成功故事」照搬修飾語順序，讓人以為原文在區分故事的真假。"
+  },
+  {
+   "word": "TV-Erfolgsgeschichte",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：diese TV-Erfolgsgeschichte 缺少前文可指，改用熱門影集交代成功案例的對象。"
+  },
+  {
+   "word": "Typ",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「我不是喜歡吵鬧派對的那種類型」把人和抽象類型直接相接，中文用對派對的偏好來表達更自然。"
+  },
+  {
+   "word": "übergeben",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：übergeben 帶有正式交接的語氣，服務生遞帳單通常不用這個動詞，改成有交付意味的包裹情境。"
+  },
+  {
+   "word": "übergeben",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Bruder 沒有指出年齡，補上 jüngerer 後才對應原譯的弟弟。"
+  },
+  {
+   "word": "überraschen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「用一頓早餐給媽媽驚喜」是生硬的直譯，應把準備的早餐和帶來的驚喜分開表達。"
+  },
+  {
+   "word": "überraschen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「用一趟羅馬之旅給了我驚喜」把旅程直接當成工具，改成中文常用的送禮表達。"
+  },
+  {
+   "word": "Überraschung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的中文漏掉 unangenehm（令人不快），「吃了一驚」不帶負面意思；原譯忠實"
+  },
+  {
+   "word": "überzeugen",
+   "path": "senses[0].examples[3]",
+   "type": "content",
+   "action": "skip",
+   "reason": "原句醫師相信新療法並推薦給所有病人是合理情境，不是錯誤"
+  },
+  {
+   "word": "überzeugen",
+   "path": "senses[1].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：die Qualität 未說明是什麼東西的品質，加入沙發讓例句可以單獨理解。"
+  },
+  {
+   "word": "ukrainisch",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：ukrainische Zeitung 可指烏克蘭出版的報紙，改成 in ukrainischer Sprache 才能確定指語言義。"
+  },
+  {
+   "word": "und andere",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：列舉完幾種水果後直接停在 andere 不自然，補上類別名詞 Früchte。"
+  },
+  {
+   "word": "ungemütlich",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：用 sich ungemütlich fühlen 形容人的感受搭配生硬，改用 ungemütlich 描述令人不自在的氣氛。"
+  },
+  {
+   "word": "ungemütlich",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「不自在」通常描述人的感受，直接說氣氛變得不自在搭配生硬。"
+  },
+  {
+   "word": "Unternehmen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「浩大的行動」容易讀成有組織的壯舉，原句指這次搬家需要全家投入很多精力。"
+  },
+  {
+   "word": "Untersuchung",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：eine Untersuchung zu dem Brand begonnen 搭配生硬，在警方展開調查的情境通常用 Untersuchung einleiten。"
+  },
+  {
+   "word": "Unterteil",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：例句單獨顯示時，Das Unterteil 沒有說明是什麼物件的底部。"
+  },
+  {
+   "word": "unzufrieden",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：so … dass 表示不滿導致投訴，原譯的「還」只把兩件事並列。"
+  },
+  {
+   "word": "Unzufriedenheit",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句沒有前文來說明不滿的對象。"
+  },
+  {
+   "word": "Urlaubs-Souvenir",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Das 缺少前文可辨認所指物品，改成具體的明信片。"
+  },
+  {
+   "word": "Veranstaltungskalender",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句用 kostenlos 修飾 liegen 不能自然表達免費領取，改用 gibt es 表示可在服務中心取得。"
+  },
+  {
+   "word": "Verband",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句單獨顯示時看不出是什麼協會。"
+  },
+  {
+   "word": "Verband",
+   "path": "senses[1].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：frischer Verband 通常指剛換上的繃帶，急救箱裡待用的繃帶宜用 steril 描述。"
+  },
+  {
+   "word": "verlängern",
+   "path": "senses[0].examples[1]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：護照到期通常需要換發，改用確實可辦理展期的簽證，並保留包含五月底當天的期限。"
+  },
+  {
+   "word": "verlängern",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：verlängern 的對象實際上是圖書的借閱期限，說清楚可避免學習者把動詞理解成延長書本。"
+  },
+  {
+   "word": "Verpackung",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：包裝比內容物大本來是常態，原句沒有說出尺寸差距大到值得特別提起。"
+  },
+  {
+   "word": "versalzen",
+   "path": "senses[0].examples[3]",
+   "type": "content",
+   "action": "skip",
+   "reason": "Der Koch ist verliebt → versalzen 是德語常見的俗語說法，原句合理"
+  },
+  {
+   "word": "verschicken",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：verschicken 搭配收件目的地時常用 an，原句的 Ihnen 和 aufs Handy 連用生硬。"
+  },
+  {
+   "word": "Versicherung",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句的 frage nach 沒有交代要詢問什麼，改用損失作為通話的主題。"
+  },
+  {
+   "word": "verstecken",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Bruder 本身沒有交代長幼，加上 jüngerer 才對應原譯的弟弟。"
+  },
+  {
+   "word": "verteilen",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：dann ist es billiger 容易被理解成禮物本身變便宜，應清楚說明是每人分攤的金額減少。"
+  },
+  {
+   "word": "vertrauen",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句把信任寫成只在學校遇到問題時才發生，改成一般的信任關係並舉出會分享的事情。"
+  },
+  {
+   "word": "Video",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：alte Videos 可能是舊影片檔，加入 auf Kassette 才能明確示範錄影帶的義項。"
+  },
+  {
+   "word": "visuell",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：visueller Typ 沒說明是哪一方面的類型，改用 Lerntyp 給出明確語境。"
+  },
+  {
+   "word": "visuell",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "B 的德文修改可接受，但中文漏掉目標字 visuell（視覺上）；改寫進 extra"
+  }
+ ],
+ "extra": [
+  {
+   "word": "Täter",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Die Täter haben Graffiti an die Wand der Schule gesprüht.",
+    "zh": "作案的人在學校的牆上噴了塗鴉。",
+    "m": 2,
+    "form": [
+     "Täter"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "haben",
+      "f": [
+       "haben"
+      ]
+     },
+     {
+      "w": "Graffiti",
+      "f": [
+       "Graffiti"
+      ]
+     },
+     {
+      "w": "Wand",
+      "f": [
+       "Wand"
+      ]
+     },
+     {
+      "w": "Schule",
+      "f": [
+       "Schule"
+      ]
+     },
+     {
+      "w": "sprühen",
+      "f": [
+       "gesprüht"
+      ]
+     }
+    ]
+   },
+   "reason": "原句 Täter der Graffiti 搭配生硬，B 的修句有逗號接句與缺冠詞；改成直接說行為人做了什麼"
+  },
+  {
+   "word": "visuell",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Die Kursleiterin hat ihre Präsentation visuell sehr ansprechend gestaltet.",
+    "zh": "女講師把她的簡報在視覺上設計得很吸引人。",
+    "m": 1,
+    "form": [
+     "visuell"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Kursleiterin",
+      "f": [
+       "Kursleiterin"
+      ]
+     },
+     {
+      "w": "Präsentation",
+      "f": [
+       "Präsentation"
+      ]
+     },
+     {
+      "w": "sehr",
+      "f": [
+       "sehr"
+      ]
+     },
+     {
+      "w": "ansprechend",
+      "f": [
+       "ansprechend"
+      ]
+     },
+     {
+      "w": "gestalten",
+      "f": [
+       "gestaltet"
+      ]
+     }
+    ]
+   },
+   "reason": "保留 B 的德文，中文補回 visuell（在視覺上）與 Kursleiterin（女講師）"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": []
+}
