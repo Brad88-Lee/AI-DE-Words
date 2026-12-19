@@ -5,8 +5,8 @@
    "word": "Bau",
    "path": "senses[0].examples[1]",
    "type": "de_unnatural",
-   "action": "apply",
-   "reason": "同意：原句的 Bau 沒有前文指明是哪一項工程，補上橋樑讓原因清楚。"
+   "action": "skip",
+   "reason": "B 的修句和同義項第 1 句都以造橋為情境；原句有封路的線索，Bau 是目標字，保留原句"
   },
   {
    "word": "Bau",
@@ -348,15 +348,15 @@
    "word": "danach",
    "path": "senses[0].examples[0]",
    "type": "de_unnatural",
-   "action": "apply",
-   "reason": "同意：danach 沒有前文可以辨認是在什麼事之後，補上先吃飯讓時序明確。"
+   "action": "skip",
+   "reason": "同意要補出時序，但 B 的修句和同義項第 2 句同樣是 zuerst … danach 句型，改寫在 extra"
   },
   {
    "word": "dankbar",
    "path": "senses[1].examples[0]",
    "type": "de_unnatural",
-   "action": "apply",
-   "reason": "同意：原句未指明什麼任務容易看到成果，改用修理腳踏車說明。"
+   "action": "skip",
+   "reason": "同意要具體，但 B 的修句和同義項第 4 句同樣是修整舊物，情境重複，改寫在 extra"
   },
   {
    "word": "dankbar",
@@ -383,8 +383,8 @@
    "word": "Daten",
    "path": "senses[1].examples[0]",
    "type": "de_unnatural",
-   "action": "apply",
-   "reason": "同意：Daten 單獨出現可能指資料，補上考試讓日期義可獨立辨認。"
+   "action": "skip",
+   "reason": "同意要補出日期線索，但 B 的修句和同義項第 2 句都是考試日期，改寫在 extra"
   },
   {
    "word": "Dauer",
@@ -487,6 +487,114 @@
     ]
    },
    "reason": "採用 B 的德文，中文照單數 Schwester 譯成姊姊"
+  },
+  {
+   "word": "danach",
+   "path": "senses[0].examples[0]",
+   "value": {
+    "de": "Erst die Hausaufgaben, danach darfst du spielen.",
+    "zh": "先寫功課，之後才可以玩。",
+    "m": 1,
+    "form": [
+     "danach"
+    ],
+    "len": "短",
+    "lemmas": [
+     {
+      "w": "erst",
+      "f": [
+       "Erst"
+      ]
+     },
+     {
+      "w": "Hausaufgabe",
+      "f": [
+       "Hausaufgaben"
+      ]
+     },
+     {
+      "w": "dürfen",
+      "f": [
+       "darfst"
+      ]
+     },
+     {
+      "w": "spielen",
+      "f": [
+       "spielen"
+      ]
+     }
+    ]
+   },
+   "reason": "補出先後兩件事，句型和同義項其他句不同"
+  },
+  {
+   "word": "dankbar",
+   "path": "senses[1].examples[0]",
+   "value": {
+    "de": "Mathe-Nachhilfe ist oft eine dankbare Aufgabe.",
+    "zh": "數學家教往往是容易看到成果的工作。",
+    "m": 1,
+    "form": [
+     "dankbare"
+    ],
+    "len": "短",
+    "lemmas": [
+     {
+      "w": "Mathe-Nachhilfe",
+      "f": [
+       "Mathe-Nachhilfe"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "ist"
+      ]
+     },
+     {
+      "w": "oft",
+      "f": [
+       "oft"
+      ]
+     },
+     {
+      "w": "Aufgabe",
+      "f": [
+       "Aufgabe"
+      ]
+     }
+    ]
+   },
+   "reason": "指明是什麼任務，情境和同義項其他句不同"
+  },
+  {
+   "word": "Daten",
+   "path": "senses[1].examples[0]",
+   "value": {
+    "de": "Notier dir bitte die Daten der Arzttermine.",
+    "zh": "請把看診的日期記下來。",
+    "m": 1,
+    "form": [
+     "Daten"
+    ],
+    "len": "短",
+    "lemmas": [
+     {
+      "w": "notieren",
+      "f": [
+       "Notier"
+      ]
+     },
+     {
+      "w": "Arzttermin",
+      "f": [
+       "Arzttermine"
+      ]
+     }
+    ]
+   },
+   "reason": "補出日期線索，情境和同義項第 2 句的考試日期不同"
   }
  ],
  "doubt_views": [],
