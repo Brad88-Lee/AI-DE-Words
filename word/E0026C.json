@@ -1,0 +1,445 @@
+{
+ "p_check_id": "48d8e1f75ab702f3",
+ "decisions": [
+  {
+   "word": "heimlich",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "heimliches Tagebuch 可以說，B 的 heimliche Notizen 並沒有更自然，保留 A"
+  },
+  {
+   "word": "herausfinden",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：die Lösung 卻沒交代是什麼問題，改句直接說明要查清楚的事。"
+  },
+  {
+   "word": "Hering",
+   "path": "senses[1].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句只有鐵鎚作為間接線索，補上帳篷便能直接辨認 Hering 在此為營釘。"
+  },
+  {
+   "word": "Herzkrankheit",
+   "path": "senses[0].examples[3]",
+   "type": "content",
+   "action": "skip",
+   "reason": "原句是醫生說的話，不是籠統斷言；B 的 rät der Arzt mir 語序也不如 rät mir der Arzt 自然，保留 A"
+  },
+  {
+   "word": "hineinpassen",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：單獨看原句不清楚是要把行李箱放進哪裡。"
+  },
+  {
+   "word": "hingehen",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "hingehen 本身就指向語境中的地方，原句與中文都清楚；B 把 Unterricht 當去處反而生硬，保留 A"
+  },
+  {
+   "word": "Hoch",
+   "path": "senses[1].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "問題成立（Tief／Hoch 可讀成氣象），但 B 的修句與第 3 句同為球隊情境，改寫進 extra"
+  },
+  {
+   "word": "Holzkreuz",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：mit frischen Blumen 沒說花的位置，原譯卻指定花放在十字架上。"
+  },
+  {
+   "word": "Impfung",
+   "path": "senses[0].examples[1]",
+   "type": "content",
+   "action": "skip",
+   "reason": "對特定對象說還需要兩劑接種是自然的日常句，不是籠統斷言，保留 A"
+  },
+  {
+   "word": "Industriemeister",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「向新同事說明機器」沒有把講解的內容說完整。"
+  },
+  {
+   "word": "Interessierte",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：bis Freitag 通常包含星期五，原譯「星期五前」容易被理解成星期四截止。"
+  },
+  {
+   "word": "je",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「每組各」重複表達分配關係。"
+  },
+  {
+   "word": "je",
+   "path": "senses[2].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：車程長短隨交通變動，ein bis zwei 表示區間，eine oder zwei 容易讀成兩個固定的選項。"
+  },
+  {
+   "word": "jenseits",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句清楚自然；B 的 auf österreichischer Seite 與 jenseits 重複且生硬，保留 A"
+  },
+  {
+   "word": "Jubiläum",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "zum zwanzigsten Jubiläum 是常見說法，指二十週年，不算錯，保留 A"
+  },
+  {
+   "word": "Jubiläum",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "父母的 Jubiläum 一般就是結婚週年；B 的 Jubiläum ihrer Hochzeit 不自然，保留 A"
+  },
+  {
+   "word": "Kessel",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "Glühwein kocht im Kessel 是常見說法；B 的 hält ein Kessel den Glühwein warm 較生硬，保留 A"
+  },
+  {
+   "word": "Kessel",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "den alten Kessel im Keller 自然清楚；B 的分詞修飾語生硬，保留 A"
+  },
+  {
+   "word": "Kinderbuch",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：mit 小椅子是描述童書區內的附設物，不是說該處專門用來放椅子。"
+  },
+  {
+   "word": "kleben",
+   "path": "senses[0].examples[3]",
+   "type": "de_grammar",
+   "action": "skip",
+   "reason": "德文問題成立、B 的德文可用，但中文「提醒大家」多出對象，改寫進 extra"
+  },
+  {
+   "word": "knapp",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "問題成立，但 ziemlich 是「相當」不是「有點」，改寫進 extra"
+  },
+  {
+   "word": "knapp",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：knapper Sieg 是差距很小的勝利，「以勉強的勝利」搭配生硬。"
+  },
+  {
+   "word": "Knoblauchsalami",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：riecht 指聞到的氣味，單寫「味道很重」也可能被理解成嚐起來很重。"
+  },
+  {
+   "word": "Knoblauchsalami",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：台灣用語以「公克」表示 Gramm。"
+  },
+  {
+   "word": "Knödel",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：ersten 對應原形 erst，按標註規定應列在 Mal 之前。"
+  },
+  {
+   "word": "kognitiv",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：ersten 對應原形 erst，按標註規定應列在 Jahren 之前。"
+  },
+  {
+   "word": "Kommissar",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：stellt 是現在式，原譯用了會讀成詢問已結束的「問了」。"
+  },
+  {
+   "word": "Kommode",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯「走廊上的五斗櫃上」連續使用「上」，容易讀得拗口。"
+  },
+  {
+   "word": "Komplikation",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：中文不說「出了一點複雜情況」，用「出了點狀況」才符合口語搭配。"
+  },
+  {
+   "word": "Komplikation",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「簽證出了複雜情況」搭配不通，而 in der folgenden Woche 是相對於當時的隔週。"
+  },
+  {
+   "word": "Konzerthalle",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "德文修改成立，但中文「音樂演奏時」未對應 während des Konzerts，改寫進 extra"
+  },
+  {
+   "word": "Konzertkarte",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Abendkasse 指演出當天開放的現場售票窗口，原譯漏掉這個時間資訊。"
+  }
+ ],
+ "extra": [
+  {
+   "word": "Hoch",
+   "path": "senses[1].examples[0]",
+   "value": {
+    "de": "Nach der Krise kam endlich ein Hoch.",
+    "zh": "危機過後，終於迎來了高峰。",
+    "m": 1,
+    "form": [
+     "Hoch"
+    ],
+    "len": "短",
+    "lemmas": [
+     {
+      "w": "Krise",
+      "f": [
+       "Krise"
+      ]
+     },
+     {
+      "w": "kommen",
+      "f": [
+       "kam"
+      ]
+     },
+     {
+      "w": "endlich",
+      "f": [
+       "endlich"
+      ]
+     }
+    ]
+   },
+   "reason": "Tief／Hoch 可被讀成氣象（義項 0），換成 Krise 讓「高峰」清楚，且不與第 3 句的球隊情境重複"
+  },
+  {
+   "word": "kleben",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Kleb bitte einen Zettel an die Tür, der auf die kaputte Klingel hinweist!",
+    "zh": "請在門上貼張紙條，說明門鈴壞了！",
+    "m": 1,
+    "form": [
+     "Kleb"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Zettel",
+      "f": [
+       "Zettel"
+      ]
+     },
+     {
+      "w": "Tür",
+      "f": [
+       "Tür"
+      ]
+     },
+     {
+      "w": "kaputt",
+      "f": [
+       "kaputte"
+      ]
+     },
+     {
+      "w": "Klingel",
+      "f": [
+       "Klingel"
+      ]
+     },
+     {
+      "w": "hinweisen",
+      "f": [
+       "hinweist"
+      ]
+     }
+    ]
+   },
+   "reason": "採 B 的德文修正（原句 dass 子句無所依附），中文改為忠實的「說明門鈴壞了」"
+  },
+  {
+   "word": "knapp",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Nach den Feiertagen sitzt meine Lieblingshose leider ziemlich knapp.",
+    "zh": "過完節日後，可惜我最喜歡的褲子穿起來相當緊。",
+    "m": 4,
+    "form": [
+     "knapp"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Feiertag",
+      "f": [
+       "Feiertagen"
+      ]
+     },
+     {
+      "w": "sitzen",
+      "f": [
+       "sitzt"
+      ]
+     },
+     {
+      "w": "Lieblingshose",
+      "f": [
+       "Lieblingshose"
+      ]
+     },
+     {
+      "w": "leider",
+      "f": [
+       "leider"
+      ]
+     },
+     {
+      "w": "ziemlich",
+      "f": [
+       "ziemlich"
+      ]
+     }
+    ]
+   },
+   "reason": "sitzt ziemlich knapp 是穿起來相當緊，不是變成緊身款"
+  },
+  {
+   "word": "Konzerthalle",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Während des Konzerts darf man in der Konzerthalle nicht fotografieren.",
+    "zh": "音樂會進行時，在音樂廳裡不能拍照。",
+    "m": 1,
+    "form": [
+     "Konzerthalle"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Konzert",
+      "f": [
+       "Konzerts"
+      ]
+     },
+     {
+      "w": "dürfen",
+      "f": [
+       "darf"
+      ]
+     },
+     {
+      "w": "fotografieren",
+      "f": [
+       "fotografieren"
+      ]
+     }
+    ]
+   },
+   "reason": "採 B 的德文 während des Konzerts，中文對應為「音樂會進行時」"
+  },
+  {
+   "word": "Konzerthalle",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Das Orchester spielt am Samstag in der Konzerthalle ein Konzert für Familien mit Kindern.",
+    "zh": "星期六交響樂團會在音樂廳演出一場音樂會，對象是有孩子的家庭。",
+    "m": 1,
+    "form": [
+     "Konzerthalle"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Orchester",
+      "f": [
+       "Orchester"
+      ]
+     },
+     {
+      "w": "spielen",
+      "f": [
+       "spielt"
+      ]
+     },
+     {
+      "w": "Samstag",
+      "f": [
+       "Samstag"
+      ]
+     },
+     {
+      "w": "Konzert",
+      "f": [
+       "Konzert"
+      ]
+     },
+     {
+      "w": "Familie",
+      "f": [
+       "Familien"
+      ]
+     },
+     {
+      "w": "Kind",
+      "f": [
+       "Kindern"
+      ]
+     }
+    ]
+   },
+   "reason": "原譯名詞前堆疊修飾語「給有孩子的家庭的音樂會」，且 spielt 不是「舉辦」，拆成兩個分句"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": []
+}
