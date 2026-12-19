@@ -825,6 +825,64 @@
     ]
    },
    "reason": "採 B 的德文，中文不增譯「公布」"
+  },
+  {
+   "word": "messen",
+   "path": "senses[1].examples[3]",
+   "value": {
+    "de": "Mein Sohn trainiert jeden Tag, weil er sich beim Turnier mit älteren Spielern messen möchte.",
+    "zh": "我兒子每天練習，因為他想在錦標賽中和年紀較大的選手較量。",
+    "m": 2,
+    "form": [
+     "messen"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Sohn",
+      "f": [
+       "Sohn"
+      ]
+     },
+     {
+      "w": "trainieren",
+      "f": [
+       "trainiert"
+      ]
+     },
+     {
+      "w": "Tag",
+      "f": [
+       "Tag"
+      ]
+     },
+     {
+      "w": "Turnier",
+      "f": [
+       "Turnier"
+      ]
+     },
+     {
+      "w": "alt",
+      "f": [
+       "älteren"
+      ]
+     },
+     {
+      "w": "Spieler",
+      "f": [
+       "Spielern"
+      ]
+     },
+     {
+      "w": "mögen",
+      "f": [
+       "möchte"
+      ]
+     }
+    ]
+   },
+   "reason": "自己掃到：與 B 對第 3 句的意見一致，比賽情境的 sich messen 是較量"
   }
  ],
  "doubt_views": [],
