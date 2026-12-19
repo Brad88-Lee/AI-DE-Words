@@ -2,8 +2,8 @@
  "schema_version": 1,
  "round": "E0031",
  "last_round": "E0031",
- "stage": "C",
- "status": "waiting",
+ "stage": "done",
+ "status": "done",
  "attempt": 1,
  "tries": 1,
  "noncount_streak": 0,
@@ -11,8 +11,8 @@
  "last_failure_report": null,
  "last_error_signature": null,
  "last_fail_class": null,
- "stage_started_at": "2026-12-19T20:53:27+08:00",
- "deadline_at": "2026-12-19T23:53:27+08:00",
+ "stage_started_at": null,
+ "deadline_at": null,
  "pause_level": 0,
  "pause_reason": null,
  "paused_until": null,
@@ -43,6 +43,15 @@
     "word_log/E0031P_check.json": "7084f9baa1773202b23f2ff02f2625ebf8a2dbf6f098137e87b7fd0536210fc1",
     "word_log/E0031P_check.md": "877e4f3469af8a25a51df5ed8b0cf6cbbbef8d3ce4f0880d056aacbf2b605a58"
    }
+  },
+  "C": {
+   "f_introduced": 0,
+   "files": {
+    "word/E0031C.json": "f0ed96d20ab2ab1a359762a399f11b1217f8dac582c4116c01209a156e61f636",
+    "word_log/E0031C_done.md": "8a0f342cba7dd058cb87a989f7ff9f6ac8d9e808c41869eb5930bb59a5ecc45d",
+    "word/E0031F.json": "34583dccde1a37170b23fd27d74af8ae30dd48bd1cd3eea583e15d61393bc325",
+    "word_log/E0031F_check.md": "23fa8e221a21270e775d4525f7cabe99d1071aa10d6f3e6a0b4f3d2201ebdb1a"
+   }
   }
  },
  "round_stats": {
@@ -68,12 +77,12 @@
   "sec": {
    "A": 849,
    "B": 907,
-   "C": null
+   "C": 197
   },
   "attempts": {
    "A": 1,
    "B": 1,
-   "C": null
+   "C": 1
   },
   "pauses": 0,
   "a_tries": [
@@ -113,15 +122,30 @@
    "p_warns": 0,
    "p_respond": 0
   },
-  "c": {},
+  "c": {
+   "apply": 42,
+   "skip": 14,
+   "extra": 7,
+   "fix_views": 0,
+   "accept_views": 0,
+   "p_respond": 0,
+   "f_respond_new": 0,
+   "changed_from_a": 49,
+   "changed_from_p": 14,
+   "f_errors": 0,
+   "f_warns": 0,
+   "f_introduced": 0,
+   "sentences": 408
+  },
   "models": {
    "A": "claude-opus-5-5",
-   "B": "unknown"
+   "B": "unknown",
+   "C": "claude-opus-5-5"
   }
  },
  "open_issue": null,
- "last_ok_round": "E0030",
- "updated_at": "2026-12-19T20:53:27+08:00",
+ "last_ok_round": "E0031",
+ "updated_at": "2026-12-19T20:56:44+08:00",
  "batch": {
   "batch_id": "formal-A2",
   "kind": "example",
@@ -327,6 +351,20 @@
     },
     "truncated_any": false,
     "at": "2026-12-19T20:24:11+08:00"
+   },
+   "E0031": {
+    "outcome": "ok",
+    "stage": "C",
+    "reason": "",
+    "f_sha256": "34583dccde1a37170b23fd27d74af8ae30dd48bd1cd3eea583e15d61393bc325",
+    "sentences": 408,
+    "deliveries": {
+     "A": 1,
+     "B": 1,
+     "C": 1
+    },
+    "truncated_any": false,
+    "at": "2026-12-19T20:56:44+08:00"
    }
   },
   "log": {
@@ -1659,6 +1697,32 @@
       "pr": 645,
       "head_sha": "c93bc244f62a90b8b3a60d835ddd500ff5f58b84",
       "at": "2026-12-19T20:53:27+08:00"
+     }
+    ],
+    "C": [
+     {
+      "attempt": 1,
+      "try": 1,
+      "model": "claude-opus-5-5",
+      "apply": 42,
+      "skip": 14,
+      "extra": 7,
+      "fix_views": 0,
+      "accept_views": 0,
+      "p_respond": 0,
+      "f_respond_new": 0,
+      "changed_from_a": 49,
+      "changed_from_p": 14,
+      "f_errors": 0,
+      "f_warns": 0,
+      "f_introduced": 0,
+      "sentences": 408,
+      "verdict": "pass",
+      "fail_class": null,
+      "limit": null,
+      "pr": 647,
+      "head_sha": "d135116bf81c60cc0e45802d909c514dcf5e7be7",
+      "at": "2026-12-19T20:56:44+08:00"
      }
     ]
    }
