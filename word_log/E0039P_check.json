@@ -1,0 +1,917 @@
+{
+ "tool": "de_example_issue",
+ "cmd": "p",
+ "version": 1,
+ "round": "E0039",
+ "batch": "formal-B1",
+ "ok": true,
+ "fail_class": null,
+ "p_check_id": "0dbce9f68885af9b",
+ "a_attempt": 1,
+ "inputs": {
+  "a_sha256": "cfe7d6d7dc4feddd4b8303d62b2e8a2102f3b0e3b857605e9d65ee0075755b83",
+  "b_sha256": "b570f7249a01f38907853adfd9431e287378ee6c98a66aed7a711d2cbe8654c3",
+  "report_a_sha256": "f4e6349fce1863605205184a8ab7944b52e2a9e2fae19881d1f71fdfa736c12c",
+  "round_sha256": "29d213bcc088c85b1f05a8a37af4145bc6ac53918e1969011e53ab6e67079169",
+  "rules_version": 1,
+  "norm_version": 1,
+  "accepted": [
+   [
+    "E0001F.json",
+    "b88b9cbbf17ce095f2d587cfe1828225bed34d918f6b16bf5d105f57e7a079bc"
+   ],
+   [
+    "E0002F.json",
+    "56468499c552fdd82e9d42b5e6bf92001e2e46dabd260fdeceae0198ec15253b"
+   ],
+   [
+    "E0003F.json",
+    "fb0a845b97f1e8d270f1e237f8ca757a4772ba7500367a3d1accb9b03aa0a0a8"
+   ],
+   [
+    "E0004F.json",
+    "c42a16030092379aa0569034c7df121d4882bfce7cb35ee25ca51b7558d85881"
+   ],
+   [
+    "E0005F.json",
+    "833bca0eaf60fbee14cfaafb56ee96809ab8852ca441a6973921d6a3c630aa0a"
+   ],
+   [
+    "E0006F.json",
+    "9e544b23989ed2080d216be1fc16a814f560da3f1de5ef310cfe352a5ec58f97"
+   ],
+   [
+    "E0007F.json",
+    "a1d11e0df329bc88ae301dbc40be06ab476d48744fdc7eb33f270b8ef31ba4d4"
+   ],
+   [
+    "E0008F.json",
+    "a4b04811d69ac5d472aab889a1110c72c253d1d36b0a69196f1333384756952e"
+   ],
+   [
+    "E0009F.json",
+    "e97ae7c1b08f593f3ed2bc10cec3be7d6ce08c4d86e9a5afce761fd13886759d"
+   ],
+   [
+    "E0010F.json",
+    "1fbb1ef5e27247718f3740e5d3f103adf025710e0d7b2f41b8a446b866cc13a0"
+   ],
+   [
+    "E0011F.json",
+    "c0ab44ba178009aca8ed1b80c10fa0a02405d091d0006ddd089f43cb40033c54"
+   ],
+   [
+    "E0012F.json",
+    "c58aca70c25ba655a7bf4a3be2f11687d97fc3b50c658357e3372200b404d427"
+   ],
+   [
+    "E0013F.json",
+    "0d15895293e69d333c8d3a0623f737d6a4f2057c3a8376c22e03d7d6e0bd20a2"
+   ],
+   [
+    "E0014F.json",
+    "e1e2660d3dd7d3f7474150e7438c5a651660bf1b9d6bd988c6fe5f3dcf2fc1d8"
+   ],
+   [
+    "E0015F.json",
+    "b1d30a342b821e7d31b1cb9bc55b4598a74ca33f9947f7336d93219d1d830598"
+   ],
+   [
+    "E0016F.json",
+    "7ec331fece535baafc162e41eb9a904e8f470890c0899d858db7a63e8a840142"
+   ],
+   [
+    "E0017F.json",
+    "746fa7d7cba8fa2018a25ef94376b69c0624767b047e7aeea653939207f0b046"
+   ],
+   [
+    "E0018F.json",
+    "af05d6b536ae584944e9f2dc6592e88446556c456f1de605ddb6bec33e952f7e"
+   ],
+   [
+    "E0019F.json",
+    "665edb86adb1eebab91cc22753e2a00410857b93c6c650a574e0da04e93d53ea"
+   ],
+   [
+    "E0020F.json",
+    "306a1d936f8cfb13e3873ce70281d0e50f87838ffb6c794276e12e78e779658a"
+   ],
+   [
+    "E0021F.json",
+    "0a8dd7c08b51d79fd1d630cde769adc272e3683e5822b63dc4ea1b8008e5167b"
+   ],
+   [
+    "E0022F.json",
+    "169562adedc133091cb8085bfc07ea594a392a5b7244b2b0704ae402cfd555be"
+   ],
+   [
+    "E0023F.json",
+    "81882811b988255f439e780eb711c8b8f081727681cc4f801b8432cfe0cbbf9e"
+   ],
+   [
+    "E0024F.json",
+    "d118f4cc9cade35861a7455b2baf2d3028fe07b1ca24bb14e85767c4cc6dfac0"
+   ],
+   [
+    "E0025F.json",
+    "292f670646c6643390f5a7b5e5257754eb078fb142835592092fee486a3c88d4"
+   ],
+   [
+    "E0026F.json",
+    "af8c86a8d8889992d6963aefce0ba72a542133b778c4ad769a673c7141fd9f84"
+   ],
+   [
+    "E0027F.json",
+    "fde1d569cd02d3198a4cb8243fb2a67e64c3ff452bbde44347c6390f0dae4cf4"
+   ],
+   [
+    "E0028F.json",
+    "f27e050cc20d620eccf9d6782a9f93347dd0cb10d606bed309dd29f4050641ae"
+   ],
+   [
+    "E0029F.json",
+    "bdd74b43f1ddd7d6ca00fdfed8b2f6e36bbd3e3dad01d167a7232e96a1001fb9"
+   ],
+   [
+    "E0030F.json",
+    "7564bb8446847356a7cf1d09b1d9b245f587c2c183a52a38e6753b235198d293"
+   ],
+   [
+    "E0031F.json",
+    "34583dccde1a37170b23fd27d74af8ae30dd48bd1cd3eea583e15d61393bc325"
+   ],
+   [
+    "E0032F.json",
+    "e5bc21cfa277fbdb26c919f9de578c089077775bc169fe7957a150828f11d7cc"
+   ],
+   [
+    "E0033F.json",
+    "105c67cdc192ec90de458160d54eb133d15c538739b06b9e84c346bb9143ed17"
+   ],
+   [
+    "E0034F.json",
+    "e682731b6f0f4f2c92f409be7cc1f5b6a86dc63d80df0c88f7565da6cf3c80be"
+   ],
+   [
+    "E0035F.json",
+    "1e032fedbf6c5ba405b4a41ce4467e1f1d312b274989d1f9f70ac96306972ba6"
+   ],
+   [
+    "E0036F.json",
+    "51bfb3a2a1471f43796d41f4dad4df36db19d934d0016a99b9a542a5b74030af"
+   ],
+   [
+    "E0037F.json",
+    "7637826f28661476a48f407c3044e9f02799aff2876aeb11c66b45ccef74336b"
+   ],
+   [
+    "E0038F.json",
+    "670a7e0101fc188f839b99c3c75f4777e151dd3f02deb0e291f6a57814b2856f"
+   ],
+   [
+    "E9001F.json",
+    "727c2fd00dc7b089bdfea3952a2464cae7cd375fcaa176edb29768138df8e0a8"
+   ],
+   [
+    "E9002F.json",
+    "7136c34a839b4fdde891b3799f1a32c948ebdc56fb064d132bf313a600a9af16"
+   ],
+   [
+    "E9003F.json",
+    "489a0eaff4642210dfab55bdb439ead709f1064b5e6a9978a6273d90b94ab488"
+   ]
+  ]
+ },
+ "issues": [
+  {
+   "n": 0,
+   "word": "Ozean",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 1,
+   "word": "parallel",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 2,
+   "word": "Passagier",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 3,
+   "word": "passiv",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 4,
+   "word": "pauschal",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "severity": "high",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 5,
+   "word": "pauschal",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 6,
+   "word": "pauschal",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 7,
+   "word": "pensioniert werden",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 8,
+   "word": "pensioniert werden",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 9,
+   "word": "per",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 10,
+   "word": "per",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 11,
+   "word": "perfekt",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 12,
+   "word": "Personenstand",
+   "path": "senses[0].examples[2]",
+   "type": "m_wrong",
+   "severity": "high",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 13,
+   "word": "Personenstand",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 14,
+   "word": "pflegen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 15,
+   "word": "Pflicht",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 16,
+   "word": "populär",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 17,
+   "word": "Präsentation",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 18,
+   "word": "Professor",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 19,
+   "word": "Profisportler",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 20,
+   "word": "Prost",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 21,
+   "word": "Prost",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 22,
+   "word": "Protest",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 23,
+   "word": "Qualifikation",
+   "path": "senses[0].examples[2]",
+   "type": "m_wrong",
+   "severity": "high",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 24,
+   "word": "quer",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 25,
+   "word": "quer",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 26,
+   "word": "Radfahrer",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 27,
+   "word": "Rand",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 28,
+   "word": "rasieren",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 29,
+   "word": "Rat",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 30,
+   "word": "Raucher",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 31,
+   "word": "rauf",
+   "path": "senses[0].examples[3]",
+   "type": "content",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 32,
+   "word": "raus",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 33,
+   "word": "realisieren",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 34,
+   "word": "realistisch",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 35,
+   "word": "Realität",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 36,
+   "word": "Rechner",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 37,
+   "word": "Recht",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 38,
+   "word": "rechtlich",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 39,
+   "word": "rechtzeitig",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 40,
+   "word": "Rede",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 41,
+   "word": "Rede",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 42,
+   "word": "Referat",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 43,
+   "word": "Reform",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 44,
+   "word": "Reform",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 45,
+   "word": "reichen",
+   "path": "senses[2].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 46,
+   "word": "Reihenfolge",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 47,
+   "word": "rein",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 48,
+   "word": "rein",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 49,
+   "word": "reinigen",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 50,
+   "word": "Reklame",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 51,
+   "word": "Rekord",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 52,
+   "word": "relativ",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 53,
+   "word": "Religion",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 54,
+   "word": "Religion",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 55,
+   "word": "Reportage",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 56,
+   "word": "Reservierung",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 57,
+   "word": "Respekt",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 58,
+   "word": "riesig",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 59,
+   "word": "Risiko",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 60,
+   "word": "Rolle",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 61,
+   "word": "rück-",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 62,
+   "word": "rück-",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 63,
+   "word": "Rückfahrt",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 64,
+   "word": "Rückkehr",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 65,
+   "word": "Rücksicht",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 66,
+   "word": "Rücksicht",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 67,
+   "word": "Rundfahrt",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 68,
+   "word": "Saal",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 69,
+   "word": "Saison",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 70,
+   "word": "Saison",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 71,
+   "word": "Salon",
+   "path": "senses[0].examples[3]",
+   "type": "m_wrong",
+   "severity": "high",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 72,
+   "word": "Sänger",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 73,
+   "word": "Schaden",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 74,
+   "word": "schalten",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 75,
+   "word": "schalten",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 76,
+   "word": "schief",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  }
+ ],
+ "issue_counts": {
+  "applied": 77,
+  "conflict": 0,
+  "invalid": 0,
+  "uncertain": 0,
+  "noop": 0
+ },
+ "severity": {
+  "high": 4,
+  "medium": 62,
+  "low": 11,
+  "uncertain": 0
+ },
+ "types": {
+  "de_grammar": 0,
+  "de_unnatural": 13,
+  "zh_wrong": 59,
+  "sense_mismatch": 0,
+  "m_wrong": 3,
+  "form_wrong": 0,
+  "lemma_wrong": 1,
+  "too_hard": 0,
+  "content": 1,
+  "other": 0
+ },
+ "sentences_proposed": 77,
+ "sentences_changed_p": 77,
+ "errors": [],
+ "warns": [],
+ "d_counts": {
+  "ERROR": 0,
+  "WARN": 0,
+  "INFO": 0,
+  "respond": 0
+ },
+ "checked_sentences": 456,
+ "signature": "none"
+}

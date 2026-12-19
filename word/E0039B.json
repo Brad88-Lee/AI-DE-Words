@@ -1,0 +1,6030 @@
+{
+  "round": "E0039",
+  "a_sha256": "cfe7d6d7dc4feddd4b8303d62b2e8a2102f3b0e3b857605e9d65ee0075755b83",
+  "checked": 456,
+  "reviewed": [
+    [
+      "Ozean",
+      0,
+      0
+    ],
+    [
+      "Ozean",
+      0,
+      1
+    ],
+    [
+      "Ozean",
+      0,
+      2
+    ],
+    [
+      "Ozean",
+      0,
+      3
+    ],
+    [
+      "Panne",
+      0,
+      0
+    ],
+    [
+      "Panne",
+      0,
+      1
+    ],
+    [
+      "Panne",
+      0,
+      2
+    ],
+    [
+      "Panne",
+      0,
+      3
+    ],
+    [
+      "parallel",
+      0,
+      0
+    ],
+    [
+      "parallel",
+      0,
+      1
+    ],
+    [
+      "parallel",
+      0,
+      2
+    ],
+    [
+      "parallel",
+      0,
+      3
+    ],
+    [
+      "Passagier",
+      0,
+      0
+    ],
+    [
+      "Passagier",
+      0,
+      1
+    ],
+    [
+      "Passagier",
+      0,
+      2
+    ],
+    [
+      "Passagier",
+      0,
+      3
+    ],
+    [
+      "passiv",
+      0,
+      0
+    ],
+    [
+      "passiv",
+      0,
+      1
+    ],
+    [
+      "passiv",
+      0,
+      2
+    ],
+    [
+      "passiv",
+      0,
+      3
+    ],
+    [
+      "Patient",
+      0,
+      0
+    ],
+    [
+      "Patient",
+      0,
+      1
+    ],
+    [
+      "Patient",
+      0,
+      2
+    ],
+    [
+      "Patient",
+      0,
+      3
+    ],
+    [
+      "pauschal",
+      0,
+      0
+    ],
+    [
+      "pauschal",
+      0,
+      1
+    ],
+    [
+      "pauschal",
+      0,
+      2
+    ],
+    [
+      "pauschal",
+      0,
+      3
+    ],
+    [
+      "pauschal",
+      1,
+      0
+    ],
+    [
+      "pauschal",
+      1,
+      1
+    ],
+    [
+      "pauschal",
+      1,
+      2
+    ],
+    [
+      "pauschal",
+      1,
+      3
+    ],
+    [
+      "Pension",
+      0,
+      0
+    ],
+    [
+      "Pension",
+      0,
+      1
+    ],
+    [
+      "Pension",
+      0,
+      2
+    ],
+    [
+      "Pension",
+      0,
+      3
+    ],
+    [
+      "Pension",
+      1,
+      0
+    ],
+    [
+      "Pension",
+      1,
+      1
+    ],
+    [
+      "Pension",
+      1,
+      2
+    ],
+    [
+      "Pension",
+      1,
+      3
+    ],
+    [
+      "pensioniert werden",
+      0,
+      0
+    ],
+    [
+      "pensioniert werden",
+      0,
+      1
+    ],
+    [
+      "pensioniert werden",
+      0,
+      2
+    ],
+    [
+      "pensioniert werden",
+      0,
+      3
+    ],
+    [
+      "per",
+      0,
+      0
+    ],
+    [
+      "per",
+      0,
+      1
+    ],
+    [
+      "per",
+      0,
+      2
+    ],
+    [
+      "per",
+      0,
+      3
+    ],
+    [
+      "perfekt",
+      0,
+      0
+    ],
+    [
+      "perfekt",
+      0,
+      1
+    ],
+    [
+      "perfekt",
+      0,
+      2
+    ],
+    [
+      "perfekt",
+      0,
+      3
+    ],
+    [
+      "Personal",
+      0,
+      0
+    ],
+    [
+      "Personal",
+      0,
+      1
+    ],
+    [
+      "Personal",
+      0,
+      2
+    ],
+    [
+      "Personal",
+      0,
+      3
+    ],
+    [
+      "Personalien",
+      0,
+      0
+    ],
+    [
+      "Personalien",
+      0,
+      1
+    ],
+    [
+      "Personalien",
+      0,
+      2
+    ],
+    [
+      "Personalien",
+      0,
+      3
+    ],
+    [
+      "Personenstand",
+      0,
+      0
+    ],
+    [
+      "Personenstand",
+      0,
+      1
+    ],
+    [
+      "Personenstand",
+      0,
+      2
+    ],
+    [
+      "Personenstand",
+      0,
+      3
+    ],
+    [
+      "pflanzen",
+      0,
+      0
+    ],
+    [
+      "pflanzen",
+      0,
+      1
+    ],
+    [
+      "pflanzen",
+      0,
+      2
+    ],
+    [
+      "pflanzen",
+      0,
+      3
+    ],
+    [
+      "Pflaume",
+      0,
+      0
+    ],
+    [
+      "Pflaume",
+      0,
+      1
+    ],
+    [
+      "Pflaume",
+      0,
+      2
+    ],
+    [
+      "Pflaume",
+      0,
+      3
+    ],
+    [
+      "pflegen",
+      0,
+      0
+    ],
+    [
+      "pflegen",
+      0,
+      1
+    ],
+    [
+      "pflegen",
+      0,
+      2
+    ],
+    [
+      "pflegen",
+      0,
+      3
+    ],
+    [
+      "Pfleger",
+      0,
+      0
+    ],
+    [
+      "Pfleger",
+      0,
+      1
+    ],
+    [
+      "Pfleger",
+      0,
+      2
+    ],
+    [
+      "Pfleger",
+      0,
+      3
+    ],
+    [
+      "Pflicht",
+      0,
+      0
+    ],
+    [
+      "Pflicht",
+      0,
+      1
+    ],
+    [
+      "Pflicht",
+      0,
+      2
+    ],
+    [
+      "Pflicht",
+      0,
+      3
+    ],
+    [
+      "Pille",
+      0,
+      0
+    ],
+    [
+      "Pille",
+      0,
+      1
+    ],
+    [
+      "Pille",
+      0,
+      2
+    ],
+    [
+      "Pille",
+      0,
+      3
+    ],
+    [
+      "Pilz",
+      0,
+      0
+    ],
+    [
+      "Pilz",
+      0,
+      1
+    ],
+    [
+      "Pilz",
+      0,
+      2
+    ],
+    [
+      "Pilz",
+      0,
+      3
+    ],
+    [
+      "Politik",
+      0,
+      0
+    ],
+    [
+      "Politik",
+      0,
+      1
+    ],
+    [
+      "Politik",
+      0,
+      2
+    ],
+    [
+      "Politik",
+      0,
+      3
+    ],
+    [
+      "Politik",
+      1,
+      0
+    ],
+    [
+      "Politik",
+      1,
+      1
+    ],
+    [
+      "Politik",
+      1,
+      2
+    ],
+    [
+      "Politik",
+      1,
+      3
+    ],
+    [
+      "populär",
+      0,
+      0
+    ],
+    [
+      "populär",
+      0,
+      1
+    ],
+    [
+      "populär",
+      0,
+      2
+    ],
+    [
+      "populär",
+      0,
+      3
+    ],
+    [
+      "Präsentation",
+      0,
+      0
+    ],
+    [
+      "Präsentation",
+      0,
+      1
+    ],
+    [
+      "Präsentation",
+      0,
+      2
+    ],
+    [
+      "Präsentation",
+      0,
+      3
+    ],
+    [
+      "prima",
+      0,
+      0
+    ],
+    [
+      "prima",
+      0,
+      1
+    ],
+    [
+      "prima",
+      0,
+      2
+    ],
+    [
+      "prima",
+      0,
+      3
+    ],
+    [
+      "Professor",
+      0,
+      0
+    ],
+    [
+      "Professor",
+      0,
+      1
+    ],
+    [
+      "Professor",
+      0,
+      2
+    ],
+    [
+      "Professor",
+      0,
+      3
+    ],
+    [
+      "Profisportler",
+      0,
+      0
+    ],
+    [
+      "Profisportler",
+      0,
+      1
+    ],
+    [
+      "Profisportler",
+      0,
+      2
+    ],
+    [
+      "Profisportler",
+      0,
+      3
+    ],
+    [
+      "Prost",
+      0,
+      0
+    ],
+    [
+      "Prost",
+      0,
+      1
+    ],
+    [
+      "Prost",
+      0,
+      2
+    ],
+    [
+      "Prost",
+      0,
+      3
+    ],
+    [
+      "Prost",
+      1,
+      0
+    ],
+    [
+      "Prost",
+      1,
+      1
+    ],
+    [
+      "Prost",
+      1,
+      2
+    ],
+    [
+      "Prost",
+      1,
+      3
+    ],
+    [
+      "Protest",
+      0,
+      0
+    ],
+    [
+      "Protest",
+      0,
+      1
+    ],
+    [
+      "Protest",
+      0,
+      2
+    ],
+    [
+      "Protest",
+      0,
+      3
+    ],
+    [
+      "protestieren",
+      0,
+      0
+    ],
+    [
+      "protestieren",
+      0,
+      1
+    ],
+    [
+      "protestieren",
+      0,
+      2
+    ],
+    [
+      "protestieren",
+      0,
+      3
+    ],
+    [
+      "Qualifikation",
+      0,
+      0
+    ],
+    [
+      "Qualifikation",
+      0,
+      1
+    ],
+    [
+      "Qualifikation",
+      0,
+      2
+    ],
+    [
+      "Qualifikation",
+      0,
+      3
+    ],
+    [
+      "quer",
+      0,
+      0
+    ],
+    [
+      "quer",
+      0,
+      1
+    ],
+    [
+      "quer",
+      0,
+      2
+    ],
+    [
+      "quer",
+      0,
+      3
+    ],
+    [
+      "Quittung",
+      0,
+      0
+    ],
+    [
+      "Quittung",
+      0,
+      1
+    ],
+    [
+      "Quittung",
+      0,
+      2
+    ],
+    [
+      "Quittung",
+      0,
+      3
+    ],
+    [
+      "Rabatt",
+      0,
+      0
+    ],
+    [
+      "Rabatt",
+      0,
+      1
+    ],
+    [
+      "Rabatt",
+      0,
+      2
+    ],
+    [
+      "Rabatt",
+      0,
+      3
+    ],
+    [
+      "Radfahrer",
+      0,
+      0
+    ],
+    [
+      "Radfahrer",
+      0,
+      1
+    ],
+    [
+      "Radfahrer",
+      0,
+      2
+    ],
+    [
+      "Radfahrer",
+      0,
+      3
+    ],
+    [
+      "Rand",
+      0,
+      0
+    ],
+    [
+      "Rand",
+      0,
+      1
+    ],
+    [
+      "Rand",
+      0,
+      2
+    ],
+    [
+      "Rand",
+      0,
+      3
+    ],
+    [
+      "Rasen",
+      0,
+      0
+    ],
+    [
+      "Rasen",
+      0,
+      1
+    ],
+    [
+      "Rasen",
+      0,
+      2
+    ],
+    [
+      "Rasen",
+      0,
+      3
+    ],
+    [
+      "rasieren",
+      0,
+      0
+    ],
+    [
+      "rasieren",
+      0,
+      1
+    ],
+    [
+      "rasieren",
+      0,
+      2
+    ],
+    [
+      "rasieren",
+      0,
+      3
+    ],
+    [
+      "rasieren",
+      1,
+      0
+    ],
+    [
+      "rasieren",
+      1,
+      1
+    ],
+    [
+      "rasieren",
+      1,
+      2
+    ],
+    [
+      "rasieren",
+      1,
+      3
+    ],
+    [
+      "Rat",
+      0,
+      0
+    ],
+    [
+      "Rat",
+      0,
+      1
+    ],
+    [
+      "Rat",
+      0,
+      2
+    ],
+    [
+      "Rat",
+      0,
+      3
+    ],
+    [
+      "Rat",
+      1,
+      0
+    ],
+    [
+      "Rat",
+      1,
+      1
+    ],
+    [
+      "Rat",
+      1,
+      2
+    ],
+    [
+      "Rat",
+      1,
+      3
+    ],
+    [
+      "Raucher",
+      0,
+      0
+    ],
+    [
+      "Raucher",
+      0,
+      1
+    ],
+    [
+      "Raucher",
+      0,
+      2
+    ],
+    [
+      "Raucher",
+      0,
+      3
+    ],
+    [
+      "rauf",
+      0,
+      0
+    ],
+    [
+      "rauf",
+      0,
+      1
+    ],
+    [
+      "rauf",
+      0,
+      2
+    ],
+    [
+      "rauf",
+      0,
+      3
+    ],
+    [
+      "raus",
+      0,
+      0
+    ],
+    [
+      "raus",
+      0,
+      1
+    ],
+    [
+      "raus",
+      0,
+      2
+    ],
+    [
+      "raus",
+      0,
+      3
+    ],
+    [
+      "realisieren",
+      0,
+      0
+    ],
+    [
+      "realisieren",
+      0,
+      1
+    ],
+    [
+      "realisieren",
+      0,
+      2
+    ],
+    [
+      "realisieren",
+      0,
+      3
+    ],
+    [
+      "realisieren",
+      1,
+      0
+    ],
+    [
+      "realisieren",
+      1,
+      1
+    ],
+    [
+      "realisieren",
+      1,
+      2
+    ],
+    [
+      "realisieren",
+      1,
+      3
+    ],
+    [
+      "realistisch",
+      0,
+      0
+    ],
+    [
+      "realistisch",
+      0,
+      1
+    ],
+    [
+      "realistisch",
+      0,
+      2
+    ],
+    [
+      "realistisch",
+      0,
+      3
+    ],
+    [
+      "Realität",
+      0,
+      0
+    ],
+    [
+      "Realität",
+      0,
+      1
+    ],
+    [
+      "Realität",
+      0,
+      2
+    ],
+    [
+      "Realität",
+      0,
+      3
+    ],
+    [
+      "Recherche",
+      0,
+      0
+    ],
+    [
+      "Recherche",
+      0,
+      1
+    ],
+    [
+      "Recherche",
+      0,
+      2
+    ],
+    [
+      "Recherche",
+      0,
+      3
+    ],
+    [
+      "Rechner",
+      0,
+      0
+    ],
+    [
+      "Rechner",
+      0,
+      1
+    ],
+    [
+      "Rechner",
+      0,
+      2
+    ],
+    [
+      "Rechner",
+      0,
+      3
+    ],
+    [
+      "Recht",
+      0,
+      0
+    ],
+    [
+      "Recht",
+      0,
+      1
+    ],
+    [
+      "Recht",
+      0,
+      2
+    ],
+    [
+      "Recht",
+      0,
+      3
+    ],
+    [
+      "Recht",
+      1,
+      0
+    ],
+    [
+      "Recht",
+      1,
+      1
+    ],
+    [
+      "Recht",
+      1,
+      2
+    ],
+    [
+      "Recht",
+      1,
+      3
+    ],
+    [
+      "rechte",
+      0,
+      0
+    ],
+    [
+      "rechte",
+      0,
+      1
+    ],
+    [
+      "rechte",
+      0,
+      2
+    ],
+    [
+      "rechte",
+      0,
+      3
+    ],
+    [
+      "rechtlich",
+      0,
+      0
+    ],
+    [
+      "rechtlich",
+      0,
+      1
+    ],
+    [
+      "rechtlich",
+      0,
+      2
+    ],
+    [
+      "rechtlich",
+      0,
+      3
+    ],
+    [
+      "rechtzeitig",
+      0,
+      0
+    ],
+    [
+      "rechtzeitig",
+      0,
+      1
+    ],
+    [
+      "rechtzeitig",
+      0,
+      2
+    ],
+    [
+      "rechtzeitig",
+      0,
+      3
+    ],
+    [
+      "Rede",
+      0,
+      0
+    ],
+    [
+      "Rede",
+      0,
+      1
+    ],
+    [
+      "Rede",
+      0,
+      2
+    ],
+    [
+      "Rede",
+      0,
+      3
+    ],
+    [
+      "reduzieren",
+      0,
+      0
+    ],
+    [
+      "reduzieren",
+      0,
+      1
+    ],
+    [
+      "reduzieren",
+      0,
+      2
+    ],
+    [
+      "reduzieren",
+      0,
+      3
+    ],
+    [
+      "Referat",
+      0,
+      0
+    ],
+    [
+      "Referat",
+      0,
+      1
+    ],
+    [
+      "Referat",
+      0,
+      2
+    ],
+    [
+      "Referat",
+      0,
+      3
+    ],
+    [
+      "Reform",
+      0,
+      0
+    ],
+    [
+      "Reform",
+      0,
+      1
+    ],
+    [
+      "Reform",
+      0,
+      2
+    ],
+    [
+      "Reform",
+      0,
+      3
+    ],
+    [
+      "reichen",
+      0,
+      0
+    ],
+    [
+      "reichen",
+      0,
+      1
+    ],
+    [
+      "reichen",
+      0,
+      2
+    ],
+    [
+      "reichen",
+      0,
+      3
+    ],
+    [
+      "reichen",
+      1,
+      0
+    ],
+    [
+      "reichen",
+      1,
+      1
+    ],
+    [
+      "reichen",
+      1,
+      2
+    ],
+    [
+      "reichen",
+      1,
+      3
+    ],
+    [
+      "reichen",
+      2,
+      0
+    ],
+    [
+      "reichen",
+      2,
+      1
+    ],
+    [
+      "reichen",
+      2,
+      2
+    ],
+    [
+      "reichen",
+      2,
+      3
+    ],
+    [
+      "reif",
+      0,
+      0
+    ],
+    [
+      "reif",
+      0,
+      1
+    ],
+    [
+      "reif",
+      0,
+      2
+    ],
+    [
+      "reif",
+      0,
+      3
+    ],
+    [
+      "Reihenfolge",
+      0,
+      0
+    ],
+    [
+      "Reihenfolge",
+      0,
+      1
+    ],
+    [
+      "Reihenfolge",
+      0,
+      2
+    ],
+    [
+      "Reihenfolge",
+      0,
+      3
+    ],
+    [
+      "rein",
+      0,
+      0
+    ],
+    [
+      "rein",
+      0,
+      1
+    ],
+    [
+      "rein",
+      0,
+      2
+    ],
+    [
+      "rein",
+      0,
+      3
+    ],
+    [
+      "rein",
+      1,
+      0
+    ],
+    [
+      "rein",
+      1,
+      1
+    ],
+    [
+      "rein",
+      1,
+      2
+    ],
+    [
+      "rein",
+      1,
+      3
+    ],
+    [
+      "reinigen",
+      0,
+      0
+    ],
+    [
+      "reinigen",
+      0,
+      1
+    ],
+    [
+      "reinigen",
+      0,
+      2
+    ],
+    [
+      "reinigen",
+      0,
+      3
+    ],
+    [
+      "Reklame",
+      0,
+      0
+    ],
+    [
+      "Reklame",
+      0,
+      1
+    ],
+    [
+      "Reklame",
+      0,
+      2
+    ],
+    [
+      "Reklame",
+      0,
+      3
+    ],
+    [
+      "Rekord",
+      0,
+      0
+    ],
+    [
+      "Rekord",
+      0,
+      1
+    ],
+    [
+      "Rekord",
+      0,
+      2
+    ],
+    [
+      "Rekord",
+      0,
+      3
+    ],
+    [
+      "relativ",
+      0,
+      0
+    ],
+    [
+      "relativ",
+      0,
+      1
+    ],
+    [
+      "relativ",
+      0,
+      2
+    ],
+    [
+      "relativ",
+      0,
+      3
+    ],
+    [
+      "relativ",
+      1,
+      0
+    ],
+    [
+      "relativ",
+      1,
+      1
+    ],
+    [
+      "relativ",
+      1,
+      2
+    ],
+    [
+      "relativ",
+      1,
+      3
+    ],
+    [
+      "Religion",
+      0,
+      0
+    ],
+    [
+      "Religion",
+      0,
+      1
+    ],
+    [
+      "Religion",
+      0,
+      2
+    ],
+    [
+      "Religion",
+      0,
+      3
+    ],
+    [
+      "Religion",
+      1,
+      0
+    ],
+    [
+      "Religion",
+      1,
+      1
+    ],
+    [
+      "Religion",
+      1,
+      2
+    ],
+    [
+      "Religion",
+      1,
+      3
+    ],
+    [
+      "rennen",
+      0,
+      0
+    ],
+    [
+      "rennen",
+      0,
+      1
+    ],
+    [
+      "rennen",
+      0,
+      2
+    ],
+    [
+      "rennen",
+      0,
+      3
+    ],
+    [
+      "Reportage",
+      0,
+      0
+    ],
+    [
+      "Reportage",
+      0,
+      1
+    ],
+    [
+      "Reportage",
+      0,
+      2
+    ],
+    [
+      "Reportage",
+      0,
+      3
+    ],
+    [
+      "Reporter",
+      0,
+      0
+    ],
+    [
+      "Reporter",
+      0,
+      1
+    ],
+    [
+      "Reporter",
+      0,
+      2
+    ],
+    [
+      "Reporter",
+      0,
+      3
+    ],
+    [
+      "Reservierung",
+      0,
+      0
+    ],
+    [
+      "Reservierung",
+      0,
+      1
+    ],
+    [
+      "Reservierung",
+      0,
+      2
+    ],
+    [
+      "Reservierung",
+      0,
+      3
+    ],
+    [
+      "Respekt",
+      0,
+      0
+    ],
+    [
+      "Respekt",
+      0,
+      1
+    ],
+    [
+      "Respekt",
+      0,
+      2
+    ],
+    [
+      "Respekt",
+      0,
+      3
+    ],
+    [
+      "retten",
+      0,
+      0
+    ],
+    [
+      "retten",
+      0,
+      1
+    ],
+    [
+      "retten",
+      0,
+      2
+    ],
+    [
+      "retten",
+      0,
+      3
+    ],
+    [
+      "Richter",
+      0,
+      0
+    ],
+    [
+      "Richter",
+      0,
+      1
+    ],
+    [
+      "Richter",
+      0,
+      2
+    ],
+    [
+      "Richter",
+      0,
+      3
+    ],
+    [
+      "Richtung",
+      0,
+      0
+    ],
+    [
+      "Richtung",
+      0,
+      1
+    ],
+    [
+      "Richtung",
+      0,
+      2
+    ],
+    [
+      "Richtung",
+      0,
+      3
+    ],
+    [
+      "riesig",
+      0,
+      0
+    ],
+    [
+      "riesig",
+      0,
+      1
+    ],
+    [
+      "riesig",
+      0,
+      2
+    ],
+    [
+      "riesig",
+      0,
+      3
+    ],
+    [
+      "Risiko",
+      0,
+      0
+    ],
+    [
+      "Risiko",
+      0,
+      1
+    ],
+    [
+      "Risiko",
+      0,
+      2
+    ],
+    [
+      "Risiko",
+      0,
+      3
+    ],
+    [
+      "Rolle",
+      0,
+      0
+    ],
+    [
+      "Rolle",
+      0,
+      1
+    ],
+    [
+      "Rolle",
+      0,
+      2
+    ],
+    [
+      "Rolle",
+      0,
+      3
+    ],
+    [
+      "Rolle",
+      1,
+      0
+    ],
+    [
+      "Rolle",
+      1,
+      1
+    ],
+    [
+      "Rolle",
+      1,
+      2
+    ],
+    [
+      "Rolle",
+      1,
+      3
+    ],
+    [
+      "rück-",
+      0,
+      0
+    ],
+    [
+      "rück-",
+      0,
+      1
+    ],
+    [
+      "rück-",
+      0,
+      2
+    ],
+    [
+      "rück-",
+      0,
+      3
+    ],
+    [
+      "Rückfahrt",
+      0,
+      0
+    ],
+    [
+      "Rückfahrt",
+      0,
+      1
+    ],
+    [
+      "Rückfahrt",
+      0,
+      2
+    ],
+    [
+      "Rückfahrt",
+      0,
+      3
+    ],
+    [
+      "Rückkehr",
+      0,
+      0
+    ],
+    [
+      "Rückkehr",
+      0,
+      1
+    ],
+    [
+      "Rückkehr",
+      0,
+      2
+    ],
+    [
+      "Rückkehr",
+      0,
+      3
+    ],
+    [
+      "Rücksicht",
+      0,
+      0
+    ],
+    [
+      "Rücksicht",
+      0,
+      1
+    ],
+    [
+      "Rücksicht",
+      0,
+      2
+    ],
+    [
+      "Rücksicht",
+      0,
+      3
+    ],
+    [
+      "Rufnummer",
+      0,
+      0
+    ],
+    [
+      "Rufnummer",
+      0,
+      1
+    ],
+    [
+      "Rufnummer",
+      0,
+      2
+    ],
+    [
+      "Rufnummer",
+      0,
+      3
+    ],
+    [
+      "Runde",
+      0,
+      0
+    ],
+    [
+      "Runde",
+      0,
+      1
+    ],
+    [
+      "Runde",
+      0,
+      2
+    ],
+    [
+      "Runde",
+      0,
+      3
+    ],
+    [
+      "Rundfahrt",
+      0,
+      0
+    ],
+    [
+      "Rundfahrt",
+      0,
+      1
+    ],
+    [
+      "Rundfahrt",
+      0,
+      2
+    ],
+    [
+      "Rundfahrt",
+      0,
+      3
+    ],
+    [
+      "Saal",
+      0,
+      0
+    ],
+    [
+      "Saal",
+      0,
+      1
+    ],
+    [
+      "Saal",
+      0,
+      2
+    ],
+    [
+      "Saal",
+      0,
+      3
+    ],
+    [
+      "Sack",
+      0,
+      0
+    ],
+    [
+      "Sack",
+      0,
+      1
+    ],
+    [
+      "Sack",
+      0,
+      2
+    ],
+    [
+      "Sack",
+      0,
+      3
+    ],
+    [
+      "Saison",
+      0,
+      0
+    ],
+    [
+      "Saison",
+      0,
+      1
+    ],
+    [
+      "Saison",
+      0,
+      2
+    ],
+    [
+      "Saison",
+      0,
+      3
+    ],
+    [
+      "Salon",
+      0,
+      0
+    ],
+    [
+      "Salon",
+      0,
+      1
+    ],
+    [
+      "Salon",
+      0,
+      2
+    ],
+    [
+      "Salon",
+      0,
+      3
+    ],
+    [
+      "salzig",
+      0,
+      0
+    ],
+    [
+      "salzig",
+      0,
+      1
+    ],
+    [
+      "salzig",
+      0,
+      2
+    ],
+    [
+      "salzig",
+      0,
+      3
+    ],
+    [
+      "sämtliche",
+      0,
+      0
+    ],
+    [
+      "sämtliche",
+      0,
+      1
+    ],
+    [
+      "sämtliche",
+      0,
+      2
+    ],
+    [
+      "sämtliche",
+      0,
+      3
+    ],
+    [
+      "Sand",
+      0,
+      0
+    ],
+    [
+      "Sand",
+      0,
+      1
+    ],
+    [
+      "Sand",
+      0,
+      2
+    ],
+    [
+      "Sand",
+      0,
+      3
+    ],
+    [
+      "Sänger",
+      0,
+      0
+    ],
+    [
+      "Sänger",
+      0,
+      1
+    ],
+    [
+      "Sänger",
+      0,
+      2
+    ],
+    [
+      "Sänger",
+      0,
+      3
+    ],
+    [
+      "Schachtel",
+      0,
+      0
+    ],
+    [
+      "Schachtel",
+      0,
+      1
+    ],
+    [
+      "Schachtel",
+      0,
+      2
+    ],
+    [
+      "Schachtel",
+      0,
+      3
+    ],
+    [
+      "Schaden",
+      0,
+      0
+    ],
+    [
+      "Schaden",
+      0,
+      1
+    ],
+    [
+      "Schaden",
+      0,
+      2
+    ],
+    [
+      "Schaden",
+      0,
+      3
+    ],
+    [
+      "schalten",
+      0,
+      0
+    ],
+    [
+      "schalten",
+      0,
+      1
+    ],
+    [
+      "schalten",
+      0,
+      2
+    ],
+    [
+      "schalten",
+      0,
+      3
+    ],
+    [
+      "Schatten",
+      0,
+      0
+    ],
+    [
+      "Schatten",
+      0,
+      1
+    ],
+    [
+      "Schatten",
+      0,
+      2
+    ],
+    [
+      "Schatten",
+      0,
+      3
+    ],
+    [
+      "schätzen",
+      0,
+      0
+    ],
+    [
+      "schätzen",
+      0,
+      1
+    ],
+    [
+      "schätzen",
+      0,
+      2
+    ],
+    [
+      "schätzen",
+      0,
+      3
+    ],
+    [
+      "Schaufenster",
+      0,
+      0
+    ],
+    [
+      "Schaufenster",
+      0,
+      1
+    ],
+    [
+      "Schaufenster",
+      0,
+      2
+    ],
+    [
+      "Schaufenster",
+      0,
+      3
+    ],
+    [
+      "scheiden lassen",
+      0,
+      0
+    ],
+    [
+      "scheiden lassen",
+      0,
+      1
+    ],
+    [
+      "scheiden lassen",
+      0,
+      2
+    ],
+    [
+      "scheiden lassen",
+      0,
+      3
+    ],
+    [
+      "Scheidung",
+      0,
+      0
+    ],
+    [
+      "Scheidung",
+      0,
+      1
+    ],
+    [
+      "Scheidung",
+      0,
+      2
+    ],
+    [
+      "Scheidung",
+      0,
+      3
+    ],
+    [
+      "schief",
+      0,
+      0
+    ],
+    [
+      "schief",
+      0,
+      1
+    ],
+    [
+      "schief",
+      0,
+      2
+    ],
+    [
+      "schief",
+      0,
+      3
+    ],
+    [
+      "schießen",
+      0,
+      0
+    ],
+    [
+      "schießen",
+      0,
+      1
+    ],
+    [
+      "schießen",
+      0,
+      2
+    ],
+    [
+      "schießen",
+      0,
+      3
+    ]
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Ozean",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Der Ozean ist heute ruhig.",
+        "zh": "今天海面很平靜。",
+        "m": 2,
+        "form": [
+          "Ozean"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "heute",
+            "f": [
+              "heute"
+            ]
+          },
+          {
+            "w": "ruhig",
+            "f": [
+              "ruhig"
+            ]
+          }
+        ]
+      },
+      "reason": "形容海洋看得見的波浪狀況時，中文通常說海面平靜",
+      "sub": "fluency"
+    },
+    {
+      "word": "parallel",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Ich arbeite an zwei parallelen Projekten und habe kaum Zeit.",
+        "zh": "我同時在做兩個專案，幾乎抽不出時間。",
+        "m": 2,
+        "form": [
+          "parallelen"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "arbeiten",
+            "f": [
+              "arbeite"
+            ]
+          },
+          {
+            "w": "Projekt",
+            "f": [
+              "Projekten"
+            ]
+          },
+          {
+            "w": "haben",
+            "f": [
+              "habe"
+            ]
+          },
+          {
+            "w": "kaum",
+            "f": [
+              "kaum"
+            ]
+          },
+          {
+            "w": "Zeit",
+            "f": [
+              "Zeit"
+            ]
+          }
+        ]
+      },
+      "reason": "原譯的幾乎沒有時間容易誤解為時間不足以做專案，改明是在說沒有空檔",
+      "sub": "fluency"
+    },
+    {
+      "word": "Passagier",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Wegen des starken Nebels mussten die Passagiere gestern drei Stunden am Flughafen warten.",
+        "zh": "因為濃霧，乘客們昨天在機場足足等了三個小時。",
+        "m": 1,
+        "form": [
+          "Passagiere"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "stark",
+            "f": [
+              "starken"
+            ]
+          },
+          {
+            "w": "Nebel",
+            "f": [
+              "Nebels"
+            ]
+          },
+          {
+            "w": "müssen",
+            "f": [
+              "mussten"
+            ]
+          },
+          {
+            "w": "gestern",
+            "f": [
+              "gestern"
+            ]
+          },
+          {
+            "w": "Stunde",
+            "f": [
+              "Stunden"
+            ]
+          },
+          {
+            "w": "Flughafen",
+            "f": [
+              "Flughafen"
+            ]
+          },
+          {
+            "w": "warten",
+            "f": [
+              "warten"
+            ]
+          }
+        ]
+      },
+      "reason": "不得不後接等了不自然，改用足足表達等待時間之長",
+      "sub": "fluency"
+    },
+    {
+      "word": "passiv",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Passives Rauchen ist für kleine Kinder besonders gefährlich und ungesund.",
+        "zh": "吸到二手菸對小孩子特別危險，也有害健康。",
+        "m": 1,
+        "form": [
+          "Passives"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Rauchen",
+            "f": [
+              "Rauchen"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "klein",
+            "f": [
+              "kleine"
+            ]
+          },
+          {
+            "w": "Kind",
+            "f": [
+              "Kinder"
+            ]
+          },
+          {
+            "w": "besonders",
+            "f": [
+              "besonders"
+            ]
+          },
+          {
+            "w": "gefährlich",
+            "f": [
+              "gefährlich"
+            ]
+          },
+          {
+            "w": "ungesund",
+            "f": [
+              "ungesund"
+            ]
+          }
+        ]
+      },
+      "reason": "passives Rauchen 在台灣日常通常說吸到二手菸",
+      "sub": "term"
+    },
+    {
+      "word": "pauschal",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": {
+        "de": "Wir zahlen pauschal fünfzig Euro.",
+        "zh": "我們一律付五十歐元的固定費用。",
+        "m": 2,
+        "form": [
+          "pauschal"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "zahlen",
+            "f": [
+              "zahlen"
+            ]
+          },
+          {
+            "w": "Euro",
+            "f": [
+              "Euro"
+            ]
+          }
+        ]
+      },
+      "reason": "pauschal 指按固定總額計費，原譯的「一次」誤將重點放在付款次數",
+      "sub": "meaning"
+    },
+    {
+      "word": "pauschal",
+      "path": "senses[1].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Du darfst wirklich nicht pauschal über alle Jugendlichen urteilen.",
+        "zh": "你不能對所有青少年一概而論。",
+        "m": 2,
+        "form": [
+          "pauschal"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "dürfen",
+            "f": [
+              "darfst"
+            ]
+          },
+          {
+            "w": "wirklich",
+            "f": [
+              "wirklich"
+            ]
+          },
+          {
+            "w": "Jugendliche",
+            "f": [
+              "Jugendlichen"
+            ]
+          },
+          {
+            "w": "urteilen",
+            "f": [
+              "urteilen"
+            ]
+          }
+        ]
+      },
+      "reason": "中文慣用對某一群人一概而論，原譯的把所有年輕人一概而論搭配生硬",
+      "sub": "fluency"
+    },
+    {
+      "word": "pauschal",
+      "path": "senses[1].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Bitte schreiben Sie in der Bewerbung keine pauschalen Sätze, sondern konkrete Beispiele aus Ihrer Erfahrung.",
+        "zh": "應徵資料請寫出自己的具體經驗，避免只寫籠統的敘述。",
+        "m": 1,
+        "form": [
+          "pauschalen"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "schreiben",
+            "f": [
+              "schreiben"
+            ]
+          },
+          {
+            "w": "Bewerbung",
+            "f": [
+              "Bewerbung"
+            ]
+          },
+          {
+            "w": "Satz",
+            "f": [
+              "Sätze"
+            ]
+          },
+          {
+            "w": "konkret",
+            "f": [
+              "konkrete"
+            ]
+          },
+          {
+            "w": "Beispiel",
+            "f": [
+              "Beispiele"
+            ]
+          },
+          {
+            "w": "Erfahrung",
+            "f": [
+              "Erfahrung"
+            ]
+          }
+        ]
+      },
+      "reason": "Bewerbung 可涵蓋整份應徵資料，原譯限縮成求職信",
+      "sub": "meaning"
+    },
+    {
+      "word": "pensioniert werden",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Unsere Mathelehrerin wurde im Sommer nach vierzig Jahren pensioniert.",
+        "zh": "我們的數學老師教了四十年書，在夏天退休了。",
+        "m": 1,
+        "form": [
+          "wurde",
+          "pensioniert"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Mathelehrerin",
+            "f": [
+              "Mathelehrerin"
+            ]
+          },
+          {
+            "w": "Sommer",
+            "f": [
+              "Sommer"
+            ]
+          },
+          {
+            "w": "Jahr",
+            "f": [
+              "Jahren"
+            ]
+          }
+        ]
+      },
+      "reason": "im Sommer 未指定是今年，原譯添加了年份",
+      "sub": "meaning"
+    },
+    {
+      "word": "pensioniert werden",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Der Pilot wurde nach seiner Krankheit gegen seinen Willen schon mit fünfzig pensioniert.",
+        "zh": "那位機師病後才五十歲就被安排退休，儘管他本人並不願意。",
+        "m": 2,
+        "form": [
+          "wurde",
+          "pensioniert"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Pilot",
+            "f": [
+              "Pilot"
+            ]
+          },
+          {
+            "w": "Krankheit",
+            "f": [
+              "Krankheit"
+            ]
+          },
+          {
+            "w": "Wille",
+            "f": [
+              "Willen"
+            ]
+          },
+          {
+            "w": "schon",
+            "f": [
+              "schon"
+            ]
+          }
+        ]
+      },
+      "reason": "gegen seinen Willen 修飾退休安排，原譯把違背本人意願放在中間，難以辨明誰違背誰",
+      "sub": "fluency"
+    },
+    {
+      "word": "per",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Ich schicke dir die Unterlagen per Post.",
+        "zh": "我會把資料郵寄給你。",
+        "m": 1,
+        "form": [
+          "per"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "schicken",
+            "f": [
+              "schicke"
+            ]
+          },
+          {
+            "w": "Unterlage",
+            "f": [
+              "Unterlagen"
+            ]
+          },
+          {
+            "w": "Post",
+            "f": [
+              "Post"
+            ]
+          }
+        ]
+      },
+      "reason": "per Post 表示以郵件寄送，透過郵局寄給你較生硬",
+      "sub": "fluency"
+    },
+    {
+      "word": "per",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Bitte melden Sie sich bis Freitag per E-Mail an, wenn Sie am Kurs teilnehmen möchten.",
+        "zh": "若您想參加課程，請最晚在星期五以電子郵件報名。",
+        "m": 1,
+        "form": [
+          "per"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "anmelden",
+            "f": [
+              "melden",
+              "an"
+            ]
+          },
+          {
+            "w": "Freitag",
+            "f": [
+              "Freitag"
+            ]
+          },
+          {
+            "w": "E-Mail",
+            "f": [
+              "E-Mail"
+            ]
+          },
+          {
+            "w": "Kurs",
+            "f": [
+              "Kurs"
+            ]
+          },
+          {
+            "w": "teilnehmen",
+            "f": [
+              "teilnehmen"
+            ]
+          },
+          {
+            "w": "mögen",
+            "f": [
+              "möchten"
+            ]
+          }
+        ]
+      },
+      "reason": "bis Freitag 以星期五為最後期限",
+      "sub": "meaning"
+    },
+    {
+      "word": "perfekt",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Das Wetter war für unseren Ausflug an den See perfekt.",
+        "zh": "這天氣再適合去湖邊郊遊不過了。",
+        "m": 1,
+        "form": [
+          "perfekt"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Wetter",
+            "f": [
+              "Wetter"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "war"
+            ]
+          },
+          {
+            "w": "Ausflug",
+            "f": [
+              "Ausflug"
+            ]
+          },
+          {
+            "w": "See",
+            "f": [
+              "See"
+            ]
+          }
+        ]
+      },
+      "reason": "天氣對我們去郊遊來說很完美是按德文修飾語逐字翻譯",
+      "sub": "fluency"
+    },
+    {
+      "word": "Personenstand",
+      "path": "senses[0].examples[2]",
+      "type": "m_wrong",
+      "severity": "high",
+      "fix": {
+        "de": "Die Anerkennung der Vaterschaft kann den Personenstand des Kindes ändern.",
+        "zh": "認領父子關係可能改變孩子的民事身分。",
+        "m": 2,
+        "form": [
+          "Personenstand"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Anerkennung",
+            "f": [
+              "Anerkennung"
+            ]
+          },
+          {
+            "w": "Vaterschaft",
+            "f": [
+              "Vaterschaft"
+            ]
+          },
+          {
+            "w": "können",
+            "f": [
+              "kann"
+            ]
+          },
+          {
+            "w": "Kind",
+            "f": [
+              "Kindes"
+            ]
+          },
+          {
+            "w": "ändern",
+            "f": [
+              "ändern"
+            ]
+          }
+        ]
+      },
+      "reason": "結婚登記前查核的是婚姻狀況，改用親子關係的例子呈現更廣的民事身分"
+    },
+    {
+      "word": "Personenstand",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Für den Antrag brauchen Sie eine Urkunde über Ihren Personenstand und Ihre Staatsangehörigkeit.",
+        "zh": "申請時，您需要一份證明個人民事身分和國籍的文件。",
+        "m": 2,
+        "form": [
+          "Personenstand"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Antrag",
+            "f": [
+              "Antrag"
+            ]
+          },
+          {
+            "w": "brauchen",
+            "f": [
+              "brauchen"
+            ]
+          },
+          {
+            "w": "Urkunde",
+            "f": [
+              "Urkunde"
+            ]
+          },
+          {
+            "w": "Staatsangehörigkeit",
+            "f": [
+              "Staatsangehörigkeit"
+            ]
+          }
+        ]
+      },
+      "reason": "Personenstand 指民事登記所載的身分事項，原譯的身分狀態太籠統",
+      "sub": "meaning"
+    },
+    {
+      "word": "pflegen",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Wenn man das Fahrrad gut pflegt, hält es viele Jahre.",
+        "zh": "腳踏車只要好好保養，就可以用很多年。",
+        "m": 3,
+        "form": [
+          "pflegt"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Fahrrad",
+            "f": [
+              "Fahrrad"
+            ]
+          },
+          {
+            "w": "gut",
+            "f": [
+              "gut"
+            ]
+          },
+          {
+            "w": "halten",
+            "f": [
+              "hält"
+            ]
+          },
+          {
+            "w": "viel",
+            "f": [
+              "viele"
+            ]
+          },
+          {
+            "w": "Jahr",
+            "f": [
+              "Jahre"
+            ]
+          }
+        ]
+      },
+      "reason": "維護和保養在這裡重複表達同一動作",
+      "sub": "fluency"
+    },
+    {
+      "word": "Pflicht",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Im Auto ist der Sicherheitsgurt für alle Personen Pflicht.",
+        "zh": "在車上，每個人都必須繫安全帶。",
+        "m": 1,
+        "form": [
+          "Pflicht"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Auto",
+            "f": [
+              "Auto"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "Sicherheitsgurt",
+            "f": [
+              "Sicherheitsgurt"
+            ]
+          },
+          {
+            "w": "Person",
+            "f": [
+              "Personen"
+            ]
+          }
+        ]
+      },
+      "reason": "在中文的日常交通用語中，用必須繫安全帶直接表達規定",
+      "sub": "fluency"
+    },
+    {
+      "word": "populär",
+      "path": "senses[0].examples[2]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Der Professor hat eine populäre Einführung in die Physik ohne Fachwörter geschrieben.",
+        "zh": "這位教授寫了一本通俗的物理入門書，書中沒有使用專業術語。",
+        "m": 3,
+        "form": [
+          "populäre"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Professor",
+            "f": [
+              "Professor"
+            ]
+          },
+          {
+            "w": "Einführung",
+            "f": [
+              "Einführung"
+            ]
+          },
+          {
+            "w": "Physik",
+            "f": [
+              "Physik"
+            ]
+          },
+          {
+            "w": "Fachwort",
+            "f": [
+              "Fachwörter"
+            ]
+          },
+          {
+            "w": "schreiben",
+            "f": [
+              "geschrieben"
+            ]
+          }
+        ]
+      },
+      "reason": "populäre Sprache 的搭配生硬，改用不帶術語的通俗入門書呈現義項"
+    },
+    {
+      "word": "Präsentation",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Präsentation der Forschungsergebnisse findet morgen im großen Saal statt.",
+        "zh": "研究成果發表會明天在大會堂舉行。",
+        "m": 3,
+        "form": [
+          "Präsentation"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Forschungsergebnis",
+            "f": [
+              "Forschungsergebnisse"
+            ]
+          },
+          {
+            "w": "stattfinden",
+            "f": [
+              "findet",
+              "statt"
+            ]
+          },
+          {
+            "w": "morgen",
+            "f": [
+              "morgen"
+            ]
+          },
+          {
+            "w": "groß",
+            "f": [
+              "großen"
+            ]
+          },
+          {
+            "w": "Saal",
+            "f": [
+              "Saal"
+            ]
+          }
+        ]
+      },
+      "reason": "großer Saal 在發表會的語境是大型集會空間，大廳容易被理解為入口接待空間",
+      "sub": "meaning"
+    },
+    {
+      "word": "Professor",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Für meine Abschlussarbeit brauche ich noch eine Unterschrift von meinem Professor an der Uni.",
+        "zh": "我的畢業論文還需要大學教授簽名。",
+        "m": 1,
+        "form": [
+          "Professor"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Abschlussarbeit",
+            "f": [
+              "Abschlussarbeit"
+            ]
+          },
+          {
+            "w": "brauchen",
+            "f": [
+              "brauche"
+            ]
+          },
+          {
+            "w": "noch",
+            "f": [
+              "noch"
+            ]
+          },
+          {
+            "w": "Unterschrift",
+            "f": [
+              "Unterschrift"
+            ]
+          },
+          {
+            "w": "Uni",
+            "f": [
+              "Uni"
+            ]
+          }
+        ]
+      },
+      "reason": "原譯的為了畢業論文和我在大學的那位教授接在一起累贅",
+      "sub": "fluency"
+    },
+    {
+      "word": "Profisportler",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Als Kind wollte Paul unbedingt Profisportler werden, am liebsten Fußballer.",
+        "zh": "保羅小時候一心想成為職業運動員，最想當足球員。",
+        "m": 1,
+        "form": [
+          "Profisportler"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Kind",
+            "f": [
+              "Kind"
+            ]
+          },
+          {
+            "w": "wollen",
+            "f": [
+              "wollte"
+            ]
+          },
+          {
+            "w": "unbedingt",
+            "f": [
+              "unbedingt"
+            ]
+          },
+          {
+            "w": "werden",
+            "f": [
+              "werden"
+            ]
+          },
+          {
+            "w": "gern",
+            "f": [
+              "liebsten"
+            ]
+          },
+          {
+            "w": "Fußballer",
+            "f": [
+              "Fußballer"
+            ]
+          }
+        ]
+      },
+      "reason": "am liebsten 是保羅自己的偏好，原譯的最好是容易讀成說話者的評價",
+      "sub": "meaning"
+    },
+    {
+      "word": "Prost",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Prost, Leute, auf ein gutes und gesundes neues Jahr!",
+        "zh": "各位，祝大家新年順利、身體健康，乾杯！",
+        "m": 1,
+        "form": [
+          "Prost"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Leute",
+            "f": [
+              "Leute"
+            ]
+          },
+          {
+            "w": "gut",
+            "f": [
+              "gutes"
+            ]
+          },
+          {
+            "w": "gesund",
+            "f": [
+              "gesundes"
+            ]
+          },
+          {
+            "w": "neu",
+            "f": [
+              "neues"
+            ]
+          },
+          {
+            "w": "Jahr",
+            "f": [
+              "Jahr"
+            ]
+          }
+        ]
+      },
+      "reason": "敬美好又健康的新的一年把健康直接用來形容年份",
+      "sub": "fluency"
+    },
+    {
+      "word": "Prost",
+      "path": "senses[1].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Zum Schluss des Abends hoben wir die Gläser zu einem letzten Prost auf unsere Freundschaft.",
+        "zh": "晚會結束前，我們最後一次舉杯，為彼此的友誼乾杯。",
+        "m": 1,
+        "form": [
+          "Prost"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Schluss",
+            "f": [
+              "Schluss"
+            ]
+          },
+          {
+            "w": "Abend",
+            "f": [
+              "Abends"
+            ]
+          },
+          {
+            "w": "heben",
+            "f": [
+              "hoben"
+            ]
+          },
+          {
+            "w": "Glas",
+            "f": [
+              "Gläser"
+            ]
+          },
+          {
+            "w": "letzt",
+            "f": [
+              "letzten"
+            ]
+          },
+          {
+            "w": "Freundschaft",
+            "f": [
+              "Freundschaft"
+            ]
+          }
+        ]
+      },
+      "reason": "做最後一次祝酒照搬德文名詞結構，中文用舉杯的動作即可表達",
+      "sub": "fluency"
+    },
+    {
+      "word": "Protest",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Der Protest war friedlich.",
+        "zh": "這場抗議以和平方式進行。",
+        "m": 1,
+        "form": [
+          "Protest"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "sein",
+            "f": [
+              "war"
+            ]
+          },
+          {
+            "w": "friedlich",
+            "f": [
+              "friedlich"
+            ]
+          }
+        ]
+      },
+      "reason": "抗議很和平是直譯，friedlich 描述活動進行的方式",
+      "sub": "fluency"
+    },
+    {
+      "word": "Qualifikation",
+      "path": "senses[0].examples[2]",
+      "type": "m_wrong",
+      "severity": "high",
+      "fix": {
+        "de": "Unsere Mannschaft ist in der Qualifikation zur Meisterschaft ausgeschieden.",
+        "zh": "我們的隊伍在錦標賽資格賽中被淘汰了。",
+        "m": 3,
+        "form": [
+          "Qualifikation"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Mannschaft",
+            "f": [
+              "Mannschaft"
+            ]
+          },
+          {
+            "w": "Meisterschaft",
+            "f": [
+              "Meisterschaft"
+            ]
+          },
+          {
+            "w": "ausscheiden",
+            "f": [
+              "ausgeschieden"
+            ]
+          }
+        ]
+      },
+      "reason": "原文 verpasst die Qualifikation 指未取得參賽資格，改為 in der Qualifikation ausscheiden 指在資格賽出局"
+    },
+    {
+      "word": "quer",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Wir gehen quer durch den Park.",
+        "zh": "我們直接穿過公園。",
+        "m": 2,
+        "form": [
+          "quer"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "gehen",
+            "f": [
+              "gehen"
+            ]
+          },
+          {
+            "w": "Park",
+            "f": [
+              "Park"
+            ]
+          }
+        ]
+      },
+      "reason": "穿過公園走的語序生硬，quer durch 表示直接穿越",
+      "sub": "fluency"
+    },
+    {
+      "word": "quer",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Er hat seinen Namen quer über die ganze Seite geschrieben.",
+        "zh": "他把名字斜著寫，橫跨整個頁面。",
+        "m": 3,
+        "form": [
+          "quer"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Name",
+            "f": [
+              "Namen"
+            ]
+          },
+          {
+            "w": "ganz",
+            "f": [
+              "ganze"
+            ]
+          },
+          {
+            "w": "Seite",
+            "f": [
+              "Seite"
+            ]
+          },
+          {
+            "w": "schreiben",
+            "f": [
+              "geschrieben"
+            ]
+          }
+        ]
+      },
+      "reason": "斜斜地寫過整頁把德文介系詞直接搬入中文",
+      "sub": "fluency"
+    },
+    {
+      "word": "Radfahrer",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Für Radfahrer hat die Stadt in diesem Jahr viele neue und sichere Wege gebaut.",
+        "zh": "今年市府新建了許多安全的自行車道，讓騎車的人使用。",
+        "m": 1,
+        "form": [
+          "Radfahrer"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Stadt",
+            "f": [
+              "Stadt"
+            ]
+          },
+          {
+            "w": "Jahr",
+            "f": [
+              "Jahr"
+            ]
+          },
+          {
+            "w": "viel",
+            "f": [
+              "viele"
+            ]
+          },
+          {
+            "w": "neu",
+            "f": [
+              "neue"
+            ]
+          },
+          {
+            "w": "sicher",
+            "f": [
+              "sichere"
+            ]
+          },
+          {
+            "w": "Weg",
+            "f": [
+              "Wege"
+            ]
+          },
+          {
+            "w": "bauen",
+            "f": [
+              "gebaut"
+            ]
+          }
+        ]
+      },
+      "reason": "原譯的新的安全道路有多層修飾，且用途可直接譯作自行車道",
+      "sub": "fluency"
+    },
+    {
+      "word": "Rand",
+      "path": "senses[0].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Das Glas steht nah am Rand des Tisches.",
+        "zh": "杯子放在靠近桌緣的地方。",
+        "m": 1,
+        "form": [
+          "Rand"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Glas",
+            "f": [
+              "Glas"
+            ]
+          },
+          {
+            "w": "stehen",
+            "f": [
+              "steht"
+            ]
+          },
+          {
+            "w": "nah",
+            "f": [
+              "nah"
+            ]
+          },
+          {
+            "w": "Tisch",
+            "f": [
+              "Tisches"
+            ]
+          }
+        ]
+      },
+      "reason": "補出杯子靠近的是桌緣，讓例句可以獨立閱讀"
+    },
+    {
+      "word": "rasieren",
+      "path": "senses[1].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Vor der Operation hat die Pflegerin die Haare am Arm rasiert.",
+        "zh": "手術前，護理師把手臂上的毛剃掉了。",
+        "m": 2,
+        "form": [
+          "rasiert"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Operation",
+            "f": [
+              "Operation"
+            ]
+          },
+          {
+            "w": "Pflegerin",
+            "f": [
+              "Pflegerin"
+            ]
+          },
+          {
+            "w": "Haar",
+            "f": [
+              "Haare"
+            ]
+          },
+          {
+            "w": "Arm",
+            "f": [
+              "Arm"
+            ]
+          }
+        ]
+      },
+      "reason": "Pflegerin 在手術前照護情境指護理師",
+      "sub": "meaning"
+    },
+    {
+      "word": "Rat",
+      "path": "senses[0].examples[2]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Bei Problemen mit dem Vermieter kannst du beim Mieterverein Rat holen.",
+        "zh": "跟房東有糾紛時，你可以向房客協會尋求建議。",
+        "m": 1,
+        "form": [
+          "Rat"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Problem",
+            "f": [
+              "Problemen"
+            ]
+          },
+          {
+            "w": "Vermieter",
+            "f": [
+              "Vermieter"
+            ]
+          },
+          {
+            "w": "können",
+            "f": [
+              "kannst"
+            ]
+          },
+          {
+            "w": "Mieterverein",
+            "f": [
+              "Mieterverein"
+            ]
+          },
+          {
+            "w": "holen",
+            "f": [
+              "holen"
+            ]
+          }
+        ]
+      },
+      "reason": "dort 原來沒有地點參照，改明可向哪個團體求助"
+    },
+    {
+      "word": "Raucher",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Für Raucher gibt es auf dem Bahnsteig einen markierten Bereich.",
+        "zh": "月台上有標示清楚的吸菸區。",
+        "m": 1,
+        "form": [
+          "Raucher"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "geben",
+            "f": [
+              "gibt"
+            ]
+          },
+          {
+            "w": "Bahnsteig",
+            "f": [
+              "Bahnsteig"
+            ]
+          },
+          {
+            "w": "markiert",
+            "f": [
+              "markierten"
+            ]
+          },
+          {
+            "w": "Bereich",
+            "f": [
+              "Bereich"
+            ]
+          }
+        ]
+      },
+      "reason": "劃給吸菸者的區域照搬德文，並漏掉有標示的資訊",
+      "sub": "fluency"
+    },
+    {
+      "word": "rauf",
+      "path": "senses[0].examples[3]",
+      "type": "content",
+      "severity": "medium",
+      "fix": {
+        "de": "Der Aufzug ist kaputt, deshalb laufen wir heute bis in den fünften Stock rauf.",
+        "zh": "電梯壞了，所以今天我們要走樓梯上六樓。",
+        "m": 3,
+        "form": [
+          "rauf"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Aufzug",
+            "f": [
+              "Aufzug"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "kaputt",
+            "f": [
+              "kaputt"
+            ]
+          },
+          {
+            "w": "deshalb",
+            "f": [
+              "deshalb"
+            ]
+          },
+          {
+            "w": "laufen",
+            "f": [
+              "laufen"
+            ]
+          },
+          {
+            "w": "heute",
+            "f": [
+              "heute"
+            ]
+          },
+          {
+            "w": "Stock",
+            "f": [
+              "Stock"
+            ]
+          }
+        ]
+      },
+      "reason": "laufen rauf 已表示用腳上樓，補出要去的樓層以免重複說 zu Fuß"
+    },
+    {
+      "word": "raus",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Nach drei Stunden im Kino kamen wir endlich wieder raus an die frische Luft.",
+        "zh": "在電影院待了三個小時後，我們終於又能到外面呼吸新鮮空氣。",
+        "m": 2,
+        "form": [
+          "raus"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Stunde",
+            "f": [
+              "Stunden"
+            ]
+          },
+          {
+            "w": "Kino",
+            "f": [
+              "Kino"
+            ]
+          },
+          {
+            "w": "kommen",
+            "f": [
+              "kamen"
+            ]
+          },
+          {
+            "w": "endlich",
+            "f": [
+              "endlich"
+            ]
+          },
+          {
+            "w": "wieder",
+            "f": [
+              "wieder"
+            ]
+          },
+          {
+            "w": "frisch",
+            "f": [
+              "frische"
+            ]
+          },
+          {
+            "w": "Luft",
+            "f": [
+              "Luft"
+            ]
+          }
+        ]
+      },
+      "reason": "出來呼吸到新鮮空氣的方向和結果補語疊接不自然",
+      "sub": "fluency"
+    },
+    {
+      "word": "realisieren",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Firma soll bis zum Jahresende ein neues System zum Schutz der Kundendaten realisieren.",
+        "zh": "公司要在年底前建置一套保護客戶資料的新系統。",
+        "m": 2,
+        "form": [
+          "realisieren"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Firma",
+            "f": [
+              "Firma"
+            ]
+          },
+          {
+            "w": "sollen",
+            "f": [
+              "soll"
+            ]
+          },
+          {
+            "w": "Jahresende",
+            "f": [
+              "Jahresende"
+            ]
+          },
+          {
+            "w": "neu",
+            "f": [
+              "neues"
+            ]
+          },
+          {
+            "w": "System",
+            "f": [
+              "System"
+            ]
+          },
+          {
+            "w": "Schutz",
+            "f": [
+              "Schutz"
+            ]
+          },
+          {
+            "w": "Kundendaten",
+            "f": [
+              "Kundendaten"
+            ]
+          }
+        ]
+      },
+      "reason": "規則本身慣用 umsetzen，改以需具體建成的系統來示範 realisieren"
+    },
+    {
+      "word": "realistisch",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Ist dieser Zeitplan für unser großes Projekt überhaupt realistisch?",
+        "zh": "這麼大的專案，照這個時程真的做得完嗎？",
+        "m": 2,
+        "form": [
+          "realistisch"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "sein",
+            "f": [
+              "Ist"
+            ]
+          },
+          {
+            "w": "Zeitplan",
+            "f": [
+              "Zeitplan"
+            ]
+          },
+          {
+            "w": "groß",
+            "f": [
+              "großes"
+            ]
+          },
+          {
+            "w": "Projekt",
+            "f": [
+              "Projekt"
+            ]
+          },
+          {
+            "w": "überhaupt",
+            "f": [
+              "überhaupt"
+            ]
+          }
+        ]
+      },
+      "reason": "原譯以時程到底實際嗎直譯，中文在此問的是能不能如期完成",
+      "sub": "fluency"
+    },
+    {
+      "word": "Realität",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "In der Realität sieht die Arbeit ganz anders aus.",
+        "zh": "實際做起來，這份工作完全是另一回事。",
+        "m": 2,
+        "form": [
+          "Realität"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "aussehen",
+            "f": [
+              "sieht",
+              "aus"
+            ]
+          },
+          {
+            "w": "Arbeit",
+            "f": [
+              "Arbeit"
+            ]
+          },
+          {
+            "w": "ganz",
+            "f": [
+              "ganz"
+            ]
+          },
+          {
+            "w": "anders",
+            "f": [
+              "anders"
+            ]
+          }
+        ]
+      },
+      "reason": "在實際情況中和看起來都照搬德文結構",
+      "sub": "fluency"
+    },
+    {
+      "word": "Rechner",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Ohne Rechner kann ich so große Zahlen nicht schnell genug im Kopf multiplizieren.",
+        "zh": "不用計算機的話，這麼大的數字我沒辦法很快就心算出乘積。",
+        "m": 2,
+        "form": [
+          "Rechner"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "können",
+            "f": [
+              "kann"
+            ]
+          },
+          {
+            "w": "so",
+            "f": [
+              "so"
+            ]
+          },
+          {
+            "w": "groß",
+            "f": [
+              "große"
+            ]
+          },
+          {
+            "w": "Zahl",
+            "f": [
+              "Zahlen"
+            ]
+          },
+          {
+            "w": "schnell",
+            "f": [
+              "schnell"
+            ]
+          },
+          {
+            "w": "genug",
+            "f": [
+              "genug"
+            ]
+          },
+          {
+            "w": "Kopf",
+            "f": [
+              "Kopf"
+            ]
+          },
+          {
+            "w": "multiplizieren",
+            "f": [
+              "multiplizieren"
+            ]
+          }
+        ]
+      },
+      "reason": "原譯的夠快地相乘把程度和動作生硬接在一起",
+      "sub": "fluency"
+    },
+    {
+      "word": "Recht",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Mein Onkel ist Anwalt und kennt sich besonders gut mit dem Recht rund um Wohnungsmieten aus.",
+        "zh": "我叔叔是律師，對住宅租賃相關的法律特別熟悉。",
+        "m": 1,
+        "form": [
+          "Recht"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Onkel",
+            "f": [
+              "Onkel"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "Anwalt",
+            "f": [
+              "Anwalt"
+            ]
+          },
+          {
+            "w": "auskennen",
+            "f": [
+              "kennt",
+              "aus"
+            ]
+          },
+          {
+            "w": "besonders",
+            "f": [
+              "besonders"
+            ]
+          },
+          {
+            "w": "gut",
+            "f": [
+              "gut"
+            ]
+          },
+          {
+            "w": "Wohnungsmiete",
+            "f": [
+              "Wohnungsmieten"
+            ]
+          }
+        ]
+      },
+      "reason": "Recht für Mieter 容易讓人讀成單一租客的權利，補明是住宅租賃的法律範圍"
+    },
+    {
+      "word": "rechtlich",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Bevor Sie ein altes Haus kaufen, sollten Sie sich rechtlich gut beraten lassen.",
+        "zh": "買老房子之前，您應該先充分諮詢法律專業意見。",
+        "m": 1,
+        "form": [
+          "rechtlich"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "alt",
+            "f": [
+              "altes"
+            ]
+          },
+          {
+            "w": "Haus",
+            "f": [
+              "Haus"
+            ]
+          },
+          {
+            "w": "kaufen",
+            "f": [
+              "kaufen"
+            ]
+          },
+          {
+            "w": "sollen",
+            "f": [
+              "sollten"
+            ]
+          },
+          {
+            "w": "gut",
+            "f": [
+              "gut"
+            ]
+          },
+          {
+            "w": "beraten",
+            "f": [
+              "beraten"
+            ]
+          },
+          {
+            "w": "lassen",
+            "f": [
+              "lassen"
+            ]
+          }
+        ]
+      },
+      "reason": "好好尋求法律上的諮詢不是自然的中文搭配",
+      "sub": "fluency"
+    },
+    {
+      "word": "rechtzeitig",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Bitte geben Sie Ihre Hausarbeit rechtzeitig vor dem Ende des Semesters im Sekretariat ab.",
+        "zh": "請在學期結束前把書面作業交到辦公室，別耽誤了。",
+        "m": 1,
+        "form": [
+          "rechtzeitig"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "abgeben",
+            "f": [
+              "geben",
+              "ab"
+            ]
+          },
+          {
+            "w": "Hausarbeit",
+            "f": [
+              "Hausarbeit"
+            ]
+          },
+          {
+            "w": "Ende",
+            "f": [
+              "Ende"
+            ]
+          },
+          {
+            "w": "Semester",
+            "f": [
+              "Semesters"
+            ]
+          },
+          {
+            "w": "Sekretariat",
+            "f": [
+              "Sekretariat"
+            ]
+          }
+        ]
+      },
+      "reason": "Hausarbeit 是書面作業，原文沒指定是期末報告",
+      "sub": "meaning"
+    },
+    {
+      "word": "Rede",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Beim Abendessen kam die Rede plötzlich auf unseren alten Lehrer.",
+        "zh": "吃晚飯時，大家突然聊起我們以前的老師。",
+        "m": 2,
+        "form": [
+          "Rede"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Abendessen",
+            "f": [
+              "Abendessen"
+            ]
+          },
+          {
+            "w": "kommen",
+            "f": [
+              "kam"
+            ]
+          },
+          {
+            "w": "plötzlich",
+            "f": [
+              "plötzlich"
+            ]
+          },
+          {
+            "w": "alt",
+            "f": [
+              "alten"
+            ]
+          },
+          {
+            "w": "Lehrer",
+            "f": [
+              "Lehrer"
+            ]
+          }
+        ]
+      },
+      "reason": "談話突然轉到老師身上是按德文結構直譯",
+      "sub": "fluency"
+    },
+    {
+      "word": "Rede",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Auf der Hochzeit hat der Bruder der Braut eine lustige Rede über das Paar gehalten.",
+        "zh": "婚禮上，新娘的兄弟講了一段關於新人的趣味致詞。",
+        "m": 1,
+        "form": [
+          "Rede"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Hochzeit",
+            "f": [
+              "Hochzeit"
+            ]
+          },
+          {
+            "w": "Bruder",
+            "f": [
+              "Bruder"
+            ]
+          },
+          {
+            "w": "Braut",
+            "f": [
+              "Braut"
+            ]
+          },
+          {
+            "w": "lustig",
+            "f": [
+              "lustige"
+            ]
+          },
+          {
+            "w": "Paar",
+            "f": [
+              "Paar"
+            ]
+          },
+          {
+            "w": "halten",
+            "f": [
+              "gehalten"
+            ]
+          }
+        ]
+      },
+      "reason": "在婚禮語境 Rede 通常指致詞，發表一段演說語域過正式",
+      "sub": "fluency"
+    },
+    {
+      "word": "Referat",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Für unser gemeinsames Referat treffen wir uns am Wochenende zweimal in der Bibliothek.",
+        "zh": "為了準備一起做的專題報告，我們週末會在圖書館碰面兩次。",
+        "m": 1,
+        "form": [
+          "Referat"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "gemeinsam",
+            "f": [
+              "gemeinsames"
+            ]
+          },
+          {
+            "w": "treffen",
+            "f": [
+              "treffen"
+            ]
+          },
+          {
+            "w": "Wochenende",
+            "f": [
+              "Wochenende"
+            ]
+          },
+          {
+            "w": "zweimal",
+            "f": [
+              "zweimal"
+            ]
+          },
+          {
+            "w": "Bibliothek",
+            "f": [
+              "Bibliothek"
+            ]
+          }
+        ]
+      },
+      "reason": "共同專題報告的修飾結構生硬，改明見面是為了準備報告",
+      "sub": "fluency"
+    },
+    {
+      "word": "Reform",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Reform war dringend nötig.",
+        "zh": "這項改革迫在眉睫。",
+        "m": 1,
+        "form": [
+          "Reform"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "sein",
+            "f": [
+              "war"
+            ]
+          },
+          {
+            "w": "dringend",
+            "f": [
+              "dringend"
+            ]
+          },
+          {
+            "w": "nötig",
+            "f": [
+              "nötig"
+            ]
+          }
+        ]
+      },
+      "reason": "是迫切需要的是按德文句式翻譯",
+      "sub": "fluency"
+    },
+    {
+      "word": "Reform",
+      "path": "senses[0].examples[2]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Nach der Reform des Kindergeldes bekommen Familien mehr Geld für ihre Kinder.",
+        "zh": "兒童津貼改革後，各家庭能為孩子領到更多補助。",
+        "m": 1,
+        "form": [
+          "Reform"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Kindergeld",
+            "f": [
+              "Kindergeldes"
+            ]
+          },
+          {
+            "w": "bekommen",
+            "f": [
+              "bekommen"
+            ]
+          },
+          {
+            "w": "Familie",
+            "f": [
+              "Familien"
+            ]
+          },
+          {
+            "w": "viel",
+            "f": [
+              "mehr"
+            ]
+          },
+          {
+            "w": "Geld",
+            "f": [
+              "Geld"
+            ]
+          },
+          {
+            "w": "Kind",
+            "f": [
+              "Kinder"
+            ]
+          }
+        ]
+      },
+      "reason": "補上改革的項目，讓增加的款項有明確來源"
+    },
+    {
+      "word": "reichen",
+      "path": "senses[2].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Das Wasser reichte den Kindern nur bis zum Bauch.",
+        "zh": "水只到孩子們的肚子。",
+        "m": 2,
+        "form": [
+          "reichte"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Wasser",
+            "f": [
+              "Wasser"
+            ]
+          },
+          {
+            "w": "Kind",
+            "f": [
+              "Kindern"
+            ]
+          },
+          {
+            "w": "Bauch",
+            "f": [
+              "Bauch"
+            ]
+          }
+        ]
+      },
+      "reason": "水位的達到可用到某個部位自然表達",
+      "sub": "fluency"
+    },
+    {
+      "word": "Reihenfolge",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Teams laufen in alphabetischer Reihenfolge ins Stadion ein, zuerst Albanien und dann Belgien.",
+        "zh": "各隊按國名的字母順序進入體育場，先是阿爾巴尼亞，接著是比利時。",
+        "m": 1,
+        "form": [
+          "Reihenfolge"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Team",
+            "f": [
+              "Teams"
+            ]
+          },
+          {
+            "w": "einlaufen",
+            "f": [
+              "laufen",
+              "ein"
+            ]
+          },
+          {
+            "w": "alphabetisch",
+            "f": [
+              "alphabetischer"
+            ]
+          },
+          {
+            "w": "Stadion",
+            "f": [
+              "Stadion"
+            ]
+          },
+          {
+            "w": "zuerst",
+            "f": [
+              "zuerst"
+            ]
+          },
+          {
+            "w": "dann",
+            "f": [
+              "dann"
+            ]
+          }
+        ]
+      },
+      "reason": "按字母排列的是各國隊伍，原句卻以個別運動員為主語"
+    },
+    {
+      "word": "rein",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Für dieses Getränk verwenden wir reinen Apfelsaft aus der Region und keinen zusätzlichen Zucker.",
+        "zh": "這款飲料使用本地的純蘋果汁，沒有額外加糖。",
+        "m": 1,
+        "form": [
+          "reinen"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Getränk",
+            "f": [
+              "Getränk"
+            ]
+          },
+          {
+            "w": "verwenden",
+            "f": [
+              "verwenden"
+            ]
+          },
+          {
+            "w": "Apfelsaft",
+            "f": [
+              "Apfelsaft"
+            ]
+          },
+          {
+            "w": "Region",
+            "f": [
+              "Region"
+            ]
+          },
+          {
+            "w": "zusätzlich",
+            "f": [
+              "zusätzlichen"
+            ]
+          },
+          {
+            "w": "Zucker",
+            "f": [
+              "Zucker"
+            ]
+          }
+        ]
+      },
+      "reason": "果汁本身含糖，若描述純度應說不另加糖，並用 rein 形容果汁"
+    },
+    {
+      "word": "rein",
+      "path": "senses[1].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Darf ich mit meinem Hund in das Geschäft rein?",
+        "zh": "我可以帶狗進這家店嗎？",
+        "m": 1,
+        "form": [
+          "rein"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "dürfen",
+            "f": [
+              "Darf"
+            ]
+          },
+          {
+            "w": "Hund",
+            "f": [
+              "Hund"
+            ]
+          },
+          {
+            "w": "Geschäft",
+            "f": [
+              "Geschäft"
+            ]
+          }
+        ]
+      },
+      "reason": "進去店裡的方向和位置疊接不自然",
+      "sub": "fluency"
+    },
+    {
+      "word": "reinigen",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Der Teppich muss gereinigt werden.",
+        "zh": "這張地毯得清洗了。",
+        "m": 1,
+        "form": [
+          "gereinigt"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Teppich",
+            "f": [
+              "Teppich"
+            ]
+          },
+          {
+            "w": "müssen",
+            "f": [
+              "muss"
+            ]
+          }
+        ]
+      },
+      "reason": "地毯必須清潔一下同時使用正式義務語氣和口語緩和語",
+      "sub": "fluency"
+    },
+    {
+      "word": "Reklame",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Im Briefkasten liegt leider jeden Tag sehr viel Reklame.",
+        "zh": "信箱裡偏偏每天都有一大堆廣告。",
+        "m": 1,
+        "form": [
+          "Reklame"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Briefkasten",
+            "f": [
+              "Briefkasten"
+            ]
+          },
+          {
+            "w": "liegen",
+            "f": [
+              "liegt"
+            ]
+          },
+          {
+            "w": "leider",
+            "f": [
+              "leider"
+            ]
+          },
+          {
+            "w": "Tag",
+            "f": [
+              "Tag"
+            ]
+          },
+          {
+            "w": "sehr",
+            "f": [
+              "sehr"
+            ]
+          },
+          {
+            "w": "viel",
+            "f": [
+              "viel"
+            ]
+          }
+        ]
+      },
+      "reason": "leider 在收到大量廣告的語境是在抱怨，可惜容易被讀成對廣告本身惋惜",
+      "sub": "meaning"
+    },
+    {
+      "word": "Rekord",
+      "path": "senses[0].examples[2]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Temperatur in der Stadt erreichte im Juli einen neuen Rekord.",
+        "zh": "這座城市的氣溫在七月創下新高。",
+        "m": 1,
+        "form": [
+          "Rekord"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Temperatur",
+            "f": [
+              "Temperatur"
+            ]
+          },
+          {
+            "w": "Stadt",
+            "f": [
+              "Stadt"
+            ]
+          },
+          {
+            "w": "erreichen",
+            "f": [
+              "erreichte"
+            ]
+          },
+          {
+            "w": "Juli",
+            "f": [
+              "Juli"
+            ]
+          },
+          {
+            "w": "neu",
+            "f": [
+              "neuen"
+            ]
+          }
+        ]
+      },
+      "reason": "Rekord bei der Hitze 的搭配生硬，改明創下紀錄的是測到的最高溫"
+    },
+    {
+      "word": "relativ",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Bedeutung der Note ist relativ, weil für diese Stelle auch die Berufserfahrung zählt.",
+        "zh": "成績的重要性是相對的，因為這個職位也看重工作經驗。",
+        "m": 1,
+        "form": [
+          "relativ"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Bedeutung",
+            "f": [
+              "Bedeutung"
+            ]
+          },
+          {
+            "w": "Note",
+            "f": [
+              "Note"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "Stelle",
+            "f": [
+              "Stelle"
+            ]
+          },
+          {
+            "w": "Berufserfahrung",
+            "f": [
+              "Berufserfahrung"
+            ]
+          },
+          {
+            "w": "zählen",
+            "f": [
+              "zählt"
+            ]
+          }
+        ]
+      },
+      "reason": "relativer Vergleich 重複表達比較概念，改用兩項條件的權重示範相對義"
+    },
+    {
+      "word": "Religion",
+      "path": "senses[1].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "In Religion schreiben wir morgen nach der Pause einen kurzen Test.",
+        "zh": "明天休息時間過後，宗教課上會有一場小考。",
+        "m": 1,
+        "form": [
+          "Religion"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "schreiben",
+            "f": [
+              "schreiben"
+            ]
+          },
+          {
+            "w": "morgen",
+            "f": [
+              "morgen"
+            ]
+          },
+          {
+            "w": "Pause",
+            "f": [
+              "Pause"
+            ]
+          },
+          {
+            "w": "kurz",
+            "f": [
+              "kurzen"
+            ]
+          },
+          {
+            "w": "Test",
+            "f": [
+              "Test"
+            ]
+          }
+        ]
+      },
+      "reason": "寫一份小考是按 schreiben 的字面翻譯，中文通常說有小考",
+      "sub": "fluency"
+    },
+    {
+      "word": "Religion",
+      "path": "senses[1].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Im Zeugnis hat Mia in Religion und in Sport die besten Noten der ganzen Klasse.",
+        "zh": "從成績單上看，米亞的宗教課和體育課成績都是全班最好的。",
+        "m": 1,
+        "form": [
+          "Religion"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Zeugnis",
+            "f": [
+              "Zeugnis"
+            ]
+          },
+          {
+            "w": "haben",
+            "f": [
+              "hat"
+            ]
+          },
+          {
+            "w": "Sport",
+            "f": [
+              "Sport"
+            ]
+          },
+          {
+            "w": "gut",
+            "f": [
+              "besten"
+            ]
+          },
+          {
+            "w": "Note",
+            "f": [
+              "Noten"
+            ]
+          },
+          {
+            "w": "ganz",
+            "f": [
+              "ganzen"
+            ]
+          },
+          {
+            "w": "Klasse",
+            "f": [
+              "Klasse"
+            ]
+          }
+        ]
+      },
+      "reason": "原譯的主語像課程本身是最好的成績",
+      "sub": "fluency"
+    },
+    {
+      "word": "Reportage",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "In ihrer Reportage zeigte die Journalistin, wie das Hochwasser die Straße vor dem Rathaus überflutete.",
+        "zh": "記者在現場報導中呈現洪水如何淹沒市政廳前的街道。",
+        "m": 2,
+        "form": [
+          "Reportage"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "zeigen",
+            "f": [
+              "zeigte"
+            ]
+          },
+          {
+            "w": "Journalistin",
+            "f": [
+              "Journalistin"
+            ]
+          },
+          {
+            "w": "Hochwasser",
+            "f": [
+              "Hochwasser"
+            ]
+          },
+          {
+            "w": "Straße",
+            "f": [
+              "Straße"
+            ]
+          },
+          {
+            "w": "Rathaus",
+            "f": [
+              "Rathaus"
+            ]
+          },
+          {
+            "w": "überfluten",
+            "f": [
+              "überflutete"
+            ]
+          }
+        ]
+      },
+      "reason": "同一句重疊使用 berichtete、Reporterin 和 Reportage，改用報導所呈現的畫面"
+    },
+    {
+      "word": "Reservierung",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Ich möchte leider meine Reservierung für das Hotelzimmer stornieren.",
+        "zh": "不好意思，我想取消飯店訂房。",
+        "m": 1,
+        "form": [
+          "Reservierung"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "mögen",
+            "f": [
+              "möchte"
+            ]
+          },
+          {
+            "w": "leider",
+            "f": [
+              "leider"
+            ]
+          },
+          {
+            "w": "Hotelzimmer",
+            "f": [
+              "Hotelzimmer"
+            ]
+          },
+          {
+            "w": "stornieren",
+            "f": [
+              "stornieren"
+            ]
+          }
+        ]
+      },
+      "reason": "台灣旅館房間的 Reservierung 通常說訂房",
+      "sub": "term"
+    },
+    {
+      "word": "Respekt",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "In unserer Familie behandeln wir alle Menschen mit Respekt, egal woher sie kommen.",
+        "zh": "在我們家，不管對方來自哪裡，我們都尊重每一個人。",
+        "m": 1,
+        "form": [
+          "Respekt"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Familie",
+            "f": [
+              "Familie"
+            ]
+          },
+          {
+            "w": "behandeln",
+            "f": [
+              "behandeln"
+            ]
+          },
+          {
+            "w": "Mensch",
+            "f": [
+              "Menschen"
+            ]
+          },
+          {
+            "w": "egal",
+            "f": [
+              "egal"
+            ]
+          },
+          {
+            "w": "kommen",
+            "f": [
+              "kommen"
+            ]
+          }
+        ]
+      },
+      "reason": "以尊敬的態度對待是逐字翻譯，尊重每個人較符合此處的意思",
+      "sub": "fluency"
+    },
+    {
+      "word": "riesig",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Das Schiff ist riesig.",
+        "zh": "這艘船非常大。",
+        "m": 1,
+        "form": [
+          "riesig"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Schiff",
+            "f": [
+              "Schiff"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          }
+        ]
+      },
+      "reason": "很巨大疊用程度，中文可用非常大",
+      "sub": "fluency"
+    },
+    {
+      "word": "Risiko",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Wer sein ganzes Geld in eine einzige Firma investiert, geht ein großes Risiko ein.",
+        "zh": "把所有錢都投在同一家公司，風險很大。",
+        "m": 1,
+        "form": [
+          "Risiko"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "ganz",
+            "f": [
+              "ganzes"
+            ]
+          },
+          {
+            "w": "Geld",
+            "f": [
+              "Geld"
+            ]
+          },
+          {
+            "w": "einzig",
+            "f": [
+              "einzige"
+            ]
+          },
+          {
+            "w": "Firma",
+            "f": [
+              "Firma"
+            ]
+          },
+          {
+            "w": "investieren",
+            "f": [
+              "investiert"
+            ]
+          },
+          {
+            "w": "eingehen",
+            "f": [
+              "geht",
+              "ein"
+            ]
+          },
+          {
+            "w": "groß",
+            "f": [
+              "großes"
+            ]
+          }
+        ]
+      },
+      "reason": "單一一家公司明顯重複，調整語序也能讓動作與風險直接相接",
+      "sub": "fluency"
+    },
+    {
+      "word": "Rolle",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Bei der Berufswahl spielt das Gehalt für mich keine große Rolle.",
+        "zh": "選擇職業時，薪水對我來說沒有那麼重要。",
+        "m": 2,
+        "form": [
+          "Rolle"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Berufswahl",
+            "f": [
+              "Berufswahl"
+            ]
+          },
+          {
+            "w": "spielen",
+            "f": [
+              "spielt"
+            ]
+          },
+          {
+            "w": "Gehalt",
+            "f": [
+              "Gehalt"
+            ]
+          },
+          {
+            "w": "groß",
+            "f": [
+              "große"
+            ]
+          }
+        ]
+      },
+      "reason": "keine große Rolle 評價的是薪水的重要性，並不是薪水能否發揮作用",
+      "sub": "meaning"
+    },
+    {
+      "word": "rück-",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Beim Einparken muss man oft ein Stück rückwärts fahren.",
+        "zh": "停車入位時，往往需要倒車一小段。",
+        "m": 2,
+        "form": [
+          "rück"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Einparken",
+            "f": [
+              "Einparken"
+            ]
+          },
+          {
+            "w": "müssen",
+            "f": [
+              "muss"
+            ]
+          },
+          {
+            "w": "oft",
+            "f": [
+              "oft"
+            ]
+          },
+          {
+            "w": "Stück",
+            "f": [
+              "Stück"
+            ]
+          },
+          {
+            "w": "fahren",
+            "f": [
+              "fahren"
+            ]
+          }
+        ]
+      },
+      "reason": "倒車已表示往後，原譯再加往後重複",
+      "sub": "fluency"
+    },
+    {
+      "word": "rück-",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Auf dem Rückweg vom Büro kaufe ich noch schnell Brot ein.",
+        "zh": "下班回家的路上，我順道買個麵包。",
+        "m": 1,
+        "form": [
+          "Rück"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Büro",
+            "f": [
+              "Büro"
+            ]
+          },
+          {
+            "w": "einkaufen",
+            "f": [
+              "kaufe",
+              "ein"
+            ]
+          },
+          {
+            "w": "noch",
+            "f": [
+              "noch"
+            ]
+          },
+          {
+            "w": "schnell",
+            "f": [
+              "schnell"
+            ]
+          },
+          {
+            "w": "Brot",
+            "f": [
+              "Brot"
+            ]
+          }
+        ]
+      },
+      "reason": "noch schnell 在此指回程順手做的小事，原譯的趕快暗示有急事",
+      "sub": "meaning"
+    },
+    {
+      "word": "Rückfahrt",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Ist die Rückfahrt im Preis für den Ausflug schon enthalten?",
+        "zh": "這趟郊遊的費用已經包含回程車資了嗎？",
+        "m": 1,
+        "form": [
+          "Rückfahrt"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "sein",
+            "f": [
+              "Ist"
+            ]
+          },
+          {
+            "w": "Preis",
+            "f": [
+              "Preis"
+            ]
+          },
+          {
+            "w": "Ausflug",
+            "f": [
+              "Ausflug"
+            ]
+          },
+          {
+            "w": "schon",
+            "f": [
+              "schon"
+            ]
+          },
+          {
+            "w": "enthalten",
+            "f": [
+              "enthalten"
+            ]
+          }
+        ]
+      },
+      "reason": "回程本身不能包含在價格中，這裡問的是回程的交通費",
+      "sub": "meaning"
+    },
+    {
+      "word": "Rückkehr",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Bei seiner Rückkehr nach zwanzig Jahren erkannte der alte Mann sein Heimatdorf kaum wieder.",
+        "zh": "那位老先生二十年後回到故鄉，幾乎認不出原來的村子了。",
+        "m": 2,
+        "form": [
+          "Rückkehr"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Jahr",
+            "f": [
+              "Jahren"
+            ]
+          },
+          {
+            "w": "wiedererkennen",
+            "f": [
+              "erkannte",
+              "wieder"
+            ]
+          },
+          {
+            "w": "alt",
+            "f": [
+              "alte"
+            ]
+          },
+          {
+            "w": "Mann",
+            "f": [
+              "Mann"
+            ]
+          },
+          {
+            "w": "Heimatdorf",
+            "f": [
+              "Heimatdorf"
+            ]
+          },
+          {
+            "w": "kaum",
+            "f": [
+              "kaum"
+            ]
+          }
+        ]
+      },
+      "reason": "自己的家鄉村子修飾生硬，可把故鄉放在返回動作後",
+      "sub": "fluency"
+    },
+    {
+      "word": "Rücksicht",
+      "path": "senses[0].examples[1]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Aus Rücksicht auf ihre kranke Schwester verzichtet Oma auf den Skiurlaub.",
+        "zh": "為了體諒生病的姊妹，奶奶不去滑雪度假了。",
+        "m": 1,
+        "form": [
+          "Rücksicht"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "krank",
+            "f": [
+              "kranke"
+            ]
+          },
+          {
+            "w": "Schwester",
+            "f": [
+              "Schwester"
+            ]
+          },
+          {
+            "w": "verzichten",
+            "f": [
+              "verzichtet"
+            ]
+          },
+          {
+            "w": "Oma",
+            "f": [
+              "Oma"
+            ]
+          },
+          {
+            "w": "Skiurlaub",
+            "f": [
+              "Skiurlaub"
+            ]
+          }
+        ]
+      },
+      "reason": "aus Rücksicht 通常接需要體諒的人，改成考量親人的情境"
+    },
+    {
+      "word": "Rücksicht",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Ohne Rücksicht auf die hohen Kosten hat die Stadt das alte Theater renovieren lassen.",
+        "zh": "市府不顧高額費用，仍請人整修那座老劇院。",
+        "m": 1,
+        "form": [
+          "Rücksicht"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "hoch",
+            "f": [
+              "hohen"
+            ]
+          },
+          {
+            "w": "Kosten",
+            "f": [
+              "Kosten"
+            ]
+          },
+          {
+            "w": "Stadt",
+            "f": [
+              "Stadt"
+            ]
+          },
+          {
+            "w": "alt",
+            "f": [
+              "alte"
+            ]
+          },
+          {
+            "w": "Theater",
+            "f": [
+              "Theater"
+            ]
+          },
+          {
+            "w": "renovieren",
+            "f": [
+              "renovieren"
+            ]
+          },
+          {
+            "w": "lassen",
+            "f": [
+              "lassen"
+            ]
+          }
+        ]
+      },
+      "reason": "整修委託的情境通常說費用，原譯再以高昂的成本和還是疊接較不順",
+      "sub": "fluency"
+    },
+    {
+      "word": "Rundfahrt",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Rundfahrt dauert zwei Stunden.",
+        "zh": "這趟遊覽行程要兩小時。",
+        "m": 2,
+        "form": [
+          "Rundfahrt"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "dauern",
+            "f": [
+              "dauert"
+            ]
+          },
+          {
+            "w": "Stunde",
+            "f": [
+              "Stunden"
+            ]
+          }
+        ]
+      },
+      "reason": "繞行遊覽是按德文構詞硬湊的動作名詞",
+      "sub": "fluency"
+    },
+    {
+      "word": "Saal",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Der Saal ist voll.",
+        "zh": "會堂裡坐滿了人。",
+        "m": 1,
+        "form": [
+          "Saal"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "voll",
+            "f": [
+              "voll"
+            ]
+          }
+        ]
+      },
+      "reason": "Saal 在這裡指可供集會的廳堂，客滿多用在營業場所",
+      "sub": "fluency"
+    },
+    {
+      "word": "Saison",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Spargel hat im Frühling Saison.",
+        "zh": "春天是蘆筍的產季。",
+        "m": 1,
+        "form": [
+          "Saison"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Spargel",
+            "f": [
+              "Spargel"
+            ]
+          },
+          {
+            "w": "haben",
+            "f": [
+              "hat"
+            ]
+          },
+          {
+            "w": "Frühling",
+            "f": [
+              "Frühling"
+            ]
+          }
+        ]
+      },
+      "reason": "蘆筍的季節在春天是逐字翻譯，食品上市時期通常說產季",
+      "sub": "fluency"
+    },
+    {
+      "word": "Saison",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Erdbeeren schmecken am besten, wenn sie gerade Saison haben.",
+        "zh": "草莓當令時最好吃。",
+        "m": 1,
+        "form": [
+          "Saison"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Erdbeere",
+            "f": [
+              "Erdbeeren"
+            ]
+          },
+          {
+            "w": "schmecken",
+            "f": [
+              "schmecken"
+            ]
+          },
+          {
+            "w": "gut",
+            "f": [
+              "besten"
+            ]
+          },
+          {
+            "w": "gerade",
+            "f": [
+              "gerade"
+            ]
+          },
+          {
+            "w": "haben",
+            "f": [
+              "haben"
+            ]
+          }
+        ]
+      },
+      "reason": "當令已含季節的意思，原譯再加季節的時候過於重複",
+      "sub": "fluency"
+    },
+    {
+      "word": "Salon",
+      "path": "senses[0].examples[3]",
+      "type": "m_wrong",
+      "severity": "high",
+      "fix": {
+        "de": "Im Salon der Schriftstellerin lesen die Gäste eigene Texte vor und diskutieren über neue Bücher.",
+        "zh": "在那位作家舉辦的沙龍裡，來賓朗讀自己的作品，也討論新書。",
+        "m": 1,
+        "form": [
+          "Salon"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Schriftstellerin",
+            "f": [
+              "Schriftstellerin"
+            ]
+          },
+          {
+            "w": "vorlesen",
+            "f": [
+              "lesen",
+              "vor"
+            ]
+          },
+          {
+            "w": "Gast",
+            "f": [
+              "Gäste"
+            ]
+          },
+          {
+            "w": "eigen",
+            "f": [
+              "eigene"
+            ]
+          },
+          {
+            "w": "Text",
+            "f": [
+              "Texte"
+            ]
+          },
+          {
+            "w": "diskutieren",
+            "f": [
+              "diskutieren"
+            ]
+          },
+          {
+            "w": "neu",
+            "f": [
+              "neue"
+            ]
+          },
+          {
+            "w": "Buch",
+            "f": [
+              "Bücher"
+            ]
+          }
+        ]
+      },
+      "reason": "原句指城堡裡掛畫的會客廳，改成文人聚會，對應沙龍義"
+    },
+    {
+      "word": "Sänger",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Wegen einer starken Erkältung musste der Sänger das Konzert am Samstag leider absagen.",
+        "zh": "很可惜，那位歌手因為重感冒，不得不取消星期六的演唱會。",
+        "m": 1,
+        "form": [
+          "Sänger"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "stark",
+            "f": [
+              "starken"
+            ]
+          },
+          {
+            "w": "Erkältung",
+            "f": [
+              "Erkältung"
+            ]
+          },
+          {
+            "w": "müssen",
+            "f": [
+              "musste"
+            ]
+          },
+          {
+            "w": "Konzert",
+            "f": [
+              "Konzert"
+            ]
+          },
+          {
+            "w": "Samstag",
+            "f": [
+              "Samstag"
+            ]
+          },
+          {
+            "w": "leider",
+            "f": [
+              "leider"
+            ]
+          },
+          {
+            "w": "absagen",
+            "f": [
+              "absagen"
+            ]
+          }
+        ]
+      },
+      "reason": "leider 評價演唱會取消一事，原譯像是由未表態的歌手表示遺憾",
+      "sub": "meaning"
+    },
+    {
+      "word": "Schaden",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Versicherung bezahlt zum Glück den Schaden an unserem Auto.",
+        "zh": "幸好保險公司會賠償我們的車損。",
+        "m": 2,
+        "form": [
+          "Schaden"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Versicherung",
+            "f": [
+              "Versicherung"
+            ]
+          },
+          {
+            "w": "bezahlen",
+            "f": [
+              "bezahlt"
+            ]
+          },
+          {
+            "w": "Glück",
+            "f": [
+              "Glück"
+            ]
+          },
+          {
+            "w": "Auto",
+            "f": [
+              "Auto"
+            ]
+          }
+        ]
+      },
+      "reason": "賠償車子的損失是生硬的名詞修飾，車損可指明是車輛受損",
+      "sub": "fluency"
+    },
+    {
+      "word": "schalten",
+      "path": "senses[0].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Bergauf musst du früher schalten.",
+        "zh": "上坡時，你得早一點換檔。",
+        "m": 3,
+        "form": [
+          "schalten"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "bergauf",
+            "f": [
+              "Bergauf"
+            ]
+          },
+          {
+            "w": "müssen",
+            "f": [
+              "musst"
+            ]
+          },
+          {
+            "w": "früh",
+            "f": [
+              "früher"
+            ]
+          }
+        ]
+      },
+      "reason": "原句缺少駕駛情境，單獨顯示時 schalten 容易被理解成切換電器"
+    },
+    {
+      "word": "schalten",
+      "path": "senses[0].examples[3]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "In der ersten Fahrstunde hatte ich große Probleme, beim Anfahren richtig zu schalten.",
+        "zh": "第一堂駕訓課時，我起步時很難正確換檔。",
+        "m": 3,
+        "form": [
+          "schalten"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "erst",
+            "f": [
+              "ersten"
+            ]
+          },
+          {
+            "w": "Fahrstunde",
+            "f": [
+              "Fahrstunde"
+            ]
+          },
+          {
+            "w": "haben",
+            "f": [
+              "hatte"
+            ]
+          },
+          {
+            "w": "groß",
+            "f": [
+              "große"
+            ]
+          },
+          {
+            "w": "Problem",
+            "f": [
+              "Probleme"
+            ]
+          },
+          {
+            "w": "Anfahren",
+            "f": [
+              "Anfahren"
+            ]
+          },
+          {
+            "w": "richtig",
+            "f": [
+              "richtig"
+            ]
+          }
+        ]
+      },
+      "reason": "漏列限定 Fahrstunde 的序數 ersten"
+    },
+    {
+      "word": "schief",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Das alte Haus am Ende der Straße hat ein schiefes Dach und kleine Fenster.",
+        "zh": "街尾那棟老房子的屋頂歪斜，窗戶很小。",
+        "m": 2,
+        "form": [
+          "schiefes"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "alt",
+            "f": [
+              "alte"
+            ]
+          },
+          {
+            "w": "Haus",
+            "f": [
+              "Haus"
+            ]
+          },
+          {
+            "w": "Ende",
+            "f": [
+              "Ende"
+            ]
+          },
+          {
+            "w": "Straße",
+            "f": [
+              "Straße"
+            ]
+          },
+          {
+            "w": "haben",
+            "f": [
+              "hat"
+            ]
+          },
+          {
+            "w": "Dach",
+            "f": [
+              "Dach"
+            ]
+          },
+          {
+            "w": "klein",
+            "f": [
+              "kleine"
+            ]
+          },
+          {
+            "w": "Fenster",
+            "f": [
+              "Fenster"
+            ]
+          }
+        ]
+      },
+      "reason": "schief 說的是屋頂不正，原譯像在說正常設計的斜屋頂",
+      "sub": "meaning"
+    }
+  ]
+}
