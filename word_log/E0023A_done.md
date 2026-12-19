@@ -1,0 +1,11 @@
+ROUND: E0023
+STAGE: A
+AGENT: claude
+ATTEMPT: 1
+BATCH: formal-A2
+OUTPUT: word/E0023A.json
+GATE-A: PASS
+MODEL: claude-opus-5-5
+REPORTED_AT: 2026-12-19T16:08:31+08:00
+---
+97 字 105 義項 420 句全部完成，自檢 ERROR 0、WARN 0。
