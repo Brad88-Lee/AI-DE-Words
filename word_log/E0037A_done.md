@@ -1,0 +1,11 @@
+ROUND: E0037
+STAGE: A
+AGENT: claude
+ATTEMPT: 1
+BATCH: formal-B1
+OUTPUT: word/E0037A.json
+GATE-A: PASS
+MODEL: claude-opus-5-5
+REPORTED_AT: 2026-12-20T02:42:28+08:00
+---
+100 字 464 句全部完成（B1：短 116、中 232、長 116），自檢 ERROR 0、WARN 0。
