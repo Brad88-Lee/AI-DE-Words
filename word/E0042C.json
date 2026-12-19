@@ -1,0 +1,1193 @@
+{
+ "p_check_id": "b8934a0b57356f84",
+ "decisions": [
+  {
+   "word": "unterscheiden",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯通順正確，只是換說法"
+  },
+  {
+   "word": "unterschiedlich",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯正確；B 的「很少說」改成頻率，意思不對"
+  },
+  {
+   "word": "unterstreichen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "劃底線是常見說法"
+  },
+  {
+   "word": "Unterstützung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯正確，B 少了 praktische"
+  },
+  {
+   "word": "Urkunde",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "改用 extra：Termin 的譯法要改，但 Urkunde 要保留「證書」"
+  },
+  {
+   "word": "Verabredung",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "schon wieder einfach vergessen 是自然的口語"
+  },
+  {
+   "word": "verantwortlich",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「乾淨地交還」生硬，改後清楚"
+  },
+  {
+   "word": "Verbindung",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯可懂；收訊看不出通話這個意思"
+  },
+  {
+   "word": "Verbot",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯保留禁令這個詞義，B 改後看不出"
+  },
+  {
+   "word": "verbrennen",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：熱騰騰不用來形容鍋子"
+  },
+  {
+   "word": "verbrennen",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "改用 extra：原譯生硬；B 的「不小心」原文沒有，改用不幸保留 leider"
+  },
+  {
+   "word": "Verdacht",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯是名詞片語直譯"
+  },
+  {
+   "word": "Verdacht",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯可用，只是用詞偏好"
+  },
+  {
+   "word": "verdächtig",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯清楚，B 較冗長"
+  },
+  {
+   "word": "vergeblich",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯保留 versucht，B 漏譯"
+  },
+  {
+   "word": "Vergnügen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯正確；B 看不出樂趣的名詞義"
+  },
+  {
+   "word": "vergnügen",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Volksfest 不是園遊會"
+  },
+  {
+   "word": "verhaften",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「直接在車站」易誤讀"
+  },
+  {
+   "word": "Verkehrszeichen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯自然"
+  },
+  {
+   "word": "verlangen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "改用 extra：「一個小修理」不自然；保留索價這個意思"
+  },
+  {
+   "word": "verlangen",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "改用 extra：in der Rezeption 應為 an der Rezeption；保留慣用的被動 am Telefon verlangt"
+  },
+  {
+   "word": "verlangen",
+   "path": "senses[1].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句自然；B 中文漏了身體"
+  },
+  {
+   "word": "verlangen",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "改用 extra：「清涼地游個泳」生硬；保留渴望這個意思"
+  },
+  {
+   "word": "verlassen",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯可用，只是換說法"
+  },
+  {
+   "word": "verlaufen",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "到底、對了兩種都說得通"
+  },
+  {
+   "word": "Verlierer",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：gratulieren fair 不自然，改句正確"
+  },
+  {
+   "word": "Verlust",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Verlust machen 是虧損"
+  },
+  {
+   "word": "Verlust",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "身分證是 Ausweis 常見譯法"
+  },
+  {
+   "word": "vermeiden",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯自然"
+  },
+  {
+   "word": "Vermietung",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯忠實"
+  },
+  {
+   "word": "Vermittlung",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯可用；B 增譯租屋物件"
+  },
+  {
+   "word": "verpacken",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：kaputtgehen 是可分動詞"
+  },
+  {
+   "word": "verpacken",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：so entsteht 較自然"
+  },
+  {
+   "word": "verpflegen",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯可用，只是換說法"
+  },
+  {
+   "word": "verraten",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯自然"
+  },
+  {
+   "word": "versäumen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的「缺課」對不到 m=2 耽誤"
+  },
+  {
+   "word": "versäumen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯語序生硬"
+  },
+  {
+   "word": "verschreiben",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "藥片在台灣通用"
+  },
+  {
+   "word": "verschreiben",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "改用 extra：Termine verschreiben 不自然，改 Sitzungen；mir 放在 der Arzt 前較自然，中文跟著改主語"
+  },
+  {
+   "word": "verschreiben",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：次數位置不自然"
+  },
+  {
+   "word": "verschreiben",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "改用 extra：原譯重複；B 漏了 leider，保留可惜"
+  },
+  {
+   "word": "verschwinden",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的「離開」看不出 zh 的消失"
+  },
+  {
+   "word": "versichern",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "改用 extra：德文自然不必改；只改生硬的中文，m 改為投保"
+  },
+  {
+   "word": "Versichertenkarte",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：zu Beginn jedes Quartals 較自然"
+  },
+  {
+   "word": "Versichertenkarte",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：自費支付重複"
+  },
+  {
+   "word": "versprechen",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "改用 extra：口誤較準確，但這是 zh 第 2 個意思，m 要改成 2"
+  },
+  {
+   "word": "Verständnis",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯可用"
+  },
+  {
+   "word": "Verständnis",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯可用"
+  },
+  {
+   "word": "Versuch",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：名詞構造直譯"
+  },
+  {
+   "word": "Vertrauen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的「信心」看不出信任"
+  },
+  {
+   "word": "verursachen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯可用"
+  },
+  {
+   "word": "verursachen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 看不出 m=2 引起"
+  },
+  {
+   "word": "verurteilen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：緩刑譯法易誤解"
+  },
+  {
+   "word": "verurteilen",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的批判偏離 zh 的譴責"
+  },
+  {
+   "word": "Verwaltung",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：名詞堆疊"
+  },
+  {
+   "word": "Verwaltung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯少銜接"
+  },
+  {
+   "word": "verwandt",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "改用 extra：原譯直譯生硬；B 的譯法看不出「相近」"
+  },
+  {
+   "word": "verzeihen",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯清楚"
+  },
+  {
+   "word": "verzeihen",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句是自然口語；B 中文看不出原諒"
+  },
+  {
+   "word": "Verzeihung",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：flüstern leise 重複，改句自然"
+  },
+  {
+   "word": "verzichten",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯可用，B 冗長"
+  },
+  {
+   "word": "virtuell",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 看不出虛擬的"
+  },
+  {
+   "word": "virtuell",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：補明特殊眼鏡"
+  },
+  {
+   "word": "virtuell",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 看不出虛擬的"
+  },
+  {
+   "word": "Virus",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "改用 extra：原譯像人會感染；B 的「中毒」看不出病毒"
+  },
+  {
+   "word": "Vitamin",
+   "path": "senses[0].examples[3]",
+   "type": "de_grammar",
+   "action": "apply",
+   "reason": "同意：auf hoher Temperatur 不對"
+  },
+  {
+   "word": "vor allem",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "改用 extra：原譯把人當評價對象；保留「最重要的是」對應 m=2"
+  },
+  {
+   "word": "voraus",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "預先感謝是常見書信用語"
+  },
+  {
+   "word": "voraus",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句可讀成提前三個月"
+  },
+  {
+   "word": "Voraussetzung",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：補上職位，可單獨理解"
+  },
+  {
+   "word": "Voraussetzung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：修飾堆疊"
+  },
+  {
+   "word": "vordere",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：前門較清楚"
+  },
+  {
+   "word": "vorkommen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 看不出 zh 的發生"
+  },
+  {
+   "word": "vorkommen",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯可用"
+  },
+  {
+   "word": "vorkommen",
+   "path": "senses[2].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 增譯「永遠也等不到」"
+  },
+  {
+   "word": "Vorstellungsgespräch",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：面試用場"
+  },
+  {
+   "word": "Vorteil",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯符合 m=2 好處"
+  },
+  {
+   "word": "Vorwurf",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：sich Vorwürfe machen 是自責"
+  },
+  {
+   "word": "Vorwurf",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：名詞加子句直譯"
+  },
+  {
+   "word": "Wahl",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的譯文「拿下明顯多數的選票」生硬，原譯可用"
+  },
+  {
+   "word": "während",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：我們重複"
+  },
+  {
+   "word": "während",
+   "path": "senses[1].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：lieber Tee trinke 較自然"
+  },
+  {
+   "word": "Ware",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "改用 extra：同意改德文；中文保留「商品」對應 Ware"
+  },
+  {
+   "word": "Ware",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的農產品看不出商品"
+  },
+  {
+   "word": "warnen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的提醒看不出警告"
+  },
+  {
+   "word": "weder … noch",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯可用，只是換說法"
+  }
+ ],
+ "extra": [
+  {
+   "word": "Urkunde",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Bitte bringen Sie zum Termin beim Standesamt alle wichtigen Urkunden im Original mit.",
+    "zh": "您依約到戶政事務所辦事時，請帶齊所有重要證書的正本。",
+    "m": 1,
+    "form": [
+     "Urkunden"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "mitbringen",
+      "f": [
+       "bringen",
+       "mit"
+      ]
+     },
+     {
+      "w": "Termin",
+      "f": [
+       "Termin"
+      ]
+     },
+     {
+      "w": "Standesamt",
+      "f": [
+       "Standesamt"
+      ]
+     },
+     {
+      "w": "wichtig",
+      "f": [
+       "wichtigen"
+      ]
+     },
+     {
+      "w": "Original",
+      "f": [
+       "Original"
+      ]
+     }
+    ]
+   },
+   "reason": "Termin 的譯法要改，但 Urkunde 要保留「證書」"
+  },
+  {
+   "word": "verbrennen",
+   "path": "senses[1].examples[2]",
+   "value": {
+    "de": "Beim Grillen hat sich Ben leider ziemlich schlimm verbrannt.",
+    "zh": "班恩烤肉時不幸受了相當嚴重的燒傷。",
+    "m": 2,
+    "form": [
+     "verbrannt"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Grillen",
+      "f": [
+       "Grillen"
+      ]
+     },
+     {
+      "w": "leider",
+      "f": [
+       "leider"
+      ]
+     },
+     {
+      "w": "ziemlich",
+      "f": [
+       "ziemlich"
+      ]
+     },
+     {
+      "w": "schlimm",
+      "f": [
+       "schlimm"
+      ]
+     }
+    ]
+   },
+   "reason": "原譯生硬；B 的「不小心」原文沒有，改用不幸保留 leider"
+  },
+  {
+   "word": "verlangen",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Für eine kleine Reparatur hat der Mechaniker achtzig Euro verlangt.",
+    "zh": "修一點小問題，技師就索價八十歐元。",
+    "m": 2,
+    "form": [
+     "verlangt"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "klein",
+      "f": [
+       "kleine"
+      ]
+     },
+     {
+      "w": "Reparatur",
+      "f": [
+       "Reparatur"
+      ]
+     },
+     {
+      "w": "Mechaniker",
+      "f": [
+       "Mechaniker"
+      ]
+     },
+     {
+      "w": "Euro",
+      "f": [
+       "Euro"
+      ]
+     }
+    ]
+   },
+   "reason": "「一個小修理」不自然；保留索價這個意思"
+  },
+  {
+   "word": "verlangen",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Frau Schulz, Sie werden an der Rezeption am Telefon verlangt.",
+    "zh": "舒爾茨女士，櫃台有人打電話找您。",
+    "m": 3,
+    "form": [
+     "verlangt"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Frau",
+      "f": [
+       "Frau"
+      ]
+     },
+     {
+      "w": "Rezeption",
+      "f": [
+       "Rezeption"
+      ]
+     },
+     {
+      "w": "Telefon",
+      "f": [
+       "Telefon"
+      ]
+     }
+    ]
+   },
+   "reason": "in der Rezeption 應為 an der Rezeption；保留慣用的被動 am Telefon verlangt"
+  },
+  {
+   "word": "verlangen",
+   "path": "senses[1].examples[3]",
+   "value": {
+    "de": "Nach zwei Wochen in der Wüste verlangten die Reisenden nach einem kühlen Bad im See.",
+    "zh": "在沙漠裡待了兩個星期後，旅客們渴望泡進湖裡涼快一下。",
+    "m": 1,
+    "form": [
+     "verlangten"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Woche",
+      "f": [
+       "Wochen"
+      ]
+     },
+     {
+      "w": "Wüste",
+      "f": [
+       "Wüste"
+      ]
+     },
+     {
+      "w": "Reisende",
+      "f": [
+       "Reisenden"
+      ]
+     },
+     {
+      "w": "kühl",
+      "f": [
+       "kühlen"
+      ]
+     },
+     {
+      "w": "Bad",
+      "f": [
+       "Bad"
+      ]
+     },
+     {
+      "w": "See",
+      "f": [
+       "See"
+      ]
+     }
+    ]
+   },
+   "reason": "「清涼地游個泳」生硬；保留渴望這個意思"
+  },
+  {
+   "word": "verschreiben",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Gegen meine starken Rückenschmerzen hat mir der Arzt zehn Sitzungen bei einer Physiotherapeutin verschrieben.",
+    "zh": "因為背痛得很厲害，醫生給我開了十次物理治療的處方。",
+    "m": 1,
+    "form": [
+     "verschrieben"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "stark",
+      "f": [
+       "starken"
+      ]
+     },
+     {
+      "w": "Rückenschmerzen",
+      "f": [
+       "Rückenschmerzen"
+      ]
+     },
+     {
+      "w": "Arzt",
+      "f": [
+       "Arzt"
+      ]
+     },
+     {
+      "w": "Sitzung",
+      "f": [
+       "Sitzungen"
+      ]
+     },
+     {
+      "w": "Physiotherapeutin",
+      "f": [
+       "Physiotherapeutin"
+      ]
+     }
+    ]
+   },
+   "reason": "Termine verschreiben 不自然，改 Sitzungen；mir 放在 der Arzt 前較自然，中文跟著改主語"
+  },
+  {
+   "word": "verschreiben",
+   "path": "senses[1].examples[3]",
+   "value": {
+    "de": "Auf der Einladung hatte sich Anna leider verschrieben, deshalb stand dort das falsche Datum.",
+    "zh": "可惜安娜在邀請函上寫錯了字，所以日期不對。",
+    "m": 1,
+    "form": [
+     "verschrieben"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Einladung",
+      "f": [
+       "Einladung"
+      ]
+     },
+     {
+      "w": "leider",
+      "f": [
+       "leider"
+      ]
+     },
+     {
+      "w": "deshalb",
+      "f": [
+       "deshalb"
+      ]
+     },
+     {
+      "w": "stehen",
+      "f": [
+       "stand"
+      ]
+     },
+     {
+      "w": "dort",
+      "f": [
+       "dort"
+      ]
+     },
+     {
+      "w": "falsch",
+      "f": [
+       "falsche"
+      ]
+     },
+     {
+      "w": "Datum",
+      "f": [
+       "Datum"
+      ]
+     }
+    ]
+   },
+   "reason": "原譯重複；B 漏了 leider，保留可惜"
+  },
+  {
+   "word": "versichern",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Bei welcher Versicherung lässt du dein neues Auto versichern?",
+    "zh": "你的新車要向哪家保險公司投保？",
+    "m": 1,
+    "form": [
+     "versichern"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Versicherung",
+      "f": [
+       "Versicherung"
+      ]
+     },
+     {
+      "w": "lassen",
+      "f": [
+       "lässt"
+      ]
+     },
+     {
+      "w": "neu",
+      "f": [
+       "neues"
+      ]
+     },
+     {
+      "w": "Auto",
+      "f": [
+       "Auto"
+      ]
+     }
+    ]
+   },
+   "reason": "德文自然不必改；只改生硬的中文，m 改為投保"
+  },
+  {
+   "word": "versprechen",
+   "path": "senses[1].examples[1]",
+   "value": {
+    "de": "Der Moderator hat sich in der Sendung mehrmals versprochen.",
+    "zh": "主持人在節目中有好幾次口誤。",
+    "m": 2,
+    "form": [
+     "versprochen"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Moderator",
+      "f": [
+       "Moderator"
+      ]
+     },
+     {
+      "w": "Sendung",
+      "f": [
+       "Sendung"
+      ]
+     },
+     {
+      "w": "mehrmals",
+      "f": [
+       "mehrmals"
+      ]
+     }
+    ]
+   },
+   "reason": "口誤較準確，但這是 zh 第 2 個意思，m 要改成 2"
+  },
+  {
+   "word": "verwandt",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Deutsch und Niederländisch gehören zu den Sprachen, die eng verwandt sind.",
+    "zh": "德語和荷蘭語是非常相近的語言。",
+    "m": 2,
+    "form": [
+     "verwandt"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Deutsch",
+      "f": [
+       "Deutsch"
+      ]
+     },
+     {
+      "w": "Niederländisch",
+      "f": [
+       "Niederländisch"
+      ]
+     },
+     {
+      "w": "gehören",
+      "f": [
+       "gehören"
+      ]
+     },
+     {
+      "w": "Sprache",
+      "f": [
+       "Sprachen"
+      ]
+     },
+     {
+      "w": "eng",
+      "f": [
+       "eng"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "sind"
+      ]
+     }
+    ]
+   },
+   "reason": "原譯直譯生硬；B 的譯法看不出「相近」"
+  },
+  {
+   "word": "Virus",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Klick nicht auf den Link, sonst holst du dir einen Virus!",
+    "zh": "別點那個連結，不然會中病毒！",
+    "m": 1,
+    "form": [
+     "Virus"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "klicken",
+      "f": [
+       "Klick"
+      ]
+     },
+     {
+      "w": "Link",
+      "f": [
+       "Link"
+      ]
+     },
+     {
+      "w": "sonst",
+      "f": [
+       "sonst"
+      ]
+     },
+     {
+      "w": "holen",
+      "f": [
+       "holst"
+      ]
+     }
+    ]
+   },
+   "reason": "原譯像人會感染；B 的「中毒」看不出病毒"
+  },
+  {
+   "word": "vor allem",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Für die Prüfung nächste Woche musst du vor allem die unregelmäßigen Verben wiederholen.",
+    "zh": "準備下週的考試，最重要的是複習不規則動詞。",
+    "m": 2,
+    "form": [
+     "vor",
+     "allem"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Prüfung",
+      "f": [
+       "Prüfung"
+      ]
+     },
+     {
+      "w": "nächst",
+      "f": [
+       "nächste"
+      ]
+     },
+     {
+      "w": "Woche",
+      "f": [
+       "Woche"
+      ]
+     },
+     {
+      "w": "müssen",
+      "f": [
+       "musst"
+      ]
+     },
+     {
+      "w": "unregelmäßig",
+      "f": [
+       "unregelmäßigen"
+      ]
+     },
+     {
+      "w": "Verb",
+      "f": [
+       "Verben"
+      ]
+     },
+     {
+      "w": "wiederholen",
+      "f": [
+       "wiederholen"
+      ]
+     }
+    ]
+   },
+   "reason": "原譯把人當評價對象；保留「最重要的是」對應 m=2"
+  },
+  {
+   "word": "Ware",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Ware aus dem Sonderangebot kann man bei uns leider nicht umtauschen.",
+    "zh": "不好意思，本店的特價商品無法換貨。",
+    "m": 1,
+    "form": [
+     "Ware"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Sonderangebot",
+      "f": [
+       "Sonderangebot"
+      ]
+     },
+     {
+      "w": "können",
+      "f": [
+       "kann"
+      ]
+     },
+     {
+      "w": "leider",
+      "f": [
+       "leider"
+      ]
+     },
+     {
+      "w": "umtauschen",
+      "f": [
+       "umtauschen"
+      ]
+     }
+    ]
+   },
+   "reason": "同意改德文；中文保留「商品」對應 Ware"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": []
+}
