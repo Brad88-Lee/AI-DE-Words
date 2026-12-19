@@ -1,0 +1,1209 @@
+{
+ "p_check_id": "576358efa12a1a57",
+ "decisions": [
+  {
+   "word": "Strafzettel",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：罰單本身沒有售價，teuer 在此指需要繳的罰金很高"
+  },
+  {
+   "word": "Streit",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "圍籬糾紛的改譯把糾紛改成爭執，偏向第1個意思；另以 extra 保留糾紛"
+  },
+  {
+   "word": "Strom",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Strom teurer werden 指電價上升，直接說電變貴不符合台灣日常表達"
+  },
+  {
+   "word": "Studierende",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修譯把就讀者改成學生，認不出第2個意思；另以 extra 修順中文"
+  },
+  {
+   "word": "Stufe",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯的教堂只能走在語法上把教堂放成走路的主語"
+  },
+  {
+   "word": "stumm",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯把沉默不語地直接套在坐的動作前面，拆開便能保留沉默的持續時間"
+  },
+  {
+   "word": "stumm",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：noch 讓人以為電影之後會有聲音，改成描述影片聲音狀態"
+  },
+  {
+   "word": "stürzen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：樹枝由風吹落宜用掉落或砸下，摔落在中文通常描寫人或物被摔"
+  },
+  {
+   "word": "süchtig",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：ersten 是修飾 Folge 的序數，依規則須列入"
+  },
+  {
+   "word": "Suchtmittel",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯把速度與造成依賴的特性擠在很長的名詞修飾中"
+  },
+  {
+   "word": "Summe",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯正確，總額是這句的義項，改成整筆房租反而看不出總額"
+  },
+  {
+   "word": "System",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "修句 System der Schulbildung 生硬；另以 extra 改用 wechseln auf weiterführende Schulen"
+  },
+  {
+   "word": "Tal",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：走下山谷容易被誤讀成從山谷往下走，ins Tal 指向山谷內"
+  },
+  {
+   "word": "Tanz",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Musik und Tanz 在此描述餐後活動，原譯把抽象的音樂和舞蹈當成持續的主體"
+  },
+  {
+   "word": "Tanz",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Schulfest 指學校的節慶活動，不一定是在慶祝建校周年"
+  },
+  {
+   "word": "Tastatur",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：anders 缺少比較基準，改句明示要比較的是另一種鍵盤上的位置"
+  },
+  {
+   "word": "Tat",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：等行動的施事不明，原文是在等市長履行承諾"
+  },
+  {
+   "word": "tatsächlich",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：用改編與實際經過的對照示範 tatsächlich，避免在慣用 wahre Geschichte 的搭配硬套目標詞"
+  },
+  {
+   "word": "technisch",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修譯改成對修理很有天分，失去 technisch 技術的意思；原譯正確"
+  },
+  {
+   "word": "Tempo",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "限速三十是台灣常見的說法，原譯正確"
+  },
+  {
+   "word": "Tempo",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修譯的騎士在台灣多指機車騎士，且去掉了速度；原譯正確"
+  },
+  {
+   "word": "Tempo",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修譯漏了 Unsere 的我們的；另以 extra 修順並保留"
+  },
+  {
+   "word": "theoretisch",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修譯的筆試去掉了理論，認不出目標詞 theoretisch；原譯正確"
+  },
+  {
+   "word": "theoretisch",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 Semester 的序數 ersten"
+  },
+  {
+   "word": "Tierpark",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：zufällig 在問句中用來緩和口氣，你剛好知道嗎照字面翻譯不自然"
+  },
+  {
+   "word": "Tierpark",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：für Familien 表示方便家庭使用，家庭咖啡廳可能誤讀為家庭經營"
+  },
+  {
+   "word": "Tod",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：到死亡的一生是按德文詞序翻譯，容易把死亡當人生成果"
+  },
+  {
+   "word": "tolerant",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯把分租公寓當成居住類型，未清楚交代容忍的是同住的室友"
+  },
+  {
+   "word": "Tor",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：knapp 強調偏出得很少，原譯的驚險只表達情緒"
+  },
+  {
+   "word": "Tote",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：標準德語說人在墓園內用 auf dem Friedhof，中文原譯的我們的死者也不自然"
+  },
+  {
+   "word": "Tradition",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Weinbau 指釀酒用葡萄的栽培，原譯的葡萄酒釀造是後續製程"
+  },
+  {
+   "word": "traditionell",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯的有教堂、烤鵝和歌曲列出物件卻未呈現活動"
+  },
+  {
+   "word": "Tram",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Ersatzbus 在交通停駛時是代替原路線的接駁公車"
+  },
+  {
+   "word": "Transport",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：包含運送容易被讀成包含動作或服務，原文著重費用已計入價格"
+  },
+  {
+   "word": "Traum-",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "mein großer Traumberuf 是自然的德文，修句反而生硬；原譯正確"
+  },
+  {
+   "word": "treiben",
+   "path": "senses[1].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "Das Wasser treibt die Mühle 是道地的說法，不必改"
+  },
+  {
+   "word": "Trennung",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 Tag 的序數 ersten"
+  },
+  {
+   "word": "treten",
+   "path": "senses[0].examples[3]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：以非暴力的訓練場景呈現踢的意思"
+  },
+  {
+   "word": "treu",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修譯重複支持且去掉了忠實；另以 extra 保留忠實"
+  },
+  {
+   "word": "trocknen",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "修句與第3句同為用吹風機吹乾頭髮，情境重複；另以 extra 換成晾乾的情境"
+  },
+  {
+   "word": "trocknen",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：an der Luft 指自然晾乾，把在空氣中慢慢變乾直譯出來不自然"
+  },
+  {
+   "word": "Tropfen",
+   "path": "senses[0].examples[1]",
+   "type": "content",
+   "action": "skip",
+   "reason": "新句與第3句同為醫生開滴劑，情境重複；原德文沒有問題，另以 extra 只修中文"
+  },
+  {
+   "word": "Tropfen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：乾眼情境中的 Tropfen 在台灣通常稱眼藥水"
+  },
+  {
+   "word": "Tuch",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯把用途和三公尺這種藍色的布擠在一個過長的名詞結構"
+  },
+  {
+   "word": "über-",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：過度擁擠像講交通統計，total überfüllt 在這裡是乘客對擁擠程度的強烈感受"
+  },
+  {
+   "word": "über-",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "超準時配合後文已表達到得很早，且保留超…的義項；原譯正確"
+  },
+  {
+   "word": "überfahren",
+   "path": "senses[0].examples[1]",
+   "type": "content",
+   "action": "skip",
+   "reason": "玩具地墊的修句不自然；另以 extra 換成不傷及動物的倒車情境"
+  },
+  {
+   "word": "überholen",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 Mal 的序數 ersten"
+  },
+  {
+   "word": "übernehmen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修譯的接手是第1個意思，這句是第3個意思接收；另以 extra 修順"
+  },
+  {
+   "word": "übernehmen",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：nach der Rente 容易讀成發放退休金之後，改用 in Rente gehen 指退休"
+  },
+  {
+   "word": "überreden",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：überreden 是成功說服，原句讓它看起來像已說服卻仍持續進行的動作"
+  },
+  {
+   "word": "übertreiben",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：你現在太誇大必須再接受詞，中文可直接評價對方的說法"
+  },
+  {
+   "word": "Überweisung",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：轉帳已經到了直譯位移，銀行情境以入帳表達"
+  },
+  {
+   "word": "Überweisung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：auf ein Konto buchen 指將金額入帳，存入容易讀成另外辦理存款"
+  },
+  {
+   "word": "Überzeugung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：非常確信地談到搭配僵硬，改用有信心說明說話態度"
+  },
+  {
+   "word": "üblich",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：nicht vorgeschrieben 表示沒有強制規定，原譯的不是規定容易誤讀為沒有慣例"
+  },
+  {
+   "word": "übrigens",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：aus Wien 表明來自維也納，未交代她目前住在哪裡"
+  },
+  {
+   "word": "Übung",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：bis Montag 將星期一列為截止日"
+  },
+  {
+   "word": "um … zu",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：目的放在動作之前能避免原譯讀到最後才出現的為了從句"
+  },
+  {
+   "word": "umarmen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Enkelkind 不區分孫子的性別，原譯容易被理解成只抱了男孩"
+  },
+  {
+   "word": "umdrehen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：缺少停頓使轉身和一句話連讀"
+  },
+  {
+   "word": "umdrehen",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：zweimal 是動作發生兩次，沒有指定每次都轉一整圈"
+  },
+  {
+   "word": "umgehen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯用心地對待食物正確，且保留目標詞的對待；珍惜看不出對待"
+  },
+  {
+   "word": "umgekehrt",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修譯去掉了 umgekehrt 的反過來，認不出目標詞；另以 extra 修好"
+  },
+  {
+   "word": "Umleitung",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：bis Freitag 表示期限至星期五，原譯的星期五前容易排除當天"
+  },
+  {
+   "word": "umso",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句沒說考試之後發生了什麼令人開心的事，補出好成績來承接 umso"
+  },
+  {
+   "word": "Umtausch",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "Kassenbon vom Kauf 自然，修句沒有改善"
+  },
+  {
+   "word": "Umwelt",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：對環境很好是按德文搭配逐字翻譯"
+  },
+  {
+   "word": "unentschieden",
+   "path": "senses[1].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句兩次用 bei 且沒有說明要做的選擇，改句補出購衣語境中的決定"
+  },
+  {
+   "word": "Unglück",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修譯把災難改成事故，是第1個意思，這句是第2個；另以 extra 修好"
+  },
+  {
+   "word": "Unglück",
+   "path": "senses[1].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 Urlaubstag 的序數 ersten"
+  },
+  {
+   "word": "Uniform",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：在飯店工作穿的制服堆疊太多修飾"
+  },
+  {
+   "word": "unter-",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：地面之下是構詞直譯，台灣日常用語通常說地下"
+  },
+  {
+   "word": "unterbrechen",
+   "path": "senses[0].examples[2]",
+   "type": "de_grammar",
+   "action": "apply",
+   "reason": "同意：原文把是非問句用逗號接到陳述句後再以句號收尾，調整成完整的詢問"
+  },
+  {
+   "word": "unterbrechen",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：把 Im Zug 與 im Tunnel 整合成列車通過隧道的時間從句"
+  },
+  {
+   "word": "Unterhaltung",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：由樂團負責娛樂賓客是原文的逐字拼接"
+  },
+  {
+   "word": "Unterhaltung",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：聊了很久關於書的話題擠在同一述語後面，拆開主題與時間較自然"
+  },
+  {
+   "word": "unterlassen",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：es unterlassen, etwas zu tun 能清楚呈現刻意不做某事，原句搭配 den Anruf 生硬"
+  },
+  {
+   "word": "unterrichten",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯的每星期兩次教初學者烹飪課修飾太長"
+  }
+ ],
+ "extra": [
+  {
+   "word": "Streit",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Die beiden Nachbarn haben einen Anwalt genommen, weil ihr Streit um den Zaun nicht aufhört.",
+    "zh": "兩位鄰居的圍籬糾紛一直沒完沒了，於是請了律師。",
+    "m": 2,
+    "form": [
+     "Streit"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Nachbar",
+      "f": [
+       "Nachbarn"
+      ]
+     },
+     {
+      "w": "Anwalt",
+      "f": [
+       "Anwalt"
+      ]
+     },
+     {
+      "w": "nehmen",
+      "f": [
+       "genommen"
+      ]
+     },
+     {
+      "w": "Zaun",
+      "f": [
+       "Zaun"
+      ]
+     },
+     {
+      "w": "aufhören",
+      "f": [
+       "aufhört"
+      ]
+     }
+    ]
+   },
+   "reason": "中文改成主語在前、保留糾紛"
+  },
+  {
+   "word": "Studierende",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "An der Fernuniversität haben viele Studierende tagsüber einen Job und lernen erst spät am Abend.",
+    "zh": "遠距大學有不少就讀者白天上班，晚上很晚才開始念書。",
+    "m": 2,
+    "form": [
+     "Studierende"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Fernuniversität",
+      "f": [
+       "Fernuniversität"
+      ]
+     },
+     {
+      "w": "haben",
+      "f": [
+       "haben"
+      ]
+     },
+     {
+      "w": "viel",
+      "f": [
+       "viele"
+      ]
+     },
+     {
+      "w": "tagsüber",
+      "f": [
+       "tagsüber"
+      ]
+     },
+     {
+      "w": "Job",
+      "f": [
+       "Job"
+      ]
+     },
+     {
+      "w": "lernen",
+      "f": [
+       "lernen"
+      ]
+     },
+     {
+      "w": "erst",
+      "f": [
+       "erst"
+      ]
+     },
+     {
+      "w": "spät",
+      "f": [
+       "spät"
+      ]
+     },
+     {
+      "w": "Abend",
+      "f": [
+       "Abend"
+      ]
+     }
+    ]
+   },
+   "reason": "修順中文並保留就讀者"
+  },
+  {
+   "word": "System",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Im deutschen System wechseln die Kinder nach der Grundschule auf verschiedene weiterführende Schulen.",
+    "zh": "在德國的教育制度裡，孩子讀完小學後會升上不同類型的中學。",
+    "m": 2,
+    "form": [
+     "System"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "deutsch",
+      "f": [
+       "deutschen"
+      ]
+     },
+     {
+      "w": "wechseln",
+      "f": [
+       "wechseln"
+      ]
+     },
+     {
+      "w": "Kind",
+      "f": [
+       "Kinder"
+      ]
+     },
+     {
+      "w": "Grundschule",
+      "f": [
+       "Grundschule"
+      ]
+     },
+     {
+      "w": "verschieden",
+      "f": [
+       "verschiedene"
+      ]
+     },
+     {
+      "w": "weiterführend",
+      "f": [
+       "weiterführende"
+      ]
+     },
+     {
+      "w": "Schule",
+      "f": [
+       "Schulen"
+      ]
+     }
+    ]
+   },
+   "reason": "weitergehen auf 生硬，改用 wechseln auf weiterführende Schulen"
+  },
+  {
+   "word": "Tempo",
+   "path": "senses[1].examples[3]",
+   "value": {
+    "de": "Unsere Musiklehrerin erklärt, dass Komponisten das Tempo am Anfang oft mit italienischen Wörtern angeben.",
+    "zh": "我們的音樂老師說，作曲家常在樂曲開頭用義大利文術語標示速度。",
+    "m": 1,
+    "form": [
+     "Tempo"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Musiklehrerin",
+      "f": [
+       "Musiklehrerin"
+      ]
+     },
+     {
+      "w": "erklären",
+      "f": [
+       "erklärt"
+      ]
+     },
+     {
+      "w": "Komponist",
+      "f": [
+       "Komponisten"
+      ]
+     },
+     {
+      "w": "Anfang",
+      "f": [
+       "Anfang"
+      ]
+     },
+     {
+      "w": "oft",
+      "f": [
+       "oft"
+      ]
+     },
+     {
+      "w": "italienisch",
+      "f": [
+       "italienischen"
+      ]
+     },
+     {
+      "w": "Wort",
+      "f": [
+       "Wörtern"
+      ]
+     },
+     {
+      "w": "angeben",
+      "f": [
+       "angeben"
+      ]
+     }
+    ]
+   },
+   "reason": "用術語修順中文，保留我們的"
+  },
+  {
+   "word": "treu",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Bleibst du deinem Fußballverein auch treu, wenn er verliert?",
+    "zh": "就算你的足球俱樂部輸球，你也會一直忠實支持它嗎？",
+    "m": 1,
+    "form": [
+     "treu"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "bleiben",
+      "f": [
+       "Bleibst"
+      ]
+     },
+     {
+      "w": "Fußballverein",
+      "f": [
+       "Fußballverein"
+      ]
+     },
+     {
+      "w": "verlieren",
+      "f": [
+       "verliert"
+      ]
+     }
+    ]
+   },
+   "reason": "保持忠實生硬，改成忠實支持"
+  },
+  {
+   "word": "trocknen",
+   "path": "senses[0].examples[0]",
+   "value": {
+    "de": "Wir trocknen die Kräuter in der Küche.",
+    "zh": "我們在廚房把香草晾乾。",
+    "m": 1,
+    "form": [
+     "trocknen"
+    ],
+    "len": "短",
+    "lemmas": [
+     {
+      "w": "Kraut",
+      "f": [
+       "Kräuter"
+      ]
+     },
+     {
+      "w": "Küche",
+      "f": [
+       "Küche"
+      ]
+     }
+    ]
+   },
+   "reason": "原句吹乾是猜的且與第3句同為頭髮，改成晾乾香草"
+  },
+  {
+   "word": "Tropfen",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Nehmen Sie dreimal täglich zehn Tropfen in etwas Wasser.",
+    "zh": "請您一天三次，每次十滴，加在一點水裡服用。",
+    "m": 2,
+    "form": [
+     "Tropfen"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "nehmen",
+      "f": [
+       "Nehmen"
+      ]
+     },
+     {
+      "w": "dreimal",
+      "f": [
+       "dreimal"
+      ]
+     },
+     {
+      "w": "täglich",
+      "f": [
+       "täglich"
+      ]
+     },
+     {
+      "w": "Wasser",
+      "f": [
+       "Wasser"
+      ]
+     }
+    ]
+   },
+   "reason": "避免十滴滴劑的疊接"
+  },
+  {
+   "word": "überfahren",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Beim Rückwärtsfahren hat unser Nachbar aus Versehen meinen Fahrradhelm überfahren.",
+    "zh": "我們的鄰居倒車時，不小心輾過了我的腳踏車安全帽。",
+    "m": 1,
+    "form": [
+     "überfahren"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Rückwärtsfahren",
+      "f": [
+       "Rückwärtsfahren"
+      ]
+     },
+     {
+      "w": "Nachbar",
+      "f": [
+       "Nachbar"
+      ]
+     },
+     {
+      "w": "Versehen",
+      "f": [
+       "Versehen"
+      ]
+     },
+     {
+      "w": "Fahrradhelm",
+      "f": [
+       "Fahrradhelm"
+      ]
+     }
+    ]
+   },
+   "reason": "避免動物被輾的情境"
+  },
+  {
+   "word": "übernehmen",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Wir haben die Küche und einige Möbel vom Vormieter übernommen.",
+    "zh": "我們從前房客那裡接收了廚房設備和幾件家具。",
+    "m": 3,
+    "form": [
+     "übernommen"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Küche",
+      "f": [
+       "Küche"
+      ]
+     },
+     {
+      "w": "Möbel",
+      "f": [
+       "Möbel"
+      ]
+     },
+     {
+      "w": "Vormieter",
+      "f": [
+       "Vormieter"
+      ]
+     }
+    ]
+   },
+   "reason": "Küche 指廚房設備，保留接收的義項"
+  },
+  {
+   "word": "umgekehrt",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Ich helfe dir bei Mathe und umgekehrt hilfst du mir bei Englisch.",
+    "zh": "我幫你學數學，反過來你幫我學英文。",
+    "m": 1,
+    "form": [
+     "umgekehrt"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "helfen",
+      "f": [
+       "helfe"
+      ]
+     },
+     {
+      "w": "Mathe",
+      "f": [
+       "Mathe"
+      ]
+     },
+     {
+      "w": "helfen",
+      "f": [
+       "hilfst"
+      ]
+     },
+     {
+      "w": "Englisch",
+      "f": [
+       "Englisch"
+      ]
+     }
+    ]
+   },
+   "reason": "補出幫忙的事並保留反過來"
+  },
+  {
+   "word": "Unglück",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Nach dem großen Unglück mit dem Schiff haben viele Menschen Geld für die Familien gespendet.",
+    "zh": "那艘船發生重大災難後，許多人捐款給受難者的家屬。",
+    "m": 2,
+    "form": [
+     "Unglück"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "groß",
+      "f": [
+       "großen"
+      ]
+     },
+     {
+      "w": "Schiff",
+      "f": [
+       "Schiff"
+      ]
+     },
+     {
+      "w": "viel",
+      "f": [
+       "viele"
+      ]
+     },
+     {
+      "w": "Mensch",
+      "f": [
+       "Menschen"
+      ]
+     },
+     {
+      "w": "Geld",
+      "f": [
+       "Geld"
+      ]
+     },
+     {
+      "w": "Familie",
+      "f": [
+       "Familien"
+      ]
+     },
+     {
+      "w": "spenden",
+      "f": [
+       "gespendet"
+      ]
+     }
+    ]
+   },
+   "reason": "補出捐款對象並保留災難"
+  },
+  {
+   "word": "um … zu",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Meine Nachbarin fährt jeden Samstag auf den Markt, um frisches Gemüse direkt vom Bauern zu kaufen.",
+    "zh": "為了直接向農夫買新鮮蔬菜，我的女鄰居每個星期六都去市集。",
+    "m": 1,
+    "form": [
+     "um",
+     "zu"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Nachbarin",
+      "f": [
+       "Nachbarin"
+      ]
+     },
+     {
+      "w": "fahren",
+      "f": [
+       "fährt"
+      ]
+     },
+     {
+      "w": "Samstag",
+      "f": [
+       "Samstag"
+      ]
+     },
+     {
+      "w": "Markt",
+      "f": [
+       "Markt"
+      ]
+     },
+     {
+      "w": "frisch",
+      "f": [
+       "frisches"
+      ]
+     },
+     {
+      "w": "Gemüse",
+      "f": [
+       "Gemüse"
+      ]
+     },
+     {
+      "w": "direkt",
+      "f": [
+       "direkt"
+      ]
+     },
+     {
+      "w": "Bauer",
+      "f": [
+       "Bauern"
+      ]
+     },
+     {
+      "w": "kaufen",
+      "f": [
+       "kaufen"
+      ]
+     }
+    ]
+   },
+   "reason": "為了放在句尾不自然，目的移到前面"
+  },
+  {
+   "word": "unheimlich",
+   "path": "senses[1].examples[3]",
+   "value": {
+    "de": "Auf der Party waren unheimlich viele Leute, deshalb konnte man sich kaum unterhalten.",
+    "zh": "派對上的人多到了極點，所以幾乎沒辦法聊天。",
+    "m": 2,
+    "form": [
+     "unheimlich"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Party",
+      "f": [
+       "Party"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "waren"
+      ]
+     },
+     {
+      "w": "viel",
+      "f": [
+       "viele"
+      ]
+     },
+     {
+      "w": "Leute",
+      "f": [
+       "Leute"
+      ]
+     },
+     {
+      "w": "deshalb",
+      "f": [
+       "deshalb"
+      ]
+     },
+     {
+      "w": "können",
+      "f": [
+       "konnte"
+      ]
+     },
+     {
+      "w": "kaum",
+      "f": [
+       "kaum"
+      ]
+     },
+     {
+      "w": "unterhalten",
+      "f": [
+       "unterhalten"
+      ]
+     }
+    ]
+   },
+   "reason": "人極其多不通順"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": []
+}
