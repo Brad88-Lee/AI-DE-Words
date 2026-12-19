@@ -1,0 +1,3485 @@
+{
+  "round": "E0026",
+  "a_sha256": "ad5cb3c28769fb41688fd1abed4f0a93c3eba38733f019146775660030c88758",
+  "checked": 408,
+  "reviewed": [
+    [
+      "Hebamme",
+      0,
+      0
+    ],
+    [
+      "Hebamme",
+      0,
+      1
+    ],
+    [
+      "Hebamme",
+      0,
+      2
+    ],
+    [
+      "Hebamme",
+      0,
+      3
+    ],
+    [
+      "heimlich",
+      0,
+      0
+    ],
+    [
+      "heimlich",
+      0,
+      1
+    ],
+    [
+      "heimlich",
+      0,
+      2
+    ],
+    [
+      "heimlich",
+      0,
+      3
+    ],
+    [
+      "hellgrün",
+      0,
+      0
+    ],
+    [
+      "hellgrün",
+      0,
+      1
+    ],
+    [
+      "hellgrün",
+      0,
+      2
+    ],
+    [
+      "hellgrün",
+      0,
+      3
+    ],
+    [
+      "herausfinden",
+      0,
+      0
+    ],
+    [
+      "herausfinden",
+      0,
+      1
+    ],
+    [
+      "herausfinden",
+      0,
+      2
+    ],
+    [
+      "herausfinden",
+      0,
+      3
+    ],
+    [
+      "Hering",
+      0,
+      0
+    ],
+    [
+      "Hering",
+      0,
+      1
+    ],
+    [
+      "Hering",
+      0,
+      2
+    ],
+    [
+      "Hering",
+      0,
+      3
+    ],
+    [
+      "Hering",
+      1,
+      0
+    ],
+    [
+      "Hering",
+      1,
+      1
+    ],
+    [
+      "Hering",
+      1,
+      2
+    ],
+    [
+      "Hering",
+      1,
+      3
+    ],
+    [
+      "Herz",
+      0,
+      0
+    ],
+    [
+      "Herz",
+      0,
+      1
+    ],
+    [
+      "Herz",
+      0,
+      2
+    ],
+    [
+      "Herz",
+      0,
+      3
+    ],
+    [
+      "Herzinfarkt",
+      0,
+      0
+    ],
+    [
+      "Herzinfarkt",
+      0,
+      1
+    ],
+    [
+      "Herzinfarkt",
+      0,
+      2
+    ],
+    [
+      "Herzinfarkt",
+      0,
+      3
+    ],
+    [
+      "Herzkrankheit",
+      0,
+      0
+    ],
+    [
+      "Herzkrankheit",
+      0,
+      1
+    ],
+    [
+      "Herzkrankheit",
+      0,
+      2
+    ],
+    [
+      "Herzkrankheit",
+      0,
+      3
+    ],
+    [
+      "Herzog",
+      0,
+      0
+    ],
+    [
+      "Herzog",
+      0,
+      1
+    ],
+    [
+      "Herzog",
+      0,
+      2
+    ],
+    [
+      "Herzog",
+      0,
+      3
+    ],
+    [
+      "hineinpassen",
+      0,
+      0
+    ],
+    [
+      "hineinpassen",
+      0,
+      1
+    ],
+    [
+      "hineinpassen",
+      0,
+      2
+    ],
+    [
+      "hineinpassen",
+      0,
+      3
+    ],
+    [
+      "hinfallen",
+      0,
+      0
+    ],
+    [
+      "hinfallen",
+      0,
+      1
+    ],
+    [
+      "hinfallen",
+      0,
+      2
+    ],
+    [
+      "hinfallen",
+      0,
+      3
+    ],
+    [
+      "hingehen",
+      0,
+      0
+    ],
+    [
+      "hingehen",
+      0,
+      1
+    ],
+    [
+      "hingehen",
+      0,
+      2
+    ],
+    [
+      "hingehen",
+      0,
+      3
+    ],
+    [
+      "hinunter",
+      0,
+      0
+    ],
+    [
+      "hinunter",
+      0,
+      1
+    ],
+    [
+      "hinunter",
+      0,
+      2
+    ],
+    [
+      "hinunter",
+      0,
+      3
+    ],
+    [
+      "Hip-Hop-Fest",
+      0,
+      0
+    ],
+    [
+      "Hip-Hop-Fest",
+      0,
+      1
+    ],
+    [
+      "Hip-Hop-Fest",
+      0,
+      2
+    ],
+    [
+      "Hip-Hop-Fest",
+      0,
+      3
+    ],
+    [
+      "historisch",
+      0,
+      0
+    ],
+    [
+      "historisch",
+      0,
+      1
+    ],
+    [
+      "historisch",
+      0,
+      2
+    ],
+    [
+      "historisch",
+      0,
+      3
+    ],
+    [
+      "Hitzeperiode",
+      0,
+      0
+    ],
+    [
+      "Hitzeperiode",
+      0,
+      1
+    ],
+    [
+      "Hitzeperiode",
+      0,
+      2
+    ],
+    [
+      "Hitzeperiode",
+      0,
+      3
+    ],
+    [
+      "Hoch",
+      0,
+      0
+    ],
+    [
+      "Hoch",
+      0,
+      1
+    ],
+    [
+      "Hoch",
+      0,
+      2
+    ],
+    [
+      "Hoch",
+      0,
+      3
+    ],
+    [
+      "Hoch",
+      1,
+      0
+    ],
+    [
+      "Hoch",
+      1,
+      1
+    ],
+    [
+      "Hoch",
+      1,
+      2
+    ],
+    [
+      "Hoch",
+      1,
+      3
+    ],
+    [
+      "Hoch",
+      2,
+      0
+    ],
+    [
+      "Hoch",
+      2,
+      1
+    ],
+    [
+      "Hoch",
+      2,
+      2
+    ],
+    [
+      "Hoch",
+      2,
+      3
+    ],
+    [
+      "Hochdruckgebiet",
+      0,
+      0
+    ],
+    [
+      "Hochdruckgebiet",
+      0,
+      1
+    ],
+    [
+      "Hochdruckgebiet",
+      0,
+      2
+    ],
+    [
+      "Hochdruckgebiet",
+      0,
+      3
+    ],
+    [
+      "höchstens",
+      0,
+      0
+    ],
+    [
+      "höchstens",
+      0,
+      1
+    ],
+    [
+      "höchstens",
+      0,
+      2
+    ],
+    [
+      "höchstens",
+      0,
+      3
+    ],
+    [
+      "Hochzeitsfeier",
+      0,
+      0
+    ],
+    [
+      "Hochzeitsfeier",
+      0,
+      1
+    ],
+    [
+      "Hochzeitsfeier",
+      0,
+      2
+    ],
+    [
+      "Hochzeitsfeier",
+      0,
+      3
+    ],
+    [
+      "Hoffnung",
+      0,
+      0
+    ],
+    [
+      "Hoffnung",
+      0,
+      1
+    ],
+    [
+      "Hoffnung",
+      0,
+      2
+    ],
+    [
+      "Hoffnung",
+      0,
+      3
+    ],
+    [
+      "Höhepunkt",
+      0,
+      0
+    ],
+    [
+      "Höhepunkt",
+      0,
+      1
+    ],
+    [
+      "Höhepunkt",
+      0,
+      2
+    ],
+    [
+      "Höhepunkt",
+      0,
+      3
+    ],
+    [
+      "Holzkreuz",
+      0,
+      0
+    ],
+    [
+      "Holzkreuz",
+      0,
+      1
+    ],
+    [
+      "Holzkreuz",
+      0,
+      2
+    ],
+    [
+      "Holzkreuz",
+      0,
+      3
+    ],
+    [
+      "hoppla",
+      0,
+      0
+    ],
+    [
+      "hoppla",
+      0,
+      1
+    ],
+    [
+      "hoppla",
+      0,
+      2
+    ],
+    [
+      "hoppla",
+      0,
+      3
+    ],
+    [
+      "Hörbuch",
+      0,
+      0
+    ],
+    [
+      "Hörbuch",
+      0,
+      1
+    ],
+    [
+      "Hörbuch",
+      0,
+      2
+    ],
+    [
+      "Hörbuch",
+      0,
+      3
+    ],
+    [
+      "Hügel",
+      0,
+      0
+    ],
+    [
+      "Hügel",
+      0,
+      1
+    ],
+    [
+      "Hügel",
+      0,
+      2
+    ],
+    [
+      "Hügel",
+      0,
+      3
+    ],
+    [
+      "Hühnchenbrust",
+      0,
+      0
+    ],
+    [
+      "Hühnchenbrust",
+      0,
+      1
+    ],
+    [
+      "Hühnchenbrust",
+      0,
+      2
+    ],
+    [
+      "Hühnchenbrust",
+      0,
+      3
+    ],
+    [
+      "hungrig",
+      0,
+      0
+    ],
+    [
+      "hungrig",
+      0,
+      1
+    ],
+    [
+      "hungrig",
+      0,
+      2
+    ],
+    [
+      "hungrig",
+      0,
+      3
+    ],
+    [
+      "ideal",
+      0,
+      0
+    ],
+    [
+      "ideal",
+      0,
+      1
+    ],
+    [
+      "ideal",
+      0,
+      2
+    ],
+    [
+      "ideal",
+      0,
+      3
+    ],
+    [
+      "Impfung",
+      0,
+      0
+    ],
+    [
+      "Impfung",
+      0,
+      1
+    ],
+    [
+      "Impfung",
+      0,
+      2
+    ],
+    [
+      "Impfung",
+      0,
+      3
+    ],
+    [
+      "Import",
+      0,
+      0
+    ],
+    [
+      "Import",
+      0,
+      1
+    ],
+    [
+      "Import",
+      0,
+      2
+    ],
+    [
+      "Import",
+      0,
+      3
+    ],
+    [
+      "Industriemeister",
+      0,
+      0
+    ],
+    [
+      "Industriemeister",
+      0,
+      1
+    ],
+    [
+      "Industriemeister",
+      0,
+      2
+    ],
+    [
+      "Industriemeister",
+      0,
+      3
+    ],
+    [
+      "Inspektor",
+      0,
+      0
+    ],
+    [
+      "Inspektor",
+      0,
+      1
+    ],
+    [
+      "Inspektor",
+      0,
+      2
+    ],
+    [
+      "Inspektor",
+      0,
+      3
+    ],
+    [
+      "Interessierte",
+      0,
+      0
+    ],
+    [
+      "Interessierte",
+      0,
+      1
+    ],
+    [
+      "Interessierte",
+      0,
+      2
+    ],
+    [
+      "Interessierte",
+      0,
+      3
+    ],
+    [
+      "Internetplattform",
+      0,
+      0
+    ],
+    [
+      "Internetplattform",
+      0,
+      1
+    ],
+    [
+      "Internetplattform",
+      0,
+      2
+    ],
+    [
+      "Internetplattform",
+      0,
+      3
+    ],
+    [
+      "IT-Abteilung",
+      0,
+      0
+    ],
+    [
+      "IT-Abteilung",
+      0,
+      1
+    ],
+    [
+      "IT-Abteilung",
+      0,
+      2
+    ],
+    [
+      "IT-Abteilung",
+      0,
+      3
+    ],
+    [
+      "Jahrestemperatur",
+      0,
+      0
+    ],
+    [
+      "Jahrestemperatur",
+      0,
+      1
+    ],
+    [
+      "Jahrestemperatur",
+      0,
+      2
+    ],
+    [
+      "Jahrestemperatur",
+      0,
+      3
+    ],
+    [
+      "Jahrzehnt",
+      0,
+      0
+    ],
+    [
+      "Jahrzehnt",
+      0,
+      1
+    ],
+    [
+      "Jahrzehnt",
+      0,
+      2
+    ],
+    [
+      "Jahrzehnt",
+      0,
+      3
+    ],
+    [
+      "je",
+      0,
+      0
+    ],
+    [
+      "je",
+      0,
+      1
+    ],
+    [
+      "je",
+      0,
+      2
+    ],
+    [
+      "je",
+      0,
+      3
+    ],
+    [
+      "je",
+      1,
+      0
+    ],
+    [
+      "je",
+      1,
+      1
+    ],
+    [
+      "je",
+      1,
+      2
+    ],
+    [
+      "je",
+      1,
+      3
+    ],
+    [
+      "je",
+      2,
+      0
+    ],
+    [
+      "je",
+      2,
+      1
+    ],
+    [
+      "je",
+      2,
+      2
+    ],
+    [
+      "je",
+      2,
+      3
+    ],
+    [
+      "jenseits",
+      0,
+      0
+    ],
+    [
+      "jenseits",
+      0,
+      1
+    ],
+    [
+      "jenseits",
+      0,
+      2
+    ],
+    [
+      "jenseits",
+      0,
+      3
+    ],
+    [
+      "Jubiläum",
+      0,
+      0
+    ],
+    [
+      "Jubiläum",
+      0,
+      1
+    ],
+    [
+      "Jubiläum",
+      0,
+      2
+    ],
+    [
+      "Jubiläum",
+      0,
+      3
+    ],
+    [
+      "Judo",
+      0,
+      0
+    ],
+    [
+      "Judo",
+      0,
+      1
+    ],
+    [
+      "Judo",
+      0,
+      2
+    ],
+    [
+      "Judo",
+      0,
+      3
+    ],
+    [
+      "Judo machen",
+      0,
+      0
+    ],
+    [
+      "Judo machen",
+      0,
+      1
+    ],
+    [
+      "Judo machen",
+      0,
+      2
+    ],
+    [
+      "Judo machen",
+      0,
+      3
+    ],
+    [
+      "Jurastudium",
+      0,
+      0
+    ],
+    [
+      "Jurastudium",
+      0,
+      1
+    ],
+    [
+      "Jurastudium",
+      0,
+      2
+    ],
+    [
+      "Jurastudium",
+      0,
+      3
+    ],
+    [
+      "Jury",
+      0,
+      0
+    ],
+    [
+      "Jury",
+      0,
+      1
+    ],
+    [
+      "Jury",
+      0,
+      2
+    ],
+    [
+      "Jury",
+      0,
+      3
+    ],
+    [
+      "Kabel",
+      0,
+      0
+    ],
+    [
+      "Kabel",
+      0,
+      1
+    ],
+    [
+      "Kabel",
+      0,
+      2
+    ],
+    [
+      "Kabel",
+      0,
+      3
+    ],
+    [
+      "Kaffeehaus",
+      0,
+      0
+    ],
+    [
+      "Kaffeehaus",
+      0,
+      1
+    ],
+    [
+      "Kaffeehaus",
+      0,
+      2
+    ],
+    [
+      "Kaffeehaus",
+      0,
+      3
+    ],
+    [
+      "Kaiserdom",
+      0,
+      0
+    ],
+    [
+      "Kaiserdom",
+      0,
+      1
+    ],
+    [
+      "Kaiserdom",
+      0,
+      2
+    ],
+    [
+      "Kaiserdom",
+      0,
+      3
+    ],
+    [
+      "Kajak",
+      0,
+      0
+    ],
+    [
+      "Kajak",
+      0,
+      1
+    ],
+    [
+      "Kajak",
+      0,
+      2
+    ],
+    [
+      "Kajak",
+      0,
+      3
+    ],
+    [
+      "Kälte",
+      0,
+      0
+    ],
+    [
+      "Kälte",
+      0,
+      1
+    ],
+    [
+      "Kälte",
+      0,
+      2
+    ],
+    [
+      "Kälte",
+      0,
+      3
+    ],
+    [
+      "Kartoffelpüree",
+      0,
+      0
+    ],
+    [
+      "Kartoffelpüree",
+      0,
+      1
+    ],
+    [
+      "Kartoffelpüree",
+      0,
+      2
+    ],
+    [
+      "Kartoffelpüree",
+      0,
+      3
+    ],
+    [
+      "Kartoffelsuppe",
+      0,
+      0
+    ],
+    [
+      "Kartoffelsuppe",
+      0,
+      1
+    ],
+    [
+      "Kartoffelsuppe",
+      0,
+      2
+    ],
+    [
+      "Kartoffelsuppe",
+      0,
+      3
+    ],
+    [
+      "Kartoffelwesen",
+      0,
+      0
+    ],
+    [
+      "Kartoffelwesen",
+      0,
+      1
+    ],
+    [
+      "Kartoffelwesen",
+      0,
+      2
+    ],
+    [
+      "Kartoffelwesen",
+      0,
+      3
+    ],
+    [
+      "Karton",
+      0,
+      0
+    ],
+    [
+      "Karton",
+      0,
+      1
+    ],
+    [
+      "Karton",
+      0,
+      2
+    ],
+    [
+      "Karton",
+      0,
+      3
+    ],
+    [
+      "Kassette",
+      0,
+      0
+    ],
+    [
+      "Kassette",
+      0,
+      1
+    ],
+    [
+      "Kassette",
+      0,
+      2
+    ],
+    [
+      "Kassette",
+      0,
+      3
+    ],
+    [
+      "Kaugummi",
+      0,
+      0
+    ],
+    [
+      "Kaugummi",
+      0,
+      1
+    ],
+    [
+      "Kaugummi",
+      0,
+      2
+    ],
+    [
+      "Kaugummi",
+      0,
+      3
+    ],
+    [
+      "kaum",
+      0,
+      0
+    ],
+    [
+      "kaum",
+      0,
+      1
+    ],
+    [
+      "kaum",
+      0,
+      2
+    ],
+    [
+      "kaum",
+      0,
+      3
+    ],
+    [
+      "Keller-Bar",
+      0,
+      0
+    ],
+    [
+      "Keller-Bar",
+      0,
+      1
+    ],
+    [
+      "Keller-Bar",
+      0,
+      2
+    ],
+    [
+      "Keller-Bar",
+      0,
+      3
+    ],
+    [
+      "Kessel",
+      0,
+      0
+    ],
+    [
+      "Kessel",
+      0,
+      1
+    ],
+    [
+      "Kessel",
+      0,
+      2
+    ],
+    [
+      "Kessel",
+      0,
+      3
+    ],
+    [
+      "Kfz-Steuer",
+      0,
+      0
+    ],
+    [
+      "Kfz-Steuer",
+      0,
+      1
+    ],
+    [
+      "Kfz-Steuer",
+      0,
+      2
+    ],
+    [
+      "Kfz-Steuer",
+      0,
+      3
+    ],
+    [
+      "Kfz-Werkstatt",
+      0,
+      0
+    ],
+    [
+      "Kfz-Werkstatt",
+      0,
+      1
+    ],
+    [
+      "Kfz-Werkstatt",
+      0,
+      2
+    ],
+    [
+      "Kfz-Werkstatt",
+      0,
+      3
+    ],
+    [
+      "Kilo",
+      0,
+      0
+    ],
+    [
+      "Kilo",
+      0,
+      1
+    ],
+    [
+      "Kilo",
+      0,
+      2
+    ],
+    [
+      "Kilo",
+      0,
+      3
+    ],
+    [
+      "Kilogramm",
+      0,
+      0
+    ],
+    [
+      "Kilogramm",
+      0,
+      1
+    ],
+    [
+      "Kilogramm",
+      0,
+      2
+    ],
+    [
+      "Kilogramm",
+      0,
+      3
+    ],
+    [
+      "Kinderbuch",
+      0,
+      0
+    ],
+    [
+      "Kinderbuch",
+      0,
+      1
+    ],
+    [
+      "Kinderbuch",
+      0,
+      2
+    ],
+    [
+      "Kinderbuch",
+      0,
+      3
+    ],
+    [
+      "Kinderwagen",
+      0,
+      0
+    ],
+    [
+      "Kinderwagen",
+      0,
+      1
+    ],
+    [
+      "Kinderwagen",
+      0,
+      2
+    ],
+    [
+      "Kinderwagen",
+      0,
+      3
+    ],
+    [
+      "Kindheit",
+      0,
+      0
+    ],
+    [
+      "Kindheit",
+      0,
+      1
+    ],
+    [
+      "Kindheit",
+      0,
+      2
+    ],
+    [
+      "Kindheit",
+      0,
+      3
+    ],
+    [
+      "Kindheitserinnerungen",
+      0,
+      0
+    ],
+    [
+      "Kindheitserinnerungen",
+      0,
+      1
+    ],
+    [
+      "Kindheitserinnerungen",
+      0,
+      2
+    ],
+    [
+      "Kindheitserinnerungen",
+      0,
+      3
+    ],
+    [
+      "Kissen",
+      0,
+      0
+    ],
+    [
+      "Kissen",
+      0,
+      1
+    ],
+    [
+      "Kissen",
+      0,
+      2
+    ],
+    [
+      "Kissen",
+      0,
+      3
+    ],
+    [
+      "Kite-Surfen",
+      0,
+      0
+    ],
+    [
+      "Kite-Surfen",
+      0,
+      1
+    ],
+    [
+      "Kite-Surfen",
+      0,
+      2
+    ],
+    [
+      "Kite-Surfen",
+      0,
+      3
+    ],
+    [
+      "Klang",
+      0,
+      0
+    ],
+    [
+      "Klang",
+      0,
+      1
+    ],
+    [
+      "Klang",
+      0,
+      2
+    ],
+    [
+      "Klang",
+      0,
+      3
+    ],
+    [
+      "Klappentext",
+      0,
+      0
+    ],
+    [
+      "Klappentext",
+      0,
+      1
+    ],
+    [
+      "Klappentext",
+      0,
+      2
+    ],
+    [
+      "Klappentext",
+      0,
+      3
+    ],
+    [
+      "kleben",
+      0,
+      0
+    ],
+    [
+      "kleben",
+      0,
+      1
+    ],
+    [
+      "kleben",
+      0,
+      2
+    ],
+    [
+      "kleben",
+      0,
+      3
+    ],
+    [
+      "Kleider",
+      0,
+      0
+    ],
+    [
+      "Kleider",
+      0,
+      1
+    ],
+    [
+      "Kleider",
+      0,
+      2
+    ],
+    [
+      "Kleider",
+      0,
+      3
+    ],
+    [
+      "Kleingruppe",
+      0,
+      0
+    ],
+    [
+      "Kleingruppe",
+      0,
+      1
+    ],
+    [
+      "Kleingruppe",
+      0,
+      2
+    ],
+    [
+      "Kleingruppe",
+      0,
+      3
+    ],
+    [
+      "klettern",
+      0,
+      0
+    ],
+    [
+      "klettern",
+      0,
+      1
+    ],
+    [
+      "klettern",
+      0,
+      2
+    ],
+    [
+      "klettern",
+      0,
+      3
+    ],
+    [
+      "Klosterkirche",
+      0,
+      0
+    ],
+    [
+      "Klosterkirche",
+      0,
+      1
+    ],
+    [
+      "Klosterkirche",
+      0,
+      2
+    ],
+    [
+      "Klosterkirche",
+      0,
+      3
+    ],
+    [
+      "knapp",
+      0,
+      0
+    ],
+    [
+      "knapp",
+      0,
+      1
+    ],
+    [
+      "knapp",
+      0,
+      2
+    ],
+    [
+      "knapp",
+      0,
+      3
+    ],
+    [
+      "Knoblauch",
+      0,
+      0
+    ],
+    [
+      "Knoblauch",
+      0,
+      1
+    ],
+    [
+      "Knoblauch",
+      0,
+      2
+    ],
+    [
+      "Knoblauch",
+      0,
+      3
+    ],
+    [
+      "Knoblauchsalami",
+      0,
+      0
+    ],
+    [
+      "Knoblauchsalami",
+      0,
+      1
+    ],
+    [
+      "Knoblauchsalami",
+      0,
+      2
+    ],
+    [
+      "Knoblauchsalami",
+      0,
+      3
+    ],
+    [
+      "Knödel",
+      0,
+      0
+    ],
+    [
+      "Knödel",
+      0,
+      1
+    ],
+    [
+      "Knödel",
+      0,
+      2
+    ],
+    [
+      "Knödel",
+      0,
+      3
+    ],
+    [
+      "Kochgewohnheiten",
+      0,
+      0
+    ],
+    [
+      "Kochgewohnheiten",
+      0,
+      1
+    ],
+    [
+      "Kochgewohnheiten",
+      0,
+      2
+    ],
+    [
+      "Kochgewohnheiten",
+      0,
+      3
+    ],
+    [
+      "kognitiv",
+      0,
+      0
+    ],
+    [
+      "kognitiv",
+      0,
+      1
+    ],
+    [
+      "kognitiv",
+      0,
+      2
+    ],
+    [
+      "kognitiv",
+      0,
+      3
+    ],
+    [
+      "Kohlenhydrate",
+      0,
+      0
+    ],
+    [
+      "Kohlenhydrate",
+      0,
+      1
+    ],
+    [
+      "Kohlenhydrate",
+      0,
+      2
+    ],
+    [
+      "Kohlenhydrate",
+      0,
+      3
+    ],
+    [
+      "kommentieren",
+      0,
+      0
+    ],
+    [
+      "kommentieren",
+      0,
+      1
+    ],
+    [
+      "kommentieren",
+      0,
+      2
+    ],
+    [
+      "kommentieren",
+      0,
+      3
+    ],
+    [
+      "Kommissar",
+      0,
+      0
+    ],
+    [
+      "Kommissar",
+      0,
+      1
+    ],
+    [
+      "Kommissar",
+      0,
+      2
+    ],
+    [
+      "Kommissar",
+      0,
+      3
+    ],
+    [
+      "Kommode",
+      0,
+      0
+    ],
+    [
+      "Kommode",
+      0,
+      1
+    ],
+    [
+      "Kommode",
+      0,
+      2
+    ],
+    [
+      "Kommode",
+      0,
+      3
+    ],
+    [
+      "kommunikativ",
+      0,
+      0
+    ],
+    [
+      "kommunikativ",
+      0,
+      1
+    ],
+    [
+      "kommunikativ",
+      0,
+      2
+    ],
+    [
+      "kommunikativ",
+      0,
+      3
+    ],
+    [
+      "Komplikation",
+      0,
+      0
+    ],
+    [
+      "Komplikation",
+      0,
+      1
+    ],
+    [
+      "Komplikation",
+      0,
+      2
+    ],
+    [
+      "Komplikation",
+      0,
+      3
+    ],
+    [
+      "kompliziert",
+      0,
+      0
+    ],
+    [
+      "kompliziert",
+      0,
+      1
+    ],
+    [
+      "kompliziert",
+      0,
+      2
+    ],
+    [
+      "kompliziert",
+      0,
+      3
+    ],
+    [
+      "Konferenzraum",
+      0,
+      0
+    ],
+    [
+      "Konferenzraum",
+      0,
+      1
+    ],
+    [
+      "Konferenzraum",
+      0,
+      2
+    ],
+    [
+      "Konferenzraum",
+      0,
+      3
+    ],
+    [
+      "Königstochter",
+      0,
+      0
+    ],
+    [
+      "Königstochter",
+      0,
+      1
+    ],
+    [
+      "Königstochter",
+      0,
+      2
+    ],
+    [
+      "Königstochter",
+      0,
+      3
+    ],
+    [
+      "Konkurrenz",
+      0,
+      0
+    ],
+    [
+      "Konkurrenz",
+      0,
+      1
+    ],
+    [
+      "Konkurrenz",
+      0,
+      2
+    ],
+    [
+      "Konkurrenz",
+      0,
+      3
+    ],
+    [
+      "Konsulat",
+      0,
+      0
+    ],
+    [
+      "Konsulat",
+      0,
+      1
+    ],
+    [
+      "Konsulat",
+      0,
+      2
+    ],
+    [
+      "Konsulat",
+      0,
+      3
+    ],
+    [
+      "Kontinent",
+      0,
+      0
+    ],
+    [
+      "Kontinent",
+      0,
+      1
+    ],
+    [
+      "Kontinent",
+      0,
+      2
+    ],
+    [
+      "Kontinent",
+      0,
+      3
+    ],
+    [
+      "Kontrolle",
+      0,
+      0
+    ],
+    [
+      "Kontrolle",
+      0,
+      1
+    ],
+    [
+      "Kontrolle",
+      0,
+      2
+    ],
+    [
+      "Kontrolle",
+      0,
+      3
+    ],
+    [
+      "Konzerthalle",
+      0,
+      0
+    ],
+    [
+      "Konzerthalle",
+      0,
+      1
+    ],
+    [
+      "Konzerthalle",
+      0,
+      2
+    ],
+    [
+      "Konzerthalle",
+      0,
+      3
+    ],
+    [
+      "Konzertkarte",
+      0,
+      0
+    ],
+    [
+      "Konzertkarte",
+      0,
+      1
+    ],
+    [
+      "Konzertkarte",
+      0,
+      2
+    ],
+    [
+      "Konzertkarte",
+      0,
+      3
+    ]
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "heimlich",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Lena versteckte ihre heimlichen Notizen immer in einer Schachtel unter dem Bett.",
+        "zh": "莉娜總是把她的秘密筆記藏在床底下的一個盒子裡。",
+        "m": 1,
+        "form": [
+          "heimlichen"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "verstecken",
+            "f": [
+              "versteckte"
+            ]
+          },
+          {
+            "w": "Notiz",
+            "f": [
+              "Notizen"
+            ]
+          },
+          {
+            "w": "immer",
+            "f": [
+              "immer"
+            ]
+          },
+          {
+            "w": "Schachtel",
+            "f": [
+              "Schachtel"
+            ]
+          },
+          {
+            "w": "Bett",
+            "f": [
+              "Bett"
+            ]
+          }
+        ]
+      },
+      "reason": "heimliches Tagebuch 搭配生硬，改用 heimliche Notizen 可表現刻意不讓人知道的內容。"
+    },
+    {
+      "word": "herausfinden",
+      "path": "senses[0].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Wir finden schon heraus, wer angerufen hat.",
+        "zh": "我們一定會查出是誰打來的。",
+        "m": 1,
+        "form": [
+          "finden",
+          "heraus"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "schon",
+            "f": [
+              "schon"
+            ]
+          },
+          {
+            "w": "anrufen",
+            "f": [
+              "angerufen"
+            ]
+          }
+        ]
+      },
+      "reason": "die Lösung 卻沒交代是什麼問題，改句直接說明要查清楚的事。"
+    },
+    {
+      "word": "Hering",
+      "path": "senses[1].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Für das Zelt brauche ich noch einen Hering und den Hammer.",
+        "zh": "搭帳篷時我還需要一根營釘和那把鐵鎚。",
+        "m": 1,
+        "form": [
+          "Hering"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Zelt",
+            "f": [
+              "Zelt"
+            ]
+          },
+          {
+            "w": "brauchen",
+            "f": [
+              "brauche"
+            ]
+          },
+          {
+            "w": "noch",
+            "f": [
+              "noch"
+            ]
+          },
+          {
+            "w": "Hammer",
+            "f": [
+              "Hammer"
+            ]
+          }
+        ]
+      },
+      "reason": "原句只有鐵鎚作為間接線索，補上帳篷便能直接辨認 Hering 在此為營釘。"
+    },
+    {
+      "word": "Herzkrankheit",
+      "path": "senses[0].examples[3]",
+      "type": "content",
+      "severity": "medium",
+      "fix": {
+        "de": "Nach der Untersuchung rät der Arzt mir wegen meiner Herzkrankheit zu leichter Bewegung.",
+        "zh": "檢查後，醫生考量到我的心臟病，建議我做輕度運動。",
+        "m": 1,
+        "form": [
+          "Herzkrankheit"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Untersuchung",
+            "f": [
+              "Untersuchung"
+            ]
+          },
+          {
+            "w": "raten",
+            "f": [
+              "rät"
+            ]
+          },
+          {
+            "w": "Arzt",
+            "f": [
+              "Arzt"
+            ]
+          },
+          {
+            "w": "leicht",
+            "f": [
+              "leichter"
+            ]
+          },
+          {
+            "w": "Bewegung",
+            "f": [
+              "Bewegung"
+            ]
+          }
+        ]
+      },
+      "reason": "原句把避免激烈運動說成適用於所有心臟病患者的建議，改為就診者個別收到的建議。"
+    },
+    {
+      "word": "hineinpassen",
+      "path": "senses[0].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Passt der Koffer ins Auto hinein?",
+        "zh": "行李箱放得進汽車嗎？",
+        "m": 1,
+        "form": [
+          "Passt",
+          "hinein"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Koffer",
+            "f": [
+              "Koffer"
+            ]
+          },
+          {
+            "w": "Auto",
+            "f": [
+              "Auto"
+            ]
+          }
+        ]
+      },
+      "reason": "單獨看原句不清楚是要把行李箱放進哪裡。"
+    },
+    {
+      "word": "hingehen",
+      "path": "senses[0].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Anna hat Unterricht und geht allein hin.",
+        "zh": "安娜有課，會自己去上課。",
+        "m": 1,
+        "form": [
+          "geht",
+          "hin"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "haben",
+            "f": [
+              "hat"
+            ]
+          },
+          {
+            "w": "Unterricht",
+            "f": [
+              "Unterricht"
+            ]
+          },
+          {
+            "w": "allein",
+            "f": [
+              "allein"
+            ]
+          }
+        ]
+      },
+      "reason": "原句的 hin 沒有明確的去處，補上安娜是要去上課。"
+    },
+    {
+      "word": "Hoch",
+      "path": "senses[1].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Das Hoch der Mannschaft dauerte drei Monate.",
+        "zh": "球隊的高峰期持續了三個月。",
+        "m": 1,
+        "form": [
+          "Hoch"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Mannschaft",
+            "f": [
+              "Mannschaft"
+            ]
+          },
+          {
+            "w": "dauern",
+            "f": [
+              "dauerte"
+            ]
+          },
+          {
+            "w": "Monat",
+            "f": [
+              "Monate"
+            ]
+          }
+        ]
+      },
+      "reason": "原句的 Tief 和 Hoch 都沒有範圍，甚至可被讀成氣象用語。"
+    },
+    {
+      "word": "Holzkreuz",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Am Rand des Wanderwegs steht ein einfaches Holzkreuz, davor liegen frische Blumen.",
+        "zh": "健行步道邊立著一個簡單的木十字架，前面放著鮮花。",
+        "m": 1,
+        "form": [
+          "Holzkreuz"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Rand",
+            "f": [
+              "Rand"
+            ]
+          },
+          {
+            "w": "Wanderweg",
+            "f": [
+              "Wanderwegs"
+            ]
+          },
+          {
+            "w": "stehen",
+            "f": [
+              "steht"
+            ]
+          },
+          {
+            "w": "einfach",
+            "f": [
+              "einfaches"
+            ]
+          },
+          {
+            "w": "davor",
+            "f": [
+              "davor"
+            ]
+          },
+          {
+            "w": "liegen",
+            "f": [
+              "liegen"
+            ]
+          },
+          {
+            "w": "frisch",
+            "f": [
+              "frische"
+            ]
+          },
+          {
+            "w": "Blume",
+            "f": [
+              "Blumen"
+            ]
+          }
+        ]
+      },
+      "reason": "mit frischen Blumen 沒說花的位置，原譯卻指定花放在十字架上。"
+    },
+    {
+      "word": "Impfung",
+      "path": "senses[0].examples[1]",
+      "type": "content",
+      "severity": "medium",
+      "fix": {
+        "de": "Für meine Reise empfiehlt mir die Ärztin zwei Impfungen.",
+        "zh": "醫生建議我為這次旅行做兩項預防接種。",
+        "m": 1,
+        "form": [
+          "Impfungen"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Reise",
+            "f": [
+              "Reise"
+            ]
+          },
+          {
+            "w": "empfehlen",
+            "f": [
+              "empfiehlt"
+            ]
+          },
+          {
+            "w": "Ärztin",
+            "f": [
+              "Ärztin"
+            ]
+          }
+        ]
+      },
+      "reason": "原句籠統地把兩項接種當作前往亞洲的必要條件，改成醫生針對特定旅程給的建議。"
+    },
+    {
+      "word": "Industriemeister",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Der Industriemeister erklärt den neuen Kollegen die Maschinen.",
+        "zh": "工業領班向新同事講解機器如何運作。",
+        "m": 1,
+        "form": [
+          "Industriemeister"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "erklären",
+            "f": [
+              "erklärt"
+            ]
+          },
+          {
+            "w": "neu",
+            "f": [
+              "neuen"
+            ]
+          },
+          {
+            "w": "Kollege",
+            "f": [
+              "Kollegen"
+            ]
+          },
+          {
+            "w": "Maschine",
+            "f": [
+              "Maschinen"
+            ]
+          }
+        ]
+      },
+      "reason": "「向新同事說明機器」沒有把講解的內容說完整。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Interessierte",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": {
+        "de": "Interessierte können sich bis Freitag per E-Mail anmelden.",
+        "zh": "感興趣的人最晚可在星期五用電子郵件報名。",
+        "m": 1,
+        "form": [
+          "Interessierte"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "können",
+            "f": [
+              "können"
+            ]
+          },
+          {
+            "w": "Freitag",
+            "f": [
+              "Freitag"
+            ]
+          },
+          {
+            "w": "E-Mail",
+            "f": [
+              "E-Mail"
+            ]
+          },
+          {
+            "w": "anmelden",
+            "f": [
+              "anmelden"
+            ]
+          }
+        ]
+      },
+      "reason": "bis Freitag 通常包含星期五，原譯「星期五前」容易被理解成星期四截止。",
+      "sub": "meaning"
+    },
+    {
+      "word": "je",
+      "path": "senses[1].examples[3]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Für das Spiel im Garten bilden wir drei Gruppen mit je vier Personen.",
+        "zh": "為了在花園玩遊戲，我們分成三組，每組四個人。",
+        "m": 2,
+        "form": [
+          "je"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Spiel",
+            "f": [
+              "Spiel"
+            ]
+          },
+          {
+            "w": "Garten",
+            "f": [
+              "Garten"
+            ]
+          },
+          {
+            "w": "bilden",
+            "f": [
+              "bilden"
+            ]
+          },
+          {
+            "w": "Gruppe",
+            "f": [
+              "Gruppen"
+            ]
+          },
+          {
+            "w": "Person",
+            "f": [
+              "Personen"
+            ]
+          }
+        ]
+      },
+      "reason": "「每組各」重複表達分配關係。",
+      "sub": "fluency"
+    },
+    {
+      "word": "je",
+      "path": "senses[2].examples[2]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Je nach Verkehr dauert die Fahrt ein bis zwei Stunden.",
+        "zh": "車程要一到兩個小時，依交通狀況而定。",
+        "m": 2,
+        "form": [
+          "Je"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Verkehr",
+            "f": [
+              "Verkehr"
+            ]
+          },
+          {
+            "w": "dauern",
+            "f": [
+              "dauert"
+            ]
+          },
+          {
+            "w": "Fahrt",
+            "f": [
+              "Fahrt"
+            ]
+          },
+          {
+            "w": "Stunde",
+            "f": [
+              "Stunden"
+            ]
+          }
+        ]
+      },
+      "reason": "車程長短隨交通變動，ein bis zwei 表示區間，eine oder zwei 容易讀成兩個固定的選項。"
+    },
+    {
+      "word": "jenseits",
+      "path": "senses[0].examples[1]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Jenseits der Grenze steht unser Ferienhaus auf österreichischer Seite.",
+        "zh": "我們的度假屋在邊界另一邊的奧地利。",
+        "m": 1,
+        "form": [
+          "Jenseits"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Grenze",
+            "f": [
+              "Grenze"
+            ]
+          },
+          {
+            "w": "stehen",
+            "f": [
+              "steht"
+            ]
+          },
+          {
+            "w": "Ferienhaus",
+            "f": [
+              "Ferienhaus"
+            ]
+          },
+          {
+            "w": "österreichisch",
+            "f": [
+              "österreichischer"
+            ]
+          },
+          {
+            "w": "Seite",
+            "f": [
+              "Seite"
+            ]
+          }
+        ]
+      },
+      "reason": "原句的 in Österreich 也可能被讀成修飾邊界，改句明確指出度假屋在奧地利那一側。"
+    },
+    {
+      "word": "Jubiläum",
+      "path": "senses[0].examples[1]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Zum zwanzigjährigen Jubiläum gibt es im Verein ein Fest.",
+        "zh": "社團二十週年紀念時會舉辦一場慶祝會。",
+        "m": 1,
+        "form": [
+          "Jubiläum"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "zwanzigjährig",
+            "f": [
+              "zwanzigjährigen"
+            ]
+          },
+          {
+            "w": "geben",
+            "f": [
+              "gibt"
+            ]
+          },
+          {
+            "w": "Verein",
+            "f": [
+              "Verein"
+            ]
+          },
+          {
+            "w": "Fest",
+            "f": [
+              "Fest"
+            ]
+          }
+        ]
+      },
+      "reason": "zwanzigjährig 明確指成立滿二十年，zwanzigstes 在此可能被理解成第 20 次紀念活動。"
+    },
+    {
+      "word": "Jubiläum",
+      "path": "senses[0].examples[2]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Haben deine Eltern zum Jubiläum ihrer Hochzeit Geschenke bekommen?",
+        "zh": "你爸媽結婚週年有收到禮物嗎？",
+        "m": 1,
+        "form": [
+          "Jubiläum"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Eltern",
+            "f": [
+              "Eltern"
+            ]
+          },
+          {
+            "w": "Hochzeit",
+            "f": [
+              "Hochzeit"
+            ]
+          },
+          {
+            "w": "Geschenk",
+            "f": [
+              "Geschenke"
+            ]
+          },
+          {
+            "w": "bekommen",
+            "f": [
+              "bekommen"
+            ]
+          }
+        ]
+      },
+      "reason": "原句只提父母的 Jubiläum，沒有交代是結婚週年還是其他紀念日。"
+    },
+    {
+      "word": "Kessel",
+      "path": "senses[0].examples[1]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Auf dem Weihnachtsmarkt hält ein Kessel den Glühwein warm.",
+        "zh": "聖誕市集上，熱紅酒放在鍋裡保溫。",
+        "m": 2,
+        "form": [
+          "Kessel"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Weihnachtsmarkt",
+            "f": [
+              "Weihnachtsmarkt"
+            ]
+          },
+          {
+            "w": "halten",
+            "f": [
+              "hält"
+            ]
+          },
+          {
+            "w": "Glühwein",
+            "f": [
+              "Glühwein"
+            ]
+          },
+          {
+            "w": "warm",
+            "f": [
+              "warm"
+            ]
+          }
+        ]
+      },
+      "reason": "用 kocht 容易讓人理解成熱紅酒一直在沸騰，市集上的情境通常是用大鍋保溫。"
+    },
+    {
+      "word": "Kessel",
+      "path": "senses[0].examples[2]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Morgen repariert der Techniker den alten, im Keller stehenden Kessel.",
+        "zh": "技術人員明天要來修地下室的舊鍋爐。",
+        "m": 3,
+        "form": [
+          "Kessel"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "morgen",
+            "f": [
+              "Morgen"
+            ]
+          },
+          {
+            "w": "reparieren",
+            "f": [
+              "repariert"
+            ]
+          },
+          {
+            "w": "Techniker",
+            "f": [
+              "Techniker"
+            ]
+          },
+          {
+            "w": "alt",
+            "f": [
+              "alten"
+            ]
+          },
+          {
+            "w": "Keller",
+            "f": [
+              "Keller"
+            ]
+          },
+          {
+            "w": "stehen",
+            "f": [
+              "stehenden"
+            ]
+          }
+        ]
+      },
+      "reason": "原句的 im Keller 可能修飾修理地點，應明確接到鍋爐以指出它的位置。"
+    },
+    {
+      "word": "Kinderbuch",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "In der Bibliothek gibt es eine eigene Ecke mit Kinderbüchern und kleinen Stühlen.",
+        "zh": "圖書館裡有個專區，裡面有童書和小椅子。",
+        "m": 1,
+        "form": [
+          "Kinderbüchern"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Bibliothek",
+            "f": [
+              "Bibliothek"
+            ]
+          },
+          {
+            "w": "geben",
+            "f": [
+              "gibt"
+            ]
+          },
+          {
+            "w": "eigen",
+            "f": [
+              "eigene"
+            ]
+          },
+          {
+            "w": "Ecke",
+            "f": [
+              "Ecke"
+            ]
+          },
+          {
+            "w": "klein",
+            "f": [
+              "kleinen"
+            ]
+          },
+          {
+            "w": "Stuhl",
+            "f": [
+              "Stühlen"
+            ]
+          }
+        ]
+      },
+      "reason": "mit 小椅子是描述童書區內的附設物，不是說該處專門用來放椅子。",
+      "sub": "meaning"
+    },
+    {
+      "word": "kleben",
+      "path": "senses[0].examples[3]",
+      "type": "de_grammar",
+      "severity": "high",
+      "fix": {
+        "de": "Kleb bitte einen Zettel an die Tür, der auf die kaputte Klingel hinweist!",
+        "zh": "請在門上貼張紙條，提醒大家門鈴壞了！",
+        "m": 1,
+        "form": [
+          "Kleb"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Zettel",
+            "f": [
+              "Zettel"
+            ]
+          },
+          {
+            "w": "Tür",
+            "f": [
+              "Tür"
+            ]
+          },
+          {
+            "w": "kaputt",
+            "f": [
+              "kaputte"
+            ]
+          },
+          {
+            "w": "Klingel",
+            "f": [
+              "Klingel"
+            ]
+          },
+          {
+            "w": "hinweisen",
+            "f": [
+              "hinweist"
+            ]
+          }
+        ]
+      },
+      "reason": "原句把 dass 子句直接接在 kleben 後，缺少能承接子句的句法成分。"
+    },
+    {
+      "word": "knapp",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Nach den Feiertagen sitzt meine Lieblingshose leider ziemlich knapp.",
+        "zh": "過完節日後，可惜我最喜歡的褲子穿起來有點緊。",
+        "m": 4,
+        "form": [
+          "knapp"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Feiertag",
+            "f": [
+              "Feiertagen"
+            ]
+          },
+          {
+            "w": "sitzen",
+            "f": [
+              "sitzt"
+            ]
+          },
+          {
+            "w": "Lieblingshose",
+            "f": [
+              "Lieblingshose"
+            ]
+          },
+          {
+            "w": "leider",
+            "f": [
+              "leider"
+            ]
+          },
+          {
+            "w": "ziemlich",
+            "f": [
+              "ziemlich"
+            ]
+          }
+        ]
+      },
+      "reason": "sitzt ziemlich knapp 指現在穿起來偏緊，不表示褲子是緊身款式。",
+      "sub": "meaning"
+    },
+    {
+      "word": "knapp",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Mit einem knappen Sieg hat unsere Mannschaft am Sonntag das Finale erreicht.",
+        "zh": "我們的球隊星期天險勝，闖進了決賽。",
+        "m": 3,
+        "form": [
+          "knappen"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Sieg",
+            "f": [
+              "Sieg"
+            ]
+          },
+          {
+            "w": "Mannschaft",
+            "f": [
+              "Mannschaft"
+            ]
+          },
+          {
+            "w": "Sonntag",
+            "f": [
+              "Sonntag"
+            ]
+          },
+          {
+            "w": "Finale",
+            "f": [
+              "Finale"
+            ]
+          },
+          {
+            "w": "erreichen",
+            "f": [
+              "erreicht"
+            ]
+          }
+        ]
+      },
+      "reason": "knapper Sieg 是差距很小的勝利，「以勉強的勝利」搭配生硬。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Knoblauchsalami",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Knoblauchsalami riecht sehr stark.",
+        "zh": "大蒜薩拉米香腸聞起來氣味很濃。",
+        "m": 1,
+        "form": [
+          "Knoblauchsalami"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "riechen",
+            "f": [
+              "riecht"
+            ]
+          },
+          {
+            "w": "sehr",
+            "f": [
+              "sehr"
+            ]
+          },
+          {
+            "w": "stark",
+            "f": [
+              "stark"
+            ]
+          }
+        ]
+      },
+      "reason": "riecht 指聞到的氣味，單寫「味道很重」也可能被理解成嚐起來很重。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Knoblauchsalami",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Ich hätte gern zweihundert Gramm von der Knoblauchsalami, bitte.",
+        "zh": "麻煩你，我想要兩百公克的大蒜薩拉米香腸。",
+        "m": 1,
+        "form": [
+          "Knoblauchsalami"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "haben",
+            "f": [
+              "hätte"
+            ]
+          },
+          {
+            "w": "gern",
+            "f": [
+              "gern"
+            ]
+          },
+          {
+            "w": "Gramm",
+            "f": [
+              "Gramm"
+            ]
+          }
+        ]
+      },
+      "reason": "台灣用語以「公克」表示 Gramm。",
+      "sub": "term"
+    },
+    {
+      "word": "Knödel",
+      "path": "senses[0].examples[3]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Im Restaurant in Salzburg haben wir zum ersten Mal echte österreichische Knödel gegessen.",
+        "zh": "我們在薩爾斯堡的餐廳第一次吃到道地的奧地利糰子。",
+        "m": 1,
+        "form": [
+          "Knödel"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Restaurant",
+            "f": [
+              "Restaurant"
+            ]
+          },
+          {
+            "w": "erst",
+            "f": [
+              "ersten"
+            ]
+          },
+          {
+            "w": "Mal",
+            "f": [
+              "Mal"
+            ]
+          },
+          {
+            "w": "echt",
+            "f": [
+              "echte"
+            ]
+          },
+          {
+            "w": "österreichisch",
+            "f": [
+              "österreichische"
+            ]
+          },
+          {
+            "w": "essen",
+            "f": [
+              "gegessen"
+            ]
+          }
+        ]
+      },
+      "reason": "ersten 對應原形 erst，按標註規定應列在 Mal 之前。"
+    },
+    {
+      "word": "kognitiv",
+      "path": "senses[0].examples[3]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Kinder entwickeln in den ersten Jahren ihre kognitiven und sprachlichen Fähigkeiten sehr schnell.",
+        "zh": "孩子們在最初幾年裡，認知和語言能力發展得非常快。",
+        "m": 1,
+        "form": [
+          "kognitiven"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Kind",
+            "f": [
+              "Kinder"
+            ]
+          },
+          {
+            "w": "entwickeln",
+            "f": [
+              "entwickeln"
+            ]
+          },
+          {
+            "w": "erst",
+            "f": [
+              "ersten"
+            ]
+          },
+          {
+            "w": "Jahr",
+            "f": [
+              "Jahren"
+            ]
+          },
+          {
+            "w": "sprachlich",
+            "f": [
+              "sprachlichen"
+            ]
+          },
+          {
+            "w": "Fähigkeit",
+            "f": [
+              "Fähigkeiten"
+            ]
+          },
+          {
+            "w": "sehr",
+            "f": [
+              "sehr"
+            ]
+          },
+          {
+            "w": "schnell",
+            "f": [
+              "schnell"
+            ]
+          }
+        ]
+      },
+      "reason": "ersten 對應原形 erst，按標註規定應列在 Jahren 之前。"
+    },
+    {
+      "word": "Kommissar",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Der Kommissar stellt viele Fragen.",
+        "zh": "警探在問許多問題。",
+        "m": 1,
+        "form": [
+          "Kommissar"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "stellen",
+            "f": [
+              "stellt"
+            ]
+          },
+          {
+            "w": "viel",
+            "f": [
+              "viele"
+            ]
+          },
+          {
+            "w": "Frage",
+            "f": [
+              "Fragen"
+            ]
+          }
+        ]
+      },
+      "reason": "stellt 是現在式，原譯用了會讀成詢問已結束的「問了」。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Kommode",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Auf der Kommode im Flur stehen Fotos von unserer Familie und eine Lampe.",
+        "zh": "走廊的五斗櫃上擺著我們家的照片和一盞燈。",
+        "m": 1,
+        "form": [
+          "Kommode"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Flur",
+            "f": [
+              "Flur"
+            ]
+          },
+          {
+            "w": "stehen",
+            "f": [
+              "stehen"
+            ]
+          },
+          {
+            "w": "Foto",
+            "f": [
+              "Fotos"
+            ]
+          },
+          {
+            "w": "Familie",
+            "f": [
+              "Familie"
+            ]
+          },
+          {
+            "w": "Lampe",
+            "f": [
+              "Lampe"
+            ]
+          }
+        ]
+      },
+      "reason": "原譯「走廊上的五斗櫃上」連續使用「上」，容易讀得拗口。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Komplikation",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Bei der Anmeldung gab es leider eine kleine Komplikation.",
+        "zh": "不巧，報名時出了點狀況。",
+        "m": 1,
+        "form": [
+          "Komplikation"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Anmeldung",
+            "f": [
+              "Anmeldung"
+            ]
+          },
+          {
+            "w": "geben",
+            "f": [
+              "gab"
+            ]
+          },
+          {
+            "w": "leider",
+            "f": [
+              "leider"
+            ]
+          },
+          {
+            "w": "klein",
+            "f": [
+              "kleine"
+            ]
+          }
+        ]
+      },
+      "reason": "中文不說「出了一點複雜情況」，用「出了點狀況」才符合口語搭配。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Komplikation",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Wegen einer Komplikation mit dem Visum konnten wir erst in der folgenden Woche fliegen.",
+        "zh": "因為簽證出了點問題，我們直到隔週才能搭飛機。",
+        "m": 1,
+        "form": [
+          "Komplikation"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Visum",
+            "f": [
+              "Visum"
+            ]
+          },
+          {
+            "w": "können",
+            "f": [
+              "konnten"
+            ]
+          },
+          {
+            "w": "erst",
+            "f": [
+              "erst"
+            ]
+          },
+          {
+            "w": "folgend",
+            "f": [
+              "folgenden"
+            ]
+          },
+          {
+            "w": "Woche",
+            "f": [
+              "Woche"
+            ]
+          },
+          {
+            "w": "fliegen",
+            "f": [
+              "fliegen"
+            ]
+          }
+        ]
+      },
+      "reason": "「簽證出了複雜情況」搭配不通，而 in der folgenden Woche 是相對於當時的隔週。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Konzerthalle",
+      "path": "senses[0].examples[2]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Während des Konzerts darf man in der Konzerthalle nicht fotografieren.",
+        "zh": "音樂演奏時，在音樂廳裡不能拍照。",
+        "m": 1,
+        "form": [
+          "Konzerthalle"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Konzert",
+            "f": [
+              "Konzerts"
+            ]
+          },
+          {
+            "w": "dürfen",
+            "f": [
+              "darf"
+            ]
+          },
+          {
+            "w": "fotografieren",
+            "f": [
+              "fotografieren"
+            ]
+          }
+        ]
+      },
+      "reason": "während der Musik 的時間範圍不明確，以 während des Konzerts 清楚表明禁拍時段。"
+    },
+    {
+      "word": "Konzertkarte",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Kann man die Konzertkarte auch an der Abendkasse kaufen?",
+        "zh": "音樂會門票也可以在演出當天到現場售票處買嗎？",
+        "m": 1,
+        "form": [
+          "Konzertkarte"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "können",
+            "f": [
+              "Kann"
+            ]
+          },
+          {
+            "w": "Abendkasse",
+            "f": [
+              "Abendkasse"
+            ]
+          },
+          {
+            "w": "kaufen",
+            "f": [
+              "kaufen"
+            ]
+          }
+        ]
+      },
+      "reason": "Abendkasse 指演出當天開放的現場售票窗口，原譯漏掉這個時間資訊。",
+      "sub": "meaning"
+    }
+  ]
+}
