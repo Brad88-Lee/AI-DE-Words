@@ -60,7 +60,7 @@ B 的 `issues` 每一筆都要**恰好一筆**決定，用 `word`＋`path`＋`ty
 
 1. `uncertain`、`invalid`、`noop`：一律 skip（P_check 有標）。
 2. 只有 `applied`、`conflict` 能 apply。同一句最多一筆 apply；同一個義項不能同時 apply 整陣列與單句。要改選 `conflict` 的那一筆，就把 P 原本套的那一筆 skip。
-3. apply 之前確認：修句真的比 A 好、用的是這個義項、德文與中文都對、長度照 `len`、`form` 與 `lemmas` 照規則。不比 A 好就 skip。
+3. apply 之前確認：修句真的比 A 好、用的是這個義項、德文與中文都對、長度照 `len`、`form` 與 `lemmas` 照規則。不比 A 好就 skip。**B 改了中文的，把德文、A 的原譯、B 的修句三個並排看**：B 有沒有換掉 A 原本對的意思，有沒有漏看同一句的另一個錯（漏掉複合詞的一部分也算）；有就照第 4 點處理，原譯本來就對的 skip。
 4. B 指出的問題成立、但它的修句還有錯：skip 那一筆，把改好的寫進 `extra`。只是想換個寫法，不要寫 `extra`。
 
 ### 3-2 自己再掃一次（B 可能漏看）
