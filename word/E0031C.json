@@ -1,0 +1,687 @@
+{
+ "p_check_id": "1a44138fa37e629c",
+ "decisions": [
+  {
+   "word": "Visum",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「只剩三個月有效」的詞序讓讀者一時難以辨認剩下的是有效期。"
+  },
+  {
+   "word": "völlig",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「徹底亂成一團」把兩種表示混亂程度的說法硬接在一起。"
+  },
+  {
+   "word": "Vollkornnudel",
+   "path": "senses[0].examples[1]",
+   "type": "content",
+   "action": "skip",
+   "reason": "A 已用 meistens 表示多數情況，原句沒有錯，不必改寫"
+  },
+  {
+   "word": "Vollpension",
+   "path": "senses[0].examples[3]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：原句沒有交代旅館如何在山上提供午餐，改成直接在旅館用餐。"
+  },
+  {
+   "word": "Vorbereitung",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句沒有交代準備的是什麼活動。"
+  },
+  {
+   "word": "vorletzte",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句沒有說明是在哪一排房子中排倒數第二。"
+  },
+  {
+   "word": "Vortrag",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「報告完再生能源」直接把議題當作「報告完」的受詞，沒有清楚交代是做完一場報告。"
+  },
+  {
+   "word": "vortragen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Ergebnisse 未說明是研究結果，原譯額外限定了成果類型。"
+  },
+  {
+   "word": "Wahrheit",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Unfall 沒有交代事故的類型，原譯多寫了車禍。"
+  },
+  {
+   "word": "Wahrheit",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "die Wahrheit über den Brief 在德文中自然、可單獨理解，不必改"
+  },
+  {
+   "word": "Walken",
+   "path": "senses[0].examples[2]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：普通健走不一定需要手杖，原句把北歐式健走常用的裝備說成通用要求。"
+  },
+  {
+   "word": "Wärme",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「散發出舒服的熱」直接用感受修飾熱，改為說明暖爐帶來的感受。"
+  },
+  {
+   "word": "Wasserwandern",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：dort 缺少前文來指明租船地點。"
+  },
+  {
+   "word": "wegnehmen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "哥哥、一塊是中文翻譯時的自然選擇，不必為此改德文"
+  },
+  {
+   "word": "wegnehmen",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "改寫成 extra：B 的德文修句可用，但中文「收走」「原本給孩子遊玩的場地」不自然且沒呈現 m=2 的奪走，重寫中文"
+  },
+  {
+   "word": "weitergeben",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯把地點「在班上」插在把字句的受詞和動作之間，讀起來不順。"
+  },
+  {
+   "word": "Weltmarkt",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句自然正確，B 的修改只是換說法"
+  },
+  {
+   "word": "Werbebroschüre",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「丟進廢紙回收」把回收流程直接當作容器，改成說明小冊子的處理方式。"
+  },
+  {
+   "word": "Werk",
+   "path": "senses[1].examples[0]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：Mozart 是真實人物，依例句規則改用未具名的畫家。"
+  },
+  {
+   "word": "Werk",
+   "path": "senses[1].examples[2]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：Goethe 是真實人物，依例句規則改用課堂閱讀偏好的情境。"
+  },
+  {
+   "word": "widersprechen",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Fotos von der Kamera 可能指拍了相機的照片或相機拍的照片，改用監視畫面明確交代來源。"
+  },
+  {
+   "word": "wiederfinden",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「找不回那個裝著我舊照片的箱子」容易讀成知道箱子在哪裡卻拿不回來，這裡是找不到。"
+  },
+  {
+   "word": "Wintermonat",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「冬季月份很暗」把月份本身寫成昏暗的事物。"
+  },
+  {
+   "word": "Wintermonat",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「冬季月份裡」是逐字疊接的時間說法，改用中文日常的時間表達。"
+  },
+  {
+   "word": "Wintermonat",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「度過冬季月份」直譯德文的時間受詞，中文通常說在某地過冬。"
+  },
+  {
+   "word": "Wintermonat",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「冬季月份裡」是逐字疊接的時間說法，改用中文日常的時間表達。"
+  },
+  {
+   "word": "Wintersport",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句 gab es fast keinen Wintersport 自然通順，中文也忠實，不必改"
+  },
+  {
+   "word": "Wintertyp",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "改寫成 extra：B 的德文修句可用，但中文「做色彩分析時」多了動作，改為忠實對應 laut Farbberatung"
+  },
+  {
+   "word": "Wirtschaft",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：Universität Köln 在此是大學專名，不應單獨標註其中的 Universität。"
+  },
+  {
+   "word": "Witze erzählen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「無聊的笑話」是 dumme Witze 常見的自然譯法，屬用詞偏好"
+  },
+  {
+   "word": "Wohnheim",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Platz im Wohnheim 指住宿名額，原文沒有明說分配的是床位。"
+  },
+  {
+   "word": "Wohnungsschlüssel",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "改寫成 extra：問題成立，但 B 把 von uns 譯成「我家」、hat 譯成「留了」，改成只去掉重複的「家」"
+  },
+  {
+   "word": "Wohnungstür",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "改寫成 extra：問題成立，但 B 漏了 uns 又加了「有助於」，改寫中文"
+  },
+  {
+   "word": "womit",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Das 在例句單獨顯示時沒有指明可用來煮菜的東西。"
+  },
+  {
+   "word": "worauf",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "改寫成 extra：問題成立，但 B 的「燙手」是原文沒有的，改用「熱杯子」"
+  },
+  {
+   "word": "woraus",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「啤酒是用什麼喝的」容易讀成問喝法，woraus 問的是盛啤酒的容器。"
+  },
+  {
+   "word": "Zahnschmerzen",
+   "path": "senses[0].examples[2]",
+   "type": "content",
+   "action": "skip",
+   "reason": "原句是一般說法，自然正確，不必改寫"
+  },
+  {
+   "word": "zeitlich",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "改寫成 extra：B 的德文修句可用，但中文多了「寫」的動作，改為「完成」並保留時間上"
+  },
+  {
+   "word": "zeitlich",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「時間上，星期二的預約」重複交代時間，直接以預約時間作主語更順。"
+  },
+  {
+   "word": "Zeitungsmeldung",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Unfall 沒有說明是車禍，原譯自行補了事故類型。"
+  },
+  {
+   "word": "Zeitungsmeldung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「得知新的農夫市集的」讓得知的內容不夠完整，宜明確表示得知這個市集的存在。"
+  },
+  {
+   "word": "Zeuge",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Zeuge 也可能只是作證的人，加入事故才能讓短句單獨表達目擊證人義。"
+  },
+  {
+   "word": "Zeuge",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原文只說事故發生在路口，沒有提到汽車。"
+  },
+  {
+   "word": "Zeuge",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "改寫成 extra：問題成立，但 B 的「事發情況」多寫了有事發生，改寫中文"
+  },
+  {
+   "word": "zitieren",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句沒有明說信寫給誰，原譯的「寫了一封信過去」卻暗示寄給報社。"
+  },
+  {
+   "word": "Zufriedenheit",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：中文說「顧客的滿意很重要」會把形容感受的「滿意」直接當成抽象名詞，搭配生硬。"
+  },
+  {
+   "word": "Zufriedenheit",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「對我的祖父母來說，在鄉下過平靜的生活帶來很大的滿足」把感受者和感受隔得太遠。"
+  },
+  {
+   "word": "zugeben",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：es 在例句單獨顯示時沒有指出應承認什麼。"
+  },
+  {
+   "word": "zugeben",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：ins Fenster 容易讀成球進了窗戶裡，gegen das Fenster 明確表示球打到窗戶。"
+  },
+  {
+   "word": "Zukunftsfrage",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Das 沒有清楚指明要討論的未來議題。"
+  },
+  {
+   "word": "Zukunftsproblem",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：單說 Wasser 指的是一種資源，補上飲用水不足才能說清楚難題是什麼。"
+  },
+  {
+   "word": "Zukunftsproblem",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：dieses Zukunftsproblem 在沒有前文時未指明是什麼問題，改用上漲的房租交代。"
+  },
+  {
+   "word": "zurückbringen",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：die Leiter von gestern 需要前文解釋昨天和梯子的關係，改用物主代名詞交代梯子是鄰居的。"
+  },
+  {
+   "word": "zustimmen",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句的動詞前置可以讀成是非問句，改用 wenn 直接表達簽名的條件。"
+  },
+  {
+   "word": "Zwillingsgeburt",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「很順利」和「沒有出現問題」描述的是同一件事。"
+  },
+  {
+   "word": "Zwillingsgeburt",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「一次罕見的雙胞胎出生」把中文動作硬當可計次的名詞來修飾。"
+  }
+ ],
+ "extra": [
+  {
+   "word": "wegnehmen",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Die Stadt hat den Kindern ihren Spielplatz weggenommen, weil sie dort Wohnungen baut.",
+    "zh": "市政府奪走了孩子們的遊樂場，因為要在那裡蓋公寓。",
+    "m": 2,
+    "form": [
+     "weggenommen"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Stadt",
+      "f": [
+       "Stadt"
+      ]
+     },
+     {
+      "w": "Kind",
+      "f": [
+       "Kindern"
+      ]
+     },
+     {
+      "w": "Spielplatz",
+      "f": [
+       "Spielplatz"
+      ]
+     },
+     {
+      "w": "dort",
+      "f": [
+       "dort"
+      ]
+     },
+     {
+      "w": "Wohnung",
+      "f": [
+       "Wohnungen"
+      ]
+     },
+     {
+      "w": "bauen",
+      "f": [
+       "baut"
+      ]
+     }
+    ]
+   },
+   "reason": "B 的德文修句可用，但中文「收走」「原本給孩子遊玩的場地」不自然且沒呈現 m=2 的奪走，重寫中文"
+  },
+  {
+   "word": "Wintertyp",
+   "path": "senses[0].examples[0]",
+   "value": {
+    "de": "Bist du laut Farbberatung ein Wintertyp?",
+    "zh": "根據色彩諮詢，你屬於冬季型嗎？",
+    "m": 1,
+    "form": [
+     "Wintertyp"
+    ],
+    "len": "短",
+    "lemmas": [
+     {
+      "w": "sein",
+      "f": [
+       "Bist"
+      ]
+     },
+     {
+      "w": "Farbberatung",
+      "f": [
+       "Farbberatung"
+      ]
+     }
+    ]
+   },
+   "reason": "B 的德文修句可用，但中文「做色彩分析時」多了動作，改為忠實對應 laut Farbberatung"
+  },
+  {
+   "word": "Wohnungsschlüssel",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Die Nachbarin hat für Notfälle einen Wohnungsschlüssel von uns.",
+    "zh": "鄰居有一把我們家的鑰匙，以備急用。",
+    "m": 1,
+    "form": [
+     "Wohnungsschlüssel"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Nachbarin",
+      "f": [
+       "Nachbarin"
+      ]
+     },
+     {
+      "w": "haben",
+      "f": [
+       "hat"
+      ]
+     },
+     {
+      "w": "Notfall",
+      "f": [
+       "Notfälle"
+      ]
+     }
+    ]
+   },
+   "reason": "問題成立，但 B 把 von uns 譯成「我家」、hat 譯成「留了」，改成只去掉重複的「家」"
+  },
+  {
+   "word": "Wohnungstür",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Die neue Wohnungstür hat ein besseres Schloss und schützt uns vor Einbrechern.",
+    "zh": "新的家門有更好的鎖，能保護我們，防止小偷闖入。",
+    "m": 1,
+    "form": [
+     "Wohnungstür"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "neu",
+      "f": [
+       "neue"
+      ]
+     },
+     {
+      "w": "haben",
+      "f": [
+       "hat"
+      ]
+     },
+     {
+      "w": "gut",
+      "f": [
+       "besseres"
+      ]
+     },
+     {
+      "w": "Schloss",
+      "f": [
+       "Schloss"
+      ]
+     },
+     {
+      "w": "schützen",
+      "f": [
+       "schützt"
+      ]
+     },
+     {
+      "w": "Einbrecher",
+      "f": [
+       "Einbrechern"
+      ]
+     }
+    ]
+   },
+   "reason": "問題成立，但 B 漏了 uns 又加了「有助於」，改寫中文"
+  },
+  {
+   "word": "worauf",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Worauf hast du die heiße Tasse in der Küche gestellt?",
+    "zh": "你在廚房把那個熱杯子放在什麼上面了？",
+    "m": 1,
+    "form": [
+     "Worauf"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "heiß",
+      "f": [
+       "heiße"
+      ]
+     },
+     {
+      "w": "Tasse",
+      "f": [
+       "Tasse"
+      ]
+     },
+     {
+      "w": "Küche",
+      "f": [
+       "Küche"
+      ]
+     },
+     {
+      "w": "stellen",
+      "f": [
+       "gestellt"
+      ]
+     }
+    ]
+   },
+   "reason": "問題成立，但 B 的「燙手」是原文沒有的，改用「熱杯子」"
+  },
+  {
+   "word": "zeitlich",
+   "path": "senses[0].examples[0]",
+   "value": {
+    "de": "Den Bericht schaffe ich zeitlich nicht.",
+    "zh": "這份報告，時間上我來不及完成。",
+    "m": 1,
+    "form": [
+     "zeitlich"
+    ],
+    "len": "短",
+    "lemmas": [
+     {
+      "w": "Bericht",
+      "f": [
+       "Bericht"
+      ]
+     },
+     {
+      "w": "schaffen",
+      "f": [
+       "schaffe"
+      ]
+     }
+    ]
+   },
+   "reason": "B 的德文修句可用，但中文多了「寫」的動作，改為「完成」並保留時間上"
+  },
+  {
+   "word": "Zeuge",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Die Polizei sucht Zeugen, die gestern Abend am Bahnhof etwas gesehen haben.",
+    "zh": "警方正在找昨天晚上在火車站看到了某些情況的目擊證人。",
+    "m": 2,
+    "form": [
+     "Zeugen"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Polizei",
+      "f": [
+       "Polizei"
+      ]
+     },
+     {
+      "w": "suchen",
+      "f": [
+       "sucht"
+      ]
+     },
+     {
+      "w": "gestern",
+      "f": [
+       "gestern"
+      ]
+     },
+     {
+      "w": "Abend",
+      "f": [
+       "Abend"
+      ]
+     },
+     {
+      "w": "Bahnhof",
+      "f": [
+       "Bahnhof"
+      ]
+     },
+     {
+      "w": "sehen",
+      "f": [
+       "gesehen"
+      ]
+     }
+    ]
+   },
+   "reason": "問題成立，但 B 的「事發情況」多寫了有事發生，改寫中文"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": []
+}
