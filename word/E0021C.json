@@ -1,0 +1,363 @@
+{
+ "p_check_id": "1c92b71820abdd64",
+ "decisions": [
+  {
+   "word": "reich",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "A 的 ein reiches Frühstück 可以接受；B 的修句和第 2 句同樣是 reich an 句型，反而重複"
+  },
+  {
+   "word": "Rest",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句單獨顯示時不清楚剩下的是哪種食物。"
+  },
+  {
+   "word": "scharf",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：把 mit der neuen Kamera 移到句首，明確表示相機是拍照的工具。"
+  },
+  {
+   "word": "schneiden",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句的 im Garten 也可只修飾樹籬，應明確涵蓋修剪兩種植物的動作。"
+  },
+  {
+   "word": "schwach",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：手術後的 zum Aufstehen 指從床上起身下床，與早上起床不同。"
+  },
+  {
+   "word": "schwierig",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Wohnung 指一戶公寓，「房子」容易讓人理解為整棟住宅。"
+  },
+  {
+   "word": "setzen",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：中文通常說把名字加進名單，「放進名單」搭配生硬。"
+  },
+  {
+   "word": "sicher",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句突兀地把花園說成安全，改句交代對誰安全，並提供具體的圍欄線索。"
+  },
+  {
+   "word": "sonst",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：bis Freitag 通常包含星期五，「星期五前」容易被理解成最晚星期四。"
+  },
+  {
+   "word": "Stockwerk",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：把 ohne Aufzug 接在 Haus 後，明確指出沒有電梯的是整棟住宅。"
+  },
+  {
+   "word": "streiten",
+   "path": "senses[0].examples[0]",
+   "type": "sense_mismatch",
+   "action": "skip",
+   "reason": "這個義項 refl_optional 為 true，不加 sich 的 Die Kinder streiten schon wieder 也正確自然"
+  },
+  {
+   "word": "streiten",
+   "path": "senses[0].examples[3]",
+   "type": "sense_mismatch",
+   "action": "skip",
+   "reason": "這個義項 refl_optional 為 true，不加 uns 也正確；保留兩句有 sich、兩句沒有"
+  },
+  {
+   "word": "streng",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「開了嚴格的飲食控制」搭配不通，這裡是醫生要求遵從飲食限制。"
+  },
+  {
+   "word": "Stück",
+   "path": "senses[1].examples[1]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：原句提到了真實劇作家，改成虛構的演出情境。"
+  },
+  {
+   "word": "Tablet",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「為了長途搭火車」搭配生硬，下載電影是為了在長途車程中使用。"
+  },
+  {
+   "word": "tauschen",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：在店裡換貨通常用 umtauschen，要用 tauschen 可說 tauschen gegen 並指明換成什麼。"
+  },
+  {
+   "word": "teilnehmen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：bis Montag 通常包含星期一，原譯容易讓人以為星期一已經不能報名。"
+  },
+  {
+   "word": "tief",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "tiefe Temperaturen 在天氣報導中常用，A 的句子可以接受，B 的修句不比 A 好"
+  },
+  {
+   "word": "Tipp",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：Hast 是問對方有沒有建議的主要動詞，應列入 lemmas。"
+  },
+  {
+   "word": "Titel",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句只問標題，沒有指出是哪部作品，且 Wie lautet der Titel 搭配更自然。"
+  },
+  {
+   "word": "Titel",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：一般高等教育畢業未必授予博士頭銜，應交代是完成博士考試。"
+  },
+  {
+   "word": "Titel",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：den Titel des Meisters 搭配不自然，加入聯賽可清楚示範 den Titel gewinnen。"
+  },
+  {
+   "word": "total",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Bei dem Spiel gab es 指比賽中發生了意外的事，原譯把整場比賽說成出人意料。"
+  },
+  {
+   "word": "total",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "問題成立，但 B 的中文只加強了餓、沒有加強渴；改寫進 extra"
+  },
+  {
+   "word": "trocken",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：war 指過去的夏天，原譯容易理解成每年夏天的一般氣候。"
+  },
+  {
+   "word": "trocken",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Weißwein 特指白葡萄酒，「白酒」也可能被讀成蒸餾酒。"
+  },
+  {
+   "word": "übermorgen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：bis übermorgen 通常包含後天，原譯容易被理解為後天還就太晚。"
+  },
+  {
+   "word": "unterwegs sein",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原文描述一個週末騎車活動的量，原譯的「週末常」容易讀成每週的習慣。"
+  },
+  {
+   "word": "Verkehr",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「車流塞住」搭配不通，staut sich 指車輛堵在路上。"
+  },
+  {
+   "word": "Verkehr",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "問題成立，但 B 的「安全通行」多加了安全、少了 richtig；改寫進 extra"
+  },
+  {
+   "word": "verlieben",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：複數反身代名詞 euch 本身沒有明說彼此相愛，補上 ineinander 使對象和中文一致。"
+  },
+  {
+   "word": "Verspätung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：nachts 只表示夜間，沒有指定是半夜。"
+  }
+ ],
+ "extra": [
+  {
+   "word": "total",
+   "path": "senses[1].examples[3]",
+   "value": {
+    "de": "Nach der langen Wanderung waren alle Kinder total hungrig und durstig.",
+    "zh": "長途健行之後，所有孩子都餓壞了，也渴壞了。",
+    "m": 1,
+    "form": [
+     "total"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "lang",
+      "f": [
+       "langen"
+      ]
+     },
+     {
+      "w": "Wanderung",
+      "f": [
+       "Wanderung"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "waren"
+      ]
+     },
+     {
+      "w": "Kind",
+      "f": [
+       "Kinder"
+      ]
+     },
+     {
+      "w": "hungrig",
+      "f": [
+       "hungrig"
+      ]
+     },
+     {
+      "w": "durstig",
+      "f": [
+       "durstig"
+      ]
+     }
+    ]
+   },
+   "reason": "total 同時加強 hungrig 與 durstig，中文兩者都要有程度；德文與標註不變"
+  },
+  {
+   "word": "Verkehr",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Kinder sollten früh lernen, wie man sich im Verkehr richtig verhält.",
+    "zh": "孩子們應該及早學會在交通中怎麼做才正確。",
+    "m": 1,
+    "form": [
+     "Verkehr"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Kind",
+      "f": [
+       "Kinder"
+      ]
+     },
+     {
+      "w": "sollen",
+      "f": [
+       "sollten"
+      ]
+     },
+     {
+      "w": "früh",
+      "f": [
+       "früh"
+      ]
+     },
+     {
+      "w": "lernen",
+      "f": [
+       "lernen"
+      ]
+     },
+     {
+      "w": "richtig",
+      "f": [
+       "richtig"
+      ]
+     },
+     {
+      "w": "verhalten",
+      "f": [
+       "verhält"
+      ]
+     }
+    ]
+   },
+   "reason": "原譯「在路上交通中」拗口；照 richtig verhalten 譯成怎麼做才正確，不加原文沒有的安全；德文與標註不變"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": [
+  {
+   "id": "w001",
+   "view": "accept",
+   "reason": "sein 的不規則變化（bin、ist、waren 等）程式對不到，form 照句中寫法標記正確，是誤判"
+  },
+  {
+   "id": "w002",
+   "view": "accept",
+   "reason": "sein 的不規則變化（bin、ist、waren 等）程式對不到，form 照句中寫法標記正確，是誤判"
+  },
+  {
+   "id": "w003",
+   "view": "accept",
+   "reason": "sein 的不規則變化（bin、ist、waren 等）程式對不到，form 照句中寫法標記正確，是誤判"
+  },
+  {
+   "id": "w004",
+   "view": "accept",
+   "reason": "sein 的不規則變化（bin、ist、waren 等）程式對不到，form 照句中寫法標記正確，是誤判"
+  },
+  {
+   "id": "w005",
+   "view": "accept",
+   "reason": "sein 的不規則變化（bin、ist、waren 等）程式對不到，form 照句中寫法標記正確，是誤判"
+  }
+ ]
+}
