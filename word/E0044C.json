@@ -1,0 +1,866 @@
+{
+"p_check_id": "610f305724bcf21c",
+"decisions": [
+{
+"word": "Alliierte",
+"path": "senses[0].examples[1]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "原譯通順且忠實；修譯加了「如何」「更多」，原文沒有"
+},
+{
+"word": "Alltagskultur",
+"path": "senses[0].examples[1]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "原譯自然正確，只是換說法"
+},
+{
+"word": "altern",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「躺在陽光下」是照 in der Sonne liegen 的字面翻譯"
+},
+{
+"word": "Alterung",
+"path": "senses[0].examples[0]",
+"type": "de_unnatural",
+"action": "skip",
+"reason": "原句單獨看也清楚是泛指；修句另加 kann 與肌肉，不必要"
+},
+{
+"word": "Amerika",
+"path": "senses[0].examples[1]",
+"type": "content",
+"action": "skip",
+"reason": "原句正確：美洲北起加拿大、南到智利的合恩角，不必改寫"
+},
+{
+"word": "anfällig",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "原譯正確通順，只是換說法"
+},
+{
+"word": "Anfangsjahr",
+"path": "senses[0].examples[0]",
+"type": "de_unnatural",
+"action": "apply",
+"reason": "同意：補出是經營咖啡館的頭幾年，使例句單獨顯示時可理解"
+},
+{
+"word": "Anfangsjahr",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "原譯正確；修譯多了「剛搬到」"
+},
+{
+"word": "Anhang",
+"path": "senses[0].examples[1]",
+"type": "de_unnatural",
+"action": "apply",
+"reason": "同意：把要求補寄寫成完整問句，並明示缺少的是附件"
+},
+{
+"word": "Anhang",
+"path": "senses[1].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「年輕女性追隨者」在網紅語境容易讀成追隨某種理念"
+},
+{
+"word": "Anlass",
+"path": "senses[0].examples[1]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "原譯正確；修譯加了「正好」、漏了「對我來說」"
+},
+{
+"word": "Anlass",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：原譯把太多成分疊在「契機」前面"
+},
+{
+"word": "annähern",
+"path": "senses[1].examples[1]",
+"type": "de_unnatural",
+"action": "apply",
+"reason": "同意：原句的 Westen 無從判斷是哪個地方的西部，改以總部薪資為比較基準"
+},
+{
+"word": "annähern",
+"path": "senses[1].examples[3]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "修譯漏了 stark（大幅），改寫成 extra"
+},
+{
+"word": "anpreisen",
+"path": "senses[0].examples[1]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「吹捧成奇蹟」缺少比較語氣，讀來生硬"
+},
+{
+"word": "anpreisen",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：原譯接連用了兩次「推銷」"
+},
+{
+"word": "anpreisen",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：原譯讓「特別環保」像是吹捧的結果，原文是公司以此作為宣傳說法"
+},
+{
+"word": "anprobieren",
+"path": "senses[0].examples[1]",
+"type": "de_unnatural",
+"action": "apply",
+"reason": "同意：線上不能直接試穿鞋子，原句把兩種不同的行為當成同一動作比較"
+},
+{
+"word": "anreisen",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：bis spätestens 18 Uhr 含六點，「最晚……前」同時給了含與不含的兩種期限"
+},
+{
+"word": "Anschaffung",
+"path": "senses[0].examples[0]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「一筆昂貴的購置」是德文名詞片語的直譯"
+},
+{
+"word": "Anschaffung",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：große Anschaffung 指花費較大的採購，「大件」容易被理解成體積大"
+},
+{
+"word": "Anschlussflug",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：原譯把航班本身當成時間終點，中文可直接交代轉機時間"
+},
+{
+"word": "anspannen",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：原譯把「把繩子」放在地點之前，打斷動作"
+},
+{
+"word": "Anspannung",
+"path": "senses[0].examples[0]",
+"type": "de_unnatural",
+"action": "apply",
+"reason": "同意：補明緊張發生在考試前，讓例句單獨顯示時可辨識情境"
+},
+{
+"word": "Anspannung",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「散一段長長的步」不符合中文搭配"
+},
+{
+"word": "Ansprache",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：原譯把「致詞」當成「講」的主語，語序生硬"
+},
+{
+"word": "Ansprechpartner",
+"path": "senses[0].examples[1]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「您處理帳單相關問題的窗口」容易誤讀成由收件人處理帳單問題"
+},
+{
+"word": "Ansprechpartner",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「該找的聯絡人是」重複交代聯絡的意思"
+},
+{
+"word": "anspruchsvoll",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「對吃比」語序生硬，挑嘴已指明比較的是飲食要求"
+},
+{
+"word": "antransportieren",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：Festival 未交代是音樂節，Helfer 也未限定為志工"
+},
+{
+"word": "Anweisung",
+"path": "senses[0].examples[1]",
+"type": "de_unnatural",
+"action": "apply",
+"reason": "同意：將 Anweisung 用於店員給的具體說明，避免誤教組裝手冊通常叫 Anweisung"
+},
+{
+"word": "Anweisung",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「給病人手術後那段時間的詳細指示」修飾層次太多"
+},
+{
+"word": "anzünden",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「把烤肉架點火」容易被理解成要點燃架子本身"
+},
+{
+"word": "Aperitif",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「所有新來的客人」和「入住當天」擠在同一句讓施受關係不清"
+},
+{
+"word": "Arbeitgeberwechsel",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：德國的 Krankenkasse 是健康保險機構，台灣通常不稱「健保公司」"
+},
+{
+"word": "Arbeitnehmer",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：Rentenversicherung 指提供退休年金的保險，「退休保險」容易被讀成泛稱"
+},
+{
+"word": "Arbeitsablauf",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「打擾工作流程」搭配生硬，廚房作業可直接說明受影響的事"
+},
+{
+"word": "Arbeitserleichterung",
+"path": "senses[0].examples[0]",
+"type": "de_unnatural",
+"action": "apply",
+"reason": "同意：補出減輕工作負擔的具體設備，避免單獨顯示時不知道指什麼"
+},
+{
+"word": "Arbeitserleichterung",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：Altenheim 在台灣照護語境可譯安養機構"
+},
+{
+"word": "Arbeitsklima",
+"path": "senses[0].examples[1]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「工作氣氛友善又開放」直接套用了形容人的詞"
+},
+{
+"word": "Arbeitsplatzgarantie",
+"path": "senses[0].examples[1]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「給所有員工提供到」語序不順，改明保障期限"
+},
+{
+"word": "Arbeitsplatzgarantie",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「有未來的工作保障」像逐詞拼接"
+},
+{
+"word": "Arbeitsstil",
+"path": "senses[0].examples[1]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "修譯把 chaotisch 弱化成「有點亂」；原譯可接受"
+},
+{
+"word": "Arbeitstag",
+"path": "senses[0].examples[1]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「我的工作日是從……開始的」按德文詞序直譯"
+},
+{
+"word": "Arbeitstag",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「經過漫長的工作日」不符合中文口語搭配"
+},
+{
+"word": "Arbeitsweg",
+"path": "senses[0].examples[1]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：台灣常稱 Podcast 節目，播客也可能被理解為節目主持人"
+},
+{
+"word": "Arbeitsweg",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「路程要花多久」把 distance 的感覺帶進時間問句，直接問通勤所需時間更自然"
+},
+{
+"word": "Arbeitsweise",
+"path": "senses[0].examples[1]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「仔細的工作方式」是德文定語直譯"
+},
+{
+"word": "Arbeitsweise",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：原譯疊了兩層「……時」和「工作方式是什麼樣子」"
+},
+{
+"word": "Argument",
+"path": "senses[0].examples[1]",
+"type": "de_unnatural",
+"action": "apply",
+"reason": "同意：原句把論據和感覺直接相比，改句說清楚論據用來支持看法"
+},
+{
+"word": "Argument",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「佐證她的論據」讓讀者誤以為研究數據在證明另一組證據"
+},
+{
+"word": "Argumentationstechnik",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「他說的事實」語意不清，原句指支撐論證的事實資料"
+},
+{
+"word": "asiatisch",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "修譯漏譯目標字 asiatisch（亞洲）"
+},
+{
+"word": "Assistent",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：醫療情境中 die Patienten schaffen 指能看完病人，「應付」語氣不當"
+},
+{
+"word": "Atemübung",
+"path": "senses[0].examples[0]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「對抗壓力」照字面硬譯，這裡說的是讓壓力減輕"
+},
+{
+"word": "Atemübung",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：原譯把兩項活動都擠進「都是以……開始」的長結構"
+},
+{
+"word": "atmungsaktiv",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "原譯正確；修譯漏了「我」(mir)"
+},
+{
+"word": "aua",
+"path": "senses[0].examples[2]",
+"type": "de_unnatural",
+"action": "apply",
+"reason": "同意：從孩子的角度敘述，不必讓讀者判斷護理師正在給誰打針"
+},
+{
+"word": "Audioguide",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "原譯可接受；修譯多了「更多」"
+},
+{
+"word": "Audioguide-Sequenz",
+"path": "senses[0].examples[2]",
+"type": "de_unnatural",
+"action": "apply",
+"reason": "同意：牌子上的號碼需要在裝置上輸入，不能直接按牌子上的字"
+},
+{
+"word": "auffrischen",
+"path": "senses[0].examples[0]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：中文日常不說「溫習我的法文」，我的意思可由主語帶出"
+},
+{
+"word": "auffrischen",
+"path": "senses[0].examples[3]",
+"type": "de_unnatural",
+"action": "apply",
+"reason": "同意：淡黃色用合寫的形容詞 hellgelb，避免把深淺和顏色當成兩個修飾成分"
+},
+{
+"word": "aufklären",
+"path": "senses[0].examples[1]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「帳單的這個誤會」語序生硬"
+},
+{
+"word": "aufklären",
+"path": "senses[0].examples[3]",
+"type": "de_unnatural",
+"action": "apply",
+"reason": "同意：aufklären 可用於查明爭執的原因，原句把爭執本身當成要澄清的事"
+},
+{
+"word": "aufkommen",
+"path": "senses[0].examples[2]",
+"type": "de_unnatural",
+"action": "apply",
+"reason": "同意：用第二格說明流行的是寬褲，原句 mit den weiten Hosen 搭配鬆散"
+},
+{
+"word": "aufkommen",
+"path": "senses[0].examples[3]",
+"type": "de_unnatural",
+"action": "apply",
+"reason": "同意：原句沒有線索指出新興的職業是什麼，改寫可單獨閱讀"
+},
+{
+"word": "aufkommen",
+"path": "senses[1].examples[0]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：中文通常說賠償損失，不說「賠償這個損失」"
+},
+{
+"word": "aufkommen",
+"path": "senses[2].examples[3]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「相當重地落在」是德文程度副詞的直譯"
+},
+{
+"word": "Aufmerksamkeit",
+"path": "senses[0].examples[0]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：這是致詞結尾的用語，「謝謝各位的注意」不符合台灣中文慣用的致謝方式"
+},
+{
+"word": "Aufmerksamkeit",
+"path": "senses[0].examples[1]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「需要家人很多的關心和時間」照德文並列名詞的結構直譯"
+},
+{
+"word": "Aufmerksamkeit",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「把注意力放在一件事上一小段時間」時間成分擺在長述語後面"
+},
+{
+"word": "Aufmerksamkeit",
+"path": "senses[1].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「來自麵包店的甜點小禮物」堆疊太多修飾"
+},
+{
+"word": "aufsteigen",
+"path": "senses[1].examples[0]",
+"type": "de_unnatural",
+"action": "apply",
+"reason": "同意：補明要跨上的交通工具，避免單獨顯示時不清楚要坐哪裡"
+},
+{
+"word": "aufteilen",
+"path": "senses[0].examples[1]",
+"type": "de_unnatural",
+"action": "apply",
+"reason": "同意：以 zu viert aufteilen 表示四人分攤，避免把數學的 durch vier teilen 和 aufteilen 混搭"
+},
+{
+"word": "aufwärtsgehen",
+"path": "senses[0].examples[3]",
+"type": "de_unnatural",
+"action": "apply",
+"reason": "同意：用 weiter aufwärtsgehen 表示持續好轉，原句 mehr aufwärts 的程度表達不自然"
+},
+{
+"word": "aufwecken",
+"path": "senses[0].examples[3]",
+"type": "de_unnatural",
+"action": "apply",
+"reason": "同意：回憶的常見搭配是 Erinnerungen wecken，改句以原本不專心的學生示範喚醒注意力"
+},
+{
+"word": "Aufzählung",
+"path": "senses[0].examples[0]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "「清單」不是 Aufzählung 的意思，改寫成 extra"
+},
+{
+"word": "Aufzählung",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「長長地列舉完」是名詞修飾語的直譯"
+},
+{
+"word": "augenblicklich",
+"path": "senses[0].examples[1]",
+"type": "de_unnatural",
+"action": "apply",
+"reason": "同意：原句說狗聽到名字就服從，卻未說出牠做了什麼"
+},
+{
+"word": "augenblicklich",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "修譯加了原文沒有的「找到住處」"
+},
+{
+"word": "ausatmen",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：die Lunge abhören 指肺部聽診，「聽我的肺」是直譯"
+},
+{
+"word": "Ausbau",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：Dachbodenausbau 在這裡是把閣樓整修成可居住的空間，未說面積擴大"
+},
+{
+"word": "Ausbildungsberuf",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「一種適合我的、需職業訓練的職業」多層定語造成停頓"
+},
+{
+"word": "Ausbildungsberuf",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「職訓職業」不是台灣中文的慣用說法，原文指需要職業訓練才能入行的職業"
+},
+{
+"word": "Ausbildungsleiter",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「對職業學校有疑問」容易被理解成懷疑學校本身"
+},
+{
+"word": "Ausbildungsplatz",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：Bewerbungen 指求職申請，未指定是投遞履歷"
+},
+{
+"word": "ausbrechen",
+"path": "senses[0].examples[1]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：Magen-Darm-Grippe 指腸胃炎，「腸胃型流感」會誤教為流行性感冒的一種"
+},
+{
+"word": "ausbrechen",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「在森林裡爆發火災」照德語直譯，中文一般說森林起火或發生火災"
+},
+{
+"word": "Ausgleich",
+"path": "senses[0].examples[1]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「平衡在電腦前的工作」照字面直譯，未說清楚是用運動調劑工作生活"
+},
+{
+"word": "Ausgleich",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「付給乘客250歐元的補償」缺少指明款項的名詞"
+},
+{
+"word": "auskommen",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：原譯說和習慣相處，中文應明示是和人相處、適應習慣"
+},
+{
+"word": "auslösen",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「某些食物可能會引起某些人過敏」重複又不順"
+},
+{
+"word": "aussagekräftig",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：工作申請的 Zeugnisse 可包含任職證明或推薦評語，原譯把它限定為成績證明"
+},
+{
+"word": "aussagekräftig",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：原譯疊加「關於……」和「具參考價值」兩組修飾，讀來拗口"
+},
+{
+"word": "Ausstand",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「更好的工作時間」是按德文詞序直譯"
+},
+{
+"word": "Ausstand",
+"path": "senses[1].examples[0]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「要辦離職請客」把動詞直接拿來當作活動名稱"
+},
+{
+"word": "Ausstand",
+"path": "senses[1].examples[1]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「離職請客時」像逐字拼接，改明目的便於單獨理解"
+},
+{
+"word": "Ausstand",
+"path": "senses[1].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「參加……的離職請客」搭配生硬"
+},
+{
+"word": "Ausstand",
+"path": "senses[1].examples[3]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「烤肉會作為離職請客」直譯名詞結構"
+},
+{
+"word": "Ausstellungsverbot",
+"path": "senses[0].examples[0]",
+"type": "de_unnatural",
+"action": "apply",
+"reason": "同意：規定適用於某幅畫，用 für etwas gilt ein Verbot 比把畫當成接受禁令者自然"
+},
+{
+"word": "Auszubildende",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「在為秋天找」把季節當成招募的受益者"
+},
+{
+"word": "Autoverkehr",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「減少汽車交通」照詞面硬譯，原文是減少汽車上路的流量"
+},
+{
+"word": "Bach",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「越過一條小溪」像從上方跨越，橋壞的情境重點是得自行過溪"
+},
+{
+"word": "Backen",
+"path": "senses[0].examples[1]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「秤量份量」重複又生硬"
+},
+{
+"word": "Backkönig",
+"path": "senses[0].examples[1]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：zum Backkönig gewählt 是獲得代表優勝者的稱號，不只是被評為很會烘焙"
+},
+{
+"word": "Backkönig",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：用「不可思議」形容麵包不夠具體，原文此處是在讚嘆成品"
+},
+{
+"word": "baldig",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「現在就已經在打包很多箱子」語序生硬，且容易理解成把紙箱本身打包"
+},
+{
+"word": "barrierefrei",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「改建成無障礙的了嗎」缺少說明改建成果的名詞"
+},
+{
+"word": "Basiskenntnisse",
+"path": "senses[0].examples[3]",
+"type": "de_unnatural",
+"action": "apply",
+"reason": "同意：把模糊的 Karten und Wetter 改為具體的兩項基礎知識"
+},
+{
+"word": "Beauftragung",
+"path": "senses[0].examples[3]",
+"type": "de_unnatural",
+"action": "apply",
+"reason": "同意：用 Beauftragung mit 表示委派的任務，原句接 als 容易和任命職位混淆"
+},
+{
+"word": "bedenken",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "修譯刪掉 leider 的遺憾語氣；原譯可接受"
+}
+],
+"extra": [
+{
+"word": "annähern",
+"path": "senses[1].examples[3]",
+"value": {
+"de": "In der Übersetzung hat Paul den Stil des Textes stark an die moderne Sprache angenähert.",
+"zh": "保羅翻譯時，讓文章的風格大幅向現代語言靠攏。",
+"m": 1,
+"form": [
+"angenähert"
+],
+"len": "長",
+"lemmas": [
+{
+"w": "Übersetzung",
+"f": [
+"Übersetzung"
+]
+},
+{
+"w": "Stil",
+"f": [
+"Stil"
+]
+},
+{
+"w": "Text",
+"f": [
+"Textes"
+]
+},
+{
+"w": "stark",
+"f": [
+"stark"
+]
+},
+{
+"w": "modern",
+"f": [
+"moderne"
+]
+},
+{
+"w": "Sprache",
+"f": [
+"Sprache"
+]
+}
+]
+},
+"reason": "原譯堆疊生硬；保留 stark（大幅）"
+},
+{
+"word": "Aufzählung",
+"path": "senses[0].examples[0]",
+"value": {
+"de": "Die Aufzählung ist unvollständig.",
+"zh": "列舉的內容並不完整。",
+"m": 1,
+"form": [
+"Aufzählung"
+],
+"len": "短",
+"lemmas": [
+{
+"w": "sein",
+"f": [
+"ist"
+]
+},
+{
+"w": "unvollständig",
+"f": [
+"unvollständig"
+]
+}
+]
+},
+"reason": "「這個列舉」生硬，改成自然說法並保留列舉的意思"
+}
+],
+"doubt_views": [],
+"warn_views": []
+}
