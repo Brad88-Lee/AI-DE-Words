@@ -1,0 +1,832 @@
+{
+ "p_check_id": "95972a9cf423cc4f",
+ "decisions": [
+  {
+   "word": "Lieferung",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Ersatzteile 指用來替換損壞部件的零件，原譯擴大為所有零件"
+  },
+  {
+   "word": "Linie",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯「新路線開到」是自然說法，非錯誤"
+  },
+  {
+   "word": "Lippe",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "護唇膏是通稱，屬用詞偏好"
+  },
+  {
+   "word": "locker",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯可懂，屬換說法"
+  },
+  {
+   "word": "los",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：此處詢問物品異狀用 was ist mit etwas los，原句把 etwas los 直接當成設備出問題的述語"
+  },
+  {
+   "word": "los",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯的快點和動作快相鄰重複"
+  },
+  {
+   "word": "losfahren",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：此處 losfahren 著重車輛開始移動，原譯的開走容易被理解為已經離去"
+  },
+  {
+   "word": "Mahlzeit",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯少量多餐的對比清楚，B 的改寫加了「正餐」"
+  },
+  {
+   "word": "Mahlzeit",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯可懂，屬換說法"
+  },
+  {
+   "word": "Mauer",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句以 alte 和 alt 重複說同一堵牆的年代"
+  },
+  {
+   "word": "maximal",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "最高速限是台灣常用說法，且保留 maximal 的意思"
+  },
+  {
+   "word": "maximal",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯裝瓶意思清楚，屬換說法"
+  },
+  {
+   "word": "Mechaniker",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯通順，屬換說法"
+  },
+  {
+   "word": "Mehrwertsteuer",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Handwerker 在開帳單的情境是提供專業技術服務的師傅"
+  },
+  {
+   "word": "meinetwegen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：一開頭說我這邊可以時，中文還不知道同意的是哪件事"
+  },
+  {
+   "word": "meinetwegen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "方向對但修句有瑕疵，改寫進 extra"
+  },
+  {
+   "word": "meinetwegen",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯的因為我讓你們等容易讀成道歉的原因從句未完"
+  },
+  {
+   "word": "Meldung",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：舊句未說明通報事項及要描述的對象"
+  },
+  {
+   "word": "messen",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：messen sich 在競賽情境說的是較量，原譯的比較實力像事後做比較"
+  },
+  {
+   "word": "Metropole",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：巨大的大都會在相鄰的修飾語重複大"
+  },
+  {
+   "word": "Metropole",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：住的花費像按德文名詞化用法直譯，中文常用居住成本"
+  },
+  {
+   "word": "Metzger",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Steaks 沒有指定是牛肉，肉排可保留原文的範圍"
+  },
+  {
+   "word": "Migrant",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯的以移民的身分從義大利來較生硬"
+  },
+  {
+   "word": "Minderheit",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯可懂，屬換說法"
+  },
+  {
+   "word": "miteinander",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：sich verstehen 表示關係重新融洽，原譯的和好容易讀成一次正式和解的行動"
+  },
+  {
+   "word": "Mitglied",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的修譯丟掉目標字「成員」"
+  },
+  {
+   "word": "mittlerweile",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "mittlerweile 也可表示「在這段時間裡」，原句正確"
+  },
+  {
+   "word": "mittlerweile",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：用過去完成式和次數交代在住院期間已發生的照料，讓 mittlerweile 有對應的時間進展"
+  },
+  {
+   "word": "Modell",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句單獨可懂，B 的 Modell von der Kaffeemaschine 不自然"
+  },
+  {
+   "word": "möglichst",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯的盡可能靠近大學的公寓堆疊修飾，程度放到後半句較自然"
+  },
+  {
+   "word": "Mond",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯保留目標字「月亮」，屬換說法"
+  },
+  {
+   "word": "Mond",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯的晚上很晚重複，且與後面的動作缺少停頓"
+  },
+  {
+   "word": "Müllabfuhr",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的修譯較累贅，原譯可懂"
+  },
+  {
+   "word": "Mülltonne",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Karton 此處與 Papier 並列的是材料，紙箱只涵蓋紙板製品的一種"
+  },
+  {
+   "word": "mutig",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：原句漏列修飾 Mal 的序數 ersten"
+  },
+  {
+   "word": "nachdem",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：時間從句要交代飯後開始入睡的事件，原句只說他在睡覺"
+  },
+  {
+   "word": "nachdenken",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：länger 比較考慮的時間長短，原譯容易被讀成思考程度的增加"
+  },
+  {
+   "word": "Nachfrage",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：因果陳述和可惜疊在一起，容易不清楚說話者遺憾什麼"
+  },
+  {
+   "word": "Nachfrage",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Nachfragen 在此是多次向服務生催要帳單，不是追問帳單內容"
+  },
+  {
+   "word": "Nachhilfe",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：上課後輔導容易讀成上課後才去輔導，以接受搭配可避免歧義"
+  },
+  {
+   "word": "nachschlagen",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：例句單獨顯示時看不出 hier 指哪裡，補出查閱用的詞彙表"
+  },
+  {
+   "word": "Nachspeise",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：推薦您我們自製的連續兩個人稱代詞使句子難讀"
+  },
+  {
+   "word": "Nachteil",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：以完整名詞取代指涉不明的 das"
+  },
+  {
+   "word": "Nachwuchs",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "方向對但修句有瑕疵，改寫進 extra"
+  },
+  {
+   "word": "nah",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "方向對但修句有瑕疵，改寫進 extra"
+  },
+  {
+   "word": "Netz",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：kein Netz 在手機語境表示收不到行動網路訊號，原譯容易理解成沒有上網服務"
+  },
+  {
+   "word": "Neuigkeit",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯可懂，B 的修譯漏 schon"
+  },
+  {
+   "word": "Nichtraucher",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "方向對但修句有瑕疵，改寫進 extra"
+  },
+  {
+   "word": "Nichtraucher",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的「過敏需求」不通順，原譯可懂"
+  },
+  {
+   "word": "noch mal",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：解釋一次去火車站的路是逐字翻譯搭配"
+  },
+  {
+   "word": "noch mal",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：machen 在這個烹調情境表示照著食譜做菜，不能直接說做一道食譜"
+  },
+  {
+   "word": "normalerweise",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：交通工具誤點的慣用說法是 Verspätung haben"
+  },
+  {
+   "word": "nötig",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：需要帶文件的 Termin 指預約好的辦事時間，赴約容易理解成私人約會"
+  },
+  {
+   "word": "nötig",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯的多工作一些時間按德文語序組合，中文以多工作一會兒較自然"
+  },
+  {
+   "word": "Notruf",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "112 在歐洲普遍適用，原句正確"
+  },
+  {
+   "word": "nutzen",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：von meiner Schwester 可指作者、所有人或送書的人，改用關係從句明示作者"
+  },
+  {
+   "word": "obere",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "方向對但修句有瑕疵，改寫進 extra"
+  },
+  {
+   "word": "Ofen",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：明確讓 mit Holz 修飾爐子的燃料，避免被讀成拿木頭一起煮"
+  },
+  {
+   "word": "offenbar",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：此處 schon 應與有人在家的狀態自然連讀"
+  },
+  {
+   "word": "offenbar",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：falschen 指送錯收件地點，原譯的另一戶未交代發生了錯誤"
+  },
+  {
+   "word": "offenbar",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "方向對但修句有瑕疵，改寫進 extra"
+  },
+  {
+   "word": "öffentlich",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列描述 Mal 的序數 ersten"
+  },
+  {
+   "word": "Öffentlichkeit",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "B 的 Der Rücktritt 一樣指涉不明，原句可懂"
+  },
+  {
+   "word": "Öffentlichkeit",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句的 über die Luft 沒說報告討論空氣的什麼面向"
+  },
+  {
+   "word": "offiziell",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "方向對但修句有瑕疵，改寫進 extra"
+  },
+  {
+   "word": "Öko-",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Ökostrom 在電力使用語境指綠電，原譯的生態友善電力不夠具體"
+  },
+  {
+   "word": "optimistisch",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "Ich bin da ganz optimistisch 是自然說法；B 的 für 搭配較不自然"
+  },
+  {
+   "word": "Orchester",
+   "path": "senses[0].examples[0]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：以曲目類型取代真實人物名稱，保留樂團演出的情境"
+  },
+  {
+   "word": "Original",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：行政告知中的 leider 是對條件不符表示遺憾，台灣公文語境也通常將 Original 稱為正本"
+  }
+ ],
+ "extra": [
+  {
+   "word": "meinetwegen",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Wenn alle anderen lieber am Samstag kommen wollen, können wir das Treffen meinetwegen verschieben.",
+    "zh": "如果其他人都比較想星期六來，我沒意見，我們可以把聚會改期。",
+    "m": 1,
+    "form": [
+     "meinetwegen"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "gern",
+      "f": [
+       "lieber"
+      ]
+     },
+     {
+      "w": "Samstag",
+      "f": [
+       "Samstag"
+      ]
+     },
+     {
+      "w": "kommen",
+      "f": [
+       "kommen"
+      ]
+     },
+     {
+      "w": "wollen",
+      "f": [
+       "wollen"
+      ]
+     },
+     {
+      "w": "können",
+      "f": [
+       "können"
+      ]
+     },
+     {
+      "w": "Treffen",
+      "f": [
+       "Treffen"
+      ]
+     },
+     {
+      "w": "verschieben",
+      "f": [
+       "verschieben"
+      ]
+     }
+    ]
+   },
+   "reason": "延期假設往後，改期較準；保留我沒意見"
+  },
+  {
+   "word": "Nachwuchs",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Der Fußballverein investiert viel Geld in den Nachwuchs, damit später gute Spieler aus der Region kommen.",
+    "zh": "這家足球俱樂部投入大量資金培養新生代，好讓本地日後能出優秀的球員。",
+    "m": 2,
+    "form": [
+     "Nachwuchs"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Fußballverein",
+      "f": [
+       "Fußballverein"
+      ]
+     },
+     {
+      "w": "investieren",
+      "f": [
+       "investiert"
+      ]
+     },
+     {
+      "w": "viel",
+      "f": [
+       "viel"
+      ]
+     },
+     {
+      "w": "Geld",
+      "f": [
+       "Geld"
+      ]
+     },
+     {
+      "w": "spät",
+      "f": [
+       "später"
+      ]
+     },
+     {
+      "w": "gut",
+      "f": [
+       "gute"
+      ]
+     },
+     {
+      "w": "Spieler",
+      "f": [
+       "Spieler"
+      ]
+     },
+     {
+      "w": "Region",
+      "f": [
+       "Region"
+      ]
+     },
+     {
+      "w": "kommen",
+      "f": [
+       "kommen"
+      ]
+     }
+    ]
+   },
+   "reason": "B 增譯「更多」，改成不增譯的版本"
+  },
+  {
+   "word": "nah",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Meine ältere Schwester ist mir besonders nah, wir reden über alles.",
+    "zh": "我和我姊姊特別親近，我們什麼都能聊。",
+    "m": 2,
+    "form": [
+     "nah"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "alt",
+      "f": [
+       "ältere"
+      ]
+     },
+     {
+      "w": "Schwester",
+      "f": [
+       "Schwester"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "ist"
+      ]
+     },
+     {
+      "w": "besonders",
+      "f": [
+       "besonders"
+      ]
+     },
+     {
+      "w": "reden",
+      "f": [
+       "reden"
+      ]
+     }
+    ]
+   },
+   "reason": "採 B 的德文，中文補上 besonders 的「特別」"
+  },
+  {
+   "word": "Nichtraucher",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Seit dem ersten Januar ist mein Vater endlich überzeugter Nichtraucher.",
+    "zh": "從一月一日起，我爸爸總算成了堅決不吸菸的人。",
+    "m": 1,
+    "form": [
+     "Nichtraucher"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Januar",
+      "f": [
+       "Januar"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "ist"
+      ]
+     },
+     {
+      "w": "Vater",
+      "f": [
+       "Vater"
+      ]
+     },
+     {
+      "w": "endlich",
+      "f": [
+       "endlich"
+      ]
+     },
+     {
+      "w": "überzeugt",
+      "f": [
+       "überzeugter"
+      ]
+     }
+    ]
+   },
+   "reason": "B 丟了目標字「不吸菸者」的意思，改成通順又保留的譯法"
+  },
+  {
+   "word": "obere",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Die Gläser stehen im oberen Schrank links neben dem Herd.",
+    "zh": "杯子放在爐子左邊的上層櫃子裡。",
+    "m": 2,
+    "form": [
+     "oberen"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Glas",
+      "f": [
+       "Gläser"
+      ]
+     },
+     {
+      "w": "stehen",
+      "f": [
+       "stehen"
+      ]
+     },
+     {
+      "w": "Schrank",
+      "f": [
+       "Schrank"
+      ]
+     },
+     {
+      "w": "links",
+      "f": [
+       "links"
+      ]
+     },
+     {
+      "w": "Herd",
+      "f": [
+       "Herd"
+      ]
+     }
+    ]
+   },
+   "reason": "B 的修譯仍不通順"
+  },
+  {
+   "word": "offenbar",
+   "path": "senses[1].examples[2]",
+   "value": {
+    "de": "Seine offenbare Freude über das Geschenk hat uns alle gerührt.",
+    "zh": "他收到禮物時明顯很開心，讓我們大家都很感動。",
+    "m": 1,
+    "form": [
+     "offenbare"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Freude",
+      "f": [
+       "Freude"
+      ]
+     },
+     {
+      "w": "Geschenk",
+      "f": [
+       "Geschenk"
+      ]
+     },
+     {
+      "w": "rühren",
+      "f": [
+       "gerührt"
+      ]
+     }
+    ]
+   },
+   "reason": "B 的喜形於色丟了目標字「明顯的」"
+  },
+  {
+   "word": "offiziell",
+   "path": "senses[0].examples[0]",
+   "value": {
+    "de": "Der Termin der Eröffnung ist jetzt offiziell.",
+    "zh": "開幕日期現在正式確定了。",
+    "m": 1,
+    "form": [
+     "offiziell"
+    ],
+    "len": "短",
+    "lemmas": [
+     {
+      "w": "Termin",
+      "f": [
+       "Termin"
+      ]
+     },
+     {
+      "w": "Eröffnung",
+      "f": [
+       "Eröffnung"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "ist"
+      ]
+     },
+     {
+      "w": "jetzt",
+      "f": [
+       "jetzt"
+      ]
+     }
+    ]
+   },
+   "reason": "採 B 的德文，中文不增譯「公布」"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": []
+}
