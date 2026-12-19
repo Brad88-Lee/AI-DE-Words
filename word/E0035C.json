@@ -1,0 +1,491 @@
+{
+ "p_check_id": "668702f1d3551c9d",
+ "decisions": [
+  {
+   "word": "erschrecken",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：受到驚嚇較生硬，改成嚇一跳並把響亮改為聲響很大"
+  },
+  {
+   "word": "erschrecken",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯「很吵的音樂」通順正確，改譯加了「太」，屬換說法"
+  },
+  {
+   "word": "erschrecken",
+   "path": "senses[2].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「別嚇到喔」在口語中清楚，屬換說法"
+  },
+  {
+   "word": "ersetzen",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：die Kosten für die Reparatur 更清楚表達賠償修理費"
+  },
+  {
+   "word": "erste",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "Nehmen Sie die erste Straße rechts und dann geradeaus 是常見的指路說法，不需改"
+  },
+  {
+   "word": "erstellen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「在星期五之前」已表達期限，改譯屬換說法"
+  },
+  {
+   "word": "erwarten",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「我對你期待很高」是自然的中文"
+  },
+  {
+   "word": "erwarten",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「可惜食物因此不夠」生硬，改譯較通順"
+  },
+  {
+   "word": "Erzählung",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Laut 消除 nach 的時間歧義"
+  },
+  {
+   "word": "erziehen",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「教養孩子非常嚴格」通順且對應義項，屬換說法"
+  },
+  {
+   "word": "etwas gefallen lassen",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "so etwas gefallen lassen 是慣用說法，原句可單獨理解"
+  },
+  {
+   "word": "etwas gefallen lassen",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "so etwas 是此慣用語的常見用法，原句可單獨理解，改句也改掉 beschwert"
+  },
+  {
+   "word": "eventuell",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「可能的損壞」生硬，「任何損壞」自然"
+  },
+  {
+   "word": "eventuell",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯正確；改譯「不時之需」丟掉緊急狀況的資訊"
+  },
+  {
+   "word": "ewig",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Gipfel der Berge 單複數不搭，修句自然"
+  },
+  {
+   "word": "extra",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：去掉多一張與額外的重複，補出年幼"
+  },
+  {
+   "word": "Fachleute",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句可單獨理解；改句的 Methode zur Dämmung 生硬，中文也弱化了警告"
+  },
+  {
+   "word": "fair",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "這句 m 是光明正大的，改譯運動家精神讓人認不出義項"
+  },
+  {
+   "word": "falls",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯在口語可接受，改譯多加「沒傘用」"
+  },
+  {
+   "word": "Fantasie",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯名詞組過長，改譯通順"
+  },
+  {
+   "word": "Feierabend",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "am Feierabend 也是正確用法，原譯正確，屬換說法"
+  },
+  {
+   "word": "Ferien-",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「咖啡館的假期打工」搭配不自然，暑期工讀涵蓋 im Sommer"
+  },
+  {
+   "word": "festnehmen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「直接被逮捕」有歧義，direkt 是就在機場"
+  },
+  {
+   "word": "Festplatte",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯通順正確，屬換說法"
+  },
+  {
+   "word": "festsetzen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：festsetzen 是規定，最晚星期五表達期限"
+  },
+  {
+   "word": "feststellen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：fehlte 是查無訂房，不是紀錄不見"
+  },
+  {
+   "word": "finanziell",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯通順正確，屬換說法"
+  },
+  {
+   "word": "flach",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「平底的舒適鞋子」語序生硬"
+  },
+  {
+   "word": "Fläche",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：ebene 才符合避免傾倒的情境"
+  },
+  {
+   "word": "Fläche",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句文法正確可理解；改句改掉 deshalb 的因果，沒有必要"
+  },
+  {
+   "word": "fließend",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "fließende Englischkenntnisse in Wort und Schrift 是徵才廣告常見說法"
+  },
+  {
+   "word": "Flüssigkeit",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「攝取液體」是生硬直譯"
+  },
+  {
+   "word": "Flüssigkeit",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：中文說流失水分"
+  },
+  {
+   "word": "folgend",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "am folgenden Tag 在敘述句中可單獨理解，改句的 Übernachtung 是多加的"
+  },
+  {
+   "word": "fordern",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯拗口，改譯清楚"
+  },
+  {
+   "word": "Forderung",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Forderungen nach 才是正確搭配"
+  },
+  {
+   "word": "Förderung",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「促進閱讀的樂趣」搭配不通"
+  },
+  {
+   "word": "Fortbildung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯易讀成組長開的課程"
+  },
+  {
+   "word": "Fortschritt",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「你進步得很好」自然，屬換說法"
+  },
+  {
+   "word": "Fortschritt",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯可讀，改譯漏掉 schon"
+  },
+  {
+   "word": "frech",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯修飾語過長，改譯自然"
+  },
+  {
+   "word": "Freiheit",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "skip",
+   "reason": "erste 在本詞庫是數詞（num.），依規則數字不列 lemmas"
+  },
+  {
+   "word": "Freiheit",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯可讀且保留享受；改譯把 genießen 改成喜歡，較不自然"
+  },
+  {
+   "word": "Freude",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：補出喜悅的來由，原譯「喜悅大得不得了」不自然"
+  },
+  {
+   "word": "Frieden",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「再次恢復」重複"
+  },
+  {
+   "word": "frieren",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "這句 m 是結冰，原譯正確；改譯霜凍反而不易認出義項"
+  },
+  {
+   "word": "Frist",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「到星期五截止」重複"
+  },
+  {
+   "word": "Frisur",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「剪了一個很短的髮型」搭配不自然"
+  },
+  {
+   "word": "führen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "這句 m 是進行（談話），原譯保留義項；改譯讓義項認不出"
+  },
+  {
+   "word": "führen",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "zu den Gleisen 是德國車站常見說法，譯月台正確，原句無誤"
+  },
+  {
+   "word": "führen",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯正確；改譯用「真可惜」評論爭吵不合語氣"
+  },
+  {
+   "word": "Gang",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "skip",
+   "reason": "erste 在本詞庫是數詞（num.），依規則數字不列 lemmas"
+  },
+  {
+   "word": "Gang",
+   "path": "senses[1].examples[0]",
+   "type": "lemma_wrong",
+   "action": "skip",
+   "reason": "erste 在本詞庫是數詞（num.），依規則數字不列 lemmas"
+  },
+  {
+   "word": "Gang",
+   "path": "senses[2].examples[1]",
+   "type": "lemma_wrong",
+   "action": "skip",
+   "reason": "erste 在本詞庫是數詞（num.），依規則數字不列 lemmas"
+  },
+  {
+   "word": "Gang",
+   "path": "senses[2].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：danach 是副詞，應列進 lemmas"
+  },
+  {
+   "word": "Gang",
+   "path": "senses[3].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯通順正確，屬換說法"
+  },
+  {
+   "word": "garantieren",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「星期五前」已表達期限，改譯屬換說法"
+  },
+  {
+   "word": "Gebäck",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「配咖啡有糕點」不通順"
+  },
+  {
+   "word": "Gebäude",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「嚴格禁止」正確，屬換說法"
+  },
+  {
+   "word": "Gedanke",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「想到考試的念頭」重複"
+  },
+  {
+   "word": "Gefahr",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句可單獨理解，目標字就是籠統名詞，改句換掉句型沒有必要"
+  },
+  {
+   "word": "Gefängnis",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯「改為現在必須」不通順"
+  },
+  {
+   "word": "Gefühl",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：這裡是情緒，感情容易誤讀"
+  },
+  {
+   "word": "Gegensatz",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句文法正確可理解，改句屬換說法"
+  },
+  {
+   "word": "geheim",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「食譜非常秘密」不自然"
+  },
+  {
+   "word": "Gehsteig",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句正確可理解，改句換掉整個情境沒有必要"
+  },
+  {
+   "word": "gelten",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：älteren 是年紀較大，不是高年級"
+  },
+  {
+   "word": "genauso",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "Mir geht es genauso 是自然的回應，原句可單獨理解"
+  },
+  {
+   "word": "genehmigen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯「申請…的案子」層層疊加"
+  }
+ ],
+ "extra": [],
+ "doubt_views": [],
+ "warn_views": []
+}
