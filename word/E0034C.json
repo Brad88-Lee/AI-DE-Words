@@ -1,0 +1,459 @@
+{
+ "p_check_id": "a923648f773131ad",
+ "decisions": [
+  {
+   "word": "dicht",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯不密封已正確，只是換說法"
+  },
+  {
+   "word": "dicht",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "Bahn 譯電車可接受，改德文只是換說法"
+  },
+  {
+   "word": "dienen",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：飯店不宜用 dienen，改成公務人員為市民服務較自然"
+  },
+  {
+   "word": "Diplom",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "Informatik 在台灣也常稱資訊工程，原譯可接受"
+  },
+  {
+   "word": "Doppel-",
+   "path": "senses[0].examples[1]",
+   "type": "content",
+   "action": "skip",
+   "reason": "原句正確，改寫只是換情境"
+  },
+  {
+   "word": "drin",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "Ist noch Milch drin 是自然口語，中文也清楚"
+  },
+  {
+   "word": "Droge",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "加 mütterlicherseits 不必要；改用 extra 只修中文的過去語境"
+  },
+  {
+   "word": "Droge",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Wurzeln 本身屬於植物，改成乾燥葉子與根的例子較清楚"
+  },
+  {
+   "word": "eben",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "加 jüngerer 不必要，原譯可接受"
+  },
+  {
+   "word": "ebenso",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "Mir geht es ebenso 單獨可懂，原句沒問題"
+  },
+  {
+   "word": "eher",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Wohnung 是公寓，中文也更通順"
+  },
+  {
+   "word": "eher",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：早該與提早疊用，修譯通順"
+  },
+  {
+   "word": "eilen",
+   "path": "senses[0].examples[2]",
+   "type": "de_grammar",
+   "action": "skip",
+   "reason": "B 的修句 obwohl 與 doch 疊用、musst du so eilen 生硬；改用 extra"
+  },
+  {
+   "word": "eindeutig",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：bis Freitag 含星期五，最晚星期五較準確"
+  },
+  {
+   "word": "eindeutig",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "eindeutig klar 是常見搭配；修句時態混用"
+  },
+  {
+   "word": "einerseits",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句自然，修譯又漏了一方面另一方面"
+  },
+  {
+   "word": "Einfahrt",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Parkhaus 是停車大樓，Einfahrt 是車輛入口"
+  },
+  {
+   "word": "Einfall",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：修譯較通順"
+  },
+  {
+   "word": "einführen",
+   "path": "senses[1].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句可接受，只是換說法"
+  },
+  {
+   "word": "Einführung",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "推行比設置貼近 Einführung，廚餘桶可接受"
+  },
+  {
+   "word": "Einführung",
+   "path": "senses[1].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句正確，加主題只是換說法"
+  },
+  {
+   "word": "einnehmen",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "學校活動收錢，園遊會合理"
+  },
+  {
+   "word": "einsetzen",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "verstehen 不帶受詞自然"
+  },
+  {
+   "word": "einsetzen",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：補出爭取的目標較通順"
+  },
+  {
+   "word": "einstellen",
+   "path": "senses[1].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Größe 會被誤解為座椅尺寸"
+  },
+  {
+   "word": "eintreten",
+   "path": "senses[1].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "修句可用但中文真的來了不像發生義；改用 extra"
+  },
+  {
+   "word": "eintreten",
+   "path": "senses[3].examples[2]",
+   "type": "content",
+   "action": "skip",
+   "reason": "原句情境可接受，修譯又增譯按劇情"
+  },
+  {
+   "word": "Einwohner",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "附近反而不準確，原譯可接受"
+  },
+  {
+   "word": "einzahlen",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：避免 ihr 指涉不明"
+  },
+  {
+   "word": "entfernen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：bis Montag 含星期一"
+  },
+  {
+   "word": "Entfernung",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Welche Entfernung liegt 不自然"
+  },
+  {
+   "word": "enthalten",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "Der Preis enthält 是正確自然的說法"
+  },
+  {
+   "word": "Entlassung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯爭取缺受詞"
+  },
+  {
+   "word": "entschlossen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：修譯搭配較自然"
+  },
+  {
+   "word": "entstehen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：正在出現一座公園不自然"
+  },
+  {
+   "word": "entweder … oder",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "中文要嘛要嘛偏離不是就是的義項；改用 extra 保留德文 hier 與原譯"
+  },
+  {
+   "word": "erfahren",
+   "path": "senses[1].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：中文經歷了很多貧窮不通順，德文 große Armut 也較自然"
+  },
+  {
+   "word": "Erhöhung",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句自然，修句去掉 mir 反而生硬"
+  },
+  {
+   "word": "erleichtern",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Schmerzen 一般搭配 lindern"
+  },
+  {
+   "word": "ernsthaft",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯危險非常嚴重搭配不自然"
+  },
+  {
+   "word": "Ernte",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：klein ausfallen 不自然，gering 較好"
+  },
+  {
+   "word": "Ersatz",
+   "path": "senses[0].examples[3]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：statt 與 als Ersatz 重複"
+  }
+ ],
+ "extra": [
+  {
+   "word": "Droge",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Für meinen Onkel war Kaffee am Morgen wie eine Droge.",
+    "zh": "對我舅舅來說，以前早上的咖啡就像會讓人上癮的東西。",
+    "m": 2,
+    "form": [
+     "Droge"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Onkel",
+      "f": [
+       "Onkel"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "war"
+      ]
+     },
+     {
+      "w": "Kaffee",
+      "f": [
+       "Kaffee"
+      ]
+     },
+     {
+      "w": "Morgen",
+      "f": [
+       "Morgen"
+      ]
+     }
+    ]
+   },
+   "reason": "補出 war 的過去語境，並把會上癮改成會讓人上癮"
+  },
+  {
+   "word": "eilen",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Warum eilst du so, obwohl wir noch genug Zeit haben?",
+    "zh": "我們明明還有足夠的時間，你為什麼這麼趕？",
+    "m": 1,
+    "form": [
+     "eilst"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "so",
+      "f": [
+       "so"
+      ]
+     },
+     {
+      "w": "noch",
+      "f": [
+       "noch"
+      ]
+     },
+     {
+      "w": "genug",
+      "f": [
+       "genug"
+      ]
+     },
+     {
+      "w": "Zeit",
+      "f": [
+       "Zeit"
+      ]
+     },
+     {
+      "w": "haben",
+      "f": [
+       "haben"
+      ]
+     }
+    ]
+   },
+   "reason": "原句陳述句接問號不妥，改成問句加 obwohl 子句"
+  },
+  {
+   "word": "eintreten",
+   "path": "senses[1].examples[0]",
+   "value": {
+    "de": "Der erwartete Stromausfall ist tatsächlich eingetreten.",
+    "zh": "預期中的停電真的發生了。",
+    "m": 1,
+    "form": [
+     "eingetreten"
+    ],
+    "len": "短",
+    "lemmas": [
+     {
+      "w": "erwartet",
+      "f": [
+       "erwartete"
+      ]
+     },
+     {
+      "w": "Stromausfall",
+      "f": [
+       "Stromausfall"
+      ]
+     },
+     {
+      "w": "tatsächlich",
+      "f": [
+       "tatsächlich"
+      ]
+     }
+    ]
+   },
+   "reason": "採 B 的德文補出事件，中文改成發生以對應義項"
+  },
+  {
+   "word": "entweder … oder",
+   "path": "senses[0].examples[0]",
+   "value": {
+    "de": "Entweder du kommst mit oder du bleibst hier.",
+    "zh": "你不是跟我們一起來，就是留在這裡。",
+    "m": 1,
+    "form": [
+     "Entweder",
+     "oder"
+    ],
+    "len": "短",
+    "lemmas": [
+     {
+      "w": "mitkommen",
+      "f": [
+       "kommst",
+       "mit"
+      ]
+     },
+     {
+      "w": "bleiben",
+      "f": [
+       "bleibst"
+      ]
+     },
+     {
+      "w": "hier",
+      "f": [
+       "hier"
+      ]
+     }
+    ]
+   },
+   "reason": "德文補 hier 對應原譯留在這裡，中文保留不是就是"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": []
+}
