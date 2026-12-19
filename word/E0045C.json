@@ -1,0 +1,743 @@
+{
+"p_check_id": "ebb36f9ac34a5821",
+"decisions": [
+{
+"word": "Bedienung",
+"path": "senses[2].examples[2]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "原譯通順正確，B 只是換說法"
+},
+{
+"word": "Bedürfnis",
+"path": "senses[0].examples[1]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "原譯可懂，B 的「住宿服務」為原文沒有的增譯"
+},
+{
+"word": "Bedürfnis",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "原譯正確，B 的修譯弱化了 starkes"
+},
+{
+"word": "beeindrucken",
+"path": "senses[0].examples[1]",
+"type": "de_unnatural",
+"action": "apply",
+"reason": "同意：原句只用 das 指涉沒有交代的行為，改句寫出安娜做了什麼"
+},
+{
+"word": "beeindrucken",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：Unfall 只指事故，原文沒有說是車禍"
+},
+{
+"word": "befürworten",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "原譯可懂，B 漏譯 unser"
+},
+{
+"word": "Begabung",
+"path": "senses[0].examples[1]",
+"type": "lemma_wrong",
+"action": "skip",
+"reason": "序數詞屬數字，整輪一致不列入 lemmas"
+},
+{
+"word": "Begabung",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "中文省略受詞很自然，原譯無誤"
+},
+{
+"word": "Begegnung",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：原譯先說「我們」再補出兩人身分，讀起來不順"
+},
+{
+"word": "Behälter",
+"path": "senses[0].examples[1]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "原譯可懂，只是換說法"
+},
+{
+"word": "Behälter",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "Behälter 是容器，改成垃圾桶會模糊目標字"
+},
+{
+"word": "Beherrschen",
+"path": "senses[0].examples[1]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「重視能熟練掌握記帳」結構生硬，Buchhaltung 指會計記帳工作"
+},
+{
+"word": "beherrschen",
+"path": "senses[0].examples[1]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：große Teile 表示範圍廣大，原譯「大部分」額外斷定涵蓋多數地區"
+},
+{
+"word": "beherrschen",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "B 的修譯拿掉目標意思「精通」"
+},
+{
+"word": "beherrschen",
+"path": "senses[1].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「幾乎快」重複"
+},
+{
+"word": "Beitritt",
+"path": "senses[0].examples[3]",
+"type": "lemma_wrong",
+"action": "skip",
+"reason": "序數詞屬數字，整輪一致不列入 lemmas"
+},
+{
+"word": "belegen",
+"path": "senses[1].examples[3]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "原譯通順，只是換說法"
+},
+{
+"word": "belegen",
+"path": "senses[2].examples[1]",
+"type": "de_unnatural",
+"action": "skip",
+"reason": "原句德文自然，無須改寫"
+},
+{
+"word": "Belohnung",
+"path": "senses[0].examples[2]",
+"type": "de_unnatural",
+"action": "apply",
+"reason": "同意：用 entlaufen 描述寵物走失，並明示賞金是用來徵求線索"
+},
+{
+"word": "belügen",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "「就是」對應 einfach，原譯無誤"
+},
+{
+"word": "Benzintank",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "這裡的 eigentlich 譯「到底」表示好奇也自然"
+},
+{
+"word": "bereithalten",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "原譯可懂，只是換說法"
+},
+{
+"word": "bereithalten",
+"path": "senses[0].examples[3]",
+"type": "de_unnatural",
+"action": "skip",
+"reason": "原句邏輯清楚，無須改寫"
+},
+{
+"word": "bereitstellen",
+"path": "senses[0].examples[1]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：原譯的「提供所有員工必要的防護衣」可被讀成提供員工本身"
+},
+{
+"word": "Bergblick",
+"path": "senses[0].examples[1]",
+"type": "lemma_wrong",
+"action": "apply",
+"reason": "同意：比較數量的 mehr 是 viel 的比較級"
+},
+{
+"word": "Bergblick",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "原譯通順，只是換說法"
+},
+{
+"word": "Bergtour",
+"path": "senses[0].examples[1]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "雨衣可以涵蓋 Regenjacke，B 又漏了「你」"
+},
+{
+"word": "Bergwanderung",
+"path": "senses[0].examples[3]",
+"type": "lemma_wrong",
+"action": "skip",
+"reason": "序數詞屬數字，整輪一致不列入 lemmas"
+},
+{
+"word": "Berufsberatung",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：Handwerk 涵蓋水電、木工等技藝職業，「手工業」容易被讀成只做手工製品"
+},
+{
+"word": "Berufsfindungstest",
+"path": "senses[0].examples[3]",
+"type": "de_unnatural",
+"action": "apply",
+"reason": "同意：用 auf Platz eins stehen 表示排名最高，原句 als bester Beruf stand dort 的語序生硬"
+},
+{
+"word": "Berufspraktikum",
+"path": "senses[0].examples[0]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：中文通常說在某處實習，「做職場實習」搭配生硬"
+},
+{
+"word": "Berufspraktikum",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "原譯通順，只是換說法"
+},
+{
+"word": "Berufspraktikum",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：zwei Berufspraktika 交代實習的次數，未限定在兩家不同的飯店"
+},
+{
+"word": "Besatzung",
+"path": "senses[1].examples[0]",
+"type": "de_unnatural",
+"action": "apply",
+"reason": "同意：補出佔領的地點，讓短句可以單獨理解"
+},
+{
+"word": "Besatzungszone",
+"path": "senses[0].examples[0]",
+"type": "content",
+"action": "apply",
+"reason": "同意：戰後柏林本身分四個佔領區，改用確實屬於蘇聯佔領區的布蘭登堡"
+},
+{
+"word": "Beschwerde",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "B 的修譯拿掉義項意思「申訴」"
+},
+{
+"word": "Beschwerde",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "B 的修譯讓目標字「抱怨」看不出來"
+},
+{
+"word": "besiedeln",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：leeres Land 著重尚無住民，「空曠」主要描述地形開闊"
+},
+{
+"word": "Besitz",
+"path": "senses[0].examples[1]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "im Besitz 表示歸屬，原譯正確"
+},
+{
+"word": "Besitz",
+"path": "senses[0].examples[3]",
+"type": "de_unnatural",
+"action": "apply",
+"reason": "同意：把持有證件放進常見的領取包裹情境，避免把換照或報考需要的照片當成臨場應帶物品"
+},
+{
+"word": "Besondere",
+"path": "senses[0].examples[0]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「這道食譜」的量詞容易讓人以為在說菜餚而非食譜"
+},
+{
+"word": "bestens",
+"path": "senses[0].examples[2]",
+"type": "de_unnatural",
+"action": "apply",
+"reason": "同意：原句說有了導航就熟知路況，改用熟悉地區的人來示範 sich auskennen"
+},
+{
+"word": "bestimmen",
+"path": "senses[0].examples[3]",
+"type": "de_unnatural",
+"action": "skip",
+"reason": "辨認哪種蘑菇有毒本身就是鑑定，原句可用"
+},
+{
+"word": "betragen",
+"path": "senses[0].examples[3]",
+"type": "de_unnatural",
+"action": "skip",
+"reason": "über dreißig Grad 是自然德文"
+},
+{
+"word": "Betreffzeile",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "原譯可懂，B 的修譯改變重點"
+},
+{
+"word": "Betriebsversammlung",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "原譯可懂，只是換說法"
+},
+{
+"word": "betroffen",
+"path": "senses[1].examples[1]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：Unfall 未指定車禍，原譯的「震驚的沉默」也不自然"
+},
+{
+"word": "betroffen",
+"path": "senses[1].examples[2]",
+"type": "de_unnatural",
+"action": "apply",
+"reason": "同意：meine Kündigung 也可指我主動辭職，改寫明示發出通知的是雇主"
+},
+{
+"word": "Beutel",
+"path": "senses[0].examples[1]",
+"type": "lemma_wrong",
+"action": "skip",
+"reason": "序數詞屬數字，整輪一致不列入 lemmas"
+},
+{
+"word": "Bewerbungsgespräch",
+"path": "senses[0].examples[1]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "原譯可懂，只是換說法"
+},
+{
+"word": "Bewerbungsgespräch",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：wie etwas gelaufen ist 問過程如何，「面試結果」容易被讀成錄取與否"
+},
+{
+"word": "Bewerbungsunterlagen",
+"path": "senses[0].examples[1]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "「六月底前」是常見期限說法"
+},
+{
+"word": "Bewerbungsunterlagen",
+"path": "senses[0].examples[3]",
+"type": "de_unnatural",
+"action": "apply",
+"reason": "同意：補出邀請的是面談，讓句子單獨顯示時也能理解"
+},
+{
+"word": "bezeichnen",
+"path": "senses[0].examples[1]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "B 加了原文沒有的「德國」"
+},
+{
+"word": "bezeichnen",
+"path": "senses[1].examples[1]",
+"type": "de_unnatural",
+"action": "skip",
+"reason": "B 的改句不比原句自然，原句可用"
+},
+{
+"word": "bezeichnen",
+"path": "senses[1].examples[3]",
+"type": "de_unnatural",
+"action": "skip",
+"reason": "mit Schildern bezeichnet 是常見說法，原句可用"
+},
+{
+"word": "Beziehungsproblem",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：原譯的「有兩位同事之間的關係出了問題」疊了兩種主語"
+},
+{
+"word": "Bezug",
+"path": "senses[1].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「床套上乾淨的床套」容易把床與動詞套連讀成同一個名詞"
+},
+{
+"word": "Bezug",
+"path": "senses[2].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：原譯把退休金拆成「退休金機構……發的給付金」，讀來累贅"
+},
+{
+"word": "Bezug",
+"path": "senses[3].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「取得……電力供應」逐字對譯 Bezug，不符合中文的用電表達"
+},
+{
+"word": "Bezug",
+"path": "senses[3].examples[3]",
+"type": "lemma_wrong",
+"action": "apply",
+"reason": "同意：比較數量的 mehr 是 viel 的比較級，與前面的 viel 分別列一筆"
+},
+{
+"word": "Bienenstock",
+"path": "senses[0].examples[1]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：養蜂人採收蜂蜜，「自己產的」容易把人當成產蜜者"
+},
+{
+"word": "Bienenstock",
+"path": "senses[0].examples[3]",
+"type": "lemma_wrong",
+"action": "apply",
+"reason": "同意：此處表示超過某個數量的 mehr 應列原級 viel"
+},
+{
+"word": "Bilanzbuchhalter",
+"path": "senses[0].examples[0]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「工作是……人員」把職務與人的稱謂生硬相接"
+},
+{
+"word": "Bildergeschichte",
+"path": "senses[0].examples[1]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「有六張圖的圖畫故事」讀來重複"
+},
+{
+"word": "Bildergeschichte",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：原譯用過長的修飾堆在故事前面"
+},
+{
+"word": "Bioprodukt",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "選擇問句用「到底」自然，B 的「都買」反而含糊"
+},
+{
+"word": "Bioprodukt",
+"path": "senses[0].examples[3]",
+"type": "content",
+"action": "apply",
+"reason": "同意：有機標章不代表完全未使用任何農藥，改成說明符合有機栽培規範"
+},
+{
+"word": "Blickkontakt",
+"path": "senses[0].examples[1]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「太多直接的眼神接觸」是把德文名詞片語逐字翻出來"
+},
+{
+"word": "Blumenstillleben",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：bis Mai 只給出月份，原譯「到五月前」自行提前了截止點"
+},
+{
+"word": "Blumenstillleben",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "「老的畫」雖平淡但正確，年代久遠可能誇大"
+},
+{
+"word": "Blüte",
+"path": "senses[0].examples[1]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：in voller Blüte 強調花朵盛開，原譯只交代處在花期"
+},
+{
+"word": "Blüte",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「花期期間」意思重複"
+},
+{
+"word": "Bootstour",
+"path": "senses[0].examples[1]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「萊茵河的乘船遊覽」是按德文定語結構直譯"
+},
+{
+"word": "Bootstour",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「我們今天的乘船遊覽被取消」按德文逐詞翻譯"
+},
+{
+"word": "brr",
+"path": "senses[0].examples[0]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：Brr 是冷得發抖的語氣，「嗚」容易讓人理解成哭聲"
+},
+{
+"word": "brr",
+"path": "senses[0].examples[1]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：原譯用「嗚」容易被讀成哭聲，原文是冷得發抖"
+},
+{
+"word": "brr",
+"path": "senses[0].examples[3]",
+"type": "de_unnatural",
+"action": "apply",
+"reason": "同意：用感嘆詞直接表達嫌惡，比敘述大喊 brr 更像日常用法"
+},
+{
+"word": "Brustkorb",
+"path": "senses[0].examples[1]",
+"type": "de_unnatural",
+"action": "skip",
+"reason": "heben nach oben 的重複輕微，原句可用"
+},
+{
+"word": "Brustkorb",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：胸部 X 光是台灣醫療情境的常見說法，原譯「胸廓的X光」生硬"
+},
+{
+"word": "brutto",
+"path": "senses[0].examples[3]",
+"type": "lemma_wrong",
+"action": "skip",
+"reason": "序數詞屬數字，整輪一致不列入 lemmas"
+},
+{
+"word": "Buchung",
+"path": "senses[0].examples[1]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「預訂確認的電子郵件」按德文順序堆疊名詞"
+},
+{
+"word": "Buchung",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "B 漏譯 leider"
+},
+{
+"word": "Buchung",
+"path": "senses[1].examples[0]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "原譯可懂，只是換說法"
+},
+{
+"word": "Buchung",
+"path": "senses[1].examples[1]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "義項是入帳，改成交易會讓目標意思看不出"
+},
+{
+"word": "Bulgarien",
+"path": "senses[0].examples[1]",
+"type": "de_unnatural",
+"action": "apply",
+"reason": "同意：德語通常用 Urlaub machen 或 in den Urlaub fahren，zum Urlaub fahren 搭配生硬"
+},
+{
+"word": "Bundesrepublik Deutschland",
+"path": "senses[0].examples[2]",
+"type": "de_unnatural",
+"action": "apply",
+"reason": "同意：護照書冊的外封面用 Einband 較準確，Deckblatt 容易被讀成內頁的封面紙"
+},
+{
+"word": "Bürgerinitiative",
+"path": "senses[0].examples[1]",
+"type": "lemma_wrong",
+"action": "apply",
+"reason": "同意：此處的 mehr 是數量比較，原級應填 viel"
+},
+{
+"word": "Bürgerinitiative",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「連署簽名」語義重疊，中文常以份計算連署"
+},
+{
+"word": "Bürgerinitiative",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「又重新」重複，且中文直接說道路興建計畫即可"
+},
+{
+"word": "Büro-Tiefenentspannung",
+"path": "senses[0].examples[0]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「做辦公室深度放鬆」動詞搭配不完整"
+},
+{
+"word": "Bushaltestelle",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「遷移三個月」像是遷移作業本身要做三個月"
+},
+{
+"word": "Chip",
+"path": "senses[1].examples[2]",
+"type": "de_unnatural",
+"action": "apply",
+"reason": "同意：寵物晶片可用於識別身分，原句容易讓人誤會晶片能追蹤位置"
+},
+{
+"word": "Chorsingen",
+"path": "senses[0].examples[1]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "原譯通順，只是換說法"
+},
+{
+"word": "christlich",
+"path": "senses[0].examples[3]",
+"type": "de_unnatural",
+"action": "skip",
+"reason": "aber 的對照合理，原句可用"
+},
+{
+"word": "Computerkenntnisse",
+"path": "senses[0].examples[1]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「很好的電腦能力和英文能力」重複用能力並列，原文的 sehr gut 只直接修飾電腦技能"
+},
+{
+"word": "Damenkunstschule",
+"path": "senses[0].examples[3]",
+"type": "de_unnatural",
+"action": "apply",
+"reason": "同意：Bilder von jungen Frauen 可能是女性畫的畫，也可能是畫中人物，改用 Werke von Malerinnen 明確指出作者"
+},
+{
+"word": "Dankbarkeit",
+"path": "senses[0].examples[0]",
+"type": "de_unnatural",
+"action": "apply",
+"reason": "同意：補明感謝的原因，讓短句單獨顯示時有情境"
+},
+{
+"word": "Dankbarkeit",
+"path": "senses[0].examples[2]",
+"type": "lemma_wrong",
+"action": "skip",
+"reason": "序數詞屬數字，整輪一致不列入 lemmas"
+},
+{
+"word": "Dankbarkeit",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "原譯通順，只是換說法"
+},
+{
+"word": "Dankeschön",
+"path": "senses[0].examples[1]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：Nachbarin 只說是女性鄰居，「太太」擅自加上了婚姻身分"
+},
+{
+"word": "daran",
+"path": "senses[0].examples[2]",
+"type": "de_unnatural",
+"action": "apply",
+"reason": "同意：讓 dass 子句說清楚 daran 指代的內容，原句需要前文才能確定"
+},
+{
+"word": "daran",
+"path": "senses[0].examples[3]",
+"type": "zh_wrong",
+"action": "apply",
+"reason": "同意：「搖晃得很危險」把危險當成搖晃的程度"
+},
+{
+"word": "daraufhin",
+"path": "senses[0].examples[0]",
+"type": "de_unnatural",
+"action": "apply",
+"reason": "同意：補出先前發生的事，讓 daraufhin 的承接關係可單獨理解"
+},
+{
+"word": "daraufhin",
+"path": "senses[0].examples[2]",
+"type": "zh_wrong",
+"action": "skip",
+"reason": "B 的修譯失去 daraufhin 的「因此」"
+}
+],
+"extra": [],
+"doubt_views": [],
+"warn_views": []
+}
