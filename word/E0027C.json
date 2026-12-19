@@ -1,0 +1,314 @@
+{
+ "p_check_id": "0cba53c687df2d79",
+ "decisions": [
+  {
+   "word": "Krippe",
+   "path": "senses[1].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "同意牛棚是增譯，但改成飼料槽看不出是馬槽這個意思；改寫在 extra"
+  },
+  {
+   "word": "Krippe",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「一座場景」的量詞搭配不自然，這裡指實體的耶穌誕生布景。"
+  },
+  {
+   "word": "Krippe",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Krippe 是盛飼料的槽，句中是給母牛使用，譯成「馬槽」容易讓人誤以為專供馬匹使用。"
+  },
+  {
+   "word": "Kündigung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「公司的工作很少」容易讀成公司沒幾種工作可做，這裡說的是業務量不足。"
+  },
+  {
+   "word": "Lackieren",
+   "path": "senses[0].examples[1]",
+   "type": "content",
+   "action": "skip",
+   "reason": "原句是一般的通風提醒，本身合理；修句的 für frische Luft 反而不自然，不比 A 好"
+  },
+  {
+   "word": "Latein",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：單獨顯示時看不出 das Studium 指的是什麼科系。"
+  },
+  {
+   "word": "Lehre",
+   "path": "senses[1].examples[2]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：Darwin 是真實人物，依例句規則改用未具名的人物。"
+  },
+  {
+   "word": "Lernertyp",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「你是哪一種學習者類型」把人和類別直接用「是」連接，應以「屬於」表達歸類。"
+  },
+  {
+   "word": "Leseort",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「小閱讀地點」搭配不通，應說明那是一個可供閱讀的小地方。"
+  },
+  {
+   "word": "Limonade",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「一瓶」只是中文需要的量詞，Eine 本來就是一份；修句漏了數量，不比 A 好"
+  },
+  {
+   "word": "lohnen",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：例句單獨呈現時，Das 沒有可辨認的指涉。"
+  },
+  {
+   "word": "lösen",
+   "path": "senses[0].examples[3]",
+   "type": "content",
+   "action": "skip",
+   "reason": "溶解發泡錠再喝是日常說明，原句合理；修句的 den Saft 沒交代是什麼果汁，不比 A 好"
+  },
+  {
+   "word": "Magenschmerzen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：warm 表示溫熱，原譯的「熱」把溫度說高了。"
+  },
+  {
+   "word": "mager",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「成果貧乏」搭配生硬，此處描述談判取得的成果有限。"
+  },
+  {
+   "word": "Medienverhalten",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：unter zehn 明確排除已滿十歲的孩子，原譯「十歲以下」可被理解成包括十歲。"
+  },
+  {
+   "word": "Medizinstudium",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「醫學系的學業要讀很久」把學系和學業疊在一起，造成語意重複。"
+  },
+  {
+   "word": "Meeresluft",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原句德文與中文都通順正確，修句沒必要地改了德文"
+  },
+  {
+   "word": "Meerjungfrau",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：關係子句的 die 可指 Figur 或 Meerjungfrau，改寫後清楚交代在港邊的是雕像。"
+  },
+  {
+   "word": "Milchprodukt",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：vertragen 表示身體能否耐受某種食物，並未說是消化機能出了問題。"
+  },
+  {
+   "word": "Mitschüler",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：jemandem bei den Hausaufgaben helfen 是協助同學做作業，「幫同學寫作業」可能讀成代寫。"
+  },
+  {
+   "word": "Möbelstück",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：von meinem Opa 可以接在 Holz 或 Möbelstück 後，原句沒有說清楚爺爺的是木材還是家具。"
+  },
+  {
+   "word": "Mobilität",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：老年情境中的 Mobilität 指維持行動的能力，並非科技語境常用的「移動性」。"
+  },
+  {
+   "word": "Mobilität",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "同意機動性不對，但修句丟掉了名詞、看不出義項；改寫在 extra"
+  },
+  {
+   "word": "Motorraum",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：要打開的是引擎蓋，Motorraum 指的是引擎所在的空間。"
+  },
+  {
+   "word": "Naturliebhaber",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Wanderung 指健行活動，原譯多出了具體的「路線」。"
+  },
+  {
+   "word": "Neffe",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：klein 表示孩子年紀小，中文的「小兒子」可能被理解成排行最小的兒子。"
+  },
+  {
+   "word": "Neueröffnung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「重新開幕，預計在明年夏天」在主語和謂語之間不必要地停頓，整個名詞串使行文不順。"
+  }
+ ],
+ "extra": [
+  {
+   "word": "Krippe",
+   "path": "senses[1].examples[0]",
+   "value": {
+    "de": "Im Stall steht eine alte Krippe.",
+    "zh": "畜舍裡有一個舊馬槽。",
+    "m": 1,
+    "form": [
+     "Krippe"
+    ],
+    "len": "短",
+    "lemmas": [
+     {
+      "w": "Stall",
+      "f": [
+       "Stall"
+      ]
+     },
+     {
+      "w": "stehen",
+      "f": [
+       "steht"
+      ]
+     },
+     {
+      "w": "alt",
+      "f": [
+       "alte"
+      ]
+     }
+    ]
+   },
+   "reason": "Stall 沒說是牛棚；保留馬槽讓義項看得出來"
+  },
+  {
+   "word": "Mobilität",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Das E-Bike gibt meiner Oma ihre Mobilität zurück.",
+    "zh": "電動腳踏車讓我奶奶重拾行動能力。",
+    "m": 1,
+    "form": [
+     "Mobilität"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "E-Bike",
+      "f": [
+       "E-Bike"
+      ]
+     },
+     {
+      "w": "zurückgeben",
+      "f": [
+       "gibt",
+       "zurück"
+      ]
+     },
+     {
+      "w": "Oma",
+      "f": [
+       "Oma"
+      ]
+     }
+    ]
+   },
+   "reason": "此處指奶奶的行動能力，機動性不通；保留名詞"
+  },
+  {
+   "word": "Kursgebäude",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Der Deutschkurs findet ab Montag in Raum zwölf im neuen Kursgebäude statt.",
+    "zh": "從星期一起，德語課在新上課大樓的十二號教室進行。",
+    "m": 1,
+    "form": [
+     "Kursgebäude"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Deutschkurs",
+      "f": [
+       "Deutschkurs"
+      ]
+     },
+     {
+      "w": "stattfinden",
+      "f": [
+       "findet",
+       "statt"
+      ]
+     },
+     {
+      "w": "Montag",
+      "f": [
+       "Montag"
+      ]
+     },
+     {
+      "w": "Raum",
+      "f": [
+       "Raum"
+      ]
+     },
+     {
+      "w": "neu",
+      "f": [
+       "neuen"
+      ]
+     }
+    ]
+   },
+   "reason": "原文沒說是改地點，「改在」是增譯"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": []
+}
