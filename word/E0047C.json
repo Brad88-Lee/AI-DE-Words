@@ -1,0 +1,1037 @@
+{
+ "p_check_id": "2929e9b8904a92a0",
+ "decisions": [
+  {
+   "word": "erst mal",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：mehr 修飾金錢的數量，原級應標 viel"
+  },
+  {
+   "word": "Erstellung",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯通順正確，只是換說法"
+  },
+  {
+   "word": "Erststudium",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「兼讀」不是台灣常見說法，Teilzeit 表示以非全時的方式修讀"
+  },
+  {
+   "word": "Erwachsenenbildung",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "市民大學是常見譯名；修譯「成人教育中心是成人教育的重要場所」反而重複"
+  },
+  {
+   "word": "Erwachsenenbildung",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「到底」可對應追問的 eigentlich；修譯加了原文沒有的「想請問」"
+  },
+  {
+   "word": "Essigsoße",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯將用途、材料與評語堆在同一個名詞片語中"
+  },
+  {
+   "word": "etabliert",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「早就已經確立了」通順且符合義項，只是換說法"
+  },
+  {
+   "word": "Europäer",
+   "path": "senses[0].examples[1]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：原句未指明目的地和國籍條件就斷言免簽，改為詢問並交代目的地"
+  },
+  {
+   "word": "Europäer",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：sich als jemand fühlen 指身分認同，「比較像」容易被讀成外表或行為的相似"
+  },
+  {
+   "word": "Europäer",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：此處 mehr 表示數量比較，原級是 viel"
+  },
+  {
+   "word": "Expertenteam",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "修句改得對，但 lemmas 漏了 gefunden（finden），改寫在 extra"
+  },
+  {
+   "word": "Expo",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「城市蓋了路線」指稱與搭配生硬"
+  },
+  {
+   "word": "extern",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「外來的教師」在台灣中文讀來生硬，原文指非本單位的評分者"
+  },
+  {
+   "word": "exzellent",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「英文非常優秀」把形容人或成績的詞硬套在語言能力上"
+  },
+  {
+   "word": "exzellent",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「服務很優秀」可接受，只是換說法"
+  },
+  {
+   "word": "Fachschule",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "Wie lange dauert die Fachschule 是自然的口語說法，原句可保留"
+  },
+  {
+   "word": "Fachtext",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「摘要出」不是自然的動詞用法"
+  },
+  {
+   "word": "Fahrgemeinschaft",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修譯漏了「我們」且「一起共乘」重複，改寫在 extra"
+  },
+  {
+   "word": "fahrradfreundlich",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯在同一句重複「腳踏車」，又把友善的對象寫成車輛"
+  },
+  {
+   "word": "fahrradfreundlich",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯「對……來說，對……友善」重複句型，中文不易一口讀完"
+  },
+  {
+   "word": "Fahrradstraße",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "ganz offiziell 是自然德文，只需修中文，改寫在 extra"
+  },
+  {
+   "word": "fallen lassen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：vor Schreck 表示因受到驚嚇而失手，原譯「讓」可能讀成故意放手"
+  },
+  {
+   "word": "fallen lassen",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯「漫長的一天工作」語序生硬"
+  },
+  {
+   "word": "familiär",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「家庭方面的狀況」通順，只是換說法"
+  },
+  {
+   "word": "familiär",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「有很像家庭的氣氛」是字面翻譯，中文可直接說明相處感受"
+  },
+  {
+   "word": "Familienalltag",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修譯「日常瑣事」縮窄了 Familienalltag 的意思，原譯可接受"
+  },
+  {
+   "word": "Familienalltag",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯短距離重複家裡和家庭，讀起來生硬"
+  },
+  {
+   "word": "Familienalltag",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「讓家庭日常生活過得輕鬆」把生活當作過日子的主語"
+  },
+  {
+   "word": "familienfreundlich",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「對家庭友善的工作時間」照德文定語直譯，未說出對員工的實際幫助"
+  },
+  {
+   "word": "Fantasiewort",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「發明有趣的新虛構詞」幾組修飾堆疊在一起"
+  },
+  {
+   "word": "feindlich",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：兩國互相敵對常用 sich feindlich gegenüberstehen，feindlich sein 沒有表達彼此的關係"
+  },
+  {
+   "word": "Fell",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Fell 在描述活著的貓時指身上的毛，「毛皮」容易被讀成取下的皮毛"
+  },
+  {
+   "word": "Fell",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯「狗毛皮」像是在說加工用的毛皮"
+  },
+  {
+   "word": "Fell",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：刷的是活馬身上的毛，原譯「刷毛皮」容易令人想到皮革"
+  },
+  {
+   "word": "Fell",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：這裡的 Fell 指狗身上的毛，中文不說狗的毛皮弄濕了"
+  },
+  {
+   "word": "Ferientag",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 Ferientag 的 ersten"
+  },
+  {
+   "word": "Finanzpolitik",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「對……物價有什麼作用」按 spielt eine Rolle 的結構直譯"
+  },
+  {
+   "word": "Fischstäbchen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：grüne Erbsen 在台灣通常稱豌豆，青豆也可能指其他豆類"
+  },
+  {
+   "word": "Fischstäbchen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「以防」使保留食材像是要阻止沒時間煮飯這件事"
+  },
+  {
+   "word": "Folie",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「放出投影片」搭配生硬"
+  },
+  {
+   "word": "Folie",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「在家還可以讀」缺少可讀的具體事物或學習目的"
+  },
+  {
+   "word": "Forscher",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Tierart 指物種，譯成「一種新的動物」沒有凸顯發現的是新物種"
+  },
+  {
+   "word": "Forscher",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯在「找出」和受詞之間硬插一個停頓"
+  },
+  {
+   "word": "Fragetechnik",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：程度詞 viel 及比較級 mehr 都實際出現，須依序各列一筆"
+  },
+  {
+   "word": "Frauenwahlrecht",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句未指明國家，容易把 1918 年誤當成普遍實施的年份"
+  },
+  {
+   "word": "Frauenwahlrecht",
+   "path": "senses[0].examples[1]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：1971 年指瑞士聯邦層級，部分州的實施時間不同"
+  },
+  {
+   "word": "Frauenwahlrecht",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「爭取婦女選舉權的奮鬥」照字面堆疊名詞"
+  },
+  {
+   "word": "Fremde",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「女人馬上就會被認出來」照德文的泛指主語硬譯成被動"
+  },
+  {
+   "word": "Fremde",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「覺得有點迷失」容易被讀成找不到路，原文是對陌生環境的感受"
+  },
+  {
+   "word": "friedlich",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：中文通常以安穩形容睡眠，「睡得非常平靜」是直譯"
+  },
+  {
+   "word": "Fröhlichkeit",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「這份開朗是從哪裡來的」是自然的中文問法"
+  },
+  {
+   "word": "Frühjahrsprogramm",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "市民大學是常見譯名，和同輪 Erwachsenenbildung 一致保留"
+  },
+  {
+   "word": "Frühjahrsprogramm",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：節目表本身不會播出節目，原譯錯把節目表當主語"
+  },
+  {
+   "word": "frühzeitig",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Saal 在婚禮語境指活動場地，「漂亮的大廳」容易被理解成建築物的入口大廳"
+  },
+  {
+   "word": "füreinander",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「在彼此身邊」是表示互相支持的常見說法；修譯多了「需要時」又重複「互相」"
+  },
+  {
+   "word": "füreinander",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「互相做飯給對方」重複交代互相"
+  },
+  {
+   "word": "füreinander",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「有時間給彼此」是德文片語直譯"
+  },
+  {
+   "word": "Fußballmannschaft",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：兩處 erst 的序數變化分別修飾 Mal 和 Liga，須各列一筆"
+  },
+  {
+   "word": "fußgängerfreundlich",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「對行人友善」是台灣常見說法；修譯把 soll 改成「應該」語氣不同"
+  },
+  {
+   "word": "fußgängerfreundlich",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：此處 mehr 表示更多長椅，應標原級 viel"
+  },
+  {
+   "word": "Futter",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「罐頭裡那種很貴的食物」逐字翻譯，中文通常稱貓罐頭"
+  },
+  {
+   "word": "Futter",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「給狗吃牠的食物」是德文所有格的直譯"
+  },
+  {
+   "word": "Futter",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「袖子裡的內裡」重複交代位置"
+  },
+  {
+   "word": "Futternapf",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句「碗的聲音」沒有指出聲音來源，改為飼料掉進碗裡的動靜"
+  },
+  {
+   "word": "gängig",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "修句方向對，但 lemmas 漏了 kein … mehr 的 mehr，改寫在 extra"
+  },
+  {
+   "word": "Gästebucheintrag",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「在留言簿上留下正面的留言」連續重複留字，讀來累贅"
+  },
+  {
+   "word": "Gastgeschenk",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「送給女主管的做客禮物」把作客和送禮堆在同一個修飾片語裡"
+  },
+  {
+   "word": "Gastgeschenk",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 Treffen 的 ersten"
+  },
+  {
+   "word": "gebildet",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：單獨顯示時，句首的 Ihr 也可能表示「您的」或「他們的」，改用人名消除歧義"
+  },
+  {
+   "word": "gebildet",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「難的外來詞」定語生硬，這裡說的是難拼寫"
+  },
+  {
+   "word": "geblitzt werden",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯「在紅綠燈被拍」搭配生硬，an der Ampel 指有號誌的路口"
+  },
+  {
+   "word": "geduldig",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「候診室很滿」是德文形容詞直譯"
+  },
+  {
+   "word": "Gehaltsvorstellung",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Berufsanfänger 指剛入行的人，未限定是剛出社會的求職者"
+  },
+  {
+   "word": "geistig",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：geistig fit 側重思考能力保持活躍，原譯「心智健康」容易讀成心理健康"
+  },
+  {
+   "word": "geistig",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯把兩個副詞片語堆在筋疲力盡前面"
+  },
+  {
+   "word": "geistig",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯「心智還出奇地清醒」在日常語境生硬"
+  },
+  {
+   "word": "geistig",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「讓精神從壓力中恢復」逐字翻譯 erholen"
+  },
+  {
+   "word": "Gelingen",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「順利成功」在祝詞中語意重複"
+  },
+  {
+   "word": "Gelingen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「材料事先都要是室溫」搭配生硬"
+  },
+  {
+   "word": "gemeinschaftlich",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：中文可直接用共用表達，原譯「有一個共同的花園」按德文結構硬譯"
+  },
+  {
+   "word": "gemeinschaftlich",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯的「由所有會員集體」語意重疊"
+  },
+  {
+   "word": "Gemeinschafts-Wohnprojekt",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯把抽象的住宅計畫寫成居民所住的空間"
+  },
+  {
+   "word": "Gemeinschafts-Wohnprojekt",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯「在……計畫裡，共用」用語生硬"
+  },
+  {
+   "word": "Gemeinschafts-Wohnprojekt",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯的三層定語使讀者不易分辨是在找空屋還是計畫"
+  },
+  {
+   "word": "Gemeinschaftsgarten",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：此處是去花園做園藝工作，原譯「在社區花園碰面一起工作」易被讀成去上班"
+  },
+  {
+   "word": "Gemeinschaftsgarten",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「給整個社區用的繽紛社區花園」層層修飾且重複社區"
+  },
+  {
+   "word": "Generalprobe",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「還不是一切都很順利」照德文否定語序硬譯"
+  },
+  {
+   "word": "Generalprobe",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 Mal 的序數 ersten"
+  },
+  {
+   "word": "Generationenkonflikt",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「不吵架地化解」照德文片語直譯"
+  },
+  {
+   "word": "geraten",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：中文不說「陷入塞車」，一般說遇到塞車"
+  },
+  {
+   "word": "geraten",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：geraten 表示意外來到，原譯「誤闖」容易暗示擅自進入不該去的地方"
+  },
+  {
+   "word": "geraten",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯「第一次烤的麵包做得」用兩個製作動詞"
+  },
+  {
+   "word": "geraten",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「你們花園婚禮的照片」堆疊過多修飾"
+  },
+  {
+   "word": "Gerechtigkeit",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「對公平有很強烈的感覺」照德文名詞結構直譯"
+  },
+  {
+   "word": "Gerechtigkeit",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：用 Gerechtigkeit bedeutet 說明孩子對公平的理解，原句 Ist es Gerechtigkeit 的句型生硬"
+  },
+  {
+   "word": "Gerechtigkeit",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「注意所有家庭成員之間的公平」是德文抽象名詞片語的直譯"
+  },
+  {
+   "word": "Geschäftsessen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「為了和新客戶的商務餐敘」修飾語堆疊"
+  },
+  {
+   "word": "geschichtlich",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：geschichtlicher Moment 在此指重要到值得載入歷史的時刻，「歷史上的一刻」未表達重要性"
+  },
+  {
+   "word": "Gesprächsabschluss",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「談話的結尾非常友好」把形容人際互動的詞直接用來形容結尾"
+  },
+  {
+   "word": "Gesprächsabschluss",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「電話談話的禮貌結尾」的名詞堆疊不自然"
+  },
+  {
+   "word": "Gesprächseinstieg",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修譯漏了 zum Beispiel 的「例如」，改寫在 extra"
+  },
+  {
+   "word": "Gesprächsklima",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：schwierig 只說應對不容易，「難搞」帶有較重的貶意"
+  },
+  {
+   "word": "Gesprächsphase",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：漏列修飾 Gesprächsphase 的序數 ersten"
+  },
+  {
+   "word": "Gesprächsstrategie",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Nachfragen 是進一步詢問，「追問」容易讓人誤以為要施加壓力"
+  }
+ ],
+ "extra": [
+  {
+   "word": "Expertenteam",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Hat das Expertenteam schon eine Lösung für den Wassermangel gefunden?",
+    "zh": "專家團隊已經找到解決缺水問題的辦法了嗎？",
+    "m": 1,
+    "form": [
+     "Expertenteam"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "schon",
+      "f": [
+       "schon"
+      ]
+     },
+     {
+      "w": "Lösung",
+      "f": [
+       "Lösung"
+      ]
+     },
+     {
+      "w": "Wassermangel",
+      "f": [
+       "Wassermangel"
+      ]
+     },
+     {
+      "w": "finden",
+      "f": [
+       "gefunden"
+      ]
+     }
+    ]
+   },
+   "reason": "採用 B 的修句並補上 finden 的 lemma"
+  },
+  {
+   "word": "Fahrgemeinschaft",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Drei Kollegen aus unserem Dorf fahren jeden Morgen in einer Fahrgemeinschaft zur Arbeit in die Stadt.",
+    "zh": "我們村裡有三位同事每天早上共乘進城上班。",
+    "m": 1,
+    "form": [
+     "Fahrgemeinschaft"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Kollege",
+      "f": [
+       "Kollegen"
+      ]
+     },
+     {
+      "w": "Dorf",
+      "f": [
+       "Dorf"
+      ]
+     },
+     {
+      "w": "fahren",
+      "f": [
+       "fahren"
+      ]
+     },
+     {
+      "w": "Morgen",
+      "f": [
+       "Morgen"
+      ]
+     },
+     {
+      "w": "Arbeit",
+      "f": [
+       "Arbeit"
+      ]
+     },
+     {
+      "w": "Stadt",
+      "f": [
+       "Stadt"
+      ]
+     }
+    ]
+   },
+   "reason": "去掉逐字的「以共乘團體的方式」，保留「我們」"
+  },
+  {
+   "word": "Fahrradstraße",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "In einer Fahrradstraße dürfen Radfahrer ganz offiziell nebeneinander fahren.",
+    "zh": "在腳踏車優先道路上，騎士依規定可以並排騎車。",
+    "m": 1,
+    "form": [
+     "Fahrradstraße"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "dürfen",
+      "f": [
+       "dürfen"
+      ]
+     },
+     {
+      "w": "Radfahrer",
+      "f": [
+       "Radfahrer"
+      ]
+     },
+     {
+      "w": "ganz",
+      "f": [
+       "ganz"
+      ]
+     },
+     {
+      "w": "offiziell",
+      "f": [
+       "offiziell"
+      ]
+     },
+     {
+      "w": "nebeneinander",
+      "f": [
+       "nebeneinander"
+      ]
+     },
+     {
+      "w": "fahren",
+      "f": [
+       "fahren"
+      ]
+     }
+    ]
+   },
+   "reason": "ganz offiziell 是依規定允許，「正式並排騎」不通順"
+  },
+  {
+   "word": "gängig",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Für dieses alte Handy gibt es leider kein Ladekabel mehr mit dem damals gängigen Anschluss.",
+    "zh": "可惜已經買不到這支舊手機用的充電線了，它用的是當年常見的接頭。",
+    "m": 1,
+    "form": [
+     "gängigen"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "alt",
+      "f": [
+       "alte"
+      ]
+     },
+     {
+      "w": "Handy",
+      "f": [
+       "Handy"
+      ]
+     },
+     {
+      "w": "geben",
+      "f": [
+       "gibt"
+      ]
+     },
+     {
+      "w": "leider",
+      "f": [
+       "leider"
+      ]
+     },
+     {
+      "w": "Ladekabel",
+      "f": [
+       "Ladekabel"
+      ]
+     },
+     {
+      "w": "mehr",
+      "f": [
+       "mehr"
+      ]
+     },
+     {
+      "w": "damals",
+      "f": [
+       "damals"
+      ]
+     },
+     {
+      "w": "Anschluss",
+      "f": [
+       "Anschluss"
+      ]
+     }
+    ]
+   },
+   "reason": "採用 B 的修句並補上 mehr 的 lemma"
+  },
+  {
+   "word": "Gesprächseinstieg",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Ein guter Gesprächseinstieg ist zum Beispiel eine Frage zum Wetter.",
+    "zh": "例如問問天氣怎麼樣，就是開啟話題的好方法。",
+    "m": 1,
+    "form": [
+     "Gesprächseinstieg"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "gut",
+      "f": [
+       "guter"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "ist"
+      ]
+     },
+     {
+      "w": "Beispiel",
+      "f": [
+       "Beispiel"
+      ]
+     },
+     {
+      "w": "Frage",
+      "f": [
+       "Frage"
+      ]
+     },
+     {
+      "w": "Wetter",
+      "f": [
+       "Wetter"
+      ]
+     }
+    ]
+   },
+   "reason": "改掉逐字的「問一個關於天氣的問題」，保留「例如」"
+  },
+  {
+   "word": "etabliert",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Nach zwanzig Jahren ist der Architekt in seiner Branche gut etabliert.",
+    "zh": "經過二十年，這位建築師在業界已經很有地位。",
+    "m": 1,
+    "form": [
+     "etabliert"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Jahr",
+      "f": [
+       "Jahren"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "ist"
+      ]
+     },
+     {
+      "w": "Architekt",
+      "f": [
+       "Architekt"
+      ]
+     },
+     {
+      "w": "Branche",
+      "f": [
+       "Branche"
+      ]
+     },
+     {
+      "w": "gut",
+      "f": [
+       "gut"
+      ]
+     }
+    ]
+   },
+   "reason": "Nach zwanzig Jahren 指經過二十年，「二十年後」會讀成未來"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": []
+}
