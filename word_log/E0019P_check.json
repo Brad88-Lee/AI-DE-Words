@@ -1,0 +1,607 @@
+{
+ "tool": "de_example_issue",
+ "cmd": "p",
+ "version": 1,
+ "round": "E0019",
+ "batch": "formal-A2",
+ "ok": true,
+ "fail_class": null,
+ "p_check_id": "3e1dc5c2c62c2aa3",
+ "a_attempt": 1,
+ "inputs": {
+  "a_sha256": "9cde6f821e9703137949cdfa001c6febb702a0280ca5382c37ed0caf578a971c",
+  "b_sha256": "5dc5e09e0ccdc618fe1e9d118b87aae7f9b3878ec0cf22262d26c9ac0cbe9f4d",
+  "report_a_sha256": "acb5b736a2bba53cfb79fc9bc7c44018f2b314100fc9cd80301be300d4af7031",
+  "round_sha256": "0ab1f44f639aae016e49e5879ca5cec6c8efc40ab50cdc7ce07745d8b2fd7c25",
+  "rules_version": 1,
+  "norm_version": 1,
+  "accepted": [
+   [
+    "E0001F.json",
+    "b88b9cbbf17ce095f2d587cfe1828225bed34d918f6b16bf5d105f57e7a079bc"
+   ],
+   [
+    "E0002F.json",
+    "56468499c552fdd82e9d42b5e6bf92001e2e46dabd260fdeceae0198ec15253b"
+   ],
+   [
+    "E0003F.json",
+    "fb0a845b97f1e8d270f1e237f8ca757a4772ba7500367a3d1accb9b03aa0a0a8"
+   ],
+   [
+    "E0004F.json",
+    "c42a16030092379aa0569034c7df121d4882bfce7cb35ee25ca51b7558d85881"
+   ],
+   [
+    "E0005F.json",
+    "833bca0eaf60fbee14cfaafb56ee96809ab8852ca441a6973921d6a3c630aa0a"
+   ],
+   [
+    "E0006F.json",
+    "9e544b23989ed2080d216be1fc16a814f560da3f1de5ef310cfe352a5ec58f97"
+   ],
+   [
+    "E0007F.json",
+    "a1d11e0df329bc88ae301dbc40be06ab476d48744fdc7eb33f270b8ef31ba4d4"
+   ],
+   [
+    "E0008F.json",
+    "a4b04811d69ac5d472aab889a1110c72c253d1d36b0a69196f1333384756952e"
+   ],
+   [
+    "E0009F.json",
+    "e97ae7c1b08f593f3ed2bc10cec3be7d6ce08c4d86e9a5afce761fd13886759d"
+   ],
+   [
+    "E0010F.json",
+    "1fbb1ef5e27247718f3740e5d3f103adf025710e0d7b2f41b8a446b866cc13a0"
+   ],
+   [
+    "E0011F.json",
+    "c0ab44ba178009aca8ed1b80c10fa0a02405d091d0006ddd089f43cb40033c54"
+   ],
+   [
+    "E0012F.json",
+    "c58aca70c25ba655a7bf4a3be2f11687d97fc3b50c658357e3372200b404d427"
+   ],
+   [
+    "E0013F.json",
+    "0d15895293e69d333c8d3a0623f737d6a4f2057c3a8376c22e03d7d6e0bd20a2"
+   ],
+   [
+    "E0014F.json",
+    "e1e2660d3dd7d3f7474150e7438c5a651660bf1b9d6bd988c6fe5f3dcf2fc1d8"
+   ],
+   [
+    "E0015F.json",
+    "b1d30a342b821e7d31b1cb9bc55b4598a74ca33f9947f7336d93219d1d830598"
+   ],
+   [
+    "E0016F.json",
+    "7ec331fece535baafc162e41eb9a904e8f470890c0899d858db7a63e8a840142"
+   ],
+   [
+    "E0017F.json",
+    "746fa7d7cba8fa2018a25ef94376b69c0624767b047e7aeea653939207f0b046"
+   ],
+   [
+    "E0018F.json",
+    "af05d6b536ae584944e9f2dc6592e88446556c456f1de605ddb6bec33e952f7e"
+   ],
+   [
+    "E9001F.json",
+    "727c2fd00dc7b089bdfea3952a2464cae7cd375fcaa176edb29768138df8e0a8"
+   ],
+   [
+    "E9002F.json",
+    "7136c34a839b4fdde891b3799f1a32c948ebdc56fb064d132bf313a600a9af16"
+   ],
+   [
+    "E9003F.json",
+    "489a0eaff4642210dfab55bdb439ead709f1064b5e6a9978a6273d90b94ab488"
+   ]
+  ]
+ },
+ "issues": [
+  {
+   "n": 0,
+   "word": "Apparat",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 1,
+   "word": "auf jeden Fall",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 2,
+   "word": "ausgeben",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 3,
+   "word": "ausgehen",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 4,
+   "word": "außerdem",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 5,
+   "word": "außerhalb",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 6,
+   "word": "außerhalb",
+   "path": "senses[1].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 7,
+   "word": "außerhalb",
+   "path": "senses[1].examples[2]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 8,
+   "word": "austragen",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 9,
+   "word": "Basketball",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 10,
+   "word": "berichten",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 11,
+   "word": "Blatt",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 12,
+   "word": "blöd",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 13,
+   "word": "Bohne",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 14,
+   "word": "Creme",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 15,
+   "word": "dabei",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 16,
+   "word": "dafür sein",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 17,
+   "word": "dagegen sein",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 18,
+   "word": "damals",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 19,
+   "word": "drinnen",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 20,
+   "word": "E-Book",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 21,
+   "word": "endlich",
+   "path": "senses[0].examples[3]",
+   "type": "sense_mismatch",
+   "severity": "high",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 22,
+   "word": "Erfahrung",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 23,
+   "word": "Erlaubnis",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 24,
+   "word": "Erlaubnis",
+   "path": "senses[0].examples[1]",
+   "type": "sense_mismatch",
+   "severity": "high",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 25,
+   "word": "Fach",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 26,
+   "word": "Fan",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 27,
+   "word": "Fan",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 28,
+   "word": "Feier",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 29,
+   "word": "fertig sein",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 30,
+   "word": "Flohmarkt",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 31,
+   "word": "froh",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 32,
+   "word": "froh",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 33,
+   "word": "froh",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 34,
+   "word": "froh",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 35,
+   "word": "früh",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 36,
+   "word": "früh",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 37,
+   "word": "früh",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  }
+ ],
+ "issue_counts": {
+  "applied": 38,
+  "conflict": 0,
+  "invalid": 0,
+  "uncertain": 0,
+  "noop": 0
+ },
+ "severity": {
+  "high": 2,
+  "medium": 35,
+  "low": 1,
+  "uncertain": 0
+ },
+ "types": {
+  "de_grammar": 0,
+  "de_unnatural": 13,
+  "zh_wrong": 7,
+  "sense_mismatch": 2,
+  "m_wrong": 0,
+  "form_wrong": 0,
+  "lemma_wrong": 16,
+  "too_hard": 0,
+  "content": 0,
+  "other": 0
+ },
+ "sentences_proposed": 38,
+ "sentences_changed_p": 38,
+ "errors": [],
+ "warns": [
+  {
+   "id": "w001",
+   "respond": true,
+   "rule": "E9m",
+   "word": "dafür sein",
+   "path": "senses[0].examples[0]",
+   "msg": "詞條的「sein」在 form 裡找不到一對一相像的字（可能缺了固定部件，例如 so … wie 少了 genauso，或用了別的字：Ski fahren 標成 fuhr … Rad；不規則的變化如 bin 對 sein 也會報，交 B）"
+  },
+  {
+   "id": "w002",
+   "respond": true,
+   "rule": "E9m",
+   "word": "dafür sein",
+   "path": "senses[0].examples[1]",
+   "msg": "詞條的「sein」在 form 裡找不到一對一相像的字（可能缺了固定部件，例如 so … wie 少了 genauso，或用了別的字：Ski fahren 標成 fuhr … Rad；不規則的變化如 bin 對 sein 也會報，交 B）"
+  },
+  {
+   "id": "w003",
+   "respond": true,
+   "rule": "E9m",
+   "word": "dafür sein",
+   "path": "senses[0].examples[3]",
+   "msg": "詞條的「sein」在 form 裡找不到一對一相像的字（可能缺了固定部件，例如 so … wie 少了 genauso，或用了別的字：Ski fahren 標成 fuhr … Rad；不規則的變化如 bin 對 sein 也會報，交 B）"
+  },
+  {
+   "id": "w004",
+   "respond": true,
+   "rule": "E9m",
+   "word": "dagegen sein",
+   "path": "senses[0].examples[1]",
+   "msg": "詞條的「sein」在 form 裡找不到一對一相像的字（可能缺了固定部件，例如 so … wie 少了 genauso，或用了別的字：Ski fahren 標成 fuhr … Rad；不規則的變化如 bin 對 sein 也會報，交 B）"
+  },
+  {
+   "id": "w005",
+   "respond": true,
+   "rule": "E9m",
+   "word": "einverstanden sein",
+   "path": "senses[0].examples[0]",
+   "msg": "詞條的「sein」在 form 裡找不到一對一相像的字（可能缺了固定部件，例如 so … wie 少了 genauso，或用了別的字：Ski fahren 標成 fuhr … Rad；不規則的變化如 bin 對 sein 也會報，交 B）"
+  },
+  {
+   "id": "w006",
+   "respond": true,
+   "rule": "E9m",
+   "word": "einverstanden sein",
+   "path": "senses[0].examples[1]",
+   "msg": "詞條的「sein」在 form 裡找不到一對一相像的字（可能缺了固定部件，例如 so … wie 少了 genauso，或用了別的字：Ski fahren 標成 fuhr … Rad；不規則的變化如 bin 對 sein 也會報，交 B）"
+  },
+  {
+   "id": "w007",
+   "respond": true,
+   "rule": "E9m",
+   "word": "einverstanden sein",
+   "path": "senses[0].examples[3]",
+   "msg": "詞條的「sein」在 form 裡找不到一對一相像的字（可能缺了固定部件，例如 so … wie 少了 genauso，或用了別的字：Ski fahren 標成 fuhr … Rad；不規則的變化如 bin 對 sein 也會報，交 B）"
+  },
+  {
+   "id": "w008",
+   "respond": true,
+   "rule": "E9m",
+   "word": "erkältet sein",
+   "path": "senses[0].examples[2]",
+   "msg": "詞條的「sein」在 form 裡找不到一對一相像的字（可能缺了固定部件，例如 so … wie 少了 genauso，或用了別的字：Ski fahren 標成 fuhr … Rad；不規則的變化如 bin 對 sein 也會報，交 B）"
+  },
+  {
+   "id": "w009",
+   "respond": true,
+   "rule": "E9m",
+   "word": "erlaubt sein",
+   "path": "senses[0].examples[3]",
+   "msg": "詞條的「sein」在 form 裡找不到一對一相像的字（可能缺了固定部件，例如 so … wie 少了 genauso，或用了別的字：Ski fahren 標成 fuhr … Rad；不規則的變化如 bin 對 sein 也會報，交 B）"
+  },
+  {
+   "id": "w010",
+   "respond": true,
+   "rule": "E9m",
+   "word": "fertig sein",
+   "path": "senses[0].examples[0]",
+   "msg": "詞條的「sein」在 form 裡找不到一對一相像的字（可能缺了固定部件，例如 so … wie 少了 genauso，或用了別的字：Ski fahren 標成 fuhr … Rad；不規則的變化如 bin 對 sein 也會報，交 B）"
+  },
+  {
+   "id": "w011",
+   "respond": true,
+   "rule": "E9m",
+   "word": "fertig sein",
+   "path": "senses[0].examples[1]",
+   "msg": "詞條的「sein」在 form 裡找不到一對一相像的字（可能缺了固定部件，例如 so … wie 少了 genauso，或用了別的字：Ski fahren 標成 fuhr … Rad；不規則的變化如 bin 對 sein 也會報，交 B）"
+  },
+  {
+   "id": "w012",
+   "respond": true,
+   "rule": "E9m",
+   "word": "fertig sein",
+   "path": "senses[0].examples[3]",
+   "msg": "詞條的「sein」在 form 裡找不到一對一相像的字（可能缺了固定部件，例如 so … wie 少了 genauso，或用了別的字：Ski fahren 標成 fuhr … Rad；不規則的變化如 bin 對 sein 也會報，交 B）"
+  },
+  {
+   "id": "w013",
+   "respond": true,
+   "rule": "E9m",
+   "word": "fertig sein",
+   "path": "senses[1].examples[0]",
+   "msg": "詞條的「sein」在 form 裡找不到一對一相像的字（可能缺了固定部件，例如 so … wie 少了 genauso，或用了別的字：Ski fahren 標成 fuhr … Rad；不規則的變化如 bin 對 sein 也會報，交 B）"
+  },
+  {
+   "id": "w014",
+   "respond": true,
+   "rule": "E9m",
+   "word": "fit sein",
+   "path": "senses[0].examples[1]",
+   "msg": "詞條的「sein」在 form 裡找不到一對一相像的字（可能缺了固定部件，例如 so … wie 少了 genauso，或用了別的字：Ski fahren 標成 fuhr … Rad；不規則的變化如 bin 對 sein 也會報，交 B）"
+  },
+  {
+   "id": "w015",
+   "respond": true,
+   "rule": "E9m",
+   "word": "fit sein",
+   "path": "senses[0].examples[2]",
+   "msg": "詞條的「sein」在 form 裡找不到一對一相像的字（可能缺了固定部件，例如 so … wie 少了 genauso，或用了別的字：Ski fahren 標成 fuhr … Rad；不規則的變化如 bin 對 sein 也會報，交 B）"
+  }
+ ],
+ "d_counts": {
+  "ERROR": 0,
+  "WARN": 15,
+  "INFO": 0,
+  "respond": 15
+ },
+ "checked_sentences": 484,
+ "signature": "none"
+}
