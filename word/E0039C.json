@@ -1,0 +1,825 @@
+{
+ "p_check_id": "0dbce9f68885af9b",
+ "decisions": [
+  {
+   "word": "Ozean",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯可懂且較能認出「海洋」義，屬換說法"
+  },
+  {
+   "word": "parallel",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯正確自然，屬換說法"
+  },
+  {
+   "word": "Passagier",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修譯刪去 mussten 的不得不並增譯足足；原譯可接受"
+  },
+  {
+   "word": "passiv",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "被動吸菸是台灣通用說法且保留被動義，修譯看不出 m1"
+  },
+  {
+   "word": "pauschal",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "一次總共付已表達整筆計價，修譯的一律增加「人人相同」的意思"
+  },
+  {
+   "word": "pauschal",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "把…一概而論是自然說法，修譯漏譯 wirklich"
+  },
+  {
+   "word": "pauschal",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯正確，Bewerbung 譯求職信可接受，修譯改寫過多"
+  },
+  {
+   "word": "pensioniert werden",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：im Sommer 沒說今年"
+  },
+  {
+   "word": "pensioniert werden",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯清楚，屬換說法"
+  },
+  {
+   "word": "per",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯正確且保留透過，屬換說法"
+  },
+  {
+   "word": "per",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：bis Freitag 是最晚星期五"
+  },
+  {
+   "word": "perfekt",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯可接受，修譯較難認出「完美」義"
+  },
+  {
+   "word": "Personenstand",
+   "path": "senses[0].examples[2]",
+   "type": "m_wrong",
+   "action": "skip",
+   "reason": "結婚登記前查核身分狀態說得通，修句的認領父子關係中文生硬"
+  },
+  {
+   "word": "Personenstand",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "身分狀態對應 m2 釋義，修譯偏離釋義"
+  },
+  {
+   "word": "pflegen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：維護保養重複"
+  },
+  {
+   "word": "Pflicht",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修譯看不出 m1 義務，原譯正確"
+  },
+  {
+   "word": "populär",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：修句更自然、清楚呈現通俗義"
+  },
+  {
+   "word": "Präsentation",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "大會堂並不比大廳自然，屬換說法"
+  },
+  {
+   "word": "Professor",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修譯漏掉「我的」教授，改由 extra 修順"
+  },
+  {
+   "word": "Profisportler",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：am liebsten 是最想"
+  },
+  {
+   "word": "Prost",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：修譯自然"
+  },
+  {
+   "word": "Prost",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修譯用乾杯混淆第一個義項，改由 extra 修順並保留祝酒"
+  },
+  {
+   "word": "Protest",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯自然，屬換說法"
+  },
+  {
+   "word": "Qualifikation",
+   "path": "senses[0].examples[2]",
+   "type": "m_wrong",
+   "action": "apply",
+   "reason": "同意：修句清楚是資格賽"
+  },
+  {
+   "word": "quer",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯語序生硬"
+  },
+  {
+   "word": "quer",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯生硬"
+  },
+  {
+   "word": "Radfahrer",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯正確，修譯增譯自行車道且較看不出 Radfahrer"
+  },
+  {
+   "word": "Rand",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：補出桌緣讓句子可單獨理解"
+  },
+  {
+   "word": "rasieren",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "護理人員與護理師都可，屬用詞偏好"
+  },
+  {
+   "word": "Rat",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：dort 沒有參照"
+  },
+  {
+   "word": "Raucher",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：補上標示資訊"
+  },
+  {
+   "word": "rauf",
+   "path": "senses[0].examples[3]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：刪去重複的 zu Fuß，樓層換算正確"
+  },
+  {
+   "word": "raus",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯可接受，屬換說法"
+  },
+  {
+   "word": "realisieren",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Regeln 不搭 realisieren"
+  },
+  {
+   "word": "realistisch",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修譯看不出 realistisch 的實際義，改由 extra 修順"
+  },
+  {
+   "word": "Realität",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修譯看不出 Realität 的實際情況義，改由 extra 修順"
+  },
+  {
+   "word": "Rechner",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯生硬"
+  },
+  {
+   "word": "Recht",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "修句的 Recht rund um Wohnungsmieten 也不自然，原句可懂"
+  },
+  {
+   "word": "rechtlich",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：修譯自然"
+  },
+  {
+   "word": "rechtzeitig",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "Hausarbeit 在大學情境譯期末報告可接受，修譯看不出及時義"
+  },
+  {
+   "word": "Rede",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "話題轉到某人身上是自然說法，修譯看不出 Rede"
+  },
+  {
+   "word": "Rede",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：婚禮上說致詞較自然"
+  },
+  {
+   "word": "Referat",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯可接受，修譯增譯準備"
+  },
+  {
+   "word": "Reform",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯正確，屬換說法"
+  },
+  {
+   "word": "Reform",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：補出改革項目"
+  },
+  {
+   "word": "reichen",
+   "path": "senses[2].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：水到肚子較自然"
+  },
+  {
+   "word": "Reihenfolge",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：修句的字母順序讀者容易理解"
+  },
+  {
+   "word": "rein",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：水果本身含糖，修句合理"
+  },
+  {
+   "word": "rein",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "進去店裡是自然口語，屬換說法"
+  },
+  {
+   "word": "reinigen",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯可接受，屬換說法"
+  },
+  {
+   "word": "Reklame",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：leider 在此是抱怨"
+  },
+  {
+   "word": "Rekord",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原搭配生硬"
+  },
+  {
+   "word": "relativ",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：relativer Vergleich 重複"
+  },
+  {
+   "word": "Religion",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：寫一份小考不自然"
+  },
+  {
+   "word": "Religion",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯主語錯置"
+  },
+  {
+   "word": "Reportage",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句用詞重複"
+  },
+  {
+   "word": "Reservierung",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：台灣說訂房"
+  },
+  {
+   "word": "Respekt",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：此處是尊重"
+  },
+  {
+   "word": "riesig",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯可接受且保留巨大義，屬換說法"
+  },
+  {
+   "word": "Risiko",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：修譯自然"
+  },
+  {
+   "word": "Rolle",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：keine große Rolle 是不重要"
+  },
+  {
+   "word": "rück-",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：往後倒車重複"
+  },
+  {
+   "word": "rück-",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修譯增譯回家，原譯的趕快可對應 noch schnell"
+  },
+  {
+   "word": "Rückfahrt",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "包含回程是自然說法，修譯增譯車資"
+  },
+  {
+   "word": "Rückkehr",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯修飾生硬"
+  },
+  {
+   "word": "Rücksicht",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "aus Rücksicht auf ihre Gesundheit 是自然德文，原句沒有問題"
+  },
+  {
+   "word": "Rücksicht",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯正確，屬換說法"
+  },
+  {
+   "word": "Rundfahrt",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修譯失去繞行義，原譯對應 m2 釋義"
+  },
+  {
+   "word": "Saal",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯可接受，屬換說法"
+  },
+  {
+   "word": "Saison",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：產季較自然"
+  },
+  {
+   "word": "Saison",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：當令季節重複"
+  },
+  {
+   "word": "Salon",
+   "path": "senses[0].examples[3]",
+   "type": "m_wrong",
+   "action": "apply",
+   "reason": "同意：原句是會客廳，修句對應沙龍義"
+  },
+  {
+   "word": "Sänger",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：leider 是說話者的遺憾"
+  },
+  {
+   "word": "Schaden",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯自然，屬換說法"
+  },
+  {
+   "word": "schalten",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：補出駕駛情境"
+  },
+  {
+   "word": "schalten",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "skip",
+   "reason": "ersten 是序數，依規則不列數字，原 lemmas 正確"
+  },
+  {
+   "word": "schief",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：schief 是不正"
+  }
+ ],
+ "extra": [
+  {
+   "word": "Professor",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Für meine Abschlussarbeit brauche ich noch eine Unterschrift von meinem Professor an der Uni.",
+    "zh": "我的畢業論文還需要我大學教授的簽名。",
+    "m": 1,
+    "form": [
+     "Professor"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Abschlussarbeit",
+      "f": [
+       "Abschlussarbeit"
+      ]
+     },
+     {
+      "w": "brauchen",
+      "f": [
+       "brauche"
+      ]
+     },
+     {
+      "w": "noch",
+      "f": [
+       "noch"
+      ]
+     },
+     {
+      "w": "Unterschrift",
+      "f": [
+       "Unterschrift"
+      ]
+     },
+     {
+      "w": "Uni",
+      "f": [
+       "Uni"
+      ]
+     }
+    ]
+   },
+   "reason": "原譯累贅，保留「我的」教授"
+  },
+  {
+   "word": "Prost",
+   "path": "senses[1].examples[3]",
+   "value": {
+    "de": "Zum Schluss des Abends hoben wir die Gläser zu einem letzten Prost auf unsere Freundschaft.",
+    "zh": "晚會尾聲，我們舉起酒杯，最後一次為我們的友誼祝酒。",
+    "m": 1,
+    "form": [
+     "Prost"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Schluss",
+      "f": [
+       "Schluss"
+      ]
+     },
+     {
+      "w": "Abend",
+      "f": [
+       "Abends"
+      ]
+     },
+     {
+      "w": "heben",
+      "f": [
+       "hoben"
+      ]
+     },
+     {
+      "w": "Glas",
+      "f": [
+       "Gläser"
+      ]
+     },
+     {
+      "w": "letzt",
+      "f": [
+       "letzten"
+      ]
+     },
+     {
+      "w": "Freundschaft",
+      "f": [
+       "Freundschaft"
+      ]
+     }
+    ]
+   },
+   "reason": "原譯做最後一次祝酒生硬，保留祝酒義"
+  },
+  {
+   "word": "realistisch",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Ist dieser Zeitplan für unser großes Projekt überhaupt realistisch?",
+    "zh": "這個時程對我們這個大專案來說，到底切不切實際？",
+    "m": 2,
+    "form": [
+     "realistisch"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "sein",
+      "f": [
+       "Ist"
+      ]
+     },
+     {
+      "w": "Zeitplan",
+      "f": [
+       "Zeitplan"
+      ]
+     },
+     {
+      "w": "groß",
+      "f": [
+       "großes"
+      ]
+     },
+     {
+      "w": "Projekt",
+      "f": [
+       "Projekt"
+      ]
+     },
+     {
+      "w": "überhaupt",
+      "f": [
+       "überhaupt"
+      ]
+     }
+    ]
+   },
+   "reason": "原譯到底實際嗎不通順"
+  },
+  {
+   "word": "Realität",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "In der Realität sieht die Arbeit ganz anders aus.",
+    "zh": "這份工作的實際情況完全是另一回事。",
+    "m": 2,
+    "form": [
+     "Realität"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "aussehen",
+      "f": [
+       "sieht",
+       "aus"
+      ]
+     },
+     {
+      "w": "Arbeit",
+      "f": [
+       "Arbeit"
+      ]
+     },
+     {
+      "w": "ganz",
+      "f": [
+       "ganz"
+      ]
+     },
+     {
+      "w": "anders",
+      "f": [
+       "anders"
+      ]
+     }
+    ]
+   },
+   "reason": "原譯照搬德文結構"
+  },
+  {
+   "word": "schießen",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Auf dem Volksfest hat mein Bruder so gut geschossen, dass er einen großen Teddy gewonnen hat.",
+    "zh": "在園遊會上，我哥哥射得很準，贏了一隻大泰迪熊。",
+    "m": 1,
+    "form": [
+     "geschossen"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Volksfest",
+      "f": [
+       "Volksfest"
+      ]
+     },
+     {
+      "w": "Bruder",
+      "f": [
+       "Bruder"
+      ]
+     },
+     {
+      "w": "so",
+      "f": [
+       "so"
+      ]
+     },
+     {
+      "w": "gut",
+      "f": [
+       "gut"
+      ]
+     },
+     {
+      "w": "groß",
+      "f": [
+       "großen"
+      ]
+     },
+     {
+      "w": "Teddy",
+      "f": [
+       "Teddy"
+      ]
+     },
+     {
+      "w": "gewinnen",
+      "f": [
+       "gewonnen"
+      ]
+     }
+    ]
+   },
+   "reason": "射擊打得很準搭配不通"
+  },
+  {
+   "word": "Pfleger",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Seit seinem Unfall kommt jeden Morgen ein Pfleger zu ihm.",
+    "zh": "自從他發生意外以後，每天早上都有一名看護來他家。",
+    "m": 1,
+    "form": [
+     "Pfleger"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Unfall",
+      "f": [
+       "Unfall"
+      ]
+     },
+     {
+      "w": "kommen",
+      "f": [
+       "kommt"
+      ]
+     },
+     {
+      "w": "Morgen",
+      "f": [
+       "Morgen"
+      ]
+     }
+    ]
+   },
+   "reason": "過來找他不自然，kommt zu ihm 是到他那裡"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": []
+}
