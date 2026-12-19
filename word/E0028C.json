@@ -1,0 +1,372 @@
+{
+ "p_check_id": "278d0a6d28bfff72",
+ "decisions": [
+  {
+   "word": "Nichte",
+   "path": "senses[0].examples[1]",
+   "type": "content",
+   "action": "skip",
+   "reason": "A 原句的親屬關係說明正確自然，B 的修句不比原句好"
+  },
+  {
+   "word": "Niederschlag",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「降水主要是下雪」把降水的形式和下雪這個動作直接畫上等號，讀起來不順。"
+  },
+  {
+   "word": "niedrig",
+   "path": "senses[0].examples[3]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：原句把床低當成孩子不會掉下床的原因，改用便於下床的情境。"
+  },
+  {
+   "word": "Notarzt",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Unfall 沒有指明事故類型，原譯多寫了車禍。"
+  },
+  {
+   "word": "Notaufnahme",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：mit Fieber 的位置讓讀者可能誤以為發燒的是送人去急診室的丈夫。"
+  },
+  {
+   "word": "Notizblock",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：在手機上記錄資訊通常用 auf dem Handy，原句的 im Handy 搭配不自然。"
+  },
+  {
+   "word": "Obst- und Gemüseladen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：兩個緊鄰的分句重複使用「經營」，可把時間直接接到後半句。"
+  },
+  {
+   "word": "Obstsalat",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：einen großen Obstsalat 表示分量大，沒有說是裝在碗裡。"
+  },
+  {
+   "word": "öffentlich-rechtlich",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Rundfunkbeitrag 同時資助廣播與電視，譯成「廣播費」容易讓人以為只涵蓋廣播。"
+  },
+  {
+   "word": "Öko-Wellness-Bauernhof",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「生態養生農場上」的場所搭配生硬，而且「有瑜伽」沒有清楚表達這是可參與的活動。"
+  },
+  {
+   "word": "Oper",
+   "path": "senses[0].examples[2]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：Mozart 是真實人物，改以演出的語言保留歌劇情境。"
+  },
+  {
+   "word": "Operation",
+   "path": "senses[0].examples[1]",
+   "type": "de_grammar",
+   "action": "skip",
+   "reason": "nichts essen und trinken 是標準且常見的說法，文法沒有問題，不需改成 weder … noch"
+  },
+  {
+   "word": "operieren",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：例句單獨顯示時，das 沒有說明是哪裡要動手術。"
+  },
+  {
+   "word": "Originalkostüm",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：dem Film 沒有前文可指，改用具體的電影類型。"
+  },
+  {
+   "word": "Ostwind",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：die Fabrik riechen 未交代聞到的是什麼，改成具體的煙味。"
+  },
+  {
+   "word": "pantomimisch",
+   "path": "senses[0].examples[1]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：pantomimisch 已有不用語言的意思，再加 ohne Worte 重複了同一訊息。"
+  },
+  {
+   "word": "Paprika",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：für den Salat 只交代甜椒的用途，原譯另外給了「放進沙拉」的指令。"
+  },
+  {
+   "word": "Paprika",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "Gulasch 的通行中譯就是匈牙利燉牛肉，改成「這道燉肉」反而失去菜名"
+  },
+  {
+   "word": "Paprika",
+   "path": "senses[1].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "Kartoffeln im Ofen 是自然的德語；B 的中文「在烤盤上的馬鈴薯撒」少了方位詞，不比原句好"
+  },
+  {
+   "word": "Paprika",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：mild 在這裡表示辣度低，「溫和紅椒粉」不是常用的口味描述。"
+  },
+  {
+   "word": "Paprikasuppe",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯讓「您我們」兩個人稱直接相接，容易讀錯「推薦」的受詞。"
+  },
+  {
+   "word": "Paprikasuppe",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：mit frischem Brot 可接在煮湯的動作上，讓人誤以為把麵包一起煮。"
+  },
+  {
+   "word": "Party-Buffet",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「帶沙拉來派對自助餐」把自助餐接在「來」後面當成地點，讀不出沙拉要供自助餐使用。"
+  },
+  {
+   "word": "Partymeile",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「街區上」用來描述一整片街區的位置不自然。"
+  },
+  {
+   "word": "Performance",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：gestern 的位置可指球隊表現的時間，也可指教練不滿意的時間。"
+  },
+  {
+   "word": "Plastik- und Textilreste",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「我們的美術課收集」把課程寫成收集廢料的人，中文宜直接以參與者為主語。"
+  },
+  {
+   "word": "Plastikflasche",
+   "path": "senses[0].examples[3]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：德國並非每個塑膠瓶都要收二十五歐分押金，改成指明一個可退的瓶子。"
+  },
+  {
+   "word": "Portemonnaie",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：例句沒有前文可辨認 den Automaten 是哪種機器。"
+  },
+  {
+   "word": "Porto bezahlen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「我寄到加拿大的包裹付了很多郵資」的語序容易讓人讀成包裹付了郵資。"
+  },
+  {
+   "word": "pressen",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：zuhören 通常指聽某人或某個已知內容，這裡隔牆聽動靜用 lauschen 較自然。"
+  },
+  {
+   "word": "problematisch",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：例句單獨顯示時，Das 沒有指明什麼東西有問題。"
+  },
+  {
+   "word": "problematisch",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「對小孩子來說是有問題的」讀起來像讓孩子判斷問題，這裡說的是對孩子的不良影響。"
+  },
+  {
+   "word": "Produktionskosten",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句把國外籠統當作一個地區，也沒有明確說明比較基準。"
+  },
+  {
+   "word": "Prozess",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "A 原句通順，「在政府機關的整個過程」語意清楚；B 的 Prozess für einen neuen Pass 不比原句自然"
+  },
+  {
+   "word": "Publikum",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：im Studio 可以修飾聽眾的位置或提問的地點，原句的指涉不夠明確。"
+  },
+  {
+   "word": "Quark",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「那些關於這支手機的話」把多層修飾塞在「話」前面，拆開更容易理解。"
+  },
+  {
+   "word": "Radiomoderator",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Sender 譯成「廣播公司」額外交代了組織型態，原文在此指電台。"
+  },
+  {
+   "word": "Radiosendung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Schulfest 泛指學校的慶祝活動，原文沒有說是有攤位的園遊會。"
+  },
+  {
+   "word": "recht",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：例句單獨顯示時，Das 沒有指明什麼安排適合說話者。"
+  },
+  {
+   "word": "recht",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：den Termin verschieben 只表示改時間，原文沒有明說往後延。"
+  },
+  {
+   "word": "recht",
+   "path": "senses[2].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：im Bad 表示櫃子在浴室裡，原譯「浴室右邊」可能指浴室外面。"
+  },
+  {
+   "word": "Regentropfen",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「掉雨滴」搭配不自然，中文通常讓雨滴當作落下的主語。"
+  },
+  {
+   "word": "Regentropfen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「一滴冰冷的雨滴」在同一短語中重複使用「滴」，可直接用量詞帶出雨滴。"
+  },
+  {
+   "word": "Regie",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「音樂很弱」容易被理解為音量小，原句評的是配樂的表現。"
+  },
+  {
+   "word": "Region",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原文說的是目前的遷出現象，原譯的「離開了」把它寫成已完成的事。"
+  },
+  {
+   "word": "Reifenpanne",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Reifenpanne 指騎乘時遇到的狀況，原句的一場「小輪胎故障」在日常話語裡搭配生硬。"
+  },
+  {
+   "word": "reklamieren",
+   "path": "senses[0].examples[2]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：原句把兩週寫成所有瑕疵商品申訴都適用的期限，改成店內服務的情境。"
+  },
+  {
+   "word": "Rente",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Unfall 未交代事故類型，原譯多寫了車禍。"
+  },
+  {
+   "word": "Roman",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：拍攝的是電影而非小說本身，此處應用 verfilmen 表達把小說改編成電影。"
+  },
+  {
+   "word": "Rudern",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Rudern 直接當 trainieren 的受詞不自然，改用 zum Rudern 表示去練習這項運動。"
+  },
+  {
+   "word": "Rundfunk",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「在廣播上現場播出」是生硬的直譯，中文通常用「透過廣播」表達媒介。"
+  },
+  {
+   "word": "Rundfunk",
+   "path": "senses[0].examples[2]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：原句把繳費說成沒有例外，而且 Haushalt 指住戶，範圍比家庭更廣。"
+  }
+ ],
+ "extra": [],
+ "doubt_views": [],
+ "warn_views": []
+}
