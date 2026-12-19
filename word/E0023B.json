@@ -1,0 +1,3686 @@
+{
+  "round": "E0023",
+  "a_sha256": "a41735a7e00e1cd85686276375273f9a89d9bd7589513b106afd75f45f932bef",
+  "checked": 420,
+  "reviewed": [
+    [
+      "Austauschprogramm",
+      0,
+      0
+    ],
+    [
+      "Austauschprogramm",
+      0,
+      1
+    ],
+    [
+      "Austauschprogramm",
+      0,
+      2
+    ],
+    [
+      "Austauschprogramm",
+      0,
+      3
+    ],
+    [
+      "ausverkauft",
+      0,
+      0
+    ],
+    [
+      "ausverkauft",
+      0,
+      1
+    ],
+    [
+      "ausverkauft",
+      0,
+      2
+    ],
+    [
+      "ausverkauft",
+      0,
+      3
+    ],
+    [
+      "Auswahlkasten",
+      0,
+      0
+    ],
+    [
+      "Auswahlkasten",
+      0,
+      1
+    ],
+    [
+      "Auswahlkasten",
+      0,
+      2
+    ],
+    [
+      "Auswahlkasten",
+      0,
+      3
+    ],
+    [
+      "Autoindustrie",
+      0,
+      0
+    ],
+    [
+      "Autoindustrie",
+      0,
+      1
+    ],
+    [
+      "Autoindustrie",
+      0,
+      2
+    ],
+    [
+      "Autoindustrie",
+      0,
+      3
+    ],
+    [
+      "Autoreifen",
+      0,
+      0
+    ],
+    [
+      "Autoreifen",
+      0,
+      1
+    ],
+    [
+      "Autoreifen",
+      0,
+      2
+    ],
+    [
+      "Autoreifen",
+      0,
+      3
+    ],
+    [
+      "Autounfall",
+      0,
+      0
+    ],
+    [
+      "Autounfall",
+      0,
+      1
+    ],
+    [
+      "Autounfall",
+      0,
+      2
+    ],
+    [
+      "Autounfall",
+      0,
+      3
+    ],
+    [
+      "Bäcker",
+      0,
+      0
+    ],
+    [
+      "Bäcker",
+      0,
+      1
+    ],
+    [
+      "Bäcker",
+      0,
+      2
+    ],
+    [
+      "Bäcker",
+      0,
+      3
+    ],
+    [
+      "Badewanne",
+      0,
+      0
+    ],
+    [
+      "Badewanne",
+      0,
+      1
+    ],
+    [
+      "Badewanne",
+      0,
+      2
+    ],
+    [
+      "Badewanne",
+      0,
+      3
+    ],
+    [
+      "Badminton",
+      0,
+      0
+    ],
+    [
+      "Badminton",
+      0,
+      1
+    ],
+    [
+      "Badminton",
+      0,
+      2
+    ],
+    [
+      "Badminton",
+      0,
+      3
+    ],
+    [
+      "Ballett",
+      0,
+      0
+    ],
+    [
+      "Ballett",
+      0,
+      1
+    ],
+    [
+      "Ballett",
+      0,
+      2
+    ],
+    [
+      "Ballett",
+      0,
+      3
+    ],
+    [
+      "Bargeld",
+      0,
+      0
+    ],
+    [
+      "Bargeld",
+      0,
+      1
+    ],
+    [
+      "Bargeld",
+      0,
+      2
+    ],
+    [
+      "Bargeld",
+      0,
+      3
+    ],
+    [
+      "Basketball spielen",
+      0,
+      0
+    ],
+    [
+      "Basketball spielen",
+      0,
+      1
+    ],
+    [
+      "Basketball spielen",
+      0,
+      2
+    ],
+    [
+      "Basketball spielen",
+      0,
+      3
+    ],
+    [
+      "Bauchgegend",
+      0,
+      0
+    ],
+    [
+      "Bauchgegend",
+      0,
+      1
+    ],
+    [
+      "Bauchgegend",
+      0,
+      2
+    ],
+    [
+      "Bauchgegend",
+      0,
+      3
+    ],
+    [
+      "Bauernhof",
+      0,
+      0
+    ],
+    [
+      "Bauernhof",
+      0,
+      1
+    ],
+    [
+      "Bauernhof",
+      0,
+      2
+    ],
+    [
+      "Bauernhof",
+      0,
+      3
+    ],
+    [
+      "Bauteil",
+      0,
+      0
+    ],
+    [
+      "Bauteil",
+      0,
+      1
+    ],
+    [
+      "Bauteil",
+      0,
+      2
+    ],
+    [
+      "Bauteil",
+      0,
+      3
+    ],
+    [
+      "Bayerisch",
+      0,
+      0
+    ],
+    [
+      "Bayerisch",
+      0,
+      1
+    ],
+    [
+      "Bayerisch",
+      0,
+      2
+    ],
+    [
+      "Bayerisch",
+      0,
+      3
+    ],
+    [
+      "beantragen",
+      0,
+      0
+    ],
+    [
+      "beantragen",
+      0,
+      1
+    ],
+    [
+      "beantragen",
+      0,
+      2
+    ],
+    [
+      "beantragen",
+      0,
+      3
+    ],
+    [
+      "bedienen",
+      0,
+      0
+    ],
+    [
+      "bedienen",
+      0,
+      1
+    ],
+    [
+      "bedienen",
+      0,
+      2
+    ],
+    [
+      "bedienen",
+      0,
+      3
+    ],
+    [
+      "bedienen",
+      1,
+      0
+    ],
+    [
+      "bedienen",
+      1,
+      1
+    ],
+    [
+      "bedienen",
+      1,
+      2
+    ],
+    [
+      "bedienen",
+      1,
+      3
+    ],
+    [
+      "beeindruckend",
+      0,
+      0
+    ],
+    [
+      "beeindruckend",
+      0,
+      1
+    ],
+    [
+      "beeindruckend",
+      0,
+      2
+    ],
+    [
+      "beeindruckend",
+      0,
+      3
+    ],
+    [
+      "Beet",
+      0,
+      0
+    ],
+    [
+      "Beet",
+      0,
+      1
+    ],
+    [
+      "Beet",
+      0,
+      2
+    ],
+    [
+      "Beet",
+      0,
+      3
+    ],
+    [
+      "Befehl",
+      0,
+      0
+    ],
+    [
+      "Befehl",
+      0,
+      1
+    ],
+    [
+      "Befehl",
+      0,
+      2
+    ],
+    [
+      "Befehl",
+      0,
+      3
+    ],
+    [
+      "Befragung",
+      0,
+      0
+    ],
+    [
+      "Befragung",
+      0,
+      1
+    ],
+    [
+      "Befragung",
+      0,
+      2
+    ],
+    [
+      "Befragung",
+      0,
+      3
+    ],
+    [
+      "begegnen",
+      0,
+      0
+    ],
+    [
+      "begegnen",
+      0,
+      1
+    ],
+    [
+      "begegnen",
+      0,
+      2
+    ],
+    [
+      "begegnen",
+      0,
+      3
+    ],
+    [
+      "begeistern",
+      0,
+      0
+    ],
+    [
+      "begeistern",
+      0,
+      1
+    ],
+    [
+      "begeistern",
+      0,
+      2
+    ],
+    [
+      "begeistern",
+      0,
+      3
+    ],
+    [
+      "begeistern",
+      1,
+      0
+    ],
+    [
+      "begeistern",
+      1,
+      1
+    ],
+    [
+      "begeistern",
+      1,
+      2
+    ],
+    [
+      "begeistern",
+      1,
+      3
+    ],
+    [
+      "Begeisterung",
+      0,
+      0
+    ],
+    [
+      "Begeisterung",
+      0,
+      1
+    ],
+    [
+      "Begeisterung",
+      0,
+      2
+    ],
+    [
+      "Begeisterung",
+      0,
+      3
+    ],
+    [
+      "Beginn",
+      0,
+      0
+    ],
+    [
+      "Beginn",
+      0,
+      1
+    ],
+    [
+      "Beginn",
+      0,
+      2
+    ],
+    [
+      "Beginn",
+      0,
+      3
+    ],
+    [
+      "Begriff",
+      0,
+      0
+    ],
+    [
+      "Begriff",
+      0,
+      1
+    ],
+    [
+      "Begriff",
+      0,
+      2
+    ],
+    [
+      "Begriff",
+      0,
+      3
+    ],
+    [
+      "bekleben",
+      0,
+      0
+    ],
+    [
+      "bekleben",
+      0,
+      1
+    ],
+    [
+      "bekleben",
+      0,
+      2
+    ],
+    [
+      "bekleben",
+      0,
+      3
+    ],
+    [
+      "Benutzername",
+      0,
+      0
+    ],
+    [
+      "Benutzername",
+      0,
+      1
+    ],
+    [
+      "Benutzername",
+      0,
+      2
+    ],
+    [
+      "Benutzername",
+      0,
+      3
+    ],
+    [
+      "Beratung",
+      0,
+      0
+    ],
+    [
+      "Beratung",
+      0,
+      1
+    ],
+    [
+      "Beratung",
+      0,
+      2
+    ],
+    [
+      "Beratung",
+      0,
+      3
+    ],
+    [
+      "Bergkräutertee",
+      0,
+      0
+    ],
+    [
+      "Bergkräutertee",
+      0,
+      1
+    ],
+    [
+      "Bergkräutertee",
+      0,
+      2
+    ],
+    [
+      "Bergkräutertee",
+      0,
+      3
+    ],
+    [
+      "Bericht",
+      0,
+      0
+    ],
+    [
+      "Bericht",
+      0,
+      1
+    ],
+    [
+      "Bericht",
+      0,
+      2
+    ],
+    [
+      "Bericht",
+      0,
+      3
+    ],
+    [
+      "Berufe-Raten",
+      0,
+      0
+    ],
+    [
+      "Berufe-Raten",
+      0,
+      1
+    ],
+    [
+      "Berufe-Raten",
+      0,
+      2
+    ],
+    [
+      "Berufe-Raten",
+      0,
+      3
+    ],
+    [
+      "Berufserfahrung",
+      0,
+      0
+    ],
+    [
+      "Berufserfahrung",
+      0,
+      1
+    ],
+    [
+      "Berufserfahrung",
+      0,
+      2
+    ],
+    [
+      "Berufserfahrung",
+      0,
+      3
+    ],
+    [
+      "Berufskolleg",
+      0,
+      0
+    ],
+    [
+      "Berufskolleg",
+      0,
+      1
+    ],
+    [
+      "Berufskolleg",
+      0,
+      2
+    ],
+    [
+      "Berufskolleg",
+      0,
+      3
+    ],
+    [
+      "Berufsschule",
+      0,
+      0
+    ],
+    [
+      "Berufsschule",
+      0,
+      1
+    ],
+    [
+      "Berufsschule",
+      0,
+      2
+    ],
+    [
+      "Berufsschule",
+      0,
+      3
+    ],
+    [
+      "beschriften",
+      0,
+      0
+    ],
+    [
+      "beschriften",
+      0,
+      1
+    ],
+    [
+      "beschriften",
+      0,
+      2
+    ],
+    [
+      "beschriften",
+      0,
+      3
+    ],
+    [
+      "Besteck",
+      0,
+      0
+    ],
+    [
+      "Besteck",
+      0,
+      1
+    ],
+    [
+      "Besteck",
+      0,
+      2
+    ],
+    [
+      "Besteck",
+      0,
+      3
+    ],
+    [
+      "Betrieb",
+      0,
+      0
+    ],
+    [
+      "Betrieb",
+      0,
+      1
+    ],
+    [
+      "Betrieb",
+      0,
+      2
+    ],
+    [
+      "Betrieb",
+      0,
+      3
+    ],
+    [
+      "Betrieb",
+      1,
+      0
+    ],
+    [
+      "Betrieb",
+      1,
+      1
+    ],
+    [
+      "Betrieb",
+      1,
+      2
+    ],
+    [
+      "Betrieb",
+      1,
+      3
+    ],
+    [
+      "Betrieb",
+      2,
+      0
+    ],
+    [
+      "Betrieb",
+      2,
+      1
+    ],
+    [
+      "Betrieb",
+      2,
+      2
+    ],
+    [
+      "Betrieb",
+      2,
+      3
+    ],
+    [
+      "Betriebsklima",
+      0,
+      0
+    ],
+    [
+      "Betriebsklima",
+      0,
+      1
+    ],
+    [
+      "Betriebsklima",
+      0,
+      2
+    ],
+    [
+      "Betriebsklima",
+      0,
+      3
+    ],
+    [
+      "Bettdecke",
+      0,
+      0
+    ],
+    [
+      "Bettdecke",
+      0,
+      1
+    ],
+    [
+      "Bettdecke",
+      0,
+      2
+    ],
+    [
+      "Bettdecke",
+      0,
+      3
+    ],
+    [
+      "bewegen",
+      0,
+      0
+    ],
+    [
+      "bewegen",
+      0,
+      1
+    ],
+    [
+      "bewegen",
+      0,
+      2
+    ],
+    [
+      "bewegen",
+      0,
+      3
+    ],
+    [
+      "bewegen",
+      1,
+      0
+    ],
+    [
+      "bewegen",
+      1,
+      1
+    ],
+    [
+      "bewegen",
+      1,
+      2
+    ],
+    [
+      "bewegen",
+      1,
+      3
+    ],
+    [
+      "beziehen",
+      0,
+      0
+    ],
+    [
+      "beziehen",
+      0,
+      1
+    ],
+    [
+      "beziehen",
+      0,
+      2
+    ],
+    [
+      "beziehen",
+      0,
+      3
+    ],
+    [
+      "beziehen",
+      1,
+      0
+    ],
+    [
+      "beziehen",
+      1,
+      1
+    ],
+    [
+      "beziehen",
+      1,
+      2
+    ],
+    [
+      "beziehen",
+      1,
+      3
+    ],
+    [
+      "beziehen",
+      2,
+      0
+    ],
+    [
+      "beziehen",
+      2,
+      1
+    ],
+    [
+      "beziehen",
+      2,
+      2
+    ],
+    [
+      "beziehen",
+      2,
+      3
+    ],
+    [
+      "beziehen",
+      3,
+      0
+    ],
+    [
+      "beziehen",
+      3,
+      1
+    ],
+    [
+      "beziehen",
+      3,
+      2
+    ],
+    [
+      "beziehen",
+      3,
+      3
+    ],
+    [
+      "Bilder zeichnen",
+      0,
+      0
+    ],
+    [
+      "Bilder zeichnen",
+      0,
+      1
+    ],
+    [
+      "Bilder zeichnen",
+      0,
+      2
+    ],
+    [
+      "Bilder zeichnen",
+      0,
+      3
+    ],
+    [
+      "Bilderbuch",
+      0,
+      0
+    ],
+    [
+      "Bilderbuch",
+      0,
+      1
+    ],
+    [
+      "Bilderbuch",
+      0,
+      2
+    ],
+    [
+      "Bilderbuch",
+      0,
+      3
+    ],
+    [
+      "Blut",
+      0,
+      0
+    ],
+    [
+      "Blut",
+      0,
+      1
+    ],
+    [
+      "Blut",
+      0,
+      2
+    ],
+    [
+      "Blut",
+      0,
+      3
+    ],
+    [
+      "bluten",
+      0,
+      0
+    ],
+    [
+      "bluten",
+      0,
+      1
+    ],
+    [
+      "bluten",
+      0,
+      2
+    ],
+    [
+      "bluten",
+      0,
+      3
+    ],
+    [
+      "Bonbon",
+      0,
+      0
+    ],
+    [
+      "Bonbon",
+      0,
+      1
+    ],
+    [
+      "Bonbon",
+      0,
+      2
+    ],
+    [
+      "Bonbon",
+      0,
+      3
+    ],
+    [
+      "Brasilien",
+      0,
+      0
+    ],
+    [
+      "Brasilien",
+      0,
+      1
+    ],
+    [
+      "Brasilien",
+      0,
+      2
+    ],
+    [
+      "Brasilien",
+      0,
+      3
+    ],
+    [
+      "Bratkartoffeln",
+      0,
+      0
+    ],
+    [
+      "Bratkartoffeln",
+      0,
+      1
+    ],
+    [
+      "Bratkartoffeln",
+      0,
+      2
+    ],
+    [
+      "Bratkartoffeln",
+      0,
+      3
+    ],
+    [
+      "Bratwurst",
+      0,
+      0
+    ],
+    [
+      "Bratwurst",
+      0,
+      1
+    ],
+    [
+      "Bratwurst",
+      0,
+      2
+    ],
+    [
+      "Bratwurst",
+      0,
+      3
+    ],
+    [
+      "Brauhaus",
+      0,
+      0
+    ],
+    [
+      "Brauhaus",
+      0,
+      1
+    ],
+    [
+      "Brauhaus",
+      0,
+      2
+    ],
+    [
+      "Brauhaus",
+      0,
+      3
+    ],
+    [
+      "Brezel",
+      0,
+      0
+    ],
+    [
+      "Brezel",
+      0,
+      1
+    ],
+    [
+      "Brezel",
+      0,
+      2
+    ],
+    [
+      "Brezel",
+      0,
+      3
+    ],
+    [
+      "Briefkasten",
+      0,
+      0
+    ],
+    [
+      "Briefkasten",
+      0,
+      1
+    ],
+    [
+      "Briefkasten",
+      0,
+      2
+    ],
+    [
+      "Briefkasten",
+      0,
+      3
+    ],
+    [
+      "Briefpapier",
+      0,
+      0
+    ],
+    [
+      "Briefpapier",
+      0,
+      1
+    ],
+    [
+      "Briefpapier",
+      0,
+      2
+    ],
+    [
+      "Briefpapier",
+      0,
+      3
+    ],
+    [
+      "Briefumschlag",
+      0,
+      0
+    ],
+    [
+      "Briefumschlag",
+      0,
+      1
+    ],
+    [
+      "Briefumschlag",
+      0,
+      2
+    ],
+    [
+      "Briefumschlag",
+      0,
+      3
+    ],
+    [
+      "Brotkorb",
+      0,
+      0
+    ],
+    [
+      "Brotkorb",
+      0,
+      1
+    ],
+    [
+      "Brotkorb",
+      0,
+      2
+    ],
+    [
+      "Brotkorb",
+      0,
+      3
+    ],
+    [
+      "brummig",
+      0,
+      0
+    ],
+    [
+      "brummig",
+      0,
+      1
+    ],
+    [
+      "brummig",
+      0,
+      2
+    ],
+    [
+      "brummig",
+      0,
+      3
+    ],
+    [
+      "Buchdrucker",
+      0,
+      0
+    ],
+    [
+      "Buchdrucker",
+      0,
+      1
+    ],
+    [
+      "Buchdrucker",
+      0,
+      2
+    ],
+    [
+      "Buchdrucker",
+      0,
+      3
+    ],
+    [
+      "Buchhaltung",
+      0,
+      0
+    ],
+    [
+      "Buchhaltung",
+      0,
+      1
+    ],
+    [
+      "Buchhaltung",
+      0,
+      2
+    ],
+    [
+      "Buchhaltung",
+      0,
+      3
+    ],
+    [
+      "Buchtipp",
+      0,
+      0
+    ],
+    [
+      "Buchtipp",
+      0,
+      1
+    ],
+    [
+      "Buchtipp",
+      0,
+      2
+    ],
+    [
+      "Buchtipp",
+      0,
+      3
+    ],
+    [
+      "Bühne",
+      0,
+      0
+    ],
+    [
+      "Bühne",
+      0,
+      1
+    ],
+    [
+      "Bühne",
+      0,
+      2
+    ],
+    [
+      "Bühne",
+      0,
+      3
+    ],
+    [
+      "Bundesland",
+      0,
+      0
+    ],
+    [
+      "Bundesland",
+      0,
+      1
+    ],
+    [
+      "Bundesland",
+      0,
+      2
+    ],
+    [
+      "Bundesland",
+      0,
+      3
+    ],
+    [
+      "Bundesministerium",
+      0,
+      0
+    ],
+    [
+      "Bundesministerium",
+      0,
+      1
+    ],
+    [
+      "Bundesministerium",
+      0,
+      2
+    ],
+    [
+      "Bundesministerium",
+      0,
+      3
+    ],
+    [
+      "Bürgermeister",
+      0,
+      0
+    ],
+    [
+      "Bürgermeister",
+      0,
+      1
+    ],
+    [
+      "Bürgermeister",
+      0,
+      2
+    ],
+    [
+      "Bürgermeister",
+      0,
+      3
+    ],
+    [
+      "Büroarbeit",
+      0,
+      0
+    ],
+    [
+      "Büroarbeit",
+      0,
+      1
+    ],
+    [
+      "Büroarbeit",
+      0,
+      2
+    ],
+    [
+      "Büroarbeit",
+      0,
+      3
+    ],
+    [
+      "Bürogemeinschaft",
+      0,
+      0
+    ],
+    [
+      "Bürogemeinschaft",
+      0,
+      1
+    ],
+    [
+      "Bürogemeinschaft",
+      0,
+      2
+    ],
+    [
+      "Bürogemeinschaft",
+      0,
+      3
+    ],
+    [
+      "Busfahrer",
+      0,
+      0
+    ],
+    [
+      "Busfahrer",
+      0,
+      1
+    ],
+    [
+      "Busfahrer",
+      0,
+      2
+    ],
+    [
+      "Busfahrer",
+      0,
+      3
+    ],
+    [
+      "Bussi",
+      0,
+      0
+    ],
+    [
+      "Bussi",
+      0,
+      1
+    ],
+    [
+      "Bussi",
+      0,
+      2
+    ],
+    [
+      "Bussi",
+      0,
+      3
+    ],
+    [
+      "Buttermilch",
+      0,
+      0
+    ],
+    [
+      "Buttermilch",
+      0,
+      1
+    ],
+    [
+      "Buttermilch",
+      0,
+      2
+    ],
+    [
+      "Buttermilch",
+      0,
+      3
+    ],
+    [
+      "Campingplatz",
+      0,
+      0
+    ],
+    [
+      "Campingplatz",
+      0,
+      1
+    ],
+    [
+      "Campingplatz",
+      0,
+      2
+    ],
+    [
+      "Campingplatz",
+      0,
+      3
+    ],
+    [
+      "Carsharing",
+      0,
+      0
+    ],
+    [
+      "Carsharing",
+      0,
+      1
+    ],
+    [
+      "Carsharing",
+      0,
+      2
+    ],
+    [
+      "Carsharing",
+      0,
+      3
+    ],
+    [
+      "Carsharing-Nutzer",
+      0,
+      0
+    ],
+    [
+      "Carsharing-Nutzer",
+      0,
+      1
+    ],
+    [
+      "Carsharing-Nutzer",
+      0,
+      2
+    ],
+    [
+      "Carsharing-Nutzer",
+      0,
+      3
+    ],
+    [
+      "Chili-Schokolade",
+      0,
+      0
+    ],
+    [
+      "Chili-Schokolade",
+      0,
+      1
+    ],
+    [
+      "Chili-Schokolade",
+      0,
+      2
+    ],
+    [
+      "Chili-Schokolade",
+      0,
+      3
+    ],
+    [
+      "Chipkarte",
+      0,
+      0
+    ],
+    [
+      "Chipkarte",
+      0,
+      1
+    ],
+    [
+      "Chipkarte",
+      0,
+      2
+    ],
+    [
+      "Chipkarte",
+      0,
+      3
+    ],
+    [
+      "Clown",
+      0,
+      0
+    ],
+    [
+      "Clown",
+      0,
+      1
+    ],
+    [
+      "Clown",
+      0,
+      2
+    ],
+    [
+      "Clown",
+      0,
+      3
+    ],
+    [
+      "Cola",
+      0,
+      0
+    ],
+    [
+      "Cola",
+      0,
+      1
+    ],
+    [
+      "Cola",
+      0,
+      2
+    ],
+    [
+      "Cola",
+      0,
+      3
+    ],
+    [
+      "Comic-Reihe",
+      0,
+      0
+    ],
+    [
+      "Comic-Reihe",
+      0,
+      1
+    ],
+    [
+      "Comic-Reihe",
+      0,
+      2
+    ],
+    [
+      "Comic-Reihe",
+      0,
+      3
+    ],
+    [
+      "Comics lesen",
+      0,
+      0
+    ],
+    [
+      "Comics lesen",
+      0,
+      1
+    ],
+    [
+      "Comics lesen",
+      0,
+      2
+    ],
+    [
+      "Comics lesen",
+      0,
+      3
+    ],
+    [
+      "Computeranimation",
+      0,
+      0
+    ],
+    [
+      "Computeranimation",
+      0,
+      1
+    ],
+    [
+      "Computeranimation",
+      0,
+      2
+    ],
+    [
+      "Computeranimation",
+      0,
+      3
+    ],
+    [
+      "Computerprogramm",
+      0,
+      0
+    ],
+    [
+      "Computerprogramm",
+      0,
+      1
+    ],
+    [
+      "Computerprogramm",
+      0,
+      2
+    ],
+    [
+      "Computerprogramm",
+      0,
+      3
+    ],
+    [
+      "Computerspiele spielen",
+      0,
+      0
+    ],
+    [
+      "Computerspiele spielen",
+      0,
+      1
+    ],
+    [
+      "Computerspiele spielen",
+      0,
+      2
+    ],
+    [
+      "Computerspiele spielen",
+      0,
+      3
+    ],
+    [
+      "Cousin",
+      0,
+      0
+    ],
+    [
+      "Cousin",
+      0,
+      1
+    ],
+    [
+      "Cousin",
+      0,
+      2
+    ],
+    [
+      "Cousin",
+      0,
+      3
+    ],
+    [
+      "dafür",
+      0,
+      0
+    ],
+    [
+      "dafür",
+      0,
+      1
+    ],
+    [
+      "dafür",
+      0,
+      2
+    ],
+    [
+      "dafür",
+      0,
+      3
+    ],
+    [
+      "dagegen",
+      0,
+      0
+    ],
+    [
+      "dagegen",
+      0,
+      1
+    ],
+    [
+      "dagegen",
+      0,
+      2
+    ],
+    [
+      "dagegen",
+      0,
+      3
+    ],
+    [
+      "daher",
+      0,
+      0
+    ],
+    [
+      "daher",
+      0,
+      1
+    ],
+    [
+      "daher",
+      0,
+      2
+    ],
+    [
+      "daher",
+      0,
+      3
+    ],
+    [
+      "Darsteller",
+      0,
+      0
+    ],
+    [
+      "Darsteller",
+      0,
+      1
+    ],
+    [
+      "Darsteller",
+      0,
+      2
+    ],
+    [
+      "Darsteller",
+      0,
+      3
+    ],
+    [
+      "darüber",
+      0,
+      0
+    ],
+    [
+      "darüber",
+      0,
+      1
+    ],
+    [
+      "darüber",
+      0,
+      2
+    ],
+    [
+      "darüber",
+      0,
+      3
+    ],
+    [
+      "Dauerfrost",
+      0,
+      0
+    ],
+    [
+      "Dauerfrost",
+      0,
+      1
+    ],
+    [
+      "Dauerfrost",
+      0,
+      2
+    ],
+    [
+      "Dauerfrost",
+      0,
+      3
+    ],
+    [
+      "dauernd",
+      0,
+      0
+    ],
+    [
+      "dauernd",
+      0,
+      1
+    ],
+    [
+      "dauernd",
+      0,
+      2
+    ],
+    [
+      "dauernd",
+      0,
+      3
+    ],
+    [
+      "Deckenlicht",
+      0,
+      0
+    ],
+    [
+      "Deckenlicht",
+      0,
+      1
+    ],
+    [
+      "Deckenlicht",
+      0,
+      2
+    ],
+    [
+      "Deckenlicht",
+      0,
+      3
+    ],
+    [
+      "den Absender und den Empfänger ergänzen",
+      0,
+      0
+    ],
+    [
+      "den Absender und den Empfänger ergänzen",
+      0,
+      1
+    ],
+    [
+      "den Absender und den Empfänger ergänzen",
+      0,
+      2
+    ],
+    [
+      "den Absender und den Empfänger ergänzen",
+      0,
+      3
+    ],
+    [
+      "Designermöbel",
+      0,
+      0
+    ],
+    [
+      "Designermöbel",
+      0,
+      1
+    ],
+    [
+      "Designermöbel",
+      0,
+      2
+    ],
+    [
+      "Designermöbel",
+      0,
+      3
+    ],
+    [
+      "Designmöbelhändler",
+      0,
+      0
+    ],
+    [
+      "Designmöbelhändler",
+      0,
+      1
+    ],
+    [
+      "Designmöbelhändler",
+      0,
+      2
+    ],
+    [
+      "Designmöbelhändler",
+      0,
+      3
+    ],
+    [
+      "Desinteresse",
+      0,
+      0
+    ],
+    [
+      "Desinteresse",
+      0,
+      1
+    ],
+    [
+      "Desinteresse",
+      0,
+      2
+    ],
+    [
+      "Desinteresse",
+      0,
+      3
+    ],
+    [
+      "Deutschlehrer",
+      0,
+      0
+    ],
+    [
+      "Deutschlehrer",
+      0,
+      1
+    ],
+    [
+      "Deutschlehrer",
+      0,
+      2
+    ],
+    [
+      "Deutschlehrer",
+      0,
+      3
+    ],
+    [
+      "Deutschstunde",
+      0,
+      0
+    ],
+    [
+      "Deutschstunde",
+      0,
+      1
+    ],
+    [
+      "Deutschstunde",
+      0,
+      2
+    ],
+    [
+      "Deutschstunde",
+      0,
+      3
+    ]
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "ausverkauft",
+      "path": "senses[0].examples[1]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Das Konzert am Samstag war eine Stunde nach Verkaufsstart ausverkauft.",
+        "zh": "星期六那場音樂會的票，開賣一小時就售完了。",
+        "m": 1,
+        "form": [
+          "ausverkauft"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Konzert",
+            "f": [
+              "Konzert"
+            ]
+          },
+          {
+            "w": "Samstag",
+            "f": [
+              "Samstag"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "war"
+            ]
+          },
+          {
+            "w": "Stunde",
+            "f": [
+              "Stunde"
+            ]
+          },
+          {
+            "w": "Verkaufsstart",
+            "f": [
+              "Verkaufsstart"
+            ]
+          }
+        ]
+      },
+      "reason": "原句沒有交代一個小時從何時算起，單獨看可能和星期六演出時間混淆。"
+    },
+    {
+      "word": "Autoreifen",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Mein Vater hat die alten Autoreifen zum Recyclinghof gebracht und dort abgegeben.",
+        "zh": "我爸爸把舊汽車輪胎載到資源回收場回收。",
+        "m": 1,
+        "form": [
+          "Autoreifen"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Vater",
+            "f": [
+              "Vater"
+            ]
+          },
+          {
+            "w": "alt",
+            "f": [
+              "alten"
+            ]
+          },
+          {
+            "w": "Recyclinghof",
+            "f": [
+              "Recyclinghof"
+            ]
+          },
+          {
+            "w": "bringen",
+            "f": [
+              "gebracht"
+            ]
+          },
+          {
+            "w": "dort",
+            "f": [
+              "dort"
+            ]
+          },
+          {
+            "w": "abgeben",
+            "f": [
+              "abgegeben"
+            ]
+          }
+        ]
+      },
+      "reason": "「在那裡交了出去」不自然，直接交代把輪胎送去回收即可。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Ballett",
+      "path": "senses[0].examples[1]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Wir sehen am Wochenende ein Ballett in der Oper.",
+        "zh": "週末我們要去歌劇院看芭蕾舞。",
+        "m": 1,
+        "form": [
+          "Ballett"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "sehen",
+            "f": [
+              "sehen"
+            ]
+          },
+          {
+            "w": "Wochenende",
+            "f": [
+              "Wochenende"
+            ]
+          },
+          {
+            "w": "Oper",
+            "f": [
+              "Oper"
+            ]
+          }
+        ]
+      },
+      "reason": "in der Oper ins Ballett gehen 疊用兩個地點片語，改成看演出可清楚說明目的和地點。"
+    },
+    {
+      "word": "Bayerisch",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Nach einem Jahr in München kann Ben schon gut Bayerisch verstehen.",
+        "zh": "在慕尼黑住了一年後，班恩已經可以聽懂不少巴伐利亞方言了。",
+        "m": 1,
+        "form": [
+          "Bayerisch"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Jahr",
+            "f": [
+              "Jahr"
+            ]
+          },
+          {
+            "w": "können",
+            "f": [
+              "kann"
+            ]
+          },
+          {
+            "w": "schon",
+            "f": [
+              "schon"
+            ]
+          },
+          {
+            "w": "gut",
+            "f": [
+              "gut"
+            ]
+          },
+          {
+            "w": "verstehen",
+            "f": [
+              "verstehen"
+            ]
+          }
+        ]
+      },
+      "reason": "「很能聽懂」的程度副詞搭配生硬。",
+      "sub": "fluency"
+    },
+    {
+      "word": "beantragen",
+      "path": "senses[0].examples[2]",
+      "type": "content",
+      "severity": "medium",
+      "fix": {
+        "de": "Meine Schwester hat letzte Woche bei der Familienkasse Kindergeld beantragt.",
+        "zh": "我姊姊上星期向家庭給付處申請了兒童津貼。",
+        "m": 1,
+        "form": [
+          "beantragt"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Schwester",
+            "f": [
+              "Schwester"
+            ]
+          },
+          {
+            "w": "letzt",
+            "f": [
+              "letzte"
+            ]
+          },
+          {
+            "w": "Woche",
+            "f": [
+              "Woche"
+            ]
+          },
+          {
+            "w": "Familienkasse",
+            "f": [
+              "Familienkasse"
+            ]
+          },
+          {
+            "w": "Kindergeld",
+            "f": [
+              "Kindergeld"
+            ]
+          }
+        ]
+      },
+      "reason": "德國 Kindergeld 通常向 Familienkasse 申請，Rathaus 容易誤導學習者。"
+    },
+    {
+      "word": "Befragung",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Laut einer Befragung wünschen sich viele Schüler längere Pausen in der Schule.",
+        "zh": "根據一項意見調查，很多學生希望課間休息時間長一點。",
+        "m": 1,
+        "form": [
+          "Befragung"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "wünschen",
+            "f": [
+              "wünschen"
+            ]
+          },
+          {
+            "w": "viel",
+            "f": [
+              "viele"
+            ]
+          },
+          {
+            "w": "Schüler",
+            "f": [
+              "Schüler"
+            ]
+          },
+          {
+            "w": "lang",
+            "f": [
+              "längere"
+            ]
+          },
+          {
+            "w": "Pause",
+            "f": [
+              "Pausen"
+            ]
+          },
+          {
+            "w": "Schule",
+            "f": [
+              "Schule"
+            ]
+          }
+        ]
+      },
+      "reason": "Pausen 指課與課之間的休息時間，「下課時間」也可能讀成一天的放學時間。",
+      "sub": "meaning"
+    },
+    {
+      "word": "begeistern",
+      "path": "senses[1].examples[2]",
+      "type": "content",
+      "severity": "low",
+      "fix": {
+        "de": "Für welche Hobbys begeisterst du dich seit der Schulzeit?",
+        "zh": "你從學生時代起就熱衷於哪些嗜好？",
+        "m": 1,
+        "form": [
+          "begeisterst"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Hobby",
+            "f": [
+              "Hobbys"
+            ]
+          },
+          {
+            "w": "Schulzeit",
+            "f": [
+              "Schulzeit"
+            ]
+          }
+        ]
+      },
+      "reason": "Hobbys 已表示閒暇活動，改用有實質資訊的時間片語。"
+    },
+    {
+      "word": "Begeisterung",
+      "path": "senses[0].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Begeisterung im Stadion war groß.",
+        "zh": "體育場內氣氛熱烈。",
+        "m": 1,
+        "form": [
+          "Begeisterung"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Stadion",
+            "f": [
+              "Stadion"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "war"
+            ]
+          },
+          {
+            "w": "groß",
+            "f": [
+              "groß"
+            ]
+          }
+        ]
+      },
+      "reason": "原句沒有說誰的熱情高漲，應提供情境來定位。"
+    },
+    {
+      "word": "Beginn",
+      "path": "senses[0].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Der Beginn der Sitzung ist um acht.",
+        "zh": "會議八點開始。",
+        "m": 1,
+        "form": [
+          "Beginn"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Sitzung",
+            "f": [
+              "Sitzung"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          }
+        ]
+      },
+      "reason": "原句單獨顯示時不知道什麼事情在八點開始。"
+    },
+    {
+      "word": "Begriff",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Im Wörterbuch stehen viele medizinische Begriffe mit Bildern.",
+        "zh": "這本字典收錄很多醫學術語，還附了圖。",
+        "m": 2,
+        "form": [
+          "Begriffe"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Wörterbuch",
+            "f": [
+              "Wörterbuch"
+            ]
+          },
+          {
+            "w": "stehen",
+            "f": [
+              "stehen"
+            ]
+          },
+          {
+            "w": "viel",
+            "f": [
+              "viele"
+            ]
+          },
+          {
+            "w": "medizinisch",
+            "f": [
+              "medizinische"
+            ]
+          },
+          {
+            "w": "Bild",
+            "f": [
+              "Bildern"
+            ]
+          }
+        ]
+      },
+      "reason": "「附圖的醫學術語」把附圖直接當成術語本身的修飾語，改用分句說清楚。",
+      "sub": "fluency"
+    },
+    {
+      "word": "bekleben",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Vor dem Umzug bekleben wir alle Kartons mit Zetteln, auf denen die Zimmernamen stehen.",
+        "zh": "搬家前，我們在所有紙箱上貼紙條，標明是哪個房間的。",
+        "m": 1,
+        "form": [
+          "bekleben"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Umzug",
+            "f": [
+              "Umzug"
+            ]
+          },
+          {
+            "w": "Karton",
+            "f": [
+              "Kartons"
+            ]
+          },
+          {
+            "w": "Zettel",
+            "f": [
+              "Zetteln"
+            ]
+          },
+          {
+            "w": "Zimmername",
+            "f": [
+              "Zimmernamen"
+            ]
+          },
+          {
+            "w": "stehen",
+            "f": [
+              "stehen"
+            ]
+          }
+        ]
+      },
+      "reason": "Zettel für die Zimmer 沒說明紙條的文字，應交代紙條標示的是房間。"
+    },
+    {
+      "word": "Bericht",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": {
+        "de": "Bis Freitag muss ich einen Bericht über das Projekt schreiben.",
+        "zh": "我最晚星期五得把這個專案的報告寫好。",
+        "m": 1,
+        "form": [
+          "Bericht"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Freitag",
+            "f": [
+              "Freitag"
+            ]
+          },
+          {
+            "w": "müssen",
+            "f": [
+              "muss"
+            ]
+          },
+          {
+            "w": "Projekt",
+            "f": [
+              "Projekt"
+            ]
+          },
+          {
+            "w": "schreiben",
+            "f": [
+              "schreiben"
+            ]
+          }
+        ]
+      },
+      "reason": "bis Freitag 通常包含星期五，原譯的「星期五之前」容易被理解成星期四前就得完成。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Berufskolleg",
+      "path": "senses[0].examples[1]",
+      "type": "content",
+      "severity": "medium",
+      "fix": {
+        "de": "An manchen Berufskollegs kann man auch das Abitur machen.",
+        "zh": "部分職業學院也能讓學生參加高中畢業會考。",
+        "m": 1,
+        "form": [
+          "Berufskollegs"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "können",
+            "f": [
+              "kann"
+            ]
+          },
+          {
+            "w": "Abitur",
+            "f": [
+              "Abitur"
+            ]
+          },
+          {
+            "w": "machen",
+            "f": [
+              "machen"
+            ]
+          }
+        ]
+      },
+      "reason": "取得 Abitur 的途徑取決於各地制度和課程，應明示只有部分學校提供。"
+    },
+    {
+      "word": "Berufsschule",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Morgen habe ich Berufsschule.",
+        "zh": "我明天要去職業學校上課。",
+        "m": 1,
+        "form": [
+          "Berufsschule"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "morgen",
+            "f": [
+              "Morgen"
+            ]
+          },
+          {
+            "w": "haben",
+            "f": [
+              "habe"
+            ]
+          }
+        ]
+      },
+      "reason": "Berufsschule haben 指當天有課，「要上職業學校」容易被理解成入學或就讀的決定。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Betriebsklima",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Ein gutes Betriebsklima ist mir wichtiger als viel Geld.",
+        "zh": "對我來說，良好的工作氣氛比賺很多錢更重要。",
+        "m": 1,
+        "form": [
+          "Betriebsklima"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "gut",
+            "f": [
+              "gutes"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "wichtig",
+            "f": [
+              "wichtiger"
+            ]
+          },
+          {
+            "w": "viel",
+            "f": [
+              "viel"
+            ]
+          },
+          {
+            "w": "Geld",
+            "f": [
+              "Geld"
+            ]
+          }
+        ]
+      },
+      "reason": "「工作氣氛比很多錢更重要」搭配生硬，補出比較的是收入。",
+      "sub": "fluency"
+    },
+    {
+      "word": "bewegen",
+      "path": "senses[1].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Ältere Menschen sollten sich jeden Tag an der frischen Luft bewegen.",
+        "zh": "年長的人應該每天到戶外活動一下。",
+        "m": 2,
+        "form": [
+          "bewegen"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "alt",
+            "f": [
+              "Ältere"
+            ]
+          },
+          {
+            "w": "Mensch",
+            "f": [
+              "Menschen"
+            ]
+          },
+          {
+            "w": "sollen",
+            "f": [
+              "sollten"
+            ]
+          },
+          {
+            "w": "Tag",
+            "f": [
+              "Tag"
+            ]
+          },
+          {
+            "w": "frisch",
+            "f": [
+              "frischen"
+            ]
+          },
+          {
+            "w": "Luft",
+            "f": [
+              "Luft"
+            ]
+          }
+        ]
+      },
+      "reason": "「在新鮮空氣中活動」是逐字直譯，an der frischen Luft 在這裡指到戶外。",
+      "sub": "fluency"
+    },
+    {
+      "word": "beziehen",
+      "path": "senses[2].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Das Team konnte nach drei Monaten im Übergangsbüro endlich die neuen Räume beziehen.",
+        "zh": "團隊在臨時辦公室待了三個月後，終於可以搬進新的辦公室。",
+        "m": 1,
+        "form": [
+          "beziehen"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Team",
+            "f": [
+              "Team"
+            ]
+          },
+          {
+            "w": "können",
+            "f": [
+              "konnte"
+            ]
+          },
+          {
+            "w": "Monat",
+            "f": [
+              "Monaten"
+            ]
+          },
+          {
+            "w": "Übergangsbüro",
+            "f": [
+              "Übergangsbüro"
+            ]
+          },
+          {
+            "w": "endlich",
+            "f": [
+              "endlich"
+            ]
+          },
+          {
+            "w": "neu",
+            "f": [
+              "neuen"
+            ]
+          },
+          {
+            "w": "Raum",
+            "f": [
+              "Räume"
+            ]
+          }
+        ]
+      },
+      "reason": "原句說公司在飯店待了三個月，卻沒交代飯店和辦公的關係，改為臨時辦公室可明確說明。"
+    },
+    {
+      "word": "Bonbon",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "In der Bank liegt neben der Kasse eine Schale mit bunten Bonbons.",
+        "zh": "銀行櫃檯旁擺著一碗五顏六色的糖果。",
+        "m": 1,
+        "form": [
+          "Bonbons"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Bank",
+            "f": [
+              "Bank"
+            ]
+          },
+          {
+            "w": "liegen",
+            "f": [
+              "liegt"
+            ]
+          },
+          {
+            "w": "Kasse",
+            "f": [
+              "Kasse"
+            ]
+          },
+          {
+            "w": "Schale",
+            "f": [
+              "Schale"
+            ]
+          },
+          {
+            "w": "bunt",
+            "f": [
+              "bunten"
+            ]
+          }
+        ]
+      },
+      "reason": "Schale 在這裡指裝糖果的小碗，原譯「盤」容易令人想到平盤。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Brauhaus",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Bei der Führung durch das Brauhaus haben wir viel über Hopfen gelernt.",
+        "zh": "參加啤酒廠的導覽時，我們學到不少關於啤酒花的知識。",
+        "m": 1,
+        "form": [
+          "Brauhaus"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Führung",
+            "f": [
+              "Führung"
+            ]
+          },
+          {
+            "w": "viel",
+            "f": [
+              "viel"
+            ]
+          },
+          {
+            "w": "Hopfen",
+            "f": [
+              "Hopfen"
+            ]
+          },
+          {
+            "w": "lernen",
+            "f": [
+              "gelernt"
+            ]
+          }
+        ]
+      },
+      "reason": "原譯「參觀啤酒廠的導覽中」缺少清楚的動作主幹。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Briefpapier",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Früher hat man Liebesbriefe oft auf teurem Briefpapier mit Blumenmuster geschrieben.",
+        "zh": "以前的人常常把情書寫在印有花朵的昂貴信紙上。",
+        "m": 1,
+        "form": [
+          "Briefpapier"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "früher",
+            "f": [
+              "Früher"
+            ]
+          },
+          {
+            "w": "Liebesbrief",
+            "f": [
+              "Liebesbriefe"
+            ]
+          },
+          {
+            "w": "oft",
+            "f": [
+              "oft"
+            ]
+          },
+          {
+            "w": "teuer",
+            "f": [
+              "teurem"
+            ]
+          },
+          {
+            "w": "Blumenmuster",
+            "f": [
+              "Blumenmuster"
+            ]
+          },
+          {
+            "w": "schreiben",
+            "f": [
+              "geschrieben"
+            ]
+          }
+        ]
+      },
+      "reason": "mit Blumen 可以聯想到實體花朵，Blumenmuster 明確指出是信紙上的花紋。"
+    },
+    {
+      "word": "Buchdrucker",
+      "path": "senses[0].examples[1]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Im Museum zeigt ein Buchdrucker das Drucken mit alten Maschinen.",
+        "zh": "在博物館裡，一位印刷工人示範如何用舊機器印刷。",
+        "m": 1,
+        "form": [
+          "Buchdrucker"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Museum",
+            "f": [
+              "Museum"
+            ]
+          },
+          {
+            "w": "zeigen",
+            "f": [
+              "zeigt"
+            ]
+          },
+          {
+            "w": "Drucken",
+            "f": [
+              "Drucken"
+            ]
+          },
+          {
+            "w": "alt",
+            "f": [
+              "alten"
+            ]
+          },
+          {
+            "w": "Maschine",
+            "f": [
+              "Maschinen"
+            ]
+          }
+        ]
+      },
+      "reason": "原句只說示範以前人們如何工作，應明示示範的是印刷。"
+    },
+    {
+      "word": "Bundesministerium",
+      "path": "senses[0].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Ein Bundesministerium sucht neue Mitarbeiter.",
+        "zh": "一個聯邦部會正在招募新進人員。",
+        "m": 1,
+        "form": [
+          "Bundesministerium"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "suchen",
+            "f": [
+              "sucht"
+            ]
+          },
+          {
+            "w": "neu",
+            "f": [
+              "neue"
+            ]
+          },
+          {
+            "w": "Mitarbeiter",
+            "f": [
+              "Mitarbeiter"
+            ]
+          }
+        ]
+      },
+      "reason": "原句以定冠詞指某個聯邦部會，單獨看無從知道是指哪個部會。"
+    },
+    {
+      "word": "Bundesministerium",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Auf der Webseite des Bundesministeriums für Familie findest du Informationen zum Elterngeld.",
+        "zh": "在聯邦家庭事務部的網站上，你可以查到育兒津貼的資訊。",
+        "m": 1,
+        "form": [
+          "Bundesministeriums"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Webseite",
+            "f": [
+              "Webseite"
+            ]
+          },
+          {
+            "w": "Familie",
+            "f": [
+              "Familie"
+            ]
+          },
+          {
+            "w": "finden",
+            "f": [
+              "findest"
+            ]
+          },
+          {
+            "w": "Information",
+            "f": [
+              "Informationen"
+            ]
+          },
+          {
+            "w": "Elterngeld",
+            "f": [
+              "Elterngeld"
+            ]
+          }
+        ]
+      },
+      "reason": "應說明是哪一個部會的網站，也避免宣稱網站包羅所有資訊。"
+    },
+    {
+      "word": "Bürogemeinschaft",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Als Übersetzerin arbeitet Julia in einer Bürogemeinschaft, weil sie nicht allein sein möchte.",
+        "zh": "茱莉亞是翻譯，她在共用辦公室工作，因為她不想獨自一人。",
+        "m": 1,
+        "form": [
+          "Bürogemeinschaft"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Übersetzerin",
+            "f": [
+              "Übersetzerin"
+            ]
+          },
+          {
+            "w": "arbeiten",
+            "f": [
+              "arbeitet"
+            ]
+          },
+          {
+            "w": "allein",
+            "f": [
+              "allein"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "sein"
+            ]
+          },
+          {
+            "w": "mögen",
+            "f": [
+              "möchte"
+            ]
+          }
+        ]
+      },
+      "reason": "「不想一個人」後面缺少表示狀態的字，像是說到一半。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Busfahrer",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": {
+        "de": "Fragen Sie den Busfahrer, wo Sie aussteigen müssen.",
+        "zh": "請向公車司機詢問您該在哪一站下車。",
+        "m": 1,
+        "form": [
+          "Busfahrer"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "fragen",
+            "f": [
+              "Fragen"
+            ]
+          },
+          {
+            "w": "aussteigen",
+            "f": [
+              "aussteigen"
+            ]
+          },
+          {
+            "w": "müssen",
+            "f": [
+              "müssen"
+            ]
+          }
+        ]
+      },
+      "reason": "原譯沒有交代向誰詢問，還容易被看成是在問司機本人在哪裡下車。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Carsharing-Nutzer",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Als Carsharing-Nutzer muss man das Auto sauber zurückgeben.",
+        "zh": "使用共享汽車的人，還車時必須保持車輛整潔。",
+        "m": 1,
+        "form": [
+          "Carsharing-Nutzer"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "müssen",
+            "f": [
+              "muss"
+            ]
+          },
+          {
+            "w": "Auto",
+            "f": [
+              "Auto"
+            ]
+          },
+          {
+            "w": "sauber",
+            "f": [
+              "sauber"
+            ]
+          },
+          {
+            "w": "zurückgeben",
+            "f": [
+              "zurückgeben"
+            ]
+          }
+        ]
+      },
+      "reason": "「把車子乾淨地歸還」是逐字硬翻，原文要求的是歸還時的車況。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Comic-Reihe",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Die Comic-Reihe hat zwölf Bände.",
+        "zh": "這套漫畫有十二集。",
+        "m": 1,
+        "form": [
+          "Comic-Reihe"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "haben",
+            "f": [
+              "hat"
+            ]
+          },
+          {
+            "w": "Band",
+            "f": [
+              "Bände"
+            ]
+          }
+        ]
+      },
+      "reason": "「這套漫畫系列」重複標示一整套作品。",
+      "sub": "fluency"
+    },
+    {
+      "word": "dafür",
+      "path": "senses[0].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Ich bin dafür, früher aufzustehen.",
+        "zh": "我贊成早一點起床。",
+        "m": 2,
+        "form": [
+          "dafür"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "sein",
+            "f": [
+              "bin"
+            ]
+          },
+          {
+            "w": "früh",
+            "f": [
+              "früher"
+            ]
+          },
+          {
+            "w": "aufstehen",
+            "f": [
+              "aufzustehen"
+            ]
+          }
+        ]
+      },
+      "reason": "dafür 需要明確的提議作為指涉，原句沒有交代贊成什麼。"
+    },
+    {
+      "word": "dagegen",
+      "path": "senses[0].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Mein Vater ist dagegen, Geld auszugeben.",
+        "zh": "我爸爸反對花錢。",
+        "m": 1,
+        "form": [
+          "dagegen"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Vater",
+            "f": [
+              "Vater"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "Geld",
+            "f": [
+              "Geld"
+            ]
+          },
+          {
+            "w": "ausgeben",
+            "f": [
+              "auszugeben"
+            ]
+          }
+        ]
+      },
+      "reason": "原句的 dagegen 缺乏語境，應交代爸爸反對的行為。"
+    },
+    {
+      "word": "darüber",
+      "path": "senses[0].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Der Plan steht, reden wir darüber!",
+        "zh": "計畫已經定了，我們來談談吧！",
+        "m": 1,
+        "form": [
+          "darüber"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Plan",
+            "f": [
+              "Plan"
+            ]
+          },
+          {
+            "w": "stehen",
+            "f": [
+              "steht"
+            ]
+          },
+          {
+            "w": "reden",
+            "f": [
+              "reden"
+            ]
+          }
+        ]
+      },
+      "reason": "原句的 darüber 沒有明確的對象，補上已定好的計畫作為指涉。"
+    },
+    {
+      "word": "darüber",
+      "path": "senses[0].examples[1]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Reise steht, hast du mit deinen Eltern darüber gesprochen?",
+        "zh": "旅程已經確定了，你和爸媽談過這件事了嗎？",
+        "m": 1,
+        "form": [
+          "darüber"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Reise",
+            "f": [
+              "Reise"
+            ]
+          },
+          {
+            "w": "stehen",
+            "f": [
+              "steht"
+            ]
+          },
+          {
+            "w": "Eltern",
+            "f": [
+              "Eltern"
+            ]
+          },
+          {
+            "w": "sprechen",
+            "f": [
+              "gesprochen"
+            ]
+          }
+        ]
+      },
+      "reason": "原句沒有交代和爸媽討論的是什麼，補上已確定的旅程。"
+    },
+    {
+      "word": "darüber",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": {
+        "de": "Bis zwölf Jahre ist der Eintritt frei, darüber kostet er acht Euro.",
+        "zh": "十二歲以下（含十二歲）免費入場，超過十二歲就要付八歐元。",
+        "m": 3,
+        "form": [
+          "darüber"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Jahr",
+            "f": [
+              "Jahre"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "Eintritt",
+            "f": [
+              "Eintritt"
+            ]
+          },
+          {
+            "w": "frei",
+            "f": [
+              "frei"
+            ]
+          },
+          {
+            "w": "kosten",
+            "f": [
+              "kostet"
+            ]
+          },
+          {
+            "w": "Euro",
+            "f": [
+              "Euro"
+            ]
+          }
+        ]
+      },
+      "reason": "bis zwölf 把十二歲也算在免費範圍內，原譯容易被理解成未滿十二歲。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Dauerfrost",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Seit Tagen herrscht Dauerfrost.",
+        "zh": "霜凍已經持續好幾天了。",
+        "m": 1,
+        "form": [
+          "Dauerfrost"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Tag",
+            "f": [
+              "Tagen"
+            ]
+          },
+          {
+            "w": "herrschen",
+            "f": [
+              "herrscht"
+            ]
+          }
+        ]
+      },
+      "reason": "「持續霜凍已經好幾天」缺乏清楚的述語，將「持續」移到主詞後即可。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Dauerfrost",
+      "path": "senses[0].examples[3]",
+      "type": "content",
+      "severity": "medium",
+      "fix": {
+        "de": "Wegen des Dauerfrosts bleibt der kleine Teich im Park weiterhin zugefroren.",
+        "zh": "由於持續霜凍，公園的小池塘仍結著冰。",
+        "m": 1,
+        "form": [
+          "Dauerfrosts"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "bleiben",
+            "f": [
+              "bleibt"
+            ]
+          },
+          {
+            "w": "klein",
+            "f": [
+              "kleine"
+            ]
+          },
+          {
+            "w": "Teich",
+            "f": [
+              "Teich"
+            ]
+          },
+          {
+            "w": "Park",
+            "f": [
+              "Park"
+            ]
+          },
+          {
+            "w": "weiterhin",
+            "f": [
+              "weiterhin"
+            ]
+          },
+          {
+            "w": "zufrieren",
+            "f": [
+              "zugefroren"
+            ]
+          }
+        ]
+      },
+      "reason": "持續霜凍本身不代表冰面足以承重，改成直接描述池塘的結冰狀態。"
+    },
+    {
+      "word": "Desinteresse",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Mit großem Desinteresse hat mein Sohn die Fotos von unserer Reise angeschaut.",
+        "zh": "我兒子看了我們旅行的照片，卻顯得完全不在意。",
+        "m": 2,
+        "form": [
+          "Desinteresse"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "groß",
+            "f": [
+              "großem"
+            ]
+          },
+          {
+            "w": "Sohn",
+            "f": [
+              "Sohn"
+            ]
+          },
+          {
+            "w": "Foto",
+            "f": [
+              "Fotos"
+            ]
+          },
+          {
+            "w": "Reise",
+            "f": [
+              "Reise"
+            ]
+          },
+          {
+            "w": "anschauen",
+            "f": [
+              "angeschaut"
+            ]
+          }
+        ]
+      },
+      "reason": "「漠不關心地看了」搭配不順，原意是他在看照片時表現得毫不在意。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Deutschstunde",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Die Deutschstunde fällt heute aus.",
+        "zh": "今天不上德文課。",
+        "m": 1,
+        "form": [
+          "Deutschstunde"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "ausfallen",
+            "f": [
+              "fällt",
+              "aus"
+            ]
+          },
+          {
+            "w": "heute",
+            "f": [
+              "heute"
+            ]
+          }
+        ]
+      },
+      "reason": "「德文課停課」重複使用「課」，可直接表達今天不上課。",
+      "sub": "fluency"
+    }
+  ]
+}
