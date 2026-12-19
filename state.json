@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "round": "E0027",
+ "round": "E0028",
  "last_round": "E0031",
- "stage": "C",
+ "stage": "A",
  "status": "waiting",
  "attempt": 1,
  "tries": 1,
@@ -11,49 +11,28 @@
  "last_failure_report": null,
  "last_error_signature": null,
  "last_fail_class": null,
- "stage_started_at": "2026-12-19T18:21:02+08:00",
- "deadline_at": "2026-12-19T21:21:02+08:00",
+ "stage_started_at": "2026-12-19T18:23:53+08:00",
+ "deadline_at": "2026-12-19T21:23:53+08:00",
  "pause_level": 0,
  "pause_reason": null,
  "paused_until": null,
  "held_pr": null,
- "daily_dispatch": 68,
+ "daily_dispatch": 69,
  "daily_date": "2026-12-19",
  "round_ctx": {
   "max_attempt": {
-   "A": 1,
-   "B": 1,
-   "C": 1
-  },
-  "A": {
-   "a_attempt": 1,
-   "a_tries": 1,
-   "files": {
-    "word/E0027A.json": "0962587f88dc0ad7f850e0e2066f93a441e9939927e08ab0265651f6e755879d",
-    "word_log/E0027A_done.md": "48c27570a02a02f888f3b93ef4deee7a2e1a14f16713ab5123e3513a6f55a612",
-    "word_log/E0027A_check.md": "c43eeca5b61bac0329597dd9aa2776145def4379384966cc4b3a6d64af3e386e"
-   }
-  },
-  "B": {
-   "p_check_id": "0cba53c687df2d79",
-   "files": {
-    "word/E0027B.json": "d1b96369e55dbd04b72939a8eeb93d236c7630383e722750ec0d3a99dc4e2cbb",
-    "word_log/E0027B_done.md": "c25725f91ad3e5a8ee6854867ae0f046b9d7200deca614f0df515485b7bf9d02",
-    "word/E0027P.json": "d332752011b2a0b7cee9bd2d9b30c15244374a11259f154c288f00099c11e2c4",
-    "word_log/E0027P_check.json": "e0948660829cbf13d35a12d402d706390fff84d9744df82efa7025ee98e9e093",
-    "word_log/E0027P_check.md": "385cdf1c965ec7429ec27612a14cd64830f32a3b6dc438c66b95f4930f6d213f"
-   }
+   "A": 1
   }
  },
  "round_stats": {
-  "started_at": "2026-12-19T17:54:22+08:00",
-  "timer_from": "2026-12-19T17:54:22+08:00",
-  "dispatches": 3,
-  "words": 97,
+  "started_at": "2026-12-19T18:23:53+08:00",
+  "timer_from": "2026-12-19T18:23:53+08:00",
+  "dispatches": 1,
+  "words": null,
   "dispatch": {
    "A": 1,
-   "B": 1,
-   "C": 1
+   "B": 0,
+   "C": 0
   },
   "timeouts": {
    "A": 0,
@@ -61,67 +40,30 @@
    "C": 0
   },
   "began": {
-   "A": "2026-12-19T17:54:22+08:00",
-   "B": "2026-12-19T18:09:11+08:00",
-   "C": "2026-12-19T18:21:02+08:00"
+   "A": "2026-12-19T18:23:53+08:00",
+   "B": null,
+   "C": null
   },
   "sec": {
-   "A": 889,
-   "B": 711,
+   "A": null,
+   "B": null,
    "C": null
   },
   "attempts": {
-   "A": 1,
-   "B": 1,
+   "A": null,
+   "B": null,
    "C": null
   },
   "pauses": 0,
-  "a_tries": [
-   "0/0"
-  ],
+  "a_tries": [],
   "a1_band_err": null,
-  "b": {
-   "issues": 27,
-   "status": {
-    "applied": 27,
-    "conflict": 0,
-    "invalid": 0,
-    "uncertain": 0,
-    "noop": 0
-   },
-   "severity": {
-    "high": 3,
-    "medium": 21,
-    "low": 3,
-    "uncertain": 0
-   },
-   "types": {
-    "de_grammar": 0,
-    "de_unnatural": 5,
-    "zh_wrong": 19,
-    "sense_mismatch": 0,
-    "m_wrong": 0,
-    "form_wrong": 0,
-    "lemma_wrong": 0,
-    "too_hard": 0,
-    "content": 3,
-    "other": 0
-   },
-   "sentences_proposed": 27,
-   "sentences_changed_p": 27,
-   "p_errors": 0,
-   "p_warns": 0,
-   "p_respond": 0
-  },
+  "b": {},
   "c": {},
-  "models": {
-   "A": "claude-opus-5-5",
-   "B": "unknown"
-  }
+  "models": {}
  },
  "open_issue": null,
- "last_ok_round": "E0026",
- "updated_at": "2026-12-19T18:21:02+08:00",
+ "last_ok_round": "E0027",
+ "updated_at": "2026-12-19T18:23:53+08:00",
  "batch": {
   "batch_id": "formal-A2",
   "kind": "example",
@@ -271,6 +213,20 @@
     },
     "truncated_any": false,
     "at": "2026-12-19T17:54:22+08:00"
+   },
+   "E0027": {
+    "outcome": "ok",
+    "stage": "C",
+    "reason": "",
+    "f_sha256": "fde1d569cd02d3198a4cb8243fb2a67e64c3ff452bbde44347c6390f0dae4cf4",
+    "sentences": 400,
+    "deliveries": {
+     "A": 1,
+     "B": 1,
+     "C": 1
+    },
+    "truncated_any": false,
+    "at": "2026-12-19T18:23:53+08:00"
    }
   },
   "log": {
@@ -1187,6 +1143,32 @@
       "pr": 625,
       "head_sha": "cba44e2e5e8927464734a5716318ca7dfd70f8d6",
       "at": "2026-12-19T18:21:02+08:00"
+     }
+    ],
+    "C": [
+     {
+      "attempt": 1,
+      "try": 1,
+      "model": "claude-opus-5-5",
+      "apply": 21,
+      "skip": 6,
+      "extra": 3,
+      "fix_views": 0,
+      "accept_views": 0,
+      "p_respond": 0,
+      "f_respond_new": 0,
+      "changed_from_a": 24,
+      "changed_from_p": 7,
+      "f_errors": 0,
+      "f_warns": 0,
+      "f_introduced": 0,
+      "sentences": 400,
+      "verdict": "pass",
+      "fail_class": null,
+      "limit": null,
+      "pr": 627,
+      "head_sha": "421bb0a924a5eaafb7785370f88325db22211fa9",
+      "at": "2026-12-19T18:23:53+08:00"
      }
     ]
    }
