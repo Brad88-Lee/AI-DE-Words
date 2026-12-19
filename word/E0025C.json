@@ -1,0 +1,547 @@
+{
+ "p_check_id": "045eb866a749fb98",
+ "decisions": [
+  {
+   "word": "Fett",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "A 的「用平底鍋只需要一點油脂」意思清楚、對得上 m=2；B 的修句多加了原文沒有的「煎東西」"
+  },
+  {
+   "word": "fettarm",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "問題成立，但 B 的「用的油少」看不出低脂的意思；改寫進 extra"
+  },
+  {
+   "word": "Firmenjubiläum",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：慶祝和紀念重疊"
+  },
+  {
+   "word": "Fitnesstraining",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：über sechzig 是超過六十歲，修句忠實"
+  },
+  {
+   "word": "flexibel",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「新同事很靈活」說人時本來就指能應變，也正對應 m=2「靈活的」；改成「適應力很強」反而看不出 m"
+  },
+  {
+   "word": "Folge",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Das 單獨看不知道指什麼"
+  },
+  {
+   "word": "Folge",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「後續」對應 m=2，B 改成「因此」看不出這個義項；A 原句讀得通"
+  },
+  {
+   "word": "Folge",
+   "path": "senses[1].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：letzte Folge 可能讀成最後一集"
+  },
+  {
+   "word": "Frosch",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：中文原本堆疊修飾語，修句較清楚"
+  },
+  {
+   "word": "Frost",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：fahren später 是比較晚發車，原譯「冰點以下的低溫很嚴重」也不通"
+  },
+  {
+   "word": "Frühstückskarte",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：供應的是餐點"
+  },
+  {
+   "word": "Fußballbild",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意"
+  },
+  {
+   "word": "Fußballbild",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意"
+  },
+  {
+   "word": "Gebirge",
+   "path": "senses[0].examples[2]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：避開有爭議的「歐洲最高」"
+  },
+  {
+   "word": "gebrauchen",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Das 單獨看不清楚指什麼"
+  },
+  {
+   "word": "Geburt",
+   "path": "senses[0].examples[3]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：限定是德國的規定"
+  },
+  {
+   "word": "Gegenwart",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "A 的 vergleichen das Leben im Mittelalter mit der Gegenwart 是自然的德文，B 的改法只是換寫法"
+  },
+  {
+   "word": "Gegenwart",
+   "path": "senses[1].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "A 的句子單獨看也懂（他在場時別說這件事），代名詞不需要前文；保留 A"
+  },
+  {
+   "word": "Gemeinsamkeit",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：指明是哪兩座城市"
+  },
+  {
+   "word": "Gemeinschaft",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "問題成立，但「大家庭」不是 Gemeinschaft 的譯法，看不出 m=2；改寫進 extra"
+  },
+  {
+   "word": "Geschäftsidee",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "德文修改有必要，但中文的「想到」「賣」是原文沒有的動作，而且去掉 von mir 會讓 Freundin 有歧義；改寫進 extra"
+  },
+  {
+   "word": "Geschichten-Lotterie",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「人物、地點和問題」在故事情境裡讀得通；「待解決的」是原文沒有的"
+  },
+  {
+   "word": "Geschlecht",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意"
+  },
+  {
+   "word": "Gesichtscreme",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "A 的「很貴，但很有效」自然又忠實；B 只是補上原文沒有的內容"
+  },
+  {
+   "word": "Gesprächsausschnitt",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：ersten 依約定列 erst"
+  },
+  {
+   "word": "gesundheitlich",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "問題成立，但「身體狀況」看不出「健康上的」；改寫進 extra"
+  },
+  {
+   "word": "gesundheitlich",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：aus gesundheitlichen Gründen 是自然的搭配"
+  },
+  {
+   "word": "Getränkeverpackung",
+   "path": "senses[0].examples[0]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：不是所有飲料包裝都丟黃色回收袋"
+  },
+  {
+   "word": "Gläschen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意"
+  },
+  {
+   "word": "Glühbirne",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：需要燈泡的是人，不是走廊"
+  },
+  {
+   "word": "Hälfte",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：補上是什麼東西的一半"
+  },
+  {
+   "word": "haptisch",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：über 可能讀成以觸覺刺激為主題"
+  },
+  {
+   "word": "häufig",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "德文修改有必要，但 lemmas 的 stehenbleiben 應照標準寫法分成 bleiben、stehen；改寫進 extra"
+  },
+  {
+   "word": "häufig",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "問題成立，但「常塞車」看不出 m=2「頻繁的」；改寫進 extra"
+  },
+  {
+   "word": "Hauptdarsteller",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Autogramme geben 是幫人簽名"
+  },
+  {
+   "word": "Hauptrolle",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "問題成立，但 B 的修句漏了 sofort（馬上）；改寫進 extra"
+  }
+ ],
+ "extra": [
+  {
+   "word": "fettarm",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Seit meinem letzten Arztbesuch koche ich viel fettärmer und esse täglich Gemüse.",
+    "zh": "自從上次看醫生後，我做的菜比以前低脂很多，而且每天都吃蔬菜。",
+    "m": 1,
+    "form": [
+     "fettärmer"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "letzt",
+      "f": [
+       "letzten"
+      ]
+     },
+     {
+      "w": "Arztbesuch",
+      "f": [
+       "Arztbesuch"
+      ]
+     },
+     {
+      "w": "kochen",
+      "f": [
+       "koche"
+      ]
+     },
+     {
+      "w": "viel",
+      "f": [
+       "viel"
+      ]
+     },
+     {
+      "w": "essen",
+      "f": [
+       "esse"
+      ]
+     },
+     {
+      "w": "täglich",
+      "f": [
+       "täglich"
+      ]
+     },
+     {
+      "w": "Gemüse",
+      "f": [
+       "Gemüse"
+      ]
+     }
+    ]
+   },
+   "reason": "「我做菜低脂多了」搭配不順；改成「做的菜比以前低脂很多」，保留低脂的意思"
+  },
+  {
+   "word": "Gemeinschaft",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "In unserem Haus leben wir wie eine große Gemeinschaft.",
+    "zh": "我們這棟樓的住戶一起生活，就像一個大共同體。",
+    "m": 2,
+    "form": [
+     "Gemeinschaft"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Haus",
+      "f": [
+       "Haus"
+      ]
+     },
+     {
+      "w": "leben",
+      "f": [
+       "leben"
+      ]
+     },
+     {
+      "w": "groß",
+      "f": [
+       "große"
+      ]
+     }
+    ]
+   },
+   "reason": "原譯是生硬的直譯；改順並保留 m=2「共同體」"
+  },
+  {
+   "word": "Geschäftsidee",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Eine Freundin von mir hat eine Geschäftsidee für gesunde Hundekekse.",
+    "zh": "我的一位朋友有個健康狗餅乾的商業點子。",
+    "m": 1,
+    "form": [
+     "Geschäftsidee"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Freundin",
+      "f": [
+       "Freundin"
+      ]
+     },
+     {
+      "w": "haben",
+      "f": [
+       "hat"
+      ]
+     },
+     {
+      "w": "gesund",
+      "f": [
+       "gesunde"
+      ]
+     },
+     {
+      "w": "Hundekeks",
+      "f": [
+       "Hundekekse"
+      ]
+     }
+    ]
+   },
+   "reason": "採用 B 的具體商品，保留 von mir 表示一般朋友，中文不加原文沒有的動作"
+  },
+  {
+   "word": "gesundheitlich",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Wie geht es deinem Vater gesundheitlich nach der Operation?",
+    "zh": "你爸爸開刀後，健康狀況怎麼樣？",
+    "m": 1,
+    "form": [
+     "gesundheitlich"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "gehen",
+      "f": [
+       "geht"
+      ]
+     },
+     {
+      "w": "Vater",
+      "f": [
+       "Vater"
+      ]
+     },
+     {
+      "w": "Operation",
+      "f": [
+       "Operation"
+      ]
+     }
+    ]
+   },
+   "reason": "「健康上還好嗎」搭配生硬；改成「健康狀況怎麼樣」，仍看得出健康上的"
+  },
+  {
+   "word": "häufig",
+   "path": "senses[0].examples[0]",
+   "value": {
+    "de": "Dieser Aufzug bleibt häufig stehen.",
+    "zh": "這部電梯常常停住不動。",
+    "m": 1,
+    "form": [
+     "häufig"
+    ],
+    "len": "短",
+    "lemmas": [
+     {
+      "w": "Aufzug",
+      "f": [
+       "Aufzug"
+      ]
+     },
+     {
+      "w": "bleiben",
+      "f": [
+       "bleibt"
+      ]
+     },
+     {
+      "w": "stehen",
+      "f": [
+       "stehen"
+      ]
+     }
+    ]
+   },
+   "reason": "採用 B 的具體主語；stehen bleiben 照標準寫法分成兩個 lemma"
+  },
+  {
+   "word": "häufig",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Wegen der häufigen Staus fahre ich lieber mit dem Zug.",
+    "zh": "因為塞車很頻繁，我比較喜歡搭火車。",
+    "m": 2,
+    "form": [
+     "häufigen"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Stau",
+      "f": [
+       "Staus"
+      ]
+     },
+     {
+      "w": "fahren",
+      "f": [
+       "fahre"
+      ]
+     },
+     {
+      "w": "gern",
+      "f": [
+       "lieber"
+      ]
+     },
+     {
+      "w": "Zug",
+      "f": [
+       "Zug"
+      ]
+     }
+    ]
+   },
+   "reason": "「很頻繁塞車」語序不對；改成「塞車很頻繁」，保留 m=2「頻繁的」"
+  },
+  {
+   "word": "Hauptrolle",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Die junge Schauspielerin hat für ihre erste Hauptrolle sofort einen Preis gewonnen.",
+    "zh": "這位年輕女演員第一次演主角，馬上就憑這個角色得了獎。",
+    "m": 1,
+    "form": [
+     "Hauptrolle"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "jung",
+      "f": [
+       "junge"
+      ]
+     },
+     {
+      "w": "Schauspielerin",
+      "f": [
+       "Schauspielerin"
+      ]
+     },
+     {
+      "w": "sofort",
+      "f": [
+       "sofort"
+      ]
+     },
+     {
+      "w": "Preis",
+      "f": [
+       "Preis"
+      ]
+     },
+     {
+      "w": "gewinnen",
+      "f": [
+       "gewonnen"
+      ]
+     }
+    ]
+   },
+   "reason": "補出 für 的因果，並保留 sofort（馬上）"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": []
+}
