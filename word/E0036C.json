@@ -1,0 +1,807 @@
+{
+ "p_check_id": "b8085024602849f9",
+ "decisions": [
+  {
+   "word": "genießen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "保留 genießen 的「享受」，改以 extra 修中文"
+  },
+  {
+   "word": "geschehen",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句在致歉情境中自然，B 的 Buchung geschieht 搭配反而生硬"
+  },
+  {
+   "word": "geschehen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯可讀，B 改成出了什麼問題偏離 geschehen 的原意"
+  },
+  {
+   "word": "Geschwindigkeitsbeschränkung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Autos 指汽車，車輛的範圍也包含機車及其他車種"
+  },
+  {
+   "word": "Gesellschaft",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：社會變得更老在此指年齡結構，老化容易讀成社會機能衰退"
+  },
+  {
+   "word": "Gesetz",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：物理課的 Gesetz 通常稱定律，重力的法則搭配生硬"
+  },
+  {
+   "word": "gespannt",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "m2 是好奇，B 改成聚精會神看不出這個意思"
+  },
+  {
+   "word": "gespannt",
+   "path": "senses[1].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：肩膀因肌肉緊繃而痠痛通常用 verspannt，改用材料受到拉力的情境"
+  },
+  {
+   "word": "Gewalt",
+   "path": "senses[1].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：在制度語境以 richterliche Gewalt 明確指出法院行使的是司法權"
+  },
+  {
+   "word": "Gewalt",
+   "path": "senses[1].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：在船舶上描述船長的地位用 oberste Gewalt 說明權限等級更清楚"
+  },
+  {
+   "word": "Gewissen",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：表達說謊後良心不安的慣用搭配是 ein schlechtes Gewissen haben"
+  },
+  {
+   "word": "gewöhnen",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：補出正在適應的事物，讓例句可以獨立閱讀"
+  },
+  {
+   "word": "gewöhnen",
+   "path": "senses[1].examples[1]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：將健康食物和蔬菜並列容易讓人誤解兩者互斥"
+  },
+  {
+   "word": "Gewürz",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "味道也可指氣味，原譯正確"
+  },
+  {
+   "word": "gießen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Wein 指葡萄酒，原譯漏掉酒的種類"
+  },
+  {
+   "word": "giftig",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的修譯漏掉 deshalb 的「所以」"
+  },
+  {
+   "word": "gleichzeitig",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯通順，只是換說法"
+  },
+  {
+   "word": "Golfspiel",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：補出競賽的目的，讓 Golfspiel 可明確理解為正式比賽"
+  },
+  {
+   "word": "Golfspiel",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的修譯漏掉 viel 的「很大的」，改以 extra 修中文"
+  },
+  {
+   "word": "Gratulation",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：祝賀你的生日是逐字翻譯，祝壽的中文搭配應是祝生日快樂"
+  },
+  {
+   "word": "Gratulation",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Note Eins 是最高等級的成績，不表示拿到滿分"
+  },
+  {
+   "word": "greifen",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：守門員接球時通常說 fangen，改用確實抓住一件東西的情境"
+  },
+  {
+   "word": "greifen",
+   "path": "senses[2].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯正確，生效對應 m1"
+  },
+  {
+   "word": "gründen",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：Kaufleuten 是複數與格，原形應標名詞單數"
+  },
+  {
+   "word": "Grundstück",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：把用途放到後面，比一塊要蓋房子的地皮順暢"
+  },
+  {
+   "word": "grüßen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：grüßen lässt 表示託人傳達問候"
+  },
+  {
+   "word": "gucken",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Werkstatt 是工坊或作業場所，台灣的工作坊也指一種活動"
+  },
+  {
+   "word": "Hackfleisch",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Frikadellen 在此是煎製的絞肉餅，肉丸容易讓人想到另一種料理"
+  },
+  {
+   "word": "halbtags",
+   "path": "senses[0].examples[3]",
+   "type": "sense_mismatch",
+   "action": "skip",
+   "reason": "B 的德文可用，但中文多了原文沒有的「只」，改以 extra"
+  },
+  {
+   "word": "Hallenbad",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：水溫暖舒適的搭配生硬，中文通常以水溫形容舒適度"
+  },
+  {
+   "word": "halt",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯正確，只是換說法"
+  },
+  {
+   "word": "Handel",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯可懂，B 的店家的生意不易認出 m2 商業"
+  },
+  {
+   "word": "handeln",
+   "path": "senses[3].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "誤會對應 Irrtum 可接受，B 的弄錯了較生硬"
+  },
+  {
+   "word": "Händler",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：賣車語境中的 Händler 應譯出車商身分"
+  },
+  {
+   "word": "Handwerker",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Mittelaltermarkt 是以中世紀為主題的市集，原譯讀起來可能是在中世紀當時"
+  },
+  {
+   "word": "Hausmeister",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：wegen 表示聯絡的緣由，原譯具體寫成電話裡告知的內容"
+  },
+  {
+   "word": "Haustier",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：am liebsten 形容兒子最想養哪種動物，最好是容易讀成說話者的評價"
+  },
+  {
+   "word": "Haut",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：bespannt 指繃在鼓上的皮，原譯像在說整面鼓都用山羊皮做成"
+  },
+  {
+   "word": "heben",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句與原譯都正確，B 的最上層也不等於 obere"
+  },
+  {
+   "word": "heim",
+   "path": "senses[0].examples[1]",
+   "type": "de_grammar",
+   "action": "apply",
+   "reason": "同意：原句用逗號將疑問句連到陳述句而在句末加問號，改成從句"
+  },
+  {
+   "word": "heim",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的被允許回爸媽家生硬，改以 extra 修校外教學為班級旅行"
+  },
+  {
+   "word": "Held",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯的把球員當英雄一樣歡呼將人誤接成歡呼的直接受詞"
+  },
+  {
+   "word": "heraus-",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：補出蛋糕拿出來的起點，說清楚 heraus 的空間方向"
+  },
+  {
+   "word": "Herausforderung",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句把 Kinder 當成 organisieren 的直接對象，改用表示兼顧的慣用搭配"
+  },
+  {
+   "word": "herein-",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：進大樓來受德語方向詞影響，中文在此不用加來"
+  },
+  {
+   "word": "herein-",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Wespe 是較廣的胡蜂稱呼，沒有指定為大黃蜂"
+  },
+  {
+   "word": "herein-",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯的進來體育館不符中文移動動詞和地點的排列"
+  },
+  {
+   "word": "Hersteller",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Modell 單獨顯示時可指多種產品，用 Automodell 保留原譯的車型情境"
+  },
+  {
+   "word": "herunter-",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯的往下拿像逐字翻譯，取下來表示從上方取走"
+  },
+  {
+   "word": "herunterfahren",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Verbrauch 在這裡從能源價格可知指能源消耗，原譯沒有交代是什麼用量"
+  },
+  {
+   "word": "herunterfahren",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯的完全調低混淆了程度和完成性"
+  },
+  {
+   "word": "hinterher",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯正確，B 改變了 klüger 的意思"
+  },
+  {
+   "word": "hinterher",
+   "path": "senses[0].examples[1]",
+   "type": "sense_mismatch",
+   "action": "skip",
+   "reason": "原句符合義項註記的 hinterherlaufen 用法"
+  },
+  {
+   "word": "hinterlassen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：印象由到訪經驗留下，bei uns allen 表示接受這個印象的人"
+  },
+  {
+   "word": "Hinweis",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：標有可能引起過敏的提示容易誤讀成提示本身會引起過敏"
+  },
+  {
+   "word": "hochladen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "在星期五以前表達期限正確"
+  },
+  {
+   "word": "Hof",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：把它現代化是動詞逐字對譯，中文要交代是改造農場"
+  },
+  {
+   "word": "Hof",
+   "path": "senses[2].examples[1]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：用虛構宮廷樂手示範宮廷義，符合例句不用真實人物的要求"
+  },
+  {
+   "word": "Hörer",
+   "path": "senses[1].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "掛上聽筒在中文自然"
+  },
+  {
+   "word": "Hörer",
+   "path": "senses[1].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：要解釋為何把聽筒拿遠，應交代是通話另一端的聲音太大"
+  },
+  {
+   "word": "Hütte",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：補上山上的位置，讓 Hütte 的山屋義可從例句辨認"
+  },
+  {
+   "word": "illegal",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句只有 das 而無前文，補出例句要說明的行為"
+  },
+  {
+   "word": "im Freien",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯的在戶外的陽台上語序生硬，用露天交代 im Freien"
+  },
+  {
+   "word": "in Pension gehen",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "Mit wie vielen Jahren 是自然口語，原句沒有問題"
+  },
+  {
+   "word": "indem",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的修譯去掉藉由，看不出 indem 的意思"
+  },
+  {
+   "word": "individuell",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：auf Probleme eingehen 指正視並處理問題，照顧問題的搭配不通"
+  },
+  {
+   "word": "Industrie",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：將 Industrie für Autoteile 改成可辨識的地區產業及其製造項目"
+  },
+  {
+   "word": "Industrie",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Hersteller 指製造商，am liebsten 是室友本人的偏好"
+  },
+  {
+   "word": "Inhalt",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "den Inhalt kurz erzählen 自然，原句沒有問題"
+  },
+  {
+   "word": "Inhalt",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：zusammenfassen 指摘要重點，重新整理不一定包含濃縮"
+  },
+  {
+   "word": "innen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的修譯去掉內側，看不出目標字 innen，改以 extra"
+  },
+  {
+   "word": "Integration",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：補出融入的是社會，讓 Integration 的意思可以獨立辨認"
+  },
+  {
+   "word": "integrieren",
+   "path": "senses[1].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "同義項第 2 句已用融入團隊，改成 ins Team 會讓情境重複"
+  },
+  {
+   "word": "integrieren",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Dorfgemeinschaft 指村民群體及共同生活，村子的社群像按構詞逐字翻譯"
+  },
+  {
+   "word": "Intensivkurs",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：補出課程教的是德語，說明為何上課後更容易和鄰居交談"
+  },
+  {
+   "word": "interessiert",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯正確，只是換說法"
+  }
+ ],
+ "extra": [
+  {
+   "word": "genießen",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Im Urlaub genoss sie jeden Morgen ein langes Frühstück auf dem Balkon.",
+    "zh": "度假時，她每天早上都在陽台上慢慢享受早餐。",
+    "m": 1,
+    "form": [
+     "genoss"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Urlaub",
+      "f": [
+       "Urlaub"
+      ]
+     },
+     {
+      "w": "Morgen",
+      "f": [
+       "Morgen"
+      ]
+     },
+     {
+      "w": "lang",
+      "f": [
+       "langes"
+      ]
+     },
+     {
+      "w": "Frühstück",
+      "f": [
+       "Frühstück"
+      ]
+     },
+     {
+      "w": "Balkon",
+      "f": [
+       "Balkon"
+      ]
+     }
+    ]
+   },
+   "reason": "悠長的早餐搭配不自然，保留享受並以慢慢譯 langes"
+  },
+  {
+   "word": "Golfspiel",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Für das Golfspiel braucht man viel Geduld und eine ruhige Hand.",
+    "zh": "打高爾夫球需要很大的耐心，手也要穩。",
+    "m": 1,
+    "form": [
+     "Golfspiel"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "brauchen",
+      "f": [
+       "braucht"
+      ]
+     },
+     {
+      "w": "viel",
+      "f": [
+       "viel"
+      ]
+     },
+     {
+      "w": "Geduld",
+      "f": [
+       "Geduld"
+      ]
+     },
+     {
+      "w": "ruhig",
+      "f": [
+       "ruhige"
+      ]
+     },
+     {
+      "w": "Hand",
+      "f": [
+       "Hand"
+      ]
+     }
+    ]
+   },
+   "reason": "一雙穩定的手搭配生硬，保留 viel Geduld"
+  },
+  {
+   "word": "halbtags",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Die Oma arbeitet halbtags und kann deshalb die Kinder jeden Mittag vom Kindergarten abholen.",
+    "zh": "奶奶上半天班，所以每天中午都能到幼兒園接孩子。",
+    "m": 1,
+    "form": [
+     "halbtags"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Oma",
+      "f": [
+       "Oma"
+      ]
+     },
+     {
+      "w": "arbeiten",
+      "f": [
+       "arbeitet"
+      ]
+     },
+     {
+      "w": "können",
+      "f": [
+       "kann"
+      ]
+     },
+     {
+      "w": "deshalb",
+      "f": [
+       "deshalb"
+      ]
+     },
+     {
+      "w": "Kind",
+      "f": [
+       "Kinder"
+      ]
+     },
+     {
+      "w": "Mittag",
+      "f": [
+       "Mittag"
+      ]
+     },
+     {
+      "w": "Kindergarten",
+      "f": [
+       "Kindergarten"
+      ]
+     },
+     {
+      "w": "abholen",
+      "f": [
+       "abholen"
+      ]
+     }
+    ]
+   },
+   "reason": "採用 B 的德文以對齊工作半天的義項，中文去掉原文沒有的只"
+  },
+  {
+   "word": "heim",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Die Kinder durften nach der Klassenfahrt erst am Sonntagabend wieder heim zu ihren Eltern.",
+    "zh": "班級旅行結束後，孩子們到星期天晚上才可以回家找爸媽。",
+    "m": 1,
+    "form": [
+     "heim"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Kind",
+      "f": [
+       "Kinder"
+      ]
+     },
+     {
+      "w": "dürfen",
+      "f": [
+       "durften"
+      ]
+     },
+     {
+      "w": "Klassenfahrt",
+      "f": [
+       "Klassenfahrt"
+      ]
+     },
+     {
+      "w": "erst",
+      "f": [
+       "erst"
+      ]
+     },
+     {
+      "w": "Sonntagabend",
+      "f": [
+       "Sonntagabend"
+      ]
+     },
+     {
+      "w": "wieder",
+      "f": [
+       "wieder"
+      ]
+     },
+     {
+      "w": "Eltern",
+      "f": [
+       "Eltern"
+      ]
+     }
+    ]
+   },
+   "reason": "Klassenfahrt 是班級旅行，不是校外教學"
+  },
+  {
+   "word": "innen",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Die Jacke ist innen mit weichem Stoff gefüttert und sehr warm.",
+    "zh": "這件外套內側襯著柔軟的布料，非常保暖。",
+    "m": 2,
+    "form": [
+     "innen"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Jacke",
+      "f": [
+       "Jacke"
+      ]
+     },
+     {
+      "w": "weich",
+      "f": [
+       "weichem"
+      ]
+     },
+     {
+      "w": "Stoff",
+      "f": [
+       "Stoff"
+      ]
+     },
+     {
+      "w": "füttern",
+      "f": [
+       "gefüttert"
+      ]
+     },
+     {
+      "w": "sehr",
+      "f": [
+       "sehr"
+      ]
+     },
+     {
+      "w": "warm",
+      "f": [
+       "warm"
+      ]
+     }
+    ]
+   },
+   "reason": "內側和內裡重複，保留目標字的內側"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": []
+}
