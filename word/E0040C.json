@@ -1,0 +1,686 @@
+{
+ "p_check_id": "c8e15444d802f3e4",
+ "decisions": [
+  {
+   "word": "schlagen",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：klar 是勝差明顯"
+  },
+  {
+   "word": "schlagen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯在牆上敲釘子是常見說法，沒有錯"
+  },
+  {
+   "word": "Schlagsahne",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原德文自然且符合義項；只修中文的太溫，寫在 extra"
+  },
+  {
+   "word": "Schlange",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：in der Schlange stehen 是排隊"
+  },
+  {
+   "word": "schminken",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯正確；修句的特地改變 besonders 的意思"
+  },
+  {
+   "word": "Schreiben",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：bitten um 是請求，語氣較輕"
+  },
+  {
+   "word": "Schreiben",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "絕對的安靜是中文常見搭配，修句反而冗長"
+  },
+  {
+   "word": "Schrift",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "大字體符合 große Schrift，修句多出放大的動作"
+  },
+  {
+   "word": "Schrift",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "中國文字也正確，只是換說法"
+  },
+  {
+   "word": "Schuld",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：ermittelt 比 sucht, wer 自然"
+  },
+  {
+   "word": "schuld",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "沒有寄到在中文就是沒送達，不會誤解"
+  },
+  {
+   "word": "schuldig",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "逃稅是一般說法，修句把 nach 改成因果"
+  },
+  {
+   "word": "Schulter",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯通順正確，修句多加可能"
+  },
+  {
+   "word": "Schüssel",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Müsli 是什錦麥片"
+  },
+  {
+   "word": "Schwieger-",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "去漢堡我公婆家正確自然"
+  },
+  {
+   "word": "selbstverständlich",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯正確，只是換說法"
+  },
+  {
+   "word": "selbstverständlich",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修句漏掉 fast 的幾乎"
+  },
+  {
+   "word": "senden",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：bis Freitag 含星期五，最晚較清楚"
+  },
+  {
+   "word": "Sicherheit",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "保持坐姿是常見的乘車提示，意思相同"
+  },
+  {
+   "word": "Sicherheit",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "sich in Sicherheit fühlen 是常見說法，原句沒有問題"
+  },
+  {
+   "word": "siegen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "善戰勝惡會誤讀，但修句的正義、聽了偏離原文；改寫在 extra"
+  },
+  {
+   "word": "Sinn",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修句刪掉目標字 Sinne 的兩種感官"
+  },
+  {
+   "word": "sinnlos",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修句的白做了偏離目標字的毫無意義"
+  },
+  {
+   "word": "Sitz",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "駕駛座是推測，原文只說 Sitz"
+  },
+  {
+   "word": "sogenannt",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "所謂的是 sogenannt 的標準譯法，不帶質疑"
+  },
+  {
+   "word": "sogenannt",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯正確，修句只是改寫"
+  },
+  {
+   "word": "Sonder-",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：去掉重複的加開與特別"
+  },
+  {
+   "word": "sorgen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯可懂，修句漏掉 sorgen 的確保"
+  },
+  {
+   "word": "sorgen",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：明明帶責備語氣，doch 這裡是安撫"
+  },
+  {
+   "word": "sorgen",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原文沒說每次下課都如此"
+  },
+  {
+   "word": "Souvenir",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯在紀念品語境不會誤解，修句多出帶回來"
+  },
+  {
+   "word": "soviel",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修句刪掉目標字 soviel 的意思"
+  },
+  {
+   "word": "soviel",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "修句中文漏掉 heute 與說話者；改寫在 extra"
+  },
+  {
+   "word": "sparsam",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：帳單變少會誤讀成張數"
+  },
+  {
+   "word": "spätestens",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修句刪掉目標字的最遲；改寫在 extra"
+  },
+  {
+   "word": "Spezialist",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修句刪掉目標字 Spezialist"
+  },
+  {
+   "word": "speziell",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "專門的套餐正確，只是換說法"
+  },
+  {
+   "word": "Spur",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯可懂，修句多出原來的、漏掉 deiner"
+  },
+  {
+   "word": "spüren",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原句是慣用說法，修句改動德文沒有必要"
+  },
+  {
+   "word": "städtisch",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Bibliotheksausweis 指涉明確"
+  },
+  {
+   "word": "starten",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "gestartet 可指選手出發，原譯合理"
+  },
+  {
+   "word": "statt",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯雖稍拗但保留代替，修句弱化目標字意思"
+  },
+  {
+   "word": "Staub",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯保留目標字灰塵，意思也對"
+  },
+  {
+   "word": "stechen",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "die Rosen stechen 是自然說法，修句改用反身用法"
+  },
+  {
+   "word": "Steckdose",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "這裡哪裡有插座是自然口語"
+  },
+  {
+   "word": "stecken",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "德文沒必要改；中文修正寫在 extra"
+  },
+  {
+   "word": "steil",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：修掉重複的騎"
+  },
+  {
+   "word": "Stempel",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：可惜插在中間不通，改成正式告知"
+  },
+  {
+   "word": "Steuer",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修句刪掉目標字方向盤"
+  },
+  {
+   "word": "Steward",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：機上救生衣是 Rettungsweste"
+  },
+  {
+   "word": "Stil",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修句刪掉目標字風格"
+  },
+  {
+   "word": "stilistisch",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修句刪掉目標字的文體上的"
+  },
+  {
+   "word": "still",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "湖水一動也不動是自然說法"
+  },
+  {
+   "word": "Stimme",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：上課會誤讀成去聽課"
+  },
+  {
+   "word": "Stimmung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：全家人的氣氛搭配不順"
+  },
+  {
+   "word": "stinken",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：焦臭味較順"
+  },
+  {
+   "word": "stoßen",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：把雪橇持續推上坡宜用 schieben，修句是一次推動"
+  },
+  {
+   "word": "stoßen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修句多出原文沒有的球桿"
+  },
+  {
+   "word": "stoßen",
+   "path": "senses[2].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "m=2 是撞傷自己，修句刪掉後認不出這個意思"
+  },
+  {
+   "word": "strafbar",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "在德國無票乘車確實可罰，原句正確；修句過難"
+  },
+  {
+   "word": "Strafe",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：罰款金額用 betragen"
+  }
+ ],
+ "extra": [
+  {
+   "word": "Schlagsahne",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Die Schlagsahne wird nicht fest, wenn sie zu warm ist.",
+    "zh": "鮮奶油溫度太高的話，就打不發。",
+    "m": 1,
+    "form": [
+     "Schlagsahne"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "werden",
+      "f": [
+       "wird"
+      ]
+     },
+     {
+      "w": "fest",
+      "f": [
+       "fest"
+      ]
+     },
+     {
+      "w": "warm",
+      "f": [
+       "warm"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "ist"
+      ]
+     }
+    ]
+   },
+   "reason": "太溫不是中文常見說法"
+  },
+  {
+   "word": "siegen",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Im Märchen siegt am Ende immer das Gute über das Böse, das finden Kinder beruhigend.",
+    "zh": "童話裡最後總是善良戰勝邪惡，孩子們覺得這很令人安心。",
+    "m": 1,
+    "form": [
+     "siegt"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Märchen",
+      "f": [
+       "Märchen"
+      ]
+     },
+     {
+      "w": "Ende",
+      "f": [
+       "Ende"
+      ]
+     },
+     {
+      "w": "immer",
+      "f": [
+       "immer"
+      ]
+     },
+     {
+      "w": "Gute",
+      "f": [
+       "Gute"
+      ]
+     },
+     {
+      "w": "Böse",
+      "f": [
+       "Böse"
+      ]
+     },
+     {
+      "w": "finden",
+      "f": [
+       "finden"
+      ]
+     },
+     {
+      "w": "Kind",
+      "f": [
+       "Kinder"
+      ]
+     },
+     {
+      "w": "beruhigend",
+      "f": [
+       "beruhigend"
+      ]
+     }
+    ]
+   },
+   "reason": "善戰勝惡會讀成善戰"
+  },
+  {
+   "word": "soviel",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Soviel ich in der App sehe, fährt der Zug heute pünktlich ab.",
+    "zh": "據我在應用程式上看到的，火車今天會準時出發。",
+    "m": 1,
+    "form": [
+     "Soviel"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "App",
+      "f": [
+       "App"
+      ]
+     },
+     {
+      "w": "sehen",
+      "f": [
+       "sehe"
+      ]
+     },
+     {
+      "w": "abfahren",
+      "f": [
+       "fährt",
+       "ab"
+      ]
+     },
+     {
+      "w": "Zug",
+      "f": [
+       "Zug"
+      ]
+     },
+     {
+      "w": "heute",
+      "f": [
+       "heute"
+      ]
+     },
+     {
+      "w": "pünktlich",
+      "f": [
+       "pünktlich"
+      ]
+     }
+    ]
+   },
+   "reason": "auf der App 改為 in der App 並把 soviel 子句放前面"
+  },
+  {
+   "word": "spätestens",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Wenn das Paket nicht spätestens morgen ankommt, rufe ich beim Kundenservice des Shops an.",
+    "zh": "如果包裹最遲明天沒有送到，我就打電話給那家網路商店的客服。",
+    "m": 1,
+    "form": [
+     "spätestens"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Paket",
+      "f": [
+       "Paket"
+      ]
+     },
+     {
+      "w": "morgen",
+      "f": [
+       "morgen"
+      ]
+     },
+     {
+      "w": "ankommen",
+      "f": [
+       "ankommt"
+      ]
+     },
+     {
+      "w": "anrufen",
+      "f": [
+       "rufe",
+       "an"
+      ]
+     },
+     {
+      "w": "Kundenservice",
+      "f": [
+       "Kundenservice"
+      ]
+     },
+     {
+      "w": "Shop",
+      "f": [
+       "Shops"
+      ]
+     }
+    ]
+   },
+   "reason": "最遲明天還沒到搭配不順；網店改台灣用語"
+  },
+  {
+   "word": "stecken",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Der Schlüssel steckt noch von innen in der Tür.",
+    "zh": "鑰匙還插在門內側的鎖孔裡。",
+    "m": 3,
+    "form": [
+     "steckt"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Schlüssel",
+      "f": [
+       "Schlüssel"
+      ]
+     },
+     {
+      "w": "noch",
+      "f": [
+       "noch"
+      ]
+     },
+     {
+      "w": "innen",
+      "f": [
+       "innen"
+      ]
+     },
+     {
+      "w": "Tür",
+      "f": [
+       "Tür"
+      ]
+     }
+    ]
+   },
+   "reason": "從裡面插在門上搭配生硬"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": []
+}
