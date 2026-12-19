@@ -1,0 +1,713 @@
+{
+ "tool": "de_example_issue",
+ "cmd": "p",
+ "version": 1,
+ "round": "E0033",
+ "batch": "formal-B1",
+ "ok": true,
+ "fail_class": null,
+ "p_check_id": "a96ebc2836212806",
+ "a_attempt": 1,
+ "inputs": {
+  "a_sha256": "4d1c2ebe5cd39d3c5b6a738fdc5fb8f34e18113ae60d63c97a0fa156ca711d60",
+  "b_sha256": "8b21c2511de838d7cabe04bf5eb92da8b216f105b85c084ab28f7607bc499af2",
+  "report_a_sha256": "f3555c9f19bb185989b49e0dafc3ddf6bd785650f957d44ee0564af5c6a1bfff",
+  "round_sha256": "946090c9bd5717657eda764689dee7ef0aadfccb8c1585dfd473aff807ecd3f0",
+  "rules_version": 1,
+  "norm_version": 1,
+  "accepted": [
+   [
+    "E0001F.json",
+    "b88b9cbbf17ce095f2d587cfe1828225bed34d918f6b16bf5d105f57e7a079bc"
+   ],
+   [
+    "E0002F.json",
+    "56468499c552fdd82e9d42b5e6bf92001e2e46dabd260fdeceae0198ec15253b"
+   ],
+   [
+    "E0003F.json",
+    "fb0a845b97f1e8d270f1e237f8ca757a4772ba7500367a3d1accb9b03aa0a0a8"
+   ],
+   [
+    "E0004F.json",
+    "c42a16030092379aa0569034c7df121d4882bfce7cb35ee25ca51b7558d85881"
+   ],
+   [
+    "E0005F.json",
+    "833bca0eaf60fbee14cfaafb56ee96809ab8852ca441a6973921d6a3c630aa0a"
+   ],
+   [
+    "E0006F.json",
+    "9e544b23989ed2080d216be1fc16a814f560da3f1de5ef310cfe352a5ec58f97"
+   ],
+   [
+    "E0007F.json",
+    "a1d11e0df329bc88ae301dbc40be06ab476d48744fdc7eb33f270b8ef31ba4d4"
+   ],
+   [
+    "E0008F.json",
+    "a4b04811d69ac5d472aab889a1110c72c253d1d36b0a69196f1333384756952e"
+   ],
+   [
+    "E0009F.json",
+    "e97ae7c1b08f593f3ed2bc10cec3be7d6ce08c4d86e9a5afce761fd13886759d"
+   ],
+   [
+    "E0010F.json",
+    "1fbb1ef5e27247718f3740e5d3f103adf025710e0d7b2f41b8a446b866cc13a0"
+   ],
+   [
+    "E0011F.json",
+    "c0ab44ba178009aca8ed1b80c10fa0a02405d091d0006ddd089f43cb40033c54"
+   ],
+   [
+    "E0012F.json",
+    "c58aca70c25ba655a7bf4a3be2f11687d97fc3b50c658357e3372200b404d427"
+   ],
+   [
+    "E0013F.json",
+    "0d15895293e69d333c8d3a0623f737d6a4f2057c3a8376c22e03d7d6e0bd20a2"
+   ],
+   [
+    "E0014F.json",
+    "e1e2660d3dd7d3f7474150e7438c5a651660bf1b9d6bd988c6fe5f3dcf2fc1d8"
+   ],
+   [
+    "E0015F.json",
+    "b1d30a342b821e7d31b1cb9bc55b4598a74ca33f9947f7336d93219d1d830598"
+   ],
+   [
+    "E0016F.json",
+    "7ec331fece535baafc162e41eb9a904e8f470890c0899d858db7a63e8a840142"
+   ],
+   [
+    "E0017F.json",
+    "746fa7d7cba8fa2018a25ef94376b69c0624767b047e7aeea653939207f0b046"
+   ],
+   [
+    "E0018F.json",
+    "af05d6b536ae584944e9f2dc6592e88446556c456f1de605ddb6bec33e952f7e"
+   ],
+   [
+    "E0019F.json",
+    "665edb86adb1eebab91cc22753e2a00410857b93c6c650a574e0da04e93d53ea"
+   ],
+   [
+    "E0020F.json",
+    "306a1d936f8cfb13e3873ce70281d0e50f87838ffb6c794276e12e78e779658a"
+   ],
+   [
+    "E0021F.json",
+    "0a8dd7c08b51d79fd1d630cde769adc272e3683e5822b63dc4ea1b8008e5167b"
+   ],
+   [
+    "E0022F.json",
+    "169562adedc133091cb8085bfc07ea594a392a5b7244b2b0704ae402cfd555be"
+   ],
+   [
+    "E0023F.json",
+    "81882811b988255f439e780eb711c8b8f081727681cc4f801b8432cfe0cbbf9e"
+   ],
+   [
+    "E0024F.json",
+    "d118f4cc9cade35861a7455b2baf2d3028fe07b1ca24bb14e85767c4cc6dfac0"
+   ],
+   [
+    "E0025F.json",
+    "292f670646c6643390f5a7b5e5257754eb078fb142835592092fee486a3c88d4"
+   ],
+   [
+    "E0026F.json",
+    "af8c86a8d8889992d6963aefce0ba72a542133b778c4ad769a673c7141fd9f84"
+   ],
+   [
+    "E0027F.json",
+    "fde1d569cd02d3198a4cb8243fb2a67e64c3ff452bbde44347c6390f0dae4cf4"
+   ],
+   [
+    "E0028F.json",
+    "f27e050cc20d620eccf9d6782a9f93347dd0cb10d606bed309dd29f4050641ae"
+   ],
+   [
+    "E0029F.json",
+    "bdd74b43f1ddd7d6ca00fdfed8b2f6e36bbd3e3dad01d167a7232e96a1001fb9"
+   ],
+   [
+    "E0030F.json",
+    "7564bb8446847356a7cf1d09b1d9b245f587c2c183a52a38e6753b235198d293"
+   ],
+   [
+    "E0031F.json",
+    "34583dccde1a37170b23fd27d74af8ae30dd48bd1cd3eea583e15d61393bc325"
+   ],
+   [
+    "E0032F.json",
+    "e5bc21cfa277fbdb26c919f9de578c089077775bc169fe7957a150828f11d7cc"
+   ],
+   [
+    "E9001F.json",
+    "727c2fd00dc7b089bdfea3952a2464cae7cd375fcaa176edb29768138df8e0a8"
+   ],
+   [
+    "E9002F.json",
+    "7136c34a839b4fdde891b3799f1a32c948ebdc56fb064d132bf313a600a9af16"
+   ],
+   [
+    "E9003F.json",
+    "489a0eaff4642210dfab55bdb439ead709f1064b5e6a9978a6273d90b94ab488"
+   ]
+  ]
+ },
+ "issues": [
+  {
+   "n": 0,
+   "word": "Bau",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 1,
+   "word": "Bau",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 2,
+   "word": "Bau",
+   "path": "senses[1].examples[3]",
+   "type": "content",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 3,
+   "word": "beachten",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "severity": "high",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 4,
+   "word": "befreit",
+   "path": "senses[0].examples[2]",
+   "type": "content",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 5,
+   "word": "befriedigend",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 6,
+   "word": "begeistert",
+   "path": "senses[0].examples[3]",
+   "type": "m_wrong",
+   "severity": "high",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 7,
+   "word": "behandeln",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 8,
+   "word": "behindern",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 9,
+   "word": "behindern",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 10,
+   "word": "Behörde",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 11,
+   "word": "beißen",
+   "path": "senses[0].examples[1]",
+   "type": "content",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 12,
+   "word": "beobachten",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 13,
+   "word": "Bereich",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 14,
+   "word": "bereits",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 15,
+   "word": "berufstätig",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 16,
+   "word": "beschäftigen",
+   "path": "senses[1].examples[1]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 17,
+   "word": "Beschäftigung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 18,
+   "word": "Bescheid geben",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 19,
+   "word": "besetzen",
+   "path": "senses[0].examples[1]",
+   "type": "content",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 20,
+   "word": "besetzen",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 21,
+   "word": "besitzen",
+   "path": "senses[0].examples[3]",
+   "type": "content",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 22,
+   "word": "besprechen",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 23,
+   "word": "Bestätigung",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 24,
+   "word": "bestimmt",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 25,
+   "word": "beteiligen",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "severity": "high",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 26,
+   "word": "Betrag",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 27,
+   "word": "Betreuung",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 28,
+   "word": "betrügen",
+   "path": "senses[0].examples[2]",
+   "type": "content",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 29,
+   "word": "betrunken",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 30,
+   "word": "Bevölkerung",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 31,
+   "word": "Beweis",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 32,
+   "word": "beweisen",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 33,
+   "word": "beweisen",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 34,
+   "word": "Bewohner",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 35,
+   "word": "Beziehung",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 36,
+   "word": "Bio-",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 37,
+   "word": "biologisch",
+   "path": "senses[0].examples[1]",
+   "type": "content",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 38,
+   "word": "blind",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 39,
+   "word": "Blitz",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 40,
+   "word": "blühen",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 41,
+   "word": "brechen",
+   "path": "senses[0].examples[3]",
+   "type": "content",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 42,
+   "word": "Breite",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 43,
+   "word": "Bremse",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 44,
+   "word": "bremsen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 45,
+   "word": "brennen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 46,
+   "word": "Brieftasche",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 47,
+   "word": "Bürger",
+   "path": "senses[0].examples[0]",
+   "type": "content",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 48,
+   "word": "Bürste",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 49,
+   "word": "danach",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 50,
+   "word": "dankbar",
+   "path": "senses[1].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 51,
+   "word": "dankbar",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 52,
+   "word": "darstellen",
+   "path": "senses[1].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 53,
+   "word": "Darstellung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 54,
+   "word": "Daten",
+   "path": "senses[1].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 55,
+   "word": "Dauer",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 56,
+   "word": "deswegen",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  }
+ ],
+ "issue_counts": {
+  "applied": 57,
+  "conflict": 0,
+  "invalid": 0,
+  "uncertain": 0,
+  "noop": 0
+ },
+ "severity": {
+  "high": 3,
+  "medium": 51,
+  "low": 3,
+  "uncertain": 0
+ },
+ "types": {
+  "de_grammar": 0,
+  "de_unnatural": 24,
+  "zh_wrong": 23,
+  "sense_mismatch": 0,
+  "m_wrong": 1,
+  "form_wrong": 0,
+  "lemma_wrong": 0,
+  "too_hard": 0,
+  "content": 9,
+  "other": 0
+ },
+ "sentences_proposed": 57,
+ "sentences_changed_p": 57,
+ "errors": [],
+ "warns": [],
+ "d_counts": {
+  "ERROR": 0,
+  "WARN": 0,
+  "INFO": 0,
+  "respond": 0
+ },
+ "checked_sentences": 484,
+ "signature": "none"
+}
