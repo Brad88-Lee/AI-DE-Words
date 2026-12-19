@@ -1,0 +1,449 @@
+{
+ "p_check_id": "3e1dc5c2c62c2aa3",
+ "decisions": [
+  {
+   "word": "Apparat",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "im Keller 修飾機器或修理地點意思相同，不會誤導；修句的 den im Keller installierten Apparat 反而生硬，保留 A。"
+  },
+  {
+   "word": "auf jeden Fall",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：vorher 在單獨顯示時沒有明確的時間參照。"
+  },
+  {
+   "word": "ausgeben",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：批改後發還考卷通常用 zurückgeben，改為考前分發才能清楚示範 ausgeben。"
+  },
+  {
+   "word": "ausgehen",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：這裡的 sein／haben 是主要動詞或次數副詞應列入 lemmas，修正正確。"
+  },
+  {
+   "word": "außerdem",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句的 es 和 Außerdem 都缺乏前文，單獨看不出在說什麼。"
+  },
+  {
+   "word": "außerhalb",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：im Park 應清楚限定散步地點，以免讀成只修飾步道。"
+  },
+  {
+   "word": "außerhalb",
+   "path": "senses[1].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "wohnen außerhalb 正是這個副詞義項「在城外」的典型用法，A 的中文也對；修句的「柏林市區以外」多了「市區」，保留 A。"
+  },
+  {
+   "word": "außerhalb",
+   "path": "senses[1].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句的 außerhalb 沒有交代要在哪個空間外等候。"
+  },
+  {
+   "word": "austragen",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：一般說 Pakete zustellen，改用 Briefe 可示範 austragen 常見的投遞搭配。"
+  },
+  {
+   "word": "Basketball",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：這裡的 sein／haben 是主要動詞或次數副詞應列入 lemmas，修正正確。"
+  },
+  {
+   "word": "berichten",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：darüber 沒有前文時指不出報導的主題。"
+  },
+  {
+   "word": "Blatt",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：這裡的 sein／haben 是主要動詞或次數副詞應列入 lemmas，修正正確。"
+  },
+  {
+   "word": "blöd",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「你不一起來，我覺得很討厭」是指這件事討厭，不會讀成討厭對方，而且能認出第 2 個意思；「掃興」反而離釋義遠，保留 A。"
+  },
+  {
+   "word": "Bohne",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "rote Bohnen 在德國料理裡一般就是紅腰豆，A 的「紅腰豆」正確自然；「紅色的豆子」反而生硬，保留 A。"
+  },
+  {
+   "word": "Creme",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：這裡的 sein／haben 是主要動詞或次數副詞應列入 lemmas，修正正確。"
+  },
+  {
+   "word": "dabei",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：這裡的 sein／haben 是主要動詞或次數副詞應列入 lemmas，修正正確。"
+  },
+  {
+   "word": "dafür sein",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句單獨顯示時看不出同事贊成什麼。"
+  },
+  {
+   "word": "dagegen sein",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句單獨顯示時看不出爸爸反對什麼。"
+  },
+  {
+   "word": "damals",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "問題成立，但修句的「我小時候住的村子」漏了 damals 的「那時」並多了「住的」；改用 extra 只改中文。"
+  },
+  {
+   "word": "drinnen",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：這裡的 sein／haben 是主要動詞或次數副詞應列入 lemmas，修正正確。"
+  },
+  {
+   "word": "E-Book",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：die Bücher 在此特指與電子書對比的紙本書。"
+  },
+  {
+   "word": "endlich",
+   "path": "senses[0].examples[3]",
+   "type": "sense_mismatch",
+   "action": "apply",
+   "reason": "同意：命令句 Komm endlich 表示催促，而本義項只收等待後得到結果的用法。"
+  },
+  {
+   "word": "Erfahrung",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：這裡的 sein／haben 是主要動詞或次數副詞應列入 lemmas，修正正確。"
+  },
+  {
+   "word": "Erlaubnis",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：這裡的 sein／haben 是主要動詞或次數副詞應列入 lemmas，修正正確。"
+  },
+  {
+   "word": "Erlaubnis",
+   "path": "senses[0].examples[1]",
+   "type": "sense_mismatch",
+   "action": "skip",
+   "reason": "問題成立、德文修句可用，但中文「辦活動」多了原文沒有的動作（Beim Fest 是在慶典上）；改用 extra 修中文。"
+  },
+  {
+   "word": "Fach",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「讀技術相關的專業領域」搭配不通，這裡是說她想選讀工科。"
+  },
+  {
+   "word": "Fan",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：這裡的 sein／haben 是主要動詞或次數副詞應列入 lemmas，修正正確。"
+  },
+  {
+   "word": "Fan",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：這裡的 sein／haben 是主要動詞或次數副詞應列入 lemmas，修正正確。"
+  },
+  {
+   "word": "Feier",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Zur Feier des Tages 單獨顯示時無法知道要慶祝的事，應明示原因。"
+  },
+  {
+   "word": "fertig sein",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "Bist du für die Party fertig? 是自然的「準備好了」用法，中文也對；修句 fertig zum Losfahren 不比原句好，保留 A。"
+  },
+  {
+   "word": "Flohmarkt",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Lampe 沒有指定是放在桌上的檯燈。"
+  },
+  {
+   "word": "froh",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：這裡的 sein／haben 是主要動詞或次數副詞應列入 lemmas，修正正確。"
+  },
+  {
+   "word": "froh",
+   "path": "senses[0].examples[1]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：這裡的 sein／haben 是主要動詞或次數副詞應列入 lemmas，修正正確。"
+  },
+  {
+   "word": "froh",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：這裡的 sein／haben 是主要動詞或次數副詞應列入 lemmas，修正正確。"
+  },
+  {
+   "word": "froh",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：這裡的 sein／haben 是主要動詞或次數副詞應列入 lemmas，修正正確。"
+  },
+  {
+   "word": "früh",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：這裡的 sein／haben 是主要動詞或次數副詞應列入 lemmas，修正正確。"
+  },
+  {
+   "word": "früh",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「總是管理員最早」的語序生硬，應在主詞後放頻率副詞。"
+  },
+  {
+   "word": "früh",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：這裡的 sein／haben 是主要動詞或次數副詞應列入 lemmas，修正正確。"
+  }
+ ],
+ "extra": [
+  {
+   "word": "damals",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "In meiner Kindheit war unser Dorf damals noch viel kleiner als heute.",
+    "zh": "我小時候，我們村子那時還比現在小得多。",
+    "m": 1,
+    "form": [
+     "damals"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Kindheit",
+      "f": [
+       "Kindheit"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "war"
+      ]
+     },
+     {
+      "w": "Dorf",
+      "f": [
+       "Dorf"
+      ]
+     },
+     {
+      "w": "noch",
+      "f": [
+       "noch"
+      ]
+     },
+     {
+      "w": "viel",
+      "f": [
+       "viel"
+      ]
+     },
+     {
+      "w": "klein",
+      "f": [
+       "kleiner"
+      ]
+     },
+     {
+      "w": "heute",
+      "f": [
+       "heute"
+      ]
+     }
+    ]
+   },
+   "reason": "A 的中文「我小時候…當時」重複；保留德文，中文以「那時」譯 damals、「還」譯 noch。"
+  },
+  {
+   "word": "Erlaubnis",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Beim Fest im Park müssen Sie Ihre Erlaubnis vorzeigen.",
+    "zh": "在公園的慶典上，您必須出示許可證。",
+    "m": 2,
+    "form": [
+     "Erlaubnis"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Fest",
+      "f": [
+       "Fest"
+      ]
+     },
+     {
+      "w": "Park",
+      "f": [
+       "Park"
+      ]
+     },
+     {
+      "w": "müssen",
+      "f": [
+       "müssen"
+      ]
+     },
+     {
+      "w": "vorzeigen",
+      "f": [
+       "vorzeigen"
+      ]
+     }
+    ]
+   },
+   "reason": "採用 B 的德文（出示許可證，看得出是許可證），中文改成忠實的「在公園的慶典上」。"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": [
+  {
+   "id": "w001",
+   "view": "accept",
+   "reason": "sein 的變化形（bin、ist、sind、war 等）是不規則變化，form 照句中寫法正確，屬程式誤判。"
+  },
+  {
+   "id": "w002",
+   "view": "accept",
+   "reason": "sein 的變化形（bin、ist、sind、war 等）是不規則變化，form 照句中寫法正確，屬程式誤判。"
+  },
+  {
+   "id": "w003",
+   "view": "accept",
+   "reason": "sein 的變化形（bin、ist、sind、war 等）是不規則變化，form 照句中寫法正確，屬程式誤判。"
+  },
+  {
+   "id": "w004",
+   "view": "accept",
+   "reason": "sein 的變化形（bin、ist、sind、war 等）是不規則變化，form 照句中寫法正確，屬程式誤判。"
+  },
+  {
+   "id": "w005",
+   "view": "accept",
+   "reason": "sein 的變化形（bin、ist、sind、war 等）是不規則變化，form 照句中寫法正確，屬程式誤判。"
+  },
+  {
+   "id": "w006",
+   "view": "accept",
+   "reason": "sein 的變化形（bin、ist、sind、war 等）是不規則變化，form 照句中寫法正確，屬程式誤判。"
+  },
+  {
+   "id": "w007",
+   "view": "accept",
+   "reason": "sein 的變化形（bin、ist、sind、war 等）是不規則變化，form 照句中寫法正確，屬程式誤判。"
+  },
+  {
+   "id": "w008",
+   "view": "accept",
+   "reason": "sein 的變化形（bin、ist、sind、war 等）是不規則變化，form 照句中寫法正確，屬程式誤判。"
+  },
+  {
+   "id": "w009",
+   "view": "accept",
+   "reason": "sein 的變化形（bin、ist、sind、war 等）是不規則變化，form 照句中寫法正確，屬程式誤判。"
+  },
+  {
+   "id": "w010",
+   "view": "accept",
+   "reason": "sein 的變化形（bin、ist、sind、war 等）是不規則變化，form 照句中寫法正確，屬程式誤判。"
+  },
+  {
+   "id": "w011",
+   "view": "accept",
+   "reason": "sein 的變化形（bin、ist、sind、war 等）是不規則變化，form 照句中寫法正確，屬程式誤判。"
+  },
+  {
+   "id": "w012",
+   "view": "accept",
+   "reason": "sein 的變化形（bin、ist、sind、war 等）是不規則變化，form 照句中寫法正確，屬程式誤判。"
+  },
+  {
+   "id": "w013",
+   "view": "accept",
+   "reason": "sein 的變化形（bin、ist、sind、war 等）是不規則變化，form 照句中寫法正確，屬程式誤判。"
+  },
+  {
+   "id": "w014",
+   "view": "accept",
+   "reason": "sein 的變化形（bin、ist、sind、war 等）是不規則變化，form 照句中寫法正確，屬程式誤判。"
+  },
+  {
+   "id": "w015",
+   "view": "accept",
+   "reason": "sein 的變化形（bin、ist、sind、war 等）是不規則變化，form 照句中寫法正確，屬程式誤判。"
+  }
+ ]
+}
