@@ -1,0 +1,3192 @@
+{
+  "round": "E0027",
+  "a_sha256": "0962587f88dc0ad7f850e0e2066f93a441e9939927e08ab0265651f6e755879d",
+  "checked": 400,
+  "reviewed": [
+    [
+      "Kopfschmerztablette",
+      0,
+      0
+    ],
+    [
+      "Kopfschmerztablette",
+      0,
+      1
+    ],
+    [
+      "Kopfschmerztablette",
+      0,
+      2
+    ],
+    [
+      "Kopfschmerztablette",
+      0,
+      3
+    ],
+    [
+      "Krankenwagen",
+      0,
+      0
+    ],
+    [
+      "Krankenwagen",
+      0,
+      1
+    ],
+    [
+      "Krankenwagen",
+      0,
+      2
+    ],
+    [
+      "Krankenwagen",
+      0,
+      3
+    ],
+    [
+      "Kriminalfilm",
+      0,
+      0
+    ],
+    [
+      "Kriminalfilm",
+      0,
+      1
+    ],
+    [
+      "Kriminalfilm",
+      0,
+      2
+    ],
+    [
+      "Kriminalfilm",
+      0,
+      3
+    ],
+    [
+      "Krimiserie",
+      0,
+      0
+    ],
+    [
+      "Krimiserie",
+      0,
+      1
+    ],
+    [
+      "Krimiserie",
+      0,
+      2
+    ],
+    [
+      "Krimiserie",
+      0,
+      3
+    ],
+    [
+      "Krippe",
+      0,
+      0
+    ],
+    [
+      "Krippe",
+      0,
+      1
+    ],
+    [
+      "Krippe",
+      0,
+      2
+    ],
+    [
+      "Krippe",
+      0,
+      3
+    ],
+    [
+      "Krippe",
+      1,
+      0
+    ],
+    [
+      "Krippe",
+      1,
+      1
+    ],
+    [
+      "Krippe",
+      1,
+      2
+    ],
+    [
+      "Krippe",
+      1,
+      3
+    ],
+    [
+      "Kundenkarte",
+      0,
+      0
+    ],
+    [
+      "Kundenkarte",
+      0,
+      1
+    ],
+    [
+      "Kundenkarte",
+      0,
+      2
+    ],
+    [
+      "Kundenkarte",
+      0,
+      3
+    ],
+    [
+      "Kündigung",
+      0,
+      0
+    ],
+    [
+      "Kündigung",
+      0,
+      1
+    ],
+    [
+      "Kündigung",
+      0,
+      2
+    ],
+    [
+      "Kündigung",
+      0,
+      3
+    ],
+    [
+      "Kunsthalle",
+      0,
+      0
+    ],
+    [
+      "Kunsthalle",
+      0,
+      1
+    ],
+    [
+      "Kunsthalle",
+      0,
+      2
+    ],
+    [
+      "Kunsthalle",
+      0,
+      3
+    ],
+    [
+      "Kunsthistoriker",
+      0,
+      0
+    ],
+    [
+      "Kunsthistoriker",
+      0,
+      1
+    ],
+    [
+      "Kunsthistoriker",
+      0,
+      2
+    ],
+    [
+      "Kunsthistoriker",
+      0,
+      3
+    ],
+    [
+      "Künstler",
+      0,
+      0
+    ],
+    [
+      "Künstler",
+      0,
+      1
+    ],
+    [
+      "Künstler",
+      0,
+      2
+    ],
+    [
+      "Künstler",
+      0,
+      3
+    ],
+    [
+      "Kursgebäude",
+      0,
+      0
+    ],
+    [
+      "Kursgebäude",
+      0,
+      1
+    ],
+    [
+      "Kursgebäude",
+      0,
+      2
+    ],
+    [
+      "Kursgebäude",
+      0,
+      3
+    ],
+    [
+      "Kurzgeschichte",
+      0,
+      0
+    ],
+    [
+      "Kurzgeschichte",
+      0,
+      1
+    ],
+    [
+      "Kurzgeschichte",
+      0,
+      2
+    ],
+    [
+      "Kurzgeschichte",
+      0,
+      3
+    ],
+    [
+      "Kuschel-Ecke",
+      0,
+      0
+    ],
+    [
+      "Kuschel-Ecke",
+      0,
+      1
+    ],
+    [
+      "Kuschel-Ecke",
+      0,
+      2
+    ],
+    [
+      "Kuschel-Ecke",
+      0,
+      3
+    ],
+    [
+      "Küste",
+      0,
+      0
+    ],
+    [
+      "Küste",
+      0,
+      1
+    ],
+    [
+      "Küste",
+      0,
+      2
+    ],
+    [
+      "Küste",
+      0,
+      3
+    ],
+    [
+      "Lächeln",
+      0,
+      0
+    ],
+    [
+      "Lächeln",
+      0,
+      1
+    ],
+    [
+      "Lächeln",
+      0,
+      2
+    ],
+    [
+      "Lächeln",
+      0,
+      3
+    ],
+    [
+      "Lackieren",
+      0,
+      0
+    ],
+    [
+      "Lackieren",
+      0,
+      1
+    ],
+    [
+      "Lackieren",
+      0,
+      2
+    ],
+    [
+      "Lackieren",
+      0,
+      3
+    ],
+    [
+      "Landschaftsgärtner",
+      0,
+      0
+    ],
+    [
+      "Landschaftsgärtner",
+      0,
+      1
+    ],
+    [
+      "Landschaftsgärtner",
+      0,
+      2
+    ],
+    [
+      "Landschaftsgärtner",
+      0,
+      3
+    ],
+    [
+      "Latein",
+      0,
+      0
+    ],
+    [
+      "Latein",
+      0,
+      1
+    ],
+    [
+      "Latein",
+      0,
+      2
+    ],
+    [
+      "Latein",
+      0,
+      3
+    ],
+    [
+      "Lebenslauf",
+      0,
+      0
+    ],
+    [
+      "Lebenslauf",
+      0,
+      1
+    ],
+    [
+      "Lebenslauf",
+      0,
+      2
+    ],
+    [
+      "Lebenslauf",
+      0,
+      3
+    ],
+    [
+      "Lebensmittel-Konsum",
+      0,
+      0
+    ],
+    [
+      "Lebensmittel-Konsum",
+      0,
+      1
+    ],
+    [
+      "Lebensmittel-Konsum",
+      0,
+      2
+    ],
+    [
+      "Lebensmittel-Konsum",
+      0,
+      3
+    ],
+    [
+      "Lehre",
+      0,
+      0
+    ],
+    [
+      "Lehre",
+      0,
+      1
+    ],
+    [
+      "Lehre",
+      0,
+      2
+    ],
+    [
+      "Lehre",
+      0,
+      3
+    ],
+    [
+      "Lehre",
+      1,
+      0
+    ],
+    [
+      "Lehre",
+      1,
+      1
+    ],
+    [
+      "Lehre",
+      1,
+      2
+    ],
+    [
+      "Lehre",
+      1,
+      3
+    ],
+    [
+      "leiten",
+      0,
+      0
+    ],
+    [
+      "leiten",
+      0,
+      1
+    ],
+    [
+      "leiten",
+      0,
+      2
+    ],
+    [
+      "leiten",
+      0,
+      3
+    ],
+    [
+      "Lernertyp",
+      0,
+      0
+    ],
+    [
+      "Lernertyp",
+      0,
+      1
+    ],
+    [
+      "Lernertyp",
+      0,
+      2
+    ],
+    [
+      "Lernertyp",
+      0,
+      3
+    ],
+    [
+      "Lerntipp",
+      0,
+      0
+    ],
+    [
+      "Lerntipp",
+      0,
+      1
+    ],
+    [
+      "Lerntipp",
+      0,
+      2
+    ],
+    [
+      "Lerntipp",
+      0,
+      3
+    ],
+    [
+      "Leseort",
+      0,
+      0
+    ],
+    [
+      "Leseort",
+      0,
+      1
+    ],
+    [
+      "Leseort",
+      0,
+      2
+    ],
+    [
+      "Leseort",
+      0,
+      3
+    ],
+    [
+      "Leser",
+      0,
+      0
+    ],
+    [
+      "Leser",
+      0,
+      1
+    ],
+    [
+      "Leser",
+      0,
+      2
+    ],
+    [
+      "Leser",
+      0,
+      3
+    ],
+    [
+      "Leserbeitrag",
+      0,
+      0
+    ],
+    [
+      "Leserbeitrag",
+      0,
+      1
+    ],
+    [
+      "Leserbeitrag",
+      0,
+      2
+    ],
+    [
+      "Leserbeitrag",
+      0,
+      3
+    ],
+    [
+      "Lesung",
+      0,
+      0
+    ],
+    [
+      "Lesung",
+      0,
+      1
+    ],
+    [
+      "Lesung",
+      0,
+      2
+    ],
+    [
+      "Lesung",
+      0,
+      3
+    ],
+    [
+      "Liebesfilm",
+      0,
+      0
+    ],
+    [
+      "Liebesfilm",
+      0,
+      1
+    ],
+    [
+      "Liebesfilm",
+      0,
+      2
+    ],
+    [
+      "Liebesfilm",
+      0,
+      3
+    ],
+    [
+      "Lieblingsdarsteller",
+      0,
+      0
+    ],
+    [
+      "Lieblingsdarsteller",
+      0,
+      1
+    ],
+    [
+      "Lieblingsdarsteller",
+      0,
+      2
+    ],
+    [
+      "Lieblingsdarsteller",
+      0,
+      3
+    ],
+    [
+      "Lieblingsdisco",
+      0,
+      0
+    ],
+    [
+      "Lieblingsdisco",
+      0,
+      1
+    ],
+    [
+      "Lieblingsdisco",
+      0,
+      2
+    ],
+    [
+      "Lieblingsdisco",
+      0,
+      3
+    ],
+    [
+      "Lieblingssendung",
+      0,
+      0
+    ],
+    [
+      "Lieblingssendung",
+      0,
+      1
+    ],
+    [
+      "Lieblingssendung",
+      0,
+      2
+    ],
+    [
+      "Lieblingssendung",
+      0,
+      3
+    ],
+    [
+      "Lieblingsserie",
+      0,
+      0
+    ],
+    [
+      "Lieblingsserie",
+      0,
+      1
+    ],
+    [
+      "Lieblingsserie",
+      0,
+      2
+    ],
+    [
+      "Lieblingsserie",
+      0,
+      3
+    ],
+    [
+      "Lieblingssessel",
+      0,
+      0
+    ],
+    [
+      "Lieblingssessel",
+      0,
+      1
+    ],
+    [
+      "Lieblingssessel",
+      0,
+      2
+    ],
+    [
+      "Lieblingssessel",
+      0,
+      3
+    ],
+    [
+      "Lieblingsveranstaltung",
+      0,
+      0
+    ],
+    [
+      "Lieblingsveranstaltung",
+      0,
+      1
+    ],
+    [
+      "Lieblingsveranstaltung",
+      0,
+      2
+    ],
+    [
+      "Lieblingsveranstaltung",
+      0,
+      3
+    ],
+    [
+      "Lieder mitsingen",
+      0,
+      0
+    ],
+    [
+      "Lieder mitsingen",
+      0,
+      1
+    ],
+    [
+      "Lieder mitsingen",
+      0,
+      2
+    ],
+    [
+      "Lieder mitsingen",
+      0,
+      3
+    ],
+    [
+      "Limonade",
+      0,
+      0
+    ],
+    [
+      "Limonade",
+      0,
+      1
+    ],
+    [
+      "Limonade",
+      0,
+      2
+    ],
+    [
+      "Limonade",
+      0,
+      3
+    ],
+    [
+      "Liter",
+      0,
+      0
+    ],
+    [
+      "Liter",
+      0,
+      1
+    ],
+    [
+      "Liter",
+      0,
+      2
+    ],
+    [
+      "Liter",
+      0,
+      3
+    ],
+    [
+      "loben",
+      0,
+      0
+    ],
+    [
+      "loben",
+      0,
+      1
+    ],
+    [
+      "loben",
+      0,
+      2
+    ],
+    [
+      "loben",
+      0,
+      3
+    ],
+    [
+      "Loch",
+      0,
+      0
+    ],
+    [
+      "Loch",
+      0,
+      1
+    ],
+    [
+      "Loch",
+      0,
+      2
+    ],
+    [
+      "Loch",
+      0,
+      3
+    ],
+    [
+      "Lohn",
+      0,
+      0
+    ],
+    [
+      "Lohn",
+      0,
+      1
+    ],
+    [
+      "Lohn",
+      0,
+      2
+    ],
+    [
+      "Lohn",
+      0,
+      3
+    ],
+    [
+      "lohnen",
+      0,
+      0
+    ],
+    [
+      "lohnen",
+      0,
+      1
+    ],
+    [
+      "lohnen",
+      0,
+      2
+    ],
+    [
+      "lohnen",
+      0,
+      3
+    ],
+    [
+      "lösen",
+      0,
+      0
+    ],
+    [
+      "lösen",
+      0,
+      1
+    ],
+    [
+      "lösen",
+      0,
+      2
+    ],
+    [
+      "lösen",
+      0,
+      3
+    ],
+    [
+      "Lücke",
+      0,
+      0
+    ],
+    [
+      "Lücke",
+      0,
+      1
+    ],
+    [
+      "Lücke",
+      0,
+      2
+    ],
+    [
+      "Lücke",
+      0,
+      3
+    ],
+    [
+      "Luft",
+      0,
+      0
+    ],
+    [
+      "Luft",
+      0,
+      1
+    ],
+    [
+      "Luft",
+      0,
+      2
+    ],
+    [
+      "Luft",
+      0,
+      3
+    ],
+    [
+      "Mädchenbuch",
+      0,
+      0
+    ],
+    [
+      "Mädchenbuch",
+      0,
+      1
+    ],
+    [
+      "Mädchenbuch",
+      0,
+      2
+    ],
+    [
+      "Mädchenbuch",
+      0,
+      3
+    ],
+    [
+      "Magazintext",
+      0,
+      0
+    ],
+    [
+      "Magazintext",
+      0,
+      1
+    ],
+    [
+      "Magazintext",
+      0,
+      2
+    ],
+    [
+      "Magazintext",
+      0,
+      3
+    ],
+    [
+      "Magenschmerzen",
+      0,
+      0
+    ],
+    [
+      "Magenschmerzen",
+      0,
+      1
+    ],
+    [
+      "Magenschmerzen",
+      0,
+      2
+    ],
+    [
+      "Magenschmerzen",
+      0,
+      3
+    ],
+    [
+      "mager",
+      0,
+      0
+    ],
+    [
+      "mager",
+      0,
+      1
+    ],
+    [
+      "mager",
+      0,
+      2
+    ],
+    [
+      "mager",
+      0,
+      3
+    ],
+    [
+      "Magermilch",
+      0,
+      0
+    ],
+    [
+      "Magermilch",
+      0,
+      1
+    ],
+    [
+      "Magermilch",
+      0,
+      2
+    ],
+    [
+      "Magermilch",
+      0,
+      3
+    ],
+    [
+      "mal sehen",
+      0,
+      0
+    ],
+    [
+      "mal sehen",
+      0,
+      1
+    ],
+    [
+      "mal sehen",
+      0,
+      2
+    ],
+    [
+      "mal sehen",
+      0,
+      3
+    ],
+    [
+      "Märchen",
+      0,
+      0
+    ],
+    [
+      "Märchen",
+      0,
+      1
+    ],
+    [
+      "Märchen",
+      0,
+      2
+    ],
+    [
+      "Märchen",
+      0,
+      3
+    ],
+    [
+      "Märchenbuch",
+      0,
+      0
+    ],
+    [
+      "Märchenbuch",
+      0,
+      1
+    ],
+    [
+      "Märchenbuch",
+      0,
+      2
+    ],
+    [
+      "Märchenbuch",
+      0,
+      3
+    ],
+    [
+      "Mediathek",
+      0,
+      0
+    ],
+    [
+      "Mediathek",
+      0,
+      1
+    ],
+    [
+      "Mediathek",
+      0,
+      2
+    ],
+    [
+      "Mediathek",
+      0,
+      3
+    ],
+    [
+      "Mediathek",
+      1,
+      0
+    ],
+    [
+      "Mediathek",
+      1,
+      1
+    ],
+    [
+      "Mediathek",
+      1,
+      2
+    ],
+    [
+      "Mediathek",
+      1,
+      3
+    ],
+    [
+      "Medien",
+      0,
+      0
+    ],
+    [
+      "Medien",
+      0,
+      1
+    ],
+    [
+      "Medien",
+      0,
+      2
+    ],
+    [
+      "Medien",
+      0,
+      3
+    ],
+    [
+      "Medienverhalten",
+      0,
+      0
+    ],
+    [
+      "Medienverhalten",
+      0,
+      1
+    ],
+    [
+      "Medienverhalten",
+      0,
+      2
+    ],
+    [
+      "Medienverhalten",
+      0,
+      3
+    ],
+    [
+      "medium",
+      0,
+      0
+    ],
+    [
+      "medium",
+      0,
+      1
+    ],
+    [
+      "medium",
+      0,
+      2
+    ],
+    [
+      "medium",
+      0,
+      3
+    ],
+    [
+      "Medizinstudium",
+      0,
+      0
+    ],
+    [
+      "Medizinstudium",
+      0,
+      1
+    ],
+    [
+      "Medizinstudium",
+      0,
+      2
+    ],
+    [
+      "Medizinstudium",
+      0,
+      3
+    ],
+    [
+      "Meeresluft",
+      0,
+      0
+    ],
+    [
+      "Meeresluft",
+      0,
+      1
+    ],
+    [
+      "Meeresluft",
+      0,
+      2
+    ],
+    [
+      "Meeresluft",
+      0,
+      3
+    ],
+    [
+      "Meerjungfrau",
+      0,
+      0
+    ],
+    [
+      "Meerjungfrau",
+      0,
+      1
+    ],
+    [
+      "Meerjungfrau",
+      0,
+      2
+    ],
+    [
+      "Meerjungfrau",
+      0,
+      3
+    ],
+    [
+      "Mehl",
+      0,
+      0
+    ],
+    [
+      "Mehl",
+      0,
+      1
+    ],
+    [
+      "Mehl",
+      0,
+      2
+    ],
+    [
+      "Mehl",
+      0,
+      3
+    ],
+    [
+      "Milchprodukt",
+      0,
+      0
+    ],
+    [
+      "Milchprodukt",
+      0,
+      1
+    ],
+    [
+      "Milchprodukt",
+      0,
+      2
+    ],
+    [
+      "Milchprodukt",
+      0,
+      3
+    ],
+    [
+      "mit Puppen spielen",
+      0,
+      0
+    ],
+    [
+      "mit Puppen spielen",
+      0,
+      1
+    ],
+    [
+      "mit Puppen spielen",
+      0,
+      2
+    ],
+    [
+      "mit Puppen spielen",
+      0,
+      3
+    ],
+    [
+      "Mitarbeiterporträt",
+      0,
+      0
+    ],
+    [
+      "Mitarbeiterporträt",
+      0,
+      1
+    ],
+    [
+      "Mitarbeiterporträt",
+      0,
+      2
+    ],
+    [
+      "Mitarbeiterporträt",
+      0,
+      3
+    ],
+    [
+      "mithilfe",
+      0,
+      0
+    ],
+    [
+      "mithilfe",
+      0,
+      1
+    ],
+    [
+      "mithilfe",
+      0,
+      2
+    ],
+    [
+      "mithilfe",
+      0,
+      3
+    ],
+    [
+      "Mitleid",
+      0,
+      0
+    ],
+    [
+      "Mitleid",
+      0,
+      1
+    ],
+    [
+      "Mitleid",
+      0,
+      2
+    ],
+    [
+      "Mitleid",
+      0,
+      3
+    ],
+    [
+      "Mitschüler",
+      0,
+      0
+    ],
+    [
+      "Mitschüler",
+      0,
+      1
+    ],
+    [
+      "Mitschüler",
+      0,
+      2
+    ],
+    [
+      "Mitschüler",
+      0,
+      3
+    ],
+    [
+      "Mittelalter",
+      0,
+      0
+    ],
+    [
+      "Mittelalter",
+      0,
+      1
+    ],
+    [
+      "Mittelalter",
+      0,
+      2
+    ],
+    [
+      "Mittelalter",
+      0,
+      3
+    ],
+    [
+      "Mittelalterfest",
+      0,
+      0
+    ],
+    [
+      "Mittelalterfest",
+      0,
+      1
+    ],
+    [
+      "Mittelalterfest",
+      0,
+      2
+    ],
+    [
+      "Mittelalterfest",
+      0,
+      3
+    ],
+    [
+      "Mittelpunkt",
+      0,
+      0
+    ],
+    [
+      "Mittelpunkt",
+      0,
+      1
+    ],
+    [
+      "Mittelpunkt",
+      0,
+      2
+    ],
+    [
+      "Mittelpunkt",
+      0,
+      3
+    ],
+    [
+      "Mittelschule",
+      0,
+      0
+    ],
+    [
+      "Mittelschule",
+      0,
+      1
+    ],
+    [
+      "Mittelschule",
+      0,
+      2
+    ],
+    [
+      "Mittelschule",
+      0,
+      3
+    ],
+    [
+      "mittwochs",
+      0,
+      0
+    ],
+    [
+      "mittwochs",
+      0,
+      1
+    ],
+    [
+      "mittwochs",
+      0,
+      2
+    ],
+    [
+      "mittwochs",
+      0,
+      3
+    ],
+    [
+      "Möbelstück",
+      0,
+      0
+    ],
+    [
+      "Möbelstück",
+      0,
+      1
+    ],
+    [
+      "Möbelstück",
+      0,
+      2
+    ],
+    [
+      "Möbelstück",
+      0,
+      3
+    ],
+    [
+      "Mobilität",
+      0,
+      0
+    ],
+    [
+      "Mobilität",
+      0,
+      1
+    ],
+    [
+      "Mobilität",
+      0,
+      2
+    ],
+    [
+      "Mobilität",
+      0,
+      3
+    ],
+    [
+      "Mofa",
+      0,
+      0
+    ],
+    [
+      "Mofa",
+      0,
+      1
+    ],
+    [
+      "Mofa",
+      0,
+      2
+    ],
+    [
+      "Mofa",
+      0,
+      3
+    ],
+    [
+      "monatlich",
+      0,
+      0
+    ],
+    [
+      "monatlich",
+      0,
+      1
+    ],
+    [
+      "monatlich",
+      0,
+      2
+    ],
+    [
+      "monatlich",
+      0,
+      3
+    ],
+    [
+      "montags",
+      0,
+      0
+    ],
+    [
+      "montags",
+      0,
+      1
+    ],
+    [
+      "montags",
+      0,
+      2
+    ],
+    [
+      "montags",
+      0,
+      3
+    ],
+    [
+      "Motivation",
+      0,
+      0
+    ],
+    [
+      "Motivation",
+      0,
+      1
+    ],
+    [
+      "Motivation",
+      0,
+      2
+    ],
+    [
+      "Motivation",
+      0,
+      3
+    ],
+    [
+      "Motorraum",
+      0,
+      0
+    ],
+    [
+      "Motorraum",
+      0,
+      1
+    ],
+    [
+      "Motorraum",
+      0,
+      2
+    ],
+    [
+      "Motorraum",
+      0,
+      3
+    ],
+    [
+      "mündlich",
+      0,
+      0
+    ],
+    [
+      "mündlich",
+      0,
+      1
+    ],
+    [
+      "mündlich",
+      0,
+      2
+    ],
+    [
+      "mündlich",
+      0,
+      3
+    ],
+    [
+      "Münze",
+      0,
+      0
+    ],
+    [
+      "Münze",
+      0,
+      1
+    ],
+    [
+      "Münze",
+      0,
+      2
+    ],
+    [
+      "Münze",
+      0,
+      3
+    ],
+    [
+      "Musical",
+      0,
+      0
+    ],
+    [
+      "Musical",
+      0,
+      1
+    ],
+    [
+      "Musical",
+      0,
+      2
+    ],
+    [
+      "Musical",
+      0,
+      3
+    ],
+    [
+      "Muskel",
+      0,
+      0
+    ],
+    [
+      "Muskel",
+      0,
+      1
+    ],
+    [
+      "Muskel",
+      0,
+      2
+    ],
+    [
+      "Muskel",
+      0,
+      3
+    ],
+    [
+      "Muttersprachler",
+      0,
+      0
+    ],
+    [
+      "Muttersprachler",
+      0,
+      1
+    ],
+    [
+      "Muttersprachler",
+      0,
+      2
+    ],
+    [
+      "Muttersprachler",
+      0,
+      3
+    ],
+    [
+      "Nachfolgemodell",
+      0,
+      0
+    ],
+    [
+      "Nachfolgemodell",
+      0,
+      1
+    ],
+    [
+      "Nachfolgemodell",
+      0,
+      2
+    ],
+    [
+      "Nachfolgemodell",
+      0,
+      3
+    ],
+    [
+      "Nachrichten",
+      0,
+      0
+    ],
+    [
+      "Nachrichten",
+      0,
+      1
+    ],
+    [
+      "Nachrichten",
+      0,
+      2
+    ],
+    [
+      "Nachrichten",
+      0,
+      3
+    ],
+    [
+      "nachts",
+      0,
+      0
+    ],
+    [
+      "nachts",
+      0,
+      1
+    ],
+    [
+      "nachts",
+      0,
+      2
+    ],
+    [
+      "nachts",
+      0,
+      3
+    ],
+    [
+      "nähen",
+      0,
+      0
+    ],
+    [
+      "nähen",
+      0,
+      1
+    ],
+    [
+      "nähen",
+      0,
+      2
+    ],
+    [
+      "nähen",
+      0,
+      3
+    ],
+    [
+      "national",
+      0,
+      0
+    ],
+    [
+      "national",
+      0,
+      1
+    ],
+    [
+      "national",
+      0,
+      2
+    ],
+    [
+      "national",
+      0,
+      3
+    ],
+    [
+      "Nationalgericht",
+      0,
+      0
+    ],
+    [
+      "Nationalgericht",
+      0,
+      1
+    ],
+    [
+      "Nationalgericht",
+      0,
+      2
+    ],
+    [
+      "Nationalgericht",
+      0,
+      3
+    ],
+    [
+      "Naturliebhaber",
+      0,
+      0
+    ],
+    [
+      "Naturliebhaber",
+      0,
+      1
+    ],
+    [
+      "Naturliebhaber",
+      0,
+      2
+    ],
+    [
+      "Naturliebhaber",
+      0,
+      3
+    ],
+    [
+      "Neffe",
+      0,
+      0
+    ],
+    [
+      "Neffe",
+      0,
+      1
+    ],
+    [
+      "Neffe",
+      0,
+      2
+    ],
+    [
+      "Neffe",
+      0,
+      3
+    ],
+    [
+      "Nerv",
+      0,
+      0
+    ],
+    [
+      "Nerv",
+      0,
+      1
+    ],
+    [
+      "Nerv",
+      0,
+      2
+    ],
+    [
+      "Nerv",
+      0,
+      3
+    ],
+    [
+      "Netzwerk",
+      0,
+      0
+    ],
+    [
+      "Netzwerk",
+      0,
+      1
+    ],
+    [
+      "Netzwerk",
+      0,
+      2
+    ],
+    [
+      "Netzwerk",
+      0,
+      3
+    ],
+    [
+      "Neueröffnung",
+      0,
+      0
+    ],
+    [
+      "Neueröffnung",
+      0,
+      1
+    ],
+    [
+      "Neueröffnung",
+      0,
+      2
+    ],
+    [
+      "Neueröffnung",
+      0,
+      3
+    ],
+    [
+      "neugierig",
+      0,
+      0
+    ],
+    [
+      "neugierig",
+      0,
+      1
+    ],
+    [
+      "neugierig",
+      0,
+      2
+    ],
+    [
+      "neugierig",
+      0,
+      3
+    ],
+    [
+      "nicht-alkoholische Getränke",
+      0,
+      0
+    ],
+    [
+      "nicht-alkoholische Getränke",
+      0,
+      1
+    ],
+    [
+      "nicht-alkoholische Getränke",
+      0,
+      2
+    ],
+    [
+      "nicht-alkoholische Getränke",
+      0,
+      3
+    ]
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Krippe",
+      "path": "senses[1].examples[0]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Im Stall steht eine alte Krippe.",
+        "zh": "畜舍裡有一個舊飼料槽。",
+        "m": 1,
+        "form": [
+          "Krippe"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Stall",
+            "f": [
+              "Stall"
+            ]
+          },
+          {
+            "w": "stehen",
+            "f": [
+              "steht"
+            ]
+          },
+          {
+            "w": "alt",
+            "f": [
+              "alte"
+            ]
+          }
+        ]
+      },
+      "reason": "Stall 沒有指明養的是牛，而 Krippe 在這裡指盛飼料的槽。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Krippe",
+      "path": "senses[1].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "In der Kirche können die Kinder die große Krippe anschauen.",
+        "zh": "孩子們可以在教堂裡看那組大型的耶穌誕生布景。",
+        "m": 2,
+        "form": [
+          "Krippe"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Kirche",
+            "f": [
+              "Kirche"
+            ]
+          },
+          {
+            "w": "können",
+            "f": [
+              "können"
+            ]
+          },
+          {
+            "w": "Kind",
+            "f": [
+              "Kinder"
+            ]
+          },
+          {
+            "w": "groß",
+            "f": [
+              "große"
+            ]
+          },
+          {
+            "w": "anschauen",
+            "f": [
+              "anschauen"
+            ]
+          }
+        ]
+      },
+      "reason": "「一座場景」的量詞搭配不自然，這裡指實體的耶穌誕生布景。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Krippe",
+      "path": "senses[1].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Auf dem Bauernhof fressen die Kühe ihr Heu aus einer langen Krippe.",
+        "zh": "在農場上，母牛從一個長長的飼料槽裡吃乾草。",
+        "m": 1,
+        "form": [
+          "Krippe"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Bauernhof",
+            "f": [
+              "Bauernhof"
+            ]
+          },
+          {
+            "w": "fressen",
+            "f": [
+              "fressen"
+            ]
+          },
+          {
+            "w": "Kuh",
+            "f": [
+              "Kühe"
+            ]
+          },
+          {
+            "w": "Heu",
+            "f": [
+              "Heu"
+            ]
+          },
+          {
+            "w": "lang",
+            "f": [
+              "langen"
+            ]
+          }
+        ]
+      },
+      "reason": "Krippe 是盛飼料的槽，句中是給母牛使用，譯成「馬槽」容易讓人誤以為專供馬匹使用。",
+      "sub": "term"
+    },
+    {
+      "word": "Kündigung",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Firma hat wenig Arbeit und deshalb gibt es leider drei Kündigungen.",
+        "zh": "公司業務量不大，因此很遺憾，有三個人被解僱。",
+        "m": 1,
+        "form": [
+          "Kündigungen"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Firma",
+            "f": [
+              "Firma"
+            ]
+          },
+          {
+            "w": "haben",
+            "f": [
+              "hat"
+            ]
+          },
+          {
+            "w": "wenig",
+            "f": [
+              "wenig"
+            ]
+          },
+          {
+            "w": "Arbeit",
+            "f": [
+              "Arbeit"
+            ]
+          },
+          {
+            "w": "deshalb",
+            "f": [
+              "deshalb"
+            ]
+          },
+          {
+            "w": "geben",
+            "f": [
+              "gibt"
+            ]
+          },
+          {
+            "w": "leider",
+            "f": [
+              "leider"
+            ]
+          }
+        ]
+      },
+      "reason": "「公司的工作很少」容易讀成公司沒幾種工作可做，這裡說的是業務量不足。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Lackieren",
+      "path": "senses[0].examples[1]",
+      "type": "content",
+      "severity": "medium",
+      "fix": {
+        "de": "Beim Lackieren bleibt das Werkstatttor für frische Luft offen.",
+        "zh": "上漆時，工坊的大門會開著讓新鮮空氣進來。",
+        "m": 1,
+        "form": [
+          "Lackieren"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "bleiben",
+            "f": [
+              "bleibt"
+            ]
+          },
+          {
+            "w": "Werkstatttor",
+            "f": [
+              "Werkstatttor"
+            ]
+          },
+          {
+            "w": "frisch",
+            "f": [
+              "frische"
+            ]
+          },
+          {
+            "w": "Luft",
+            "f": [
+              "Luft"
+            ]
+          },
+          {
+            "w": "offen",
+            "f": [
+              "offen"
+            ]
+          }
+        ]
+      },
+      "reason": "原句把一直開著窗戶寫成所有上漆情境都適用的規則，改成描述一間工坊。"
+    },
+    {
+      "word": "Latein",
+      "path": "senses[0].examples[2]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Für mein Geschichtsstudium brauche ich gute Noten in Latein.",
+        "zh": "我念歷史系需要有好的拉丁語成績。",
+        "m": 1,
+        "form": [
+          "Latein"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Geschichtsstudium",
+            "f": [
+              "Geschichtsstudium"
+            ]
+          },
+          {
+            "w": "brauchen",
+            "f": [
+              "brauche"
+            ]
+          },
+          {
+            "w": "gut",
+            "f": [
+              "gute"
+            ]
+          },
+          {
+            "w": "Note",
+            "f": [
+              "Noten"
+            ]
+          }
+        ]
+      },
+      "reason": "單獨顯示時看不出 das Studium 指的是什麼科系。"
+    },
+    {
+      "word": "Lehre",
+      "path": "senses[1].examples[2]",
+      "type": "content",
+      "severity": "medium",
+      "fix": {
+        "de": "Im Unterricht diskutieren wir die Lehre eines griechischen Philosophen.",
+        "zh": "我們在課堂上討論一位希臘哲學家的學說。",
+        "m": 2,
+        "form": [
+          "Lehre"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Unterricht",
+            "f": [
+              "Unterricht"
+            ]
+          },
+          {
+            "w": "diskutieren",
+            "f": [
+              "diskutieren"
+            ]
+          },
+          {
+            "w": "griechisch",
+            "f": [
+              "griechischen"
+            ]
+          },
+          {
+            "w": "Philosoph",
+            "f": [
+              "Philosophen"
+            ]
+          }
+        ]
+      },
+      "reason": "Darwin 是真實人物，依例句規則改用未具名的人物。"
+    },
+    {
+      "word": "Lernertyp",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Welcher Lernertyp bist du?",
+        "zh": "你屬於哪一種學習者類型？",
+        "m": 1,
+        "form": [
+          "Lernertyp"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "sein",
+            "f": [
+              "bist"
+            ]
+          }
+        ]
+      },
+      "reason": "「你是哪一種學習者類型」把人和類別直接用「是」連接，應以「屬於」表達歸類。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Leseort",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Im Park gibt es jetzt einen kleinen Leseort mit Bänken.",
+        "zh": "公園裡現在有一小塊供人閱讀的地方，擺了幾張長椅。",
+        "m": 1,
+        "form": [
+          "Leseort"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Park",
+            "f": [
+              "Park"
+            ]
+          },
+          {
+            "w": "geben",
+            "f": [
+              "gibt"
+            ]
+          },
+          {
+            "w": "jetzt",
+            "f": [
+              "jetzt"
+            ]
+          },
+          {
+            "w": "klein",
+            "f": [
+              "kleinen"
+            ]
+          },
+          {
+            "w": "Bank",
+            "f": [
+              "Bänken"
+            ]
+          }
+        ]
+      },
+      "reason": "「小閱讀地點」搭配不通，應說明那是一個可供閱讀的小地方。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Limonade",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Eine Limonade, bitte!",
+        "zh": "我想點汽水，謝謝！",
+        "m": 1,
+        "form": [
+          "Limonade"
+        ],
+        "len": "短",
+        "lemmas": []
+      },
+      "reason": "德文沒指定容器，原譯擅自加了「一瓶」。",
+      "sub": "meaning"
+    },
+    {
+      "word": "lohnen",
+      "path": "senses[0].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Der Ausflug lohnt sich wirklich!",
+        "zh": "這趟郊遊真的很值得！",
+        "m": 1,
+        "form": [
+          "lohnt"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Ausflug",
+            "f": [
+              "Ausflug"
+            ]
+          },
+          {
+            "w": "wirklich",
+            "f": [
+              "wirklich"
+            ]
+          }
+        ]
+      },
+      "reason": "例句單獨呈現時，Das 沒有可辨認的指涉。"
+    },
+    {
+      "word": "lösen",
+      "path": "senses[0].examples[3]",
+      "type": "content",
+      "severity": "medium",
+      "fix": {
+        "de": "Lösen Sie den Zucker in einem Glas Wasser und geben Sie den Saft dazu.",
+        "zh": "請您把糖溶在一杯水裡，再把果汁加進去。",
+        "m": 4,
+        "form": [
+          "Lösen"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Zucker",
+            "f": [
+              "Zucker"
+            ]
+          },
+          {
+            "w": "Glas",
+            "f": [
+              "Glas"
+            ]
+          },
+          {
+            "w": "Wasser",
+            "f": [
+              "Wasser"
+            ]
+          },
+          {
+            "w": "dazugeben",
+            "f": [
+              "geben",
+              "dazu"
+            ]
+          },
+          {
+            "w": "Saft",
+            "f": [
+              "Saft"
+            ]
+          }
+        ]
+      },
+      "reason": "原句未指明藥錠種類就要求溶解後立刻喝掉，改用食材呈現溶解的意思。"
+    },
+    {
+      "word": "Magenschmerzen",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Gegen Magenschmerzen hilft oft ein warmer Tee mit Kamille.",
+        "zh": "胃痛的時候，喝溫熱的洋甘菊茶常常有幫助。",
+        "m": 1,
+        "form": [
+          "Magenschmerzen"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "helfen",
+            "f": [
+              "hilft"
+            ]
+          },
+          {
+            "w": "oft",
+            "f": [
+              "oft"
+            ]
+          },
+          {
+            "w": "warm",
+            "f": [
+              "warmer"
+            ]
+          },
+          {
+            "w": "Tee",
+            "f": [
+              "Tee"
+            ]
+          },
+          {
+            "w": "Kamille",
+            "f": [
+              "Kamille"
+            ]
+          }
+        ]
+      },
+      "reason": "warm 表示溫熱，原譯的「熱」把溫度說高了。",
+      "sub": "meaning"
+    },
+    {
+      "word": "mager",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Das Ergebnis der Verhandlung war leider ziemlich mager.",
+        "zh": "可惜談判的成果相當有限。",
+        "m": 3,
+        "form": [
+          "mager"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Ergebnis",
+            "f": [
+              "Ergebnis"
+            ]
+          },
+          {
+            "w": "Verhandlung",
+            "f": [
+              "Verhandlung"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "war"
+            ]
+          },
+          {
+            "w": "leider",
+            "f": [
+              "leider"
+            ]
+          },
+          {
+            "w": "ziemlich",
+            "f": [
+              "ziemlich"
+            ]
+          }
+        ]
+      },
+      "reason": "「成果貧乏」搭配生硬，此處描述談判取得的成果有限。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Medienverhalten",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Studie untersucht das Medienverhalten von Kindern unter zehn Jahren.",
+        "zh": "這項研究調查未滿十歲兒童的媒體使用行為。",
+        "m": 1,
+        "form": [
+          "Medienverhalten"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Studie",
+            "f": [
+              "Studie"
+            ]
+          },
+          {
+            "w": "untersuchen",
+            "f": [
+              "untersucht"
+            ]
+          },
+          {
+            "w": "Kind",
+            "f": [
+              "Kindern"
+            ]
+          },
+          {
+            "w": "Jahr",
+            "f": [
+              "Jahren"
+            ]
+          }
+        ]
+      },
+      "reason": "unter zehn 明確排除已滿十歲的孩子，原譯「十歲以下」可被理解成包括十歲。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Medizinstudium",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Das Medizinstudium dauert lange.",
+        "zh": "讀完醫學系要花很長時間。",
+        "m": 1,
+        "form": [
+          "Medizinstudium"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "dauern",
+            "f": [
+              "dauert"
+            ]
+          },
+          {
+            "w": "lange",
+            "f": [
+              "lange"
+            ]
+          }
+        ]
+      },
+      "reason": "「醫學系的學業要讀很久」把學系和學業疊在一起，造成語意重複。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Meeresluft",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Nach dem langen Arbeitstag tut mir die Meeresluft gut.",
+        "zh": "工作了一整天，呼吸海邊的空氣讓我覺得舒服多了。",
+        "m": 1,
+        "form": [
+          "Meeresluft"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "lang",
+            "f": [
+              "langen"
+            ]
+          },
+          {
+            "w": "Arbeitstag",
+            "f": [
+              "Arbeitstag"
+            ]
+          },
+          {
+            "w": "guttun",
+            "f": [
+              "tut",
+              "gut"
+            ]
+          }
+        ]
+      },
+      "reason": "「對我生病的肺很好」是生硬的直譯，改用能自然表達 guttun 的日常情境。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Meerjungfrau",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Am Hafen fotografieren viele Touristen eine kleine Figur, die eine Meerjungfrau darstellt.",
+        "zh": "很多觀光客在港邊拍一尊美人魚小雕像。",
+        "m": 1,
+        "form": [
+          "Meerjungfrau"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Hafen",
+            "f": [
+              "Hafen"
+            ]
+          },
+          {
+            "w": "fotografieren",
+            "f": [
+              "fotografieren"
+            ]
+          },
+          {
+            "w": "viel",
+            "f": [
+              "viele"
+            ]
+          },
+          {
+            "w": "Tourist",
+            "f": [
+              "Touristen"
+            ]
+          },
+          {
+            "w": "klein",
+            "f": [
+              "kleine"
+            ]
+          },
+          {
+            "w": "Figur",
+            "f": [
+              "Figur"
+            ]
+          },
+          {
+            "w": "darstellen",
+            "f": [
+              "darstellt"
+            ]
+          }
+        ]
+      },
+      "reason": "關係子句的 die 可指 Figur 或 Meerjungfrau，改寫後清楚交代在港邊的是雕像。"
+    },
+    {
+      "word": "Milchprodukt",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": {
+        "de": "Mein Sohn verträgt leider keine Milchprodukte wie Joghurt oder Quark.",
+        "zh": "可惜我兒子吃優格或凝乳這類乳製品會不舒服。",
+        "m": 1,
+        "form": [
+          "Milchprodukte"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Sohn",
+            "f": [
+              "Sohn"
+            ]
+          },
+          {
+            "w": "vertragen",
+            "f": [
+              "verträgt"
+            ]
+          },
+          {
+            "w": "leider",
+            "f": [
+              "leider"
+            ]
+          },
+          {
+            "w": "Joghurt",
+            "f": [
+              "Joghurt"
+            ]
+          },
+          {
+            "w": "Quark",
+            "f": [
+              "Quark"
+            ]
+          }
+        ]
+      },
+      "reason": "vertragen 表示身體能否耐受某種食物，並未說是消化機能出了問題。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Mitschüler",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Hilfst du deinen Mitschülern oft bei den Hausaufgaben?",
+        "zh": "你常在同學做作業時幫忙嗎？",
+        "m": 1,
+        "form": [
+          "Mitschülern"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "helfen",
+            "f": [
+              "Hilfst"
+            ]
+          },
+          {
+            "w": "oft",
+            "f": [
+              "oft"
+            ]
+          },
+          {
+            "w": "Hausaufgabe",
+            "f": [
+              "Hausaufgaben"
+            ]
+          }
+        ]
+      },
+      "reason": "jemandem bei den Hausaufgaben helfen 是協助同學做作業，「幫同學寫作業」可能讀成代寫。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Möbelstück",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "In unserem Keller steht ein altes Möbelstück aus Holz, das meinem Opa gehörte.",
+        "zh": "我們家的地下室放著一件舊木家具，以前是我爺爺的。",
+        "m": 1,
+        "form": [
+          "Möbelstück"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Keller",
+            "f": [
+              "Keller"
+            ]
+          },
+          {
+            "w": "stehen",
+            "f": [
+              "steht"
+            ]
+          },
+          {
+            "w": "alt",
+            "f": [
+              "altes"
+            ]
+          },
+          {
+            "w": "Holz",
+            "f": [
+              "Holz"
+            ]
+          },
+          {
+            "w": "Opa",
+            "f": [
+              "Opa"
+            ]
+          },
+          {
+            "w": "gehören",
+            "f": [
+              "gehörte"
+            ]
+          }
+        ]
+      },
+      "reason": "von meinem Opa 可以接在 Holz 或 Möbelstück 後，原句沒有說清楚爺爺的是木材還是家具。"
+    },
+    {
+      "word": "Mobilität",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": {
+        "de": "Mobilität ist im Alter sehr wichtig.",
+        "zh": "到了老年，行動能力非常重要。",
+        "m": 1,
+        "form": [
+          "Mobilität"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "Alter",
+            "f": [
+              "Alter"
+            ]
+          },
+          {
+            "w": "sehr",
+            "f": [
+              "sehr"
+            ]
+          },
+          {
+            "w": "wichtig",
+            "f": [
+              "wichtig"
+            ]
+          }
+        ]
+      },
+      "reason": "老年情境中的 Mobilität 指維持行動的能力，並非科技語境常用的「移動性」。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Mobilität",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": {
+        "de": "Das E-Bike gibt meiner Oma ihre Mobilität zurück.",
+        "zh": "電動腳踏車讓我奶奶又能自由出門了。",
+        "m": 1,
+        "form": [
+          "Mobilität"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "E-Bike",
+            "f": [
+              "E-Bike"
+            ]
+          },
+          {
+            "w": "zurückgeben",
+            "f": [
+              "gibt",
+              "zurück"
+            ]
+          },
+          {
+            "w": "Oma",
+            "f": [
+              "Oma"
+            ]
+          }
+        ]
+      },
+      "reason": "此處的 Mobilität 說的是奶奶可以外出行動，譯成「移動性」容易讀成物品容易搬動。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Motorraum",
+      "path": "senses[0].examples[2]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Öffnen Sie bitte die Haube, ich prüfe den Motorraum.",
+        "zh": "請您打開引擎蓋，我來檢查引擎室。",
+        "m": 1,
+        "form": [
+          "Motorraum"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "öffnen",
+            "f": [
+              "Öffnen"
+            ]
+          },
+          {
+            "w": "Haube",
+            "f": [
+              "Haube"
+            ]
+          },
+          {
+            "w": "prüfen",
+            "f": [
+              "prüfe"
+            ]
+          }
+        ]
+      },
+      "reason": "要打開的是引擎蓋，Motorraum 指的是引擎所在的空間。"
+    },
+    {
+      "word": "Naturliebhaber",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Diese Wanderung ist ideal für Naturliebhaber und Familien mit Kindern.",
+        "zh": "這趟健行很適合大自然愛好者和有小孩的家庭。",
+        "m": 1,
+        "form": [
+          "Naturliebhaber"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Wanderung",
+            "f": [
+              "Wanderung"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "ideal",
+            "f": [
+              "ideal"
+            ]
+          },
+          {
+            "w": "Familie",
+            "f": [
+              "Familien"
+            ]
+          },
+          {
+            "w": "Kind",
+            "f": [
+              "Kindern"
+            ]
+          }
+        ]
+      },
+      "reason": "Wanderung 指健行活動，原譯多出了具體的「路線」。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Neffe",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Der kleine Sohn meiner Schwester ist mein einziger Neffe.",
+        "zh": "我姊姊年幼的兒子是我唯一的外甥。",
+        "m": 2,
+        "form": [
+          "Neffe"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "klein",
+            "f": [
+              "kleine"
+            ]
+          },
+          {
+            "w": "Sohn",
+            "f": [
+              "Sohn"
+            ]
+          },
+          {
+            "w": "Schwester",
+            "f": [
+              "Schwester"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "einzig",
+            "f": [
+              "einziger"
+            ]
+          }
+        ]
+      },
+      "reason": "klein 表示孩子年紀小，中文的「小兒子」可能被理解成排行最小的兒子。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Neueröffnung",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Neueröffnung des alten Kinos nach dem Brand ist für nächsten Sommer geplant.",
+        "zh": "那間老電影院在火災後預計於明年夏天重新開幕。",
+        "m": 2,
+        "form": [
+          "Neueröffnung"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "alt",
+            "f": [
+              "alten"
+            ]
+          },
+          {
+            "w": "Kino",
+            "f": [
+              "Kinos"
+            ]
+          },
+          {
+            "w": "Brand",
+            "f": [
+              "Brand"
+            ]
+          },
+          {
+            "w": "nächst",
+            "f": [
+              "nächsten"
+            ]
+          },
+          {
+            "w": "Sommer",
+            "f": [
+              "Sommer"
+            ]
+          },
+          {
+            "w": "planen",
+            "f": [
+              "geplant"
+            ]
+          }
+        ]
+      },
+      "reason": "「重新開幕，預計在明年夏天」在主語和謂語之間不必要地停頓，整個名詞串使行文不順。",
+      "sub": "fluency"
+    }
+  ]
+}
