@@ -1,0 +1,3713 @@
+{
+  "round": "E0024",
+  "a_sha256": "53cdc0a3b600b5d00494bf531ab2c941c7c64e8ac4f715033c5eee53de22127f",
+  "checked": 424,
+  "reviewed": [
+    [
+      "Diät",
+      0,
+      0
+    ],
+    [
+      "Diät",
+      0,
+      1
+    ],
+    [
+      "Diät",
+      0,
+      2
+    ],
+    [
+      "Diät",
+      0,
+      3
+    ],
+    [
+      "Diätgetränk",
+      0,
+      0
+    ],
+    [
+      "Diätgetränk",
+      0,
+      1
+    ],
+    [
+      "Diätgetränk",
+      0,
+      2
+    ],
+    [
+      "Diätgetränk",
+      0,
+      3
+    ],
+    [
+      "Diätprodukt",
+      0,
+      0
+    ],
+    [
+      "Diätprodukt",
+      0,
+      1
+    ],
+    [
+      "Diätprodukt",
+      0,
+      2
+    ],
+    [
+      "Diätprodukt",
+      0,
+      3
+    ],
+    [
+      "dienstags",
+      0,
+      0
+    ],
+    [
+      "dienstags",
+      0,
+      1
+    ],
+    [
+      "dienstags",
+      0,
+      2
+    ],
+    [
+      "dienstags",
+      0,
+      3
+    ],
+    [
+      "Diskussionsrunde",
+      0,
+      0
+    ],
+    [
+      "Diskussionsrunde",
+      0,
+      1
+    ],
+    [
+      "Diskussionsrunde",
+      0,
+      2
+    ],
+    [
+      "Diskussionsrunde",
+      0,
+      3
+    ],
+    [
+      "Dokument",
+      0,
+      0
+    ],
+    [
+      "Dokument",
+      0,
+      1
+    ],
+    [
+      "Dokument",
+      0,
+      2
+    ],
+    [
+      "Dokument",
+      0,
+      3
+    ],
+    [
+      "Dokumentarfilm",
+      0,
+      0
+    ],
+    [
+      "Dokumentarfilm",
+      0,
+      1
+    ],
+    [
+      "Dokumentarfilm",
+      0,
+      2
+    ],
+    [
+      "Dokumentarfilm",
+      0,
+      3
+    ],
+    [
+      "Domizil-Redaktion",
+      0,
+      0
+    ],
+    [
+      "Domizil-Redaktion",
+      0,
+      1
+    ],
+    [
+      "Domizil-Redaktion",
+      0,
+      2
+    ],
+    [
+      "Domizil-Redaktion",
+      0,
+      3
+    ],
+    [
+      "donnerstags",
+      0,
+      0
+    ],
+    [
+      "donnerstags",
+      0,
+      1
+    ],
+    [
+      "donnerstags",
+      0,
+      2
+    ],
+    [
+      "donnerstags",
+      0,
+      3
+    ],
+    [
+      "doppelt",
+      0,
+      0
+    ],
+    [
+      "doppelt",
+      0,
+      1
+    ],
+    [
+      "doppelt",
+      0,
+      2
+    ],
+    [
+      "doppelt",
+      0,
+      3
+    ],
+    [
+      "Dose",
+      0,
+      0
+    ],
+    [
+      "Dose",
+      0,
+      1
+    ],
+    [
+      "Dose",
+      0,
+      2
+    ],
+    [
+      "Dose",
+      0,
+      3
+    ],
+    [
+      "draußen übernachten",
+      0,
+      0
+    ],
+    [
+      "draußen übernachten",
+      0,
+      1
+    ],
+    [
+      "draußen übernachten",
+      0,
+      2
+    ],
+    [
+      "draußen übernachten",
+      0,
+      3
+    ],
+    [
+      "drehen",
+      0,
+      0
+    ],
+    [
+      "drehen",
+      0,
+      1
+    ],
+    [
+      "drehen",
+      0,
+      2
+    ],
+    [
+      "drehen",
+      0,
+      3
+    ],
+    [
+      "drehen",
+      1,
+      0
+    ],
+    [
+      "drehen",
+      1,
+      1
+    ],
+    [
+      "drehen",
+      1,
+      2
+    ],
+    [
+      "drehen",
+      1,
+      3
+    ],
+    [
+      "drehen",
+      2,
+      0
+    ],
+    [
+      "drehen",
+      2,
+      1
+    ],
+    [
+      "drehen",
+      2,
+      2
+    ],
+    [
+      "drehen",
+      2,
+      3
+    ],
+    [
+      "Druckgefühl",
+      0,
+      0
+    ],
+    [
+      "Druckgefühl",
+      0,
+      1
+    ],
+    [
+      "Druckgefühl",
+      0,
+      2
+    ],
+    [
+      "Druckgefühl",
+      0,
+      3
+    ],
+    [
+      "durchschnittlich",
+      0,
+      0
+    ],
+    [
+      "durchschnittlich",
+      0,
+      1
+    ],
+    [
+      "durchschnittlich",
+      0,
+      2
+    ],
+    [
+      "durchschnittlich",
+      0,
+      3
+    ],
+    [
+      "Durchschnittsfamilie",
+      0,
+      0
+    ],
+    [
+      "Durchschnittsfamilie",
+      0,
+      1
+    ],
+    [
+      "Durchschnittsfamilie",
+      0,
+      2
+    ],
+    [
+      "Durchschnittsfamilie",
+      0,
+      3
+    ],
+    [
+      "DVD",
+      0,
+      0
+    ],
+    [
+      "DVD",
+      0,
+      1
+    ],
+    [
+      "DVD",
+      0,
+      2
+    ],
+    [
+      "DVD",
+      0,
+      3
+    ],
+    [
+      "DVD-Box",
+      0,
+      0
+    ],
+    [
+      "DVD-Box",
+      0,
+      1
+    ],
+    [
+      "DVD-Box",
+      0,
+      2
+    ],
+    [
+      "DVD-Box",
+      0,
+      3
+    ],
+    [
+      "E-Book-Reader",
+      0,
+      0
+    ],
+    [
+      "E-Book-Reader",
+      0,
+      1
+    ],
+    [
+      "E-Book-Reader",
+      0,
+      2
+    ],
+    [
+      "E-Book-Reader",
+      0,
+      3
+    ],
+    [
+      "EC-Karte",
+      0,
+      0
+    ],
+    [
+      "EC-Karte",
+      0,
+      1
+    ],
+    [
+      "EC-Karte",
+      0,
+      2
+    ],
+    [
+      "EC-Karte",
+      0,
+      3
+    ],
+    [
+      "ein Paket packen",
+      0,
+      0
+    ],
+    [
+      "ein Paket packen",
+      0,
+      1
+    ],
+    [
+      "ein Paket packen",
+      0,
+      2
+    ],
+    [
+      "ein Paket packen",
+      0,
+      3
+    ],
+    [
+      "einbauen",
+      0,
+      0
+    ],
+    [
+      "einbauen",
+      0,
+      1
+    ],
+    [
+      "einbauen",
+      0,
+      2
+    ],
+    [
+      "einbauen",
+      0,
+      3
+    ],
+    [
+      "einbrechen",
+      0,
+      0
+    ],
+    [
+      "einbrechen",
+      0,
+      1
+    ],
+    [
+      "einbrechen",
+      0,
+      2
+    ],
+    [
+      "einbrechen",
+      0,
+      3
+    ],
+    [
+      "einbrechen",
+      1,
+      0
+    ],
+    [
+      "einbrechen",
+      1,
+      1
+    ],
+    [
+      "einbrechen",
+      1,
+      2
+    ],
+    [
+      "einbrechen",
+      1,
+      3
+    ],
+    [
+      "Einbrecher",
+      0,
+      0
+    ],
+    [
+      "Einbrecher",
+      0,
+      1
+    ],
+    [
+      "Einbrecher",
+      0,
+      2
+    ],
+    [
+      "Einbrecher",
+      0,
+      3
+    ],
+    [
+      "Einbruch",
+      0,
+      0
+    ],
+    [
+      "Einbruch",
+      0,
+      1
+    ],
+    [
+      "Einbruch",
+      0,
+      2
+    ],
+    [
+      "Einbruch",
+      0,
+      3
+    ],
+    [
+      "eine Briefmarke aufkleben",
+      0,
+      0
+    ],
+    [
+      "eine Briefmarke aufkleben",
+      0,
+      1
+    ],
+    [
+      "eine Briefmarke aufkleben",
+      0,
+      2
+    ],
+    [
+      "eine Briefmarke aufkleben",
+      0,
+      3
+    ],
+    [
+      "eineinhalb",
+      0,
+      0
+    ],
+    [
+      "eineinhalb",
+      0,
+      1
+    ],
+    [
+      "eineinhalb",
+      0,
+      2
+    ],
+    [
+      "eineinhalb",
+      0,
+      3
+    ],
+    [
+      "eingeben",
+      0,
+      0
+    ],
+    [
+      "eingeben",
+      0,
+      1
+    ],
+    [
+      "eingeben",
+      0,
+      2
+    ],
+    [
+      "eingeben",
+      0,
+      3
+    ],
+    [
+      "Einkauf",
+      0,
+      0
+    ],
+    [
+      "Einkauf",
+      0,
+      1
+    ],
+    [
+      "Einkauf",
+      0,
+      2
+    ],
+    [
+      "Einkauf",
+      0,
+      3
+    ],
+    [
+      "Einkaufsbummel",
+      0,
+      0
+    ],
+    [
+      "Einkaufsbummel",
+      0,
+      1
+    ],
+    [
+      "Einkaufsbummel",
+      0,
+      2
+    ],
+    [
+      "Einkaufsbummel",
+      0,
+      3
+    ],
+    [
+      "Einkaufsgespräch",
+      0,
+      0
+    ],
+    [
+      "Einkaufsgespräch",
+      0,
+      1
+    ],
+    [
+      "Einkaufsgespräch",
+      0,
+      2
+    ],
+    [
+      "Einkaufsgespräch",
+      0,
+      3
+    ],
+    [
+      "Einkaufszettel",
+      0,
+      0
+    ],
+    [
+      "Einkaufszettel",
+      0,
+      1
+    ],
+    [
+      "Einkaufszettel",
+      0,
+      2
+    ],
+    [
+      "Einkaufszettel",
+      0,
+      3
+    ],
+    [
+      "Einkommen",
+      0,
+      0
+    ],
+    [
+      "Einkommen",
+      0,
+      1
+    ],
+    [
+      "Einkommen",
+      0,
+      2
+    ],
+    [
+      "Einkommen",
+      0,
+      3
+    ],
+    [
+      "einloggen",
+      0,
+      0
+    ],
+    [
+      "einloggen",
+      0,
+      1
+    ],
+    [
+      "einloggen",
+      0,
+      2
+    ],
+    [
+      "einloggen",
+      0,
+      3
+    ],
+    [
+      "Einrad",
+      0,
+      0
+    ],
+    [
+      "Einrad",
+      0,
+      1
+    ],
+    [
+      "Einrad",
+      0,
+      2
+    ],
+    [
+      "Einrad",
+      0,
+      3
+    ],
+    [
+      "Einrad fahren",
+      0,
+      0
+    ],
+    [
+      "Einrad fahren",
+      0,
+      1
+    ],
+    [
+      "Einrad fahren",
+      0,
+      2
+    ],
+    [
+      "Einrad fahren",
+      0,
+      3
+    ],
+    [
+      "einrichten",
+      0,
+      0
+    ],
+    [
+      "einrichten",
+      0,
+      1
+    ],
+    [
+      "einrichten",
+      0,
+      2
+    ],
+    [
+      "einrichten",
+      0,
+      3
+    ],
+    [
+      "Einrichtungstipp",
+      0,
+      0
+    ],
+    [
+      "Einrichtungstipp",
+      0,
+      1
+    ],
+    [
+      "Einrichtungstipp",
+      0,
+      2
+    ],
+    [
+      "Einrichtungstipp",
+      0,
+      3
+    ],
+    [
+      "einsam",
+      0,
+      0
+    ],
+    [
+      "einsam",
+      0,
+      1
+    ],
+    [
+      "einsam",
+      0,
+      2
+    ],
+    [
+      "einsam",
+      0,
+      3
+    ],
+    [
+      "einsammeln",
+      0,
+      0
+    ],
+    [
+      "einsammeln",
+      0,
+      1
+    ],
+    [
+      "einsammeln",
+      0,
+      2
+    ],
+    [
+      "einsammeln",
+      0,
+      3
+    ],
+    [
+      "einschlagen",
+      0,
+      0
+    ],
+    [
+      "einschlagen",
+      0,
+      1
+    ],
+    [
+      "einschlagen",
+      0,
+      2
+    ],
+    [
+      "einschlagen",
+      0,
+      3
+    ],
+    [
+      "einschlagen",
+      1,
+      0
+    ],
+    [
+      "einschlagen",
+      1,
+      1
+    ],
+    [
+      "einschlagen",
+      1,
+      2
+    ],
+    [
+      "einschlagen",
+      1,
+      3
+    ],
+    [
+      "Einsparung",
+      0,
+      0
+    ],
+    [
+      "Einsparung",
+      0,
+      1
+    ],
+    [
+      "Einsparung",
+      0,
+      2
+    ],
+    [
+      "Einsparung",
+      0,
+      3
+    ],
+    [
+      "Eintrittskarte",
+      0,
+      0
+    ],
+    [
+      "Eintrittskarte",
+      0,
+      1
+    ],
+    [
+      "Eintrittskarte",
+      0,
+      2
+    ],
+    [
+      "Eintrittskarte",
+      0,
+      3
+    ],
+    [
+      "einverstanden",
+      0,
+      0
+    ],
+    [
+      "einverstanden",
+      0,
+      1
+    ],
+    [
+      "einverstanden",
+      0,
+      2
+    ],
+    [
+      "einverstanden",
+      0,
+      3
+    ],
+    [
+      "Einweihung",
+      0,
+      0
+    ],
+    [
+      "Einweihung",
+      0,
+      1
+    ],
+    [
+      "Einweihung",
+      0,
+      2
+    ],
+    [
+      "Einweihung",
+      0,
+      3
+    ],
+    [
+      "Eishockey",
+      0,
+      0
+    ],
+    [
+      "Eishockey",
+      0,
+      1
+    ],
+    [
+      "Eishockey",
+      0,
+      2
+    ],
+    [
+      "Eishockey",
+      0,
+      3
+    ],
+    [
+      "Eishockey spielen",
+      0,
+      0
+    ],
+    [
+      "Eishockey spielen",
+      0,
+      1
+    ],
+    [
+      "Eishockey spielen",
+      0,
+      2
+    ],
+    [
+      "Eishockey spielen",
+      0,
+      3
+    ],
+    [
+      "eisig",
+      0,
+      0
+    ],
+    [
+      "eisig",
+      0,
+      1
+    ],
+    [
+      "eisig",
+      0,
+      2
+    ],
+    [
+      "eisig",
+      0,
+      3
+    ],
+    [
+      "Eistee",
+      0,
+      0
+    ],
+    [
+      "Eistee",
+      0,
+      1
+    ],
+    [
+      "Eistee",
+      0,
+      2
+    ],
+    [
+      "Eistee",
+      0,
+      3
+    ],
+    [
+      "elektrisch",
+      0,
+      0
+    ],
+    [
+      "elektrisch",
+      0,
+      1
+    ],
+    [
+      "elektrisch",
+      0,
+      2
+    ],
+    [
+      "elektrisch",
+      0,
+      3
+    ],
+    [
+      "Elektroinstallateur",
+      0,
+      0
+    ],
+    [
+      "Elektroinstallateur",
+      0,
+      1
+    ],
+    [
+      "Elektroinstallateur",
+      0,
+      2
+    ],
+    [
+      "Elektroinstallateur",
+      0,
+      3
+    ],
+    [
+      "Empfangshalle",
+      0,
+      0
+    ],
+    [
+      "Empfangshalle",
+      0,
+      1
+    ],
+    [
+      "Empfangshalle",
+      0,
+      2
+    ],
+    [
+      "Empfangshalle",
+      0,
+      3
+    ],
+    [
+      "Empfehlung",
+      0,
+      0
+    ],
+    [
+      "Empfehlung",
+      0,
+      1
+    ],
+    [
+      "Empfehlung",
+      0,
+      2
+    ],
+    [
+      "Empfehlung",
+      0,
+      3
+    ],
+    [
+      "Engagement",
+      0,
+      0
+    ],
+    [
+      "Engagement",
+      0,
+      1
+    ],
+    [
+      "Engagement",
+      0,
+      2
+    ],
+    [
+      "Engagement",
+      0,
+      3
+    ],
+    [
+      "Engagement",
+      1,
+      0
+    ],
+    [
+      "Engagement",
+      1,
+      1
+    ],
+    [
+      "Engagement",
+      1,
+      2
+    ],
+    [
+      "Engagement",
+      1,
+      3
+    ],
+    [
+      "Enkelkind",
+      0,
+      0
+    ],
+    [
+      "Enkelkind",
+      0,
+      1
+    ],
+    [
+      "Enkelkind",
+      0,
+      2
+    ],
+    [
+      "Enkelkind",
+      0,
+      3
+    ],
+    [
+      "entfernt",
+      0,
+      0
+    ],
+    [
+      "entfernt",
+      0,
+      1
+    ],
+    [
+      "entfernt",
+      0,
+      2
+    ],
+    [
+      "entfernt",
+      0,
+      3
+    ],
+    [
+      "entlang",
+      0,
+      0
+    ],
+    [
+      "entlang",
+      0,
+      1
+    ],
+    [
+      "entlang",
+      0,
+      2
+    ],
+    [
+      "entlang",
+      0,
+      3
+    ],
+    [
+      "entlang",
+      1,
+      0
+    ],
+    [
+      "entlang",
+      1,
+      1
+    ],
+    [
+      "entlang",
+      1,
+      2
+    ],
+    [
+      "entlang",
+      1,
+      3
+    ],
+    [
+      "Entspannung",
+      0,
+      0
+    ],
+    [
+      "Entspannung",
+      0,
+      1
+    ],
+    [
+      "Entspannung",
+      0,
+      2
+    ],
+    [
+      "Entspannung",
+      0,
+      3
+    ],
+    [
+      "Enttäuschung",
+      0,
+      0
+    ],
+    [
+      "Enttäuschung",
+      0,
+      1
+    ],
+    [
+      "Enttäuschung",
+      0,
+      2
+    ],
+    [
+      "Enttäuschung",
+      0,
+      3
+    ],
+    [
+      "Erdgeschosswohnung",
+      0,
+      0
+    ],
+    [
+      "Erdgeschosswohnung",
+      0,
+      1
+    ],
+    [
+      "Erdgeschosswohnung",
+      0,
+      2
+    ],
+    [
+      "Erdgeschosswohnung",
+      0,
+      3
+    ],
+    [
+      "Erdnuss",
+      0,
+      0
+    ],
+    [
+      "Erdnuss",
+      0,
+      1
+    ],
+    [
+      "Erdnuss",
+      0,
+      2
+    ],
+    [
+      "Erdnuss",
+      0,
+      3
+    ],
+    [
+      "Ereignis",
+      0,
+      0
+    ],
+    [
+      "Ereignis",
+      0,
+      1
+    ],
+    [
+      "Ereignis",
+      0,
+      2
+    ],
+    [
+      "Ereignis",
+      0,
+      3
+    ],
+    [
+      "Erfahrungsbericht",
+      0,
+      0
+    ],
+    [
+      "Erfahrungsbericht",
+      0,
+      1
+    ],
+    [
+      "Erfahrungsbericht",
+      0,
+      2
+    ],
+    [
+      "Erfahrungsbericht",
+      0,
+      3
+    ],
+    [
+      "erfinden",
+      0,
+      0
+    ],
+    [
+      "erfinden",
+      0,
+      1
+    ],
+    [
+      "erfinden",
+      0,
+      2
+    ],
+    [
+      "erfinden",
+      0,
+      3
+    ],
+    [
+      "erfolgreich",
+      0,
+      0
+    ],
+    [
+      "erfolgreich",
+      0,
+      1
+    ],
+    [
+      "erfolgreich",
+      0,
+      2
+    ],
+    [
+      "erfolgreich",
+      0,
+      3
+    ],
+    [
+      "Ergonomie",
+      0,
+      0
+    ],
+    [
+      "Ergonomie",
+      0,
+      1
+    ],
+    [
+      "Ergonomie",
+      0,
+      2
+    ],
+    [
+      "Ergonomie",
+      0,
+      3
+    ],
+    [
+      "erhalten",
+      0,
+      0
+    ],
+    [
+      "erhalten",
+      0,
+      1
+    ],
+    [
+      "erhalten",
+      0,
+      2
+    ],
+    [
+      "erhalten",
+      0,
+      3
+    ],
+    [
+      "erhalten",
+      1,
+      0
+    ],
+    [
+      "erhalten",
+      1,
+      1
+    ],
+    [
+      "erhalten",
+      1,
+      2
+    ],
+    [
+      "erhalten",
+      1,
+      3
+    ],
+    [
+      "Erholung",
+      0,
+      0
+    ],
+    [
+      "Erholung",
+      0,
+      1
+    ],
+    [
+      "Erholung",
+      0,
+      2
+    ],
+    [
+      "Erholung",
+      0,
+      3
+    ],
+    [
+      "Erinnerung",
+      0,
+      0
+    ],
+    [
+      "Erinnerung",
+      0,
+      1
+    ],
+    [
+      "Erinnerung",
+      0,
+      2
+    ],
+    [
+      "Erinnerung",
+      0,
+      3
+    ],
+    [
+      "erkältet",
+      0,
+      0
+    ],
+    [
+      "erkältet",
+      0,
+      1
+    ],
+    [
+      "erkältet",
+      0,
+      2
+    ],
+    [
+      "erkältet",
+      0,
+      3
+    ],
+    [
+      "Erlebnis",
+      0,
+      0
+    ],
+    [
+      "Erlebnis",
+      0,
+      1
+    ],
+    [
+      "Erlebnis",
+      0,
+      2
+    ],
+    [
+      "Erlebnis",
+      0,
+      3
+    ],
+    [
+      "Ernährung",
+      0,
+      0
+    ],
+    [
+      "Ernährung",
+      0,
+      1
+    ],
+    [
+      "Ernährung",
+      0,
+      2
+    ],
+    [
+      "Ernährung",
+      0,
+      3
+    ],
+    [
+      "ernten",
+      0,
+      0
+    ],
+    [
+      "ernten",
+      0,
+      1
+    ],
+    [
+      "ernten",
+      0,
+      2
+    ],
+    [
+      "ernten",
+      0,
+      3
+    ],
+    [
+      "eröffnen",
+      0,
+      0
+    ],
+    [
+      "eröffnen",
+      0,
+      1
+    ],
+    [
+      "eröffnen",
+      0,
+      2
+    ],
+    [
+      "eröffnen",
+      0,
+      3
+    ],
+    [
+      "Espresso",
+      0,
+      0
+    ],
+    [
+      "Espresso",
+      0,
+      1
+    ],
+    [
+      "Espresso",
+      0,
+      2
+    ],
+    [
+      "Espresso",
+      0,
+      3
+    ],
+    [
+      "Experte",
+      0,
+      0
+    ],
+    [
+      "Experte",
+      0,
+      1
+    ],
+    [
+      "Experte",
+      0,
+      2
+    ],
+    [
+      "Experte",
+      0,
+      3
+    ],
+    [
+      "Export",
+      0,
+      0
+    ],
+    [
+      "Export",
+      0,
+      1
+    ],
+    [
+      "Export",
+      0,
+      2
+    ],
+    [
+      "Export",
+      0,
+      3
+    ],
+    [
+      "Extra",
+      0,
+      0
+    ],
+    [
+      "Extra",
+      0,
+      1
+    ],
+    [
+      "Extra",
+      0,
+      2
+    ],
+    [
+      "Extra",
+      0,
+      3
+    ],
+    [
+      "Extra-Service",
+      0,
+      0
+    ],
+    [
+      "Extra-Service",
+      0,
+      1
+    ],
+    [
+      "Extra-Service",
+      0,
+      2
+    ],
+    [
+      "Extra-Service",
+      0,
+      3
+    ],
+    [
+      "Fachhochschule",
+      0,
+      0
+    ],
+    [
+      "Fachhochschule",
+      0,
+      1
+    ],
+    [
+      "Fachhochschule",
+      0,
+      2
+    ],
+    [
+      "Fachhochschule",
+      0,
+      3
+    ],
+    [
+      "Fachoberschule",
+      0,
+      0
+    ],
+    [
+      "Fachoberschule",
+      0,
+      1
+    ],
+    [
+      "Fachoberschule",
+      0,
+      2
+    ],
+    [
+      "Fachoberschule",
+      0,
+      3
+    ],
+    [
+      "Fähre",
+      0,
+      0
+    ],
+    [
+      "Fähre",
+      0,
+      1
+    ],
+    [
+      "Fähre",
+      0,
+      2
+    ],
+    [
+      "Fähre",
+      0,
+      3
+    ],
+    [
+      "Fahrzeug",
+      0,
+      0
+    ],
+    [
+      "Fahrzeug",
+      0,
+      1
+    ],
+    [
+      "Fahrzeug",
+      0,
+      2
+    ],
+    [
+      "Fahrzeug",
+      0,
+      3
+    ],
+    [
+      "Fahrzeugklasse",
+      0,
+      0
+    ],
+    [
+      "Fahrzeugklasse",
+      0,
+      1
+    ],
+    [
+      "Fahrzeugklasse",
+      0,
+      2
+    ],
+    [
+      "Fahrzeugklasse",
+      0,
+      3
+    ],
+    [
+      "Fakt",
+      0,
+      0
+    ],
+    [
+      "Fakt",
+      0,
+      1
+    ],
+    [
+      "Fakt",
+      0,
+      2
+    ],
+    [
+      "Fakt",
+      0,
+      3
+    ],
+    [
+      "Fantasiewesen",
+      0,
+      0
+    ],
+    [
+      "Fantasiewesen",
+      0,
+      1
+    ],
+    [
+      "Fantasiewesen",
+      0,
+      2
+    ],
+    [
+      "Fantasiewesen",
+      0,
+      3
+    ],
+    [
+      "faszinieren",
+      0,
+      0
+    ],
+    [
+      "faszinieren",
+      0,
+      1
+    ],
+    [
+      "faszinieren",
+      0,
+      2
+    ],
+    [
+      "faszinieren",
+      0,
+      3
+    ],
+    [
+      "Fehler korrigieren",
+      0,
+      0
+    ],
+    [
+      "Fehler korrigieren",
+      0,
+      1
+    ],
+    [
+      "Fehler korrigieren",
+      0,
+      2
+    ],
+    [
+      "Fehler korrigieren",
+      0,
+      3
+    ],
+    [
+      "Feld",
+      0,
+      0
+    ],
+    [
+      "Feld",
+      0,
+      1
+    ],
+    [
+      "Feld",
+      0,
+      2
+    ],
+    [
+      "Feld",
+      0,
+      3
+    ],
+    [
+      "Feld",
+      1,
+      0
+    ],
+    [
+      "Feld",
+      1,
+      1
+    ],
+    [
+      "Feld",
+      1,
+      2
+    ],
+    [
+      "Feld",
+      1,
+      3
+    ],
+    [
+      "Feld",
+      2,
+      0
+    ],
+    [
+      "Feld",
+      2,
+      1
+    ],
+    [
+      "Feld",
+      2,
+      2
+    ],
+    [
+      "Feld",
+      2,
+      3
+    ],
+    [
+      "Fernbedienung",
+      0,
+      0
+    ],
+    [
+      "Fernbedienung",
+      0,
+      1
+    ],
+    [
+      "Fernbedienung",
+      0,
+      2
+    ],
+    [
+      "Fernbedienung",
+      0,
+      3
+    ],
+    [
+      "Fernsehabend",
+      0,
+      0
+    ],
+    [
+      "Fernsehabend",
+      0,
+      1
+    ],
+    [
+      "Fernsehabend",
+      0,
+      2
+    ],
+    [
+      "Fernsehabend",
+      0,
+      3
+    ],
+    [
+      "Fernsehgerät",
+      0,
+      0
+    ],
+    [
+      "Fernsehgerät",
+      0,
+      1
+    ],
+    [
+      "Fernsehgerät",
+      0,
+      2
+    ],
+    [
+      "Fernsehgerät",
+      0,
+      3
+    ],
+    [
+      "Fernsehgewohnheit",
+      0,
+      0
+    ],
+    [
+      "Fernsehgewohnheit",
+      0,
+      1
+    ],
+    [
+      "Fernsehgewohnheit",
+      0,
+      2
+    ],
+    [
+      "Fernsehgewohnheit",
+      0,
+      3
+    ],
+    [
+      "Fernsehprogramm",
+      0,
+      0
+    ],
+    [
+      "Fernsehprogramm",
+      0,
+      1
+    ],
+    [
+      "Fernsehprogramm",
+      0,
+      2
+    ],
+    [
+      "Fernsehprogramm",
+      0,
+      3
+    ],
+    [
+      "Fernsehzeitung",
+      0,
+      0
+    ],
+    [
+      "Fernsehzeitung",
+      0,
+      1
+    ],
+    [
+      "Fernsehzeitung",
+      0,
+      2
+    ],
+    [
+      "Fernsehzeitung",
+      0,
+      3
+    ],
+    [
+      "fest",
+      0,
+      0
+    ],
+    [
+      "fest",
+      0,
+      1
+    ],
+    [
+      "fest",
+      0,
+      2
+    ],
+    [
+      "fest",
+      0,
+      3
+    ],
+    [
+      "Festanstellung",
+      0,
+      0
+    ],
+    [
+      "Festanstellung",
+      0,
+      1
+    ],
+    [
+      "Festanstellung",
+      0,
+      2
+    ],
+    [
+      "Festanstellung",
+      0,
+      3
+    ]
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "Diät",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Nach der neuen Diät hat Jonas fünf Kilo abgenommen.",
+        "zh": "採用新的減重飲食計畫後，約拿斯瘦了五公斤。",
+        "m": 2,
+        "form": [
+          "Diät"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "neu",
+            "f": [
+              "neuen"
+            ]
+          },
+          {
+            "w": "Kilo",
+            "f": [
+              "Kilo"
+            ]
+          },
+          {
+            "w": "abnehmen",
+            "f": [
+              "abgenommen"
+            ]
+          }
+        ]
+      },
+      "reason": "「照著新的減重飲食」搭配不完整，改成採用計畫後可清楚呈現時間關係。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Diätprodukt",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Statt Diätprodukte zu kaufen, kannst du einfach Gemüse essen und regelmäßig Sport machen.",
+        "zh": "與其買減肥食品，你可以吃蔬菜並規律運動。",
+        "m": 1,
+        "form": [
+          "Diätprodukte"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "kaufen",
+            "f": [
+              "kaufen"
+            ]
+          },
+          {
+            "w": "können",
+            "f": [
+              "kannst"
+            ]
+          },
+          {
+            "w": "einfach",
+            "f": [
+              "einfach"
+            ]
+          },
+          {
+            "w": "Gemüse",
+            "f": [
+              "Gemüse"
+            ]
+          },
+          {
+            "w": "essen",
+            "f": [
+              "essen"
+            ]
+          },
+          {
+            "w": "regelmäßig",
+            "f": [
+              "regelmäßig"
+            ]
+          },
+          {
+            "w": "Sport",
+            "f": [
+              "Sport"
+            ]
+          },
+          {
+            "w": "machen",
+            "f": [
+              "machen"
+            ]
+          }
+        ]
+      },
+      "reason": "原句 Gemüse essen 沒有比較攝取量，kannst 也沒有說這兩件事就一定足夠。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Dose",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Kannst du mir bitte eine Dose Tomaten mitbringen?",
+        "zh": "你可以幫我帶一個番茄罐頭來嗎？",
+        "m": 2,
+        "form": [
+          "Dose"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "können",
+            "f": [
+              "Kannst"
+            ]
+          },
+          {
+            "w": "Tomate",
+            "f": [
+              "Tomaten"
+            ]
+          },
+          {
+            "w": "mitbringen",
+            "f": [
+              "mitbringen"
+            ]
+          }
+        ]
+      },
+      "reason": "「一罐番茄罐頭」重複使用了罐的概念。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Dose",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Für das Zelten nehmen wir Brot, Wasser und ein paar Dosen Suppe mit.",
+        "zh": "露營時我們會帶麵包、水和幾罐湯。",
+        "m": 2,
+        "form": [
+          "Dosen"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Zelten",
+            "f": [
+              "Zelten"
+            ]
+          },
+          {
+            "w": "mitnehmen",
+            "f": [
+              "nehmen",
+              "mit"
+            ]
+          },
+          {
+            "w": "Brot",
+            "f": [
+              "Brot"
+            ]
+          },
+          {
+            "w": "Wasser",
+            "f": [
+              "Wasser"
+            ]
+          },
+          {
+            "w": "Suppe",
+            "f": [
+              "Suppe"
+            ]
+          }
+        ]
+      },
+      "reason": "「湯罐頭」的語序容易讓人停頓，直接說「幾罐湯」即可表達。",
+      "sub": "fluency"
+    },
+    {
+      "word": "durchschnittlich",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Der durchschnittliche Preis für ein Zimmer liegt bei 80 Euro.",
+        "zh": "一個房間的平均價格是八十歐元。",
+        "m": 1,
+        "form": [
+          "durchschnittliche"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Preis",
+            "f": [
+              "Preis"
+            ]
+          },
+          {
+            "w": "Zimmer",
+            "f": [
+              "Zimmer"
+            ]
+          },
+          {
+            "w": "liegen",
+            "f": [
+              "liegt"
+            ]
+          },
+          {
+            "w": "Euro",
+            "f": [
+              "Euro"
+            ]
+          }
+        ]
+      },
+      "reason": "bei 80 Euro 在這裡直接給定平均價格，原譯多加了「大約」。",
+      "sub": "meaning"
+    },
+    {
+      "word": "E-Book-Reader",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Ein E-Book-Reader ist praktisch, trotzdem kaufe ich oft noch gedruckte Bücher.",
+        "zh": "電子書閱讀器很方便，可是我還是常常買實體書。",
+        "m": 1,
+        "form": [
+          "E-Book-Reader"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "praktisch",
+            "f": [
+              "praktisch"
+            ]
+          },
+          {
+            "w": "trotzdem",
+            "f": [
+              "trotzdem"
+            ]
+          },
+          {
+            "w": "kaufen",
+            "f": [
+              "kaufe"
+            ]
+          },
+          {
+            "w": "oft",
+            "f": [
+              "oft"
+            ]
+          },
+          {
+            "w": "noch",
+            "f": [
+              "noch"
+            ]
+          },
+          {
+            "w": "drucken",
+            "f": [
+              "gedruckte"
+            ]
+          },
+          {
+            "w": "Buch",
+            "f": [
+              "Bücher"
+            ]
+          }
+        ]
+      },
+      "reason": "echte Bücher 的範圍不清，gedruckte Bücher 才明確與電子書形成對照。"
+    },
+    {
+      "word": "einbrechen",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Während unsere Nachbarn im Urlaub waren, haben Diebe bei ihnen eingebrochen und Schmuck gestohlen.",
+        "zh": "我們的鄰居去度假時，小偷闖空門偷走了珠寶。",
+        "m": 2,
+        "form": [
+          "eingebrochen"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Nachbar",
+            "f": [
+              "Nachbarn"
+            ]
+          },
+          {
+            "w": "Urlaub",
+            "f": [
+              "Urlaub"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "waren"
+            ]
+          },
+          {
+            "w": "Dieb",
+            "f": [
+              "Diebe"
+            ]
+          },
+          {
+            "w": "Schmuck",
+            "f": [
+              "Schmuck"
+            ]
+          },
+          {
+            "w": "stehlen",
+            "f": [
+              "gestohlen"
+            ]
+          }
+        ]
+      },
+      "reason": "原句的 im Urlaub 位置也可能讓人誤讀成竊賊在度假，移入子句可明確指出度假的是鄰居。"
+    },
+    {
+      "word": "eine Briefmarke aufkleben",
+      "path": "senses[0].examples[1]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Ist auf dem Brief nach Italien schon eine Briefmarke aufgeklebt?",
+        "zh": "寄往義大利的那封信貼好郵票了嗎？",
+        "m": 1,
+        "form": [
+          "Briefmarke",
+          "aufgeklebt"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Brief",
+            "f": [
+              "Brief"
+            ]
+          },
+          {
+            "w": "schon",
+            "f": [
+              "schon"
+            ]
+          }
+        ]
+      },
+      "reason": "für Italien 沒有明確指出目的地是郵件寄往的地方，補上寄往義大利的信可消除歧義。"
+    },
+    {
+      "word": "eineinhalb",
+      "path": "senses[0].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Fahrt dauert eineinhalb Stunden.",
+        "zh": "這趟車程要花一個半小時。",
+        "m": 1,
+        "form": [
+          "eineinhalb"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Fahrt",
+            "f": [
+              "Fahrt"
+            ]
+          },
+          {
+            "w": "dauern",
+            "f": [
+              "dauert"
+            ]
+          },
+          {
+            "w": "Stunde",
+            "f": [
+              "Stunden"
+            ]
+          }
+        ]
+      },
+      "reason": "原句的 Das 沒有前文可辨認，應說明什麼事情需要一個半小時。"
+    },
+    {
+      "word": "Einkaufsgespräch",
+      "path": "senses[0].examples[1]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Im Kurs spielen wir den Marktbesuch in einem Einkaufsgespräch nach.",
+        "zh": "課堂上，我們透過購物對話模擬逛市場的情境。",
+        "m": 1,
+        "form": [
+          "Einkaufsgespräch"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Kurs",
+            "f": [
+              "Kurs"
+            ]
+          },
+          {
+            "w": "nachspielen",
+            "f": [
+              "spielen",
+              "nach"
+            ]
+          },
+          {
+            "w": "Marktbesuch",
+            "f": [
+              "Marktbesuch"
+            ]
+          }
+        ]
+      },
+      "reason": "原句的 auf dem Markt 也可能被讀成演練本身是在市場進行，改句明確以逛市場為演練內容。"
+    },
+    {
+      "word": "Einkommen",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Für die Wohnung muss man ein festes Einkommen und keine Schulden haben.",
+        "zh": "要申請這間公寓，得有固定收入，而且不能有負債。",
+        "m": 1,
+        "form": [
+          "Einkommen"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Wohnung",
+            "f": [
+              "Wohnung"
+            ]
+          },
+          {
+            "w": "müssen",
+            "f": [
+              "muss"
+            ]
+          },
+          {
+            "w": "fest",
+            "f": [
+              "festes"
+            ]
+          },
+          {
+            "w": "Schuld",
+            "f": [
+              "Schulden"
+            ]
+          },
+          {
+            "w": "haben",
+            "f": [
+              "haben"
+            ]
+          }
+        ]
+      },
+      "reason": "「公寓要求」把物件直接寫成提出條件的人，改成申請條件較清楚。",
+      "sub": "fluency"
+    },
+    {
+      "word": "einsammeln",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Für das Geschenk hat Ben von allen Kollegen jeweils fünf Euro eingesammelt.",
+        "zh": "為了這份禮物，班恩向每個同事收了五歐元。",
+        "m": 1,
+        "form": [
+          "eingesammelt"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Geschenk",
+            "f": [
+              "Geschenk"
+            ]
+          },
+          {
+            "w": "Kollege",
+            "f": [
+              "Kollegen"
+            ]
+          },
+          {
+            "w": "jeweils",
+            "f": [
+              "jeweils"
+            ]
+          },
+          {
+            "w": "Euro",
+            "f": [
+              "Euro"
+            ]
+          }
+        ]
+      },
+      "reason": "原句的五歐元可能是合計金額，加入 jeweils 後才清楚表示向每人收五歐元。"
+    },
+    {
+      "word": "Einsparung",
+      "path": "senses[0].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Einsparung beim Strom ist groß.",
+        "zh": "省下的電不少。",
+        "m": 1,
+        "form": [
+          "Einsparung"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Strom",
+            "f": [
+              "Strom"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "groß",
+            "f": [
+              "groß"
+            ]
+          }
+        ]
+      },
+      "reason": "原句的 Das 不清楚指哪方面的節省，明示省的是電。"
+    },
+    {
+      "word": "Einsparung",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Firma plant Einsparungen beim Papier und beim Strom.",
+        "zh": "公司打算減少用紙和用電。",
+        "m": 1,
+        "form": [
+          "Einsparungen"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Firma",
+            "f": [
+              "Firma"
+            ]
+          },
+          {
+            "w": "planen",
+            "f": [
+              "plant"
+            ]
+          },
+          {
+            "w": "Papier",
+            "f": [
+              "Papier"
+            ]
+          },
+          {
+            "w": "Strom",
+            "f": [
+              "Strom"
+            ]
+          }
+        ]
+      },
+      "reason": "原文未明說著重金錢開支，這裡直接說減少紙張和電力的使用。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Einsparung",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Die neue Heizung ermöglicht eine Einsparung von 20 Prozent beim Energieverbrauch.",
+        "zh": "新的暖氣設備可以減少百分之二十的能源消耗。",
+        "m": 1,
+        "form": [
+          "Einsparung"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "neu",
+            "f": [
+              "neue"
+            ]
+          },
+          {
+            "w": "Heizung",
+            "f": [
+              "Heizung"
+            ]
+          },
+          {
+            "w": "ermöglichen",
+            "f": [
+              "ermöglicht"
+            ]
+          },
+          {
+            "w": "Prozent",
+            "f": [
+              "Prozent"
+            ]
+          },
+          {
+            "w": "Energieverbrauch",
+            "f": [
+              "Energieverbrauch"
+            ]
+          }
+        ]
+      },
+      "reason": "原句的百分之二十沒有說是省電、省能或省費用，改句明示計算的是能源消耗。"
+    },
+    {
+      "word": "einverstanden",
+      "path": "senses[0].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Bist du mit dem Preis einverstanden?",
+        "zh": "你同意這個價格嗎？",
+        "m": 1,
+        "form": [
+          "einverstanden"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "sein",
+            "f": [
+              "Bist"
+            ]
+          },
+          {
+            "w": "Preis",
+            "f": [
+              "Preis"
+            ]
+          }
+        ]
+      },
+      "reason": "原句單獨顯示時看不出要同意的是什麼。"
+    },
+    {
+      "word": "Eishockey",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Unsere Stadt hat eine neue Halle für Eishockey und Eiskunstlauf gebaut.",
+        "zh": "我們這座城市蓋了一座新場館，供冰上曲棍球和花式滑冰使用。",
+        "m": 1,
+        "form": [
+          "Eishockey"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Stadt",
+            "f": [
+              "Stadt"
+            ]
+          },
+          {
+            "w": "neu",
+            "f": [
+              "neue"
+            ]
+          },
+          {
+            "w": "Halle",
+            "f": [
+              "Halle"
+            ]
+          },
+          {
+            "w": "Eiskunstlauf",
+            "f": [
+              "Eiskunstlauf"
+            ]
+          },
+          {
+            "w": "bauen",
+            "f": [
+              "gebaut"
+            ]
+          }
+        ]
+      },
+      "reason": "「我們市」語氣生硬，後面兩項運動也不宜直接一起修飾「場館」。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Eishockey spielen",
+      "path": "senses[0].examples[2]",
+      "type": "content",
+      "severity": "medium",
+      "fix": {
+        "de": "Auf dem freigegebenen See kann man im Winter Eishockey spielen.",
+        "zh": "冬天湖面開放後，就可以在那裡打冰上曲棍球。",
+        "m": 1,
+        "form": [
+          "Eishockey",
+          "spielen"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "freigeben",
+            "f": [
+              "freigegebenen"
+            ]
+          },
+          {
+            "w": "See",
+            "f": [
+              "See"
+            ]
+          },
+          {
+            "w": "können",
+            "f": [
+              "kann"
+            ]
+          },
+          {
+            "w": "Winter",
+            "f": [
+              "Winter"
+            ]
+          }
+        ]
+      },
+      "reason": "湖面結冰本身不代表可以開放活動，改句交代是已開放使用的湖面。"
+    },
+    {
+      "word": "Empfehlung",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Das Restaurant war eine gute Empfehlung.",
+        "zh": "那家餐廳果然值得推薦。",
+        "m": 1,
+        "form": [
+          "Empfehlung"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Restaurant",
+            "f": [
+              "Restaurant"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "war"
+            ]
+          },
+          {
+            "w": "gut",
+            "f": [
+              "gute"
+            ]
+          }
+        ]
+      },
+      "reason": "「那家餐廳推薦得真好」可能被讀成餐廳是提出推薦的人，應說清楚是有人推薦這家餐廳。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Empfehlung",
+      "path": "senses[0].examples[3]",
+      "type": "content",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Empfehlung der Lehrerin ist, jeden Tag zehn Minuten laut zu lesen.",
+        "zh": "老師建議每天朗讀十分鐘。",
+        "m": 2,
+        "form": [
+          "Empfehlung"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Lehrerin",
+            "f": [
+              "Lehrerin"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "Tag",
+            "f": [
+              "Tag"
+            ]
+          },
+          {
+            "w": "Minute",
+            "f": [
+              "Minuten"
+            ]
+          },
+          {
+            "w": "laut",
+            "f": [
+              "laut"
+            ]
+          },
+          {
+            "w": "lesen",
+            "f": [
+              "lesen"
+            ]
+          }
+        ]
+      },
+      "reason": "原句將每天至少喝兩公升說成普遍適用的專家建議，改用明確的課堂建議情境。"
+    },
+    {
+      "word": "entlang",
+      "path": "senses[1].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Folgen Sie der Straße an den Schienen entlang, dann kommen Sie zum Museum.",
+        "zh": "請沿著鐵軌旁的道路走，就會到博物館。",
+        "m": 1,
+        "form": [
+          "entlang"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "folgen",
+            "f": [
+              "Folgen"
+            ]
+          },
+          {
+            "w": "Straße",
+            "f": [
+              "Straße"
+            ]
+          },
+          {
+            "w": "Schiene",
+            "f": [
+              "Schienen"
+            ]
+          },
+          {
+            "w": "dann",
+            "f": [
+              "dann"
+            ]
+          },
+          {
+            "w": "kommen",
+            "f": [
+              "kommen"
+            ]
+          },
+          {
+            "w": "Museum",
+            "f": [
+              "Museum"
+            ]
+          }
+        ]
+      },
+      "reason": "原句只說順著鐵軌開，加入 Straße 可明確指出人應走鐵軌旁的道路。"
+    },
+    {
+      "word": "Enttäuschung",
+      "path": "senses[0].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Das Konzert war eine große Enttäuschung.",
+        "zh": "那場音樂會真令人失望。",
+        "m": 1,
+        "form": [
+          "Enttäuschung"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Konzert",
+            "f": [
+              "Konzert"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "war"
+            ]
+          },
+          {
+            "w": "groß",
+            "f": [
+              "große"
+            ]
+          }
+        ]
+      },
+      "reason": "Das 缺乏前文，改句明示令人失望的是音樂會。"
+    },
+    {
+      "word": "Erdgeschosswohnung",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Unsere Erdgeschosswohnung hat einen kleinen Garten hinter dem Haus.",
+        "zh": "我們住在一樓的公寓，屋後有個小花園。",
+        "m": 1,
+        "form": [
+          "Erdgeschosswohnung"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "haben",
+            "f": [
+              "hat"
+            ]
+          },
+          {
+            "w": "klein",
+            "f": [
+              "kleinen"
+            ]
+          },
+          {
+            "w": "Garten",
+            "f": [
+              "Garten"
+            ]
+          },
+          {
+            "w": "Haus",
+            "f": [
+              "Haus"
+            ]
+          }
+        ]
+      },
+      "reason": "「公寓在房子後面有」把兩個地點擠在一起，分句說明小花園的位置更清楚。",
+      "sub": "fluency"
+    },
+    {
+      "word": "erfolgreich",
+      "path": "senses[0].examples[1]",
+      "type": "content",
+      "severity": "medium",
+      "fix": {
+        "de": "Lena hat sich im Juni erfolgreich für ein Stipendium beworben.",
+        "zh": "莉娜六月成功申請到一份獎學金。",
+        "m": 1,
+        "form": [
+          "erfolgreich"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Juni",
+            "f": [
+              "Juni"
+            ]
+          },
+          {
+            "w": "Stipendium",
+            "f": [
+              "Stipendium"
+            ]
+          },
+          {
+            "w": "bewerben",
+            "f": [
+              "beworben"
+            ]
+          }
+        ]
+      },
+      "reason": "bestanden 已經表示通過，改用獎學金申請讓 erfolgreich 提供新的結果資訊。"
+    },
+    {
+      "word": "Erinnerung",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Diese Fotos sind eine Erinnerung an unseren Urlaub in Spanien.",
+        "zh": "這些照片讓我們想起在西班牙度假的時光。",
+        "m": 1,
+        "form": [
+          "Erinnerung"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Foto",
+            "f": [
+              "Fotos"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "sind"
+            ]
+          },
+          {
+            "w": "Urlaub",
+            "f": [
+              "Urlaub"
+            ]
+          }
+        ]
+      },
+      "reason": "照片是喚起回憶的媒介，原譯直接把照片說成回憶，中文搭配生硬。",
+      "sub": "fluency"
+    },
+    {
+      "word": "erkältet",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Wer erkältet ist, sollte viel warmen Tee trinken.",
+        "zh": "感冒的人應該多喝溫熱的茶。",
+        "m": 1,
+        "form": [
+          "erkältet"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "sollen",
+            "f": [
+              "sollte"
+            ]
+          },
+          {
+            "w": "viel",
+            "f": [
+              "viel"
+            ]
+          },
+          {
+            "w": "warm",
+            "f": [
+              "warmen"
+            ]
+          },
+          {
+            "w": "Tee",
+            "f": [
+              "Tee"
+            ]
+          },
+          {
+            "w": "trinken",
+            "f": [
+              "trinken"
+            ]
+          }
+        ]
+      },
+      "reason": "warm 說的是溫熱，原句沒有使用表示燙熱的 heiß。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Ernährung",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Kinder brauchen für ihre Entwicklung eine Ernährung mit vielen Vitaminen.",
+        "zh": "孩子成長需要從飲食中攝取充足的維生素。",
+        "m": 2,
+        "form": [
+          "Ernährung"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Kind",
+            "f": [
+              "Kinder"
+            ]
+          },
+          {
+            "w": "brauchen",
+            "f": [
+              "brauchen"
+            ]
+          },
+          {
+            "w": "Entwicklung",
+            "f": [
+              "Entwicklung"
+            ]
+          },
+          {
+            "w": "viel",
+            "f": [
+              "vielen"
+            ]
+          },
+          {
+            "w": "Vitamin",
+            "f": [
+              "Vitaminen"
+            ]
+          }
+        ]
+      },
+      "reason": "「富含維生素的營養」搭配不通，原文指從富含維生素的飲食獲得營養。",
+      "sub": "fluency"
+    },
+    {
+      "word": "eröffnen",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Der Bürgermeister eröffnet morgen um zehn das Stadtfest.",
+        "zh": "市長明天十點將為市區慶典揭幕。",
+        "m": 2,
+        "form": [
+          "eröffnet"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Bürgermeister",
+            "f": [
+              "Bürgermeister"
+            ]
+          },
+          {
+            "w": "morgen",
+            "f": [
+              "morgen"
+            ]
+          },
+          {
+            "w": "Stadtfest",
+            "f": [
+              "Stadtfest"
+            ]
+          }
+        ]
+      },
+      "reason": "「城市節」是生硬的直譯，Stadtfest 在這裡指市區舉辦的慶典。",
+      "sub": "term"
+    },
+    {
+      "word": "Espresso",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Am Morgen brauche ich zuerst einen starken Espresso, sonst kann ich nicht arbeiten.",
+        "zh": "早上我得先喝一杯味道夠濃的義式濃縮咖啡，不然沒辦法工作。",
+        "m": 1,
+        "form": [
+          "Espresso"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Morgen",
+            "f": [
+              "Morgen"
+            ]
+          },
+          {
+            "w": "brauchen",
+            "f": [
+              "brauche"
+            ]
+          },
+          {
+            "w": "zuerst",
+            "f": [
+              "zuerst"
+            ]
+          },
+          {
+            "w": "stark",
+            "f": [
+              "starken"
+            ]
+          },
+          {
+            "w": "sonst",
+            "f": [
+              "sonst"
+            ]
+          },
+          {
+            "w": "können",
+            "f": [
+              "kann"
+            ]
+          },
+          {
+            "w": "arbeiten",
+            "f": [
+              "arbeiten"
+            ]
+          }
+        ]
+      },
+      "reason": "「濃的義式濃縮咖啡」語意疊在一起，明示 stark 指味道濃可保留原句的程度。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Fahrzeugklasse",
+      "path": "senses[0].examples[1]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Für den Familienurlaub wählen wir die Fahrzeugklasse der Siebensitzer.",
+        "zh": "全家去度假，我們選有七個座位的車款等級。",
+        "m": 1,
+        "form": [
+          "Fahrzeugklasse"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Familienurlaub",
+            "f": [
+              "Familienurlaub"
+            ]
+          },
+          {
+            "w": "wählen",
+            "f": [
+              "wählen"
+            ]
+          },
+          {
+            "w": "Siebensitzer",
+            "f": [
+              "Siebensitzer"
+            ]
+          }
+        ]
+      },
+      "reason": "座位屬於車輛，Fahrzeugklasse mit sieben Sitzen 把配備直接接在抽象的等級上。"
+    },
+    {
+      "word": "Feld",
+      "path": "senses[0].examples[1]",
+      "type": "content",
+      "severity": "medium",
+      "fix": {
+        "de": "Im Frühling blüht auf den Feldern überall gelber Raps.",
+        "zh": "春天田地裡到處都開著黃色的油菜花。",
+        "m": 1,
+        "form": [
+          "Feldern"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Frühling",
+            "f": [
+              "Frühling"
+            ]
+          },
+          {
+            "w": "blühen",
+            "f": [
+              "blüht"
+            ]
+          },
+          {
+            "w": "überall",
+            "f": [
+              "überall"
+            ]
+          },
+          {
+            "w": "gelb",
+            "f": [
+              "gelber"
+            ]
+          },
+          {
+            "w": "Raps",
+            "f": [
+              "Raps"
+            ]
+          }
+        ]
+      },
+      "reason": "德國常見的油菜花期在春季，改成較典型的季節情境。"
+    },
+    {
+      "word": "Feld",
+      "path": "senses[1].examples[1]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Bitte füllen Sie alle mit Stern markierten Felder aus.",
+        "zh": "請填寫所有標有星號的欄位。",
+        "m": 1,
+        "form": [
+          "Felder"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "ausfüllen",
+            "f": [
+              "füllen",
+              "aus"
+            ]
+          },
+          {
+            "w": "Stern",
+            "f": [
+              "Stern"
+            ]
+          },
+          {
+            "w": "markieren",
+            "f": [
+              "markierten"
+            ]
+          }
+        ]
+      },
+      "reason": "mit einem Stern 原可被理解為使用星號填欄，加入 markiert 明確指出要填的是已標記的欄位。"
+    },
+    {
+      "word": "Feld",
+      "path": "senses[1].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Ich kann das Formular nicht abschicken, weil das Feld für die Postleitzahl leer ist.",
+        "zh": "表單送不出去，因為郵遞區號的欄位還是空的。",
+        "m": 1,
+        "form": [
+          "Feld"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "können",
+            "f": [
+              "kann"
+            ]
+          },
+          {
+            "w": "Formular",
+            "f": [
+              "Formular"
+            ]
+          },
+          {
+            "w": "abschicken",
+            "f": [
+              "abschicken"
+            ]
+          },
+          {
+            "w": "Postleitzahl",
+            "f": [
+              "Postleitzahl"
+            ]
+          },
+          {
+            "w": "leer",
+            "f": [
+              "leer"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          }
+        ]
+      },
+      "reason": "funktioniert nicht 過於籠統，改句明示空欄造成的是無法送出表單。"
+    },
+    {
+      "word": "fest",
+      "path": "senses[0].examples[1]",
+      "type": "lemma_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Wir haben noch keinen festen Termin für die Hochzeit.",
+        "zh": "我們的婚禮還沒有固定的日期。",
+        "m": 2,
+        "form": [
+          "festen"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "haben",
+            "f": [
+              "haben"
+            ]
+          },
+          {
+            "w": "noch",
+            "f": [
+              "noch"
+            ]
+          },
+          {
+            "w": "Termin",
+            "f": [
+              "Termin"
+            ]
+          },
+          {
+            "w": "Hochzeit",
+            "f": [
+              "Hochzeit"
+            ]
+          }
+        ]
+      },
+      "reason": "haben 在句中是表示是否已有日期的主要動詞，應列入 lemmas。"
+    },
+    {
+      "word": "fest",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Wenn du flüssige Schokolade abkühlen lässt, wird sie nach kurzer Zeit wieder fest.",
+        "zh": "讓融化的巧克力冷卻，過一會兒就會重新凝固。",
+        "m": 4,
+        "form": [
+          "fest"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "flüssig",
+            "f": [
+              "flüssige"
+            ]
+          },
+          {
+            "w": "Schokolade",
+            "f": [
+              "Schokolade"
+            ]
+          },
+          {
+            "w": "abkühlen",
+            "f": [
+              "abkühlen"
+            ]
+          },
+          {
+            "w": "lassen",
+            "f": [
+              "lässt"
+            ]
+          },
+          {
+            "w": "werden",
+            "f": [
+              "wird"
+            ]
+          },
+          {
+            "w": "kurz",
+            "f": [
+              "kurzer"
+            ]
+          },
+          {
+            "w": "Zeit",
+            "f": [
+              "Zeit"
+            ]
+          },
+          {
+            "w": "wieder",
+            "f": [
+              "wieder"
+            ]
+          }
+        ]
+      },
+      "reason": "描述池水結冰通常用 gefrieren，改成巧克力凝固可自然示範固態的 fest。"
+    }
+  ]
+}
