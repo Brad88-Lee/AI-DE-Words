@@ -1,0 +1,548 @@
+{
+ "p_check_id": "9e412008f957b285",
+ "decisions": [
+  {
+   "word": "Sachtext",
+   "path": "senses[0].examples[2]",
+   "type": "content",
+   "action": "skip",
+   "reason": "A 的句子是說明文的標準定義，沒有錯，不必換掉"
+  },
+  {
+   "word": "Satzanfang",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "großer Buchstabe 是學校裡表示大寫字母的常用說法，A 的句子不會讀錯"
+  },
+  {
+   "word": "Satzanfang",
+   "path": "senses[0].examples[3]",
+   "type": "content",
+   "action": "skip",
+   "reason": "A 的說法對 A2 學習者是正確的簡化；B 的修句加了 konjugiert、Hauptsatz 等術語，違反 4-3-5"
+  },
+  {
+   "word": "Satzende",
+   "path": "senses[0].examples[1]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意 B：原句的 immer 把通常的子句語序說成無例外規則。"
+  },
+  {
+   "word": "Satzende",
+   "path": "senses[0].examples[2]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意 B：原句把句尾上揚概括到所有問句，而一般的是非問句才常見這種語調。"
+  },
+  {
+   "word": "Satzende",
+   "path": "senses[0].examples[3]",
+   "type": "content",
+   "action": "skip",
+   "reason": "A 是老師提醒要寫句號的指示，不是在主張所有句尾都是句號，沒有錯"
+  },
+  {
+   "word": "Schafskäse",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意 B：原譯讓「在市場」直接修飾「帶回來」，不清楚市場是起司的來源。"
+  },
+  {
+   "word": "Schauer",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "kommen 與 Schauer、Wind 搭配都自然，A 沒有錯，只是寫法偏好"
+  },
+  {
+   "word": "Schauspielhaus",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意 B：im Schauspielhaus 表示首演的地點，原譯「劇院首演」容易讓人以為是劇院開幕的首場演出。"
+  },
+  {
+   "word": "Scheibe",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意 B：Scheibe 單獨出現有片狀物等多種解讀，加上形狀線索可看出是拿來拋接的圓盤。"
+  },
+  {
+   "word": "Schein",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意 B：die Prüfung 缺少前文來指明是哪一種考試。"
+  },
+  {
+   "word": "Schifffahrt",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意 B：「航運上重要的城市」以「上」直接接「航運」不自然。"
+  },
+  {
+   "word": "schließlich",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意 B：Bruder 沒有交代年齡，原譯擅自指成弟弟。"
+  },
+  {
+   "word": "Schlittenfahrt",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意 B：「雪林」讓人不容易讀出原文說的是覆著雪的森林。"
+  },
+  {
+   "word": "schmal",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意 B：schmale Schultern 說的是肩膀的寬度，「瘦削」容易讓人讀成指他的胖瘦。"
+  },
+  {
+   "word": "Schreibtisch",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的中文漏掉了 im Büro（辦公室）這個場所；A 的中文雖有些重複但忠實可讀，保留 A"
+  },
+  {
+   "word": "Schreiner",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意 B：Küchen einbauen 指安裝廚房的配置或設備，中文的「安裝廚房」容易讀成把一間房裝進去。"
+  },
+  {
+   "word": "Schuhsohle",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意 B：bis Freitag 的期限包含星期五，原譯「星期五前」可能讓人理解成週四以前。"
+  },
+  {
+   "word": "Schulbuch-Verlag",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意 B：Oberstufe 在這個學校階段的語境指高中階段，不能泛指任一學段的高年級。"
+  },
+  {
+   "word": "Schulsystem",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意 B：「被認為是最好的之一」在中文缺少「之一」所指的類別，改成自然的排名描述。"
+  },
+  {
+   "word": "Schultyp",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意 B：「哪種學校類型」把種類和類型疊在一起。"
+  },
+  {
+   "word": "Schultyp",
+   "path": "senses[0].examples[2]",
+   "type": "content",
+   "action": "skip",
+   "reason": "四年級後選擇學校類型是德國多數邦的實際情況，A 沒有錯；B 的修句只是換寫法"
+  },
+  {
+   "word": "Segelschiff",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意 B：diese Strecke 沒有前文可指，而且 länger 未交代是和什麼交通方式相比。"
+  },
+  {
+   "word": "sehenswert",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意 B：dieser Schauspielerin 沒有前文可指，改用影片題材交代是哪部電影。"
+  },
+  {
+   "word": "seitdem",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "seitdem 本身就是承前的副詞，A 的句子自然；B 的修句漏掉 nur noch、中文多了「改」，句型也和第 3 句重複"
+  },
+  {
+   "word": "seitdem",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意 B：原文只說 Unfall，沒有說是車禍。"
+  },
+  {
+   "word": "seitdem",
+   "path": "senses[1].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意 B：「自從他跑步以來」沒有說出開始這項習慣的時間起點，也容易讀成單次跑步之後。"
+  },
+  {
+   "word": "Sekunde",
+   "path": "senses[0].examples[3]",
+   "type": "content",
+   "action": "skip",
+   "reason": "A 是一般的操作指示，自然正確，不必改成說話者的手機"
+  },
+  {
+   "word": "Semesterferien",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "問題成立（寒暑假讀成兩個假期），但 B 為此在德文加了 im Sommer；改用 extra 只改中文"
+  },
+  {
+   "word": "Semesterferien",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意 B：原文沒有說寒暑兩個假期都打工，只說在大學放假的期間打工。"
+  },
+  {
+   "word": "Semesterferien",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意 B：langen Semesterferien 指某一次較長的假期，原譯的「寒暑假」把寒假和暑假一併帶入。"
+  },
+  {
+   "word": "Semesterferien",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意 B：原句只交代利用學期間的假期旅行，未同時提到寒假和暑假。"
+  },
+  {
+   "word": "Sender",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意 B：原句用 ein hoher Sender für das Radio 描述高度，容易把發射設備和支撐設備的高塔混為一談。"
+  },
+  {
+   "word": "Serie",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意 B：「看了新影集的三集」把計量的位置放在名詞之後，在口語中不順。"
+  },
+  {
+   "word": "Serie",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "A 的中文看得懂；B 的修句把 Serie 譯成「一整套書」，看不出「系列」的意思"
+  },
+  {
+   "word": "Sicherheitsschloss",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意 B：Einbruch 表示有人破門或闖入，不保證有東西被偷。"
+  },
+  {
+   "word": "Sicherheitsschloss",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意 B：bis Freitag 的期限包含星期五，「星期五以前」在中文可能排除當天。"
+  },
+  {
+   "word": "sichern",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意 B：單說 die Datei sichern 也可能是儲存檔案，加上 zusätzlich 才有額外保留一份的線索。"
+  },
+  {
+   "word": "sodass",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意 B：leise 指音量小，這裡造成的是聽不清楚，原譯「聽不懂」容易讓人以為是語言理解問題。"
+  },
+  {
+   "word": "Sommertyp",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的中文漏掉 typischer（典型）；改用 extra 保留"
+  },
+  {
+   "word": "sozial",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意 B：mit wenig Geld 說的是手上能用的錢少，原文未限定是收入少。"
+  },
+  {
+   "word": "sperren",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意 B：Unfall 沒有指明事故類型，原譯擅自補了車禍。"
+  },
+  {
+   "word": "sperren",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意 B：原句的 Diebstahl 沒交代什麼東西被偷，例句單獨呈現時看不出與銀行帳戶的關係。"
+  },
+  {
+   "word": "Spielanweisung",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意 B：Kartenspiel 在此指有玩法說明的紙牌遊戲，原譯「這副紙牌」只指牌具本身。"
+  },
+  {
+   "word": "Spielfilm",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意 B：原句把書當成 drehen 的受詞，改寫後清楚表示它成了劇情片的素材。"
+  },
+  {
+   "word": "Spirituose",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "A 的德文問法自然正確；B 的中文多了德文沒有的「帶回」"
+  },
+  {
+   "word": "Sportart",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意 B：「遠遠是最受歡迎」把表示差距的副詞放在判斷詞「是」前面，中文搭配不通。"
+  },
+  {
+   "word": "Sportart",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意 B：Olympische Spiele 在此是奧運會的專名，不應拆成兩筆實詞標註。"
+  },
+  {
+   "word": "Sportprofil",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意 B：Oberstufe 指高中階段，原譯「高年級」也可能指國小或其他學段的高年級。"
+  },
+  {
+   "word": "Sporttyp",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意 B：「是個十足運動型的人」少了能讓「十足」自然修飾的表達。"
+  },
+  {
+   "word": "Sprachlerngeschichte",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意 B：原句的 sie 指學習歷程本身，應交代掛起來的是寫了歷程的紙。"
+  },
+  {
+   "word": "Sprachpraxis",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意 B：「缺乏語言的實際運用」把行動本身當成所缺少的東西，這裡指的是欠缺實際練習的經驗。"
+  },
+  {
+   "word": "Stadtbesichtigung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意 B：「講了很多關於這些橋的歷史」的量詞位置不自然，也容易看不出「很多」修飾的是講述的內容。"
+  },
+  {
+   "word": "Stadtspaziergang",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意 B：「做市區散步」是生硬的動詞搭配，直接用「散步」即可。"
+  },
+  {
+   "word": "Stadtspaziergang",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意 B：「有很多站點的市區散步」把散步路線寫成有車站的交通路線，原句的 Stationen 指沿途的停留處。"
+  },
+  {
+   "word": "Start",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意 B：例句單獨呈現時，der Start 沒有指明開始做什麼。"
+  },
+  {
+   "word": "Start",
+   "path": "senses[0].examples[3]",
+   "type": "content",
+   "action": "skip",
+   "reason": "在德國入學時一年級新生都拿入學糖果袋是普遍習俗，A 沒有錯"
+  },
+  {
+   "word": "Statement",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "ein Statement setzen 用洋裝表態是常見說法，A 沒有錯；B 改成反皮草議題不必要"
+  },
+  {
+   "word": "Stau",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意 B：「在慕尼黑前面」照搬 vor 的位置用法，中文應表達還沒抵達慕尼黑。"
+  },
+  {
+   "word": "Stau",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意 B：原文只說 Unfall，沒有指明是車禍。"
+  },
+  {
+   "word": "stehlen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意 B：「小偷偷了」讓名詞和動詞的同字相連，原句可直接透過動作交代是偷竊者。"
+  },
+  {
+   "word": "stehlen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意 B：「闖空門的小偷偷走」的名詞與動詞緊接容易讀錯，可拆成先闖入再偷竊兩個動作。"
+  },
+  {
+   "word": "Stellung",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意 B：原句的 dieser Stellung 沒有線索可辨認是哪種姿勢。"
+  }
+ ],
+ "extra": [
+  {
+   "word": "Semesterferien",
+   "path": "senses[0].examples[0]",
+   "value": {
+    "de": "Die Semesterferien sind fast vorbei.",
+    "zh": "大學的假期快結束了。",
+    "m": 1,
+    "form": [
+     "Semesterferien"
+    ],
+    "len": "短",
+    "lemmas": [
+     {
+      "w": "sein",
+      "f": [
+       "sind"
+      ]
+     },
+     {
+      "w": "fast",
+      "f": [
+       "fast"
+      ]
+     },
+     {
+      "w": "vorbei",
+      "f": [
+       "vorbei"
+      ]
+     }
+    ]
+   },
+   "reason": "這句指眼前的一次假期，「寒暑假」會讀成兩個假期；只改中文"
+  },
+  {
+   "word": "Sommertyp",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Mein Bruder ist ein typischer Sommertyp und wird im Winter immer schlecht gelaunt.",
+    "zh": "我哥哥是個典型的夏天派，一到冬天心情總會變差。",
+    "m": 2,
+    "form": [
+     "Sommertyp"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Bruder",
+      "f": [
+       "Bruder"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "ist"
+      ]
+     },
+     {
+      "w": "typisch",
+      "f": [
+       "typischer"
+      ]
+     },
+     {
+      "w": "werden",
+      "f": [
+       "wird"
+      ]
+     },
+     {
+      "w": "Winter",
+      "f": [
+       "Winter"
+      ]
+     },
+     {
+      "w": "immer",
+      "f": [
+       "immer"
+      ]
+     },
+     {
+      "w": "schlecht",
+      "f": [
+       "schlecht"
+      ]
+     },
+     {
+      "w": "gelaunt",
+      "f": [
+       "gelaunt"
+      ]
+     }
+    ]
+   },
+   "reason": "「典型喜愛夏天的人」不順；改成「典型的夏天派」並保留 typischer"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": []
+}
