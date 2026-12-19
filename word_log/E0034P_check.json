@@ -1,0 +1,582 @@
+{
+ "tool": "de_example_issue",
+ "cmd": "p",
+ "version": 1,
+ "round": "E0034",
+ "batch": "formal-B1",
+ "ok": true,
+ "fail_class": null,
+ "p_check_id": "a923648f773131ad",
+ "a_attempt": 1,
+ "inputs": {
+  "a_sha256": "5476eb38033cbcd9a0f7ed01162d6e9023f1e3dce2347375b144ab7a6033c40f",
+  "b_sha256": "99b7ac2ca80ec9a7aab7cf6bc3091c996ac8e5ee4c31ab6c7ef765955c9cc95b",
+  "report_a_sha256": "d0df70eef5076246ad304d767551af1845593ac8fd851fa904faa4269eb0a94f",
+  "round_sha256": "efd6d44efc3377db5c7b6f61957e00a10c03a7ff87732d91f2f11d3635c0eaec",
+  "rules_version": 1,
+  "norm_version": 1,
+  "accepted": [
+   [
+    "E0001F.json",
+    "b88b9cbbf17ce095f2d587cfe1828225bed34d918f6b16bf5d105f57e7a079bc"
+   ],
+   [
+    "E0002F.json",
+    "56468499c552fdd82e9d42b5e6bf92001e2e46dabd260fdeceae0198ec15253b"
+   ],
+   [
+    "E0003F.json",
+    "fb0a845b97f1e8d270f1e237f8ca757a4772ba7500367a3d1accb9b03aa0a0a8"
+   ],
+   [
+    "E0004F.json",
+    "c42a16030092379aa0569034c7df121d4882bfce7cb35ee25ca51b7558d85881"
+   ],
+   [
+    "E0005F.json",
+    "833bca0eaf60fbee14cfaafb56ee96809ab8852ca441a6973921d6a3c630aa0a"
+   ],
+   [
+    "E0006F.json",
+    "9e544b23989ed2080d216be1fc16a814f560da3f1de5ef310cfe352a5ec58f97"
+   ],
+   [
+    "E0007F.json",
+    "a1d11e0df329bc88ae301dbc40be06ab476d48744fdc7eb33f270b8ef31ba4d4"
+   ],
+   [
+    "E0008F.json",
+    "a4b04811d69ac5d472aab889a1110c72c253d1d36b0a69196f1333384756952e"
+   ],
+   [
+    "E0009F.json",
+    "e97ae7c1b08f593f3ed2bc10cec3be7d6ce08c4d86e9a5afce761fd13886759d"
+   ],
+   [
+    "E0010F.json",
+    "1fbb1ef5e27247718f3740e5d3f103adf025710e0d7b2f41b8a446b866cc13a0"
+   ],
+   [
+    "E0011F.json",
+    "c0ab44ba178009aca8ed1b80c10fa0a02405d091d0006ddd089f43cb40033c54"
+   ],
+   [
+    "E0012F.json",
+    "c58aca70c25ba655a7bf4a3be2f11687d97fc3b50c658357e3372200b404d427"
+   ],
+   [
+    "E0013F.json",
+    "0d15895293e69d333c8d3a0623f737d6a4f2057c3a8376c22e03d7d6e0bd20a2"
+   ],
+   [
+    "E0014F.json",
+    "e1e2660d3dd7d3f7474150e7438c5a651660bf1b9d6bd988c6fe5f3dcf2fc1d8"
+   ],
+   [
+    "E0015F.json",
+    "b1d30a342b821e7d31b1cb9bc55b4598a74ca33f9947f7336d93219d1d830598"
+   ],
+   [
+    "E0016F.json",
+    "7ec331fece535baafc162e41eb9a904e8f470890c0899d858db7a63e8a840142"
+   ],
+   [
+    "E0017F.json",
+    "746fa7d7cba8fa2018a25ef94376b69c0624767b047e7aeea653939207f0b046"
+   ],
+   [
+    "E0018F.json",
+    "af05d6b536ae584944e9f2dc6592e88446556c456f1de605ddb6bec33e952f7e"
+   ],
+   [
+    "E0019F.json",
+    "665edb86adb1eebab91cc22753e2a00410857b93c6c650a574e0da04e93d53ea"
+   ],
+   [
+    "E0020F.json",
+    "306a1d936f8cfb13e3873ce70281d0e50f87838ffb6c794276e12e78e779658a"
+   ],
+   [
+    "E0021F.json",
+    "0a8dd7c08b51d79fd1d630cde769adc272e3683e5822b63dc4ea1b8008e5167b"
+   ],
+   [
+    "E0022F.json",
+    "169562adedc133091cb8085bfc07ea594a392a5b7244b2b0704ae402cfd555be"
+   ],
+   [
+    "E0023F.json",
+    "81882811b988255f439e780eb711c8b8f081727681cc4f801b8432cfe0cbbf9e"
+   ],
+   [
+    "E0024F.json",
+    "d118f4cc9cade35861a7455b2baf2d3028fe07b1ca24bb14e85767c4cc6dfac0"
+   ],
+   [
+    "E0025F.json",
+    "292f670646c6643390f5a7b5e5257754eb078fb142835592092fee486a3c88d4"
+   ],
+   [
+    "E0026F.json",
+    "af8c86a8d8889992d6963aefce0ba72a542133b778c4ad769a673c7141fd9f84"
+   ],
+   [
+    "E0027F.json",
+    "fde1d569cd02d3198a4cb8243fb2a67e64c3ff452bbde44347c6390f0dae4cf4"
+   ],
+   [
+    "E0028F.json",
+    "f27e050cc20d620eccf9d6782a9f93347dd0cb10d606bed309dd29f4050641ae"
+   ],
+   [
+    "E0029F.json",
+    "bdd74b43f1ddd7d6ca00fdfed8b2f6e36bbd3e3dad01d167a7232e96a1001fb9"
+   ],
+   [
+    "E0030F.json",
+    "7564bb8446847356a7cf1d09b1d9b245f587c2c183a52a38e6753b235198d293"
+   ],
+   [
+    "E0031F.json",
+    "34583dccde1a37170b23fd27d74af8ae30dd48bd1cd3eea583e15d61393bc325"
+   ],
+   [
+    "E0032F.json",
+    "e5bc21cfa277fbdb26c919f9de578c089077775bc169fe7957a150828f11d7cc"
+   ],
+   [
+    "E0033F.json",
+    "105c67cdc192ec90de458160d54eb133d15c538739b06b9e84c346bb9143ed17"
+   ],
+   [
+    "E9001F.json",
+    "727c2fd00dc7b089bdfea3952a2464cae7cd375fcaa176edb29768138df8e0a8"
+   ],
+   [
+    "E9002F.json",
+    "7136c34a839b4fdde891b3799f1a32c948ebdc56fb064d132bf313a600a9af16"
+   ],
+   [
+    "E9003F.json",
+    "489a0eaff4642210dfab55bdb439ead709f1064b5e6a9978a6273d90b94ab488"
+   ]
+  ]
+ },
+ "issues": [
+  {
+   "n": 0,
+   "word": "dicht",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "severity": "high",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 1,
+   "word": "dicht",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 2,
+   "word": "dienen",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 3,
+   "word": "Diplom",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "high",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 4,
+   "word": "Doppel-",
+   "path": "senses[0].examples[1]",
+   "type": "content",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 5,
+   "word": "drin",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 6,
+   "word": "Droge",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "high",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 7,
+   "word": "Droge",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "high",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 8,
+   "word": "eben",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 9,
+   "word": "ebenso",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 10,
+   "word": "eher",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 11,
+   "word": "eher",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 12,
+   "word": "eilen",
+   "path": "senses[0].examples[2]",
+   "type": "de_grammar",
+   "severity": "high",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 13,
+   "word": "eindeutig",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 14,
+   "word": "eindeutig",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 15,
+   "word": "einerseits",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 16,
+   "word": "Einfahrt",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 17,
+   "word": "Einfall",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 18,
+   "word": "einführen",
+   "path": "senses[1].examples[2]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 19,
+   "word": "Einführung",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 20,
+   "word": "Einführung",
+   "path": "senses[1].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 21,
+   "word": "einnehmen",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 22,
+   "word": "einsetzen",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 23,
+   "word": "einsetzen",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 24,
+   "word": "einstellen",
+   "path": "senses[1].examples[2]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 25,
+   "word": "eintreten",
+   "path": "senses[1].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 26,
+   "word": "eintreten",
+   "path": "senses[3].examples[2]",
+   "type": "content",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 27,
+   "word": "Einwohner",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 28,
+   "word": "einzahlen",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 29,
+   "word": "entfernen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 30,
+   "word": "Entfernung",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 31,
+   "word": "enthalten",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 32,
+   "word": "Entlassung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 33,
+   "word": "entschlossen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 34,
+   "word": "entstehen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 35,
+   "word": "entweder … oder",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 36,
+   "word": "erfahren",
+   "path": "senses[1].examples[1]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 37,
+   "word": "Erhöhung",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 38,
+   "word": "erleichtern",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 39,
+   "word": "ernsthaft",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 40,
+   "word": "Ernte",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 41,
+   "word": "Ersatz",
+   "path": "senses[0].examples[3]",
+   "type": "content",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  }
+ ],
+ "issue_counts": {
+  "applied": 42,
+  "conflict": 0,
+  "invalid": 0,
+  "uncertain": 0,
+  "noop": 0
+ },
+ "severity": {
+  "high": 5,
+  "medium": 34,
+  "low": 3,
+  "uncertain": 0
+ },
+ "types": {
+  "de_grammar": 1,
+  "de_unnatural": 17,
+  "zh_wrong": 21,
+  "sense_mismatch": 0,
+  "m_wrong": 0,
+  "form_wrong": 0,
+  "lemma_wrong": 0,
+  "too_hard": 0,
+  "content": 3,
+  "other": 0
+ },
+ "sentences_proposed": 42,
+ "sentences_changed_p": 42,
+ "errors": [],
+ "warns": [],
+ "d_counts": {
+  "ERROR": 0,
+  "WARN": 0,
+  "INFO": 0,
+  "respond": 0
+ },
+ "checked_sentences": 516,
+ "signature": "none"
+}

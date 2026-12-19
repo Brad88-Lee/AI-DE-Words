@@ -1,0 +1,4605 @@
+{
+  "round": "E0034",
+  "a_sha256": "5476eb38033cbcd9a0f7ed01162d6e9023f1e3dce2347375b144ab7a6033c40f",
+  "checked": 516,
+  "reviewed": [
+    [
+      "Detail",
+      0,
+      0
+    ],
+    [
+      "Detail",
+      0,
+      1
+    ],
+    [
+      "Detail",
+      0,
+      2
+    ],
+    [
+      "Detail",
+      0,
+      3
+    ],
+    [
+      "Dialekt",
+      0,
+      0
+    ],
+    [
+      "Dialekt",
+      0,
+      1
+    ],
+    [
+      "Dialekt",
+      0,
+      2
+    ],
+    [
+      "Dialekt",
+      0,
+      3
+    ],
+    [
+      "dicht",
+      0,
+      0
+    ],
+    [
+      "dicht",
+      0,
+      1
+    ],
+    [
+      "dicht",
+      0,
+      2
+    ],
+    [
+      "dicht",
+      0,
+      3
+    ],
+    [
+      "Dieb",
+      0,
+      0
+    ],
+    [
+      "Dieb",
+      0,
+      1
+    ],
+    [
+      "Dieb",
+      0,
+      2
+    ],
+    [
+      "Dieb",
+      0,
+      3
+    ],
+    [
+      "dienen",
+      0,
+      0
+    ],
+    [
+      "dienen",
+      0,
+      1
+    ],
+    [
+      "dienen",
+      0,
+      2
+    ],
+    [
+      "dienen",
+      0,
+      3
+    ],
+    [
+      "dienen",
+      1,
+      0
+    ],
+    [
+      "dienen",
+      1,
+      1
+    ],
+    [
+      "dienen",
+      1,
+      2
+    ],
+    [
+      "dienen",
+      1,
+      3
+    ],
+    [
+      "Dienst",
+      0,
+      0
+    ],
+    [
+      "Dienst",
+      0,
+      1
+    ],
+    [
+      "Dienst",
+      0,
+      2
+    ],
+    [
+      "Dienst",
+      0,
+      3
+    ],
+    [
+      "diesmal",
+      0,
+      0
+    ],
+    [
+      "diesmal",
+      0,
+      1
+    ],
+    [
+      "diesmal",
+      0,
+      2
+    ],
+    [
+      "diesmal",
+      0,
+      3
+    ],
+    [
+      "Diplom",
+      0,
+      0
+    ],
+    [
+      "Diplom",
+      0,
+      1
+    ],
+    [
+      "Diplom",
+      0,
+      2
+    ],
+    [
+      "Diplom",
+      0,
+      3
+    ],
+    [
+      "Direktor",
+      0,
+      0
+    ],
+    [
+      "Direktor",
+      0,
+      1
+    ],
+    [
+      "Direktor",
+      0,
+      2
+    ],
+    [
+      "Direktor",
+      0,
+      3
+    ],
+    [
+      "Diskussion",
+      0,
+      0
+    ],
+    [
+      "Diskussion",
+      0,
+      1
+    ],
+    [
+      "Diskussion",
+      0,
+      2
+    ],
+    [
+      "Diskussion",
+      0,
+      3
+    ],
+    [
+      "Distanz",
+      0,
+      0
+    ],
+    [
+      "Distanz",
+      0,
+      1
+    ],
+    [
+      "Distanz",
+      0,
+      2
+    ],
+    [
+      "Distanz",
+      0,
+      3
+    ],
+    [
+      "Donner",
+      0,
+      0
+    ],
+    [
+      "Donner",
+      0,
+      1
+    ],
+    [
+      "Donner",
+      0,
+      2
+    ],
+    [
+      "Donner",
+      0,
+      3
+    ],
+    [
+      "Doppel-",
+      0,
+      0
+    ],
+    [
+      "Doppel-",
+      0,
+      1
+    ],
+    [
+      "Doppel-",
+      0,
+      2
+    ],
+    [
+      "Doppel-",
+      0,
+      3
+    ],
+    [
+      "drin",
+      0,
+      0
+    ],
+    [
+      "drin",
+      0,
+      1
+    ],
+    [
+      "drin",
+      0,
+      2
+    ],
+    [
+      "drin",
+      0,
+      3
+    ],
+    [
+      "Droge",
+      0,
+      0
+    ],
+    [
+      "Droge",
+      0,
+      1
+    ],
+    [
+      "Droge",
+      0,
+      2
+    ],
+    [
+      "Droge",
+      0,
+      3
+    ],
+    [
+      "Drogerie",
+      0,
+      0
+    ],
+    [
+      "Drogerie",
+      0,
+      1
+    ],
+    [
+      "Drogerie",
+      0,
+      2
+    ],
+    [
+      "Drogerie",
+      0,
+      3
+    ],
+    [
+      "Druck",
+      0,
+      0
+    ],
+    [
+      "Druck",
+      0,
+      1
+    ],
+    [
+      "Druck",
+      0,
+      2
+    ],
+    [
+      "Druck",
+      0,
+      3
+    ],
+    [
+      "Druck",
+      1,
+      0
+    ],
+    [
+      "Druck",
+      1,
+      1
+    ],
+    [
+      "Druck",
+      1,
+      2
+    ],
+    [
+      "Druck",
+      1,
+      3
+    ],
+    [
+      "durcheinander",
+      0,
+      0
+    ],
+    [
+      "durcheinander",
+      0,
+      1
+    ],
+    [
+      "durcheinander",
+      0,
+      2
+    ],
+    [
+      "durcheinander",
+      0,
+      3
+    ],
+    [
+      "Durchschnitt",
+      0,
+      0
+    ],
+    [
+      "Durchschnitt",
+      0,
+      1
+    ],
+    [
+      "Durchschnitt",
+      0,
+      2
+    ],
+    [
+      "Durchschnitt",
+      0,
+      3
+    ],
+    [
+      "durstig",
+      0,
+      0
+    ],
+    [
+      "durstig",
+      0,
+      1
+    ],
+    [
+      "durstig",
+      0,
+      2
+    ],
+    [
+      "durstig",
+      0,
+      3
+    ],
+    [
+      "duzen",
+      0,
+      0
+    ],
+    [
+      "duzen",
+      0,
+      1
+    ],
+    [
+      "duzen",
+      0,
+      2
+    ],
+    [
+      "duzen",
+      0,
+      3
+    ],
+    [
+      "eben",
+      0,
+      0
+    ],
+    [
+      "eben",
+      0,
+      1
+    ],
+    [
+      "eben",
+      0,
+      2
+    ],
+    [
+      "eben",
+      0,
+      3
+    ],
+    [
+      "eben",
+      1,
+      0
+    ],
+    [
+      "eben",
+      1,
+      1
+    ],
+    [
+      "eben",
+      1,
+      2
+    ],
+    [
+      "eben",
+      1,
+      3
+    ],
+    [
+      "eben",
+      2,
+      0
+    ],
+    [
+      "eben",
+      2,
+      1
+    ],
+    [
+      "eben",
+      2,
+      2
+    ],
+    [
+      "eben",
+      2,
+      3
+    ],
+    [
+      "ebenso",
+      0,
+      0
+    ],
+    [
+      "ebenso",
+      0,
+      1
+    ],
+    [
+      "ebenso",
+      0,
+      2
+    ],
+    [
+      "ebenso",
+      0,
+      3
+    ],
+    [
+      "Ehe",
+      0,
+      0
+    ],
+    [
+      "Ehe",
+      0,
+      1
+    ],
+    [
+      "Ehe",
+      0,
+      2
+    ],
+    [
+      "Ehe",
+      0,
+      3
+    ],
+    [
+      "Ehepaar",
+      0,
+      0
+    ],
+    [
+      "Ehepaar",
+      0,
+      1
+    ],
+    [
+      "Ehepaar",
+      0,
+      2
+    ],
+    [
+      "Ehepaar",
+      0,
+      3
+    ],
+    [
+      "eher",
+      0,
+      0
+    ],
+    [
+      "eher",
+      0,
+      1
+    ],
+    [
+      "eher",
+      0,
+      2
+    ],
+    [
+      "eher",
+      0,
+      3
+    ],
+    [
+      "eignen",
+      0,
+      0
+    ],
+    [
+      "eignen",
+      0,
+      1
+    ],
+    [
+      "eignen",
+      0,
+      2
+    ],
+    [
+      "eignen",
+      0,
+      3
+    ],
+    [
+      "eilen",
+      0,
+      0
+    ],
+    [
+      "eilen",
+      0,
+      1
+    ],
+    [
+      "eilen",
+      0,
+      2
+    ],
+    [
+      "eilen",
+      0,
+      3
+    ],
+    [
+      "eilen",
+      1,
+      0
+    ],
+    [
+      "eilen",
+      1,
+      1
+    ],
+    [
+      "eilen",
+      1,
+      2
+    ],
+    [
+      "eilen",
+      1,
+      3
+    ],
+    [
+      "Einbahnstraße",
+      0,
+      0
+    ],
+    [
+      "Einbahnstraße",
+      0,
+      1
+    ],
+    [
+      "Einbahnstraße",
+      0,
+      2
+    ],
+    [
+      "Einbahnstraße",
+      0,
+      3
+    ],
+    [
+      "eindeutig",
+      0,
+      0
+    ],
+    [
+      "eindeutig",
+      0,
+      1
+    ],
+    [
+      "eindeutig",
+      0,
+      2
+    ],
+    [
+      "eindeutig",
+      0,
+      3
+    ],
+    [
+      "Eindruck",
+      0,
+      0
+    ],
+    [
+      "Eindruck",
+      0,
+      1
+    ],
+    [
+      "Eindruck",
+      0,
+      2
+    ],
+    [
+      "Eindruck",
+      0,
+      3
+    ],
+    [
+      "einerseits",
+      0,
+      0
+    ],
+    [
+      "einerseits",
+      0,
+      1
+    ],
+    [
+      "einerseits",
+      0,
+      2
+    ],
+    [
+      "einerseits",
+      0,
+      3
+    ],
+    [
+      "Einfahrt",
+      0,
+      0
+    ],
+    [
+      "Einfahrt",
+      0,
+      1
+    ],
+    [
+      "Einfahrt",
+      0,
+      2
+    ],
+    [
+      "Einfahrt",
+      0,
+      3
+    ],
+    [
+      "Einfall",
+      0,
+      0
+    ],
+    [
+      "Einfall",
+      0,
+      1
+    ],
+    [
+      "Einfall",
+      0,
+      2
+    ],
+    [
+      "Einfall",
+      0,
+      3
+    ],
+    [
+      "einfallen",
+      0,
+      0
+    ],
+    [
+      "einfallen",
+      0,
+      1
+    ],
+    [
+      "einfallen",
+      0,
+      2
+    ],
+    [
+      "einfallen",
+      0,
+      3
+    ],
+    [
+      "Einfluss",
+      0,
+      0
+    ],
+    [
+      "Einfluss",
+      0,
+      1
+    ],
+    [
+      "Einfluss",
+      0,
+      2
+    ],
+    [
+      "Einfluss",
+      0,
+      3
+    ],
+    [
+      "einfügen",
+      0,
+      0
+    ],
+    [
+      "einfügen",
+      0,
+      1
+    ],
+    [
+      "einfügen",
+      0,
+      2
+    ],
+    [
+      "einfügen",
+      0,
+      3
+    ],
+    [
+      "einführen",
+      0,
+      0
+    ],
+    [
+      "einführen",
+      0,
+      1
+    ],
+    [
+      "einführen",
+      0,
+      2
+    ],
+    [
+      "einführen",
+      0,
+      3
+    ],
+    [
+      "einführen",
+      1,
+      0
+    ],
+    [
+      "einführen",
+      1,
+      1
+    ],
+    [
+      "einführen",
+      1,
+      2
+    ],
+    [
+      "einführen",
+      1,
+      3
+    ],
+    [
+      "Einführung",
+      0,
+      0
+    ],
+    [
+      "Einführung",
+      0,
+      1
+    ],
+    [
+      "Einführung",
+      0,
+      2
+    ],
+    [
+      "Einführung",
+      0,
+      3
+    ],
+    [
+      "Einführung",
+      1,
+      0
+    ],
+    [
+      "Einführung",
+      1,
+      1
+    ],
+    [
+      "Einführung",
+      1,
+      2
+    ],
+    [
+      "Einführung",
+      1,
+      3
+    ],
+    [
+      "einheitlich",
+      0,
+      0
+    ],
+    [
+      "einheitlich",
+      0,
+      1
+    ],
+    [
+      "einheitlich",
+      0,
+      2
+    ],
+    [
+      "einheitlich",
+      0,
+      3
+    ],
+    [
+      "Einnahme",
+      0,
+      0
+    ],
+    [
+      "Einnahme",
+      0,
+      1
+    ],
+    [
+      "Einnahme",
+      0,
+      2
+    ],
+    [
+      "Einnahme",
+      0,
+      3
+    ],
+    [
+      "Einnahme",
+      1,
+      0
+    ],
+    [
+      "Einnahme",
+      1,
+      1
+    ],
+    [
+      "Einnahme",
+      1,
+      2
+    ],
+    [
+      "Einnahme",
+      1,
+      3
+    ],
+    [
+      "einnehmen",
+      0,
+      0
+    ],
+    [
+      "einnehmen",
+      0,
+      1
+    ],
+    [
+      "einnehmen",
+      0,
+      2
+    ],
+    [
+      "einnehmen",
+      0,
+      3
+    ],
+    [
+      "einnehmen",
+      1,
+      0
+    ],
+    [
+      "einnehmen",
+      1,
+      1
+    ],
+    [
+      "einnehmen",
+      1,
+      2
+    ],
+    [
+      "einnehmen",
+      1,
+      3
+    ],
+    [
+      "einnehmen",
+      2,
+      0
+    ],
+    [
+      "einnehmen",
+      2,
+      1
+    ],
+    [
+      "einnehmen",
+      2,
+      2
+    ],
+    [
+      "einnehmen",
+      2,
+      3
+    ],
+    [
+      "einschalten",
+      0,
+      0
+    ],
+    [
+      "einschalten",
+      0,
+      1
+    ],
+    [
+      "einschalten",
+      0,
+      2
+    ],
+    [
+      "einschalten",
+      0,
+      3
+    ],
+    [
+      "einschalten",
+      1,
+      0
+    ],
+    [
+      "einschalten",
+      1,
+      1
+    ],
+    [
+      "einschalten",
+      1,
+      2
+    ],
+    [
+      "einschalten",
+      1,
+      3
+    ],
+    [
+      "einschalten",
+      2,
+      0
+    ],
+    [
+      "einschalten",
+      2,
+      1
+    ],
+    [
+      "einschalten",
+      2,
+      2
+    ],
+    [
+      "einschalten",
+      2,
+      3
+    ],
+    [
+      "einschließlich",
+      0,
+      0
+    ],
+    [
+      "einschließlich",
+      0,
+      1
+    ],
+    [
+      "einschließlich",
+      0,
+      2
+    ],
+    [
+      "einschließlich",
+      0,
+      3
+    ],
+    [
+      "Einschreiben",
+      0,
+      0
+    ],
+    [
+      "Einschreiben",
+      0,
+      1
+    ],
+    [
+      "Einschreiben",
+      0,
+      2
+    ],
+    [
+      "Einschreiben",
+      0,
+      3
+    ],
+    [
+      "einsetzen",
+      0,
+      0
+    ],
+    [
+      "einsetzen",
+      0,
+      1
+    ],
+    [
+      "einsetzen",
+      0,
+      2
+    ],
+    [
+      "einsetzen",
+      0,
+      3
+    ],
+    [
+      "einsetzen",
+      1,
+      0
+    ],
+    [
+      "einsetzen",
+      1,
+      1
+    ],
+    [
+      "einsetzen",
+      1,
+      2
+    ],
+    [
+      "einsetzen",
+      1,
+      3
+    ],
+    [
+      "einstellen",
+      0,
+      0
+    ],
+    [
+      "einstellen",
+      0,
+      1
+    ],
+    [
+      "einstellen",
+      0,
+      2
+    ],
+    [
+      "einstellen",
+      0,
+      3
+    ],
+    [
+      "einstellen",
+      1,
+      0
+    ],
+    [
+      "einstellen",
+      1,
+      1
+    ],
+    [
+      "einstellen",
+      1,
+      2
+    ],
+    [
+      "einstellen",
+      1,
+      3
+    ],
+    [
+      "einstellen",
+      2,
+      0
+    ],
+    [
+      "einstellen",
+      2,
+      1
+    ],
+    [
+      "einstellen",
+      2,
+      2
+    ],
+    [
+      "einstellen",
+      2,
+      3
+    ],
+    [
+      "einstellen",
+      3,
+      0
+    ],
+    [
+      "einstellen",
+      3,
+      1
+    ],
+    [
+      "einstellen",
+      3,
+      2
+    ],
+    [
+      "einstellen",
+      3,
+      3
+    ],
+    [
+      "eintreten",
+      0,
+      0
+    ],
+    [
+      "eintreten",
+      0,
+      1
+    ],
+    [
+      "eintreten",
+      0,
+      2
+    ],
+    [
+      "eintreten",
+      0,
+      3
+    ],
+    [
+      "eintreten",
+      1,
+      0
+    ],
+    [
+      "eintreten",
+      1,
+      1
+    ],
+    [
+      "eintreten",
+      1,
+      2
+    ],
+    [
+      "eintreten",
+      1,
+      3
+    ],
+    [
+      "eintreten",
+      2,
+      0
+    ],
+    [
+      "eintreten",
+      2,
+      1
+    ],
+    [
+      "eintreten",
+      2,
+      2
+    ],
+    [
+      "eintreten",
+      2,
+      3
+    ],
+    [
+      "eintreten",
+      3,
+      0
+    ],
+    [
+      "eintreten",
+      3,
+      1
+    ],
+    [
+      "eintreten",
+      3,
+      2
+    ],
+    [
+      "eintreten",
+      3,
+      3
+    ],
+    [
+      "Einwohner",
+      0,
+      0
+    ],
+    [
+      "Einwohner",
+      0,
+      1
+    ],
+    [
+      "Einwohner",
+      0,
+      2
+    ],
+    [
+      "Einwohner",
+      0,
+      3
+    ],
+    [
+      "einzahlen",
+      0,
+      0
+    ],
+    [
+      "einzahlen",
+      0,
+      1
+    ],
+    [
+      "einzahlen",
+      0,
+      2
+    ],
+    [
+      "einzahlen",
+      0,
+      3
+    ],
+    [
+      "Einzahlung",
+      0,
+      0
+    ],
+    [
+      "Einzahlung",
+      0,
+      1
+    ],
+    [
+      "Einzahlung",
+      0,
+      2
+    ],
+    [
+      "Einzahlung",
+      0,
+      3
+    ],
+    [
+      "Einzel-",
+      0,
+      0
+    ],
+    [
+      "Einzel-",
+      0,
+      1
+    ],
+    [
+      "Einzel-",
+      0,
+      2
+    ],
+    [
+      "Einzel-",
+      0,
+      3
+    ],
+    [
+      "Einzelheit",
+      0,
+      0
+    ],
+    [
+      "Einzelheit",
+      0,
+      1
+    ],
+    [
+      "Einzelheit",
+      0,
+      2
+    ],
+    [
+      "Einzelheit",
+      0,
+      3
+    ],
+    [
+      "einzig",
+      0,
+      0
+    ],
+    [
+      "einzig",
+      0,
+      1
+    ],
+    [
+      "einzig",
+      0,
+      2
+    ],
+    [
+      "einzig",
+      0,
+      3
+    ],
+    [
+      "Eisenbahn",
+      0,
+      0
+    ],
+    [
+      "Eisenbahn",
+      0,
+      1
+    ],
+    [
+      "Eisenbahn",
+      0,
+      2
+    ],
+    [
+      "Eisenbahn",
+      0,
+      3
+    ],
+    [
+      "Elektro-",
+      0,
+      0
+    ],
+    [
+      "Elektro-",
+      0,
+      1
+    ],
+    [
+      "Elektro-",
+      0,
+      2
+    ],
+    [
+      "Elektro-",
+      0,
+      3
+    ],
+    [
+      "elektronisch",
+      0,
+      0
+    ],
+    [
+      "elektronisch",
+      0,
+      1
+    ],
+    [
+      "elektronisch",
+      0,
+      2
+    ],
+    [
+      "elektronisch",
+      0,
+      3
+    ],
+    [
+      "Empfang",
+      0,
+      0
+    ],
+    [
+      "Empfang",
+      0,
+      1
+    ],
+    [
+      "Empfang",
+      0,
+      2
+    ],
+    [
+      "Empfang",
+      0,
+      3
+    ],
+    [
+      "Empfang",
+      1,
+      0
+    ],
+    [
+      "Empfang",
+      1,
+      1
+    ],
+    [
+      "Empfang",
+      1,
+      2
+    ],
+    [
+      "Empfang",
+      1,
+      3
+    ],
+    [
+      "empfangen",
+      0,
+      0
+    ],
+    [
+      "empfangen",
+      0,
+      1
+    ],
+    [
+      "empfangen",
+      0,
+      2
+    ],
+    [
+      "empfangen",
+      0,
+      3
+    ],
+    [
+      "Energie",
+      0,
+      0
+    ],
+    [
+      "Energie",
+      0,
+      1
+    ],
+    [
+      "Energie",
+      0,
+      2
+    ],
+    [
+      "Energie",
+      0,
+      3
+    ],
+    [
+      "entdecken",
+      0,
+      0
+    ],
+    [
+      "entdecken",
+      0,
+      1
+    ],
+    [
+      "entdecken",
+      0,
+      2
+    ],
+    [
+      "entdecken",
+      0,
+      3
+    ],
+    [
+      "entfernen",
+      0,
+      0
+    ],
+    [
+      "entfernen",
+      0,
+      1
+    ],
+    [
+      "entfernen",
+      0,
+      2
+    ],
+    [
+      "entfernen",
+      0,
+      3
+    ],
+    [
+      "entfernen",
+      1,
+      0
+    ],
+    [
+      "entfernen",
+      1,
+      1
+    ],
+    [
+      "entfernen",
+      1,
+      2
+    ],
+    [
+      "entfernen",
+      1,
+      3
+    ],
+    [
+      "Entfernung",
+      0,
+      0
+    ],
+    [
+      "Entfernung",
+      0,
+      1
+    ],
+    [
+      "Entfernung",
+      0,
+      2
+    ],
+    [
+      "Entfernung",
+      0,
+      3
+    ],
+    [
+      "Entfernung",
+      1,
+      0
+    ],
+    [
+      "Entfernung",
+      1,
+      1
+    ],
+    [
+      "Entfernung",
+      1,
+      2
+    ],
+    [
+      "Entfernung",
+      1,
+      3
+    ],
+    [
+      "entgegenkommen",
+      0,
+      0
+    ],
+    [
+      "entgegenkommen",
+      0,
+      1
+    ],
+    [
+      "entgegenkommen",
+      0,
+      2
+    ],
+    [
+      "entgegenkommen",
+      0,
+      3
+    ],
+    [
+      "enthalten",
+      0,
+      0
+    ],
+    [
+      "enthalten",
+      0,
+      1
+    ],
+    [
+      "enthalten",
+      0,
+      2
+    ],
+    [
+      "enthalten",
+      0,
+      3
+    ],
+    [
+      "enthalten",
+      1,
+      0
+    ],
+    [
+      "enthalten",
+      1,
+      1
+    ],
+    [
+      "enthalten",
+      1,
+      2
+    ],
+    [
+      "enthalten",
+      1,
+      3
+    ],
+    [
+      "entlassen",
+      0,
+      0
+    ],
+    [
+      "entlassen",
+      0,
+      1
+    ],
+    [
+      "entlassen",
+      0,
+      2
+    ],
+    [
+      "entlassen",
+      0,
+      3
+    ],
+    [
+      "Entlassung",
+      0,
+      0
+    ],
+    [
+      "Entlassung",
+      0,
+      1
+    ],
+    [
+      "Entlassung",
+      0,
+      2
+    ],
+    [
+      "Entlassung",
+      0,
+      3
+    ],
+    [
+      "entscheiden",
+      0,
+      0
+    ],
+    [
+      "entscheiden",
+      0,
+      1
+    ],
+    [
+      "entscheiden",
+      0,
+      2
+    ],
+    [
+      "entscheiden",
+      0,
+      3
+    ],
+    [
+      "entscheiden",
+      1,
+      0
+    ],
+    [
+      "entscheiden",
+      1,
+      1
+    ],
+    [
+      "entscheiden",
+      1,
+      2
+    ],
+    [
+      "entscheiden",
+      1,
+      3
+    ],
+    [
+      "Entscheidung",
+      0,
+      0
+    ],
+    [
+      "Entscheidung",
+      0,
+      1
+    ],
+    [
+      "Entscheidung",
+      0,
+      2
+    ],
+    [
+      "Entscheidung",
+      0,
+      3
+    ],
+    [
+      "entschließen",
+      0,
+      0
+    ],
+    [
+      "entschließen",
+      0,
+      1
+    ],
+    [
+      "entschließen",
+      0,
+      2
+    ],
+    [
+      "entschließen",
+      0,
+      3
+    ],
+    [
+      "entschlossen",
+      0,
+      0
+    ],
+    [
+      "entschlossen",
+      0,
+      1
+    ],
+    [
+      "entschlossen",
+      0,
+      2
+    ],
+    [
+      "entschlossen",
+      0,
+      3
+    ],
+    [
+      "entsorgen",
+      0,
+      0
+    ],
+    [
+      "entsorgen",
+      0,
+      1
+    ],
+    [
+      "entsorgen",
+      0,
+      2
+    ],
+    [
+      "entsorgen",
+      0,
+      3
+    ],
+    [
+      "entspannend",
+      0,
+      0
+    ],
+    [
+      "entspannend",
+      0,
+      1
+    ],
+    [
+      "entspannend",
+      0,
+      2
+    ],
+    [
+      "entspannend",
+      0,
+      3
+    ],
+    [
+      "entstehen",
+      0,
+      0
+    ],
+    [
+      "entstehen",
+      0,
+      1
+    ],
+    [
+      "entstehen",
+      0,
+      2
+    ],
+    [
+      "entstehen",
+      0,
+      3
+    ],
+    [
+      "enttäuschen",
+      0,
+      0
+    ],
+    [
+      "enttäuschen",
+      0,
+      1
+    ],
+    [
+      "enttäuschen",
+      0,
+      2
+    ],
+    [
+      "enttäuschen",
+      0,
+      3
+    ],
+    [
+      "entweder … oder",
+      0,
+      0
+    ],
+    [
+      "entweder … oder",
+      0,
+      1
+    ],
+    [
+      "entweder … oder",
+      0,
+      2
+    ],
+    [
+      "entweder … oder",
+      0,
+      3
+    ],
+    [
+      "entwickeln",
+      0,
+      0
+    ],
+    [
+      "entwickeln",
+      0,
+      1
+    ],
+    [
+      "entwickeln",
+      0,
+      2
+    ],
+    [
+      "entwickeln",
+      0,
+      3
+    ],
+    [
+      "entwickeln",
+      1,
+      0
+    ],
+    [
+      "entwickeln",
+      1,
+      1
+    ],
+    [
+      "entwickeln",
+      1,
+      2
+    ],
+    [
+      "entwickeln",
+      1,
+      3
+    ],
+    [
+      "Entwicklung",
+      0,
+      0
+    ],
+    [
+      "Entwicklung",
+      0,
+      1
+    ],
+    [
+      "Entwicklung",
+      0,
+      2
+    ],
+    [
+      "Entwicklung",
+      0,
+      3
+    ],
+    [
+      "Erde",
+      0,
+      0
+    ],
+    [
+      "Erde",
+      0,
+      1
+    ],
+    [
+      "Erde",
+      0,
+      2
+    ],
+    [
+      "Erde",
+      0,
+      3
+    ],
+    [
+      "erfahren",
+      0,
+      0
+    ],
+    [
+      "erfahren",
+      0,
+      1
+    ],
+    [
+      "erfahren",
+      0,
+      2
+    ],
+    [
+      "erfahren",
+      0,
+      3
+    ],
+    [
+      "erfahren",
+      1,
+      0
+    ],
+    [
+      "erfahren",
+      1,
+      1
+    ],
+    [
+      "erfahren",
+      1,
+      2
+    ],
+    [
+      "erfahren",
+      1,
+      3
+    ],
+    [
+      "erfahren",
+      2,
+      0
+    ],
+    [
+      "erfahren",
+      2,
+      1
+    ],
+    [
+      "erfahren",
+      2,
+      2
+    ],
+    [
+      "erfahren",
+      2,
+      3
+    ],
+    [
+      "Erfindung",
+      0,
+      0
+    ],
+    [
+      "Erfindung",
+      0,
+      1
+    ],
+    [
+      "Erfindung",
+      0,
+      2
+    ],
+    [
+      "Erfindung",
+      0,
+      3
+    ],
+    [
+      "Erfolg",
+      0,
+      0
+    ],
+    [
+      "Erfolg",
+      0,
+      1
+    ],
+    [
+      "Erfolg",
+      0,
+      2
+    ],
+    [
+      "Erfolg",
+      0,
+      3
+    ],
+    [
+      "erforderlich",
+      0,
+      0
+    ],
+    [
+      "erforderlich",
+      0,
+      1
+    ],
+    [
+      "erforderlich",
+      0,
+      2
+    ],
+    [
+      "erforderlich",
+      0,
+      3
+    ],
+    [
+      "erfordern",
+      0,
+      0
+    ],
+    [
+      "erfordern",
+      0,
+      1
+    ],
+    [
+      "erfordern",
+      0,
+      2
+    ],
+    [
+      "erfordern",
+      0,
+      3
+    ],
+    [
+      "erfüllen",
+      0,
+      0
+    ],
+    [
+      "erfüllen",
+      0,
+      1
+    ],
+    [
+      "erfüllen",
+      0,
+      2
+    ],
+    [
+      "erfüllen",
+      0,
+      3
+    ],
+    [
+      "erhöhen",
+      0,
+      0
+    ],
+    [
+      "erhöhen",
+      0,
+      1
+    ],
+    [
+      "erhöhen",
+      0,
+      2
+    ],
+    [
+      "erhöhen",
+      0,
+      3
+    ],
+    [
+      "erhöhen",
+      1,
+      0
+    ],
+    [
+      "erhöhen",
+      1,
+      1
+    ],
+    [
+      "erhöhen",
+      1,
+      2
+    ],
+    [
+      "erhöhen",
+      1,
+      3
+    ],
+    [
+      "Erhöhung",
+      0,
+      0
+    ],
+    [
+      "Erhöhung",
+      0,
+      1
+    ],
+    [
+      "Erhöhung",
+      0,
+      2
+    ],
+    [
+      "Erhöhung",
+      0,
+      3
+    ],
+    [
+      "erkälten",
+      0,
+      0
+    ],
+    [
+      "erkälten",
+      0,
+      1
+    ],
+    [
+      "erkälten",
+      0,
+      2
+    ],
+    [
+      "erkälten",
+      0,
+      3
+    ],
+    [
+      "Erkältung",
+      0,
+      0
+    ],
+    [
+      "Erkältung",
+      0,
+      1
+    ],
+    [
+      "Erkältung",
+      0,
+      2
+    ],
+    [
+      "Erkältung",
+      0,
+      3
+    ],
+    [
+      "Erklärung",
+      0,
+      0
+    ],
+    [
+      "Erklärung",
+      0,
+      1
+    ],
+    [
+      "Erklärung",
+      0,
+      2
+    ],
+    [
+      "Erklärung",
+      0,
+      3
+    ],
+    [
+      "erkundigen",
+      0,
+      0
+    ],
+    [
+      "erkundigen",
+      0,
+      1
+    ],
+    [
+      "erkundigen",
+      0,
+      2
+    ],
+    [
+      "erkundigen",
+      0,
+      3
+    ],
+    [
+      "erledigen",
+      0,
+      0
+    ],
+    [
+      "erledigen",
+      0,
+      1
+    ],
+    [
+      "erledigen",
+      0,
+      2
+    ],
+    [
+      "erledigen",
+      0,
+      3
+    ],
+    [
+      "erleichtern",
+      0,
+      0
+    ],
+    [
+      "erleichtern",
+      0,
+      1
+    ],
+    [
+      "erleichtern",
+      0,
+      2
+    ],
+    [
+      "erleichtern",
+      0,
+      3
+    ],
+    [
+      "ernähren",
+      0,
+      0
+    ],
+    [
+      "ernähren",
+      0,
+      1
+    ],
+    [
+      "ernähren",
+      0,
+      2
+    ],
+    [
+      "ernähren",
+      0,
+      3
+    ],
+    [
+      "ernähren",
+      1,
+      0
+    ],
+    [
+      "ernähren",
+      1,
+      1
+    ],
+    [
+      "ernähren",
+      1,
+      2
+    ],
+    [
+      "ernähren",
+      1,
+      3
+    ],
+    [
+      "ernst",
+      0,
+      0
+    ],
+    [
+      "ernst",
+      0,
+      1
+    ],
+    [
+      "ernst",
+      0,
+      2
+    ],
+    [
+      "ernst",
+      0,
+      3
+    ],
+    [
+      "ernsthaft",
+      0,
+      0
+    ],
+    [
+      "ernsthaft",
+      0,
+      1
+    ],
+    [
+      "ernsthaft",
+      0,
+      2
+    ],
+    [
+      "ernsthaft",
+      0,
+      3
+    ],
+    [
+      "Ernte",
+      0,
+      0
+    ],
+    [
+      "Ernte",
+      0,
+      1
+    ],
+    [
+      "Ernte",
+      0,
+      2
+    ],
+    [
+      "Ernte",
+      0,
+      3
+    ],
+    [
+      "Eröffnung",
+      0,
+      0
+    ],
+    [
+      "Eröffnung",
+      0,
+      1
+    ],
+    [
+      "Eröffnung",
+      0,
+      2
+    ],
+    [
+      "Eröffnung",
+      0,
+      3
+    ],
+    [
+      "Ersatz",
+      0,
+      0
+    ],
+    [
+      "Ersatz",
+      0,
+      1
+    ],
+    [
+      "Ersatz",
+      0,
+      2
+    ],
+    [
+      "Ersatz",
+      0,
+      3
+    ],
+    [
+      "erschöpft",
+      0,
+      0
+    ],
+    [
+      "erschöpft",
+      0,
+      1
+    ],
+    [
+      "erschöpft",
+      0,
+      2
+    ],
+    [
+      "erschöpft",
+      0,
+      3
+    ]
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "dicht",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": {
+        "de": "Das Fenster ist nicht mehr dicht.",
+        "zh": "這扇窗戶已經不夠密合了。",
+        "m": 1,
+        "form": [
+          "dicht"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Fenster",
+            "f": [
+              "Fenster"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "mehr",
+            "f": [
+              "mehr"
+            ]
+          }
+        ]
+      },
+      "reason": "nicht mehr dicht 指窗戶密合度已經變差",
+      "sub": "meaning"
+    },
+    {
+      "word": "dicht",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Am Freitagnachmittag ist der Verkehr in der Innenstadt besonders dicht, deshalb nehme ich die Straßenbahn.",
+        "zh": "星期五下午市中心的車流特別密集，所以我搭電車。",
+        "m": 4,
+        "form": [
+          "dicht"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Freitagnachmittag",
+            "f": [
+              "Freitagnachmittag"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "Verkehr",
+            "f": [
+              "Verkehr"
+            ]
+          },
+          {
+            "w": "Innenstadt",
+            "f": [
+              "Innenstadt"
+            ]
+          },
+          {
+            "w": "besonders",
+            "f": [
+              "besonders"
+            ]
+          },
+          {
+            "w": "deshalb",
+            "f": [
+              "deshalb"
+            ]
+          },
+          {
+            "w": "nehmen",
+            "f": [
+              "nehme"
+            ]
+          },
+          {
+            "w": "Straßenbahn",
+            "f": [
+              "Straßenbahn"
+            ]
+          }
+        ]
+      },
+      "reason": "Bahn 未指明是路面電車，補出具體交通工具以保留譯文中的情境",
+      "sub": "meaning"
+    },
+    {
+      "word": "dienen",
+      "path": "senses[0].examples[1]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Mitarbeiter im Rathaus dienen den Bürgern der ganzen Stadt.",
+        "zh": "市政廳的員工為全市市民服務。",
+        "m": 1,
+        "form": [
+          "dienen"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Mitarbeiter",
+            "f": [
+              "Mitarbeiter"
+            ]
+          },
+          {
+            "w": "Rathaus",
+            "f": [
+              "Rathaus"
+            ]
+          },
+          {
+            "w": "Bürger",
+            "f": [
+              "Bürgern"
+            ]
+          },
+          {
+            "w": "ganz",
+            "f": [
+              "ganzen"
+            ]
+          },
+          {
+            "w": "Stadt",
+            "f": [
+              "Stadt"
+            ]
+          }
+        ]
+      },
+      "reason": "飯店對客人營業的語境不適合用 jemandem dienen 表達"
+    },
+    {
+      "word": "Diplom",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": {
+        "de": "Mit einem Diplom in Informatik findet man schnell eine Stelle.",
+        "zh": "有資訊科學的文憑，很快就能找到工作。",
+        "m": 1,
+        "form": [
+          "Diplom"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Informatik",
+            "f": [
+              "Informatik"
+            ]
+          },
+          {
+            "w": "finden",
+            "f": [
+              "findet"
+            ]
+          },
+          {
+            "w": "schnell",
+            "f": [
+              "schnell"
+            ]
+          },
+          {
+            "w": "Stelle",
+            "f": [
+              "Stelle"
+            ]
+          }
+        ]
+      },
+      "reason": "Informatik 指資訊科學，原譯縮成資訊工程",
+      "sub": "meaning"
+    },
+    {
+      "word": "Doppel-",
+      "path": "senses[0].examples[1]",
+      "type": "content",
+      "severity": "low",
+      "fix": {
+        "de": "Die Doppelgarage hinter unserem neuen Haus hat ein automatisches Tor.",
+        "zh": "我們新家後面的雙車庫有一扇自動門。",
+        "m": 1,
+        "form": [
+          "Doppel"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "neu",
+            "f": [
+              "neuen"
+            ]
+          },
+          {
+            "w": "Haus",
+            "f": [
+              "Haus"
+            ]
+          },
+          {
+            "w": "haben",
+            "f": [
+              "hat"
+            ]
+          },
+          {
+            "w": "automatisch",
+            "f": [
+              "automatisches"
+            ]
+          },
+          {
+            "w": "Tor",
+            "f": [
+              "Tor"
+            ]
+          }
+        ]
+      },
+      "reason": "Doppelgarage 已含兩車位的意思，可用車庫門補充具體資訊"
+    },
+    {
+      "word": "drin",
+      "path": "senses[0].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Ist in der Kanne noch Kaffee drin?",
+        "zh": "咖啡壺裡還有咖啡嗎？",
+        "m": 1,
+        "form": [
+          "drin"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "sein",
+            "f": [
+              "Ist"
+            ]
+          },
+          {
+            "w": "Kanne",
+            "f": [
+              "Kanne"
+            ]
+          },
+          {
+            "w": "noch",
+            "f": [
+              "noch"
+            ]
+          },
+          {
+            "w": "Kaffee",
+            "f": [
+              "Kaffee"
+            ]
+          }
+        ]
+      },
+      "reason": "原句獨立顯示時 drin 的容器和所指內容都不明"
+    },
+    {
+      "word": "Droge",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": {
+        "de": "Für meinen Onkel mütterlicherseits war der Kaffee am Morgen wie eine Droge.",
+        "zh": "對我舅舅來說，以前早上喝的咖啡就像會讓人上癮的東西。",
+        "m": 2,
+        "form": [
+          "Droge"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Onkel",
+            "f": [
+              "Onkel"
+            ]
+          },
+          {
+            "w": "mütterlicherseits",
+            "f": [
+              "mütterlicherseits"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "war"
+            ]
+          },
+          {
+            "w": "Kaffee",
+            "f": [
+              "Kaffee"
+            ]
+          },
+          {
+            "w": "Morgen",
+            "f": [
+              "Morgen"
+            ]
+          }
+        ]
+      },
+      "reason": "原譯漏掉過去語境，又把會讓人上癮寫成東西本身會上癮，另補明舅舅是母方親屬",
+      "sub": "meaning"
+    },
+    {
+      "word": "Droge",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": {
+        "de": "In der alten Apotheke gab es damals viele pflanzliche Drogen wie getrocknete Blätter und Wurzeln.",
+        "zh": "以前那家老藥局有不少植物藥材，例如乾燥的葉子和根。",
+        "m": 3,
+        "form": [
+          "Drogen"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "alt",
+            "f": [
+              "alten"
+            ]
+          },
+          {
+            "w": "Apotheke",
+            "f": [
+              "Apotheke"
+            ]
+          },
+          {
+            "w": "geben",
+            "f": [
+              "gab"
+            ]
+          },
+          {
+            "w": "damals",
+            "f": [
+              "damals"
+            ]
+          },
+          {
+            "w": "viel",
+            "f": [
+              "viele"
+            ]
+          },
+          {
+            "w": "pflanzlich",
+            "f": [
+              "pflanzliche"
+            ]
+          },
+          {
+            "w": "getrocknet",
+            "f": [
+              "getrocknete"
+            ]
+          },
+          {
+            "w": "Blatt",
+            "f": [
+              "Blätter"
+            ]
+          },
+          {
+            "w": "Wurzel",
+            "f": [
+              "Wurzeln"
+            ]
+          }
+        ]
+      },
+      "reason": "植物藥材可以是植物的乾燥部位，原句及譯文容易讓人以為全是加工製品",
+      "sub": "meaning"
+    },
+    {
+      "word": "eben",
+      "path": "senses[1].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Mein jüngerer Bruder ist eben chaotisch, das weißt du doch.",
+        "zh": "我弟弟就是這麼沒條理，你也知道的。",
+        "m": 1,
+        "form": [
+          "eben"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "jung",
+            "f": [
+              "jüngerer"
+            ]
+          },
+          {
+            "w": "Bruder",
+            "f": [
+              "Bruder"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "chaotisch",
+            "f": [
+              "chaotisch"
+            ]
+          },
+          {
+            "w": "wissen",
+            "f": [
+              "weißt"
+            ]
+          }
+        ]
+      },
+      "reason": "chaotisch 在這裡形容人的行事沒條理，並補明原譯中的弟弟",
+      "sub": "meaning"
+    },
+    {
+      "word": "ebenso",
+      "path": "senses[0].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Mia ist müde, mir geht es ebenso.",
+        "zh": "米亞累了，我也一樣。",
+        "m": 2,
+        "form": [
+          "ebenso"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "müde",
+            "f": [
+              "müde"
+            ]
+          },
+          {
+            "w": "gehen",
+            "f": [
+              "geht"
+            ]
+          }
+        ]
+      },
+      "reason": "可獨立閱讀的例句應交代 ebenso 所承接的狀態"
+    },
+    {
+      "word": "eher",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Die neue Wohnung ist schön, aber eher klein für vier Personen.",
+        "zh": "新公寓很漂亮，不過四個人住有點小。",
+        "m": 3,
+        "form": [
+          "eher"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "neu",
+            "f": [
+              "neue"
+            ]
+          },
+          {
+            "w": "Wohnung",
+            "f": [
+              "Wohnung"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "schön",
+            "f": [
+              "schön"
+            ]
+          },
+          {
+            "w": "klein",
+            "f": [
+              "klein"
+            ]
+          },
+          {
+            "w": "Person",
+            "f": [
+              "Personen"
+            ]
+          }
+        ]
+      },
+      "reason": "Wohnung 指公寓單位，把四個人住的條件寫清楚",
+      "sub": "meaning"
+    },
+    {
+      "word": "eher",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "low",
+      "fix": {
+        "de": "Wir hätten eher losfahren sollen, jetzt stehen wir im Stau.",
+        "zh": "我們原本應該早點出發，現在卻塞在路上了。",
+        "m": 1,
+        "form": [
+          "eher"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "losfahren",
+            "f": [
+              "losfahren"
+            ]
+          },
+          {
+            "w": "sollen",
+            "f": [
+              "sollen"
+            ]
+          },
+          {
+            "w": "jetzt",
+            "f": [
+              "jetzt"
+            ]
+          },
+          {
+            "w": "stehen",
+            "f": [
+              "stehen"
+            ]
+          },
+          {
+            "w": "Stau",
+            "f": [
+              "Stau"
+            ]
+          }
+        ]
+      },
+      "reason": "早該與提早疊用讓時間關係拗口",
+      "sub": "fluency"
+    },
+    {
+      "word": "eilen",
+      "path": "senses[0].examples[2]",
+      "type": "de_grammar",
+      "severity": "high",
+      "fix": {
+        "de": "Warum musst du so eilen, obwohl wir doch noch genug Zeit haben?",
+        "zh": "明明還有充裕的時間，你為什麼這麼趕？",
+        "m": 1,
+        "form": [
+          "eilen"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "müssen",
+            "f": [
+              "musst"
+            ]
+          },
+          {
+            "w": "so",
+            "f": [
+              "so"
+            ]
+          },
+          {
+            "w": "noch",
+            "f": [
+              "noch"
+            ]
+          },
+          {
+            "w": "genug",
+            "f": [
+              "genug"
+            ]
+          },
+          {
+            "w": "Zeit",
+            "f": [
+              "Zeit"
+            ]
+          },
+          {
+            "w": "haben",
+            "f": [
+              "haben"
+            ]
+          }
+        ]
+      },
+      "reason": "原句以逗號接上陳述句卻以問號句結尾，改成疑問主句加讓步從句"
+    },
+    {
+      "word": "eindeutig",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Wir brauchen bis Freitag eine eindeutige Antwort von Ihnen.",
+        "zh": "最晚星期五，我們需要收到您的明確答覆。",
+        "m": 1,
+        "form": [
+          "eindeutige"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "brauchen",
+            "f": [
+              "brauchen"
+            ]
+          },
+          {
+            "w": "Freitag",
+            "f": [
+              "Freitag"
+            ]
+          },
+          {
+            "w": "Antwort",
+            "f": [
+              "Antwort"
+            ]
+          }
+        ]
+      },
+      "reason": "bis Freitag 表示期限，星期五也算在內",
+      "sub": "meaning"
+    },
+    {
+      "word": "eindeutig",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Der Test hat eindeutig gezeigt, dass unser Team die beste Lösung gefunden hatte.",
+        "zh": "測試清楚顯示，我們的團隊找到了最好的解決辦法。",
+        "m": 2,
+        "form": [
+          "eindeutig"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Test",
+            "f": [
+              "Test"
+            ]
+          },
+          {
+            "w": "zeigen",
+            "f": [
+              "gezeigt"
+            ]
+          },
+          {
+            "w": "Team",
+            "f": [
+              "Team"
+            ]
+          },
+          {
+            "w": "gut",
+            "f": [
+              "beste"
+            ]
+          },
+          {
+            "w": "Lösung",
+            "f": [
+              "Lösung"
+            ]
+          },
+          {
+            "w": "finden",
+            "f": [
+              "gefunden"
+            ]
+          }
+        ]
+      },
+      "reason": "eindeutig klar 疊用了兩個表達明確的字"
+    },
+    {
+      "word": "einerseits",
+      "path": "senses[0].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Einerseits ist der Weg kürzer, andererseits steiler.",
+        "zh": "這條路比較短，但也比較陡。",
+        "m": 1,
+        "form": [
+          "Einerseits"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "Weg",
+            "f": [
+              "Weg"
+            ]
+          },
+          {
+            "w": "kurz",
+            "f": [
+              "kürzer"
+            ]
+          },
+          {
+            "w": "andererseits",
+            "f": [
+              "andererseits"
+            ]
+          },
+          {
+            "w": "steil",
+            "f": [
+              "steiler"
+            ]
+          }
+        ]
+      },
+      "reason": "獨立例句需交代說話者如何從兩方面評估同一件事"
+    },
+    {
+      "word": "Einfahrt",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Wo ist die Einfahrt zum Parkhaus?",
+        "zh": "停車大樓的車輛入口在哪裡？",
+        "m": 1,
+        "form": [
+          "Einfahrt"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "Parkhaus",
+            "f": [
+              "Parkhaus"
+            ]
+          }
+        ]
+      },
+      "reason": "Einfahrt 指車輛駛入的入口，需與一般入口區分",
+      "sub": "meaning"
+    },
+    {
+      "word": "Einfall",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Plötzlich kam meiner Kollegin ein Einfall, wie wir das Problem mit den Terminen lösen können.",
+        "zh": "我的同事突然想到一個辦法，可以解決時間安排上的問題。",
+        "m": 2,
+        "form": [
+          "Einfall"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "plötzlich",
+            "f": [
+              "Plötzlich"
+            ]
+          },
+          {
+            "w": "kommen",
+            "f": [
+              "kam"
+            ]
+          },
+          {
+            "w": "Kollegin",
+            "f": [
+              "Kollegin"
+            ]
+          },
+          {
+            "w": "Problem",
+            "f": [
+              "Problem"
+            ]
+          },
+          {
+            "w": "Termin",
+            "f": [
+              "Terminen"
+            ]
+          },
+          {
+            "w": "lösen",
+            "f": [
+              "lösen"
+            ]
+          },
+          {
+            "w": "können",
+            "f": [
+              "können"
+            ]
+          }
+        ]
+      },
+      "reason": "原譯將想到方法與知道怎麼做塞進同一動作，讀起來拗口",
+      "sub": "fluency"
+    },
+    {
+      "word": "einführen",
+      "path": "senses[1].examples[2]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Wer kann die neuen Studenten in die Nutzung der Bibliothek einführen?",
+        "zh": "誰能教新生怎麼使用圖書館？",
+        "m": 1,
+        "form": [
+          "einführen"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "können",
+            "f": [
+              "kann"
+            ]
+          },
+          {
+            "w": "neu",
+            "f": [
+              "neuen"
+            ]
+          },
+          {
+            "w": "Student",
+            "f": [
+              "Studenten"
+            ]
+          },
+          {
+            "w": "Nutzung",
+            "f": [
+              "Nutzung"
+            ]
+          },
+          {
+            "w": "Bibliothek",
+            "f": [
+              "Bibliothek"
+            ]
+          }
+        ]
+      },
+      "reason": "抽象的入門義要說明要認識的是圖書館的使用方式"
+    },
+    {
+      "word": "Einführung",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Seit der Einführung der Biotonne gibt es weniger Restmüll.",
+        "zh": "自從設置有機垃圾桶後，一般垃圾就變少了。",
+        "m": 2,
+        "form": [
+          "Einführung"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Biotonne",
+            "f": [
+              "Biotonne"
+            ]
+          },
+          {
+            "w": "geben",
+            "f": [
+              "gibt"
+            ]
+          },
+          {
+            "w": "wenig",
+            "f": [
+              "weniger"
+            ]
+          },
+          {
+            "w": "Restmüll",
+            "f": [
+              "Restmüll"
+            ]
+          }
+        ]
+      },
+      "reason": "Biotonne 也可收部分園藝廢棄物，範圍比廚餘桶廣",
+      "sub": "meaning"
+    },
+    {
+      "word": "Einführung",
+      "path": "senses[1].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Das Buch ist eine gute Einführung in Astronomie.",
+        "zh": "這本書很適合當天文學的入門讀物。",
+        "m": 1,
+        "form": [
+          "Einführung"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Buch",
+            "f": [
+              "Buch"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "gut",
+            "f": [
+              "gute"
+            ]
+          },
+          {
+            "w": "Astronomie",
+            "f": [
+              "Astronomie"
+            ]
+          }
+        ]
+      },
+      "reason": "原句未交代這本書要讓人認識哪個主題"
+    },
+    {
+      "word": "einnehmen",
+      "path": "senses[1].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Beim Schulfest am Samstag haben wir fast fünfhundert Euro eingenommen.",
+        "zh": "星期六的學校慶典上，我們收了將近五百歐元。",
+        "m": 1,
+        "form": [
+          "eingenommen"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Schulfest",
+            "f": [
+              "Schulfest"
+            ]
+          },
+          {
+            "w": "Samstag",
+            "f": [
+              "Samstag"
+            ]
+          },
+          {
+            "w": "fast",
+            "f": [
+              "fast"
+            ]
+          },
+          {
+            "w": "Euro",
+            "f": [
+              "Euro"
+            ]
+          }
+        ]
+      },
+      "reason": "Schulfest 泛指學校慶祝活動，未指有攤位的園遊會",
+      "sub": "meaning"
+    },
+    {
+      "word": "einsetzen",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Im Unterricht setzt unsere Lehrerin oft kurze Videos ein, damit wir den Stoff besser verstehen.",
+        "zh": "上課時，我們老師常使用短影片，讓我們更容易理解課程內容。",
+        "m": 3,
+        "form": [
+          "setzt",
+          "ein"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Unterricht",
+            "f": [
+              "Unterricht"
+            ]
+          },
+          {
+            "w": "Lehrerin",
+            "f": [
+              "Lehrerin"
+            ]
+          },
+          {
+            "w": "oft",
+            "f": [
+              "oft"
+            ]
+          },
+          {
+            "w": "kurz",
+            "f": [
+              "kurze"
+            ]
+          },
+          {
+            "w": "Video",
+            "f": [
+              "Videos"
+            ]
+          },
+          {
+            "w": "Stoff",
+            "f": [
+              "Stoff"
+            ]
+          },
+          {
+            "w": "gut",
+            "f": [
+              "besser"
+            ]
+          },
+          {
+            "w": "verstehen",
+            "f": [
+              "verstehen"
+            ]
+          }
+        ]
+      },
+      "reason": "補出 verstehen 的受詞，單獨閱讀時才知道短影片幫學生理解什麼"
+    },
+    {
+      "word": "einsetzen",
+      "path": "senses[1].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Unsere Nachbarin hat sich sehr für den neuen Spielplatz eingesetzt.",
+        "zh": "我們的鄰居很努力地爭取設置新的遊戲場。",
+        "m": 1,
+        "form": [
+          "eingesetzt"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Nachbarin",
+            "f": [
+              "Nachbarin"
+            ]
+          },
+          {
+            "w": "sehr",
+            "f": [
+              "sehr"
+            ]
+          },
+          {
+            "w": "neu",
+            "f": [
+              "neuen"
+            ]
+          },
+          {
+            "w": "Spielplatz",
+            "f": [
+              "Spielplatz"
+            ]
+          }
+        ]
+      },
+      "reason": "為遊戲場爭取沒有交代鄰居想達成什麼",
+      "sub": "fluency"
+    },
+    {
+      "word": "einstellen",
+      "path": "senses[1].examples[2]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Der Sitz im Auto lässt sich leicht auf verschiedene Körpergrößen einstellen.",
+        "zh": "車子的座椅可以輕鬆調整，以配合不同的身高。",
+        "m": 1,
+        "form": [
+          "einstellen"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Sitz",
+            "f": [
+              "Sitz"
+            ]
+          },
+          {
+            "w": "Auto",
+            "f": [
+              "Auto"
+            ]
+          },
+          {
+            "w": "lassen",
+            "f": [
+              "lässt"
+            ]
+          },
+          {
+            "w": "leicht",
+            "f": [
+              "leicht"
+            ]
+          },
+          {
+            "w": "verschieden",
+            "f": [
+              "verschiedene"
+            ]
+          },
+          {
+            "w": "Körpergröße",
+            "f": [
+              "Körpergrößen"
+            ]
+          }
+        ]
+      },
+      "reason": "jeder Größe 的 Größe 可能指座椅尺寸，調整目的是適合不同身高"
+    },
+    {
+      "word": "eintreten",
+      "path": "senses[1].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Der erwartete Stromausfall ist tatsächlich eingetreten.",
+        "zh": "預期中的停電真的來了。",
+        "m": 1,
+        "form": [
+          "eingetreten"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "erwartet",
+            "f": [
+              "erwartete"
+            ]
+          },
+          {
+            "w": "Stromausfall",
+            "f": [
+              "Stromausfall"
+            ]
+          },
+          {
+            "w": "tatsächlich",
+            "f": [
+              "tatsächlich"
+            ]
+          }
+        ]
+      },
+      "reason": "原句的指示詞缺乏前文，補出成真的事件"
+    },
+    {
+      "word": "eintreten",
+      "path": "senses[3].examples[2]",
+      "type": "content",
+      "severity": "medium",
+      "fix": {
+        "de": "Bei der Theaterprobe sollte der Schauspieler eine Tür eintreten.",
+        "zh": "排戲時，那位演員按劇情要把一扇門踹開。",
+        "m": 1,
+        "form": [
+          "eintreten"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Theaterprobe",
+            "f": [
+              "Theaterprobe"
+            ]
+          },
+          {
+            "w": "sollen",
+            "f": [
+              "sollte"
+            ]
+          },
+          {
+            "w": "Schauspieler",
+            "f": [
+              "Schauspieler"
+            ]
+          },
+          {
+            "w": "Tür",
+            "f": [
+              "Tür"
+            ]
+          }
+        ]
+      },
+      "reason": "改用舞台排練情境呈現這個動作"
+    },
+    {
+      "word": "Einwohner",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Alle Einwohner sind herzlich zum Sommerfest am Rathaus eingeladen.",
+        "zh": "誠摯邀請所有居民參加在市政廳附近舉辦的夏日慶典。",
+        "m": 1,
+        "form": [
+          "Einwohner"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "herzlich",
+            "f": [
+              "herzlich"
+            ]
+          },
+          {
+            "w": "Sommerfest",
+            "f": [
+              "Sommerfest"
+            ]
+          },
+          {
+            "w": "Rathaus",
+            "f": [
+              "Rathaus"
+            ]
+          },
+          {
+            "w": "einladen",
+            "f": [
+              "eingeladen"
+            ]
+          }
+        ]
+      },
+      "reason": "am Rathaus 指市政廳附近或外側",
+      "sub": "meaning"
+    },
+    {
+      "word": "einzahlen",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Meine Großeltern zahlen jeden Monat einen kleinen Betrag auf das Sparkonto ihrer Enkelin ein.",
+        "zh": "我的祖父母每個月都會存一小筆錢到孫女的儲蓄帳戶裡。",
+        "m": 1,
+        "form": [
+          "zahlen",
+          "ein"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Großeltern",
+            "f": [
+              "Großeltern"
+            ]
+          },
+          {
+            "w": "Monat",
+            "f": [
+              "Monat"
+            ]
+          },
+          {
+            "w": "klein",
+            "f": [
+              "kleinen"
+            ]
+          },
+          {
+            "w": "Betrag",
+            "f": [
+              "Betrag"
+            ]
+          },
+          {
+            "w": "Sparkonto",
+            "f": [
+              "Sparkonto"
+            ]
+          },
+          {
+            "w": "Enkelin",
+            "f": [
+              "Enkelin"
+            ]
+          }
+        ]
+      },
+      "reason": "改明儲蓄帳戶是孫女的，避免 ihr 可指祖父母或孫女"
+    },
+    {
+      "word": "entfernen",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Bitte entfernen Sie Ihr Fahrrad bis Montag aus dem Hof.",
+        "zh": "請您最晚在星期一把腳踏車從院子裡移開。",
+        "m": 2,
+        "form": [
+          "entfernen"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Fahrrad",
+            "f": [
+              "Fahrrad"
+            ]
+          },
+          {
+            "w": "Montag",
+            "f": [
+              "Montag"
+            ]
+          },
+          {
+            "w": "Hof",
+            "f": [
+              "Hof"
+            ]
+          }
+        ]
+      },
+      "reason": "bis Montag 將星期一當成期限",
+      "sub": "meaning"
+    },
+    {
+      "word": "Entfernung",
+      "path": "senses[0].examples[2]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Wie groß ist die Entfernung zwischen deiner Wohnung und der Uni?",
+        "zh": "你住的地方和大學之間距離多遠？",
+        "m": 1,
+        "form": [
+          "Entfernung"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "groß",
+            "f": [
+              "groß"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "Wohnung",
+            "f": [
+              "Wohnung"
+            ]
+          },
+          {
+            "w": "Uni",
+            "f": [
+              "Uni"
+            ]
+          }
+        ]
+      },
+      "reason": "詢問距離大小用 wie groß ist die Entfernung，原句用 liegt 不自然"
+    },
+    {
+      "word": "enthalten",
+      "path": "senses[0].examples[1]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Im Preis sind das Frühstück und die Nutzung der Sauna enthalten.",
+        "zh": "這個價格包含早餐和使用三溫暖。",
+        "m": 1,
+        "form": [
+          "enthalten"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Preis",
+            "f": [
+              "Preis"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "sind"
+            ]
+          },
+          {
+            "w": "Frühstück",
+            "f": [
+              "Frühstück"
+            ]
+          },
+          {
+            "w": "Nutzung",
+            "f": [
+              "Nutzung"
+            ]
+          },
+          {
+            "w": "Sauna",
+            "f": [
+              "Sauna"
+            ]
+          }
+        ]
+      },
+      "reason": "費用已包含的項目通常用 im Preis enthalten 表達"
+    },
+    {
+      "word": "Entlassung",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Gewerkschaft kämpft gegen die Entlassung von zweihundert Arbeitern in der alten Fabrik.",
+        "zh": "工會正努力阻止那家老工廠解僱兩百名工人。",
+        "m": 1,
+        "form": [
+          "Entlassung"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Gewerkschaft",
+            "f": [
+              "Gewerkschaft"
+            ]
+          },
+          {
+            "w": "kämpfen",
+            "f": [
+              "kämpft"
+            ]
+          },
+          {
+            "w": "Arbeiter",
+            "f": [
+              "Arbeitern"
+            ]
+          },
+          {
+            "w": "alt",
+            "f": [
+              "alten"
+            ]
+          },
+          {
+            "w": "Fabrik",
+            "f": [
+              "Fabrik"
+            ]
+          }
+        ]
+      },
+      "reason": "kämpft gegen 的目標是阻止解僱，原譯的爭取缺少受詞",
+      "sub": "fluency"
+    },
+    {
+      "word": "entschlossen",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Lena ist fest entschlossen, die Prüfung im zweiten Versuch zu bestehen.",
+        "zh": "莉娜下定決心，第二次應考一定要通過。",
+        "m": 1,
+        "form": [
+          "entschlossen"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "fest",
+            "f": [
+              "fest"
+            ]
+          },
+          {
+            "w": "Prüfung",
+            "f": [
+              "Prüfung"
+            ]
+          },
+          {
+            "w": "zweit",
+            "f": [
+              "zweiten"
+            ]
+          },
+          {
+            "w": "Versuch",
+            "f": [
+              "Versuch"
+            ]
+          },
+          {
+            "w": "bestehen",
+            "f": [
+              "bestehen"
+            ]
+          }
+        ]
+      },
+      "reason": "通過要接應考的結果，原譯的在第二次考試時通過搭配拗口",
+      "sub": "fluency"
+    },
+    {
+      "word": "entstehen",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "In unserem Viertel entsteht gerade ein neuer Park mit Spielplatz.",
+        "zh": "我們這一區正在興建一座有遊戲場的新公園。",
+        "m": 2,
+        "form": [
+          "entsteht"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Viertel",
+            "f": [
+              "Viertel"
+            ]
+          },
+          {
+            "w": "gerade",
+            "f": [
+              "gerade"
+            ]
+          },
+          {
+            "w": "neu",
+            "f": [
+              "neuer"
+            ]
+          },
+          {
+            "w": "Park",
+            "f": [
+              "Park"
+            ]
+          },
+          {
+            "w": "Spielplatz",
+            "f": [
+              "Spielplatz"
+            ]
+          }
+        ]
+      },
+      "reason": "「正在出現一座公園」不符合這個公園正在建設的用法",
+      "sub": "fluency"
+    },
+    {
+      "word": "entweder … oder",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Entweder du kommst mit oder du bleibst hier.",
+        "zh": "你要嘛跟我們來，要嘛留在這裡。",
+        "m": 1,
+        "form": [
+          "Entweder",
+          "oder"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "mitkommen",
+            "f": [
+              "kommst",
+              "mit"
+            ]
+          },
+          {
+            "w": "bleiben",
+            "f": [
+              "bleibst"
+            ]
+          },
+          {
+            "w": "hier",
+            "f": [
+              "hier"
+            ]
+          }
+        ]
+      },
+      "reason": "補出 hier 以對齊原譯地點，並把當面提供選項的語氣譯清楚",
+      "sub": "meaning"
+    },
+    {
+      "word": "erfahren",
+      "path": "senses[1].examples[1]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "In seiner Kindheit auf dem Land hat er große Armut erfahren.",
+        "zh": "他在鄉下度過的童年裡飽受貧困。",
+        "m": 1,
+        "form": [
+          "erfahren"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Kindheit",
+            "f": [
+              "Kindheit"
+            ]
+          },
+          {
+            "w": "Land",
+            "f": [
+              "Land"
+            ]
+          },
+          {
+            "w": "groß",
+            "f": [
+              "große"
+            ]
+          },
+          {
+            "w": "Armut",
+            "f": [
+              "Armut"
+            ]
+          }
+        ]
+      },
+      "reason": "Armut 說的是程度而非次數，此處 viel Armut 搭配不自然"
+    },
+    {
+      "word": "Erhöhung",
+      "path": "senses[0].examples[0]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Mein Chef hat eine Erhöhung meines Gehalts versprochen.",
+        "zh": "我老闆答應要幫我加薪。",
+        "m": 2,
+        "form": [
+          "Erhöhung"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "Chef",
+            "f": [
+              "Chef"
+            ]
+          },
+          {
+            "w": "Gehalt",
+            "f": [
+              "Gehalts"
+            ]
+          },
+          {
+            "w": "versprechen",
+            "f": [
+              "versprochen"
+            ]
+          }
+        ]
+      },
+      "reason": "例句單獨顯示時需說明提高的是薪水"
+    },
+    {
+      "word": "erleichtern",
+      "path": "senses[0].examples[1]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Die neue Rampe hat meiner Oma den Alltag deutlich erleichtert.",
+        "zh": "裝了新斜坡後，我奶奶日常生活中的負擔明顯減輕了。",
+        "m": 3,
+        "form": [
+          "erleichtert"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "neu",
+            "f": [
+              "neue"
+            ]
+          },
+          {
+            "w": "Rampe",
+            "f": [
+              "Rampe"
+            ]
+          },
+          {
+            "w": "Oma",
+            "f": [
+              "Oma"
+            ]
+          },
+          {
+            "w": "Alltag",
+            "f": [
+              "Alltag"
+            ]
+          },
+          {
+            "w": "deutlich",
+            "f": [
+              "deutlich"
+            ]
+          }
+        ]
+      },
+      "reason": "Schmerzen 通常搭配 lindern，改用日常活動負擔減輕的情境來示範 erleichtern"
+    },
+    {
+      "word": "ernsthaft",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Bei diesem Sturm besteht eine ernsthafte Gefahr, dass Bäume auf die Straße fallen.",
+        "zh": "這場暴風雨可能造成樹木倒在馬路上，風險很高。",
+        "m": 2,
+        "form": [
+          "ernsthafte"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Sturm",
+            "f": [
+              "Sturm"
+            ]
+          },
+          {
+            "w": "bestehen",
+            "f": [
+              "besteht"
+            ]
+          },
+          {
+            "w": "Gefahr",
+            "f": [
+              "Gefahr"
+            ]
+          },
+          {
+            "w": "Baum",
+            "f": [
+              "Bäume"
+            ]
+          },
+          {
+            "w": "Straße",
+            "f": [
+              "Straße"
+            ]
+          },
+          {
+            "w": "fallen",
+            "f": [
+              "fallen"
+            ]
+          }
+        ]
+      },
+      "reason": "原譯以危險非常嚴重說明機率，較不自然",
+      "sub": "fluency"
+    },
+    {
+      "word": "Ernte",
+      "path": "senses[0].examples[1]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Wegen der Trockenheit fällt die Ernte in diesem Jahr gering aus.",
+        "zh": "因為乾旱，今年的收成很少。",
+        "m": 1,
+        "form": [
+          "Ernte"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Trockenheit",
+            "f": [
+              "Trockenheit"
+            ]
+          },
+          {
+            "w": "ausfallen",
+            "f": [
+              "fällt",
+              "aus"
+            ]
+          },
+          {
+            "w": "Jahr",
+            "f": [
+              "Jahr"
+            ]
+          },
+          {
+            "w": "gering",
+            "f": [
+              "gering"
+            ]
+          }
+        ]
+      },
+      "reason": "描述收成量偏低時用 gering ausfallen 搭配較自然"
+    },
+    {
+      "word": "Ersatz",
+      "path": "senses[0].examples[3]",
+      "type": "content",
+      "severity": "low",
+      "fix": {
+        "de": "Beim Backen kann man auch Öl als Ersatz für Butter nehmen, dann wird der Kuchen saftiger.",
+        "zh": "烘焙時也可以用油代替奶油，這樣蛋糕會更濕潤。",
+        "m": 1,
+        "form": [
+          "Ersatz"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Backen",
+            "f": [
+              "Backen"
+            ]
+          },
+          {
+            "w": "können",
+            "f": [
+              "kann"
+            ]
+          },
+          {
+            "w": "Öl",
+            "f": [
+              "Öl"
+            ]
+          },
+          {
+            "w": "Butter",
+            "f": [
+              "Butter"
+            ]
+          },
+          {
+            "w": "nehmen",
+            "f": [
+              "nehmen"
+            ]
+          },
+          {
+            "w": "dann",
+            "f": [
+              "dann"
+            ]
+          },
+          {
+            "w": "werden",
+            "f": [
+              "wird"
+            ]
+          },
+          {
+            "w": "Kuchen",
+            "f": [
+              "Kuchen"
+            ]
+          },
+          {
+            "w": "saftig",
+            "f": [
+              "saftiger"
+            ]
+          }
+        ]
+      },
+      "reason": "Statt 與 als Ersatz 都在說取代，整理為一個清楚的結構"
+    }
+  ]
+}
