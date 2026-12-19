@@ -1,0 +1,494 @@
+{
+ "p_check_id": "a96ebc2836212806",
+ "decisions": [
+  {
+   "word": "Bau",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句的 Bau 沒有前文指明是哪一項工程，補上橋樑讓原因清楚。"
+  },
+  {
+   "word": "Bau",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「你們城市裡你」讓地點與兩個人稱直接堆疊，將地點放進名詞片語可讀得更清楚。"
+  },
+  {
+   "word": "Bau",
+   "path": "senses[1].examples[3]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：窗戶通常由玻璃製成，改用窗戶朝向這項有區別性的資訊。"
+  },
+  {
+   "word": "beachten",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句的 beachtet 與「注意到」對應 m=1 的注意，自然無誤；B 的修譯改成「考慮進去」偏離所標的意思"
+  },
+  {
+   "word": "befreit",
+   "path": "senses[0].examples[2]",
+   "type": "content",
+   "action": "skip",
+   "reason": "原句說明收入很少者免繳所得稅，自然清楚，只是換情境"
+  },
+  {
+   "word": "befriedigend",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「數學成績只有尚可」把評等當成數量接在「只有」後面，宜明確說拿到哪個評等。"
+  },
+  {
+   "word": "begeistert",
+   "path": "senses[0].examples[3]",
+   "type": "m_wrong",
+   "action": "apply",
+   "reason": "同意：原句描寫觀眾當場的熱烈反應，改成音樂會引發持續的興趣才能清楚示範所標的著迷義。"
+  },
+  {
+   "word": "behandeln",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：客服處理詢問通常說 eine Anfrage bearbeiten，改用理事會審議申請的情境示範 behandeln 的處理義。"
+  },
+  {
+   "word": "behindern",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Feuerwehr 指消防隊，原文沒有把受阻的對象限定為消防車或指明入口通往車庫。"
+  },
+  {
+   "word": "behindern",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「施工嚴重妨礙我們」少了受妨礙的活動，補出行程可自然說明延誤。"
+  },
+  {
+   "word": "Behörde",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：einen Brief mit einer Strafe schicken 搭配生硬，改成機關得依登記規定處以罰款。"
+  },
+  {
+   "word": "beißen",
+   "path": "senses[0].examples[1]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：原句用咬傷家人的情境，改用吃蘋果示範咬這個動作。"
+  },
+  {
+   "word": "beobachten",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：將 seit 子句放在句首可以明確指出那是開始有被監視感覺的時間。"
+  },
+  {
+   "word": "Bereich",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「從事行銷領域的工作」把領域和工作兩層概念疊在一起，直接說明負責的工作即可。"
+  },
+  {
+   "word": "bereits",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：mit Ihrer E-Mail 在登入情境指使用電子郵件地址，原譯可能被理解成用一封郵件登入。"
+  },
+  {
+   "word": "berufstätig",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句的 Kita-Platz 沒明說是給誰用，造成媽媽自己需要托兒所名額的表面讀法。"
+  },
+  {
+   "word": "beschäftigen",
+   "path": "senses[1].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "Die Sorge um … beschäftigt mich 是自然的德語說法，原句無誤"
+  },
+  {
+   "word": "Beschäftigung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Schulabschluss 指畢業資格，原譯「沒有畢業證書」也可能指有資格卻缺少紙本文件。"
+  },
+  {
+   "word": "Bescheid geben",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「星期一的預約趕不上」把動作的受詞放成主語，改成由赴約的人作主語。"
+  },
+  {
+   "word": "besetzen",
+   "path": "senses[0].examples[1]",
+   "type": "content",
+   "action": "skip",
+   "reason": "同意換掉軍事情境，但「俱樂部會所」生硬，改寫在 extra"
+  },
+  {
+   "word": "besetzen",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：替人保留座位通常說 freihalten，改用座位已被佔用的情境示範 besetzen。"
+  },
+  {
+   "word": "besitzen",
+   "path": "senses[0].examples[3]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：堆高機操作資格因地點及用途而異，原句將一般駕照寫成廠區的通用要求。"
+  },
+  {
+   "word": "besprechen",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Das 沒有前文來指明要討論的事，改成旅費讓例句可以單獨理解。"
+  },
+  {
+   "word": "Bestätigung",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「健康保險公司那邊」未交代機構在句中的角色，改成明確說證明是交給誰。"
+  },
+  {
+   "word": "bestimmt",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Das 沒有可以辨認的指涉，改成具體會成功的是食譜。"
+  },
+  {
+   "word": "beteiligen",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：am Gewinn beteiligen 指員工可分得利潤，原譯可能讓人誤以為員工參與決定如何分配。"
+  },
+  {
+   "word": "Betrag",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「修理費的金額」重複表達費用，中文直接問總共要花多少錢即可。"
+  },
+  {
+   "word": "Betreuung",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「找下午的托育」把抽象活動當成找尋對象，補出要找的是托育服務。"
+  },
+  {
+   "word": "betrügen",
+   "path": "senses[0].examples[2]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：原句用 Betrüger 再接 betrügen 變成描述詐騙者會試著詐騙，保留電話和對象即可。"
+  },
+  {
+   "word": "betrunken",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：in der Nacht 只說在夜間，原譯的「半夜」將時段縮窄。"
+  },
+  {
+   "word": "Bevölkerung",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句沒有前文指明是哪個範圍的人口，這裡明確限制在一個國家。"
+  },
+  {
+   "word": "Beweis",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：dafür 沒有前文指出要找什麼事的證據，改用具體的詐騙案。"
+  },
+  {
+   "word": "beweisen",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：das 在單獨呈現時看不出要證明的內容，補上 Behauptung 交代對象。"
+  },
+  {
+   "word": "beweisen",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句的 dort 在例句單獨顯示時沒有對應地點。"
+  },
+  {
+   "word": "Bewohner",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句的 Bewohner 沒有交代居民屬於哪個地方，改用村莊讓所指清楚。"
+  },
+  {
+   "word": "Beziehung",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "同意補出對象，但「我和姊妹之間」與單數 Schwester 不合，改寫在 extra"
+  },
+  {
+   "word": "Bio-",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Biomüll 是有機垃圾，原文沒有另外舉廚餘為例。"
+  },
+  {
+   "word": "biologisch",
+   "path": "senses[0].examples[1]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：可生物分解並不等於對環境沒有危害，改成描述包裝材質。"
+  },
+  {
+   "word": "blind",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「根本不太」把強烈否定和較弱的程度詞疊在一起，讀起來互相牴觸。"
+  },
+  {
+   "word": "Blitz",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「只能不開閃光燈拍照」把允許拍照和禁止使用閃光燈擠成一段，不容易讀出限制在哪裡。"
+  },
+  {
+   "word": "blühen",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：seit der neuen Bahnlinie 把鐵路線本身當成時間點，改成指出時間從有這條鐵路線開始。"
+  },
+  {
+   "word": "brechen",
+   "path": "senses[0].examples[3]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：原句把任何違反泳池規定的情況都說成會被禁止入場，改成特定競賽可能採取的措施。"
+  },
+  {
+   "word": "Breite",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：放不進臥室的是櫃子本身，原譯卻把櫃子的寬度當成要放進臥室的東西。"
+  },
+  {
+   "word": "Bremse",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：reparieren lassen 表示請別人修理，原文沒說要把煞車拆下來拿去修。"
+  },
+  {
+   "word": "bremsen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：glatt 只說路滑而未限定潮濕，且 viel früher 的程度比原譯「早一點」強。"
+  },
+  {
+   "word": "brennen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：die Haut brennt 形容皮膚灼熱的感覺，原譯「熱得發燙」更像在說皮膚摸起來的溫度。"
+  },
+  {
+   "word": "Brieftasche",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「問過你的皮夾」容易讀成問皮夾本身，nach der Brieftasche fragen 此處是詢問皮夾下落。"
+  },
+  {
+   "word": "Bürger",
+   "path": "senses[0].examples[0]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：原句把投票資格概括到所有公民，未交代年齡等條件，改寫成描述實際投票的情況。"
+  },
+  {
+   "word": "Bürste",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：形容狗身上待梳理的毛，通常用 Fell，單說 Haare des Hundes 搭配較生硬。"
+  },
+  {
+   "word": "danach",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：danach 沒有前文可以辨認是在什麼事之後，補上先吃飯讓時序明確。"
+  },
+  {
+   "word": "dankbar",
+   "path": "senses[1].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句未指明什麼任務容易看到成果，改用修理腳踏車說明。"
+  },
+  {
+   "word": "dankbar",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「容易讓表演有成就感」把成就感的主體寫成表演，原文形容的是觀眾給表演者的反應。"
+  },
+  {
+   "word": "darstellen",
+   "path": "senses[1].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Das 沒有前文說明什麼事不構成問題，改成用更改時間給出線索。"
+  },
+  {
+   "word": "Darstellung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「呈現老女王的演出」把角色和演出硬接在一起，拆開可清楚看出得獎是因為飾演女王的表現。"
+  },
+  {
+   "word": "Daten",
+   "path": "senses[1].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Daten 單獨出現可能指資料，補上考試讓日期義可獨立辨認。"
+  },
+  {
+   "word": "Dauer",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：während 和 Dauer 都表示期間，für die Dauer 能保留目標詞並避免兩種時間表達重疊。"
+  },
+  {
+   "word": "deswegen",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Deswegen 沒有前文可以辨認來意，補出找工作就能理解原因。"
+  }
+ ],
+ "extra": [
+  {
+   "word": "besetzen",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Die Kinder besetzten die alte Hütte und machten daraus ihr Clubhaus.",
+    "zh": "孩子們佔據了那間舊小屋，把它當成他們的俱樂部。",
+    "m": 2,
+    "form": [
+     "besetzten"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Kind",
+      "f": [
+       "Kinder"
+      ]
+     },
+     {
+      "w": "alt",
+      "f": [
+       "alte"
+      ]
+     },
+     {
+      "w": "Hütte",
+      "f": [
+       "Hütte"
+      ]
+     },
+     {
+      "w": "machen",
+      "f": [
+       "machten"
+      ]
+     },
+     {
+      "w": "daraus",
+      "f": [
+       "daraus"
+      ]
+     },
+     {
+      "w": "Clubhaus",
+      "f": [
+       "Clubhaus"
+      ]
+     }
+    ]
+   },
+   "reason": "採用 B 的德文，中文改成自然的「當成他們的俱樂部」"
+  },
+  {
+   "word": "Beziehung",
+   "path": "senses[0].examples[0]",
+   "value": {
+    "de": "Ich habe eine gute Beziehung zu meiner Schwester.",
+    "zh": "我和姊姊的關係很好。",
+    "m": 1,
+    "form": [
+     "Beziehung"
+    ],
+    "len": "短",
+    "lemmas": [
+     {
+      "w": "haben",
+      "f": [
+       "habe"
+      ]
+     },
+     {
+      "w": "gut",
+      "f": [
+       "gute"
+      ]
+     },
+     {
+      "w": "Schwester",
+      "f": [
+       "Schwester"
+      ]
+     }
+    ]
+   },
+   "reason": "採用 B 的德文，中文照單數 Schwester 譯成姊姊"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": []
+}
