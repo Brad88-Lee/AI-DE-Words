@@ -236,8 +236,8 @@
 "word": "Besatzung",
 "path": "senses[1].examples[0]",
 "type": "de_unnatural",
-"action": "apply",
-"reason": "同意：補出佔領的地點，讓短句可以單獨理解"
+"action": "skip",
+"reason": "句子確實需要補出地點，但 B 改成奧地利會和第 2 句的情境重複，改寫在 extra"
 },
 {
 "word": "Besatzungszone",
@@ -737,7 +737,36 @@
 "reason": "B 的修譯失去 daraufhin 的「因此」"
 }
 ],
-"extra": [],
+"extra": [
+{
+"word": "Besatzung",
+"path": "senses[1].examples[0]",
+"value": {
+"de": "Die Besatzung Japans dauerte sieben Jahre.",
+"zh": "日本被佔領了七年。",
+"m": 1,
+"form": [
+"Besatzung"
+],
+"len": "短",
+"lemmas": [
+{
+"w": "dauern",
+"f": [
+"dauerte"
+]
+},
+{
+"w": "Jahr",
+"f": [
+"Jahre"
+]
+}
+]
+},
+"reason": "補出被佔領的國家讓句子能單獨看懂，並避開第 2 句已用的奧地利"
+}
+],
 "doubt_views": [],
 "warn_views": []
 }
