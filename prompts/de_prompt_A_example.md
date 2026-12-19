@@ -108,7 +108,7 @@
    - `Termin` 是約好的時間、預約、行程；「約會」在台灣多半指情侶約會，只用在真的是那個意思的時候。`mein Freund`、`ihr Freund` 單獨出現，通常是男朋友（女生同理）。
    - `endlich` 配 `müssen` 是「早就該…了」，不是「終於得…」；問句裡的 `eigentlich` 是隨口一問（對了…），不是「其實」。
    - 樓層照台灣的算法：`erster Stock` 是二樓。
-5. 人名一律照這張表，表裡沒有的才自己音譯，同一輪裡要一致：Anna 安娜、Becker 貝克、Ben 班恩、Braun 布朗、Emma 艾瑪、Eva 艾娃、Jan 揚、Jonas 約納斯、Julia 茱莉亞、Klein 克萊因、Koch 柯赫、Lea 莉亞、Lena 莉娜、Lisa 莉莎、Lukas 盧卡斯、Maria 瑪麗亞、Max 馬克斯、Mia 米亞、Müller 穆勒、Paul 保羅、Peter 彼得、Sara／Sarah 莎拉、Schmidt 施密特、Schulz 舒爾茨、Tim 提姆、Tom 湯姆、Weber 韋伯、Wolf 沃爾夫。
+5. 人名一律照這張表，表裡沒有的才自己音譯，同一輪裡要一致：Anna 安娜、Becker 貝克、Ben 班恩、Braun 布朗、Emma 艾瑪、Eva 艾娃、Jan 揚、Jonas 約拿斯、Julia 茱莉亞、Klein 克萊因、Koch 柯赫、Lea 莉亞、Lena 莉娜、Lisa 莉莎、Lukas 盧卡斯、Maria 瑪麗亞、Max 馬克斯、Mia 米亞、Müller 穆勒、Paul 保羅、Peter 彼得、Sara／Sarah 莎拉、Schmidt 施密特、Schulz 舒爾茨、Tim 提姆、Tom 湯姆、Weber 韋伯、Wolf 沃爾夫。
 
 ### 4-5 不重複
 
