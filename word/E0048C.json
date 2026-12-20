@@ -1,0 +1,197 @@
+{
+ "p_check_id": "b1f6e347174d19b6",
+ "decisions": [
+  {
+   "word": "gestikulieren",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「這麼激動地比手畫腳」比原譯的補語結構通順"
+  },
+  {
+   "word": "Gewirr",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯「吵雜混在一起的人聲」修飾語堆疊不通順"
+  },
+  {
+   "word": "Glücksmoment",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯正確：德文本就把 Blick 說成 Glücksmoment；修譯還漏掉 echt"
+  },
+  {
+   "word": "großzügig",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯可通：「很大方的小費」是常見說法，修譯反而失去小費金額大的意思"
+  },
+  {
+   "word": "Grußformel",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：單獨顯示時 im Norden 沒說是哪裡的北部，補上 Deutschlands"
+  },
+  {
+   "word": "Gutachter",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯「檢查車子的損壞」通順正確，修改只是換說法"
+  },
+  {
+   "word": "halboffiziell",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：半官方形容的是日期的說法，原譯直接修飾日期易誤解"
+  },
+  {
+   "word": "Handyrechnung",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原德文 für die Handyrechnung zahlen 是自然說法；修句 stehen auf meiner Handyrechnung … zehn Euro 反而較生硬"
+  },
+  {
+   "word": "Hauptaufgabe",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Menschen in Not 是身陷危難的人，「有困難的人」範圍太廣"
+  },
+  {
+   "word": "Hausmeistertätigkeit",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯「在讀書之外」通順，修改只是換說法"
+  },
+  {
+   "word": "Heide",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：中文說荒原開花不自然，改為荒原上的石楠花盛開"
+  },
+  {
+   "word": "Heidschnucke",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Lammfleisch 是羔羊肉，原譯漏掉"
+  },
+  {
+   "word": "Heiratsantrag",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯「被求婚」通順正確，「收到求婚」並未更好"
+  },
+  {
+   "word": "herum",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "so um … herum 是口語常見說法；修句 mit dem Material 反不如 inklusive Material 清楚"
+  },
+  {
+   "word": "herumreichen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯「把舊照片在班上傳閱」通順，修譯失去傳遞的意思"
+  },
+  {
+   "word": "herumreichen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：von Arm zu Arm 是大家輪流抱，原譯像在傳物品"
+  },
+  {
+   "word": "hilfsbereit",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯「幫我提行李箱」自然；修譯「來幫我處理」反而生硬"
+  },
+  {
+   "word": "hilfsbereit",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「反常地樂於助人」生硬，修譯保留 ungewöhnlich 與對我"
+  },
+  {
+   "word": "hinsetzen",
+   "path": "senses[1].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：背包一般用 stellen，人偶能擺成坐姿，較能示範 hinsetzen；介系詞改 Akk. 也正確"
+  },
+  {
+   "word": "hochlegen",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句 vor dem Hochwasser 依語境可解，中文「淹水前」正確；修改只是換說法並刪掉 auf den Schrank"
+  },
+  {
+   "word": "Höhenmeter",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「克服高差」是逐字硬譯，「爬升約五百公尺」自然"
+  },
+  {
+   "word": "Hübsche",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：「我的美女」不是台灣口語，「嗨，美女！」自然"
+  },
+  {
+   "word": "Hübsche",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：同上，親暱稱呼改「美女」並前置"
+  },
+  {
+   "word": "humorvoll",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "中文必須選長幼，「妹妹」是必要的語言調整，和本輪其他親屬稱謂一致；「姊妹的婚禮」反而不自然"
+  },
+  {
+   "word": "Hüttenbucheintrag",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯修飾語堆疊，「舊」可讀成修飾整本簿子"
+  },
+  {
+   "word": "im Voraus",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「預先感謝」是書信常見致謝語，修改只是換說法"
+  },
+  {
+   "word": "Industriekaufmann",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「負責帳單」可通，修改只是換說法"
+  }
+ ],
+ "extra": [],
+ "doubt_views": [],
+ "warn_views": []
+}
