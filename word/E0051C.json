@@ -1,0 +1,1146 @@
+{
+ "p_check_id": "928427dddf3c8d80",
+ "decisions": [
+  {
+   "word": "Naturschutzverein",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "鳥類調查是台灣常用說法，原譯無誤"
+  },
+  {
+   "word": "Naturschutzverein",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯可懂，只是換說法"
+  },
+  {
+   "word": "naturwissenschaftlich",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "自然現象失去 naturwissenschaftlich 的意思，原譯保留"
+  },
+  {
+   "word": "Neue",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯可懂，只是換說法"
+  },
+  {
+   "word": "Not",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "陷入危難對船也通，原譯保留第 3 義"
+  },
+  {
+   "word": "Notar",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯可讀成星期四才約，改後清楚是約在星期四"
+  },
+  {
+   "word": "Notwendigkeit",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句是常用說法，中文單獨可懂；修句情境較生硬"
+  },
+  {
+   "word": "Nützliche",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯保留有用的東西的意思，可懂；修句的正事認不出目標字"
+  },
+  {
+   "word": "Nutzungsidee",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "方向同意，但修譯的點子認不出使用構想，改寫在 extra"
+  },
+  {
+   "word": "Nutzungsidee",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "只是換說法"
+  },
+  {
+   "word": "oh je",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：聽說接新聞搭配不自然"
+  },
+  {
+   "word": "Online-Forum",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：交流關於…的建議堆疊生硬"
+  },
+  {
+   "word": "Online-Supermarkt",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "Wir bestellen beim … 是自然口語，原句可用"
+  },
+  {
+   "word": "Optimismus",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：失去樂觀是照搬德文的搭配"
+  },
+  {
+   "word": "Optimismus",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：帶著一點樂觀搭配生硬"
+  },
+  {
+   "word": "Ordentliche",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "bei uns 是常用說法；修譯的最愛整潔加了比較"
+  },
+  {
+   "word": "Ordentliche",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯已表達由他來寫的關係，只是換說法"
+  },
+  {
+   "word": "Pädagogik",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "扮演重要的角色是自然的中文"
+  },
+  {
+   "word": "pädagogisch",
+   "path": "senses[0].examples[1]",
+   "type": "sense_mismatch",
+   "action": "skip",
+   "reason": "同意 Ausbildung 不夠像教育學，但修句漏了 jetzt、中文多了現在，改寫在 extra"
+  },
+  {
+   "word": "Parkhaus",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "塞了很久在台灣是自然說法"
+  },
+  {
+   "word": "Parkmöglichkeit",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "dort 是一般問句，單獨也可懂"
+  },
+  {
+   "word": "Parkmöglichkeit",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Haus 指飯店本身，譯房子會讀成另一棟建築"
+  },
+  {
+   "word": "Parkmöglichkeit",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：去掉重複的地方"
+  },
+  {
+   "word": "Parlament",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：Europäisches Parlament 是專有名詞，形容詞不另列"
+  },
+  {
+   "word": "Parlament",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：同一句混用州與邦"
+  },
+  {
+   "word": "Parteienverdrossenheit",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：厭倦正在增加不自然"
+  },
+  {
+   "word": "Parteienverdrossenheit",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：厭倦正在升高不自然"
+  },
+  {
+   "word": "Parteienverdrossenheit",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修譯漏了 eigentlich 的到底，改寫在 extra"
+  },
+  {
+   "word": "Parteiprogramm",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修譯漏了 lieber 與最重要，改寫在 extra"
+  },
+  {
+   "word": "Pate",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯語序會讀成乾爹的生日"
+  },
+  {
+   "word": "Pate",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "方向同意改成飼料費，但修譯把認養人改成動詞，改寫在 extra"
+  },
+  {
+   "word": "Patenschaft",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "Schwester 譯姊姊是合理選擇；我有個姊妹改變語氣"
+  },
+  {
+   "word": "Patenschaft",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯符合第 2 義認養（資助），只是換說法"
+  },
+  {
+   "word": "Personalabteilung",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Bewerbung 是整份求職資料"
+  },
+  {
+   "word": "pfeffern",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：幫湯撒胡椒的角色不清"
+  },
+  {
+   "word": "Pflege",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句與譯文意思清楚"
+  },
+  {
+   "word": "Pflegeberuf",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯無誤，只是換說法"
+  },
+  {
+   "word": "Pflegeberuf",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "方向同意，但修譯漏了很想、認不出照護職業，改寫在 extra"
+  },
+  {
+   "word": "Pflegeroboter",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "養老院在台灣通用，用詞偏好"
+  },
+  {
+   "word": "Pkw",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Halteverbot 連停靠都禁止"
+  },
+  {
+   "word": "Pkw",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句自然，修句更難且換掉情境"
+  },
+  {
+   "word": "platt",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "方向同意，但修譯加了找到、驚訝得，改寫在 extra"
+  },
+  {
+   "word": "Politikverdrossenheit",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "對於…可以做些什麼已含應對之意"
+  },
+  {
+   "word": "Praktikumsbericht",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯通順，只是換說法"
+  },
+  {
+   "word": "Praxiszeit",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：在大學的四個學期是硬譯"
+  },
+  {
+   "word": "Praxiszeit",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "方向同意改掉急診，但修譯把目標字開診時間改掉，改寫在 extra"
+  },
+  {
+   "word": "Pressekonferenz",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "新的電動車可懂，只是換說法"
+  },
+  {
+   "word": "Privatleben",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：vor 是防記者，不是在記者面前"
+  },
+  {
+   "word": "Privatleben",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "方向同意，但修譯失去私生活，改寫在 extra"
+  },
+  {
+   "word": "Problemstellung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯可懂，修譯較生硬"
+  },
+  {
+   "word": "Profil",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：ein paar Sätze zeigen 搭配生硬，改後德文自然"
+  },
+  {
+   "word": "profitieren",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯通順"
+  },
+  {
+   "word": "Projektgruppe",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯可懂"
+  },
+  {
+   "word": "Proviant",
+   "path": "senses[0].examples[2]",
+   "type": "sense_mismatch",
+   "action": "skip",
+   "reason": "Kekse 不是蘇打餅乾；改成標第 2 義並調整中文，寫在 extra"
+  },
+  {
+   "word": "Pünktlichkeit",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Mitarbeiterin 是主管的員工，不是同事"
+  },
+  {
+   "word": "Quizfrage",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：修飾語堆疊，拆開較好讀"
+  },
+  {
+   "word": "Quizfrage",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "酒吧之夜可懂，只是換說法"
+  },
+  {
+   "word": "Radiobeitrag",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：自己的三分鐘廣播節目單元堆疊"
+  },
+  {
+   "word": "Radiointerview",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句自然，修句加了子句"
+  },
+  {
+   "word": "Radiosender",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：可惜的位置不自然，改後通順"
+  },
+  {
+   "word": "Radstrecke",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：量詞與修飾語堆疊"
+  },
+  {
+   "word": "Radstrecke",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：am Morgen 原本可接在比賽上，改後清楚"
+  },
+  {
+   "word": "Radverkehr",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯可懂，修譯認不出自行車交通"
+  },
+  {
+   "word": "Radweg",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯自然"
+  },
+  {
+   "word": "Radweg",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：lieber 是取捨，寧願較準；剷雪的主語也較清楚"
+  },
+  {
+   "word": "Rätselheft",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Rätselhefte lösen 不自然"
+  },
+  {
+   "word": "Rätselheft",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "am Kiosk mitbringen 也是自然說法"
+  },
+  {
+   "word": "Rätselheft",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：為了飛里斯本的航程生硬"
+  },
+  {
+   "word": "Rauchen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯是一般說法，修譯多加了情境"
+  },
+  {
+   "word": "Rauchverbot",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句是合理的一般問題"
+  },
+  {
+   "word": "Rechnungswesen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯通順，只是換說法"
+  },
+  {
+   "word": "Redakteur",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "刪短在台灣可用"
+  },
+  {
+   "word": "Redemittel-Kärtchen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Paare 是兩人一組"
+  },
+  {
+   "word": "Redemittel-Kärtchen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "方向同意，但修譯把投訴改成反映問題，改寫在 extra"
+  },
+  {
+   "word": "Regenjacke",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "摺小可懂，只是換說法"
+  },
+  {
+   "word": "regieren",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：從城堡統治當地較準"
+  },
+  {
+   "word": "Reich",
+   "path": "senses[0].examples[0]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：Römisches Reich 是專有名詞"
+  },
+  {
+   "word": "Reich",
+   "path": "senses[0].examples[2]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：Deutsches Reich 是專有名詞"
+  },
+  {
+   "word": "Reifendruck",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "修譯加了原文沒有的因為，改寫在 extra"
+  },
+  {
+   "word": "reihum",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句可懂，開會時自我介紹說喜歡的書也合理"
+  }
+ ],
+ "extra": [
+  {
+   "word": "Nutzungsidee",
+   "path": "senses[0].examples[0]",
+   "value": {
+    "de": "Hast du eine bessere Nutzungsidee für diesen Raum?",
+    "zh": "對這個房間，你有更好的使用構想嗎？",
+    "m": 1,
+    "form": [
+     "Nutzungsidee"
+    ],
+    "len": "短",
+    "lemmas": [
+     {
+      "w": "haben",
+      "f": [
+       "Hast"
+      ]
+     },
+     {
+      "w": "gut",
+      "f": [
+       "bessere"
+      ]
+     },
+     {
+      "w": "Raum",
+      "f": [
+       "Raum"
+      ]
+     }
+    ]
+   },
+   "reason": "用 B 的德文給出線索，中文保留使用構想"
+  },
+  {
+   "word": "pädagogisch",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Sie hat pädagogische Theorien studiert und arbeitet jetzt im Kindergarten.",
+    "zh": "她修過教育學理論，現在在幼兒園工作。",
+    "m": 2,
+    "form": [
+     "pädagogische"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Theorie",
+      "f": [
+       "Theorien"
+      ]
+     },
+     {
+      "w": "studieren",
+      "f": [
+       "studiert"
+      ]
+     },
+     {
+      "w": "arbeiten",
+      "f": [
+       "arbeitet"
+      ]
+     },
+     {
+      "w": "jetzt",
+      "f": [
+       "jetzt"
+      ]
+     },
+     {
+      "w": "Kindergarten",
+      "f": [
+       "Kindergarten"
+      ]
+     }
+    ]
+   },
+   "reason": "改成教育學理論以示範第 2 義，保留 jetzt 對應現在"
+  },
+  {
+   "word": "Parteienverdrossenheit",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Woher kommt eigentlich diese große Parteienverdrossenheit in der Bevölkerung?",
+    "zh": "民眾到底為什麼會對政黨這麼厭倦？",
+    "m": 1,
+    "form": [
+     "Parteienverdrossenheit"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "kommen",
+      "f": [
+       "kommt"
+      ]
+     },
+     {
+      "w": "eigentlich",
+      "f": [
+       "eigentlich"
+      ]
+     },
+     {
+      "w": "groß",
+      "f": [
+       "große"
+      ]
+     },
+     {
+      "w": "Bevölkerung",
+      "f": [
+       "Bevölkerung"
+      ]
+     }
+    ]
+   },
+   "reason": "改成問原因並保留 eigentlich 的到底"
+  },
+  {
+   "word": "Parteiprogramm",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Viele Wähler lesen kein ganzes Parteiprogramm, sondern informieren sich lieber im Internet über die wichtigsten Punkte.",
+    "zh": "很多選民不會讀完整份政黨綱領，而是寧可上網了解最重要的幾點。",
+    "m": 1,
+    "form": [
+     "Parteiprogramm"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "viel",
+      "f": [
+       "Viele"
+      ]
+     },
+     {
+      "w": "Wähler",
+      "f": [
+       "Wähler"
+      ]
+     },
+     {
+      "w": "lesen",
+      "f": [
+       "lesen"
+      ]
+     },
+     {
+      "w": "ganz",
+      "f": [
+       "ganzes"
+      ]
+     },
+     {
+      "w": "informieren",
+      "f": [
+       "informieren"
+      ]
+     },
+     {
+      "w": "gern",
+      "f": [
+       "lieber"
+      ]
+     },
+     {
+      "w": "Internet",
+      "f": [
+       "Internet"
+      ]
+     },
+     {
+      "w": "wichtig",
+      "f": [
+       "wichtigsten"
+      ]
+     },
+     {
+      "w": "Punkt",
+      "f": [
+       "Punkte"
+      ]
+     }
+    ]
+   },
+   "reason": "去掉最重要的重點的重複，保留 lieber"
+  },
+  {
+   "word": "Pate",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Unsere Klasse ist jetzt Pate eines kleinen Esels im Tierpark und bezahlt sein Futter.",
+    "zh": "我們班現在是動物園裡一頭小驢子的認養人，負責支付牠的飼料費。",
+    "m": 3,
+    "form": [
+     "Pate"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Klasse",
+      "f": [
+       "Klasse"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "ist"
+      ]
+     },
+     {
+      "w": "jetzt",
+      "f": [
+       "jetzt"
+      ]
+     },
+     {
+      "w": "klein",
+      "f": [
+       "kleinen"
+      ]
+     },
+     {
+      "w": "Esel",
+      "f": [
+       "Esels"
+      ]
+     },
+     {
+      "w": "Tierpark",
+      "f": [
+       "Tierpark"
+      ]
+     },
+     {
+      "w": "bezahlen",
+      "f": [
+       "bezahlt"
+      ]
+     },
+     {
+      "w": "Futter",
+      "f": [
+       "Futter"
+      ]
+     }
+    ]
+   },
+   "reason": "支付飼料改成飼料費，保留認養人"
+  },
+  {
+   "word": "Pflegeberuf",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Nach dem Schulabschluss möchte Lea gern einen Pflegeberuf lernen.",
+    "zh": "中學畢業後，莉亞很想接受照護職業的訓練。",
+    "m": 1,
+    "form": [
+     "Pflegeberuf"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Schulabschluss",
+      "f": [
+       "Schulabschluss"
+      ]
+     },
+     {
+      "w": "mögen",
+      "f": [
+       "möchte"
+      ]
+     },
+     {
+      "w": "gern",
+      "f": [
+       "gern"
+      ]
+     },
+     {
+      "w": "lernen",
+      "f": [
+       "lernen"
+      ]
+     }
+    ]
+   },
+   "reason": "學一門照護職業不自然，改成接受訓練"
+  },
+  {
+   "word": "platt",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Als sie von meinem neuen Job hörte, war meine Mutter einfach platt.",
+    "zh": "我媽媽聽到我有新工作時，簡直目瞪口呆。",
+    "m": 3,
+    "form": [
+     "platt"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "neu",
+      "f": [
+       "neuen"
+      ]
+     },
+     {
+      "w": "Job",
+      "f": [
+       "Job"
+      ]
+     },
+     {
+      "w": "hören",
+      "f": [
+       "hörte"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "war"
+      ]
+     },
+     {
+      "w": "Mutter",
+      "f": [
+       "Mutter"
+      ]
+     },
+     {
+      "w": "einfach",
+      "f": [
+       "einfach"
+      ]
+     }
+    ]
+   },
+   "reason": "聽到我的新工作搭配不自然"
+  },
+  {
+   "word": "Praxiszeit",
+   "path": "senses[1].examples[2]",
+   "value": {
+    "de": "Außerhalb der Praxiszeiten erreichen Sie den ärztlichen Notdienst unter dieser Nummer.",
+    "zh": "在開診時間以外，您可以撥這個號碼聯絡醫師緊急值班服務。",
+    "m": 1,
+    "form": [
+     "Praxiszeiten"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "erreichen",
+      "f": [
+       "erreichen"
+      ]
+     },
+     {
+      "w": "ärztlich",
+      "f": [
+       "ärztlichen"
+      ]
+     },
+     {
+      "w": "Notdienst",
+      "f": [
+       "Notdienst"
+      ]
+     },
+     {
+      "w": "Nummer",
+      "f": [
+       "Nummer"
+      ]
+     }
+    ]
+   },
+   "reason": "ärztlicher Notdienst 不是醫院急診，保留開診時間"
+  },
+  {
+   "word": "Privatleben",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Seit dem neuen Job habe ich kaum noch Zeit für mein Privatleben.",
+    "zh": "自從換了新工作，我幾乎沒有時間留給私生活了。",
+    "m": 1,
+    "form": [
+     "Privatleben"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "neu",
+      "f": [
+       "neuen"
+      ]
+     },
+     {
+      "w": "Job",
+      "f": [
+       "Job"
+      ]
+     },
+     {
+      "w": "haben",
+      "f": [
+       "habe"
+      ]
+     },
+     {
+      "w": "kaum",
+      "f": [
+       "kaum"
+      ]
+     },
+     {
+      "w": "noch",
+      "f": [
+       "noch"
+      ]
+     },
+     {
+      "w": "Zeit",
+      "f": [
+       "Zeit"
+      ]
+     }
+    ]
+   },
+   "reason": "過私生活搭配不自然，保留私生活"
+  },
+  {
+   "word": "Proviant",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Als Proviant nehmen wir Brot, Käse und ein paar Äpfel mit.",
+    "zh": "我們帶麵包、起司和幾顆蘋果，當作路上的糧食。",
+    "m": 2,
+    "form": [
+     "Proviant"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "mitnehmen",
+      "f": [
+       "nehmen",
+       "mit"
+      ]
+     },
+     {
+      "w": "Brot",
+      "f": [
+       "Brot"
+      ]
+     },
+     {
+      "w": "Käse",
+      "f": [
+       "Käse"
+      ]
+     },
+     {
+      "w": "Apfel",
+      "f": [
+       "Äpfel"
+      ]
+     }
+    ]
+   },
+   "reason": "麵包和蘋果不算乾糧，改標第 2 義旅途的糧食"
+  },
+  {
+   "word": "Redemittel-Kärtchen",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Mit den Redemittel-Kärtchen üben wir in kleinen Gruppen, wie man sich am Telefon beschwert.",
+    "zh": "我們分成小組，用表達用語小卡練習怎麼在電話中投訴。",
+    "m": 1,
+    "form": [
+     "Redemittel-Kärtchen"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "üben",
+      "f": [
+       "üben"
+      ]
+     },
+     {
+      "w": "klein",
+      "f": [
+       "kleinen"
+      ]
+     },
+     {
+      "w": "Gruppe",
+      "f": [
+       "Gruppen"
+      ]
+     },
+     {
+      "w": "Telefon",
+      "f": [
+       "Telefon"
+      ]
+     },
+     {
+      "w": "beschweren",
+      "f": [
+       "beschwert"
+      ]
+     }
+    ]
+   },
+   "reason": "原譯讀成用小卡分組，調整語序"
+  },
+  {
+   "word": "Reifendruck",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Vor der langen Fahrt in den Urlaub hat Papa den Reifendruck und das Öl kontrolliert.",
+    "zh": "開長途車去度假之前，爸爸檢查了胎壓和機油。",
+    "m": 1,
+    "form": [
+     "Reifendruck"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "lang",
+      "f": [
+       "langen"
+      ]
+     },
+     {
+      "w": "Fahrt",
+      "f": [
+       "Fahrt"
+      ]
+     },
+     {
+      "w": "Urlaub",
+      "f": [
+       "Urlaub"
+      ]
+     },
+     {
+      "w": "Papa",
+      "f": [
+       "Papa"
+      ]
+     },
+     {
+      "w": "Öl",
+      "f": [
+       "Öl"
+      ]
+     },
+     {
+      "w": "kontrollieren",
+      "f": [
+       "kontrolliert"
+      ]
+     }
+    ]
+   },
+   "reason": "時間與行程堆疊，拆開但不加原因"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": []
+}
