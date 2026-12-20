@@ -2,7 +2,7 @@
 
 德語版「My First Words」單字資料的自動生成流程（A1～B1，5,566 詞條）。
 
-**狀態：正式輪次 `W0001`～`W0056`（5,566 詞條）在 2026-12-14 全部生成完，`state.json` 是 `W0056`、`done`；排程任務都已暫停。生成之後的修正寫在覆蓋檔 `fix/de_overrides.json`，成品是 `final/de_final.json`（由 `scripts/de_finalize.py` 產生，不手改）。經過與實測結果見 `docs/de_pipeline.md` 第 ⑤ 段。**
+**狀態：正式輪次 `W0001`～`W0056`（5,566 詞條）在 2026-12-14 全部生成完；排程任務都已暫停。生成之後的修正寫在覆蓋檔 `fix/de_overrides.json`，成品是 `final/de_final.json`（由 `scripts/de_finalize.py` 產生，不手改）。經過與實測結果見 `docs/de_pipeline.md` 第 ⑤ 段。例句（25,060 句）在 2026-12-20 全部生成完，`state.json` 現在是 `E0055`、`done`；成品是 `final/de_examples.json`，見第 ⑥ 段。**
 
 | 位置 | 內容 |
 |---|---|
@@ -12,7 +12,8 @@
 | `b1/` | B1 測試用的 100 字樣本檔與計畫檔 |
 | `word/`、`word_log/` | 正式輪次的輪次檔、各階段輸出、定稿 `W####F.json` 與回報（AI 與總管的產出，不手改） |
 | `fix/de_overrides.json` | 生成之後的修正（覆蓋檔） |
-| `final/` | 成品 `de_final.json` 與報告 `de_final_report.md` |
+| `fix/de_example_overrides.json` | 例句的修正（覆蓋檔） |
+| `final/` | 單字成品 `de_final.json`、例句成品 `de_examples.json` 與各自的報告 |
 | `de_paradigm.json` | 12 個極不規則動詞的完整變化 |
 | `de_word_index.json` | 全部詞條與級別（給檢查程式查） |
 | `de_used_emoji.txt` | 已用過的 emoji（總管每輪更新） |
