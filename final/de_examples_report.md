@@ -3,7 +3,7 @@
 - 輪次 58 輪，詞條 5566 個、義項 6265 個、例句 25060 句
 - 成品 de_examples.json sha256 `6f5a08a27bd3d4d421f8ba633f6cc345c733f9045e083681d0ef44d12e4b36ef`
 - 覆蓋檔 sha256 `f8ea2b09f89a92e91484a39094f52ce7ff574b1aa2997df11d5690cd7094c492`：339 筆，修改的摘要 `2ce18a13eb9e7e38bde7ec39fbd6ebbc5b0d35a73ad6b45fd18a3a4938ffa81c`
-- 輸入 133 個檔的總雜湊 `5754d6391ba6c429908cee54c04e77c98863efc63f3e00963a9a66b88edf0cfe`（每個檔一行「sha256、兩個空格、路徑」，依路徑排序後串接再算）
+- 輸入 133 個檔的總雜湊 `a5d345092adbf8bb7cdfb573209b1c8a4389c53af4471b45ac5ef746ba236f25`（每個檔一行「sha256、兩個空格、路徑」，依路徑排序後串接再算）
 - 「（收件紀錄）」是總管紀錄裡用到的欄位的摘要：每一批的清冊 sha256、每一輪的結果與定稿 sha256；其他欄位不算
 - 檢查：58 輪每一輪改之前、改之後各跑一次 F 階段檢查，都沒有 ERROR；全部句子沒有重複
 
@@ -379,7 +379,7 @@
 
 - `de_word_index.json` `804c6b5ac2330351e7dd2fa6a8f017102f116ccc2d98cfeca456a722f9884a96`
 - `final/de_final.json` `a41fcae88b441e6661c368c7f230187f68a636854d2ebb62b06ea990ccdcc11d`
-- `scripts/de_app_export.py` `8256661c2ebb28055da88dc8a8f192b8963f93a7d558d943b267812210132505`
+- `scripts/de_app_export.py` `3ae7e7267656c45210f62096b09234756fe0acb18c9daa568d7284919626ffab`
 - `scripts/de_check_example.py` `4443f503ca292dd5fdb4e8ca1a176c6eef020a77cf6053f00d342480e81cefb7`
 - `scripts/de_check_rules_example.json` `cc93c1d84393027f2cf543459f662c470ee881702efc306e04e06be78117dab4`
 - `scripts/de_check_word.py` `7741515276f09beeadae8f747b281a0bfa9a683e395a61f562134503a9f13e14`

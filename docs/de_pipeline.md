@@ -761,7 +761,7 @@ python3 -I tests/run_random_b1.py [次數]                         # 預設 100 
 1. 管線在停點（`done`），沒有執行中或排隊的總管、沒有開著的交付 PR。
 2. 各輪的定稿（`word/W####F.json`）與輪次檔是 AI 與總管的產出，**不改**。修正寫進覆蓋檔 `fix/de_overrides.json`，套用之後輸出到 `final/`。`final/` 也不手改。
 3. `scripts/de_finalize.py` 是離線工具：總管、workflow、排程任務都不呼叫它；它不寫 `state.json`、`metrics/`、`word/`、`word_log/`。這個 repo 的 PR 只要不帶交付檔名，總管判 `ignored`（見「開 PR 與合併的時機」）。
-4. 之後進 App 的來源是 `final/de_final.json`。
+4. 之後進 App 的來源是 `final/de_final.json`，加上例句成品 `final/de_examples.json`（見「App 的匯入檔」）。
 
 **用法**
 
@@ -847,6 +847,21 @@ python3 -I -m unittest discover -s tests -p test_de_example_finalize.py
 - **統一 `lemmas`**：`nur`、`auch`、`sogar`、`denn` 拿掉，`noch`、`schon`、`erst`、`sehr`、`ganz`、`viel` 漏列的補上。只處理剛好是這個拼法的字（大小寫不分），`ganze`、`viele` 這類變化形不動；目標字佔的位置、`weder … noch` 的 `noch` 不補（`weder` 前面的 `noch` 照補；後面有兩個以上的 `noch` 時不補，列在報告要人看）。統一前後各定位一次，目標字或留下的字換了位置就失敗。
 - **`lemmas` 的口徑**：帶負號的數值（`minus zehn Grad`）整個當數字，`minus` 不列；`andere`、`anderen` 等多數寫成 `ander`，和詞條 `andere` 拼法不同，以後要用 `lemmas` 對詞條時由程式對應，不逐句改。
 - **什麼時候要重產**：定稿、輪次檔、清冊、覆蓋檔、單字成品、索引檔、報告列的程式與規則、收件紀錄裡用到的欄位，任何一個變了。`test_de_example_finalize.py` 會比對已提交的成品，忘了重產就失敗。之後若再切新的例句批，做完之前這支程式跑不過（清冊列的輪次還沒有定稿）。
+
+### App 的匯入檔（`final/de_app_import.json`）
+
+`scripts/de_app_export.py` 把單字成品與例句成品併成一個檔，給 App 後台用「欄位覆蓋」匯入。例句放在各義項的 `examples`，每句只帶 `de`、`zh`、`m`、`form`。不手改，一律重產：
+
+```
+# 只改了 de_app_export.py：先照上一節重產例句成品（它的報告記了這支程式的 sha256，例句內容不會變），再跑這一行
+python3 -I scripts/de_app_export.py --repo . --out final --expect-words 5566 --expect-sentences 25060
+# 只比對、不寫檔：同一行加 --verify
+python3 -I -m unittest discover -s tests -p test_de_app_export.py
+```
+
+- 單字成品、索引檔、例句成品或這支程式任何一個變了就要重產；忘了重產，`test_de_app_export.py` 會失敗。
+- 例句的檢查和 App 後台的匯入規則相同，另外每個意思至少要有一句。例句成品讀不到就失敗，不會產生沒有例句的檔。
+- 匯入後用來核對的數字在 `final/de_app_import_report.md`。
 
 ## 這一版沒有的（A5）
 
