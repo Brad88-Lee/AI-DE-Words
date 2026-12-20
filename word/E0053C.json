@@ -1,0 +1,1022 @@
+{
+ "p_check_id": "183a207d2e446b37",
+ "decisions": [
+  {
+   "word": "spielerisch",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯以遊戲般的方式學語言通順，只是換說法"
+  },
+  {
+   "word": "spielerisch",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯通順，只是換說法"
+  },
+  {
+   "word": "Staat",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "中文必須選定長幼，表妹是常規譯法；B 的「我有個」改變了 Meine 的指稱"
+  },
+  {
+   "word": "Staatsvertrag",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯保留國家間條約，B 的修譯只是換說法"
+  },
+  {
+   "word": "Staatsvertrag",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Rundfunk 涵蓋電台和電視，邦際協定的語境中原譯只保留了廣播電台。"
+  },
+  {
+   "word": "Stäbchen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "小棍子正是義項用詞，原譯沒有錯"
+  },
+  {
+   "word": "Stadtbach",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯讀得懂；B 用河岸形容小溪不貼切"
+  },
+  {
+   "word": "Stadtführung",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：適合帶小孩家庭把家長攜帶小孩的動作和家庭疊成生硬的名詞組。"
+  },
+  {
+   "word": "Stadtführung",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 加了原文沒有的比較「更多」"
+  },
+  {
+   "word": "Stadtpark",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句 laufen 配中文跑步沒有錯；B 的放鬆一下不如放空貼近 den Kopf frei bekommen"
+  },
+  {
+   "word": "Stand",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的修譯丟掉義項的狀態"
+  },
+  {
+   "word": "Stand-by-Gerät",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "B 的中文用排插，台灣慣用延長線"
+  },
+  {
+   "word": "Standesamt",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句單獨看得懂，補國家只是加資訊"
+  },
+  {
+   "word": "Stärke",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：用 körperliche Stärke 和 zurückgewinnen 清楚交代恢復的是體力，原句的 seine Stärke 指涉不明。"
+  },
+  {
+   "word": "Stärke",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：風的強度會增強重複使用強，應說風勢增強。"
+  },
+  {
+   "word": "Stärke",
+   "path": "senses[1].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：mit kaltem Wasser hineinrühren 沒說清楚先調開澱粉，再把它拌進布丁的順序。"
+  },
+  {
+   "word": "stärken",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "心臟強壯是正常搭配，B 加了原文沒有的更"
+  },
+  {
+   "word": "stecken lassen",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "Ladekabel in der Steckdose 是常見口語說法"
+  },
+  {
+   "word": "steigern",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：wir brauchen 明指我們需要更多人手，in der Halle 說的是人手要安排在哪裡。"
+  },
+  {
+   "word": "steigern",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "下半場明顯進步是體育報導的正常說法"
+  },
+  {
+   "word": "steigern",
+   "path": "senses[1].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：風勢增強成一場真正的暴風把名詞和動詞硬接，中文通常說風越刮越大。"
+  },
+  {
+   "word": "Stellenanzeige",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "應徵廣告是中文常見說法"
+  },
+  {
+   "word": "stets",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "始終用在告示沒有錯，只是換說法"
+  },
+  {
+   "word": "Steuerfachangestellte",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "中文必須選定長幼，姊姊是常規譯法；B 的「我有個」改變了 Meine 的指稱"
+  },
+  {
+   "word": "Stillleben",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：靜物畫畫的是讓兩個畫字相連，改用描繪使動詞清楚。"
+  },
+  {
+   "word": "Stilrichtung",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "改寫成 extra：同意 B 補上 Malerei 的範圍；B 的中文丟掉義項的流派，改譯保留風格流派"
+  },
+  {
+   "word": "Stilrichtung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯讀得懂，只是換說法"
+  },
+  {
+   "word": "Stimmübung",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：先從一個發聲練習開始重複標記了開始。"
+  },
+  {
+   "word": "Straßenrand",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 把 wachsen 改成開著並換了地點說法"
+  },
+  {
+   "word": "streicheln",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "可愛動物區正是台灣對 Streichelzoo 的說法"
+  },
+  {
+   "word": "streicheln",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯讀得懂，只是換說法"
+  },
+  {
+   "word": "Strichzeichnung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：一幅我們湖邊房子的線條畫把題材和地點都擠到畫前面，拆開後較清楚。"
+  },
+  {
+   "word": "Struktur",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的修譯丟掉義項的結構"
+  },
+  {
+   "word": "strukturieren",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯通順，只是換說法"
+  },
+  {
+   "word": "Studienwahl",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "高年級學生合理；B 的年紀較大的大學生不自然"
+  },
+  {
+   "word": "Studienwahl",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：im letzten Jahr 原句可能指去年或在校最後一年，改成 Schuljahr 消除歧義。"
+  },
+  {
+   "word": "stundenlang",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原文用現在式描述長時間講電話，原譯的講了容易限定成已結束的一次事件。"
+  },
+  {
+   "word": "stundenlang",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：在機場長達數小時的等待之後照搬德文名詞結構，用動詞等表達較自然。"
+  },
+  {
+   "word": "Surfen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的修譯丟掉目標字 Surfen 的上網義"
+  },
+  {
+   "word": "süßen",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯沒有錯，只是換說法"
+  },
+  {
+   "word": "süßen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "改寫成 extra：原譯以「你的咖啡」為喜歡的主體；B 的修譯丟掉調甜（süßen），改以你為主詞並保留調甜"
+  },
+  {
+   "word": "Tabu",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：alt 在這裡指存在已久，古老的禁忌容易讓人聯想到古代習俗。"
+  },
+  {
+   "word": "Tages-Kurs",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "B 改了原句的內容，原句沒有錯"
+  },
+  {
+   "word": "Tageslicht",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯通順，只是換說法"
+  },
+  {
+   "word": "Tageslicht",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "im Norden 單獨看得懂，補國家只是加資訊"
+  },
+  {
+   "word": "Tagesordnung",
+   "path": "senses[0].examples[3]",
+   "type": "sense_mismatch",
+   "action": "skip",
+   "reason": "同意原句用的是慣用語而非議程義；但 B 的中文「開會時」和「會議開始前」矛盾，且情境和第 3 句（會前寄議程）雷同，改寫成 extra"
+  },
+  {
+   "word": "tagsüber",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：在白天的在在問句中多餘，白天本身就能做時間修飾語。"
+  },
+  {
+   "word": "tagsüber",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：夏天在白天把兩層時間直接用介系詞疊接，在中文不自然。"
+  },
+  {
+   "word": "Tanztee",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：附現場音樂像在說商品附贈音樂，舞會情境應直接說有現場演奏。"
+  },
+  {
+   "word": "Tanztee",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯讀得懂；B 加了原文沒有的現場"
+  },
+  {
+   "word": "Tätigkeitsbericht",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：bis zum nächsten Freitag 包含下週五當日，之前有把截止日排除的可能。"
+  },
+  {
+   "word": "tatkräftig",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "被認為是 gilt als 的標準譯法；B 加了原文沒有的也"
+  },
+  {
+   "word": "Teamarbeit",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Teamarbeit machen 在問工作方式時搭配生硬，應用 mögen 表達偏好。"
+  },
+  {
+   "word": "Teambesprechung",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：星期與時刻直接串成每週一九點容易誤讀，應拆開表達。"
+  },
+  {
+   "word": "teamfähig",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯準確，只是換說法"
+  },
+  {
+   "word": "technologisch",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯自然，B 的修譯反而較生硬"
+  },
+  {
+   "word": "Teekesselchen",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：鳴笛容易使人聯想到車輛或船隻，這裡是水壺發出的哨聲。"
+  },
+  {
+   "word": "Teilung",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：家事的劃分的名詞搭配不自然，分配家事可表達同一義項。"
+  },
+  {
+   "word": "Teilzeitstelle",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：arbeitet in einer Teilzeitstelle 的搭配生硬，德文一般說 eine Teilzeitstelle haben。"
+  },
+  {
+   "word": "telefonisch",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：進行一段簡短的電話談話名詞疊接生硬，改成通過電話。"
+  },
+  {
+   "word": "Telefonstimme",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "改寫成 extra：原譯「講電話聲音」搭配生硬；B 改成語氣失去 Telefonstimme 的聲音義，改寫並保留講電話時的聲音"
+  },
+  {
+   "word": "Telefonstimme",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "改寫成 extra：原譯「講電話聲音」搭配生硬；B 的修譯失去 Telefonstimme 的名詞義，改寫並保留講電話時的聲音"
+  },
+  {
+   "word": "Textaufbau",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯沒有錯；B 改成問怎麼安排"
+  },
+  {
+   "word": "Theaterproduktion",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句 im Rathaus 修飾演出很自然；B 用過去式 lief 和 schon gesehen 搭配不順"
+  },
+  {
+   "word": "Theaterproduktion",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：劇場成本語境中的 Technik 指燈光音響等技術設備，單譯技術看不出花費的項目。"
+  },
+  {
+   "word": "Themenbereich",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "改寫成 extra：原譯是直譯；B 的修譯丟掉主題範圍的「範圍」，保留義項用詞"
+  },
+  {
+   "word": "Themenbereich",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的修譯丟掉義項的領域"
+  },
+  {
+   "word": "Themenbereich",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "B 的德文 jeweils 和 jeden 重複，反而不自然"
+  },
+  {
+   "word": "Theoriezeit",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：理論課時間持續兩個小時重複標出時間概念。"
+  },
+  {
+   "word": "Tierarztbesuch",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "小貓是 junge Katze 的自然譯法"
+  },
+  {
+   "word": "Tierhandlung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "中文必須選定長幼，姊姊是常規譯法；B 的「我有個」改變了 Meine 的指稱"
+  },
+  {
+   "word": "Tierheim",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "mit den Hunden helfen 是自然的口語說法"
+  },
+  {
+   "word": "Tierschutz",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：專題日是 Projekttag 的直譯，沒有清楚表達要安排一整天活動。"
+  },
+  {
+   "word": "Tierschutz",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "投入可不帶受詞，原譯通順"
+  },
+  {
+   "word": "Tischlerei",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "中文必須選定長幼，哥哥是常規譯法；B 的「我有個」改變了 Mein 的指稱"
+  },
+  {
+   "word": "Tischmanieren",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯沒有錯，只是換說法"
+  },
+  {
+   "word": "todmüde",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "筋疲力盡地回到家是正常說法"
+  },
+  {
+   "word": "Toilettengang",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 把 Pause 改成停靠，原譯沒有錯"
+  },
+  {
+   "word": "Tour-Auto",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句單獨看得懂，只是換說法"
+  },
+  {
+   "word": "Tourismusbranche",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "搶手可修飾技能，原譯沒有錯"
+  },
+  {
+   "word": "Tourismusbroschüre",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 把 Tipps für Ausflüge 改成推薦去處，偏離原文"
+  },
+  {
+   "word": "Tourismusmesse",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 加了原文沒有的旅遊特色"
+  },
+  {
+   "word": "Tournee",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：一場有五十場音樂會的辛苦巡迴演出重複使用場，拆出巡演場次後更清楚。"
+  },
+  {
+   "word": "Tratsch",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：über die Nachbarn 說的是以鄰居為內容，鄰居的閒話也可能是鄰居說的話。"
+  },
+  {
+   "word": "Traumjob",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "改寫成 extra：原譯「工時又好」的又多餘；B 的修譯加了原文沒有的條件語氣「還要」，改成單純的問句"
+  },
+  {
+   "word": "Traummann",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯理想男人對應義項；B 的理想對象丟掉男人"
+  },
+  {
+   "word": "Traumreise",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：為了去紐西蘭的夢想之旅把想去的動作放到修飾語，改為表達實現旅行夢想。"
+  },
+  {
+   "word": "Trauzeuge",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "中文必須選定長幼，哥哥是常規譯法；B 的「我有個」改變了 Mein 的指稱"
+  },
+  {
+   "word": "Treffen",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句的 Treffen 沒有指明是會議、會面或聚會，補出朋友作為聚會對象。"
+  },
+  {
+   "word": "Trinkwasser",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "噴泉的水是否可飲是德國常見情境；B 的中文丟掉飲用水"
+  },
+  {
+   "word": "Trinkwasser",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：沒有安全取得的管道堆疊多個成分，把 keinen sicheren Zugang 直接改成無法可靠取得。"
+  },
+  {
+   "word": "Truppe",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "B 的 Truppe von Soldaten 冗贅不自然，原句已能看出部隊義"
+  },
+  {
+   "word": "türkisch",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "改寫成 extra：同意 B 用 türkisch geschrieben 明說語言；B 的中文「兒童區有專門的區域」重複，改譯配合 Kinderbibliothek"
+  }
+ ],
+ "extra": [
+  {
+   "word": "Stilrichtung",
+   "path": "senses[0].examples[0]",
+   "value": {
+    "de": "Welche Stilrichtung magst du in der Malerei?",
+    "zh": "在繪畫方面，你喜歡哪一種風格流派？",
+    "m": 1,
+    "form": [
+     "Stilrichtung"
+    ],
+    "len": "短",
+    "lemmas": [
+     {
+      "w": "mögen",
+      "f": [
+       "magst"
+      ]
+     },
+     {
+      "w": "Malerei",
+      "f": [
+       "Malerei"
+      ]
+     }
+    ]
+   },
+   "reason": "同意 B 補上 Malerei 的範圍；B 的中文丟掉義項的流派，改譯保留風格流派"
+  },
+  {
+   "word": "süßen",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Süßt du den Kaffee lieber mit Zucker oder mit Süßstoff?",
+    "zh": "你喝咖啡時，比較喜歡用糖還是用代糖調甜？",
+    "m": 1,
+    "form": [
+     "Süßt"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Kaffee",
+      "f": [
+       "Kaffee"
+      ]
+     },
+     {
+      "w": "gern",
+      "f": [
+       "lieber"
+      ]
+     },
+     {
+      "w": "Zucker",
+      "f": [
+       "Zucker"
+      ]
+     },
+     {
+      "w": "Süßstoff",
+      "f": [
+       "Süßstoff"
+      ]
+     }
+    ]
+   },
+   "reason": "原譯以「你的咖啡」為喜歡的主體；B 的修譯丟掉調甜（süßen），改以你為主詞並保留調甜"
+  },
+  {
+   "word": "Tagesordnung",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Bevor die Diskussion beginnt, möchte die Chefin noch einen Punkt auf die Tagesordnung setzen.",
+    "zh": "討論開始前，主管想在議程上再加一個議題。",
+    "m": 1,
+    "form": [
+     "Tagesordnung"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Diskussion",
+      "f": [
+       "Diskussion"
+      ]
+     },
+     {
+      "w": "beginnen",
+      "f": [
+       "beginnt"
+      ]
+     },
+     {
+      "w": "mögen",
+      "f": [
+       "möchte"
+      ]
+     },
+     {
+      "w": "Chefin",
+      "f": [
+       "Chefin"
+      ]
+     },
+     {
+      "w": "noch",
+      "f": [
+       "noch"
+      ]
+     },
+     {
+      "w": "Punkt",
+      "f": [
+       "Punkt"
+      ]
+     },
+     {
+      "w": "setzen",
+      "f": [
+       "setzen"
+      ]
+     }
+    ]
+   },
+   "reason": "an der Tagesordnung sein 不是議程義，換成用議程義的新句"
+  },
+  {
+   "word": "Telefonstimme",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Warum benutzt du bei Kunden immer deine freundliche Telefonstimme?",
+    "zh": "你跟客戶講電話時，為什麼總是用那種親切的聲音？",
+    "m": 1,
+    "form": [
+     "Telefonstimme"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "benutzen",
+      "f": [
+       "benutzt"
+      ]
+     },
+     {
+      "w": "Kunde",
+      "f": [
+       "Kunden"
+      ]
+     },
+     {
+      "w": "immer",
+      "f": [
+       "immer"
+      ]
+     },
+     {
+      "w": "freundlich",
+      "f": [
+       "freundliche"
+      ]
+     }
+    ]
+   },
+   "reason": "原譯「講電話聲音」搭配生硬；B 改成語氣失去 Telefonstimme 的聲音義，改寫並保留講電話時的聲音"
+  },
+  {
+   "word": "Telefonstimme",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Im Callcenter lernen die neuen Mitarbeiter, wie man eine ruhige und klare Telefonstimme trainiert.",
+    "zh": "在客服中心，新進員工學習怎麼把講電話時的聲音練得平穩又清晰。",
+    "m": 1,
+    "form": [
+     "Telefonstimme"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Callcenter",
+      "f": [
+       "Callcenter"
+      ]
+     },
+     {
+      "w": "lernen",
+      "f": [
+       "lernen"
+      ]
+     },
+     {
+      "w": "neu",
+      "f": [
+       "neuen"
+      ]
+     },
+     {
+      "w": "Mitarbeiter",
+      "f": [
+       "Mitarbeiter"
+      ]
+     },
+     {
+      "w": "ruhig",
+      "f": [
+       "ruhige"
+      ]
+     },
+     {
+      "w": "klar",
+      "f": [
+       "klare"
+      ]
+     },
+     {
+      "w": "trainieren",
+      "f": [
+       "trainiert"
+      ]
+     }
+    ]
+   },
+   "reason": "原譯「講電話聲音」搭配生硬；B 的修譯失去 Telefonstimme 的名詞義，改寫並保留講電話時的聲音"
+  },
+  {
+   "word": "Themenbereich",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Die mündliche Prüfung umfasst Fragen aus fünf verschiedenen Themenbereichen.",
+    "zh": "口試的題目涵蓋五個不同的主題範圍。",
+    "m": 1,
+    "form": [
+     "Themenbereichen"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "mündlich",
+      "f": [
+       "mündliche"
+      ]
+     },
+     {
+      "w": "Prüfung",
+      "f": [
+       "Prüfung"
+      ]
+     },
+     {
+      "w": "umfassen",
+      "f": [
+       "umfasst"
+      ]
+     },
+     {
+      "w": "Frage",
+      "f": [
+       "Fragen"
+      ]
+     },
+     {
+      "w": "verschieden",
+      "f": [
+       "verschiedenen"
+      ]
+     }
+    ]
+   },
+   "reason": "原譯是直譯；B 的修譯丟掉主題範圍的「範圍」，保留義項用詞"
+  },
+  {
+   "word": "Traumjob",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Was wäre für dich ein Traumjob mit guten Arbeitszeiten?",
+    "zh": "對你來說，什麼會是工時不錯的理想工作？",
+    "m": 2,
+    "form": [
+     "Traumjob"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "sein",
+      "f": [
+       "wäre"
+      ]
+     },
+     {
+      "w": "gut",
+      "f": [
+       "guten"
+      ]
+     },
+     {
+      "w": "Arbeitszeit",
+      "f": [
+       "Arbeitszeiten"
+      ]
+     }
+    ]
+   },
+   "reason": "原譯「工時又好」的又多餘；B 的修譯加了原文沒有的條件語氣「還要」，改成單純的問句"
+  },
+  {
+   "word": "türkisch",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "In der Kinderbibliothek stehen türkisch geschriebene Bücher und Zeitschriften in einer eigenen Abteilung.",
+    "zh": "兒童圖書館裡有一個專區，擺放用土耳其語寫的書和雜誌。",
+    "m": 2,
+    "form": [
+     "türkisch"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Kinderbibliothek",
+      "f": [
+       "Kinderbibliothek"
+      ]
+     },
+     {
+      "w": "stehen",
+      "f": [
+       "stehen"
+      ]
+     },
+     {
+      "w": "schreiben",
+      "f": [
+       "geschriebene"
+      ]
+     },
+     {
+      "w": "Buch",
+      "f": [
+       "Bücher"
+      ]
+     },
+     {
+      "w": "Zeitschrift",
+      "f": [
+       "Zeitschriften"
+      ]
+     },
+     {
+      "w": "eigen",
+      "f": [
+       "eigenen"
+      ]
+     },
+     {
+      "w": "Abteilung",
+      "f": [
+       "Abteilung"
+      ]
+     }
+    ]
+   },
+   "reason": "同意 B 用 türkisch geschrieben 明說語言；B 的中文「兒童區有專門的區域」重複，改譯配合 Kinderbibliothek"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": []
+}
