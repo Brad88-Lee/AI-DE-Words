@@ -4,17 +4,21 @@
 
 用法：
   python3 -I scripts/de_example_finalize.py --repo . --overrides fix/de_example_overrides.json --out final
-          --expect-rounds 58 --expect-senses 6265 --expect-sentences 25060 [--verify]
+          --expect-rounds 58 --expect-senses 6265 --expect-sentences 25060 --expect-changes <64 碼> [--verify]
 
 做的事：
   1. 讀 word/manifest_*.json（例句的切批清冊）與它們列的每一輪。輪次檔照 de_check_example.py 的規則驗格式，
-     並和單字成品、索引檔、清冊核對；定稿的 sha256 要等於總管收件時記的（metrics/de_example_batch_*.json、state.json）。
+     並和單字成品、索引檔、清冊核對；定稿的 sha256 要等於總管收件時記的（metrics/de_example_batch_*.json、state.json），
+     收件結果要是 ok，清冊的 sha256 要等於換批時記的，後面批次的清冊在 prior 記的定稿 sha256 也要相同。
      word/ 裡的 E#### 輪次檔、定稿要和清冊列的輪次一一對應。單字成品的每個義項剛好出現一次。
   2. 套覆蓋檔。每筆先核對原句（整個例句物件的 sha256），對不上就失敗，什麼都不寫。
+     --expect-changes 是核准的整批修改的摘要（change_digest：每一筆的位置與新值）。句數、義項數看不出覆蓋檔少了幾筆，
+     所以正式重產一定要帶；有意改覆蓋檔時，核對過新的清單再換這個值。不帶時只在報告列出摘要。
   3. 統一 lemmas：DROP 的字不列、ADD 的字漏列就補上（見下面兩個常數）。目標字佔的位置不算。
+     先用完整的 lemmas 定位，改完再定位一次；目標字或留下的任何一筆換了位置就失敗。
   4. 每一輪改之前、改之後各跑一次 de_check_example 的 F 階段檢查。改之前或改之後有任何 ERROR 就失敗；
      改之後新增的 WARN 列在報告，不擋。全部輪次合起來再查一次句子重複（正規化後相同就失敗）。
-  5. 兩個檔都先寫成暫存檔，再換上去：<out>/de_examples.json（一個詞條一行，順序同單字成品）
+  5. 兩個檔都先完整寫成暫存檔，再依序換上去：<out>/de_examples.json（一個詞條一行，順序同單字成品）
      與 <out>/de_examples_report.md（記成品與全部輸入的 sha256）。
   --verify：不寫檔。重產一次，和 <out> 裡現有的兩個檔逐位元比；不同就結束碼 1。
 
@@ -29,7 +33,8 @@
 
 成品的格式：[{"round": "E####", "word": "…", "senses": [{"i": 0, "examples": [例句物件, …]}]}, …]
 
-結束碼：0＝完成（或核對通過）、1＝資料對不上或檢查沒過、2＝用法或環境錯誤。1、2 都不寫任何檔。
+結束碼：0＝完成（或核對通過）、1＝資料對不上或檢查沒過、2＝用法或環境錯誤。
+檢查沒過、寫暫存檔失敗時，原有的兩個檔都不動。只有「換上去」做到一半失敗時可能一新一舊：訊息會寫明，要重產並跑 --verify。
 """
 import argparse
 import copy
@@ -54,7 +59,8 @@ ITEM_KEYS = {"round", "word", "sense", "example", "old_sha256", "new", "basis", 
 # lemmas 的約定（和 prompts/de_prompt_A_example.md 相同）。只處理剛好是這個拼法的字（大小寫不分），不動變化形。
 DROP = ("nur", "auch", "sogar", "denn")                  # 不列
 ADD = ("noch", "schon", "erst", "sehr", "ganz", "viel")  # 要列
-WEDER = re.compile(r"\bweder\b.*\bnoch\b", re.I)         # weder … noch 的 noch 是連接詞，不補
+WEDER = re.compile(r"\bweder\b", re.I)                   # weder … noch 的 noch 是連接詞，不補（見 conj_noch）
+NOCH = re.compile(r"\bnoch\b", re.I)
 
 
 def _int(v):
@@ -63,24 +69,56 @@ def _int(v):
 
 # ---------- 讀 ----------
 
-def load_recorded(repo):
-    """總管收件時記的定稿 sha256：{輪次: sha256}。已換批的在 metrics/，最後一批還在 state.json。"""
-    out = {}
+def load_receipts(repo):
+    """總管的收件紀錄：{批次: {"manifest_sha256", "results": {輪次: (結果, 定稿的 sha256)}}}。
+    已換批的在 metrics/，最後一批還在 state.json。只取這支程式用到的欄位，別的欄位變了不影響成品與報告。"""
+    out, first = {}, {}
     paths = sorted(glob.glob(os.path.join(repo, "metrics", "de_example_batch_*.json"))) + [os.path.join(repo, "state.json")]
     for p in paths:
         d = jparse(read_bytes(p, "批次紀錄"), f"批次紀錄 {os.path.basename(p)} ")
         b = d.get("batch") if isinstance(d, dict) else None
         if not isinstance(b, dict) or b.get("kind") != "example":
             continue
-        if not isinstance(b.get("results"), dict):
-            raise Fatal(f"批次紀錄的 results 不是物件：{p}")
+        if not isinstance(b.get("results"), dict) or not isinstance(b.get("batch_id"), str):
+            raise Fatal(f"批次紀錄的 batch_id 不是字串，或 results 不是物件：{p}")
+        res = {}
         for rid, r in b["results"].items():
-            h = r.get("f_sha256") if isinstance(r, dict) else None
-            if h is None:
-                continue
-            if out.setdefault(rid, h) != h:
-                raise Mismatch(f"{rid} 的定稿在兩份批次紀錄裡的 sha256 不同")
+            if not isinstance(r, dict):
+                raise Fatal(f"批次紀錄 {rid} 的結果不是物件：{p}")
+            res[rid] = (r.get("outcome"), r.get("f_sha256"))
+            if first.setdefault(rid, res[rid]) != res[rid]:
+                raise Mismatch(f"{rid} 的定稿在兩份批次紀錄裡的結果或 sha256 不同")
+        rec = {"manifest_sha256": b.get("manifest_sha256"), "results": res}
+        if out.setdefault(b["batch_id"], rec) != rec:
+            raise Mismatch(f"批次 {b['batch_id']} 有兩份內容不同的紀錄")
     return out
+
+
+def check_receipts(receipts, manifests, final_sha):
+    """清冊、收件紀錄、定稿三邊互相核對。manifests＝{批次: (清冊, sha256)}，final_sha＝{輪次: 定稿的 sha256}。"""
+    home = {r["round"]: bid for bid, (man, _) in manifests.items() for r in man["rounds"]}
+    for bid, (man, h) in manifests.items():
+        rec = receipts.get(bid)
+        if rec is None:
+            raise Mismatch(f"批次 {bid} 沒有收件紀錄")
+        if rec["manifest_sha256"] != h:
+            raise Mismatch(f"批次 {bid} 的清冊和換批時記的 sha256 不同")
+        rids = [r["round"] for r in man["rounds"]]
+        for rid in rids:
+            outcome, want = rec["results"].get(rid, (None, None))
+            if want is None or want != final_sha[rid]:
+                raise Mismatch(f"{rid} 的定稿和總管收件時記的 sha256 不同（或沒有紀錄）")
+            if outcome != "ok":
+                raise Mismatch(f"{rid} 的收件結果不是 ok：{outcome}")
+        extra = sorted(set(rec["results"]) - set(rids))
+        if extra:
+            raise Mismatch(f"批次 {bid} 的收件紀錄有清冊沒列的輪次：{extra}")
+        for p in man.get("prior") or []:
+            if home.get(p["round"]) != p["batch_id"] or final_sha[p["round"]] != p["f_sha256"]:
+                raise Mismatch(f"{p['round']} 的定稿或批次和 {bid} 清冊的 prior 記的不同")
+    extra = sorted(set(receipts) - set(manifests))
+    if extra:
+        raise Mismatch(f"收件紀錄有清冊沒有的批次：{extra}")
 
 
 def load_all(repo, rules):
@@ -89,7 +127,7 @@ def load_all(repo, rules):
     fb, ib = read_bytes(os.path.join(repo, FINAL), "單字成品"), read_bytes(os.path.join(repo, INDEX), "索引檔")
     source = S.Source(fb, ib)
     inputs = [(FINAL, sha(fb)), (INDEX, sha(ib))]
-    where = {}
+    where, manifests = {}, {}
     for p in sorted(glob.glob(os.path.join(word, "manifest_*.json"))):
         raw = read_bytes(p, "清冊")
         name = os.path.basename(p)
@@ -97,6 +135,7 @@ def load_all(repo, rules):
         if name != f"manifest_{man['batch_id']}.json":
             raise Mismatch(f"清冊的檔名和批次不同：{name}（{man['batch_id']}）")
         inputs.append(("word/" + name, sha(raw)))
+        manifests[man["batch_id"]] = (man, sha(raw))
         for r in man["rounds"]:
             if r["round"] in where:
                 raise Mismatch(f"{r['round']} 出現在兩份清冊")
@@ -108,16 +147,17 @@ def load_all(repo, rules):
         got = {m.group(1) for m in (re.fullmatch(pat, n) for n in names) if m}
         if got != set(where):
             raise Mismatch(f"{what}和清冊列的輪次不同：少 {sorted(set(where) - got)}、多 {sorted(got - set(where))}")
-    recorded = load_recorded(repo)
+    receipts = load_receipts(repo)
+    raw_f = {rid: read_bytes(os.path.join(word, rid + "F.json"), "定稿") for rid in sorted(where)}
+    check_receipts(receipts, manifests, {rid: sha(f) for rid, f in raw_f.items()})
+    inputs.append(("（收件紀錄）", S.sha256(S.canon(receipts))))
     rids, rounds, finals, home = sorted(where), {}, {}, {}
     for rid in rids:
         raw = read_bytes(os.path.join(word, rid + ".json"), "輪次檔")
         rnd = C.validate_round(jparse(raw, f"輪次檔 {rid} "), rules.version)
         S.check_identity(rnd, rid + ".json", rid, where[rid]["batch_id"])
         S.verify_round(rnd, raw, source, where[rid])
-        f = read_bytes(os.path.join(word, rid + "F.json"), "定稿")
-        if recorded.get(rid) != sha(f):
-            raise Mismatch(f"{rid} 的定稿和總管收件時記的 sha256 不同（或沒有紀錄）")
+        f = raw_f[rid]
         rounds[rid], finals[rid] = rnd, jparse(f, f"定稿 {rid}F ")
         inputs += [(f"word/{rid}.json", sha(raw)), (f"word/{rid}F.json", sha(f))]
         for w in rnd["words"]:
@@ -164,6 +204,12 @@ def check_overrides(data):
     return data["items"]
 
 
+def change_digest(items):
+    """整批修改的摘要：每一筆的位置與新值（不含根據、日期與順序）。少一筆、換位置、改新值都會變。"""
+    return S.sha256(S.canon(sorted([it["round"], it["word"], it["sense"], it["example"], S.sha256(S.canon(it["new"]))]
+                                   for it in items)))
+
+
 # ---------- 改 ----------
 
 def locate(finals, it):
@@ -198,55 +244,79 @@ def apply_items(finals, items):
     return log
 
 
-def unify_lemmas(x, word, sense, pos_set, limit=20000):
-    """照 DROP、ADD 統一一句的 lemmas。回傳 (新的 lemmas, 拿掉的字, 補上的字)；定位不了就 Mismatch。"""
-    keep, removed = [], []
-    for it in x["lemmas"]:
-        if it["w"] in DROP and len(it["f"]) == 1 and it["f"][0].casefold() == it["w"]:
-            removed.append(it["w"])
-        else:
-            keep.append(it)
+def conj_noch(de):
+    """(是 weder … noch 連接詞的 noch 的位置, 分不清楚的位置)。weder 前面的 noch 是副詞；
+    weder 後面只有一個 noch 就是連接詞；有兩個以上時可能是並列，也可能有副詞，程式不判斷。"""
+    w = WEDER.search(de)
+    after = [m.span() for m in NOCH.finditer(de, w.end())] if w else []
+    return (after, []) if len(after) < 2 else ([], after)
 
+
+def is_drop(it):
+    return it["w"].casefold() in DROP and len(it["f"]) == 1 and it["f"][0].casefold() == it["w"].casefold()
+
+
+def unify_lemmas(x, word, sense, pos_set, limit=20000):
+    """照 DROP、ADD 統一一句的 lemmas。回傳 (新的 lemmas, 拿掉的字, 補上的字)；定位不了、或位置變了就 Mismatch。"""
     def where(lemmas):
         an = C.analyze(x["de"], word, sense, x["form"], lemmas, pos_set, limit)
         if an["target"] is None or an["lemmas"] is None:
             raise Mismatch(f"「{word}」的這一句定位不了目標字或 lemmas：{x['de']}（{'；'.join(m for _, m in an['findings'])}）")
-        return an
+        return an["target"], an["lemmas"]
 
-    an = where(keep)
-    used = list(an["target"]) + [sp for g in an["lemmas"] for sp in g]
-    rows = [(g[0][0], it) for g, it in zip(an["lemmas"], keep)]
-    added = []
-    skip = {"noch"} if WEDER.search(x["de"]) else set()
+    # 一定用完整的 lemmas 定位：先拿掉再定位，會看不到標錯的字，也可能讓同形的目標字換位置（兩個 fahre、一個 los）。
+    target, groups = where(x["lemmas"])
+    rows, removed, added = [], [], []
+    for g, it in zip(groups, x["lemmas"]):
+        if is_drop(it):
+            removed.append(it["w"].casefold())
+        else:
+            rows.append((g, it))
+    used = list(target) + [sp for g, _ in rows for sp in g]
+    conj, unclear = conj_noch(x["de"])
     for m in re.finditer(r"[^\W\d_]+", x["de"]):
         w, sp = m.group().casefold(), m.span()
-        if w in ADD and w not in skip and w != word and sp in C.candidates(x["de"], m.group(), "word") \
+        if w in ADD and w != word and sp not in conj and sp not in unclear and sp in C.candidates(x["de"], m.group(), "word") \
                 and all(sp[1] <= a or sp[0] >= b for a, b in used):
-            rows.append((sp[0], {"w": w, "f": [m.group()]}))
+            rows.append(([sp], {"w": w, "f": [m.group()]}))
             added.append(w)
     if not removed and not added:
         return x["lemmas"], removed, added
-    out = [it for _, it in sorted(rows, key=lambda r: r[0])]
-    if where(out)["target"] != an["target"]:
-        raise Mismatch(f"「{word}」的這一句統一 lemmas 之後，目標字的位置變了：{x['de']}")
+    rows.sort(key=lambda r: r[0][0])
+    out = [it for _, it in rows]
+    target2, groups2 = where(out)
+    if list(target2) != list(target) or [list(g) for g in groups2] != [list(g) for g, _ in rows]:
+        raise Mismatch(f"「{word}」的這一句統一 lemmas 之後，目標字或別的字的位置變了，要人改寫句子：{x['de']}")
     return out, removed, added
+
+
+def unclear_noch(x, word, sense, pos_set, limit=20000):
+    """weder 後面有兩個以上的 noch，而且有沒標到的：程式沒有補，要人看。"""
+    _, spans = conj_noch(x["de"])
+    if not spans:
+        return False
+    an = C.analyze(x["de"], word, sense, x["form"], x["lemmas"], pos_set, limit)
+    used = list(an["target"]) + [sp for g in an["lemmas"] for sp in g]
+    return any(all(sp[1] <= a or sp[0] >= b for a, b in used) for sp in spans)
 
 
 def unify_all(rids, rounds, finals, limit):
     count = {w: [0, 0] for w in DROP + ADD}
-    touched = 0
+    touched, unclear = 0, []
     for rid in rids:
         for rec, e in zip(rounds[rid]["words"], finals[rid]):
             pos_set = {s["pos"] for s in rec["senses"]}
             for sense, s in zip(rec["senses"], e["senses"]):
-                for x in s["examples"]:
+                for j, x in enumerate(s["examples"]):
                     x["lemmas"], removed, added = unify_lemmas(x, rec["word"], sense, pos_set, limit)
                     touched += bool(removed or added)
                     for w in removed:
                         count[w][0] += 1
                     for w in added:
                         count[w][1] += 1
-    return count, touched
+                    if unclear_noch(x, rec["word"], sense, pos_set, limit):
+                        unclear.append(f"{rid} {rec['word']} 義項 {s['i']} 第 {j} 句")
+    return count, touched, unclear
 
 
 # ---------- 檢查 ----------
@@ -284,15 +354,18 @@ def tidy(e):
             for x in s["examples"]]} for s in e["senses"]]}
 
 
-def build(repo, ov_bytes, expect_rounds=None, expect_senses=None, expect_sentences=None):
+def build(repo, ov_bytes, expect_rounds=None, expect_senses=None, expect_sentences=None, expect_changes=None):
     """回傳 ({檔名: 內容（bytes）}, 摘要)。不寫任何檔。"""
     rules = C.Rules(os.path.join(HERE, "de_check_rules_example.json"))
     limit = rules.param("search_limit", 20000)
     items = check_overrides(jparse(ov_bytes, "覆蓋檔"))
+    changes = change_digest(items)
+    if expect_changes is not None and changes != expect_changes:
+        raise Mismatch(f"覆蓋檔的修改和核准的不同：{len(items)} 筆、摘要 {changes}，預期 {expect_changes}")
     source, rids, rounds, finals, inputs = load_all(repo, rules)
     before = {rid: run_check(rounds[rid], finals[rid], rules, "改之前") for rid in rids}
     log = apply_items(finals, items)
-    count, touched = unify_all(rids, rounds, finals, limit)
+    count, touched, unclear = unify_all(rids, rounds, finals, limit)
     warns = [(rid, w) for rid in rids
              for w in sorted(run_check(rounds[rid], finals[rid], rules, "改之後") - before[rid])]
     check_unique(rids, finals)
@@ -313,11 +386,13 @@ def build(repo, ov_bytes, expect_rounds=None, expect_senses=None, expect_sentenc
     rep = ["# de_example_finalize 報告", "",
            f"- 輪次 {len(rids)} 輪，詞條 {len(merged)} 個、義項 {n_senses} 個、例句 {n_sent} 句",
            f"- 成品 de_examples.json sha256 `{sha(text)}`",
-           f"- 覆蓋檔 sha256 `{sha(ov_bytes)}`：{len(items)} 筆",
+           f"- 覆蓋檔 sha256 `{sha(ov_bytes)}`：{len(items)} 筆，修改的摘要 `{changes}`",
            f"- 輸入 {len(inputs)} 個檔的總雜湊 `{digest}`（每個檔一行「sha256、兩個空格、路徑」，依路徑排序後串接再算）",
+           "- 「（收件紀錄）」是總管紀錄裡用到的欄位的摘要：每一批的清冊 sha256、每一輪的結果與定稿 sha256；其他欄位不算",
            f"- 檢查：{len(rids)} 輪每一輪改之前、改之後各跑一次 F 階段檢查，都沒有 ERROR；全部句子沒有重複",
            "", "## 統一 lemmas", "", f"改了 {touched} 句。", "", "| 字 | 拿掉 | 補上 |", "|---|---|---|"]
     rep += [f"| {w} | {a} | {b} |" for w, (a, b) in count.items()]
+    rep += ["", f"`weder` 後面有兩個以上的 `noch`、程式沒有補、要人看的：{'、'.join(unclear) or '無'}。"]
     rep += ["", "## 覆蓋檔的修改", ""]
     rep += [f"- {at}：{'、'.join(diff)}（{basis}，{date}）" for at, diff, basis, date in log] or ["- 無"]
     rep += ["", "## 改之後新增的 WARN（不擋，要人看）", ""]
@@ -330,8 +405,12 @@ def build(repo, ov_bytes, expect_rounds=None, expect_senses=None, expect_sentenc
 
 def publish(out_dir, files):
     """兩個檔都先完整寫成暫存檔，再依序換上去；寫暫存檔時出錯，原有的檔不動。
-    換到一半中斷的話，報告裡記的成品 sha256 會和成品對不上，--verify 查得出來。"""
+    換到一半失敗會明講（Fatal）；程式被中斷的話，報告裡記的成品 sha256 會和成品對不上，--verify 查得出來。"""
     os.makedirs(out_dir, exist_ok=True)
+    for name in OUT_FILES:
+        p = os.path.join(out_dir, name)
+        if os.path.lexists(p) and not os.path.isfile(p):
+            raise Fatal(f"{p} 已經存在，而且不是檔案")
     tmps = []
     try:
         for name in OUT_FILES:
@@ -342,8 +421,11 @@ def publish(out_dir, files):
                 f.flush()
                 os.fsync(f.fileno())
             os.chmod(tmp, 0o644)
-        for tmp, name in tmps:
-            os.replace(tmp, os.path.join(out_dir, name))
+        for n, (tmp, name) in enumerate(tmps):
+            try:
+                os.replace(tmp, os.path.join(out_dir, name))
+            except OSError as e:
+                raise Fatal(f"換上 {name} 失敗：{e}" + ("；前面的檔已經換新，兩個檔都要重產並跑 --verify" if n else ""))
     finally:
         for tmp, _ in tmps:
             if os.path.exists(tmp):
@@ -371,13 +453,14 @@ def main(argv=None):
     ap.add_argument("--expect-rounds", type=int)
     ap.add_argument("--expect-senses", type=int)
     ap.add_argument("--expect-sentences", type=int)
+    ap.add_argument("--expect-changes", metavar="SHA256")
     ap.add_argument("--verify", action="store_true")
     args = ap.parse_args(argv)
     try:
         if not args.out or not args.repo:
             raise Fatal("--repo、--out 不能是空字串")
         files, note = build(args.repo, read_bytes(args.overrides, "覆蓋檔"),
-                            args.expect_rounds, args.expect_senses, args.expect_sentences)
+                            args.expect_rounds, args.expect_senses, args.expect_sentences, args.expect_changes)
         if args.verify:
             verify(args.out, files)
             print(f"[de_example_finalize] 核對通過：{args.out} 的兩個檔和重產的結果相同（{note}）")

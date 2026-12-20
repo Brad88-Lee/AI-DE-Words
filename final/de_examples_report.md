@@ -1,9 +1,10 @@
 # de_example_finalize 報告
 
 - 輪次 58 輪，詞條 5566 個、義項 6265 個、例句 25060 句
-- 成品 de_examples.json sha256 `d922e5da073317419753cde6c399ad19f8b9ddf1917f80a37b49e46433a309a0`
-- 覆蓋檔 sha256 `4f543802e06e89f43b58e1e20272dcb9fba975f8d5fd57d9e090ccc3e2d24487`：337 筆
-- 輸入 132 個檔的總雜湊 `7583c0f0fa900da2950c261c5c08e344a59031e1d77d639cd5a9048345828a10`（每個檔一行「sha256、兩個空格、路徑」，依路徑排序後串接再算）
+- 成品 de_examples.json sha256 `6f5a08a27bd3d4d421f8ba633f6cc345c733f9045e083681d0ef44d12e4b36ef`
+- 覆蓋檔 sha256 `f8ea2b09f89a92e91484a39094f52ce7ff574b1aa2997df11d5690cd7094c492`：339 筆，修改的摘要 `2ce18a13eb9e7e38bde7ec39fbd6ebbc5b0d35a73ad6b45fd18a3a4938ffa81c`
+- 輸入 133 個檔的總雜湊 `5754d6391ba6c429908cee54c04e77c98863efc63f3e00963a9a66b88edf0cfe`（每個檔一行「sha256、兩個空格、路徑」，依路徑排序後串接再算）
+- 「（收件紀錄）」是總管紀錄裡用到的欄位的摘要：每一批的清冊 sha256、每一輪的結果與定稿 sha256；其他欄位不算
 - 檢查：58 輪每一輪改之前、改之後各跑一次 F 階段檢查，都沒有 ERROR；全部句子沒有重複
 
 ## 統一 lemmas
@@ -22,6 +23,8 @@
 | sehr | 0 | 12 |
 | ganz | 0 | 5 |
 | viel | 0 | 13 |
+
+`weder` 後面有兩個以上的 `noch`、程式沒有補、要人看的：無。
 
 ## 覆蓋檔的修改
 
@@ -215,6 +218,7 @@
 - E0018 wohl 義項 0 第 2 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
 - E0018 wolkenlos 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
 - E0018 zeigen 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0018 Zeitungstext 義項 0 第 3 句：lemmas（抽查：原形，2026-12-20）
 - E0018 zerschneiden 義項 0 第 0 句：zh（抽查：中譯，2026-12-20）
 - E0018 zumachen 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
 - E0018 zurückbleiben 義項 0 第 0 句：zh（抽查：中譯，2026-12-20）
@@ -311,6 +315,7 @@
 - E0028 Plastiktüte 義項 0 第 3 句：de、zh、lemmas（抽查：中譯，2026-12-20）
 - E0028 Po 義項 0 第 0 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
 - E0028 Porto 義項 0 第 3 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
+- E0028 rumänisch 義項 0 第 1 句：lemmas（抽查：原形，2026-12-20）
 - E0029 satt 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
 - E0029 Satzteil 義項 0 第 1 句：zh（抽查：中譯，2026-12-20）
 - E0029 schmal 義項 0 第 3 句：zh（抽查：句子和指定的意思不合，2026-12-20）
@@ -378,7 +383,7 @@
 - `scripts/de_check_example.py` `4443f503ca292dd5fdb4e8ca1a176c6eef020a77cf6053f00d342480e81cefb7`
 - `scripts/de_check_rules_example.json` `cc93c1d84393027f2cf543459f662c470ee881702efc306e04e06be78117dab4`
 - `scripts/de_check_word.py` `7741515276f09beeadae8f747b281a0bfa9a683e395a61f562134503a9f13e14`
-- `scripts/de_example_finalize.py` `e9c7ac6db096d60986c3dbd7d065f714d4e988f83584a599346daee13d3a0583`
+- `scripts/de_example_finalize.py` `882e2c282dc983ddbd5efd6bde7021453e4a4e34cc5cd194f9814cb3d6e0be60`
 - `scripts/de_example_src.py` `e9037a57db022ca6dbc74c5bf50077993fab44bd5a3f0e9d4648df6aa2c0e246`
 - `scripts/de_finalize.py` `ced5fabd5c5849f156425473e94490113f6a50c58cbef238ddc37228a314f543`
 - `scripts/de_schema.py` `934b6eb4e99b6e39ddd19eca719c24e19136c3dae5f6c974ebfc501cf7ab73b8`
@@ -387,4 +392,5 @@
 - `word/manifest_formal-A2.json` `e58739dfe1b33fa1cd3d4f1f6f69de8e1960266dd4cd9feedfe9e5608211af94`
 - `word/manifest_formal-B1.json` `13052a74d437363326dd8f4785615a4ffe81dc6d420c776668be0cc7fb4460f9`
 - `word/manifest_trial1.json` `b10b4f8f795efcc59b723c42a3ae2aabf2ef2cae4413a1349533bd14df8d78a7`
-- `（覆蓋檔）` `4f543802e06e89f43b58e1e20272dcb9fba975f8d5fd57d9e090ccc3e2d24487`
+- `（收件紀錄）` `1a35f5fd4798cc85f28b667329d7a746e5dd38ec63579494e1e684dc9785248a`
+- `（覆蓋檔）` `f8ea2b09f89a92e91484a39094f52ce7ff574b1aa2997df11d5690cd7094c492`
