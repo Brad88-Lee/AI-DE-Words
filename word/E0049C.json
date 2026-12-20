@@ -1,0 +1,866 @@
+{
+ "p_check_id": "56b468a6cead2e3b",
+ "decisions": [
+  {
+   "word": "infrage kommen",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "改寫進 extra"
+  },
+  {
+   "word": "Inhaltspunkt",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：寫一些東西是 schreiben Sie etwas 的生硬直譯。"
+  },
+  {
+   "word": "Inhaltspunkt",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：考試寫信的情境中，處理內容要點的搭配不自然。"
+  },
+  {
+   "word": "Inhaltspunkt",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：用幾句話處理要點不符合中文描述寫作的慣用搭配。"
+  },
+  {
+   "word": "Inlandsflug",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：這班國內航班重複使用班，換量詞即可保留意思。"
+  },
+  {
+   "word": "Innenstadt",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Schwester 沒有指明長幼，原譯指定為姊姊。"
+  },
+  {
+   "word": "irgendjemand",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：有沒有任何人照譯 irgendjemand，在中文疑問句裡不自然。"
+  },
+  {
+   "word": "Jahresabschluss",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯「稅務局會找我們麻煩」自然且等義，不必改"
+  },
+  {
+   "word": "jeweilig",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：單獨顯示時原句沒有交代各自指哪些場所。"
+  },
+  {
+   "word": "Jugenderlebnis",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：青少年時期經歷的語序生硬，應將時期和一段重要經歷分開。"
+  },
+  {
+   "word": "Kaiserschmarrn",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：bevor sie ihn serviert 指奶奶端上煎餅之前，原譯把上桌接在奶奶後面容易誤讀。"
+  },
+  {
+   "word": "kaufmännisch",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：商業職業訓練把兩個類別直接疊在一起，改成修飾清楚的說法。"
+  },
+  {
+   "word": "kaufmännisch",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯把英文直接與良好的商業知識並列，缺少表達語言能力的動詞。"
+  },
+  {
+   "word": "kaufmännisch",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：商人直覺在中文不是自然的搭配，應交代敏銳的是商業情境裡的價格判斷。"
+  },
+  {
+   "word": "kausal",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "B 的修句和第 2 句句型相同、又和第 4 句同為頭痛話題；原句短問句可接受"
+  },
+  {
+   "word": "kausal",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：德文課今天我們的詞序讓時間和課程的關係不清楚。"
+  },
+  {
+   "word": "Kindergärtner",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Bruder 沒有指出長幼，原譯加入哥哥的身分。"
+  },
+  {
+   "word": "Kinderhaus",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「上托育中心」是台灣自然說法，B 改變了主語"
+  },
+  {
+   "word": "Klatsch",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "Duden 收 einen kleinen Klatsch halten，可數用法成立；B 的 für etwas Klatsch 反而不自然"
+  },
+  {
+   "word": "Klatsch",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "für einen Klatsch 的可數用法成立，原句自然"
+  },
+  {
+   "word": "Klettern",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：攀岩讓我覺得很好玩混用了兩種表達感受的句型。"
+  },
+  {
+   "word": "Klettertour",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯直接用很累形容行程，也沒交代上面指攀登後所到的高處。"
+  },
+  {
+   "word": "Klimaschutz",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：日常氣候保護的直譯沒有表達 im Alltag 指日常生活裡可以採取的行動。"
+  },
+  {
+   "word": "Klimaschutz",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：簡單貢獻在中文不像是形容一項實際做法。"
+  },
+  {
+   "word": "Klobürste",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "im Drogeriemarkt … mitbringen 是自然德文"
+  },
+  {
+   "word": "Kluge",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：例句沒有前文，單用 die Kluge 無法知道是在哪群人中指認她。"
+  },
+  {
+   "word": "knüpfen",
+   "path": "senses[0].examples[2]",
+   "type": "sense_mismatch",
+   "action": "skip",
+   "reason": "ein Netz knüpfen 正是以打結編成，屬第 1 義；B 的修句與第 1 句重複"
+  },
+  {
+   "word": "Kochtag",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "養老院在台灣也通用，屬用詞偏好"
+  },
+  {
+   "word": "Kommen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：遜色一半逐字翻譯 halb so schön，沒有自然呈現這句致謝裡的誇飾語氣。"
+  },
+  {
+   "word": "Kommunikationsmittel",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "「無線電」在中文也可指無線電機，對講機範圍反而太窄"
+  },
+  {
+   "word": "Komplex",
+   "path": "senses[0].examples[2]",
+   "type": "sense_mismatch",
+   "action": "skip",
+   "reason": "改寫進 extra"
+  },
+  {
+   "word": "Komplex",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：問題由問題組成的複合體這種說法重複且生硬，應說清楚各個問題構成一個整體。"
+  },
+  {
+   "word": "Komplex",
+   "path": "senses[1].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "sich Komplexe machen 是常見口語；B 的修句和第 1 句的 keine Komplexe haben 重複"
+  },
+  {
+   "word": "Konkurrent",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "Unser größter Konkurrent ist billiger 是自然德文"
+  },
+  {
+   "word": "Konkurrent",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：開了一家競爭對手把競爭對手錯當成開設的店面。"
+  },
+  {
+   "word": "Konsequenz",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：有心理準備會有後果把兩層動詞接在一起，語意不順。"
+  },
+  {
+   "word": "Konsequenz",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的譯文看不出第 2 義「結論」；原譯可接受"
+  },
+  {
+   "word": "kontaktfreudig",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：樂於與人交往多了的比較形式在中文不自然。"
+  },
+  {
+   "word": "Konzertveranstalter",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句的 Konzert 沒有交代類型，補上 Popkonzert 讓第 2 義的演唱會成立。"
+  },
+  {
+   "word": "Konzertveranstalter",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "B 的修句冗長不自然；原句的中文已標明演唱會主辦單位"
+  },
+  {
+   "word": "koordinieren",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句沒有交代 Termine 是哪一類安排，中文直接猜成預約。"
+  },
+  {
+   "word": "Korrespondenz",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "改寫進 extra"
+  },
+  {
+   "word": "Kostprobe",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：小小展現了一下在這裡重複標示程度，搭配也不自然。"
+  },
+  {
+   "word": "Kreislauf",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：血液循環比較弱直譯 schwach，中文通常說循環不太好。"
+  },
+  {
+   "word": "Kreislauf",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句單獨看不出 Kreislauf 和 Container 分別指哪種循環和容器。"
+  },
+  {
+   "word": "kreuz und quer",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原句只用 gefahren，沒有表明是自己開車，改用 radeln 讓移動方式明確。"
+  },
+  {
+   "word": "Kriegsende",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：beim Kriegsende 與持續居住的情境搭配不自然，改用 zur Zeit des Kriegsendes。"
+  },
+  {
+   "word": "Kulturfestival",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯把整個地區和數量直接疊在一起，沒有自然呈現遊客來自當地各處。"
+  },
+  {
+   "word": "Kundenbestellung",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：這筆大的客戶訂單把形容詞和名詞堆得生硬，改用中文慣用的大訂單。"
+  },
+  {
+   "word": "Kundenbetreuung",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "改寫進 extra"
+  },
+  {
+   "word": "Kundenbetreuung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：大客戶的客戶關係維護重複堆疊客戶，改成動詞短語。"
+  },
+  {
+   "word": "Kundendaten",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯的句尾疊了兩層疑問結構，把疑問詞放回地點會更清楚。"
+  },
+  {
+   "word": "Kundendatenbank",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯直接說輸入新客戶，沒有把 eintragen 指登錄客戶資料的意思說清楚。"
+  },
+  {
+   "word": "Kundendatenbank",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：die neue Adresse ändern 容易讀成修改本來就已經是新地址的資料。"
+  },
+  {
+   "word": "Kundenservice",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "Der Kundenservice war sehr freundlich 是自然德文，屬第 1 義"
+  },
+  {
+   "word": "Kundentermin",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：有個客戶會面不是自然的中文搭配。"
+  },
+  {
+   "word": "Kundentermin",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：在慕尼黑的客戶會面被改到的名詞與被動結構疊得生硬。"
+  },
+  {
+   "word": "Kundentermin",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：中文通常用跟客戶見面表達這類行程。"
+  },
+  {
+   "word": "Kundentermin",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：有三個客戶會面不符合中文的動詞和量詞搭配。"
+  },
+  {
+   "word": "Kunstakademie",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：開放日沒有說清楚 Tag der offenen Tür 指學校開放給外界參觀。"
+  },
+  {
+   "word": "Kunstführung",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：給家庭參加的搭配生硬，用全家自然呈現 für Familien。"
+  },
+  {
+   "word": "Künstlergruppe",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Schwester 未指定姊妹長幼，gehört zu 的成員身分也不宜直譯為人屬於團體。"
+  },
+  {
+   "word": "künstlerisch",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：從藝術上來看混用了兩種觀看角度的句型。"
+  },
+  {
+   "word": "Kursabschluss",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：為了課程結業直接照搬德文介系詞結構，改成交代結業所需條件。"
+  },
+  {
+   "word": "Kursangebot",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：最新的秋季開設課程不適合直接當成單一可查閱的項目。"
+  },
+  {
+   "word": "Kursangebot",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：am Wochenende 也可以解讀成週末進行調整，改用 fürs Wochenende 明確修飾課程。"
+  },
+  {
+   "word": "Kursbeginn",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：noch 指開課前還有變動，原譯的又暗示先前已換過一次。"
+  },
+  {
+   "word": "Kursbeginn",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：單指月份的延期通常用 auf Oktober，不加定冠詞。"
+  },
+  {
+   "word": "Kursempfehlung",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：謝謝你的課程推薦是名詞直譯，中文用推薦這門課自然表達感謝。"
+  },
+  {
+   "word": "Kursempfehlung",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "改寫進 extra"
+  },
+  {
+   "word": "Kursempfehlung",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "改寫進 extra"
+  },
+  {
+   "word": "kurzhalten",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：表示自己做決定的 selbst 是實詞，原稿漏列。"
+  },
+  {
+   "word": "Kurzüberblick",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "改寫進 extra"
+  },
+  {
+   "word": "Laktose-Intoleranz",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "Hafermilch im Kaffee trinken 是自然德文"
+  },
+  {
+   "word": "Lampenfieber",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "Lampenfieber 本身就是上台者的緊張，不會誤解"
+  },
+  {
+   "word": "Landesliga",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：spielt 沒交代運動項目，原譯加上了足球。"
+  },
+  {
+   "word": "landestypisch",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：一份具當地特色、有魚料理的自助餐把兩個長修飾語疊在一起，也不適合用一份形容飯店供應的自助餐。"
+  },
+  {
+   "word": "Landhaus",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：liegt ruhig 描述的是周圍環境，安靜地坐落把安靜誤接成動作的方式。"
+  }
+ ],
+ "extra": [
+  {
+   "word": "infrage kommen",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Eine Fahrt mit dem Zug nach Berlin könnte durchaus infrage kommen.",
+    "zh": "搭火車去柏林說不定是個可行的辦法。",
+    "m": 2,
+    "form": [
+     "infrage",
+     "kommen"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Fahrt",
+      "f": [
+       "Fahrt"
+      ]
+     },
+     {
+      "w": "Zug",
+      "f": [
+       "Zug"
+      ]
+     },
+     {
+      "w": "können",
+      "f": [
+       "könnte"
+      ]
+     },
+     {
+      "w": "durchaus",
+      "f": [
+       "durchaus"
+      ]
+     }
+    ]
+   },
+   "reason": "採用 B 的德文；könnte durchaus 是可能性，B 的「倒是可行」漏了可能的語氣"
+  },
+  {
+   "word": "Komplex",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Die Klinik ist ein riesiger Komplex mit eigener Apotheke und Kantine.",
+    "zh": "這家醫院是一個巨大的建築群，裡面有自己的藥局和員工餐廳。",
+    "m": 2,
+    "form": [
+     "Komplex"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Klinik",
+      "f": [
+       "Klinik"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "ist"
+      ]
+     },
+     {
+      "w": "riesig",
+      "f": [
+       "riesiger"
+      ]
+     },
+     {
+      "w": "eigen",
+      "f": [
+       "eigener"
+      ]
+     },
+     {
+      "w": "Apotheke",
+      "f": [
+       "Apotheke"
+      ]
+     },
+     {
+      "w": "Kantine",
+      "f": [
+       "Kantine"
+      ]
+     }
+    ]
+   },
+   "reason": "有藥局與餐廳的醫院是建築群，改標第 2 義；B 的軟體修句不自然"
+  },
+  {
+   "word": "Korrespondenz",
+   "path": "senses[0].examples[3]",
+   "value": {
+    "de": "Wer sich für diese Stelle im Büro bewirbt, muss in der Korrespondenz auf Englisch sicher sein.",
+    "zh": "想應徵這份辦公室的工作，就必須能熟練地用英文通信。",
+    "m": 1,
+    "form": [
+     "Korrespondenz"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Stelle",
+      "f": [
+       "Stelle"
+      ]
+     },
+     {
+      "w": "Büro",
+      "f": [
+       "Büro"
+      ]
+     },
+     {
+      "w": "bewerben",
+      "f": [
+       "bewirbt"
+      ]
+     },
+     {
+      "w": "müssen",
+      "f": [
+       "muss"
+      ]
+     },
+     {
+      "w": "Englisch",
+      "f": [
+       "Englisch"
+      ]
+     },
+     {
+      "w": "sicher",
+      "f": [
+       "sicher"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "sein"
+      ]
+     }
+    ]
+   },
+   "reason": "採用 B 的德文；B 的中文多了原文沒有的「商務」"
+  },
+  {
+   "word": "Kundenbetreuung",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Nach dem Kauf fragte die Kundenbetreuung zweimal telefonisch nach meiner Zufriedenheit.",
+    "zh": "買了東西之後，客戶關懷部門打了兩次電話來，問我是否滿意。",
+    "m": 2,
+    "form": [
+     "Kundenbetreuung"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Kauf",
+      "f": [
+       "Kauf"
+      ]
+     },
+     {
+      "w": "fragen",
+      "f": [
+       "fragte"
+      ]
+     },
+     {
+      "w": "zweimal",
+      "f": [
+       "zweimal"
+      ]
+     },
+     {
+      "w": "telefonisch",
+      "f": [
+       "telefonisch"
+      ]
+     },
+     {
+      "w": "Zufriedenheit",
+      "f": [
+       "Zufriedenheit"
+      ]
+     }
+    ]
+   },
+   "reason": "採用 B 的德文；B 譯「客服人員」看不出第 2 義客戶關懷"
+  },
+  {
+   "word": "Kursempfehlung",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Nach dem Einstufungstest bekommen alle Teilnehmer eine persönliche Kursempfehlung.",
+    "zh": "分級測驗後，每位學員都會收到針對個人的課程推薦。",
+    "m": 1,
+    "form": [
+     "Kursempfehlung"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Einstufungstest",
+      "f": [
+       "Einstufungstest"
+      ]
+     },
+     {
+      "w": "bekommen",
+      "f": [
+       "bekommen"
+      ]
+     },
+     {
+      "w": "Teilnehmer",
+      "f": [
+       "Teilnehmer"
+      ]
+     },
+     {
+      "w": "persönlich",
+      "f": [
+       "persönliche"
+      ]
+     }
+    ]
+   },
+   "reason": "「個人的」易誤讀，但 B 的「課程建議」失去目標字的推薦"
+  },
+  {
+   "word": "Kursempfehlung",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Hast du eine Kursempfehlung für jemanden, der Italienisch lernen will?",
+    "zh": "有人想學義大利文，你有推薦的課程嗎？",
+    "m": 1,
+    "form": [
+     "Kursempfehlung"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "haben",
+      "f": [
+       "Hast"
+      ]
+     },
+     {
+      "w": "Italienisch",
+      "f": [
+       "Italienisch"
+      ]
+     },
+     {
+      "w": "lernen",
+      "f": [
+       "lernen"
+      ]
+     },
+     {
+      "w": "wollen",
+      "f": [
+       "will"
+      ]
+     }
+    ]
+   },
+   "reason": "修飾語過長；B 改成「推薦哪門課」把是非問句改成疑問詞問句"
+  },
+  {
+   "word": "Kurzüberblick",
+   "path": "senses[0].examples[0]",
+   "value": {
+    "de": "Hier ist ein Kurzüberblick zum Kurs.",
+    "zh": "這裡是課程的簡要概覽。",
+    "m": 1,
+    "form": [
+     "Kurzüberblick"
+    ],
+    "len": "短",
+    "lemmas": [
+     {
+      "w": "hier",
+      "f": [
+       "Hier"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "ist"
+      ]
+     },
+     {
+      "w": "Kurs",
+      "f": [
+       "Kurs"
+      ]
+     }
+    ]
+   },
+   "reason": "採用 B 的德文；B 譯「介紹」失去目標字的概覽"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": []
+}
