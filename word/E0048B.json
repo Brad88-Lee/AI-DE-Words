@@ -1,0 +1,3316 @@
+{
+  "round": "E0048",
+  "a_sha256": "876a699394fedb1956ffd364fdc22fe32ca1766ef18cf8621c4a63917108c2ec",
+  "checked": 424,
+  "reviewed": [
+    [
+      "Gesprächsverhalten",
+      0,
+      0
+    ],
+    [
+      "Gesprächsverhalten",
+      0,
+      1
+    ],
+    [
+      "Gesprächsverhalten",
+      0,
+      2
+    ],
+    [
+      "Gesprächsverhalten",
+      0,
+      3
+    ],
+    [
+      "gestalten",
+      0,
+      0
+    ],
+    [
+      "gestalten",
+      0,
+      1
+    ],
+    [
+      "gestalten",
+      0,
+      2
+    ],
+    [
+      "gestalten",
+      0,
+      3
+    ],
+    [
+      "Geste",
+      0,
+      0
+    ],
+    [
+      "Geste",
+      0,
+      1
+    ],
+    [
+      "Geste",
+      0,
+      2
+    ],
+    [
+      "Geste",
+      0,
+      3
+    ],
+    [
+      "Gestik",
+      0,
+      0
+    ],
+    [
+      "Gestik",
+      0,
+      1
+    ],
+    [
+      "Gestik",
+      0,
+      2
+    ],
+    [
+      "Gestik",
+      0,
+      3
+    ],
+    [
+      "gestikulieren",
+      0,
+      0
+    ],
+    [
+      "gestikulieren",
+      0,
+      1
+    ],
+    [
+      "gestikulieren",
+      0,
+      2
+    ],
+    [
+      "gestikulieren",
+      0,
+      3
+    ],
+    [
+      "gestresst",
+      0,
+      0
+    ],
+    [
+      "gestresst",
+      0,
+      1
+    ],
+    [
+      "gestresst",
+      0,
+      2
+    ],
+    [
+      "gestresst",
+      0,
+      3
+    ],
+    [
+      "gestrig",
+      0,
+      0
+    ],
+    [
+      "gestrig",
+      0,
+      1
+    ],
+    [
+      "gestrig",
+      0,
+      2
+    ],
+    [
+      "gestrig",
+      0,
+      3
+    ],
+    [
+      "Gesundheitsförderung",
+      0,
+      0
+    ],
+    [
+      "Gesundheitsförderung",
+      0,
+      1
+    ],
+    [
+      "Gesundheitsförderung",
+      0,
+      2
+    ],
+    [
+      "Gesundheitsförderung",
+      0,
+      3
+    ],
+    [
+      "gewaltvoll",
+      0,
+      0
+    ],
+    [
+      "gewaltvoll",
+      0,
+      1
+    ],
+    [
+      "gewaltvoll",
+      0,
+      2
+    ],
+    [
+      "gewaltvoll",
+      0,
+      3
+    ],
+    [
+      "Gewirr",
+      0,
+      0
+    ],
+    [
+      "Gewirr",
+      0,
+      1
+    ],
+    [
+      "Gewirr",
+      0,
+      2
+    ],
+    [
+      "Gewirr",
+      0,
+      3
+    ],
+    [
+      "gewissenhaft",
+      0,
+      0
+    ],
+    [
+      "gewissenhaft",
+      0,
+      1
+    ],
+    [
+      "gewissenhaft",
+      0,
+      2
+    ],
+    [
+      "gewissenhaft",
+      0,
+      3
+    ],
+    [
+      "gierig",
+      0,
+      0
+    ],
+    [
+      "gierig",
+      0,
+      1
+    ],
+    [
+      "gierig",
+      0,
+      2
+    ],
+    [
+      "gierig",
+      0,
+      3
+    ],
+    [
+      "Glasscherbe",
+      0,
+      0
+    ],
+    [
+      "Glasscherbe",
+      0,
+      1
+    ],
+    [
+      "Glasscherbe",
+      0,
+      2
+    ],
+    [
+      "Glasscherbe",
+      0,
+      3
+    ],
+    [
+      "Gleichgültigkeit",
+      0,
+      0
+    ],
+    [
+      "Gleichgültigkeit",
+      0,
+      1
+    ],
+    [
+      "Gleichgültigkeit",
+      0,
+      2
+    ],
+    [
+      "Gleichgültigkeit",
+      0,
+      3
+    ],
+    [
+      "Globalisierung",
+      0,
+      0
+    ],
+    [
+      "Globalisierung",
+      0,
+      1
+    ],
+    [
+      "Globalisierung",
+      0,
+      2
+    ],
+    [
+      "Globalisierung",
+      0,
+      3
+    ],
+    [
+      "Glücksmoment",
+      0,
+      0
+    ],
+    [
+      "Glücksmoment",
+      0,
+      1
+    ],
+    [
+      "Glücksmoment",
+      0,
+      2
+    ],
+    [
+      "Glücksmoment",
+      0,
+      3
+    ],
+    [
+      "Gondel",
+      0,
+      0
+    ],
+    [
+      "Gondel",
+      0,
+      1
+    ],
+    [
+      "Gondel",
+      0,
+      2
+    ],
+    [
+      "Gondel",
+      0,
+      3
+    ],
+    [
+      "Grafiker",
+      0,
+      0
+    ],
+    [
+      "Grafiker",
+      0,
+      1
+    ],
+    [
+      "Grafiker",
+      0,
+      2
+    ],
+    [
+      "Grafiker",
+      0,
+      3
+    ],
+    [
+      "Grammatikkenntnisse",
+      0,
+      0
+    ],
+    [
+      "Grammatikkenntnisse",
+      0,
+      1
+    ],
+    [
+      "Grammatikkenntnisse",
+      0,
+      2
+    ],
+    [
+      "Grammatikkenntnisse",
+      0,
+      3
+    ],
+    [
+      "Grenzöffnung",
+      0,
+      0
+    ],
+    [
+      "Grenzöffnung",
+      0,
+      1
+    ],
+    [
+      "Grenzöffnung",
+      0,
+      2
+    ],
+    [
+      "Grenzöffnung",
+      0,
+      3
+    ],
+    [
+      "Grillfest",
+      0,
+      0
+    ],
+    [
+      "Grillfest",
+      0,
+      1
+    ],
+    [
+      "Grillfest",
+      0,
+      2
+    ],
+    [
+      "Grillfest",
+      0,
+      3
+    ],
+    [
+      "Großstadtgebiet",
+      0,
+      0
+    ],
+    [
+      "Großstadtgebiet",
+      0,
+      1
+    ],
+    [
+      "Großstadtgebiet",
+      0,
+      2
+    ],
+    [
+      "Großstadtgebiet",
+      0,
+      3
+    ],
+    [
+      "großzügig",
+      0,
+      0
+    ],
+    [
+      "großzügig",
+      0,
+      1
+    ],
+    [
+      "großzügig",
+      0,
+      2
+    ],
+    [
+      "großzügig",
+      0,
+      3
+    ],
+    [
+      "Grundlage",
+      0,
+      0
+    ],
+    [
+      "Grundlage",
+      0,
+      1
+    ],
+    [
+      "Grundlage",
+      0,
+      2
+    ],
+    [
+      "Grundlage",
+      0,
+      3
+    ],
+    [
+      "grundsätzlich",
+      0,
+      0
+    ],
+    [
+      "grundsätzlich",
+      0,
+      1
+    ],
+    [
+      "grundsätzlich",
+      0,
+      2
+    ],
+    [
+      "grundsätzlich",
+      0,
+      3
+    ],
+    [
+      "Grundtechnik",
+      0,
+      0
+    ],
+    [
+      "Grundtechnik",
+      0,
+      1
+    ],
+    [
+      "Grundtechnik",
+      0,
+      2
+    ],
+    [
+      "Grundtechnik",
+      0,
+      3
+    ],
+    [
+      "Gruppenmitglied",
+      0,
+      0
+    ],
+    [
+      "Gruppenmitglied",
+      0,
+      1
+    ],
+    [
+      "Gruppenmitglied",
+      0,
+      2
+    ],
+    [
+      "Gruppenmitglied",
+      0,
+      3
+    ],
+    [
+      "Grußformel",
+      0,
+      0
+    ],
+    [
+      "Grußformel",
+      0,
+      1
+    ],
+    [
+      "Grußformel",
+      0,
+      2
+    ],
+    [
+      "Grußformel",
+      0,
+      3
+    ],
+    [
+      "Gutachter",
+      0,
+      0
+    ],
+    [
+      "Gutachter",
+      0,
+      1
+    ],
+    [
+      "Gutachter",
+      0,
+      2
+    ],
+    [
+      "Gutachter",
+      0,
+      3
+    ],
+    [
+      "Gutshof",
+      0,
+      0
+    ],
+    [
+      "Gutshof",
+      0,
+      1
+    ],
+    [
+      "Gutshof",
+      0,
+      2
+    ],
+    [
+      "Gutshof",
+      0,
+      3
+    ],
+    [
+      "Haftung",
+      0,
+      0
+    ],
+    [
+      "Haftung",
+      0,
+      1
+    ],
+    [
+      "Haftung",
+      0,
+      2
+    ],
+    [
+      "Haftung",
+      0,
+      3
+    ],
+    [
+      "Hahn",
+      0,
+      0
+    ],
+    [
+      "Hahn",
+      0,
+      1
+    ],
+    [
+      "Hahn",
+      0,
+      2
+    ],
+    [
+      "Hahn",
+      0,
+      3
+    ],
+    [
+      "Hahn",
+      1,
+      0
+    ],
+    [
+      "Hahn",
+      1,
+      1
+    ],
+    [
+      "Hahn",
+      1,
+      2
+    ],
+    [
+      "Hahn",
+      1,
+      3
+    ],
+    [
+      "halboffiziell",
+      0,
+      0
+    ],
+    [
+      "halboffiziell",
+      0,
+      1
+    ],
+    [
+      "halboffiziell",
+      0,
+      2
+    ],
+    [
+      "halboffiziell",
+      0,
+      3
+    ],
+    [
+      "Hamster",
+      0,
+      0
+    ],
+    [
+      "Hamster",
+      0,
+      1
+    ],
+    [
+      "Hamster",
+      0,
+      2
+    ],
+    [
+      "Hamster",
+      0,
+      3
+    ],
+    [
+      "Handbuch",
+      0,
+      0
+    ],
+    [
+      "Handbuch",
+      0,
+      1
+    ],
+    [
+      "Handbuch",
+      0,
+      2
+    ],
+    [
+      "Handbuch",
+      0,
+      3
+    ],
+    [
+      "Handlung",
+      0,
+      0
+    ],
+    [
+      "Handlung",
+      0,
+      1
+    ],
+    [
+      "Handlung",
+      0,
+      2
+    ],
+    [
+      "Handlung",
+      0,
+      3
+    ],
+    [
+      "Handwerk",
+      0,
+      0
+    ],
+    [
+      "Handwerk",
+      0,
+      1
+    ],
+    [
+      "Handwerk",
+      0,
+      2
+    ],
+    [
+      "Handwerk",
+      0,
+      3
+    ],
+    [
+      "handwerklich",
+      0,
+      0
+    ],
+    [
+      "handwerklich",
+      0,
+      1
+    ],
+    [
+      "handwerklich",
+      0,
+      2
+    ],
+    [
+      "handwerklich",
+      0,
+      3
+    ],
+    [
+      "Handyrechnung",
+      0,
+      0
+    ],
+    [
+      "Handyrechnung",
+      0,
+      1
+    ],
+    [
+      "Handyrechnung",
+      0,
+      2
+    ],
+    [
+      "Handyrechnung",
+      0,
+      3
+    ],
+    [
+      "Handyverbot",
+      0,
+      0
+    ],
+    [
+      "Handyverbot",
+      0,
+      1
+    ],
+    [
+      "Handyverbot",
+      0,
+      2
+    ],
+    [
+      "Handyverbot",
+      0,
+      3
+    ],
+    [
+      "hängen bleiben",
+      0,
+      0
+    ],
+    [
+      "hängen bleiben",
+      0,
+      1
+    ],
+    [
+      "hängen bleiben",
+      0,
+      2
+    ],
+    [
+      "hängen bleiben",
+      0,
+      3
+    ],
+    [
+      "Hauptaufgabe",
+      0,
+      0
+    ],
+    [
+      "Hauptaufgabe",
+      0,
+      1
+    ],
+    [
+      "Hauptaufgabe",
+      0,
+      2
+    ],
+    [
+      "Hauptaufgabe",
+      0,
+      3
+    ],
+    [
+      "Hauptsaison",
+      0,
+      0
+    ],
+    [
+      "Hauptsaison",
+      0,
+      1
+    ],
+    [
+      "Hauptsaison",
+      0,
+      2
+    ],
+    [
+      "Hauptsaison",
+      0,
+      3
+    ],
+    [
+      "Hauptspeise",
+      0,
+      0
+    ],
+    [
+      "Hauptspeise",
+      0,
+      1
+    ],
+    [
+      "Hauptspeise",
+      0,
+      2
+    ],
+    [
+      "Hauptspeise",
+      0,
+      3
+    ],
+    [
+      "Häuschen",
+      0,
+      0
+    ],
+    [
+      "Häuschen",
+      0,
+      1
+    ],
+    [
+      "Häuschen",
+      0,
+      2
+    ],
+    [
+      "Häuschen",
+      0,
+      3
+    ],
+    [
+      "Hausmeistertätigkeit",
+      0,
+      0
+    ],
+    [
+      "Hausmeistertätigkeit",
+      0,
+      1
+    ],
+    [
+      "Hausmeistertätigkeit",
+      0,
+      2
+    ],
+    [
+      "Hausmeistertätigkeit",
+      0,
+      3
+    ],
+    [
+      "Hausordnung",
+      0,
+      0
+    ],
+    [
+      "Hausordnung",
+      0,
+      1
+    ],
+    [
+      "Hausordnung",
+      0,
+      2
+    ],
+    [
+      "Hausordnung",
+      0,
+      3
+    ],
+    [
+      "Haustür",
+      0,
+      0
+    ],
+    [
+      "Haustür",
+      0,
+      1
+    ],
+    [
+      "Haustür",
+      0,
+      2
+    ],
+    [
+      "Haustür",
+      0,
+      3
+    ],
+    [
+      "Heide",
+      0,
+      0
+    ],
+    [
+      "Heide",
+      0,
+      1
+    ],
+    [
+      "Heide",
+      0,
+      2
+    ],
+    [
+      "Heide",
+      0,
+      3
+    ],
+    [
+      "Heidebauer",
+      0,
+      0
+    ],
+    [
+      "Heidebauer",
+      0,
+      1
+    ],
+    [
+      "Heidebauer",
+      0,
+      2
+    ],
+    [
+      "Heidebauer",
+      0,
+      3
+    ],
+    [
+      "Heideblütenfest",
+      0,
+      0
+    ],
+    [
+      "Heideblütenfest",
+      0,
+      1
+    ],
+    [
+      "Heideblütenfest",
+      0,
+      2
+    ],
+    [
+      "Heideblütenfest",
+      0,
+      3
+    ],
+    [
+      "Heidekönig",
+      0,
+      0
+    ],
+    [
+      "Heidekönig",
+      0,
+      1
+    ],
+    [
+      "Heidekönig",
+      0,
+      2
+    ],
+    [
+      "Heidekönig",
+      0,
+      3
+    ],
+    [
+      "Heidschnucke",
+      0,
+      0
+    ],
+    [
+      "Heidschnucke",
+      0,
+      1
+    ],
+    [
+      "Heidschnucke",
+      0,
+      2
+    ],
+    [
+      "Heidschnucke",
+      0,
+      3
+    ],
+    [
+      "Heimatmuseum",
+      0,
+      0
+    ],
+    [
+      "Heimatmuseum",
+      0,
+      1
+    ],
+    [
+      "Heimatmuseum",
+      0,
+      2
+    ],
+    [
+      "Heimatmuseum",
+      0,
+      3
+    ],
+    [
+      "Heiratsantrag",
+      0,
+      0
+    ],
+    [
+      "Heiratsantrag",
+      0,
+      1
+    ],
+    [
+      "Heiratsantrag",
+      0,
+      2
+    ],
+    [
+      "Heiratsantrag",
+      0,
+      3
+    ],
+    [
+      "heiter",
+      0,
+      0
+    ],
+    [
+      "heiter",
+      0,
+      1
+    ],
+    [
+      "heiter",
+      0,
+      2
+    ],
+    [
+      "heiter",
+      0,
+      3
+    ],
+    [
+      "Heizen",
+      0,
+      0
+    ],
+    [
+      "Heizen",
+      0,
+      1
+    ],
+    [
+      "Heizen",
+      0,
+      2
+    ],
+    [
+      "Heizen",
+      0,
+      3
+    ],
+    [
+      "Hemdkragen",
+      0,
+      0
+    ],
+    [
+      "Hemdkragen",
+      0,
+      1
+    ],
+    [
+      "Hemdkragen",
+      0,
+      2
+    ],
+    [
+      "Hemdkragen",
+      0,
+      3
+    ],
+    [
+      "Herde",
+      0,
+      0
+    ],
+    [
+      "Herde",
+      0,
+      1
+    ],
+    [
+      "Herde",
+      0,
+      2
+    ],
+    [
+      "Herde",
+      0,
+      3
+    ],
+    [
+      "herrschen",
+      0,
+      0
+    ],
+    [
+      "herrschen",
+      0,
+      1
+    ],
+    [
+      "herrschen",
+      0,
+      2
+    ],
+    [
+      "herrschen",
+      0,
+      3
+    ],
+    [
+      "herrschen",
+      1,
+      0
+    ],
+    [
+      "herrschen",
+      1,
+      1
+    ],
+    [
+      "herrschen",
+      1,
+      2
+    ],
+    [
+      "herrschen",
+      1,
+      3
+    ],
+    [
+      "herum",
+      0,
+      0
+    ],
+    [
+      "herum",
+      0,
+      1
+    ],
+    [
+      "herum",
+      0,
+      2
+    ],
+    [
+      "herum",
+      0,
+      3
+    ],
+    [
+      "herumreichen",
+      0,
+      0
+    ],
+    [
+      "herumreichen",
+      0,
+      1
+    ],
+    [
+      "herumreichen",
+      0,
+      2
+    ],
+    [
+      "herumreichen",
+      0,
+      3
+    ],
+    [
+      "herumstehen",
+      0,
+      0
+    ],
+    [
+      "herumstehen",
+      0,
+      1
+    ],
+    [
+      "herumstehen",
+      0,
+      2
+    ],
+    [
+      "herumstehen",
+      0,
+      3
+    ],
+    [
+      "Heu",
+      0,
+      0
+    ],
+    [
+      "Heu",
+      0,
+      1
+    ],
+    [
+      "Heu",
+      0,
+      2
+    ],
+    [
+      "Heu",
+      0,
+      3
+    ],
+    [
+      "hilfsbereit",
+      0,
+      0
+    ],
+    [
+      "hilfsbereit",
+      0,
+      1
+    ],
+    [
+      "hilfsbereit",
+      0,
+      2
+    ],
+    [
+      "hilfsbereit",
+      0,
+      3
+    ],
+    [
+      "Hilfsmittel",
+      0,
+      0
+    ],
+    [
+      "Hilfsmittel",
+      0,
+      1
+    ],
+    [
+      "Hilfsmittel",
+      0,
+      2
+    ],
+    [
+      "Hilfsmittel",
+      0,
+      3
+    ],
+    [
+      "Hindernis",
+      0,
+      0
+    ],
+    [
+      "Hindernis",
+      0,
+      1
+    ],
+    [
+      "Hindernis",
+      0,
+      2
+    ],
+    [
+      "Hindernis",
+      0,
+      3
+    ],
+    [
+      "hineinstopfen",
+      0,
+      0
+    ],
+    [
+      "hineinstopfen",
+      0,
+      1
+    ],
+    [
+      "hineinstopfen",
+      0,
+      2
+    ],
+    [
+      "hineinstopfen",
+      0,
+      3
+    ],
+    [
+      "hingegen",
+      0,
+      0
+    ],
+    [
+      "hingegen",
+      0,
+      1
+    ],
+    [
+      "hingegen",
+      0,
+      2
+    ],
+    [
+      "hingegen",
+      0,
+      3
+    ],
+    [
+      "hinlegen",
+      0,
+      0
+    ],
+    [
+      "hinlegen",
+      0,
+      1
+    ],
+    [
+      "hinlegen",
+      0,
+      2
+    ],
+    [
+      "hinlegen",
+      0,
+      3
+    ],
+    [
+      "hinlegen",
+      1,
+      0
+    ],
+    [
+      "hinlegen",
+      1,
+      1
+    ],
+    [
+      "hinlegen",
+      1,
+      2
+    ],
+    [
+      "hinlegen",
+      1,
+      3
+    ],
+    [
+      "hinsetzen",
+      0,
+      0
+    ],
+    [
+      "hinsetzen",
+      0,
+      1
+    ],
+    [
+      "hinsetzen",
+      0,
+      2
+    ],
+    [
+      "hinsetzen",
+      0,
+      3
+    ],
+    [
+      "hinsetzen",
+      1,
+      0
+    ],
+    [
+      "hinsetzen",
+      1,
+      1
+    ],
+    [
+      "hinsetzen",
+      1,
+      2
+    ],
+    [
+      "hinsetzen",
+      1,
+      3
+    ],
+    [
+      "hinstellen",
+      0,
+      0
+    ],
+    [
+      "hinstellen",
+      0,
+      1
+    ],
+    [
+      "hinstellen",
+      0,
+      2
+    ],
+    [
+      "hinstellen",
+      0,
+      3
+    ],
+    [
+      "hinstellen",
+      1,
+      0
+    ],
+    [
+      "hinstellen",
+      1,
+      1
+    ],
+    [
+      "hinstellen",
+      1,
+      2
+    ],
+    [
+      "hinstellen",
+      1,
+      3
+    ],
+    [
+      "hinzufügen",
+      0,
+      0
+    ],
+    [
+      "hinzufügen",
+      0,
+      1
+    ],
+    [
+      "hinzufügen",
+      0,
+      2
+    ],
+    [
+      "hinzufügen",
+      0,
+      3
+    ],
+    [
+      "hochfahren",
+      0,
+      0
+    ],
+    [
+      "hochfahren",
+      0,
+      1
+    ],
+    [
+      "hochfahren",
+      0,
+      2
+    ],
+    [
+      "hochfahren",
+      0,
+      3
+    ],
+    [
+      "hochfahren",
+      1,
+      0
+    ],
+    [
+      "hochfahren",
+      1,
+      1
+    ],
+    [
+      "hochfahren",
+      1,
+      2
+    ],
+    [
+      "hochfahren",
+      1,
+      3
+    ],
+    [
+      "hochlegen",
+      0,
+      0
+    ],
+    [
+      "hochlegen",
+      0,
+      1
+    ],
+    [
+      "hochlegen",
+      0,
+      2
+    ],
+    [
+      "hochlegen",
+      0,
+      3
+    ],
+    [
+      "Höchstgeschwindigkeit",
+      0,
+      0
+    ],
+    [
+      "Höchstgeschwindigkeit",
+      0,
+      1
+    ],
+    [
+      "Höchstgeschwindigkeit",
+      0,
+      2
+    ],
+    [
+      "Höchstgeschwindigkeit",
+      0,
+      3
+    ],
+    [
+      "hochziehen",
+      0,
+      0
+    ],
+    [
+      "hochziehen",
+      0,
+      1
+    ],
+    [
+      "hochziehen",
+      0,
+      2
+    ],
+    [
+      "hochziehen",
+      0,
+      3
+    ],
+    [
+      "Hockeymannschaft",
+      0,
+      0
+    ],
+    [
+      "Hockeymannschaft",
+      0,
+      1
+    ],
+    [
+      "Hockeymannschaft",
+      0,
+      2
+    ],
+    [
+      "Hockeymannschaft",
+      0,
+      3
+    ],
+    [
+      "Höhenmeter",
+      0,
+      0
+    ],
+    [
+      "Höhenmeter",
+      0,
+      1
+    ],
+    [
+      "Höhenmeter",
+      0,
+      2
+    ],
+    [
+      "Höhenmeter",
+      0,
+      3
+    ],
+    [
+      "Holzhaus",
+      0,
+      0
+    ],
+    [
+      "Holzhaus",
+      0,
+      1
+    ],
+    [
+      "Holzhaus",
+      0,
+      2
+    ],
+    [
+      "Holzhaus",
+      0,
+      3
+    ],
+    [
+      "Homeoffice",
+      0,
+      0
+    ],
+    [
+      "Homeoffice",
+      0,
+      1
+    ],
+    [
+      "Homeoffice",
+      0,
+      2
+    ],
+    [
+      "Homeoffice",
+      0,
+      3
+    ],
+    [
+      "Hübsche",
+      0,
+      0
+    ],
+    [
+      "Hübsche",
+      0,
+      1
+    ],
+    [
+      "Hübsche",
+      0,
+      2
+    ],
+    [
+      "Hübsche",
+      0,
+      3
+    ],
+    [
+      "humorvoll",
+      0,
+      0
+    ],
+    [
+      "humorvoll",
+      0,
+      1
+    ],
+    [
+      "humorvoll",
+      0,
+      2
+    ],
+    [
+      "humorvoll",
+      0,
+      3
+    ],
+    [
+      "Hundebaby",
+      0,
+      0
+    ],
+    [
+      "Hundebaby",
+      0,
+      1
+    ],
+    [
+      "Hundebaby",
+      0,
+      2
+    ],
+    [
+      "Hundebaby",
+      0,
+      3
+    ],
+    [
+      "Hundesteuer",
+      0,
+      0
+    ],
+    [
+      "Hundesteuer",
+      0,
+      1
+    ],
+    [
+      "Hundesteuer",
+      0,
+      2
+    ],
+    [
+      "Hundesteuer",
+      0,
+      3
+    ],
+    [
+      "hurra",
+      0,
+      0
+    ],
+    [
+      "hurra",
+      0,
+      1
+    ],
+    [
+      "hurra",
+      0,
+      2
+    ],
+    [
+      "hurra",
+      0,
+      3
+    ],
+    [
+      "Hüttenbuch",
+      0,
+      0
+    ],
+    [
+      "Hüttenbuch",
+      0,
+      1
+    ],
+    [
+      "Hüttenbuch",
+      0,
+      2
+    ],
+    [
+      "Hüttenbuch",
+      0,
+      3
+    ],
+    [
+      "Hüttenbucheintrag",
+      0,
+      0
+    ],
+    [
+      "Hüttenbucheintrag",
+      0,
+      1
+    ],
+    [
+      "Hüttenbucheintrag",
+      0,
+      2
+    ],
+    [
+      "Hüttenbucheintrag",
+      0,
+      3
+    ],
+    [
+      "Hüttenregel",
+      0,
+      0
+    ],
+    [
+      "Hüttenregel",
+      0,
+      1
+    ],
+    [
+      "Hüttenregel",
+      0,
+      2
+    ],
+    [
+      "Hüttenregel",
+      0,
+      3
+    ],
+    [
+      "Hüttenschlafsack",
+      0,
+      0
+    ],
+    [
+      "Hüttenschlafsack",
+      0,
+      1
+    ],
+    [
+      "Hüttenschlafsack",
+      0,
+      2
+    ],
+    [
+      "Hüttenschlafsack",
+      0,
+      3
+    ],
+    [
+      "Hüttenwirt",
+      0,
+      0
+    ],
+    [
+      "Hüttenwirt",
+      0,
+      1
+    ],
+    [
+      "Hüttenwirt",
+      0,
+      2
+    ],
+    [
+      "Hüttenwirt",
+      0,
+      3
+    ],
+    [
+      "igitt",
+      0,
+      0
+    ],
+    [
+      "igitt",
+      0,
+      1
+    ],
+    [
+      "igitt",
+      0,
+      2
+    ],
+    [
+      "igitt",
+      0,
+      3
+    ],
+    [
+      "Ignorant",
+      0,
+      0
+    ],
+    [
+      "Ignorant",
+      0,
+      1
+    ],
+    [
+      "Ignorant",
+      0,
+      2
+    ],
+    [
+      "Ignorant",
+      0,
+      3
+    ],
+    [
+      "iih",
+      0,
+      0
+    ],
+    [
+      "iih",
+      0,
+      1
+    ],
+    [
+      "iih",
+      0,
+      2
+    ],
+    [
+      "iih",
+      0,
+      3
+    ],
+    [
+      "Illustrierte",
+      0,
+      0
+    ],
+    [
+      "Illustrierte",
+      0,
+      1
+    ],
+    [
+      "Illustrierte",
+      0,
+      2
+    ],
+    [
+      "Illustrierte",
+      0,
+      3
+    ],
+    [
+      "im Voraus",
+      0,
+      0
+    ],
+    [
+      "im Voraus",
+      0,
+      1
+    ],
+    [
+      "im Voraus",
+      0,
+      2
+    ],
+    [
+      "im Voraus",
+      0,
+      3
+    ],
+    [
+      "Industriebetrieb",
+      0,
+      0
+    ],
+    [
+      "Industriebetrieb",
+      0,
+      1
+    ],
+    [
+      "Industriebetrieb",
+      0,
+      2
+    ],
+    [
+      "Industriebetrieb",
+      0,
+      3
+    ],
+    [
+      "Industriekaufmann",
+      0,
+      0
+    ],
+    [
+      "Industriekaufmann",
+      0,
+      1
+    ],
+    [
+      "Industriekaufmann",
+      0,
+      2
+    ],
+    [
+      "Industriekaufmann",
+      0,
+      3
+    ],
+    [
+      "Informations-Callcenter",
+      0,
+      0
+    ],
+    [
+      "Informations-Callcenter",
+      0,
+      1
+    ],
+    [
+      "Informations-Callcenter",
+      0,
+      2
+    ],
+    [
+      "Informations-Callcenter",
+      0,
+      3
+    ],
+    [
+      "Informationsbroschüre",
+      0,
+      0
+    ],
+    [
+      "Informationsbroschüre",
+      0,
+      1
+    ],
+    [
+      "Informationsbroschüre",
+      0,
+      2
+    ],
+    [
+      "Informationsbroschüre",
+      0,
+      3
+    ]
+  ],
+  "gate": {
+    "pass": true,
+    "reason": ""
+  },
+  "issues": [
+    {
+      "word": "gestikulieren",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Warum gestikulierst du so wild?",
+        "zh": "你為什麼這麼激動地比手畫腳？",
+        "m": 1,
+        "form": [
+          "gestikulierst"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "wild",
+            "f": [
+              "wild"
+            ]
+          }
+        ]
+      },
+      "reason": "比手畫腳得這麼激動的搭配不順，改成以激動地修飾動作。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Gewirr",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Durch das offene Fenster drang ein Gewirr von Stimmen ins Zimmer.",
+        "zh": "各種嘈雜的人聲混在一起，從開著的窗戶傳進房間。",
+        "m": 2,
+        "form": [
+          "Gewirr"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "offen",
+            "f": [
+              "offene"
+            ]
+          },
+          {
+            "w": "Fenster",
+            "f": [
+              "Fenster"
+            ]
+          },
+          {
+            "w": "dringen",
+            "f": [
+              "drang"
+            ]
+          },
+          {
+            "w": "Stimme",
+            "f": [
+              "Stimmen"
+            ]
+          },
+          {
+            "w": "Zimmer",
+            "f": [
+              "Zimmer"
+            ]
+          }
+        ]
+      },
+      "reason": "原譯把嘈雜與混雜兩層描寫疊成不通順的修飾語。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Glücksmoment",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Nach dem anstrengenden Aufstieg war der Blick vom Gipfel für uns alle ein echter Glücksmoment.",
+        "zh": "辛苦爬上山之後，從山頂眺望的那一刻讓我們都感到幸福。",
+        "m": 1,
+        "form": [
+          "Glücksmoment"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "anstrengend",
+            "f": [
+              "anstrengenden"
+            ]
+          },
+          {
+            "w": "Aufstieg",
+            "f": [
+              "Aufstieg"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "war"
+            ]
+          },
+          {
+            "w": "Blick",
+            "f": [
+              "Blick"
+            ]
+          },
+          {
+            "w": "Gipfel",
+            "f": [
+              "Gipfel"
+            ]
+          },
+          {
+            "w": "echt",
+            "f": [
+              "echter"
+            ]
+          }
+        ]
+      },
+      "reason": "原譯把景色直接說成一段時間，改以眺望的時刻承接 Glücksmoment。",
+      "sub": "fluency"
+    },
+    {
+      "word": "großzügig",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Am Ende hat sie dem Kellner ein großzügiges Trinkgeld gegeben.",
+        "zh": "最後她很大方地給了服務生一筆小費。",
+        "m": 2,
+        "form": [
+          "großzügiges"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Ende",
+            "f": [
+              "Ende"
+            ]
+          },
+          {
+            "w": "Kellner",
+            "f": [
+              "Kellner"
+            ]
+          },
+          {
+            "w": "Trinkgeld",
+            "f": [
+              "Trinkgeld"
+            ]
+          },
+          {
+            "w": "geben",
+            "f": [
+              "gegeben"
+            ]
+          }
+        ]
+      },
+      "reason": "大方形容給小費的人或給的方式，直接形容小費在中文不自然。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Grußformel",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "In Österreich und Bayern hört man oft eine andere Grußformel als im Norden Deutschlands.",
+        "zh": "在奧地利和巴伐利亞，常聽到和德國北部不一樣的問候語。",
+        "m": 1,
+        "form": [
+          "Grußformel"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "hören",
+            "f": [
+              "hört"
+            ]
+          },
+          {
+            "w": "oft",
+            "f": [
+              "oft"
+            ]
+          },
+          {
+            "w": "ander",
+            "f": [
+              "andere"
+            ]
+          },
+          {
+            "w": "Norden",
+            "f": [
+              "Norden"
+            ]
+          }
+        ]
+      },
+      "reason": "單獨顯示時 im Norden 沒說清楚是哪個國家或地區的北部。"
+    },
+    {
+      "word": "Gutachter",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Versicherung schickt einen Gutachter, der den Schaden am Auto prüft.",
+        "zh": "保險公司會派一位評估專家來檢查車輛受損的情況。",
+        "m": 2,
+        "form": [
+          "Gutachter"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Versicherung",
+            "f": [
+              "Versicherung"
+            ]
+          },
+          {
+            "w": "schicken",
+            "f": [
+              "schickt"
+            ]
+          },
+          {
+            "w": "Schaden",
+            "f": [
+              "Schaden"
+            ]
+          },
+          {
+            "w": "Auto",
+            "f": [
+              "Auto"
+            ]
+          },
+          {
+            "w": "prüfen",
+            "f": [
+              "prüft"
+            ]
+          }
+        ]
+      },
+      "reason": "den Schaden am Auto prüfen 指檢查車輛受損的情況，檢查車子的損壞在中文搭配不順。",
+      "sub": "fluency"
+    },
+    {
+      "word": "halboffiziell",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Gibt es schon einen halboffiziellen Termin für die Eröffnung der Brücke?",
+        "zh": "大橋通車的日期已經有半官方的說法了嗎？",
+        "m": 1,
+        "form": [
+          "halboffiziellen"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "geben",
+            "f": [
+              "Gibt"
+            ]
+          },
+          {
+            "w": "schon",
+            "f": [
+              "schon"
+            ]
+          },
+          {
+            "w": "Termin",
+            "f": [
+              "Termin"
+            ]
+          },
+          {
+            "w": "Eröffnung",
+            "f": [
+              "Eröffnung"
+            ]
+          },
+          {
+            "w": "Brücke",
+            "f": [
+              "Brücke"
+            ]
+          }
+        ]
+      },
+      "reason": "半官方形容日期消息的性質，原譯直接修飾日期會讓讀者誤解。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Handyrechnung",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Seit ich einen neuen Vertrag habe, stehen auf meiner Handyrechnung monatlich nur noch zehn Euro.",
+        "zh": "自從換了新合約，我每個月只要付十歐元的手機費。",
+        "m": 1,
+        "form": [
+          "Handyrechnung"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "neu",
+            "f": [
+              "neuen"
+            ]
+          },
+          {
+            "w": "Vertrag",
+            "f": [
+              "Vertrag"
+            ]
+          },
+          {
+            "w": "haben",
+            "f": [
+              "habe"
+            ]
+          },
+          {
+            "w": "stehen",
+            "f": [
+              "stehen"
+            ]
+          },
+          {
+            "w": "monatlich",
+            "f": [
+              "monatlich"
+            ]
+          },
+          {
+            "w": "noch",
+            "f": [
+              "noch"
+            ]
+          },
+          {
+            "w": "Euro",
+            "f": [
+              "Euro"
+            ]
+          }
+        ]
+      },
+      "reason": "zahlen für die Handyrechnung 像是付費購買帳單，改明確說帳單列出的每月金額。"
+    },
+    {
+      "word": "Hauptaufgabe",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "high",
+      "fix": {
+        "de": "Die Hauptaufgabe der Feuerwehr ist es, Menschen in Not zu helfen.",
+        "zh": "消防隊的主要任務是援助身陷危難的人。",
+        "m": 1,
+        "form": [
+          "Hauptaufgabe"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Feuerwehr",
+            "f": [
+              "Feuerwehr"
+            ]
+          },
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "Mensch",
+            "f": [
+              "Menschen"
+            ]
+          },
+          {
+            "w": "Not",
+            "f": [
+              "Not"
+            ]
+          },
+          {
+            "w": "helfen",
+            "f": [
+              "helfen"
+            ]
+          }
+        ]
+      },
+      "reason": "消防隊情境中的 Menschen in Not 指遇險或有緊急援助需求的人，原譯範圍太廣。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Hausmeistertätigkeit",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Neben seinem Studium übernimmt Lukas eine Hausmeistertätigkeit in einem großen Wohnhaus in der Stadt.",
+        "zh": "盧卡斯在求學之餘，還在市區一棟大型住宅大樓擔任管理員。",
+        "m": 1,
+        "form": [
+          "Hausmeistertätigkeit"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Studium",
+            "f": [
+              "Studium"
+            ]
+          },
+          {
+            "w": "übernehmen",
+            "f": [
+              "übernimmt"
+            ]
+          },
+          {
+            "w": "groß",
+            "f": [
+              "großen"
+            ]
+          },
+          {
+            "w": "Wohnhaus",
+            "f": [
+              "Wohnhaus"
+            ]
+          },
+          {
+            "w": "Stadt",
+            "f": [
+              "Stadt"
+            ]
+          }
+        ]
+      },
+      "reason": "在讀書之外直譯 neben seinem Studium，沒有用中文自然的方式表達兼職背景。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Heide",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Im August blüht die Heide.",
+        "zh": "石楠荒原上的石楠花在八月盛開。",
+        "m": 1,
+        "form": [
+          "Heide"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "August",
+            "f": [
+              "August"
+            ]
+          },
+          {
+            "w": "blühen",
+            "f": [
+              "blüht"
+            ]
+          }
+        ]
+      },
+      "reason": "德文以 die Heide 指荒原及其植被，中文不能直接說荒原開花。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Heidschnucke",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Das Fleisch der Heidschnucke schmeckt etwas kräftiger als normales Lammfleisch.",
+        "zh": "石南羊的肉吃起來比一般的羔羊肉味道稍微濃一點。",
+        "m": 1,
+        "form": [
+          "Heidschnucke"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Fleisch",
+            "f": [
+              "Fleisch"
+            ]
+          },
+          {
+            "w": "schmecken",
+            "f": [
+              "schmeckt"
+            ]
+          },
+          {
+            "w": "kräftig",
+            "f": [
+              "kräftiger"
+            ]
+          },
+          {
+            "w": "normal",
+            "f": [
+              "normales"
+            ]
+          },
+          {
+            "w": "Lammfleisch",
+            "f": [
+              "Lammfleisch"
+            ]
+          }
+        ]
+      },
+      "reason": "Lammfleisch 明指羔羊肉，原譯只寫一般羊肉，漏掉年齡區分。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Heiratsantrag",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Den Heiratsantrag hat sie im Urlaub auf einem Berg bekommen.",
+        "zh": "她度假時在一座山上收到求婚。",
+        "m": 1,
+        "form": [
+          "Heiratsantrag"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Urlaub",
+            "f": [
+              "Urlaub"
+            ]
+          },
+          {
+            "w": "Berg",
+            "f": [
+              "Berg"
+            ]
+          },
+          {
+            "w": "bekommen",
+            "f": [
+              "bekommen"
+            ]
+          }
+        ]
+      },
+      "reason": "原譯把時間和地點都塞進被求婚前，讀起來生硬。",
+      "sub": "fluency"
+    },
+    {
+      "word": "herum",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Laut Werkstatt kostet die Reparatur mit dem Material um die dreihundert Euro herum.",
+        "zh": "修車廠說，這次修理費含材料大約是三百歐元。",
+        "m": 3,
+        "form": [
+          "herum"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Werkstatt",
+            "f": [
+              "Werkstatt"
+            ]
+          },
+          {
+            "w": "kosten",
+            "f": [
+              "kostet"
+            ]
+          },
+          {
+            "w": "Reparatur",
+            "f": [
+              "Reparatur"
+            ]
+          },
+          {
+            "w": "Material",
+            "f": [
+              "Material"
+            ]
+          },
+          {
+            "w": "Euro",
+            "f": [
+              "Euro"
+            ]
+          }
+        ]
+      },
+      "reason": "so um 與 herum 疊用累贅，保留目標詞並用自然的語序表達約數。"
+    },
+    {
+      "word": "herumreichen",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Der Lehrer reichte die alten Fotos in der Klasse herum.",
+        "zh": "老師讓班上同學輪流看那些舊照片。",
+        "m": 2,
+        "form": [
+          "reichte",
+          "herum"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Lehrer",
+            "f": [
+              "Lehrer"
+            ]
+          },
+          {
+            "w": "alt",
+            "f": [
+              "alten"
+            ]
+          },
+          {
+            "w": "Foto",
+            "f": [
+              "Fotos"
+            ]
+          },
+          {
+            "w": "Klasse",
+            "f": [
+              "Klasse"
+            ]
+          }
+        ]
+      },
+      "reason": "中文把照片在班上傳閱的語序生硬，輪流看保留 herumreichen 的傳遞方式。",
+      "sub": "fluency"
+    },
+    {
+      "word": "herumreichen",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Beim Familienfest wurde das neue Baby von Arm zu Arm herumgereicht.",
+        "zh": "家族聚會時，大家輪流抱剛出生的寶寶。",
+        "m": 1,
+        "form": [
+          "herumgereicht"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Familienfest",
+            "f": [
+              "Familienfest"
+            ]
+          },
+          {
+            "w": "neu",
+            "f": [
+              "neue"
+            ]
+          },
+          {
+            "w": "Baby",
+            "f": [
+              "Baby"
+            ]
+          },
+          {
+            "w": "Arm",
+            "f": [
+              "Arm"
+            ]
+          },
+          {
+            "w": "Arm",
+            "f": [
+              "Arm"
+            ]
+          }
+        ]
+      },
+      "reason": "von Arm zu Arm 指輪流抱，原譯把寶寶在手上傳來傳去的表達像在傳物品。",
+      "sub": "fluency"
+    },
+    {
+      "word": "hilfsbereit",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Ein hilfsbereiter Mann hat mir mit dem schweren Koffer geholfen.",
+        "zh": "有一位樂於助人的男士來幫我處理那個沉重的行李箱。",
+        "m": 1,
+        "form": [
+          "hilfsbereiter"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Mann",
+            "f": [
+              "Mann"
+            ]
+          },
+          {
+            "w": "schwer",
+            "f": [
+              "schweren"
+            ]
+          },
+          {
+            "w": "Koffer",
+            "f": [
+              "Koffer"
+            ]
+          },
+          {
+            "w": "helfen",
+            "f": [
+              "geholfen"
+            ]
+          }
+        ]
+      },
+      "reason": "mit dem schweren Koffer geholfen 沒有明說男士是幫忙提行李箱。",
+      "sub": "meaning"
+    },
+    {
+      "word": "hilfsbereit",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Warum ist der neue Kollege heute so ungewöhnlich hilfsbereit zu mir?",
+        "zh": "新同事今天為什麼特別樂意幫我，跟平常這麼不一樣？",
+        "m": 1,
+        "form": [
+          "hilfsbereit"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "sein",
+            "f": [
+              "ist"
+            ]
+          },
+          {
+            "w": "neu",
+            "f": [
+              "neue"
+            ]
+          },
+          {
+            "w": "Kollege",
+            "f": [
+              "Kollege"
+            ]
+          },
+          {
+            "w": "heute",
+            "f": [
+              "heute"
+            ]
+          },
+          {
+            "w": "ungewöhnlich",
+            "f": [
+              "ungewöhnlich"
+            ]
+          }
+        ]
+      },
+      "reason": "反常地樂於助人既生硬，也容易把臨時對我特別熱心讀成對同事整體性格的判斷。",
+      "sub": "fluency"
+    },
+    {
+      "word": "hinsetzen",
+      "path": "senses[1].examples[1]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Er setzte die kleine Puppe neben die Tür hin.",
+        "zh": "他把那尊小人偶放到門邊。",
+        "m": 2,
+        "form": [
+          "setzte",
+          "hin"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "klein",
+            "f": [
+              "kleine"
+            ]
+          },
+          {
+            "w": "Puppe",
+            "f": [
+              "Puppe"
+            ]
+          },
+          {
+            "w": "Tür",
+            "f": [
+              "Tür"
+            ]
+          }
+        ]
+      },
+      "reason": "Rucksack 通常用 stellen 或 abstellen，改用可擺成坐姿的人偶示範 hinsetzen 的放置義。"
+    },
+    {
+      "word": "hochlegen",
+      "path": "senses[0].examples[3]",
+      "type": "de_unnatural",
+      "severity": "medium",
+      "fix": {
+        "de": "Um sie vor dem Hochwasser zu schützen, haben wir alle Bücher und Fotos hochgelegt.",
+        "zh": "為了避免書和照片被洪水淹到，我們把它們全都放到高處。",
+        "m": 2,
+        "form": [
+          "hochgelegt"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Hochwasser",
+            "f": [
+              "Hochwasser"
+            ]
+          },
+          {
+            "w": "schützen",
+            "f": [
+              "schützen"
+            ]
+          },
+          {
+            "w": "Buch",
+            "f": [
+              "Bücher"
+            ]
+          },
+          {
+            "w": "Foto",
+            "f": [
+              "Fotos"
+            ]
+          }
+        ]
+      },
+      "reason": "vor dem Hochwasser 可讀成淹水前或為了避開洪水，改用目的子句明確交代。"
+    },
+    {
+      "word": "Höhenmeter",
+      "path": "senses[0].examples[3]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Die Seilbahn überwindet in nur zehn Minuten rund fünfhundert Höhenmeter bis zur Bergstation.",
+        "zh": "纜車只要十分鐘就能爬升約五百公尺，抵達山上的車站。",
+        "m": 1,
+        "form": [
+          "Höhenmeter"
+        ],
+        "len": "長",
+        "lemmas": [
+          {
+            "w": "Seilbahn",
+            "f": [
+              "Seilbahn"
+            ]
+          },
+          {
+            "w": "überwinden",
+            "f": [
+              "überwindet"
+            ]
+          },
+          {
+            "w": "Minute",
+            "f": [
+              "Minuten"
+            ]
+          },
+          {
+            "w": "rund",
+            "f": [
+              "rund"
+            ]
+          },
+          {
+            "w": "Bergstation",
+            "f": [
+              "Bergstation"
+            ]
+          }
+        ]
+      },
+      "reason": "克服高差是生硬的逐字譯法，爬升約五百公尺能直接表達纜車在兩站之間跨越的高差。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Hübsche",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Hallo, meine Hübsche!",
+        "zh": "嗨，美女！",
+        "m": 2,
+        "form": [
+          "Hübsche"
+        ],
+        "len": "短",
+        "lemmas": []
+      },
+      "reason": "meine Hübsche 是親暱稱呼，直譯成我的美女在台灣口語不自然。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Hübsche",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Komm schnell her, meine Hübsche, das Essen steht schon auf dem Tisch!",
+        "zh": "美女，快過來，飯已經擺在桌上了！",
+        "m": 2,
+        "form": [
+          "Hübsche"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "herkommen",
+            "f": [
+              "Komm",
+              "her"
+            ]
+          },
+          {
+            "w": "schnell",
+            "f": [
+              "schnell"
+            ]
+          },
+          {
+            "w": "Essen",
+            "f": [
+              "Essen"
+            ]
+          },
+          {
+            "w": "stehen",
+            "f": [
+              "steht"
+            ]
+          },
+          {
+            "w": "schon",
+            "f": [
+              "schon"
+            ]
+          },
+          {
+            "w": "Tisch",
+            "f": [
+              "Tisch"
+            ]
+          }
+        ]
+      },
+      "reason": "親暱稱呼 meine Hübsche 直接譯成我的美女在台灣口語不自然。",
+      "sub": "fluency"
+    },
+    {
+      "word": "humorvoll",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Sie hat eine humorvolle Rede auf der Hochzeit ihrer Schwester gehalten.",
+        "zh": "她在姊妹的婚禮上發表了一篇幽默的致詞。",
+        "m": 1,
+        "form": [
+          "humorvolle"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "Rede",
+            "f": [
+              "Rede"
+            ]
+          },
+          {
+            "w": "Hochzeit",
+            "f": [
+              "Hochzeit"
+            ]
+          },
+          {
+            "w": "Schwester",
+            "f": [
+              "Schwester"
+            ]
+          },
+          {
+            "w": "halten",
+            "f": [
+              "gehalten"
+            ]
+          }
+        ]
+      },
+      "reason": "Schwester 未交代長幼，原譯擅自指定為妹妹。",
+      "sub": "meaning"
+    },
+    {
+      "word": "Hüttenbucheintrag",
+      "path": "senses[0].examples[1]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Ein alter Hüttenbucheintrag erzählt von einem Schneesturm im Juli.",
+        "zh": "山屋留言簿上的一則舊留言，記載了七月的一場暴風雪。",
+        "m": 1,
+        "form": [
+          "Hüttenbucheintrag"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "alt",
+            "f": [
+              "alter"
+            ]
+          },
+          {
+            "w": "erzählen",
+            "f": [
+              "erzählt"
+            ]
+          },
+          {
+            "w": "Schneesturm",
+            "f": [
+              "Schneesturm"
+            ]
+          },
+          {
+            "w": "Juli",
+            "f": [
+              "Juli"
+            ]
+          }
+        ]
+      },
+      "reason": "一則舊的山屋留言簿留言把修飾語堆在一起，容易把舊讀成修飾整本簿子。",
+      "sub": "fluency"
+    },
+    {
+      "word": "im Voraus",
+      "path": "senses[0].examples[0]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Vielen Dank im Voraus!",
+        "zh": "先謝謝了！",
+        "m": 1,
+        "form": [
+          "im",
+          "Voraus"
+        ],
+        "len": "短",
+        "lemmas": [
+          {
+            "w": "viel",
+            "f": [
+              "Vielen"
+            ]
+          },
+          {
+            "w": "Dank",
+            "f": [
+              "Dank"
+            ]
+          }
+        ]
+      },
+      "reason": "預先感謝在中文不是自然的致謝用語。",
+      "sub": "fluency"
+    },
+    {
+      "word": "Industriekaufmann",
+      "path": "senses[0].examples[2]",
+      "type": "zh_wrong",
+      "severity": "medium",
+      "fix": {
+        "de": "Als Industriekaufmann kümmert er sich um Einkauf, Verkauf und Rechnungen.",
+        "zh": "身為工業企業商務專員，他負責採購、銷售和帳單處理。",
+        "m": 1,
+        "form": [
+          "Industriekaufmann"
+        ],
+        "len": "中",
+        "lemmas": [
+          {
+            "w": "kümmern",
+            "f": [
+              "kümmert"
+            ]
+          },
+          {
+            "w": "Einkauf",
+            "f": [
+              "Einkauf"
+            ]
+          },
+          {
+            "w": "Verkauf",
+            "f": [
+              "Verkauf"
+            ]
+          },
+          {
+            "w": "Rechnung",
+            "f": [
+              "Rechnungen"
+            ]
+          }
+        ]
+      },
+      "reason": "中文的負責帳單少了必要的動作，不能自然表達處理帳單的工作。",
+      "sub": "fluency"
+    }
+  ]
+}
