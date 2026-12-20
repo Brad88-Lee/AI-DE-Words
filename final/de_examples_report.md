@@ -1,0 +1,390 @@
+# de_example_finalize 報告
+
+- 輪次 58 輪，詞條 5566 個、義項 6265 個、例句 25060 句
+- 成品 de_examples.json sha256 `d922e5da073317419753cde6c399ad19f8b9ddf1917f80a37b49e46433a309a0`
+- 覆蓋檔 sha256 `4f543802e06e89f43b58e1e20272dcb9fba975f8d5fd57d9e090ccc3e2d24487`：337 筆
+- 輸入 132 個檔的總雜湊 `7583c0f0fa900da2950c261c5c08e344a59031e1d77d639cd5a9048345828a10`（每個檔一行「sha256、兩個空格、路徑」，依路徑排序後串接再算）
+- 檢查：58 輪每一輪改之前、改之後各跑一次 F 階段檢查，都沒有 ERROR；全部句子沒有重複
+
+## 統一 lemmas
+
+改了 265 句。
+
+| 字 | 拿掉 | 補上 |
+|---|---|---|
+| nur | 95 | 0 |
+| auch | 59 | 0 |
+| sogar | 2 | 0 |
+| denn | 0 | 0 |
+| noch | 0 | 36 |
+| schon | 0 | 40 |
+| erst | 0 | 4 |
+| sehr | 0 | 12 |
+| ganz | 0 | 5 |
+| viel | 0 | 13 |
+
+## 覆蓋檔的修改
+
+- E0001 Absender 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0001 Adresse 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0001 alt 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0001 ankreuzen 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0001 anmachen 義項 0 第 0 句：de、zh、form、lemmas（換成另寫的句子，2026-12-20）
+- E0001 Anrufbeantworter 義項 0 第 1 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0001 Anrufbeantworter 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0001 arbeitslos 義項 0 第 0 句：zh（抽查：中譯，2026-12-20）
+- E0001 Arbeitsplatz 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0001 Arm 義項 0 第 0 句：de、zh、form、lemmas（換成另寫的句子，2026-12-20）
+- E0001 auch 義項 1 第 0 句：zh（抽查：中譯，2026-12-20）
+- E0001 Ausgang 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0001 ausziehen 義項 0 第 0 句：de、zh、form、lemmas（換成另寫的句子，2026-12-20）
+- E0001 ausziehen 義項 1 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0001 Bauch 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0001 bedeuten 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0002 bestellen 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0002 bezahlen 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0002 Bier 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0002 bisschen 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0002 bisschen 義項 0 第 3 句：de（抽查：德文不自然，2026-12-20）
+- E0002 Bleistift 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0002 böse 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0002 danke 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0002 danken 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0002 danken 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0002 der 義項 1 第 0 句：de、lemmas（抽查：德文不自然，2026-12-20）
+- E0002 dich 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0002 dich 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0002 dir 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0002 E-Mail 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0002 einladen 義項 0 第 2 句：de、zh、form、lemmas（換成另寫的句子，2026-12-20）
+- E0002 einsteigen 義項 0 第 3 句：de、zh（抽查：其他，2026-12-20）
+- E0002 Einzelzimmer 義項 0 第 2 句：de、lemmas（抽查：德文不自然，2026-12-20）
+- E0003 erklären 義項 0 第 0 句：de、zh、form、lemmas（換成另寫的句子，2026-12-20）
+- E0003 falsch 義項 0 第 0 句：zh（抽查：中譯，2026-12-20）
+- E0003 Farbe 義項 0 第 1 句：zh（抽查：中譯，2026-12-20）
+- E0003 finden 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0003 Foto 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0003 Frage 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0003 früher 義項 1 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0003 gehen 義項 0 第 3 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
+- E0003 geöffnet 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0003 geradeaus 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0003 Geschwister 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0003 gestern 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0003 gestorben 義項 0 第 0 句：zh（抽查：中譯，2026-12-20）
+- E0003 Glas 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0003 glauben 義項 1 第 3 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
+- E0003 gleich 義項 0 第 2 句：de、lemmas（抽查：德文不自然，2026-12-20）
+- E0003 gratulieren 義項 0 第 0 句：de、zh、form、lemmas（換成另寫的句子，2026-12-20）
+- E0003 Haar 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0004 helfen 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0004 herzlich 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0004 hier 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0004 immer 義項 0 第 3 句：de、zh、lemmas（抽查：句子和指定的意思不合，2026-12-20）
+- E0004 Koffer 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0004 kommen 義項 1 第 0 句：de、zh、form、lemmas（換成另寫的句子，2026-12-20）
+- E0004 Konto 義項 0 第 3 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
+- E0004 lernen 義項 0 第 0 句：zh（抽查：中譯，2026-12-20）
+- E0005 Mund 義項 0 第 3 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
+- E0005 nach 義項 0 第 3 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
+- E0005 Ordnung 義項 0 第 1 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
+- E0005 Polizei 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0005 Post 義項 0 第 1 句：zh（抽查：中譯，2026-12-20）
+- E0005 Postleitzahl 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0005 Prüfung 義項 0 第 2 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
+- E0005 Rechnung 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0005 Reise 義項 0 第 1 句：zh（抽查：中譯，2026-12-20）
+- E0006 richtig 義項 0 第 1 句：de、lemmas（抽查：德文不自然，2026-12-20）
+- E0006 schließen 義項 0 第 1 句：zh（抽查：中譯，2026-12-20）
+- E0006 schwimmen 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0006 Sehenswürdigkeit 義項 0 第 0 句：de、zh、form、lemmas（換成另寫的句子，2026-12-20）
+- E0006 Sonne 義項 0 第 3 句：de、zh、lemmas（抽查：其他，2026-12-20）
+- E0006 spät 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0006 Sprache 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0006 Termin 義項 0 第 1 句：zh（抽查：中譯，2026-12-20）
+- E0006 teuer 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0007 um 義項 2 第 0 句：zh（抽查：中譯，2026-12-20）
+- E0007 um 義項 2 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0007 unter 義項 0 第 1 句：de、lemmas（抽查：德文不自然，2026-12-20）
+- E0007 Unterschrift 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0007 Vorwahl 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0007 weit 義項 0 第 0 句：de、lemmas（抽查：德文不自然，2026-12-20）
+- E0007 wer 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0007 Wetter 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0007 wiederholen 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0007 wiederholen 義項 1 第 1 句：de、zh、form、lemmas（抽查：德文不自然，2026-12-20）
+- E0007 woher 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0007 wohin 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0007 Zoll 義項 0 第 3 句：de、zh、lemmas（抽查：其他，2026-12-20）
+- E0007 Abfall 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0007 Abschiedsparty 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0007 abstimmen 義項 1 第 0 句：zh（抽查：中譯，2026-12-20）
+- E0007 abwaschen 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0007 ach du liebe Zeit 義項 0 第 1 句：zh（抽查：中譯，2026-12-20）
+- E0008 angeln 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0008 Arbeitszimmer 義項 0 第 2 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
+- E0008 Aufforderung 義項 0 第 1 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
+- E0008 aufräumen 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0008 Ausbildung 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0008 äußern 義項 0 第 1 句：zh（抽查：中譯，2026-12-20）
+- E0008 beige 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0008 Bestellnummer 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0009 bewölkt 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0009 bis bald 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0009 bügeln 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0009 danke schön 義項 0 第 0 句：zh（抽查：中譯，2026-12-20）
+- E0009 danke schön 義項 0 第 2 句：de（抽查：德文不自然，2026-12-20）
+- E0009 davon 義項 0 第 3 句：de、lemmas（抽查：德文不自然，2026-12-20）
+- E0009 Dienstag 義項 0 第 1 句：zh（抽查：中譯，2026-12-20）
+- E0009 direkt 義項 1 第 2 句：de、zh、form（抽查：句子和指定的意思不合，2026-12-20）
+- E0010 ein Musikinstrument lernen 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0010 eintragen 義項 0 第 1 句：zh（抽查：中譯，2026-12-20）
+- E0010 ergänzen 義項 0 第 2 句：de（抽查：德文不自然，2026-12-20）
+- E0010 Fähigkeit 義項 0 第 2 句：de、zh、form、lemmas（抽查：德文，2026-12-20）
+- E0010 Favorit 義項 0 第 1 句：zh（抽查：中譯，2026-12-20）
+- E0010 Fenster putzen 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0010 fleißig 義項 0 第 1 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
+- E0010 Frankreich 義項 0 第 3 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
+- E0010 freiwillig 義項 0 第 1 句：de、lemmas（抽查：德文不自然，2026-12-20）
+- E0010 Frühlings-Angebot 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0010 Führerschein 義項 0 第 2 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
+- E0011 genervt 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0011 Grund 義項 1 第 3 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
+- E0011 Gurt 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0011 Gürtel 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0011 Hauseinweihungsparty 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0011 Haushalt 義項 1 第 0 句：zh（抽查：中譯，2026-12-20）
+- E0011 Haushalt 義項 1 第 1 句：zh（抽查：中譯，2026-12-20）
+- E0011 Haushalt 義項 1 第 3 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
+- E0011 Hemd 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0011 Himmel 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0011 hinkommen 義項 1 第 0 句：zh（抽查：中譯，2026-12-20）
+- E0011 hoffentlich 義項 0 第 2 句：de、zh（抽查：德文不自然，2026-12-20）
+- E0011 Holz 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0011 Hunde an die Leine nehmen 義項 0 第 0 句：de、zh、form（換成另寫的句子，2026-12-20）
+- E0012 Katalog 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0012 Kombination 義項 0 第 0 句：de、lemmas（抽查：德文不自然，2026-12-20）
+- E0012 Konferenz 義項 0 第 1 句：zh（抽查：中譯，2026-12-20）
+- E0012 Kunststoff 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0013 leidtun 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0013 Lieblingsbuch 義項 0 第 2 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
+- E0013 Lieblingstageszeit 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0013 Lust 義項 1 第 1 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
+- E0013 mal 義項 1 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0013 melden 義項 0 第 2 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
+- E0013 Mittwoch 義項 0 第 1 句：zh（抽查：中譯，2026-12-20）
+- E0013 Motorrad 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0014 Musik hören 義項 0 第 0 句：de、zh、form、lemmas（換成另寫的句子，2026-12-20）
+- E0014 Musikinstrument 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0014 Musikproduktion 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0014 negativ 義項 1 第 1 句：de、zh、form、lemmas（抽查：德文不自然，2026-12-20）
+- E0014 nicht so 義項 0 第 0 句：zh（抽查：中譯，2026-12-20）
+- E0014 Norden 義項 0 第 0 句：de、zh（抽查：德文，2026-12-20）
+- E0014 Ohr 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0014 passen 義項 0 第 1 句：zh（抽查：中譯，2026-12-20）
+- E0014 passieren 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0014 Pflaster 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0014 planen 義項 0 第 1 句：zh（抽查：句子和指定的意思不合，2026-12-20）
+- E0014 plus 義項 1 第 3 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
+- E0014 positiv 義項 1 第 1 句：de、zh、form、lemmas（抽查：德文不自然，2026-12-20）
+- E0015 Pyramide 義項 0 第 3 句：de、zh、lemmas（抽查：程度，2026-12-20）
+- E0015 raten 義項 1 第 1 句：de、zh、form、lemmas（抽查：德文，2026-12-20）
+- E0015 reiten 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0015 Rösti 義項 0 第 3 句：de、zh、lemmas（抽查：其他，2026-12-20）
+- E0015 Salsa 義項 0 第 3 句：de、lemmas（抽查：德文文法，2026-12-20）
+- E0015 schieben 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0015 Schmerz 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0015 schnell fahren 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0015 Schnupfen 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0016 Slowenisch 義項 0 第 2 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
+- E0016 Sommerurlaub 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0016 Spaß 義項 1 第 2 句：de、lemmas（抽查：德文不自然，2026-12-20）
+- E0016 Spaß 義項 1 第 3 句：de、zh、lemmas（抽查：句子和指定的意思不合，2026-12-20）
+- E0016 Spielplatz 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0016 Sprachkenntnisse 義項 0 第 3 句：de、zh、lemmas（抽查：德文，2026-12-20）
+- E0016 Süden 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0016 Szene 義項 0 第 1 句：zh（抽查：中譯，2026-12-20）
+- E0016 Tagesablauf 義項 0 第 1 句：zh（抽查：中譯，2026-12-20）
+- E0017 Textanfang 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0017 Theater 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0017 tja 義項 0 第 1 句：zh（抽查：中譯，2026-12-20）
+- E0017 unglücklich 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0017 vorschlagen 義項 0 第 0 句：de、zh、form、lemmas（換成另寫的句子，2026-12-20）
+- E0018 Wäsche 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0018 windig 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0018 wohl 義項 0 第 2 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
+- E0018 wolkenlos 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0018 zeigen 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0018 zerschneiden 義項 0 第 0 句：zh（抽查：中譯，2026-12-20）
+- E0018 zumachen 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0018 zurückbleiben 義項 0 第 0 句：zh（抽查：中譯，2026-12-20）
+- E0019 außerhalb 義項 1 第 2 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
+- E0019 aussprechen 義項 0 第 0 句：de、zh、form、lemmas（換成另寫的句子，2026-12-20）
+- E0019 beeilen 義項 0 第 1 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0019 bequem 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0019 berichten 義項 0 第 3 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
+- E0019 Datei 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0019 E-Book 義項 0 第 3 句：de、lemmas（抽查：德文不自然，2026-12-20）
+- E0019 einziehen 義項 1 第 1 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
+- E0019 Erfahrung 義項 0 第 1 句：zh（抽查：中譯，2026-12-20）
+- E0019 erinnern 義項 1 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0019 Erlaubnis 義項 0 第 3 句：de、zh、lemmas（抽查：其他，2026-12-20）
+- E0019 erlaubt sein 義項 0 第 0 句：de、zh、form、lemmas（換成另寫的句子，2026-12-20）
+- E0019 Fach 義項 1 第 0 句：zh（抽查：句子和指定的意思不合，2026-12-20）
+- E0019 Fach 義項 1 第 3 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
+- E0019 fallen 義項 0 第 0 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
+- E0020 gültig sein 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0020 herein 義項 1 第 1 句：de、zh、form、lemmas（抽查：德文文法，2026-12-20）
+- E0020 herein 義項 1 第 3 句：de、zh、form、lemmas（抽查：德文文法，2026-12-20）
+- E0020 innere 義項 0 第 1 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
+- E0020 klappen 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0020 kostenlos 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0020 lassen 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0020 Lüge 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0020 Magen 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0020 Mitarbeiter 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0020 packen 義項 0 第 1 句：de、zh、lemmas（抽查：其他，2026-12-20）
+- E0020 Paket 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0020 Qualität 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0020 recht haben 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0021 Schirm 義項 0 第 3 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
+- E0021 schwach 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0021 Spaziergang 義項 0 第 1 句：zh（抽查：中譯，2026-12-20）
+- E0021 stattfinden 義項 0 第 3 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
+- E0021 Tipp 義項 0 第 1 句：zh（抽查：中譯，2026-12-20）
+- E0021 Übersetzung 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0021 verlieben 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0022 wahrscheinlich 義項 1 第 3 句：de、zh（抽查：德文不自然，2026-12-20）
+- E0022 Webseite 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0022 weich 義項 0 第 1 句：zh（抽查：中譯，2026-12-20）
+- E0022 weil 義項 0 第 3 句：de、zh（抽查：德文不自然，2026-12-20）
+- E0022 wünschen 義項 0 第 2 句：de、zh、form、lemmas（抽查：德文不自然，2026-12-20）
+- E0022 Zucker 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0022 Arbeitszeit 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0022 ärgerlich 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0022 Asphalt 義項 0 第 3 句：de、zh、lemmas（抽查：程度，2026-12-20）
+- E0022 Augenblick 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0022 ausfallen 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0022 ausfallen 義項 3 第 3 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
+- E0023 Ballett 義項 0 第 1 句：de、lemmas（抽查：德文不自然，2026-12-20）
+- E0023 Bayerisch 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0023 begeistern 義項 1 第 1 句：zh（抽查：中譯，2026-12-20）
+- E0023 Berufsschule 義項 0 第 2 句：de（抽查：德文不自然，2026-12-20）
+- E0023 beziehen 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0023 beziehen 義項 2 第 3 句：de、zh、lemmas（抽查：其他，2026-12-20）
+- E0023 Bonbon 義項 0 第 1 句：zh（抽查：中譯，2026-12-20）
+- E0023 Bürgermeister 義項 0 第 1 句：de、zh、lemmas（抽查：其他，2026-12-20）
+- E0023 Clown 義項 0 第 1 句：zh（抽查：中譯，2026-12-20）
+- E0023 Comic-Reihe 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0024 ein Paket packen 義項 0 第 0 句：zh（抽查：中譯，2026-12-20）
+- E0024 eingeben 義項 0 第 3 句：de、zh、lemmas（抽查：其他，2026-12-20）
+- E0024 Einrad 義項 0 第 3 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
+- E0024 einverstanden 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0024 Empfehlung 義項 0 第 0 句：zh（抽查：中譯，2026-12-20）
+- E0024 Erdgeschosswohnung 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0024 erkältet 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0024 Ernährung 義項 0 第 2 句：de、zh、lemmas（抽查：中譯，2026-12-20）
+- E0024 faszinieren 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0024 fest 義項 0 第 1 句：zh（抽查：中譯，2026-12-20）
+- E0025 Fitnesstraining machen 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0025 Geschäftsidee 義項 0 第 1 句：zh（抽查：中譯，2026-12-20）
+- E0025 Geschlecht 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0025 Getreide 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0025 Grafik 義項 0 第 1 句：de、form、lemmas（抽查：德文不自然，2026-12-20）
+- E0025 Hauptdarsteller 義項 0 第 1 句：zh（抽查：中譯，2026-12-20）
+- E0026 Jubiläum 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0026 kaum 義項 0 第 3 句：zh、m（抽查：中譯，2026-12-20）
+- E0026 Kilo 義項 0 第 1 句：zh（抽查：中譯，2026-12-20）
+- E0026 knapp 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0026 Knödel 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0026 Kommissar 義項 0 第 2 句：de、zh（抽查：德文不自然，2026-12-20）
+- E0026 Konferenzraum 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0026 Kontinent 義項 0 第 2 句：de、zh（抽查：中譯，2026-12-20）
+- E0026 Kontinent 義項 0 第 3 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
+- E0027 Kündigung 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0027 Lebenslauf 義項 0 第 1 句：zh（抽查：中譯，2026-12-20）
+- E0027 Lieblingsveranstaltung 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0027 mager 義項 0 第 1 句：zh（抽查：中譯，2026-12-20）
+- E0027 national 義項 0 第 2 句：de、zh、form、lemmas（抽查：德文不自然，2026-12-20）
+- E0028 Notfall 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0028 Oberteil 義項 0 第 3 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
+- E0028 Plastiktüte 義項 0 第 3 句：de、zh、lemmas（抽查：中譯，2026-12-20）
+- E0028 Po 義項 0 第 0 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
+- E0028 Porto 義項 0 第 3 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
+- E0029 satt 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0029 Satzteil 義項 0 第 1 句：zh（抽查：中譯，2026-12-20）
+- E0029 schmal 義項 0 第 3 句：zh（抽查：句子和指定的意思不合，2026-12-20）
+- E0029 Schulabschluss 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0029 sperren 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0030 Tankstelle 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0030 Technologie 義項 0 第 3 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
+- E0030 Telefonkarte 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0030 Typ 義項 0 第 2 句：de、lemmas（抽查：德文不自然，2026-12-20）
+- E0030 Urlaubstag 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0030 visuell 義項 0 第 1 句：zh（抽查：中譯，2026-12-20）
+- E0031 Wintersport 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0031 worauf 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0031 Zeitungsmeldung 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0031 Zeuge 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0031 Zukunftsfrage 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0032 anstellen 義項 3 第 3 句：de、zh、lemmas（抽查：句子和指定的意思不合，2026-12-20）
+- E0033 Bedingung 義項 0 第 1 句：zh（抽查：中譯，2026-12-20）
+- E0033 Buffet 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0034 enthalten 義項 0 第 1 句：zh（抽查：中譯，2026-12-20）
+- E0035 eventuell 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0036 heim 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0036 herunterfahren 義項 2 第 0 句：zh（抽查：中譯，2026-12-20）
+- E0037 jederzeit 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0037 kämpfen 義項 0 第 1 句：de、zh、form、lemmas（抽查：句子和指定的意思不合，2026-12-20）
+- E0037 kaputtmachen 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0037 Karotte 義項 0 第 0 句：de、zh、form、lemmas（換成另寫的句子，2026-12-20）
+- E0037 Kuli 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0038 locker 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0039 Quittung 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0039 Rasen 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0039 Rechner 義項 0 第 3 句：de、zh、lemmas（抽查：德文不自然，2026-12-20）
+- E0041 Umtausch 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0042 verhindern 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0042 Versichertenkarte 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0042 Verständnis 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0043 zugänglich 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0044 Arbeitsplatzgarantie 義項 0 第 2 句：zh（抽查：中譯，2026-12-20）
+- E0044 Aufmerksamkeit 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0045 Bioprodukt 義項 0 第 3 句：de、zh、lemmas（抽查：程度，2026-12-20）
+- E0047 Gastfreundschaft 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E0047 geschichtlich 義項 0 第 0 句：de、zh、form、lemmas（抽查：句子和指定的意思不合，2026-12-20）
+- E0049 Konkurrent 義項 0 第 0 句：zh（抽查：中譯，2026-12-20）
+- E0050 Loyalität 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0050 munter 義項 0 第 1 句：zh（抽查：中譯，2026-12-20）
+- E0055 Wochenendhaus 義項 0 第 3 句：zh（抽查：中譯，2026-12-20）
+- E0055 wovor 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E9001 Ihr 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E9002 wehtun 義項 0 第 0 句：de、zh、form、lemmas（換成另寫的句子，2026-12-20）
+- E9002 Süßigkeiten essen 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+- E9003 für 義項 0 第 0 句：de、zh、lemmas（換成另寫的句子，2026-12-20）
+
+## 改之後新增的 WARN（不擋，要人看）
+
+- E0008 E12a Aufforderung senses[0].examples[3]：前三個字和 examples[1] 相同：auf aufforderung des
+- E0010 E10w eine große Familie haben senses[0].examples[1]：lemmas 是空陣列，句子有 8 個字
+- E0017 E10w vorspielen senses[1].examples[0]：lemmas 是空陣列，句子有 6 個字
+- E0032 E12a anstellen senses[3].examples[3]：前三個字和 examples[0] 相同：was hast du
+
+## 輪次檔、定稿以外的輸入
+
+- `de_word_index.json` `804c6b5ac2330351e7dd2fa6a8f017102f116ccc2d98cfeca456a722f9884a96`
+- `final/de_final.json` `a41fcae88b441e6661c368c7f230187f68a636854d2ebb62b06ea990ccdcc11d`
+- `scripts/de_app_export.py` `8256661c2ebb28055da88dc8a8f192b8963f93a7d558d943b267812210132505`
+- `scripts/de_check_example.py` `4443f503ca292dd5fdb4e8ca1a176c6eef020a77cf6053f00d342480e81cefb7`
+- `scripts/de_check_rules_example.json` `cc93c1d84393027f2cf543459f662c470ee881702efc306e04e06be78117dab4`
+- `scripts/de_check_word.py` `7741515276f09beeadae8f747b281a0bfa9a683e395a61f562134503a9f13e14`
+- `scripts/de_example_finalize.py` `e9c7ac6db096d60986c3dbd7d065f714d4e988f83584a599346daee13d3a0583`
+- `scripts/de_example_src.py` `e9037a57db022ca6dbc74c5bf50077993fab44bd5a3f0e9d4648df6aa2c0e246`
+- `scripts/de_finalize.py` `ced5fabd5c5849f156425473e94490113f6a50c58cbef238ddc37228a314f543`
+- `scripts/de_schema.py` `934b6eb4e99b6e39ddd19eca719c24e19136c3dae5f6c974ebfc501cf7ab73b8`
+- `scripts/de_taiwan_terms.py` `4b4699fbb0729f8d5b55a840005c276590f92a147452bee1181d66740bcd5c80`
+- `word/manifest_formal-A1.json` `42aeee74e9d055dcf0884cda677fc8b8fef10fe37d5f1f6d00c88d0d270039c7`
+- `word/manifest_formal-A2.json` `e58739dfe1b33fa1cd3d4f1f6f69de8e1960266dd4cd9feedfe9e5608211af94`
+- `word/manifest_formal-B1.json` `13052a74d437363326dd8f4785615a4ffe81dc6d420c776668be0cc7fb4460f9`
+- `word/manifest_trial1.json` `b10b4f8f795efcc59b723c42a3ae2aabf2ef2cae4413a1349533bd14df8d78a7`
+- `（覆蓋檔）` `4f543802e06e89f43b58e1e20272dcb9fba975f8d5fd57d9e090ccc3e2d24487`

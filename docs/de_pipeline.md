@@ -796,6 +796,9 @@ python3 -I -m unittest tests.test_de_finalize
 | `scripts/de_steward.py` 的 `switch-batch`、E 的 A 收件 | 換批、E 的 A | 第 3a 段 |
 | `scripts/de_example_issue.py`；`de_steward.py` 的 E 的 B、C 收件 | B 檔驗證、P 與 P_check、C 的決定檔與 F；F 收下時記結果與統計（`metrics/de_example_rounds.csv`） | 第 3b 段 |
 | `prompts/de_prompt_{A,B,C}_example.md`、`CLAUDE.md`、`AGENTS.md` 的分流 | 三份例句 prompt | 第 4 步（#470）、正式批小改 |
+| `scripts/de_example_finalize.py`、`tests/test_de_example_finalize.py` | 把覆蓋檔套到各輪定稿、統一 `lemmas`，產生例句成品；離線工具，總管與排程任務都不呼叫 | 三批做完之後 |
+| `fix/de_example_overrides.json` | 例句的覆蓋檔（337 筆），每筆附原句的 sha256、整句新值、根據與日期 | 同上 |
+| `final/de_examples.json`、`final/de_examples_report.md` | 例句成品（25,060 句）與報告。**不手改**，一律重產 | 同上 |
 
 **換批（`switch-batch`）**：手動表單選 `switch-batch`、`batch` 填批次名（例如 `trial1`）。條件：`state.json` 是 `done`（第一批只能從單字管線做完的 `W…`／`done` 換）、B1 不在進行中、三份例句的 prompt 都在 `main`、這一批要寫的檔都還不存在、**沒有開著的交付 PR**（`de_event` 先用 `de_gh.py delivery-prs` 查開著、目標是 `main`、改到交付檔的 PR，草稿也算；查不到也不換）。任何一項不成立就結束碼 2、什麼都不寫。總管用換批前檢出的 `main` 的 HEAD 當來源提交，跑 `de_example_chunk.py trial --source-commit`，再 `--verify` 重切比一次，把三個輪次檔與清冊（`word/manifest_<批次>.json`）寫進 `word/`；`state.json` 換成這一批的第一輪、`A`、`stopped`，並記 `batch`（批次名、輪次、清冊的 sha256、來源提交、Python 版本、切輪與規則版本、換批前的狀態、已結束的批次名、各輪結果、每次交付的紀錄）。之後用 `continue` 開跑（還沒派過工之前不能 `redo`）。批次的輪次照清冊的順序換，終點固定是最後一輪（`continue --last-round` 不能縮短或延長）。合併與換批前仍照「開 PR 與合併的時機」查有沒有執行中或排隊的總管。
 
@@ -825,6 +828,22 @@ python3 -I -m unittest tests.test_de_finalize
 **晚到的交付**：PR 的每個交付檔各自是「別的管線或別批」（字母不同，或 E 但不在這一批）或「已經過去的輪次或階段」，全部都是 → 只關 PR、不計數、不重新喚醒。夾了這一次的檔、還沒到的輪次或階段、白名單以外的路徑，照一般規則（第 2 類）。回報檔的 `BATCH` 是已知的舊批 → 只關；不認得的批次名（打錯字）→ 第 2 類。
 
 **單字管線不受影響**：單字的檢查程式只讀 `word/` 裡的 `W####.json`、`T####.json`（`de_check_word.py` 的 `ROUND_FILE`），E 的輪次檔與清冊不會進單字的 given 索引與 `P_CHECK_ID`；`state.json` 沒有批次時不寫 `batch` 這個鍵（和以前逐位元相同）。測試：`tests/test_de_example_steward.py`（`WordRegression` 一項比對加入 E 檔前後的 given 索引）。正式批的切輪、換批順序、佔槽與舊批核對在 `tests/test_de_example_formal.py`。
+
+### 例句的修正與成品（`final/de_examples.json`）
+
+運作假設同第 ⑤ 段「之後的修正與成品」：管線在停點、定稿與輪次檔不改、成品不手改。例句另放一個檔，不寫進 `final/de_final.json`：每一批例句都以它當來源並記它的 sha256，改了它，清冊與輪次檔的核對會全部對不上。
+
+```
+# 重產成品（改了覆蓋檔之後）
+python3 -I scripts/de_example_finalize.py --repo . --overrides fix/de_example_overrides.json --out final \
+    --expect-rounds 58 --expect-senses 6265 --expect-sentences 25060
+# 只比對、不寫檔：同一行加 --verify
+python3 -I -m unittest discover -s tests -p test_de_example_finalize.py
+```
+
+- 覆蓋檔的格式與整個流程寫在 `scripts/de_example_finalize.py` 開頭的說明。原句（整個例句物件）對不上、定稿的 sha256 和總管收件時記的不同、套用後有任何 ERROR、全庫有重複的句子，都失敗、什麼都不寫；新增的 WARN 列在報告、不擋。
+- **統一 `lemmas`**：`nur`、`auch`、`sogar`、`denn` 拿掉，`noch`、`schon`、`erst`、`sehr`、`ganz`、`viel` 漏列的補上。只處理剛好是這個拼法的字（大小寫不分），`ganze`、`viele` 這類變化形不動；目標字佔的位置、`weder … noch` 的 `noch` 不補。
+- **什麼時候要重產**：定稿、輪次檔、清冊、覆蓋檔、單字成品、索引檔、報告列的程式與規則，任何一個變了。`test_de_example_finalize.py` 會比對已提交的成品，忘了重產就失敗。之後若再切新的例句批，做完之前這支程式跑不過（清冊列的輪次還沒有定稿）。
 
 ## 這一版沒有的（A5）
 
