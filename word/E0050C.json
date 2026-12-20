@@ -1,0 +1,672 @@
+{
+ "p_check_id": "b0a8eb932dbb70c3",
+ "decisions": [
+  {
+   "word": "Laufzeit",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：有了新的更新逐字照搬德文，量化的執行時間用縮短更自然。"
+  },
+  {
+   "word": "Lebensfreude",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：從哪裡得到這種對生活的喜悅逐字翻譯 Woher nimmst du，讓疑問和星期一的情境脫節。"
+  },
+  {
+   "word": "Lebensfreude",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯在介紹人物之後省略了第二個分句的主語，容易把幽默和喜悅誤讀成只形容人物。"
+  },
+  {
+   "word": "Lebensgeschichte",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Heim 可以指多種住宿機構，以 Seniorenheim 明示原譯所指的安養院。"
+  },
+  {
+   "word": "Lebensgeschichte",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：aus Berlin 說明醫師來自柏林，原譯容易讓人以為柏林是她知名的範圍。"
+  },
+  {
+   "word": "legal",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句沒有錯；B 的出售舊家具情境反而不自然"
+  },
+  {
+   "word": "legal",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句正確，B 只是換說法"
+  },
+  {
+   "word": "Lesermeinung",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Schreiben Sie uns 和 an die Redaktion 重複交代收件方，使動詞的搭配不順。"
+  },
+  {
+   "word": "leugnen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：抵賴這起事故的搭配生硬，德文是硬說事故根本沒發生。"
+  },
+  {
+   "word": "Liebling",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Liebling des Publikums 和 besonders bei den älteren Zuschauern 接在一起搭配生硬，改用明確領屬關係。"
+  },
+  {
+   "word": "Lieferservice",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：跟外送服務訂餐把服務當成直接對話的對象，在台灣用叫外送即可。"
+  },
+  {
+   "word": "Lieferservice",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：轉角那家外送服務把服務本身當成有店址的單位，補出業者即可。"
+  },
+  {
+   "word": "Loyalität",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：aus Loyalität 和 treu bleiben 在原句把同一意思說了兩次，改用實際購買行為呈現忠誠。"
+  },
+  {
+   "word": "Luftbrücke",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：認識了很多歷史在中文搭配不順。"
+  },
+  {
+   "word": "Macht",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句自然；B 的房東兼市議員情境牽強"
+  },
+  {
+   "word": "Macht",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句沒有錯，B 改寫的中文多出各黨"
+  },
+  {
+   "word": "Mädchenband",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "Schwester 依慣例譯姊姊可接受，我有個姊妹反而生硬"
+  },
+  {
+   "word": "mähen",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：割草坪容易讀成切割草皮，修剪草坪才是自然的搭配。"
+  },
+  {
+   "word": "mähen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Rasen mähen 指修剪草坪，割草坪的中文搭配不自然。"
+  },
+  {
+   "word": "Malerei",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句自然，B 只是換句型"
+  },
+  {
+   "word": "Malkurs",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的修譯漏掉 guten"
+  },
+  {
+   "word": "Malschule",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "B 的改寫德文不自然，原句可懂"
+  },
+  {
+   "word": "Malschule",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：來自整個地區直譯 aus der ganzen Region，本意是地區內各處都有人來。"
+  },
+  {
+   "word": "Marathon",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：規律而且很有紀律地練習堆疊了近義詞，改用具體動作呈現規律及自律。"
+  },
+  {
+   "word": "Mauerbau",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句 im Westen 單獨看容易被理解成單純方位，點明西柏林才能看清楚隔離的情境。"
+  },
+  {
+   "word": "Maueröffnung",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：柏林圍牆這個語境裡 in den Westen 指進入西邊的政治區域，單說去了西邊像只在說方位。"
+  },
+  {
+   "word": "Mediengruppe",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Presseabteilung 指對外發布新聞與聯絡媒體的部門，新聞部容易被理解成採編部門。"
+  },
+  {
+   "word": "mehrfach",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：berufstätige Mutter 同時交代工作及母親身分，職業婦女漏掉後者。"
+  },
+  {
+   "word": "mehrfach",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：物業管理公司在台灣口語裡通常依社區情境說大樓管理單位。"
+  },
+  {
+   "word": "Mehrgenerationen-Haus",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：對外開放的午餐共餐同時用了午餐和共餐的名詞，改成自然的動作描述。"
+  },
+  {
+   "word": "Mehrgenerationen-Projekt",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：im Garten 可能是在修飾參加活動的地點或計畫本身，改成明指計畫主題。"
+  },
+  {
+   "word": "Meinungsäußerung",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：歡迎任何意見表達、批評的也一樣的詞性和省略搭配生硬。"
+  },
+  {
+   "word": "Meinungsäußerung",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：在網路上的意見表達直接照搬名詞結構，改用發表意見與演說平行比較。"
+  },
+  {
+   "word": "Meinungsäußerung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：把在社群網路上接到解釋了後面會造成停頓歧義，應明確修飾發表意見。"
+  },
+  {
+   "word": "Messestand",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：這三天的展覽攤位把期間當成攤位的屬性，正確意思是要為這三天安排人手。"
+  },
+  {
+   "word": "Miethöhe",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：不能沒有事先的否定疊用及調高租金金額都使原譯累贅。"
+  },
+  {
+   "word": "Mimik",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：verrät viel 沒說明表情透露什麼，改用具體情緒。"
+  },
+  {
+   "word": "Misserfolg",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "Bruder 依慣例譯哥哥可接受，我有個兄弟反而生硬"
+  },
+  {
+   "word": "Missgeschick",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：mit der Milch 沒交代意外的內容，補上牛奶溢出的結果。"
+  },
+  {
+   "word": "missverstehen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：用好幾種語言貼在門上會讓語言看似修飾張貼的動作。"
+  },
+  {
+   "word": "Mitbestimmung",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：能更多參與決策是德文語序的直譯，在中文需說清楚要增加的是參與機會。"
+  },
+  {
+   "word": "Mithilfe",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Mit deiner Mithilfe 的重複使句子拗口，改用 Dank 較自然。"
+  },
+  {
+   "word": "Mittagsschlaf",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：短暫午睡一下重複表示時間短，改用自然的說法。"
+  },
+  {
+   "word": "Mitteilung",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯自然，B 只是換說法"
+  },
+  {
+   "word": "Mitternacht",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯自然，B 只是換說法"
+  },
+  {
+   "word": "mitwollen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "Schwester 依慣例譯姊姊可接受，B 也刪掉了 Eigentlich 的其實"
+  },
+  {
+   "word": "modernisieren",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：讓生產現代化的受詞不完整，這裡指生產作業或流程。"
+  },
+  {
+   "word": "möglicherweise",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：忘了看牙醫的預約是生硬的名詞化表達。"
+  },
+  {
+   "word": "momentan",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 加了原文沒有的找住處"
+  },
+  {
+   "word": "momentan",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：暫時的虛弱直譯德文名詞結構，直接形容對方的狀態比較自然。"
+  },
+  {
+   "word": "Monatsabschluss",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：bis zum dritten Arbeitstag 包含第三個工作天作為期限，之前會讓讀者以為必須提早一天完成。"
+  },
+  {
+   "word": "Moor",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：沼澤地的地面有相鄰的地字重複，土很軟更符合提醒遊客的語境。"
+  },
+  {
+   "word": "morgig",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：明天遠足的天氣讓天氣看似屬於活動，改成明確的時間關係。"
+  },
+  {
+   "word": "mühsam",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Aufstieg 指攀登上去的過程，原譯把費力直接用來形容路。"
+  },
+  {
+   "word": "Mülleimer",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：把垃圾桶倒一下可能被理解成要把桶子倒過來，ausleeren 指把裡面的垃圾倒掉。"
+  },
+  {
+   "word": "Multimedia",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "資訊工程是 Informatik 在台灣常見的譯名"
+  },
+  {
+   "word": "munter",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：活潑地玩耍是直譯，換成自然的動作描寫保留 munter 的活力。"
+  },
+  {
+   "word": "Murmel",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：in der Pause 與 stundenlang 放在一起，和一般學校課間休息的時間衝突。"
+  },
+  {
+   "word": "Musikbibliothek",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：此處 Speicher 是儲存音樂檔的空間，台灣用記憶體容易被理解成 RAM。"
+  },
+  {
+   "word": "Musikhören",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：bei den Hausaufgaben beim Konzentrieren 重疊兩個介系詞結構，改成完整的目的。"
+  },
+  {
+   "word": "Musikqualität",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：音樂會的音樂品質既重複又容易誤讀成音響品質，句中評價的是演奏。"
+  },
+  {
+   "word": "Musikstück",
+   "path": "senses[0].examples[1]",
+   "type": "content",
+   "action": "apply",
+   "reason": "同意：依例句規則避免在新示例中使用真實人物姓名。"
+  },
+  {
+   "word": "nachempfinden",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：對病人的恐懼感同身受容易把恐懼感誤讀為名詞，影響理解。"
+  },
+  {
+   "word": "nachempfinden",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：對外國同事的心情感同身受疊接了名詞和成語，改用自然的同理表述。"
+  },
+  {
+   "word": "nachfragen",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 加了原文沒有的主管"
+  },
+  {
+   "word": "nachfragen",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "B 的 nach meinen Beschwerden nachgefragt 重複 nach，不自然"
+  },
+  {
+   "word": "nachgehen",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "B 的 dem Hobby Töpfern 不自然，原句沒有錯"
+  },
+  {
+   "word": "nachgehen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：在咖啡館從事一份工作是直譯，學生每週固定晚上工作的自然說法是打工。"
+  },
+  {
+   "word": "nachholen",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯自然，B 只是換說法"
+  },
+  {
+   "word": "nachhören",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：在網路上事後收聽的詞序是直譯，補聽可清楚表達節目播完再聽。"
+  },
+  {
+   "word": "nachhören",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的修譯多出節目，改用 extra 只換成補聽"
+  },
+  {
+   "word": "nachhören",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：可以在一週內上網事後收聽堆了多個時間和方式的修飾語，用補聽交代錯過後再聽即可。"
+  },
+  {
+   "word": "Nachrichtenmagazin",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：新聞節目是影音媒體，報導用段比用篇更符合播出情境。"
+  },
+  {
+   "word": "nachschenken",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：一直幫客人再斟水疊用了重複動作的標記，添水是自然的餐廳用語。"
+  },
+  {
+   "word": "nachschenken",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：主人再斟氣泡酒的次數多到這種名詞堆疊掩蓋了原句生動的語氣。"
+  },
+  {
+   "word": "Nachtisch",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：nach dem Essen 和 als Nachtisch 重複交代飯後的情境。"
+  },
+  {
+   "word": "Nachtisch",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：沒有肚子吃是把 keinen Platz mehr 照字面翻，中文應說吃不下。"
+  },
+  {
+   "word": "Nachtruhe",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：夜間休息時間晚上九點就開始把時間與時段的表達疊在一起。"
+  },
+  {
+   "word": "nachwürzen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：一直都準備好了會誤讀成一次準備動作長時間持續，stehen bereit 表示隨時可用。"
+  },
+  {
+   "word": "Nagetier",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：應明說會持續生長的是門齒，避免讓學習者誤以為牠們所有牙齒都會持續生長。"
+  },
+  {
+   "word": "Nähen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：穩定的手和很大的耐心是照字面翻譯，中文慣用手要穩和有耐心。"
+  },
+  {
+   "word": "Nähgarn",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：幾乎各種顏色語序生硬，改成幾乎什麼顏色都有。"
+  },
+  {
+   "word": "Nähnadel",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：你哪裡有縫衣針嗎混合了位置問句與有無問句。"
+  },
+  {
+   "word": "Napf",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Wasser in den Napf stellen 不自然，倒水應用 gießen。"
+  },
+  {
+   "word": "Naseputzen",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原句把乾燥位置擴大成整個臉，鼻子周圍才是擤鼻涕時反覆接觸的部位。"
+  },
+  {
+   "word": "Nationalsozialismus",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：in Geschichte über etwas lernen 像直接搬用英語片語，學校情境可用 im Geschichtsunterricht über etwas sprechen。"
+  },
+  {
+   "word": "Natürlichkeit",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Bei Fotos von Kindern 是在看孩子的照片時，原譯增加了說話者正在拍照的動作。"
+  },
+  {
+   "word": "Natürlichkeit",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：在第一個角色中自然不做作的特質把人物特質和角色的名詞堆疊在一起。"
+  },
+  {
+   "word": "Natürlichkeit",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：相信自己自然不做作的特質在中文生硬，改成從人的一面來表達。"
+  }
+ ],
+ "extra": [
+  {
+   "word": "nachhören",
+   "path": "senses[0].examples[1]",
+   "value": {
+    "de": "Ich habe das Interview mit der Autorin gestern Abend nachgehört.",
+    "zh": "我昨晚補聽了那位女作家的訪談。",
+    "m": 1,
+    "form": [
+     "nachgehört"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Interview",
+      "f": [
+       "Interview"
+      ]
+     },
+     {
+      "w": "Autorin",
+      "f": [
+       "Autorin"
+      ]
+     },
+     {
+      "w": "gestern",
+      "f": [
+       "gestern"
+      ]
+     },
+     {
+      "w": "Abend",
+      "f": [
+       "Abend"
+      ]
+     }
+    ]
+   },
+   "reason": "事後收聽生硬，改成補聽，不加節目"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": []
+}
