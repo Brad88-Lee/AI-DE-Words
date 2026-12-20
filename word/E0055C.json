@@ -1,0 +1,913 @@
+{
+ "p_check_id": "a0aba87ba7ad39ee",
+ "decisions": [
+  {
+   "word": "Vormittagsgruppe",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：兩個兒童空位容易讀成空著的兒童座位，原意是尚有兩個名額。"
+  },
+  {
+   "word": "Vormittagsgruppe",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：中文慣用晚間班或晚班，晚上班容易和晚上上班混淆。"
+  },
+  {
+   "word": "Vormittagsgruppe",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：把星期和時刻直接連成每週二九點不易讀，且課程分組情境的 trifft sich 不必理解成社交聚會。"
+  },
+  {
+   "word": "vorstellbar",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Das 單獨顯示時沒有指涉，改成明說難以想像的是什麼。"
+  },
+  {
+   "word": "vorstellbar",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：對你來說是可以想像的事嗎照搬德文結構，中文用你能想像嗎較順。"
+  },
+  {
+   "word": "vorstellbar",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：幾乎難以想像的程度副詞搭配拗口，並應明確說這座城市將擁有這樣的設施。"
+  },
+  {
+   "word": "Vorurteil",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：偏見比以前少了缺少自然的中文搭配，改成少了些自己原先抱持的偏見。"
+  },
+  {
+   "word": "vorzeitig",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：vorzeitige Geburt 在生育語境是早產，過早出生顯得像字面拆譯。"
+  },
+  {
+   "word": "vorziehen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：vorziehen 表達兩個選項中的偏好，原譯不願把偏好加強為拒絕。"
+  },
+  {
+   "word": "vorziehen",
+   "path": "senses[2].examples[2]",
+   "type": "de_unnatural",
+   "action": "skip",
+   "reason": "原句 näher an den Tisch vorziehen 自然正確，B 的修改只是換說法"
+  },
+  {
+   "word": "Wähler",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：erreichen 表示接觸到，原譯爭取加入了要說服選民支持的目的。"
+  },
+  {
+   "word": "wahr werden",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：德文談到預報得到驗證通常用 zutreffen，改用擔心成真的情境來示範 wahr werden。"
+  },
+  {
+   "word": "Wanderschuh",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：我為了湖邊的步道買鞋省略了走步道的動作，讀來生硬。"
+  },
+  {
+   "word": "Wandzeitung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：收集報紙文章的搭配拗口，改說找報紙上的文章。"
+  },
+  {
+   "word": "Warnung",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯「針對三歲以下兒童的警告」通順正確，B 的修譯反而生硬"
+  },
+  {
+   "word": "Waschprogramm",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：用冷水的短洗衣模式把兩個條件堆成不自然的名詞組。"
+  },
+  {
+   "word": "Wasserball",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "action": "apply",
+   "reason": "同意：Olympische Spiele 是固定賽事名稱，依規則不列作兩個一般實詞。"
+  },
+  {
+   "word": "Wasserball",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：裝了一顆海灘球沒說裝到哪裡，einpacken 在此指帶在度假行李裡。"
+  },
+  {
+   "word": "Wasserball spielen",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Bruder 沒有交代長幼，原譯自行指定為哥哥。"
+  },
+  {
+   "word": "Wassernapf",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：幫我們的狗把水碗裝滿好幾次的成分堆疊生硬，明說添水較順。"
+  },
+  {
+   "word": "weglassen",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯的大可以把語氣加強，而省略掉在這裡也顯累贅。"
+  },
+  {
+   "word": "weglassen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Gewitter 指雷雨，原譯只說打雷，漏了天候情境。"
+  },
+  {
+   "word": "weihnachtlich",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：聖誕節的套餐容易讀成只在聖誕節那天供應，weihnachtlich 在此指套餐有應景特色。"
+  },
+  {
+   "word": "Weingut",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：參加一座古老葡萄酒莊的導覽把地點和活動堆在一起，改成直接描述參觀。"
+  },
+  {
+   "word": "Weingut",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：把它現代化在中文不自然，也容易讓它的指涉不清楚。"
+  },
+  {
+   "word": "Weiterbildungsangebot",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：很多本地區的進修課程把數量和地區直接疊接，改為找附近的各種課程。"
+  },
+  {
+   "word": "weiterentwickeln",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：ihre 指這家公司自己的應用程式，原譯他們的指涉容易落到未出現的人員。"
+  },
+  {
+   "word": "weiterentwickeln",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：進一步發展我們的市立公園構想照搬德文抽象名詞結構，改用規劃構想與具體的完善動作。"
+  },
+  {
+   "word": "weiterentwickeln",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：在個人方面成長照搬 persönlich 的修飾方式。"
+  },
+  {
+   "word": "weiterverbinden",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：把我轉接錯了容易將本人當作轉接對象，電話語境中應說轉錯了電話。"
+  },
+  {
+   "word": "weiterverbinden",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：在等候線上等的搭配生硬，應用中文客服語境所說的在線上等候。"
+  },
+  {
+   "word": "weltbekannt",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：現在世界聞名讓時間詞直接接固定成語，改成有自然動詞的結構。"
+  },
+  {
+   "word": "weltbekannt",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯把城市放在出生動詞前當作主體，改成主詞是作曲家。"
+  },
+  {
+   "word": "Weltkrieg",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：der Weltkrieg 在沒有上下文時沒交代第幾次世界大戰，加入 Zweiten 明確指涉。"
+  },
+  {
+   "word": "werben",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：城市在宣傳它的活動直接照搬德文擬人，中文一般把宣傳的主體說成市政府。"
+  },
+  {
+   "word": "werben",
+   "path": "senses[2].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：追求她的愛不合中文搭配，贏得芳心可表達 werben um ihre Liebe 的意思。"
+  },
+  {
+   "word": "werben",
+   "path": "senses[2].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：便宜的特價商品重複形容價格優惠，改成推出優惠。"
+  },
+  {
+   "word": "wesentlich",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Das 在沒有上下文時無從知道哪一點重要，補出安全作為主詞。"
+  },
+  {
+   "word": "wesentlich",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：wesentlich 在這裡說明影響選擇的關鍵差別，本質上的差別容易讀成手機的本質不同。"
+  },
+  {
+   "word": "Westmächte",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：從空中供應西柏林物資把接受地和運送方式接得不自然，改成空運和向西柏林供應。"
+  },
+  {
+   "word": "Westteil",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：火車站的西部與到三月底以前的組合不自然，改成車站西側區域及明確期限。"
+  },
+  {
+   "word": "Wetterextrem",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：有更多極端天氣是名詞直譯，說更常出現能表示發生頻率增加。"
+  },
+  {
+   "word": "Wettspiel",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：玩了好玩的競賽遊戲在同一句讓玩重複。"
+  },
+  {
+   "word": "WG-Küche",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：一張給所有室友的打掃輪值表修飾語堆疊，改將輪值表的用途獨立說明。"
+  },
+  {
+   "word": "widmen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：照片書和班級旅行的回憶逐字照搬德文，這裡用相簿和校外旅行更自然。"
+  },
+  {
+   "word": "widmen",
+   "path": "senses[1].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：主要專心照顧把兩層程度標記硬接在一起，改用大部分心力較清楚。"
+  },
+  {
+   "word": "widmen",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的「我想終於能」不通順且把嗜好改成泛稱，改寫進 extra"
+  },
+  {
+   "word": "wiederkommen",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：in ihre Heimatstadt wiederkommen 的方向和動詞搭配拗口，改成不帶方向補語的 wiederkommen，並明示回家後的安排。"
+  },
+  {
+   "word": "Wiedervereinigung",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：單獨顯示時 die Stadt 不知道是哪一座城市，應具體交代名稱。"
+  },
+  {
+   "word": "Winterspiele",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：Läuferin 本身也可指跑者，中文既已採用競速滑冰選手，德文應明示該項目。"
+  },
+  {
+   "word": "Wirtsehepaar",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Wirtsehepaar 指共同經營餐館的夫妻，在餐館工作不足以交代他們的角色。"
+  },
+  {
+   "word": "wissenschaftlich",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原例的 Das 指涉不明，改成一句有明確研究對象的例句。"
+  },
+  {
+   "word": "wissenschaftlich",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Schwester 沒有交代長幼，原譯擅自指定為姊姊。"
+  },
+  {
+   "word": "wissenschaftlich",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：五個學術來源照搬 Quelle，這裡是寫報告時要使用的學術資料。"
+  },
+  {
+   "word": "Wochenendhaus",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：把車子裝滿沒交代裝的是什麼，這裡就是為週末出發裝載行李。"
+  },
+  {
+   "word": "Wochenstunden",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：每週時數與四十小時的堆疊生硬，工作語境直接用每週工時較自然。"
+  },
+  {
+   "word": "Wochenstunden",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Oberstufe 是學校的高年級階段，單譯高年級容易被理解成國小高年級。"
+  },
+  {
+   "word": "wochentags",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：麵包店營業時段在台灣通常用平日描述，十八點換成晚上六點較自然。"
+  },
+  {
+   "word": "wochentags",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "原譯詞序自然正確，B 的「平常上班日」反而不自然"
+  },
+  {
+   "word": "Wohl",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：敬您的健康是祝酒語 Auf Ihr Wohl 的逐字譯法，中文通常說祝您健康。"
+  },
+  {
+   "word": "Wohl",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：福祉是第一優先把優先當名詞，改成優先考量。"
+  },
+  {
+   "word": "Wohlbefinden",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：增進身心安適的搭配生硬，改用讓身心更舒適。"
+  },
+  {
+   "word": "Wohlbefinden",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：更有舒適感搭配生硬，直接形容人的感受較自然。"
+  },
+  {
+   "word": "Wohlbefinden",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：讓身體有舒適感過於名詞化，中文用感覺舒服來表達。"
+  },
+  {
+   "word": "wohlfühlen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：sollen 在這裡是托兒所希望達到的照護目標，原譯應該要容易讀成對孩子的要求。"
+  },
+  {
+   "word": "Wohnblock",
+   "path": "senses[0].examples[2]",
+   "type": "sense_mismatch",
+   "action": "apply",
+   "reason": "同意：遊樂場和麵包店也可以在單一大樓裡，改用明確由多棟住宅組成的街區情境。"
+  },
+  {
+   "word": "Wohnungseinweihung",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：辦新居落成慶祝搭配生硬，Wohnungseinweihung 慶祝的是搬進去，也沒有說房子剛完工。"
+  },
+  {
+   "word": "Wohnungsmangel",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：一間小公寓常常有一百個人來申請沒有說清楚是申請承租。"
+  },
+  {
+   "word": "Wohnungsnot",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：對抗房荒直接套用 gegen，中文住房政策語境常說緩解房荒。"
+  },
+  {
+   "word": "Wolldecke",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：在冷天晚上用的保暖羊毛毯把使用時機和特徵都擠在名詞前面。"
+  },
+  {
+   "word": "woran",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：把牆上的畫掛在什麼上面先假定畫已在牆上，再問掛的位置，容易看不出是在問固定的物件。"
+  },
+  {
+   "word": "Wortschatz",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：怎麼為了考試快速擴大的詞序生硬，放到開頭說明情境較自然。"
+  },
+  {
+   "word": "Wortspiel",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：名字是拿某個字玩的文字遊戲的搭配拗口，直接說店名用了該字較清楚。"
+  },
+  {
+   "word": "wovor",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯把害怕的是什麼接在狗打雷時後面，容易讀錯主詞。"
+  },
+  {
+   "word": "wovor",
+   "path": "senses[0].examples[3]",
+   "type": "de_grammar",
+   "action": "apply",
+   "reason": "同意：auf dem Foto 表示出現在照片裡，這裡問拍照動作時要站的位置，應用 für das Foto。"
+  },
+  {
+   "word": "Wundervolle",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：daran 單獨顯示時沒有指涉，改成說明森林的特點。"
+  },
+  {
+   "word": "Wunschvorstellung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：理想中的想像把兩個概念疊成不自然的說法。"
+  },
+  {
+   "word": "Würstchen-Kunde",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：寫了一篇有趣的香腸知識把知識當成文章量詞的受詞，改成寫文章介紹香腸。"
+  },
+  {
+   "word": "Würstchen-Kunde",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：聽了一段香腸知識搭配生硬，改說聽到一段香腸介紹。"
+  },
+  {
+   "word": "Zeche",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：礦坑的地底下把在地下的地點重複講了一次。"
+  },
+  {
+   "word": "Zeche",
+   "path": "senses[1].examples[3]",
+   "type": "zh_wrong",
+   "action": "skip",
+   "reason": "B 的「聚會」是原文沒有的資訊，改寫進 extra"
+  },
+  {
+   "word": "Zeitangabe",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：時間資訊在此只指海報上的時間，不需要多一層抽象名詞。"
+  },
+  {
+   "word": "Zerstörung",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：große Zerstörung hinterlassen 的搭配生硬，改用 sichtbar 描述暴風後的破壞。"
+  },
+  {
+   "word": "Zerstörung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：warnen vor 指提醒有遭毀的危險，原譯容易被理解成沼澤已遭到毀滅。"
+  },
+  {
+   "word": "ziehen lassen",
+   "path": "senses[0].examples[2]",
+   "type": "sense_mismatch",
+   "action": "skip",
+   "reason": "B 的德文修改正確，但中文漏了 endlich，改寫進 extra"
+  },
+  {
+   "word": "Zielgruppe",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：die Zielgruppe Studenten 在這句裡接得不自然，改用屬格說明目標客群。"
+  },
+  {
+   "word": "zielstrebig",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Meisterprüfung 是取得特定職業師傅資格的檢定，原譯的考試名稱不易理解。"
+  },
+  {
+   "word": "Zitat",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：引用了一段引言用詞重複。"
+  },
+  {
+   "word": "zornig",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：大聲音樂和用憤怒的言詞照搬德文搭配。"
+  },
+  {
+   "word": "Zuhören",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Schwester 沒有指出年齡長幼，且這裡指聽人說話的時候。"
+  },
+  {
+   "word": "Zukünftige",
+   "path": "senses[1].examples[1]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：獨立呈現時，句首 Ihr 可以理解為她的或您的，改用人名讓關係明確。"
+  },
+  {
+   "word": "Zukunftsszenario",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "action": "apply",
+   "reason": "同意：原例以 Das 指代未說明的情境，改成完整可理解的假設。"
+  },
+  {
+   "word": "Zukunftsszenario",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：為氣候擬定情境的搭配不清楚，這裡指推演未來氣候的可能變化。"
+  },
+  {
+   "word": "Zukunftsszenario",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：原譯把年份和未來設想堆在一起，應明確交代學生是在設想村子到 2050 年的樣子。"
+  },
+  {
+   "word": "zupacken",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：中文的抓住需要說明抓住什麼，原譯沒有寫出從上文承接的香腸。"
+  },
+  {
+   "word": "zurückdrehen",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：暖氣用調低到第幾檔表示降低設定，往回轉到二段生硬。"
+  },
+  {
+   "word": "zurückdrehen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：把時間調回去字面上像是在調時鐘，這裡是假想回到過去。"
+  },
+  {
+   "word": "Zusage",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：對聚會的肯定答覆是德文搭配的直譯，實際是確認會出席。"
+  },
+  {
+   "word": "Zusage",
+   "path": "senses[0].examples[3]",
+   "type": "m_wrong",
+   "action": "apply",
+   "reason": "同意：兩次面試之後獲准上班，應對應第 3 義錄取通知。"
+  },
+  {
+   "word": "Zusammenleben",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：大樓裡的共同生活和睦是生硬的名詞化結構。"
+  },
+  {
+   "word": "Zusammenleben",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：句中堆疊關於與以及等抽象結構，改為直接說明課程內容。"
+  },
+  {
+   "word": "zusammenschließen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Krankenkassen 指德國的健康保險機構，譯成健保公司容易誤指兩家商業公司。"
+  },
+  {
+   "word": "zuschicken",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：寄給我錯的尺寸漏了被寄送的商品。"
+  },
+  {
+   "word": "zweite",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：Schwester 沒有指出是姊姊或妹妹。"
+  },
+  {
+   "word": "zweiteilig",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "action": "apply",
+   "reason": "同意：成套的兩件式泳衣用量詞套較符合中文用法。"
+  }
+ ],
+ "extra": [
+  {
+   "word": "widmen",
+   "path": "senses[1].examples[3]",
+   "value": {
+    "de": "In den Ferien möchte ich mich endlich meinem Hobby widmen und jeden Tag Gitarre üben.",
+    "zh": "放假時，我想專心投入我的嗜好，總算能每天練吉他。",
+    "m": 2,
+    "form": [
+     "widmen"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Ferien",
+      "f": [
+       "Ferien"
+      ]
+     },
+     {
+      "w": "mögen",
+      "f": [
+       "möchte"
+      ]
+     },
+     {
+      "w": "endlich",
+      "f": [
+       "endlich"
+      ]
+     },
+     {
+      "w": "Hobby",
+      "f": [
+       "Hobby"
+      ]
+     },
+     {
+      "w": "Tag",
+      "f": [
+       "Tag"
+      ]
+     },
+     {
+      "w": "Gitarre",
+      "f": [
+       "Gitarre"
+      ]
+     },
+     {
+      "w": "üben",
+      "f": [
+       "üben"
+      ]
+     }
+    ]
+   },
+   "reason": "endlich 修飾能投入嗜好，改成通順且保留嗜好"
+  },
+  {
+   "word": "Zeche",
+   "path": "senses[1].examples[3]",
+   "value": {
+    "de": "Am Ende des Abends war die Zeche für die vielen Biere höher als unser ganzes Taschengeld.",
+    "zh": "那晚結束時，這些啤酒的酒帳比我們所有的零用錢加起來還多。",
+    "m": 2,
+    "form": [
+     "Zeche"
+    ],
+    "len": "長",
+    "lemmas": [
+     {
+      "w": "Ende",
+      "f": [
+       "Ende"
+      ]
+     },
+     {
+      "w": "Abend",
+      "f": [
+       "Abends"
+      ]
+     },
+     {
+      "w": "sein",
+      "f": [
+       "war"
+      ]
+     },
+     {
+      "w": "viel",
+      "f": [
+       "vielen"
+      ]
+     },
+     {
+      "w": "Bier",
+      "f": [
+       "Biere"
+      ]
+     },
+     {
+      "w": "hoch",
+      "f": [
+       "höher"
+      ]
+     },
+     {
+      "w": "ganz",
+      "f": [
+       "ganzes"
+      ]
+     },
+     {
+      "w": "Taschengeld",
+      "f": [
+       "Taschengeld"
+      ]
+     }
+    ]
+   },
+   "reason": "晚上結束時與比零用錢還高不自然，改順並保留酒帳"
+  },
+  {
+   "word": "ziehen lassen",
+   "path": "senses[0].examples[2]",
+   "value": {
+    "de": "Als der Koffer gepackt war, ließen die Eltern ihre Tochter endlich ziehen.",
+    "zh": "行李收拾好後，父母終於放女兒走了。",
+    "m": 1,
+    "form": [
+     "ließen",
+     "ziehen"
+    ],
+    "len": "中",
+    "lemmas": [
+     {
+      "w": "Koffer",
+      "f": [
+       "Koffer"
+      ]
+     },
+     {
+      "w": "packen",
+      "f": [
+       "gepackt"
+      ]
+     },
+     {
+      "w": "Eltern",
+      "f": [
+       "Eltern"
+      ]
+     },
+     {
+      "w": "Tochter",
+      "f": [
+       "Tochter"
+      ]
+     },
+     {
+      "w": "endlich",
+      "f": [
+       "endlich"
+      ]
+     }
+    ]
+   },
+   "reason": "採用 B 的德文避免讀成搬到柏林，中文補回 endlich"
+  }
+ ],
+ "doubt_views": [],
+ "warn_views": []
+}
