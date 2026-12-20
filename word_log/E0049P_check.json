@@ -1,0 +1,966 @@
+{
+ "tool": "de_example_issue",
+ "cmd": "p",
+ "version": 1,
+ "round": "E0049",
+ "batch": "formal-B1",
+ "ok": true,
+ "fail_class": null,
+ "p_check_id": "56b468a6cead2e3b",
+ "a_attempt": 1,
+ "inputs": {
+  "a_sha256": "a3923fca4cc600d9452017d9edba44c269d1dcb8ed704668f4b55238bbf64d0e",
+  "b_sha256": "e120d22893195eccfcc9eed0a484a38ccc63c5e1e419801e6b7af5440cb121d7",
+  "report_a_sha256": "49eb45339aadc7b82cb478e947a837559f515eeffa3478f266d127c563d1f8fa",
+  "round_sha256": "18c955ba7bd588d6c2d521008614d741bb4151b260fd98fff21d2b6fb52c0e04",
+  "rules_version": 1,
+  "norm_version": 1,
+  "accepted": [
+   [
+    "E0001F.json",
+    "b88b9cbbf17ce095f2d587cfe1828225bed34d918f6b16bf5d105f57e7a079bc"
+   ],
+   [
+    "E0002F.json",
+    "56468499c552fdd82e9d42b5e6bf92001e2e46dabd260fdeceae0198ec15253b"
+   ],
+   [
+    "E0003F.json",
+    "fb0a845b97f1e8d270f1e237f8ca757a4772ba7500367a3d1accb9b03aa0a0a8"
+   ],
+   [
+    "E0004F.json",
+    "c42a16030092379aa0569034c7df121d4882bfce7cb35ee25ca51b7558d85881"
+   ],
+   [
+    "E0005F.json",
+    "833bca0eaf60fbee14cfaafb56ee96809ab8852ca441a6973921d6a3c630aa0a"
+   ],
+   [
+    "E0006F.json",
+    "9e544b23989ed2080d216be1fc16a814f560da3f1de5ef310cfe352a5ec58f97"
+   ],
+   [
+    "E0007F.json",
+    "a1d11e0df329bc88ae301dbc40be06ab476d48744fdc7eb33f270b8ef31ba4d4"
+   ],
+   [
+    "E0008F.json",
+    "a4b04811d69ac5d472aab889a1110c72c253d1d36b0a69196f1333384756952e"
+   ],
+   [
+    "E0009F.json",
+    "e97ae7c1b08f593f3ed2bc10cec3be7d6ce08c4d86e9a5afce761fd13886759d"
+   ],
+   [
+    "E0010F.json",
+    "1fbb1ef5e27247718f3740e5d3f103adf025710e0d7b2f41b8a446b866cc13a0"
+   ],
+   [
+    "E0011F.json",
+    "c0ab44ba178009aca8ed1b80c10fa0a02405d091d0006ddd089f43cb40033c54"
+   ],
+   [
+    "E0012F.json",
+    "c58aca70c25ba655a7bf4a3be2f11687d97fc3b50c658357e3372200b404d427"
+   ],
+   [
+    "E0013F.json",
+    "0d15895293e69d333c8d3a0623f737d6a4f2057c3a8376c22e03d7d6e0bd20a2"
+   ],
+   [
+    "E0014F.json",
+    "e1e2660d3dd7d3f7474150e7438c5a651660bf1b9d6bd988c6fe5f3dcf2fc1d8"
+   ],
+   [
+    "E0015F.json",
+    "b1d30a342b821e7d31b1cb9bc55b4598a74ca33f9947f7336d93219d1d830598"
+   ],
+   [
+    "E0016F.json",
+    "7ec331fece535baafc162e41eb9a904e8f470890c0899d858db7a63e8a840142"
+   ],
+   [
+    "E0017F.json",
+    "746fa7d7cba8fa2018a25ef94376b69c0624767b047e7aeea653939207f0b046"
+   ],
+   [
+    "E0018F.json",
+    "af05d6b536ae584944e9f2dc6592e88446556c456f1de605ddb6bec33e952f7e"
+   ],
+   [
+    "E0019F.json",
+    "665edb86adb1eebab91cc22753e2a00410857b93c6c650a574e0da04e93d53ea"
+   ],
+   [
+    "E0020F.json",
+    "306a1d936f8cfb13e3873ce70281d0e50f87838ffb6c794276e12e78e779658a"
+   ],
+   [
+    "E0021F.json",
+    "0a8dd7c08b51d79fd1d630cde769adc272e3683e5822b63dc4ea1b8008e5167b"
+   ],
+   [
+    "E0022F.json",
+    "169562adedc133091cb8085bfc07ea594a392a5b7244b2b0704ae402cfd555be"
+   ],
+   [
+    "E0023F.json",
+    "81882811b988255f439e780eb711c8b8f081727681cc4f801b8432cfe0cbbf9e"
+   ],
+   [
+    "E0024F.json",
+    "d118f4cc9cade35861a7455b2baf2d3028fe07b1ca24bb14e85767c4cc6dfac0"
+   ],
+   [
+    "E0025F.json",
+    "292f670646c6643390f5a7b5e5257754eb078fb142835592092fee486a3c88d4"
+   ],
+   [
+    "E0026F.json",
+    "af8c86a8d8889992d6963aefce0ba72a542133b778c4ad769a673c7141fd9f84"
+   ],
+   [
+    "E0027F.json",
+    "fde1d569cd02d3198a4cb8243fb2a67e64c3ff452bbde44347c6390f0dae4cf4"
+   ],
+   [
+    "E0028F.json",
+    "f27e050cc20d620eccf9d6782a9f93347dd0cb10d606bed309dd29f4050641ae"
+   ],
+   [
+    "E0029F.json",
+    "bdd74b43f1ddd7d6ca00fdfed8b2f6e36bbd3e3dad01d167a7232e96a1001fb9"
+   ],
+   [
+    "E0030F.json",
+    "7564bb8446847356a7cf1d09b1d9b245f587c2c183a52a38e6753b235198d293"
+   ],
+   [
+    "E0031F.json",
+    "34583dccde1a37170b23fd27d74af8ae30dd48bd1cd3eea583e15d61393bc325"
+   ],
+   [
+    "E0032F.json",
+    "e5bc21cfa277fbdb26c919f9de578c089077775bc169fe7957a150828f11d7cc"
+   ],
+   [
+    "E0033F.json",
+    "105c67cdc192ec90de458160d54eb133d15c538739b06b9e84c346bb9143ed17"
+   ],
+   [
+    "E0034F.json",
+    "e682731b6f0f4f2c92f409be7cc1f5b6a86dc63d80df0c88f7565da6cf3c80be"
+   ],
+   [
+    "E0035F.json",
+    "1e032fedbf6c5ba405b4a41ce4467e1f1d312b274989d1f9f70ac96306972ba6"
+   ],
+   [
+    "E0036F.json",
+    "51bfb3a2a1471f43796d41f4dad4df36db19d934d0016a99b9a542a5b74030af"
+   ],
+   [
+    "E0037F.json",
+    "7637826f28661476a48f407c3044e9f02799aff2876aeb11c66b45ccef74336b"
+   ],
+   [
+    "E0038F.json",
+    "670a7e0101fc188f839b99c3c75f4777e151dd3f02deb0e291f6a57814b2856f"
+   ],
+   [
+    "E0039F.json",
+    "135992cf1be543a84557f0ebfeb6dcc1f8d973af10eaa8ecd20395fd2dcf46e9"
+   ],
+   [
+    "E0040F.json",
+    "21cf45923079c9aa944b0e62dfdc66897f316a7c4ae1219cac0a96d8bb3805b8"
+   ],
+   [
+    "E0041F.json",
+    "75428dfbd6a10e591b172944770a94ae91944abe1ba857b02e1855a6fe2b0e6c"
+   ],
+   [
+    "E0042F.json",
+    "c0eb15e09dafd30a2f36bc5fb0fdf86ec150147a0ae4cb8dec8502ecb03ba5c4"
+   ],
+   [
+    "E0043F.json",
+    "425513f331840a79d792708036bfc248dcec55dc40bebc7b9ffa2ec0323ad01c"
+   ],
+   [
+    "E0044F.json",
+    "0d45405a230dc81c63cb0378cc5e3ac0adb557e8a9ba8379d442aaa8b9f98bf4"
+   ],
+   [
+    "E0045F.json",
+    "c21df64eaaa6f658d843efdd390fd4430671a96794660dcf15374bd4681c9815"
+   ],
+   [
+    "E0046F.json",
+    "c04162b564aea618e1ecefb37cfec7219d7cafd3a9e5bab7d11e55012a832347"
+   ],
+   [
+    "E0047F.json",
+    "d07c6aeabaa1535890d767a570ef50a73640294fe3da092903643946ad23258a"
+   ],
+   [
+    "E0048F.json",
+    "f28916863e3c48c747dbea179f033035f018fb3f64b82a2cd72c6cdafd2b0b81"
+   ],
+   [
+    "E9001F.json",
+    "727c2fd00dc7b089bdfea3952a2464cae7cd375fcaa176edb29768138df8e0a8"
+   ],
+   [
+    "E9002F.json",
+    "7136c34a839b4fdde891b3799f1a32c948ebdc56fb064d132bf313a600a9af16"
+   ],
+   [
+    "E9003F.json",
+    "489a0eaff4642210dfab55bdb439ead709f1064b5e6a9978a6273d90b94ab488"
+   ]
+  ]
+ },
+ "issues": [
+  {
+   "n": 0,
+   "word": "infrage kommen",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 1,
+   "word": "Inhaltspunkt",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 2,
+   "word": "Inhaltspunkt",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 3,
+   "word": "Inhaltspunkt",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 4,
+   "word": "Inlandsflug",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 5,
+   "word": "Innenstadt",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 6,
+   "word": "irgendjemand",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 7,
+   "word": "Jahresabschluss",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 8,
+   "word": "jeweilig",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 9,
+   "word": "Jugenderlebnis",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 10,
+   "word": "Kaiserschmarrn",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 11,
+   "word": "kaufmännisch",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 12,
+   "word": "kaufmännisch",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 13,
+   "word": "kaufmännisch",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 14,
+   "word": "kausal",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 15,
+   "word": "kausal",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 16,
+   "word": "Kindergärtner",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 17,
+   "word": "Kinderhaus",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 18,
+   "word": "Klatsch",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 19,
+   "word": "Klatsch",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 20,
+   "word": "Klettern",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 21,
+   "word": "Klettertour",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 22,
+   "word": "Klimaschutz",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 23,
+   "word": "Klimaschutz",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 24,
+   "word": "Klobürste",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 25,
+   "word": "Kluge",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 26,
+   "word": "knüpfen",
+   "path": "senses[0].examples[2]",
+   "type": "sense_mismatch",
+   "severity": "high",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 27,
+   "word": "Kochtag",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "low",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 28,
+   "word": "Kommen",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 29,
+   "word": "Kommunikationsmittel",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 30,
+   "word": "Komplex",
+   "path": "senses[0].examples[2]",
+   "type": "sense_mismatch",
+   "severity": "high",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 31,
+   "word": "Komplex",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 32,
+   "word": "Komplex",
+   "path": "senses[1].examples[2]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 33,
+   "word": "Konkurrent",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 34,
+   "word": "Konkurrent",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 35,
+   "word": "Konsequenz",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 36,
+   "word": "Konsequenz",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "high",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 37,
+   "word": "kontaktfreudig",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 38,
+   "word": "Konzertveranstalter",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 39,
+   "word": "Konzertveranstalter",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 40,
+   "word": "koordinieren",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 41,
+   "word": "Korrespondenz",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 42,
+   "word": "Kostprobe",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 43,
+   "word": "Kreislauf",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 44,
+   "word": "Kreislauf",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 45,
+   "word": "kreuz und quer",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 46,
+   "word": "Kriegsende",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 47,
+   "word": "Kulturfestival",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 48,
+   "word": "Kundenbestellung",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 49,
+   "word": "Kundenbetreuung",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 50,
+   "word": "Kundenbetreuung",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 51,
+   "word": "Kundendaten",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 52,
+   "word": "Kundendatenbank",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 53,
+   "word": "Kundendatenbank",
+   "path": "senses[0].examples[2]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 54,
+   "word": "Kundenservice",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 55,
+   "word": "Kundentermin",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 56,
+   "word": "Kundentermin",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 57,
+   "word": "Kundentermin",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 58,
+   "word": "Kundentermin",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 59,
+   "word": "Kunstakademie",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 60,
+   "word": "Kunstführung",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 61,
+   "word": "Künstlergruppe",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 62,
+   "word": "künstlerisch",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 63,
+   "word": "Kursabschluss",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 64,
+   "word": "Kursangebot",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 65,
+   "word": "Kursangebot",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 66,
+   "word": "Kursbeginn",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 67,
+   "word": "Kursbeginn",
+   "path": "senses[0].examples[3]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 68,
+   "word": "Kursempfehlung",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 69,
+   "word": "Kursempfehlung",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 70,
+   "word": "Kursempfehlung",
+   "path": "senses[0].examples[2]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 71,
+   "word": "kurzhalten",
+   "path": "senses[0].examples[3]",
+   "type": "lemma_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 72,
+   "word": "Kurzüberblick",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 73,
+   "word": "Laktose-Intoleranz",
+   "path": "senses[0].examples[1]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 74,
+   "word": "Lampenfieber",
+   "path": "senses[0].examples[0]",
+   "type": "de_unnatural",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 75,
+   "word": "Landesliga",
+   "path": "senses[0].examples[0]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 76,
+   "word": "landestypisch",
+   "path": "senses[0].examples[1]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  },
+  {
+   "n": 77,
+   "word": "Landhaus",
+   "path": "senses[0].examples[3]",
+   "type": "zh_wrong",
+   "severity": "medium",
+   "status": "applied",
+   "why": ""
+  }
+ ],
+ "issue_counts": {
+  "applied": 78,
+  "conflict": 0,
+  "invalid": 0,
+  "uncertain": 0,
+  "noop": 0
+ },
+ "severity": {
+  "high": 3,
+  "medium": 74,
+  "low": 1,
+  "uncertain": 0
+ },
+ "types": {
+  "de_grammar": 0,
+  "de_unnatural": 23,
+  "zh_wrong": 52,
+  "sense_mismatch": 2,
+  "m_wrong": 0,
+  "form_wrong": 0,
+  "lemma_wrong": 1,
+  "too_hard": 0,
+  "content": 0,
+  "other": 0
+ },
+ "sentences_proposed": 78,
+ "sentences_changed_p": 78,
+ "errors": [],
+ "warns": [],
+ "d_counts": {
+  "ERROR": 0,
+  "WARN": 0,
+  "INFO": 0,
+  "respond": 0
+ },
+ "checked_sentences": 412,
+ "signature": "none"
+}
